@@ -36,30 +36,15 @@ quickAnswer: >-
   İcadiye Caddesi.
 faq:
   - q: Where exactly is Bosphorus View Point?
-    a: >-
-      It's on Bicanefendi Sokak in Kuzguncuk, a neighbourhood in Üsküdar
-      district on Istanbul's Asian side, reached by walking uphill from the main
-      street, İcadiye Caddesi.
+    a: It's on Bicanefendi Sokak in Kuzguncuk, a neighbourhood in Üsküdar district on Istanbul's Asian side, reached by walking uphill from the main street, İcadiye Caddesi.
   - q: What's the best time to visit?
-    a: >-
-      Late afternoon into sunset gives the warmest light on the Bosphorus and
-      the passing ferries; mornings are quieter and cooler in tone if you'd
-      rather skip the golden-hour light.
+    a: Late afternoon into sunset gives the warmest light on the Bosphorus and the passing ferries; mornings are quieter and cooler in tone if you'd rather skip the golden-hour light.
   - q: How do I get there without driving?
-    a: >-
-      Take the ferry to Üsküdar and continue by bus or taxi to Kuzguncuk, or use
-      a Metrobus/city bus service running along the Asian shore. Street parking
-      is limited and mostly used by residents.
+    a: Take the ferry to Üsküdar and continue by a 15-series city bus or taxi to Kuzguncuk. Some Bosphorus ferries also call at Kuzguncuk's own pier. Street parking is limited and mostly used by residents.
   - q: How long should I plan for the visit?
-    a: >-
-      The viewpoint itself takes only a few minutes to take in, but pairing it
-      with a walk around Kuzguncuk's streets and İcadiye Caddesi easily fills an
-      hour or more.
+    a: The viewpoint itself takes only a few minutes to take in, but pairing it with a walk around Kuzguncuk's streets and İcadiye Caddesi easily fills an hour or more.
   - q: Is it crowded?
-    a: >-
-      No. With a strong rating from a small number of reviews, it's still an
-      under-the-radar spot rather than a tour-bus stop, so it's naturally quiet
-      most times of day.
+    a: No. It's still an under-the-radar spot rather than a tour-bus stop, so it's naturally quiet most times of day.
 aiGenerated: true
 draft: false
 heroImage:
@@ -71,7 +56,7 @@ heroImage:
   focus:
     x: 50
     'y': 45
-updatedDate: '2026-12-23'
+updatedDate: '2027-01-02'
 ---
 
 Kuzguncuk doesn't announce itself the way Karaköy or Beşiktaş does. This is a low-rise neighbourhood of wooden houses, tucked between the Bosphorus shore and a steep hillside on the Asian side of Üsküdar district, and Bosphorus View Point is a scenic overlook reached by climbing away from the water rather than standing at it.
@@ -90,7 +75,7 @@ Expect narrow pavement, parked cars, and residential houses on either side. Ther
 
 The draw here is the angle: houses and gardens framing a slice of the Bosphorus strait, with the European shore and the strait traffic of tankers, ferries, and fishing boats visible below. It's a residential-street view, not a purpose-built platform with railings and information boards, so keep expectations calibrated to that. You're looking down through a gap in the hillside neighbourhood rather than standing on an open terrace.
 
-The rating, 4.7 from a modest 145 reviews, tells you this is a spot appreciated by the people who make the effort to find it, not a bus-tour stop. Under-the-radar is the right description for now.
+This is a spot appreciated by the people who make the effort to find it, not a bus-tour stop. Under-the-radar is the right description for now.
 
 ## Best time to catch the light
 
@@ -108,8 +93,8 @@ Walk İcadiye Caddesi for small cafes, a produce market, and antique and bric-a-
 
 Kuzguncuk is most easily reached by ferry or bus from central Istanbul rather than by driving; parking on these narrow residential streets is tight and mostly reserved for residents. The nearest reliable options are:
 
-- Ferry to Üsküdar, then a bus or taxi/rideshare the short distance north to Kuzguncuk
-- Metrobus or city bus services running along the Asian shore, with a stop near Kuzguncuk
+- Ferry to Üsküdar, then a 15-series city bus or taxi/rideshare the short distance north to Kuzguncuk
+- A Bosphorus ferry that calls at Kuzguncuk's own pier
 - Taxi or rideshare directly to İcadiye Caddesi, then walk uphill from there
 
 Because this is a residential street with private homes, keep noise down and stick to the public right-of-way rather than lingering directly outside someone's gate. There's no ticket booth, staff, or facilities on site, so bring water and use cafes on İcadiye Caddesi for a break.

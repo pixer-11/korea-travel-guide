@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: bohol-national-museum-of-the-philippines-bohol
-srcHash: 'c5dfe92e2717'
+srcHash: '7fd6666476ea'
 title: 'Museo Nacional de Filipinas en Bohol: guía de viaje'
-description: El Museo Nacional de Filipinas – Bohol ocupa el antiguo edificio del Capitolio, en la Poblacion de la ciudad de Tagbilaran, y abre todos los días de 9am a 6pm. Con una valoración de 4.6★ (432 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: El Museo Nacional de Filipinas – Bohol (National Museum of the Philippines – Bohol) tiene su sede en el antiguo edificio del Capitolio, en la Poblacion de la ciudad de Tagbilaran, y abre todos los días de 9am a 6pm. Es un museo pequeño y muy bien concebido que recorre la arqueología, la etnografía y el arte de Bohol; con una hora aproximadamente basta para visitarlo. Los fines de semana, las franjas más tranquilas son de 9am a 10am y de 1pm a 3pm, así que, si puede, evite la aglomeración de 3 a 5pm.
+description: El Museo Nacional de Filipinas – Bohol ocupa el antiguo edificio del Capitolio, en la Poblacion de la ciudad de Tagbilaran. Con una valoración de 4.6★ (432 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
+quickAnswer: El Museo Nacional de Filipinas – Bohol (National Museum of the Philippines – Bohol) tiene su sede en el antiguo edificio del Capitolio, en la Poblacion de la ciudad de Tagbilaran. Los horarios publicados no coinciden, así que vaya de martes a domingo entre las 9am y las 5pm. Es un museo pequeño y muy bien concebido que recorre la arqueología, la etnografía y el arte de Bohol; con una hora aproximadamente basta para visitarlo. Los fines de semana, las franjas más tranquilas son de 9am a 10am y de 1pm a 3pm, así que, si puede, evite la aglomeración de 3 a 5pm.
 faq:
   - q: ¿Cuánto cuesta la entrada?
-    a: Las tarifas de acceso a los museos nacionales de Filipinas cambian de vez en cuando. Antes de ir, consulte el precio vigente en la web oficial del Museo Nacional o pregunte en la entrada.
+    a: La entrada al museo es gratuita.
   - q: ¿Cuánto tiempo conviene dedicar al museo?
     a: La mayoría de los visitantes lo recorre con holgura en una hora o noventa minutos, pues se trata de un museo pequeño y bien enfocado, no de un recinto enorme.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Según la afluencia habitual, los fines de semana las franjas más tranquilas son de 9am a 10am y de 1pm a 3pm. Procure evitar el horario de 3pm a 5pm del sábado y el domingo, cuando hay más gente.
   - q: ¿Abre todos los días?
-    a: Sí. Abre a diario de 9am a 6pm, fines de semana incluidos, y no tiene ningún día de cierre que deba tener en cuenta.
+    a: Los horarios publicados no coinciden. La página de reservas del Museo Nacional indica de 9am a 6pm todos los días, mientras que un aviso del museo de 2023 indica de martes a domingo, de 9am a 5pm. Ambos coinciden de martes a domingo, de 9am a 5pm.
   - q: ¿Qué hay cerca si quiero combinar la visita con otros lugares?
     a: Está en el centro de Tagbilaran, cerca de la Plaza Rizal, del Monumento a Dagohoy y del muelle de la ciudad. Resulta una buena parada matinal antes de adentrarse en el interior para visitar las Colinas de Chocolate o el río Loboc.
 ---
@@ -47,17 +47,17 @@ Las cartelas están en inglés y en filipino. Por su ritmo, el museo recuerda m�
 
 ## Cuándo ir
 
-El museo abre todos los días de 9am a 6pm. Al no haber ningún día de cierre anticipado que tener en cuenta, algo poco habitual, se agradece la comodidad.
+Los horarios publicados no coinciden, tampoco en si el museo abre los lunes, así que lo seguro es ir de martes a domingo entre las 9am y las 5pm.
 
-Si lo visita en fin de semana, procure ir entre las 9am–10am o entre la 1pm–3pm, que según la previsión de afluencia son los tramos más tranquilos. Conviene evitar la franja de 3pm a 5pm del sábado o el domingo, cuando el número de visitantes sube hasta alcanzar el máximo del día.
+Si lo visita en fin de semana, procure ir entre las 9am–10am o entre la 1pm–3pm, que son los tramos más tranquilos. Conviene evitar la franja de 3pm a 5pm del sábado o el domingo, cuando el número de visitantes sube hasta alcanzar el máximo del día.
 
-Si su itinerario lo permite, las mañanas de lunes a viernes suelen ser una apuesta segura para recorrerlo sin prisas.
+Si su itinerario lo permite, las mañanas de martes a viernes suelen ser una apuesta segura para recorrerlo sin prisas.
 
 ## Cómo visitarlo como un local
 
 En la mayoría de las rutas por Bohol, esta parada sigue pasando bastante desapercibida, por lo que podrá recorrer el museo sin tener que abrirse paso entre la gente frente a las vitrinas.
 
-- **Regístrese en la entrada**: siga el procedimiento de registro que indique el personal y lleve billetes pequeños por si acaso.
+- **Regístrese en la entrada**: siga el procedimiento de registro que indique el personal.
 - **Vista con respeto**: es un edificio público de valor patrimonial, no una playa. Los pantalones cortos y las chanclas se aceptan, pero el traje de baño no es apropiado.
 - **Tómese su tiempo con la arquitectura de la planta baja**: muchos visitantes van directos a las exposiciones y pasan por alto los detalles restaurados del propio edificio.
 - **Pregunte al personal**: los vigilantes suelen indicar con gusto qué galerías son nuevas o están en proceso de cambio, ya que desde la entrada no todo está señalizado.

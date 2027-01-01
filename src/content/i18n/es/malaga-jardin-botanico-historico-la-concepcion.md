@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: malaga-jardin-botanico-historico-la-concepcion
-srcHash: '96caad310d72'
+srcHash: 'f37f7035634b'
 title: 'Jardín Botánico-Histórico La Concepción: Guía de viaje de Málaga'
 description: La Concepción es un jardín tropical de 23 hectáreas en el extremo norte de Málaga, que bien merece una visita de medio día por sus centenarios ficus, sus túneles de bambú y sus miradores con azulejos mudéjares.
 quickAnswer: La Concepción es un jardín tropical de 23 hectáreas en el extremo norte de Málaga, que bien merece una visita de medio día por sus centenarios ficus, sus túneles de bambú y sus miradores con azulejos mudéjares. Es muy popular, así que no esperes encontrar un rincón escondido. El jardín abre de 9:30 a 20:30 de abril a septiembre y de 9:30 a 17:30 de octubre a marzo, y suele cerrar los lunes. De abril a septiembre, las horas más tranquilas son de 19:00 a 20:30 de martes a viernes, mientras que los fines de semana se mantiene concurrido de 12:00 a 20:00. Ve por la mañana, de martes a viernes, lleva calzado cerrado para los caminos en pendiente y calcula entre dos y tres horas.
 faq:
   - q: ¿Cómo llego a La Concepción desde el centro de Málaga?
-    a: Está a unos 4 km al norte del casco antiguo, en el barrio de Ciudad Jardín. El taxi o el VTC son lo más rápido; también hay autobuses locales de la EMT que van hacia la zona, y cuenta con aparcamiento propio si vas en coche.
+    a: Está a unos 6 km al norte del casco antiguo, en el barrio de Ciudad Jardín. El taxi o el VTC son lo más rápido; también hay autobuses locales de la EMT que van hacia la zona, y cuenta con aparcamiento propio si vas en coche.
   - q: ¿Cuánto tiempo debería planear para la visita?
     a: Calcula entre dos y tres horas para recorrer cómodamente todo el circuito, incluyendo el Jardín Histórico, el palmeral, el corredor de bambú y el mirador.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
@@ -27,7 +27,7 @@ Caminarás bajo un dosel de araucarias australianas, pasarás junto a estanques 
 
 ## Cómo llegar
 
-El jardín se encuentra en Camino del Jardín Botánico, 3, en el barrio de Ciudad Jardín, a unos 4 km al norte del centro histórico de Málaga; demasiado lejos como para ir a pie cómodamente con el calor, así que la mayoría llega en coche, en taxi o en las líneas de autobús locales que van desde el centro hacia Ciudad Jardín (pregunta en tu hotel o consulta las rutas actuales de la EMT Málaga, ya que los números pueden cambiar).
+El jardín se encuentra en Camino del Jardín Botánico, 3, en el barrio de Ciudad Jardín, a unos 6 km al norte del centro histórico de Málaga; demasiado lejos como para ir a pie cómodamente con el calor, así que la mayoría llega en coche, en taxi o en las líneas de autobús locales que van desde el centro hacia Ciudad Jardín (pregunta en tu hotel o consulta las rutas actuales de la EMT Málaga, ya que los números pueden cambiar).
 
 Cuenta con aparcamiento propio, que se llena las mañanas de fin de semana en temporada alta. Si lo combinas con otros lugares de interés, ten en cuenta que no está cerca del conjunto de la catedral o la Alcazaba, así que trátalo como una excursión de medio día en sí misma y no como un añadido de última hora.
 
@@ -47,6 +47,6 @@ Los fines de semana suelen atraer más afluencia durante todo el día, así que 
 
 Los habitantes de Málaga y los visitantes recurrentes suelen tratar La Concepción como una salida matutina tranquila en lugar de una parada rápida para hacer fotos: llegan cerca de la apertura, recorren todo el circuito antes de que apriete el calor y dejan el mirador para el final, para disfrutar de la vista con calma en lugar de pasar de largo con prisas.
 
-Las entradas se venden en la propia entrada y en línea; comprarlas por adelantado por internet merece la pena los fines de semana, cuando la cola para las entradas puede acumularse, aunque pagar con tarjeta o móvil en la puerta es lo habitual si no lo has hecho antes. Aquí no existe la costumbre de dar propina —es un jardín municipal, no un restaurante—, pero sí conviene llevar agua, ya que, por muy sombreado que esté, la humedad se va acumulando a lo largo de un paseo de dos horas.
+Las entradas se venden únicamente en la taquilla al llegar, no por internet con antelación, así que los fines de semana cuenta con un poco de tiempo para la cola. Aquí no existe la costumbre de dar propina —es un jardín municipal, no un restaurante—, pero sí conviene llevar agua, ya que, por muy sombreado que esté, la humedad se va acumulando a lo largo de un paseo de dos horas.
 
 El error que cometen la mayoría de los primerizos es tratarlo como una parada de una hora entre otros lugares; el jardín es lo bastante grande como para que ir con prisas signifique perderse por completo el túnel de bambú o el Jardín Histórico. Como recibe un flujo constante de visitantes durante todo el año, no esperes tener el jardín para ti solo. La manera de "ganarle" a la multitud aquí no es encontrar un rincón tranquilo, sino elegir una hora tranquila. Tu mejor opción es ir por la mañana de martes a viernes o, de abril a septiembre, a última hora de la tarde esos mismos días.

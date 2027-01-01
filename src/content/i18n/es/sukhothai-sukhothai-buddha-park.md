@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: sukhothai-sukhothai-buddha-park
-srcHash: '0b44dec624d1'
+srcHash: 'f37bf3cb4d8c'
 title: 'Parque de Buda de Sukhothai: guía de viaje (4.5★)'
-description: 'En Soi Si Sukho, el Parque de Buda de Sukhothai es un recinto tranquilo y algo invadido por la vegetación donde se reúnen estatuas de Buda; abre todos los días de 6:00 a 18:00 y suele combinarse con un paseo en bicicleta por el cercano Parque Histórico de Sukhothai. 4.5★ (167 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: En Soi Si Sukho, el Parque de Buda de Sukhothai es un recinto tranquilo y algo invadido por la vegetación donde se reúnen estatuas de Buda; abre todos los días de 6:00 a 18:00 y la mayoría de los visitantes lo combina con un paseo en bicicleta por el cercano Parque Histórico de Sukhothai. Para encontrarlo casi vacío, conviene ir un día de semana entre las 11:00 y las 15:00, o el fin de semana después de las 14:00, ya que las mañanas del sábado y el domingo antes del mediodía son las de más afluencia. Basta con calcular entre 45 minutos y una hora para la visita, y conviene llevar agua, porque hay poca sombra.
+description: 'En Soi Si Sukho, el Parque de Buda de Sukhothai es un recinto tranquilo y algo invadido por la vegetación donde se reúnen estatuas de Buda; abre todos los días de 6:00 a 18:00 y está en la ciudad nueva, a unos 12 km del Parque Histórico de Sukhothai. 4.5★ (167 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: En Soi Si Sukho, el Parque de Buda de Sukhothai es un recinto tranquilo y algo invadido por la vegetación donde se reúnen estatuas de Buda; abre todos los días de 6:00 a 18:00 y está en la ciudad nueva, a unos 12 km del Parque Histórico de Sukhothai. Para encontrarlo casi vacío, conviene ir un día de semana entre las 11:00 y las 15:00, o el fin de semana después de las 14:00, ya que las mañanas del sábado y el domingo antes del mediodía son las de más afluencia. Basta con calcular entre 45 minutos y una hora para la visita, y conviene llevar agua, porque hay poca sombra.
 faq:
   - q: ¿Cómo se llega al Parque de Buda de Sukhothai?
-    a: Está a un corto trayecto en moto o bicicleta desde el casco antiguo de Sukhothai, en 30 Soi Si Sukho, Tambon Thani. No hay estación de tren cerca; la mayoría de los viajeros llega a Sukhothai en autobús desde Bangkok, Chiang Mai o Phitsanulok.
+    a: Está en 30 Soi Si Sukho, Tambon Thani, en la ciudad nueva de Sukhothai, a unos 12 km de la ciudad antigua. No hay estación de tren cerca; la mayoría de los viajeros llega a Sukhothai en autobús desde Bangkok, Chiang Mai o Phitsanulok.
   - q: ¿Cuál es el horario de apertura?
     a: El parque abre todos los días de 6:00 a 18:00, sin días de cierre indicados.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
@@ -15,20 +15,20 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: La mayoría de los visitantes recorre el recinto sin prisa en entre 45 minutos y una hora.
   - q: ¿Qué más hay cerca?
-    a: El Parque Histórico de Sukhothai, declarado Patrimonio de la Humanidad por la UNESCO y famoso por las ruinas de sus templos, queda lo bastante cerca como para combinarlo en la misma excursión de un día.
+    a: El Parque Histórico de Sukhothai, declarado Patrimonio de la Humanidad por la UNESCO y famoso por las ruinas de sus templos, está a unos 12 km, así que se pueden combinar los dos en un mismo día.
 ---
 
 ## Por qué ir
 
-Aquí se viene por la tranquilidad, no por las multitudes. A poca distancia de las murallas de la ciudad vieja, el Parque de Buda de Sukhothai reparte decenas de imágenes de Buda —algunas sentadas, otras reclinadas, otras ya reducidas a una silueta de piedra gris— por un recinto abierto y medio silvestre.
+Aquí se viene por la tranquilidad, no por las multitudes. El Parque de Buda de Sukhothai reparte decenas de imágenes de Buda (algunas sentadas, otras reclinadas, otras ya reducidas a una silueta de piedra gris) por un recinto abierto y medio silvestre en la ciudad nueva, a unos 12 km de la ciudad antigua.
 
 No hay taquilla que reclame atención ni autobuses turísticos aparcados con el motor en marcha. Solo hileras de estatuas bajo un cielo amplio, musgo que trepa por algunos pedestales y malas hierbas que se abren paso entre las losas agrietadas. Más que un monumento pulido, da la sensación de un lugar que el tiempo realmente olvidó durante un tiempo.
 
 ## Cómo llegar
 
-El parque se encuentra en 30 Soi Si Sukho, en Tambon Thani, a pocos minutos de la zona histórica principal de Sukhothai. La mayoría de los visitantes llega en bicicleta o moto de alquiler, los mismos vehículos que se usan para recorrer el Parque Histórico de Sukhothai, lo bastante cercano como para combinar ambos en un solo circuito.
+El parque se encuentra en 30 Soi Si Sukho, en Tambon Thani, parte de la ciudad nueva de Sukhothai, a unos 12 km al este del parque histórico. Desde otros puntos de la ciudad nueva es un trayecto corto.
 
-No hay estación de tren en las inmediaciones: a Sukhothai se llega en autobús desde Bangkok, Chiang Mai o Phitsanulok, siendo el aeropuerto de Phitsanulok el más cercano por vía aérea. Desde el centro del casco antiguo de Sukhothai, el trayecto en moto dura bastante menos de 20 minutos.
+No hay estación de tren en las inmediaciones: a Sukhothai se llega en autobús desde Bangkok, Chiang Mai o Phitsanulok, y Sukhothai también tiene su propio aeropuerto, al norte de la ciudad. Desde la ciudad antigua, conviene contar con un trayecto más largo.
 
 Las carreteras son llanas y sencillas, así que pedalear resulta realmente agradable: no hay cuestas empinadas, solo arrozales y, de vez en cuando, la silueta de algún templo en el horizonte.
 
@@ -63,4 +63,4 @@ El error más común es tratarlo como una parada de cinco minutos antes de corre
 
 ## Cerca de aquí
 
-El Parque Histórico de Sukhothai, Patrimonio de la Humanidad por la UNESCO, es el complemento natural y se llega fácilmente en la misma bicicleta o moto. Una buena combinación es dedicar la mañana temprano al Parque de Buda y reservar una tarde más larga para explorar las ruinas de los templos, el foso y los estanques de loto del parque histórico, una vez que allí también hayan disminuido las multitudes del día.
+El Parque Histórico de Sukhothai, Patrimonio de la Humanidad por la UNESCO, es el complemento natural. Una buena combinación es dedicar la mañana temprano al Parque de Buda y reservar una tarde más larga para explorar las ruinas de los templos, el foso y los estanques de loto del parque histórico, una vez que allí también hayan disminuido las multitudes del día.

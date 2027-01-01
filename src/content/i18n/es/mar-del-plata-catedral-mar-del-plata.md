@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mar-del-plata-catedral-mar-del-plata
-srcHash: 'e47377ba1523'
+srcHash: '2554c9854e43'
 title: 'Catedral de Mar del Plata: guía de viaje (4.7★)'
 description: Frente a la Plaza San Martín, en pleno centro de Mar del Plata, se alza la neogótica Catedral de los Santos Pedro y Cecilia, a pocas cuadras de Playa Bristol y la Rambla. Con 4.7★ (198 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En pleno centro de Mar del Plata, frente a la Plaza San Martín y a pocas cuadras de Playa Bristol y la Rambla, se encuentra la Catedral de los Santos Pedro y Cecilia, de estilo neogótico. Bastan entre 20 y 40 minutos para recorrerla. Antes de ir, conviene consultar los horarios vigentes de la parroquia. Si quiere moverse con libertad por la nave, procure visitarla cuando no haya misa.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde se encuentra exactamente la Catedral de Mar del Plata?
     a: Está en el centro de la ciudad, sobre Pasaje Catedral, frente a la Plaza San Martín. Queda a pocas cuadras de Playa Bristol y del Casino, alejándose de la costa, donde termina la peatonal San Martín.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Calcule entre 20 y 40 minutos para recorrer la nave central, las naves laterales y los vitrales. Si suma la Plaza San Martín y el vecino Palacio Municipal, completará sin esfuerzo una hora de paseo.
+    a: Calcule entre 20 y 40 minutos para recorrer la nave central, las naves laterales y los vitrales. Si suma la Plaza San Martín y el Palacio Municipal, al otro lado de la plaza, completará sin esfuerzo una hora de paseo.
   - q: ¿Pueden entrar los turistas durante la misa?
     a: Sí, siempre que se sienten en silencio en los bancos del fondo o esperen a que termine la celebración. Los horarios de misa varían, así que conviene consultar antes la programación vigente de la parroquia o el aviso colocado junto a la puerta.
   - q: ¿Hay alguna norma de vestimenta?
@@ -24,7 +24,7 @@ Casi todos los que llegan a Mar del Plata vienen por las playas, el casino y los
 
 ## Una iglesia gótica para una ciudad balnearia
 
-La iglesia nació pensando en los veraneantes. Hacia la década de 1890, Mar del Plata se estaba convirtiendo en el balneario predilecto de la alta sociedad porteña. Aquellas familias querían un templo a la altura de sus villas, y el fundador de la ciudad, Patricio Peralta Ramos, donó el terreno.
+La iglesia nació pensando en los veraneantes. Hacia la década de 1890, Mar del Plata se estaba convirtiendo en el balneario predilecto de la alta sociedad porteña. Aquellas familias querían un templo a la altura de sus villas, y el terreno lo cedieron conjuntamente Pedro Luro y el fundador de la ciudad, Patricio Peralta Ramos.
 
 El proyecto fue obra de Pedro Benoit, arquitecto vinculado también a la planificación de La Plata, quien optó por el estilo neogótico, muy en boga entonces en toda Europa. Fíjese en estos elementos:
 
@@ -37,7 +37,7 @@ Las obras comenzaron en la década de 1890 y el templo se inauguró a principios
 
 ## Por qué lleva el nombre de Cecilia
 
-La advocación tiene un origen íntimo. Peralta Ramos quiso honrar en parte a su difunta esposa, Cecilia Robles, y por eso unió a la santa patrona de ella con San Pedro. El edificio es, pues, algo más que un hito urbano: es un homenaje del fundador que sigue en uso todos los días.
+La advocación tiene un origen íntimo. San Pedro representa a Pedro Luro y Santa Cecilia a Cecilia Robles, la difunta esposa de Peralta Ramos. El edificio es, pues, algo más que un hito urbano: guarda la memoria de dos familias fundadoras y sigue en uso todos los días.
 
 Vale la pena recordarlo al detenerse en la plaza. La plaza, la catedral y el trazado de calles que las rodea son obra de una misma generación fundadora. En ningún otro rincón del centro se percibe tan de cerca cómo era la villa original antes de la llegada de los rascacielos.
 

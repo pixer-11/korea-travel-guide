@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: las-vegas-old-las-vegas-mormon-fort-state-historic-park
-srcHash: '681eaf729226'
+srcHash: '3cbf019699e4'
 title: 'Old Las Vegas Mormon Fort State Historic Park: guía de viaje'
 description: 'El Old Las Vegas Mormon Fort State Historic Park, en 500 E Washington Ave, justo al norte del centro, es la estructura no nativa más antigua de Nevada: un fragmento de muro de adobe de 1855 conservado dentro de un pequeño centro de visitantes y museo al aire libre. 4,6★ (850 reseñas). Qué dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El Old Las Vegas Mormon Fort State Historic Park, en 500 E Washington Ave, justo al norte del centro, es la estructura no nativa más antigua de Nevada: un fragmento de muro de adobe de 1855 conservado dentro de un pequeño centro de visitantes y museo al aire libre. Calcula entre 45 minutos y una hora, ve una mañana de martes a viernes antes de que apriete el calor del desierto y combina la visita con un paseo por el cercano Springs Preserve o por Fremont Street en el centro. Es un complemento sencillo y de bajo perfil para un viaje a Las Vegas, no un destino para pasar el día entero.'
+quickAnswer: 'El Old Las Vegas Mormon Fort State Historic Park, en 500 E Washington Ave, justo al norte del centro, es la estructura no nativa más antigua de Nevada: un fragmento de muro de adobe de 1855 conservado dentro de un pequeño centro de visitantes y museo al aire libre. Calcula entre 45 minutos y una hora, ve una mañana de martes a viernes antes de que apriete el calor del desierto y combina la visita con un corto trayecto en coche hasta el Springs Preserve o con un paseo por Fremont Street en el centro. Es un complemento sencillo y de bajo perfil para un viaje a Las Vegas, no un destino para pasar el día entero.'
 faq:
   - q: ¿Cuánto tiempo debo reservar para visitar el Old Las Vegas Mormon Fort?
     a: Entre 45 minutos y una hora es suficiente para ver las exposiciones del centro de visitantes y recorrer el pequeño patio exterior y el muro de adobe.

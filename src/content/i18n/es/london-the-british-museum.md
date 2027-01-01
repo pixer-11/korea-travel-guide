@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-the-british-museum
-srcHash: 'ee558a799e21'
+srcHash: 'f2a38bfa92fa'
 title: 'Museo Británico: guía de viaje por Londres (4.5★)'
 description: 'El Museo Británico se encuentra en Great Russell Street, en el barrio londinense de Bloomsbury, a pocos minutos a pie de las estaciones de Tottenham Court Road y Holborn. 4.5★ (3,066 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Museo Británico (British Museum) se encuentra en Great Russell Street, en pleno Bloomsbury, en el centro de Londres. Las estaciones de Tottenham Court Road y Holborn quedan a pocos minutos a pie. La entrada es gratuita, y con un pase gratuito con hora reservado por internet se tiene prioridad cuando hay mucha gente. Abre todos los días de 10am a 5pm, y los viernes hasta las 8:30pm. Entre semana es cuando hay menos gente. Si va en fin de semana, conviene llegar a las 10am para estar ya bien adentro de las salas antes de la hora punta, de 12pm a 4pm.
@@ -67,4 +67,4 @@ Hay varias estaciones de metro a menos de diez minutos a pie:
 - **Russell Square**: línea Piccadilly
 - **Goodge Street**: línea Northern
 
-La dirección completa es Great Russell St, London WC1B 3DG. El museo está rodeado por Bloomsbury, un barrio de plazas ajardinadas e hileras de casas georgianas. Muy cerca, Russell Square y Bedford Square invitan a sentarse un rato en un banco. Covent Garden queda a unos quince minutos a pie hacia el sur, y en Lincoln's Inn Fields se encuentra el Museo de Sir John Soane (Sir John Soane's Museum), una segunda parada mucho más pequeña y singular.
+La dirección completa es Great Russell St, London WC1B 3DG. El museo está rodeado por Bloomsbury, un barrio de plazas ajardinadas e hileras de casas georgianas. Muy cerca, Russell Square y Bedford Square invitan a sentarse un rato en un banco. Covent Garden queda a unos quince minutos a pie hacia el sur, y en Lincoln's Inn Fields se encuentra el Museo de Sir John Soane (Sir John Soane's Museum), una segunda parada mucho más pequeña y singular. Abre de miércoles a domingo y cierra por obras de conservación del 4 al 12 de enero de 2027.

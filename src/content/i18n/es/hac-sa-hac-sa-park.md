@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: hac-sa-hac-sa-park
-srcHash: '4e2ea40d3fa0'
+srcHash: 'e3d5dd7e4315'
 title: 'Parque de Hac Sa: guía de viaje (4.2★)'
 description: Detrás de la playa de arena negra que da nombre a la zona, en la Estrada Nova de Hac Sa (Coloane, Macao), se extiende el Parque de Hac Sa. Con 4.2★ (139 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: El Parque de Hac Sa (Hac Sa Park) se encuentra en la Estrada Nova de Hac Sa, en Coloane (Macao), justo detrás de la playa de Hac Sa (Hac Sa Beach), cuya arena negra da nombre a toda la zona. El recinto permanece abierto las 24 horas. Para llegar, lo más sencillo es tomar un autobús público desde la península de Macao, Taipa o Cotai y bajarse en la parada de la playa de Hac Sa. Si piensa combinar el césped, la playa y una comida en los alrededores, reserve media jornada. Antes de ir, consulte por separado los horarios de la piscina y de las demás instalaciones.
 faq:
   - q: ¿Cómo se llega al Parque de Hac Sa en transporte público?
-    a: Hay que tomar un autobús hasta la parada de la playa de Hac Sa, en Coloane. Desde hace años, las líneas 25 y 26A cubren este trayecto desde la península, Taipa y Cotai. En la web de la DSAT puede consultar las líneas vigentes. El parque está justo detrás de la playa.
+    a: Hay que tomar un autobús hasta la parada de la playa de Hac Sa, en Coloane. Las líneas 21A y 26A llegan hasta aquí desde la península, Taipa y Cotai. En la web de la DSAT puede consultar las líneas vigentes. El parque está justo detrás de la playa.
   - q: ¿El Parque de Hac Sa abre por la noche?
     a: El recinto permanece abierto las 24 horas, todos los días. Sin embargo, la piscina y las demás instalaciones tienen horarios propios y más reducidos, así que conviene consultarlos antes de ir. La mayoría de la gente lo visita de día.
   - q: ¿Cuál es la mejor época del año para visitarlo?
@@ -37,7 +37,7 @@ Como no figura entre los grandes reclamos turísticos, el Parque de Hac Sa es m�
 
 ## Cómo llegar a Coloane
 
-El autobús público cumple perfectamente. Varias líneas salen de la península de Macao y de Taipa, atraviesan Cotai, bajan hasta Coloane y paran en la playa de Hac Sa. Las líneas 25 y 26A son las de toda la vida. Antes de salir, puede consultar las líneas vigentes en la web de la Dirección de Servicios para los Asuntos de Tráfico de Macao (DSAT).
+El autobús público cumple perfectamente. Varias líneas salen de la península de Macao y de Taipa, atraviesan Cotai, bajan hasta Coloane y paran en la playa de Hac Sa. Las líneas 21A y 26A llegan hasta allí. Antes de salir, puede consultar las líneas vigentes en la web de la Dirección de Servicios para los Asuntos de Tráfico de Macao (DSAT).
 
 Al bajar en la parada, tendrá el parque y la playa justo enfrente. El taxi desde Cotai también es rápido, pero para conseguir uno de vuelta desde Hac Sa a veces hay que esperar, por lo que mucha gente prefiere regresar en autobús. Si toma un taxi, la dirección que debe mostrar al conductor es Estrada Nova de Hac Sa.
 

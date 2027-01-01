@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: marina-bay-gardens-by-the-bay
-srcHash: '234c051033cc'
+srcHash: '998d8d410f3f'
 title: 滨海湾花园（Gardens by the Bay）：滨海湾（Marina Bay）旅行指南
 description: 滨海湾花园（Gardens by the Bay）是滨海湾（Marina Bay）一座占地101公顷的滨水公园，以高耸的擎天树丛（Supertree Grove）和两座恒温温室——花穹（Flower Dome）与云雾林（Cloud Forest）——闻名。
 quickAnswer: 滨海湾花园（Gardens by the Bay）是滨海湾（Marina Bay）一座占地101公顷的滨水公园，以高耸的擎天树丛（Supertree Grove）和两座恒温温室——花穹（Flower Dome）与云雾林（Cloud Forest）——闻名。室外区域（擎天树丛、蜻蜓湖/Dragonfly Lake、滨海湾东区滨水步道/Bay East promenade）免费开放；温室和空中走廊（OCBC Skyway）需单独购票，建议安排半天时间同时游览室内外亮点，并把游览时间安排在晚上7:45和8:45的"花园交响曲"（Garden Rhapsody）灯光秀前后。
@@ -9,7 +9,7 @@ faq:
   - q: 如何乘坐地铁前往滨海湾花园？
     a: 乘坐环线（Circle Line）或滨海市区线（Downtown Line）在海湾舫地铁站（Bayfront MRT Station）下车，从B出口沿地下通道前行，再走到室外，穿过蜻蜓桥（Dragonfly Bridge）或草坪桥（Meadow Bridge）即可进入花园。滨海湾地铁站（Marina Bay MRT，环线、南北线、汤申—东海岸线）沿滨水步道步行前往约需10–15分钟。
   - q: 滨海湾花园是免费的吗？
-    a: 户外区域——擎天树丛（Supertree Grove）、蜻蜓湖（Dragonfly Lake）、滨海湾东区滨水步道（Bay East promenade）——可免费入场。不过，遇到需要单独购票的夜间活动，例如12月的圣诞仙境（Christmas Wonderland），下午5:30之后，擎天树丛只对持有活动门票的游客开放。花穹（Flower Dome）、云雾林（Cloud Forest）和空中走廊（OCBC Skyway）需另外购票，建议提前在线预订指定时段的门票。
+    a: 户外区域——擎天树丛（Supertree Grove）、蜻蜓湖（Dragonfly Lake）、滨海湾东区滨水步道（Bay East promenade）——可免费入场。不过，遇到需要单独购票的夜间活动，例如一年一度的圣诞仙境（Christmas Wonderland，2026年11月27日至2027年1月3日），下午5:30之后，擎天树丛只对持有活动门票的游客开放。花穹（Flower Dome）、云雾林（Cloud Forest）和空中走廊（OCBC Skyway）需另外购票，建议提前在线预订指定时段的门票。
   - q: 应该安排多长时间游览？
     a: 建议至少安排半天，花穹和云雾林各需约45–60分钟，还要留出游览空中走廊和漫步擎天树丛的时间。如果你打算晚上前往，云雾林通常在晚上8点停止入场，花穹和空中走廊则在晚上8:30停止入场。
   - q: 擎天树灯光秀是几点？
@@ -34,7 +34,7 @@ faq:
 
 两座恒温温室是需要购票参观的室内重头戏。花穹（Flower Dome）是吉尼斯世界纪录认证的全球最大玻璃温室，模拟凉爽干燥的地中海及半干旱气候，并会不定期更换应季花卉展览。云雾林（Cloud Forest）则围绕一座35米高的室内瀑布，重现凉爽湿润的山地环境，游客可沿螺旋步道穿行于云雾缭绕的植被之间。若不赶时间，每座温室大约需要45–60分钟游览；如果加上户外花园，建议至少预留半天时间。
 
-在收费区域之外，蜻蜓湖（Dragonfly Lake）畔有一片免费开放、较为静谧的绿地，可眺望中央商务区（Central Business District）的天际线。草坪区域（Meadow）偶尔还会举办露天活动和美食节。滨海湾东花园（Bay East Garden）因改造工程暂停开放，预计将于2027年重新开放，具体日期尚未公布。滨水步道和薛尔思桥（Benjamin Sheares Bridge）下方的区域仍可通行。
+在收费区域之外，蜻蜓湖（Dragonfly Lake）畔有一片免费开放、较为静谧的绿地，可眺望中央商务区（Central Business District）的天际线。草坪区域（Meadow）偶尔还会举办露天活动和美食节。滨海湾东花园（Bay East Garden）因开发工程暂停开放，建国先贤纪念园（Founders' Memorial）预计于2028年底在此开放。滨水步道和薛尔思桥（Benjamin Sheares Bridge）下方的区域仍可通行。
 
 ## 最佳游览时间
 

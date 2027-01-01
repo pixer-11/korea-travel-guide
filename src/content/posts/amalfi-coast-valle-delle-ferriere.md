@@ -39,16 +39,16 @@ faq:
   - q: How do I get to Valle delle Ferriere?
     a: Walk up from the back streets of Amalfi town, past the Museo della Carta, following signs for Pontone/Valle delle Ferriere. It's about a 20-minute walk to the trailhead and then a further hike into the gorge. Alternatively, take a local bus up to Pontone or Scala and walk down into the valley instead.
   - q: How long does the walk take?
-    a: Plan on 2.5 to 4 hours round trip for the main waterfall and mill-ruins section, depending on pace and how far you go before turning back.
+    a: Plan on 2.5 to 4 hours round trip for the mill-ruins and waterfall section, depending on pace and how far you go before turning back.
   - q: What should I wear or bring?
-    a: Wear hiking shoes or trail runners rather than sandals. The path is rocky and often wet from waterfall spray. Bring water, as there are no shops inside the reserve, and cash in case of a small fee at any staffed points.
+    a: Wear hiking shoes or trail runners rather than sandals. The path is rocky and often wet from waterfall spray. Bring water, as there are no shops inside the reserve.
   - q: When is the best time to visit?
     a: Spring and early autumn offer the fullest waterfalls and greenest ferns. Go in the morning if possible, both to beat the heat under tree cover and to avoid the busier midday crowds passing through Amalfi.
   - q: Can I access the full nature reserve?
-    a: The lower and middle trail with the main waterfalls and mill ruins is open to independent walkers. The stricter core protected zone, home to the rarest relict plant species, generally requires a permit or a licensed local guide.
+    a: 'The valley trails, including the path up from Amalfi past the mill ruins, are free to walk on your own. The small State nature reserve at the top, with the big waterfall and the rare Woodwardia fern, is different: there is a charge, and visits need authorization and are accompanied by reserve staff, so arrange one before you set out.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-21'
+updatedDate: '2027-01-02'
 ---
 The path starts almost accidentally, you leave the lemon-scented lanes behind Amalfi's cathedral, pass the last row of stacked houses, and the road simply narrows into a mule track. Within ten minutes the noise of the coast disappears. Sound in this valley is water: it drips off ferns, rushes through old mill channels, and eventually thunders over the waterfalls that give the reserve its reputation. The air changes too, cooling and thickening with the green, slightly mineral smell of a place that almost never dries out.
 
@@ -62,7 +62,7 @@ The address associated with the reserve sits in Scala's municipal territory, tho
 
 ## What to see and do
 
-The signature sight is a series of waterfalls tumbling through the ravine, framed by ferns, wild fig, and the papery bark of ancient plane trees. Along the way you'll pass roofless stone mill ruins, small footbridges, and stretches where the path narrows to a single stepping-stone line above the stream. The full reserve extends further into a strictly protected core zone with limited access (sometimes requiring a permit or guide), but the lower and middle sections, where most of the ruins and waterfalls are, are open to ordinary walkers on the marked trail.
+The signature sight is a series of waterfalls tumbling through the ravine, framed by ferns, wild fig, and the papery bark of ancient plane trees. Along the way you'll pass roofless stone mill ruins, small footbridges, and stretches where the path narrows to a single stepping-stone line above the stream. The trail ends at the State reserve proper, a small protected area with the big waterfall and the rare Woodwardia fern, which you enter only with authorization and accompanied by staff.
 
 Give yourself 2.5 to 4 hours for a there-and-back walk at an unhurried pace, more if you continue on to Pontone or Scala and come back by bus. The trail is rocky, sometimes slick with spray, and involves real elevation gain, so this isn't a stroll in sandals; trail runners or hiking shoes make a genuine difference here.
 
@@ -72,6 +72,6 @@ Spring and early autumn bring the greenest ferns and the fullest waterfalls, sin
 
 ## How to visit like a local
 
-Start early, by mid-morning the trailhead area in Amalfi fills with day-trippers heading the opposite direction, toward the beach and the Duomo, so an early departure buys you a quieter gorge and cooler walking temperatures. There's no ticket booth at the main trailhead for the standard walk, so there's nothing to book in advance for the lower valley; bring cash anyway in case of a small entrance fee at points where the reserve is staffed, and carry water since there's nowhere to buy any once you're in the gorge.
+Start early, by mid-morning the trailhead area in Amalfi fills with day-trippers heading the opposite direction, toward the beach and the Duomo, so an early departure buys you a quieter gorge and cooler walking temperatures. There's no ticket booth at the main trailhead for the standard walk, so there's nothing to book in advance for the lower valley; carry water since there's nowhere to buy any once you're in the gorge.
 
-Greet other walkers with a simple "buongiorno" as you pass on narrow sections (it's standard trail courtesy here, not a tourist affectation.) The most common mistake is underestimating the terrain because the walk starts in a town: wear proper shoes, not the sandals you wore around Amalfi's piazza that morning. If you want to reach the restricted upper core zone with its rarest ferns, that typically requires arranging a guide in advance through local hiking outfits (don't expect to wing it at the gate).
+Greet other walkers with a simple "buongiorno" as you pass on narrow sections (it's standard trail courtesy here, not a tourist affectation.) The most common mistake is underestimating the terrain because the walk starts in a town: wear proper shoes, not the sandals you wore around Amalfi's piazza that morning. If you want to see the big waterfall and the rare fern inside the reserve, arrange an accompanied visit before you set out.

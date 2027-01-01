@@ -76,12 +76,12 @@ faq:
       open past market hours.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-28'
+updatedDate: '2027-01-02'
 ---
 
 ## What you're walking into
 
-Rue Mouffetard slopes downhill from Place de la Contrescarpe toward Saint-Médard church, cobblestones underfoot, shopfronts stacked close on both sides. It's not a single market square but a street of independent vendors: fishmongers with ice-packed crates out front, butchers with whole birds hanging in the window, cheese shops with wheels stacked to the ceiling. The address given, 139 Rue Mouffetard, sits toward the southern, quieter end near Saint-Médard.
+Rue Mouffetard slopes downhill from Place de la Contrescarpe toward Saint-Médard church, cobblestones underfoot, shopfronts stacked close on both sides. It's not a single market square but a street of independent vendors: fishmongers with ice-packed crates out front, butchers with whole birds hanging in the window, cheese shops with wheels stacked to the ceiling. The address given, 139 Rue Mouffetard, sits toward the southern end near Saint-Médard.
 
 Trading happens Tuesday to Sunday, 8am to 1pm, and the street is dead on Mondays. There's no evening market here; by early afternoon, shutters start coming down.
 

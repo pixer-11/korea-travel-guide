@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: hualien-farglory-ocean-park
-srcHash: '8e5fa1423de0'
+srcHash: 'dc589294b547'
 title: 'Farglory Ocean Park: guía de viaje de Hualien (4,4★)'
-description: 'Farglory Ocean Park, en el municipio de Shoufeng, al sur de la ciudad de Hualien, combina un acuario, un parque temático con espectáculos de animales y un teleférico construido alrededor de un muelle de estilo británico del siglo XIX. 4,4★ (28.483 opiniones): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Farglory Ocean Park, en el municipio de Shoufeng, al sur de la ciudad de Hualien, combina un acuario, un parque temático con espectáculos de animales y un teleférico, todo ello construido alrededor de un muelle que imita los del Reino Unido del siglo XIX. El horario habitual es de 9:30 a 17:00 y en verano varía entre semana y los fines de semana; además, en 2027 el parque cierra algunos miércoles fuera de las vacaciones, así que conviene reservar un día entero en lugar de medio día. La afluencia es mayor los fines de semana, por lo que visitarlo en día de semana deja más espacio para moverse entre los pabellones del acuario y las atracciones.
+description: 'Farglory Ocean Park, en el municipio de Shoufeng, al sur de la ciudad de Hualien, combina un acuario, un parque temático con espectáculos de animales y un teleférico, repartidos en ocho zonas temáticas. 4,4★ (28.483 opiniones): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Farglory Ocean Park, en el municipio de Shoufeng, al sur de la ciudad de Hualien, combina un acuario, un parque temático con espectáculos de animales y un teleférico, repartidos en ocho zonas temáticas. El horario habitual es de 9:30 a 17:00 y en verano varía entre semana y los fines de semana; además, en 2027 el parque cierra algunos miércoles fuera de las vacaciones, así que conviene reservar un día entero en lugar de medio día. La afluencia es mayor los fines de semana, por lo que visitarlo en día de semana deja más espacio para moverse entre los pabellones del acuario y las atracciones.
 faq:
   - q: ¿Cómo se llega a Farglory Ocean Park desde la ciudad de Hualien?
     a: Son unos 20 minutos en coche hacia el sur por la carretera costera hasta el municipio de Shoufeng. No hay ninguna estación de tren cerca, así que la mayoría de los visitantes utiliza un coche de alquiler, un escúter o una lanzadera o autobús turístico reservado con antelación.
@@ -15,10 +15,10 @@ faq:
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Conviene planificar el día completo, unas 5 o 6 horas, para recorrer con calma el teleférico, los pabellones del acuario y los espectáculos de animales.
   - q: ¿Cuál es la atracción o el espectáculo más destacado?
-    a: El teleférico que sube a los visitantes por la colina desde la entrada, junto al muelle, es la atracción más conocida del parque, con amplias vistas sobre la costa y los edificios de estilo victoriano que se ven abajo.
+    a: El teleférico que sube desde Discovery Island hasta el Crystal Castle es la atracción más conocida del parque, con amplias vistas sobre la costa y el parque que queda abajo.
 ---
 
-Farglory Ocean Park se encuentra en la carretera costera al sur de la ciudad de Hualien, tan cerca del mar que el diseño victoriano de su muelle parece una broma deliberada sobre los balnearios ingleses, trasplantada a un tramo de la costa oriental de Taiwán respaldado por la Cordillera Costera. Es una excursión para el día entero, no una parada rápida: el parque combina un acuario, un teleférico que sube por la colina, espectáculos de animales y algunas atracciones, y sus más de 28.000 opiniones lo sitúan entre los lugares más visitados de esta costa.
+Farglory Ocean Park se encuentra en la carretera costera al sur de la ciudad de Hualien, en un tramo de la costa oriental de Taiwán respaldado por la Cordillera Costera. Es una excursión para el día entero, no una parada rápida: el parque combina un acuario, un teleférico que sube por la colina, espectáculos de animales y algunas atracciones, y sus más de 28.000 opiniones lo sitúan entre los lugares más visitados de esta costa.
 
 ## Cómo llegar y entrar
 
@@ -33,15 +33,15 @@ Antes de ir, conviene consultar el calendario oficial para la fecha de la visita
 
 ## El ascenso en teleférico
 
-La atracción más emblemática del parque es un teleférico que sube desde la entrada, junto al muelle, hasta lo alto de la colina, ofreciendo una amplia vista de la costa de Hualien y del Pacífico más allá de los tejados de estilo victoriano que quedan abajo. Está incluido en la entrada general y suele ser lo primero a lo que se dirigen las multitudes al llegar, así que subir a primera hora o, de forma deliberada, más tarde por la tarde permite evitar la peor aglomeración del mediodía.
+La atracción más emblemática del parque es un teleférico que sube desde Discovery Island hasta el Crystal Castle, ofreciendo una amplia vista de la costa de Hualien y del Pacífico más allá de los tejados que quedan abajo. Está incluido en la entrada general y suele ser lo primero a lo que se dirigen las multitudes al llegar, así que subir a primera hora o, de forma deliberada, más tarde por la tarde permite evitar la peor aglomeración del mediodía.
 
 El trayecto en sí es corto, más un traslado panorámico entre zonas del parque que una atracción independiente, pero es el mejor mirador del recinto para fotografiar la costa y la disposición de las instalaciones.
 
 ## Dentro de los pabellones del acuario
 
-El acuario se organiza en torno a grandes tanques y galerías temáticas, en lugar de un único tanque estelar, y entre sus atractivos están los espectáculos de animales —incluidas las actuaciones de delfines y leones marinos—, que siguen un horario fijo publicado en la entrada y en la señalización del parque. Conviene consultar ese horario en cuanto se llega, para planificar el recorrido según los espectáculos y no tener que ir y venir por el parque.
+El acuario se organiza en torno a grandes tanques y galerías temáticas, en lugar de un único tanque estelar, y entre sus atractivos están los espectáculos de animales —incluidos un espectáculo de leones marinos y una presentación de delfines—, que siguen un horario fijo publicado en la entrada y en la señalización del parque. Conviene consultar ese horario en cuanto se llega, para planificar el recorrido según los espectáculos y no tener que ir y venir por el parque.
 
-Es el recorrido habitual de cualquier acuario: tanques de arrecife, piscinas táctiles y recintos más grandes para mamíferos marinos, todo dispuesto de manera que el camino conduce de forma natural desde la zona de entrada junto al muelle hacia los estadios de espectáculos y de vuelta hasta la base del teleférico.
+Es el recorrido habitual de cualquier acuario: tanques de arrecife, piscinas táctiles y recintos más grandes para mamíferos marinos, todo dispuesto de manera que se puede ir a pie entre el acuario, los teatros de espectáculos y el teleférico.
 
 ## Cómo evitar las aglomeraciones del fin de semana
 
@@ -55,7 +55,7 @@ Entre semana hay menos gente y las 10:00 son una buena hora para llegar. Si el h
 
 ## Comer y descansar entre zonas
 
-Como en la mayoría de los grandes parques temáticos, Farglory reparte puestos de comida y opciones para sentarse por todo el recinto en lugar de concentrarlos en una sola zona, así que rara vez se está lejos de un lugar donde reponer fuerzas entre el teleférico y el siguiente espectáculo de animales. Conviene llevar una botella de agua reutilizable si se visita en los meses más cálidos de Hualien, ya que buena parte del recorrido es al aire libre y queda expuesto al sol en los tramos junto al muelle.
+Como en la mayoría de los grandes parques temáticos, Farglory reparte puestos de comida y opciones para sentarse por todo el recinto en lugar de concentrarlos en una sola zona, así que rara vez se está lejos de un lugar donde reponer fuerzas entre el teleférico y el siguiente espectáculo de animales. Conviene llevar una botella de agua reutilizable si se visita en los meses más cálidos de Hualien, ya que buena parte del recorrido es al aire libre y sin protección.
 
 Hay bancos y zonas de descanso cubiertas repartidos por los caminos principales entre los pabellones del acuario y los estadios de espectáculos, algo útil si se organiza el día completo con niños o con miembros mayores del grupo.
 

@@ -54,7 +54,7 @@ place:
 tags:
   - kanazawa
   - park
-quickAnswer: Kanazawa Castle Park sits right next to Kenrokuen Garden in central Kanazawa, open daily. Regular hours are 7am to 6pm from 1 March to 15 October and 8am to 5pm from 16 October to the end of February. It's a very popular reconstructed 16th-century castle site, so aim for opening time or, during the longer hours, after 4pm to dodge the 11am–4pm weekend crush. Budget 60–90 minutes for the grounds and turrets, longer if you tour the interior.
+quickAnswer: Kanazawa Castle Park sits right next to Kenrokuen Garden in central Kanazawa, open daily. Regular hours are 7am to 6pm from 1 March to 15 October and 8am to 5pm from 16 October to the end of February. It's a very popular reconstructed 16th-century castle site, so aim for opening time or, during the longer hours, after 4pm to dodge the 11am–4pm weekend crush. Budget 60–90 minutes for the grounds and turrets, longer if you tour the interior (9am to 4:30pm, last entry 4pm).
 faq:
   - q: How do I get to Kanazawa Castle Park?
     a: It's a short walk or Kanazawa Loop Bus ride from Kanazawa Station; get off at the Kenrokuen-shita/Kanazawa Castle stop and walk across the bridge into the park.
@@ -67,9 +67,9 @@ faq:
   - q: Is it worth combining with Kenrokuen Garden?
     a: Yes, they connect by a bridge and most visitors do both in one trip; combined tickets are usually available on site.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
-Kanazawa Castle Park anchors the city's historic core at 1-1 Marunouchi, directly across from Kenrokuen Garden. What stands today is a reconstruction: the original 16th-century castle burned repeatedly, and the white lead-plastered walls you see now date mostly from restoration work completed in the 2000s and 2010s.
+Kanazawa Castle Park anchors the city's historic core at 1-1 Marunouchi, directly across from Kenrokuen Garden. Much of what stands today is a reconstruction: the original 16th-century castle burned repeatedly, and the white plaster walls and lead roof tiles of the rebuilt turrets and gates date mostly from restoration work completed in the 2000s and 2010s.
 
 The Ishikawa-mon Gate and the Hishi Yagura and Gojukken Nagaya turret complex are the standout structures. Their timber joinery is cut using traditional methods, visible if you look up into the eaves during the paid interior tour. The stonework varies wall by wall, a deliberate showcase of different Edo-era masonry styles.
 
@@ -90,7 +90,7 @@ The park connects directly to Kenrokuen Garden via a bridge, so most visitors co
 
 The park opens daily from 7am to 6pm from 1 March to 15 October and from 8am to 5pm from 16 October to the end of February.
 
-Arriving right at opening or, during the longer hours, after 4pm gives you noticeably more breathing room, especially for photos at Ishikawa-mon.
+Arriving right at opening or, during the longer hours, after 4pm gives you noticeably more breathing room, especially for photos at Ishikawa-mon. After 4pm, though, you are too late to go inside the turrets, which open at 9am and close at 4:30pm.
 
 ## How to visit like a local
 

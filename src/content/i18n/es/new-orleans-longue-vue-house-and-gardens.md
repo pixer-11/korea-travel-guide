@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-orleans-longue-vue-house-and-gardens
-srcHash: '404ef9546498'
+srcHash: '95ae10f9f3a1'
 title: 'Longue Vue House and Gardens: Guía de viaje de Nueva Orleans'
 description: 'Longue Vue House and Gardens es una finca de los años 40 de 3,2 hectáreas cerca de City Park, que combina una mansión de artes decorativas con fuentes, estanques y jardines formales. 4.7★ (847 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: Longue Vue House and Gardens es una finca de los años 40 de 3,2 hectáreas cerca de City Park, que combina una mansión de artes decorativas con fuentes, estanques y jardines formales. Es tranquila y poco visitada en comparación con las grandes atracciones de la ciudad. Ve cuando abren los jardines, entre las 8 y las 9 a.m. entre semana, para encontrar los senderos lo más despejados posible. Calcula entre 90 minutos y dos horas para la casa y los jardines.
@@ -28,7 +28,7 @@ El verdadero atractivo para muchos visitantes está afuera. 3,2 hectáreas de ja
 
 ## Qué ver
 
-En el interior, los guías te llevan por las habitaciones principales. Solo puedes entrar en la casa con un recorrido guiado. Afuera, eres libre de recorrer a tu propio ritmo.
+En el interior, los guías te llevan por las habitaciones principales. Solo puedes entrar en la casa con un recorrido guiado. La segunda planta está cerrada por trabajos de conservación del 4 de enero al 5 de febrero de 2027, y en esas fechas los recorridos incluyen la primera planta y algunos espacios entre bastidores. Afuera, eres libre de recorrer a tu propio ritmo.
 
 No te pierdas:
 

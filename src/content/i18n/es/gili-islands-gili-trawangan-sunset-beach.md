@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gili-islands-gili-trawangan-sunset-beach
-srcHash: '46f5486f341a'
+srcHash: '1876d7697c48'
 title: 'Playa del Atardecer de Gili Trawangan: Guía de Viaje a las Islas Gili'
 description: 'La Playa del Atardecer de Gili Trawangan se extiende por la costa oeste de Gili Trawangan, la mayor de las islas Gili de Indonesia, y permanece abierta las 24 horas, sin puertas ni entradas. 4.7★ (619 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Playa del Atardecer de Gili Trawangan se extiende por la costa oeste de Gili Trawangan, la mayor de las islas Gili de Indonesia, y permanece abierta las 24 horas, sin puertas ni entradas. El mejor momento para visitarla es la hora previa a la puesta de sol, cuando el cielo sobre el monte Agung, en Bali, recorta la silueta de los barcos pesqueros que se ven en el horizonte. Es más tranquila que la franja del puerto de la isla, así que conviene llegar temprano y elegir un lugar en la arena en lugar de un puf frente a algún bar.
@@ -24,7 +24,7 @@ En Gili Trawangan no circulan coches ni motos: solo bicicletas y carros tirados 
 
 La playa se extiende junto a Jalan Pantai Gili Trawangan, en el lado occidental de la isla, a unos 10-15 minutos a pie desde el puerto principal, donde atracan los barcos procedentes de Bali y Lombok. Si prefiere ir en carro, los conductores de cidomo (el carro tirado por caballos) conocen bien la zona. No hay entrada ni puerta: se trata de una playa abierta, accesible las 24 horas del día.
 
-La arena es clara pero gruesa, no del tipo fino como polvo, y cerca de la orilla aparecen algunos tramos con restos de coral. Conviene llevar sandalias para el camino de acceso. El agua aquí es más tranquila que en el lado este de la isla, expuesto al oleaje del mar abierto.
+La arena es clara pero gruesa, no del tipo fino como polvo, y cerca de la orilla aparecen algunos tramos con restos de coral. Conviene llevar sandalias para el camino de acceso. El lado resguardado de la isla es el este; muy de vez en cuando, los vientos y el mar agitado del estrecho de Lombok afectan a este lado occidental.
 
 ## Por qué el atardecer aquí es distinto
 

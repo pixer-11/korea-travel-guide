@@ -66,13 +66,13 @@ faq:
     a: Yes, there is a car park beside the main entrance on Lower Domain Road. It fills on weekend afternoons, so arrive before 11am on Saturdays and Sundays or visit on a weekday.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## A garden older than most of Hobart
 
-The gardens date from 1818. That makes them the second-oldest botanic garden in Australia, after Sydney's. The 14 hectares slope down the eastern flank of the Queens Domain towards the Derwent River. From most of the lawns you look across the water to the eastern shore, with the Tasman Bridge close by to the north.
+The gardens date from 1818. That makes them the second-oldest botanic garden in Australia, after Sydney's. The 14 hectares slope down the eastern flank of the Queens Domain towards the Derwent River. From most of the lawns you look across the water to the eastern shore, with the Tasman Bridge close by.
 
-The age shows in the walls more than the trees. Convict-built brick walls run through the grounds. The best known is the Arthur Wall, built in 1829 with fireplaces set into it so the warmed bricks could help fruit trees ripen in a cool climate. Look along the base and you can still find the old firebox openings.
+The age shows in the walls more than the trees. Convict-built brick walls run through the grounds. The best known is the Arthur Wall, a heated wall built in 1829 to protect frost-tender plants. Look along the base and you can still find the old firebox openings.
 
 ## Walking the main collections
 
@@ -114,6 +114,6 @@ If you're bringing a wedding party or a large group for photos, contact the gard
 
 ## Pairing it with the rest of the Domain
 
-The gardens make an easy half-day when combined with nearby stops. The Cenotaph sits on the hill above, with long views down the Derwent. Government House sits next to the gardens, although you will mostly see it from the paths outside.
+The gardens make an easy half-day when combined with nearby stops. The Cenotaph sits to the south, at the city end of the Domain, with long views down the Derwent. Government House sits next to the gardens, although you will mostly see it from the paths outside.
 
 From there, walk back down to the waterfront for Salamanca Place and Battery Point in the afternoon. If it's a Saturday, start at the gardens at 8am. You can walk the quiet loop first, then reach Salamanca Market while it's still running.

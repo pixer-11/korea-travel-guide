@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: beijing-wangfujing-bookstore
-srcHash: 'f8d9cb94d201'
+srcHash: '6efa3346a011'
 title: 'Librería Wangfujing: guía de viaje de Pekín'
 description: La Librería Wangfujing es una gran librería generalista situada en la calle Wangfujing, en el distrito de Dongcheng, en Pekín.
 quickAnswer: La Librería Wangfujing es una gran librería generalista situada en la calle Wangfujing, en el distrito de Dongcheng, en Pekín. Cuenta con un catálogo muy amplio de títulos en chino y una sección más pequeña en inglés. Baja en la estación de Wangfujing (líneas 1 y 8), reserva alrededor de una hora para la visita y consulta el horario antes de ir.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega a la Librería Wangfujing?
     a: Toma la línea 1 o la línea 8 del metro de Pekín hasta la estación de Wangfujing y sigue las indicaciones hacia la calle Wangfujing. La librería está en el tramo peatonal de la calle, en el distrito de Dongcheng.
   - q: ¿La Librería Wangfujing vende libros en inglés?
-    a: Sí, pero la sección en inglés es pequeña y la mayor parte del fondo está en chino. Si buscas más títulos en inglés, camina por la misma calle hasta la Librería de Lenguas Extranjeras (Foreign Languages Bookstore).
+    a: Sí, pero la sección en inglés es pequeña y la mayor parte del fondo está en chino. La Librería de Lenguas Extranjeras (Foreign Languages Bookstore), en la misma calle y durante mucho tiempo el lugar de referencia para libros en inglés, cerró en diciembre de 2023 y su antiguo edificio fue demolido para reconstruirlo, así que no cuentes con ella.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
     a: Con una hora aproximadamente tienes tiempo para recorrer las secciones de aprendizaje de chino, mapas y arte. Añade más tiempo si quieres continuar hasta la Iglesia de San José (St. Joseph's Church) o la Ciudad Prohibida, que queda aproximadamente un kilómetro al oeste.
   - q: ¿Cómo se paga?
@@ -20,9 +20,9 @@ faq:
 
 ## Una librería en la calle comercial más concurrida de Pekín
 
-La calle Wangfujing está llena sobre todo de centros comerciales acristalados y puestos de comida callejera. La librería es la excepción. Su nombre en chino es 王府井书店 (Wángfǔjǐng Shūdiàn) y en ella se venden libros sobre una enorme variedad de temas: desde libros de texto escolares y manuales de caligrafía hasta mapas, cuentos infantiles ilustrados y novelas traducidas.
+La calle Wangfujing está llena sobre todo de centros comerciales acristalados y grandes tiendas. La librería es la excepción. Su nombre en chino es 王府井书店 (Wángfǔjǐng Shūdiàn) y en ella se venden libros sobre una enorme variedad de temas: desde libros de texto escolares y manuales de caligrafía hasta mapas, cuentos infantiles ilustrados y novelas traducidas.
 
-La mayoría de quienes pasean por la calle peatonal la dejan atrás camino de los puestos de comida. Por eso sus pasillos están mucho más tranquilos que la acera de fuera. Es un buen sitio para escapar del bullicio sin dejar de estar en pleno centro de la ciudad.
+La mayoría de quienes pasean por la calle peatonal pasan de largo. Por eso sus pasillos están mucho más tranquilos que la acera de fuera. Es un buen sitio para escapar del bullicio sin dejar de estar en pleno centro de la ciudad.
 
 ## Qué encontrarás en sus estanterías
 
@@ -33,7 +33,7 @@ La tienda es grande, y casi todo su fondo está en chino. Hay una sección en in
 - **Libros de arte y caligrafía:** muy ilustrados, así que no hace falta saber chino para disfrutarlos.
 - **Libros infantiles:** un sencillo cuento ilustrado en chino es un regalo ligero y fácil de llevar.
 
-Si lo que buscas son títulos en inglés, la Librería de Lenguas Extranjeras (Foreign Languages Bookstore) está a poca distancia por la misma calle y tiene muchos más.
+La Librería de Lenguas Extranjeras (Foreign Languages Bookstore), en la misma calle y durante mucho tiempo el lugar de referencia para libros en inglés, cerró en diciembre de 2023 y su antiguo edificio fue demolido para reconstruirlo, así que no cuentes con ella.
 
 ## Cómo llegar y qué hay cerca
 
@@ -43,8 +43,7 @@ Lugares a los que se puede llegar a pie:
 
 - **Iglesia de San José (Dongtang):** una iglesia católica de ladrillo gris con una plaza delante, algo más adelante en la misma calle.
 - **Oriental Plaza:** un gran centro comercial en el extremo sur, cerca de la avenida Chang'an.
-- **Calle de los tentempiés de Wangfujing (Wangfujing Snack Street):** un callejón de puestos de comida justo al lado de la calle principal.
-- **Librería de Lenguas Extranjeras:** el lugar al que ir para encontrar una mayor variedad de títulos en inglés.
+- **Calle de los tentempiés de Wangfujing (Wangfujing Snack Street):** un callejón lateral justo al lado de la calle principal, conocido desde hace mucho por sus puestos de comida.
 
 ## Curiosear y pagar a la manera pekinesa
 

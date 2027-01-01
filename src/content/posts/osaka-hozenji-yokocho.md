@@ -66,7 +66,7 @@ faq:
       counter restaurants.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-16'
+updatedDate: '2027-01-02'
 ---
 
 ## Two Lanes, One Block From the Neon
@@ -101,7 +101,7 @@ Prices and menus change, and many places post them at the door or in the window.
 
 ## Meoto Zenzai: One Order, Two Bowls
 
-Meoto Zenzai is the alley's best-known sweet shop, and it has served one dish since 1883. The dish is zenzai, a hot, sweet red-bean soup with a toasted rice cake in it. Your single order comes split between two small bowls. The name means "husband-and-wife zenzai", and the two bowls are supposed to bring good luck to couples.
+Meoto Zenzai is the alley's best-known sweet shop, and it has served its signature dish since 1883. The dish is zenzai, a hot, sweet red-bean soup with soft shiratama dumplings in it. Your single order comes split between two small bowls. The name means "husband-and-wife zenzai", and the two bowls are supposed to bring good luck to couples.
 
 Osaka writer Oda Sakunosuke gave the shop literary fame. His 1940 novel *Meoto Zenzai* follows a struggling couple in this part of the city, and they eat here. The book was later made into a well-known film. It turned a neighbourhood sweet shop into a pilgrimage stop, especially for couples.
 

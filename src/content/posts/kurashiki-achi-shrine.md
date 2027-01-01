@@ -71,7 +71,7 @@ faq:
     a: Yes. The shrine is known for its sunset views over Kurashiki, and you can visit the grounds at any hour, so a sunset visit works in any season.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Above the rooftops of Honmachi
@@ -118,7 +118,7 @@ From the canal, head into the Honmachi lanes on the hill side of the quarter. Th
 The shrine fits neatly into a day in Bikan. It is easiest to climb after you have walked the canal. Then the roofs below are streets you already know.
 
 - **Ohara Museum of Art** sits by the canal, a short walk downhill. It is Japan's first museum of Western art.
-- **Kurashiki Ivy Square** is the ivy-covered former cotton mill on the quarter's eastern side.
+- **Kurashiki Ivy Square** is the ivy-covered former cotton mill on the quarter's eastern side (closed 15 to 19 February 2027).
 - **Honmachi and Higashimachi lanes**, at the foot of the hill, are quieter than the canal front. They are lined with old merchant houses and small shops.
 
 Plan your day so the climb lands on a weekday late afternoon. You get the stones, the tree and the rooftops with the fewest people between you and them.

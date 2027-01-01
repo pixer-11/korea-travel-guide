@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: malang-arema-blue-village
-srcHash: '456df181ffda'
+srcHash: '8b83d3e9ed54'
 title: 'Arema Blue Village: guía de viaje de Malang (4.4★)'
 description: 'En el barrio de Kiduldalem, en pleno centro de Malang, se esconde Arema Blue Village, un pequeño kampung de callejones donde cada pared, escalera y tejado luce un intenso azul cobalto en homenaje al club de fútbol local, el Arema FC. Valoración de 4.4★ (961 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el barrio de Kiduldalem, en pleno centro de Malang, se esconde Arema Blue Village, un pequeño kampung de callejones donde cada pared, escalera y tejado luce un intenso azul cobalto en homenaje al club de fútbol local, el Arema FC. Para recorrerlo a pie bastan entre 30 y 45 minutos. Lo ideal es ir a media mañana de un día laborable, cuando los callejones están tranquilos y la luz favorece las fotos. La entrada es libre, aunque una pequeña aportación en la caja de donativos ayuda a los vecinos a mantener la pintura.
+quickAnswer: En el barrio de Kiduldalem, en pleno centro de Malang, se esconde Arema Blue Village, un pequeño kampung de callejones donde cada pared, escalera y tejado luce un intenso azul cobalto en homenaje al club de fútbol local, el Arema FC. Para recorrerlo a pie bastan entre 30 y 45 minutos. Lo ideal es ir a media mañana de un día laborable, cuando los callejones están tranquilos y la luz favorece las fotos. Se cobra una pequeña entrada, así que lleve billetes pequeños de rupias.
 faq:
   - q: ¿Cuánto cuesta visitar Arema Blue Village?
-    a: 'No se cobra entrada: se trata de un kampung residencial y público por el que se puede pasear libremente. Se agradece un pequeño donativo voluntario para el mantenimiento de la pintura, pero no es obligatorio.'
+    a: Cuente con pagar una pequeña entrada, así que lleve billetes pequeños de rupias. En estos callejones vive gente, de modo que compórtese como lo haría en cualquier barrio.
   - q: ¿Cómo se llega a Arema Blue Village desde el centro de Malang?
     a: Se encuentra en Kiduldalem, en el distrito de Klojen, y se llega fácilmente desde la plaza Alun-Alun Malang en ojek o con un vehículo de Gojek o Grab. Por los callejones solo se puede circular a pie, ya que no admiten vehículos.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Suele haber mucha gente en Arema Blue Village?
     a: Sigue siendo bastante desconocido en comparación con Jodipan, el famoso pueblo arcoíris de Malang, de modo que las mañanas entre semana suelen ser tranquilas. Las tardes de fin de semana llegan más excursionistas procedentes de Surabaya y Batu.
   - q: ¿Se puede combinar con otros lugares de interés cercanos?
-    a: Sí. El pueblo arcoíris de Jodipan, la plaza Alun-Alun Malang y los edificios coloniales de Jalan Ijen quedan a poca distancia en vehículo, así que es fácil organizar un recorrido a pie de media jornada.
+    a: Sí. El pueblo arcoíris de Jodipan está justo al otro lado del río Brantas, y la plaza Alun-Alun Malang y los edificios coloniales de Jalan Ijen quedan a poca distancia en vehículo, así que es fácil organizar un recorrido de media jornada.
 ---
 
 Antes de verlo, se percibe en el aire. Al dejar la calle principal de Klojen y adentrarse en un callejón por el que apenas caben dos personas, llega desde las cocinas abiertas un aroma a aceite de freír y a cigarrillos de clavo.
@@ -47,7 +47,7 @@ El pueblo se encuentra en Kiduldalem, en el distrito de Klojen, en el centro de 
 
 Como los callejones son exclusivamente peatonales y en la calle principal hay poco aparcamiento, la mayoría de los visitantes llega en ojek (mototaxi) o mediante aplicaciones de transporte como Gojek o Grab.
 
-No hay entrada oficial ni taquilla: en cuanto aparece el azul, basta con entrar desde la calle.
+En cuanto aparece el azul, basta con entrar desde la calle, y cuente con pagar una pequeña entrada.
 
 ## Cuándo ir
 
@@ -59,13 +59,13 @@ En la estación de lluvias (aproximadamente de noviembre a abril) llueve con fre
 
 ## Cómo visitarlo como un vecino más
 
-Este lugar sigue siendo poco conocido frente al kampung de colores más famoso de Malang, el pueblo arcoíris de Jodipan, situado al otro lado de la ciudad. No tendrá que abrirse paso entre multitudes, pero tampoco debe olvidar que camina literalmente por la puerta de la casa de alguien.
+Este lugar sigue siendo poco conocido frente al kampung de colores más famoso de Malang, el pueblo arcoíris de Jodipan. No tendrá que abrirse paso entre multitudes, pero tampoco debe olvidar que camina literalmente por la puerta de la casa de alguien.
 
 - Hable en voz baja y pida permiso antes de fotografiar directamente a los vecinos o sus portales
-- Los propios residentes costean la pintura, de modo que un saludo cortés y el respeto por su espacio importan más que cualquier donativo
+- El azul lo pagó un programa comunitario de una empresa de pinturas, pero estas son las casas de la gente, así que salude con cortesía a los vecinos y respete su espacio
 - Pague en efectivo, con billetes pequeños de rupias, lo que compre para comer o beber en los puestos locales; aquí no se aceptan tarjetas
 - Evite los alardes con camisetas de fútbol: lo habitual es recorrerlo con respeto y en silencio
-- Para dedicar media jornada al lado más callejero y artístico de Malang, combine la visita con el pueblo de Jodipan o la plaza Alun-Alun Malang, ambos a poca distancia en vehículo
+- Para dedicar media jornada al lado más callejero y artístico de Malang, combine la visita con el pueblo de Jodipan, justo al otro lado del río, o con la plaza Alun-Alun Malang, a poca distancia en vehículo
 
 El error más frecuente es tratar el lugar como un decorado fotográfico y no como el hogar de alguien. Si camina sin prisa y saluda con una sonrisa, probablemente recibirá una acogida mucho más cálida que con una visita apresurada de foto y adiós.
 

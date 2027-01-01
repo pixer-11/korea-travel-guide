@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: da-nang-nhang-nuong
-srcHash: '229125f4d6e1'
+srcHash: 'b90a7a4e053d'
 title: 'Nhắng Nướng: dónde comer en Da Nang'
 description: En la calle Ngô Quyền de Da Nang, Nhắng Nướng es una animada barbacoa local donde cada mesa asa su propio marisco y su carne sobre brasas, a precios bajos y rodeada de clientela vietnamita. Nuestro editor lo visitó en persona.
-quickAnswer: En la calle Ngô Quyền, dentro del distrito de Sơn Trà, en Da Nang, se encuentra Nhắng Nướng, un restaurante de barbacoa frecuentado por vecinos de la ciudad. Allí le colocan sobre la mesa un cubo con carbón al rojo vivo para que usted mismo ase el marisco y la carne. Nuestro editor encontró una carta amplia y precios económicos en un local lleno de comensales vietnamitas, y la parrilla resultó ser, sin duda, lo mejor de la experiencia. Conviene ir por la noche y con ropa que no le importe que acabe oliendo a humo.
+quickAnswer: En la calle Ngô Quyền, en la zona de Sơn Trà, en Da Nang, se encuentra Nhắng Nướng, un restaurante de barbacoa frecuentado por vecinos de la ciudad. Allí le colocan sobre la mesa un cubo con carbón al rojo vivo para que usted mismo ase el marisco y la carne. Nuestro editor encontró una carta amplia y precios económicos en un local lleno de comensales vietnamitas, y la parrilla resultó ser, sin duda, lo mejor de la experiencia. Conviene ir por la noche y con ropa que no le importe que acabe oliendo a humo.
 faq:
   - q: ¿Qué tipo de local es Nhắng Nướng?
     a: Se trata de una barbacoa vietnamita de las que frecuentan los vecinos (quán nướng), con un patio cubierto y abierto por los laterales. En cada mesa se instala una pequeña parrilla de carbón para que los comensales asen allí mismo el marisco y la carne.
@@ -34,7 +34,7 @@ Una advertencia práctica: el humo del carbón lo impregna todo. Lleve ropa cóm
 
 ## Cómo llegar
 
-Nhắng Nướng está en el 1100 de Ngô Quyền, en el distrito de Sơn Trà, al este del río Hàn. Lo más sencillo es llegar en coche o en moto de Grab.
+Nhắng Nướng está en el 1100 de Ngô Quyền, en la zona de Sơn Trà, al este del río Hàn. Lo más sencillo es llegar en coche o en moto de Grab.
 
 Guíese por la ubicación marcada en el mapa y no solo por el nombre, ya que los directorios en línea no siempre coinciden en el número de la calle.
 

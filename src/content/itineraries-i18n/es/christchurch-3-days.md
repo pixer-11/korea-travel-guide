@@ -2,7 +2,7 @@
 lang: es
 slug: christchurch-3-days
 sourceHash: 1de8189388092336971286abf4811f18f86b8672
-sourceText: 7d25e410d688e90abf436c432de9693fc4b3287b
+sourceText: 9312d08a7b1c85c36f93eb4c85aae0f68c771f96
 title: 'Christchurch en 3 días: mercados, museos y tranquilidad en Port Hills'
 description: Recorra el mercado junto al río y pasee por el jardín botánico. Dedique el día siguiente a los aviones y al bosque nativo. La última mañana, camine por Port Hills y, por la noche, cene a bordo de un tranvía histórico.
 quickAnswer: El primer día, vaya a pie del Riverside Market a Scorpio Books y pase la tarde en los Jardines Botánicos de Christchurch. El segundo, visite el Museo de la Fuerza Aérea en Wigram, recorra Riccarton House and Bush y termine junto a la Campana de la Paz Mundial. El último día, empiece en la Cueva de Barnett Park y vuelva al centro para visitar la Catedral de Cartón, dar una vuelta en tranvía y cenar a bordo del Tramway Restaurant.
@@ -23,7 +23,7 @@ days:
   - label: Del aeródromo a la campana junto al río
     intro: Pase la mañana entre los aviones del Museo de la Fuerza Aérea de Nueva Zelanda, en el antiguo aeródromo de Wigram, y pruebe el simulador de vuelo. Por la tarde, siga la pasarela de madera por el bosque de Riccarton House and Bush, en Fendalton, y regrese al jardín botánico para ver la Campana de la Paz Mundial de Nueva Zelanda.
   - label: De Port Hills a una cena en tranvía
-    intro: Por la mañana, siga el sendero del valle hasta la Cueva de Barnett Park, en Redcliffs. De vuelta en el centro, visite la Catedral de Cartón y camine hasta Worcester Street para dar una vuelta por la tarde en el Tranvía de Christchurch. Por la noche, disfrute de una cena de unas dos horas a bordo del Christchurch Tramway Restaurant.
+    intro: Por la mañana, siga el sendero del valle hasta la Cueva de Barnett Park, en Redcliffs, y respete las señales del camino. De vuelta en el centro, visite la Catedral de Cartón y camine hasta Worcester Street para dar una vuelta por la tarde en el Tranvía de Christchurch. Por la noche, disfrute de una cena de unas dos horas a bordo del Christchurch Tramway Restaurant.
 whys:
   christchurch-riverside-market: Madrugue para recorrer los puestos de comida y las cafeterías del mercado cubierto junto al río Avon. Los fines de semana, los pasillos empiezan a llenarse a media mañana.
   christchurch-scorpio-books: A tres minutos a pie del mercado encontrará esta librería independiente de Hereford Street. Dedique 45 minutos a curiosear entre los libros antes de seguir a pie hasta el jardín botánico.

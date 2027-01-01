@@ -1,6 +1,6 @@
 ---
 title: 'Pura Lingsar: Lombok Travel Guide (4.2★)'
-description: Pura Lingsar, in the village of Batu Kumbung in Lingsar district, Lombok Barat, is Lombok's oldest and most important shared temple, built in 1741 as a place of worship for both Balinese Hindus and Sasak Wetu Telu Muslims. 4.2★ (518 reviews). What visitors say, hours, and tips.
+description: Pura Lingsar, in the village of Batu Kumbung in Lingsar district, Lombok Barat, is Lombok's oldest and most important shared temple, built in the 18th century as a place of worship for both Balinese Hindus and Sasak Wetu Telu Muslims. 4.2★ (518 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Lombok
 category: attraction
@@ -37,14 +37,7 @@ place:
 tags:
   - lombok
   - historic site
-quickAnswer: >-
-  Pura Lingsar, in the village of Batu Kumbung in Lingsar district, Lombok
-  Barat, is Lombok's oldest and most important shared temple, built in 1741 as a
-  place of worship for both Balinese Hindus and Sasak Wetu Telu Muslims. It sits
-  about 20-30 minutes northeast of Mataram by car, and it stays quiet enough
-  most days that you can wander the twin courtyards without crowds. Go in the
-  late morning on an ordinary weekday for the calmest visit, or plan around the
-  Pujawali festival if you want to see it full of life instead.
+quickAnswer: Pura Lingsar, in the village of Batu Kumbung in Lingsar district, Lombok Barat, is Lombok's oldest and most important shared temple, built in the 18th century as a place of worship for both Balinese Hindus and Sasak Wetu Telu Muslims. It sits about 20-30 minutes northeast of Mataram by car, and it stays quiet enough most days that you can wander the twin courtyards without crowds. Go in the late morning on an ordinary weekday for the calmest visit, or plan around the Pujawali festival if you want to see it full of life instead.
 faq:
   - q: How do I get to Pura Lingsar from Mataram or Senggigi?
     a: >-
@@ -71,10 +64,10 @@ faq:
       it.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-14'
+updatedDate: '2027-01-02'
 ---
 
-Most temples in Lombok pick a side. Pura Lingsar doesn't. It was built in 1741 specifically so that Balinese Hindus and Sasak Wetu Telu Muslims could worship on the same ground, and that arrangement has held for close to three centuries.
+Most temples in Lombok pick a side. Pura Lingsar doesn't. It was built in the 18th century specifically so that Balinese Hindus and Sasak Wetu Telu Muslims could worship on the same ground, and that arrangement has held for well over two centuries.
 
 ## Two courtyards, one temple
 

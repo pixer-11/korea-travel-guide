@@ -33,7 +33,7 @@ tags:
   - local food
   - seafood
   - barbecue
-quickAnswer: Nhắng Nướng is a local barbecue restaurant on Ngô Quyền in Da Nang's Sơn Trà district, where a bucket of glowing charcoal is set on your table and you grill seafood and meat yourself. Our editor found a wide menu at cheap prices, a room full of local diners, and grilled dishes as the clear highlight. Go in the evening and wear clothes you do not mind smelling of smoke.
+quickAnswer: Nhắng Nướng is a local barbecue restaurant on Ngô Quyền in Da Nang's Sơn Trà area, where a bucket of glowing charcoal is set on your table and you grill seafood and meat yourself. Our editor found a wide menu at cheap prices, a room full of local diners, and grilled dishes as the clear highlight. Go in the evening and wear clothes you do not mind smelling of smoke.
 faq:
   - q: What kind of place is Nhắng Nướng?
     a: It is a local Vietnamese barbecue spot (quán nướng) with a covered, open-sided dining yard. Each table gets a small charcoal grill, and you cook seafood and meat at the table.
@@ -46,6 +46,7 @@ faq:
   - q: Anything to know before going?
     a: Your clothes will smell of grill smoke when you leave, so wear something comfortable that you do not mind washing. Opening hours are listed differently from source to source, so check a map app on the day.
 aiGenerated: true
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -64,7 +65,7 @@ One practical warning: the charcoal smoke gets into everything. Wear comfortable
 
 ## Getting there
 
-Nhắng Nướng is at 1100 Ngô Quyền in Sơn Trà district, east of the Hàn River. A Grab car or bike is the easiest way to get there.
+Nhắng Nướng is at 1100 Ngô Quyền in the Sơn Trà area, east of the Hàn River. A Grab car or bike is the easiest way to get there.
 
 Use the map pin rather than the name alone, since online listings do not always agree on the street number.
 

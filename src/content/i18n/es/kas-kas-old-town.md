@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kas-kas-old-town
-srcHash: '94bcbaa521f2'
+srcHash: 'db0eeb1b325b'
 title: 'Casco Antiguo de Kaş: Guía de viaje de Kaş (4,8★)'
 description: 'El Casco Antiguo de Kaş es el entramado de callejuelas encaladas y cubiertas de buganvillas que rodea la calle İbrahim Serin Caddesi, en el centro de Kaş, abierto las 24 horas y sin necesidad de entrada. 4,8★ (270 reseñas): lo que opinan los visitantes, horarios y consejos.'
 quickAnswer: El Casco Antiguo de Kaş es el entramado de callejuelas encaladas y cubiertas de buganvillas que rodea la calle İbrahim Serin Caddesi, en el centro de Kaş, abierto las 24 horas y sin necesidad de entrada. Conviene ir temprano —las mañanas de entre semana, entre las 8 y las 9, son las más tranquilas— y reservarse una hora o dos para pasear, curiosear y detenerse a tomar un té antes de que lleguen los grupos de excursionistas. Es una visita perfecta para combinar, en medio día, con el puerto y el teatro helenístico situado justo encima del pueblo.
@@ -34,8 +34,8 @@ Si se llega desde Antalya o Fethiye, los autobuses interurbanos (o los minibuses
 
 Conviene reservarse al menos una hora, aunque es fácil perder dos o tres simplemente siguiendo callejones que terminan de golpe frente al mar. Algunos puntos en torno a los que vale la pena organizar el recorrido:
 
-- **Las tumbas rupestres helenísticas y el sarcófago licio**, encajados de forma casi inesperada entre las casas a media subida
-- **El teatro antiguo**, a un breve paseo cuesta arriba desde el centro, con vistas despejadas sobre el Egeo
+- **El sarcófago licio** que se alza en la calle Uzun Çarşı y las **tumbas rupestres licias** excavadas en los acantilados que dominan el pueblo
+- **El teatro antiguo**, a un breve paseo cuesta arriba desde el centro, con vistas despejadas sobre el Mediterráneo
 - **Pequeños talleres artesanos**, instalados en las plantas bajas de las casas antiguas, donde se vende cerámica, tejidos y jabón de aceite de oliva local
 - **Cafés con patio**, a la sombra de parras, ideales para tomar un vaso de té (çay) o un plato de mezze
 - **El paseo del puerto**, donde las callejuelas terminan por desembocar en los barcos y, al otro lado del agua, en las montañas de la griega Kastelórizo

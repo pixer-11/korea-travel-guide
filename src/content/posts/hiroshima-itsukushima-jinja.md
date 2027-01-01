@@ -73,7 +73,7 @@ faq:
     a: Look for grilled conger eel (anagomeshi), fresh oysters, and momiji manju cakes, all sold along the Omotesando approach street near the shrine.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -92,7 +92,7 @@ JR ferries on the Great Torii route leave Miyajimaguchi from 9:10am to 4:10pm an
 
 The shrine itself is a complex of vermilion-lacquered halls, corridors, and a noh theater stage connected by covered wooden walkways raised on pilings. Budget 45 minutes to an hour to walk its full length and reach the offshore torii viewpoint. Key structures include the Honsha (main shrine), the Takabutai stage used for bugaku dance performances, and the Noh stage, one of the oldest of its kind in Japan.
 
-The five-story pagoda and the Senjokaku ("Hall of a Thousand Mats") sit on a hillside just above the shrine and are worth the short detour. After the shrine, most visitors continue to Momijidani Park and take the Miyajima Ropeway up toward Mt. Misen, the island's sacred peak, for bay views. Advance booking is compulsory on designated days, so check the ropeway website for your date. Allow 2–3 hours round trip if you hike the final stretch to the summit.
+The five-story pagoda and the Senjokaku ("Hall of a Thousand Mats") sit on a hillside just above the shrine and are worth the short detour. After the shrine, most visitors continue to Momijidani Park and take the Miyajima Ropeway (closed for inspection from 18 January to 1 March 2027) up toward Mt. Misen, the island's sacred peak, for bay views. Advance booking is compulsory on designated days, so check the ropeway website for your date. Allow 2–3 hours round trip if you hike the final stretch to the summit.
 
 For food, the approach street (Omotesando) is lined with stalls selling grilled conger eel (anagomeshi), oysters on the half-shell, and momiji manju (maple-leaf-shaped cakes filled with sweet red bean or custard). This is the place to try Miyajima's signature dishes rather than saving them for later.
 

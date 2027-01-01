@@ -32,16 +32,10 @@ place:
 tags:
   - malang
   - top attraction
-quickAnswer: >-
-  Arema Blue Village is a small painted-alley kampung in central Malang's
-  Kiduldalem neighborhood, every wall, staircase and rooftop washed in cobalt
-  blue as a tribute to local football club Arema FC. Give it 30-45 minutes on
-  foot, ideally mid-morning on a weekday when the lanes are quiet and the light
-  is best for photos. It's free to wander, though a small donation box helps the
-  residents maintain the paint.
+quickAnswer: Arema Blue Village is a small painted-alley kampung in central Malang's Kiduldalem neighborhood, every wall, staircase and rooftop washed in cobalt blue as a tribute to local football club Arema FC. Give it 30-45 minutes on foot, ideally mid-morning on a weekday when the lanes are quiet and the light is best for photos. There is a small entrance fee, so carry small rupiah notes.
 faq:
   - q: How much does it cost to visit Arema Blue Village?
-    a: There's no entrance fee. It's a public residential kampung you walk through freely. A small voluntary donation toward the village's paint upkeep is appreciated but not required.
+    a: Expect to pay a small entrance fee, so carry small rupiah notes. People live in these lanes, so behave as you would in any neighbourhood.
   - q: How do I get to Arema Blue Village from central Malang?
     a: It's in Kiduldalem, Klojen district, an easy ojek or Gojek/Grab ride from Alun-Alun Malang square. The alleys themselves are walk-in only, with no vehicle access inside.
   - q: How long should I spend there?
@@ -49,10 +43,10 @@ faq:
   - q: Is Arema Blue Village crowded?
     a: It's still under-the-radar compared to Malang's famous Jodipan rainbow village, so weekday mornings are typically calm. Weekend afternoons see more day-trippers from Surabaya and Batu.
   - q: Can I combine it with other sights nearby?
-    a: Yes, Jodipan rainbow village, the Alun-Alun Malang square, and the colonial buildings on Jalan Ijen are all a short ride away, making it easy to build a half-day walking loop.
+    a: Yes, Jodipan rainbow village is just across the Brantas River, while the Alun-Alun Malang square and the colonial buildings on Jalan Ijen are a short ride away, making it easy to build a half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-16'
+updatedDate: '2027-01-02'
 ---
 You smell the difference before you see it, cooking oil and clove cigarettes drifting from open kitchen doors as you duck off the main Klojen street into an alley barely wide enough for two people to pass.
 
@@ -83,7 +77,7 @@ The village sits inside Kiduldalem, Klojen district, central Malang, close enoug
 
 Most visitors arrive by ojek (motorbike taxi) or ride-hailing app like Gojek/Grab, since the alleys themselves are pedestrian-only and parking on the main road is limited.
 
-There's no formal entrance or ticket booth, you simply walk in from the street once you spot the blue.
+You walk in from the street once you spot the blue, and should expect to pay a small entrance fee.
 
 ## When to go
 
@@ -95,13 +89,13 @@ Rain is frequent in the wet season (roughly November to April), and wet paint on
 
 ## How to visit like a local
 
-This is still under the radar compared to Malang's more famous colorful kampung (the Jodipan rainbow village across town), so you won't fight crowds here, but that also means you're walking through someone's actual front yard.
+This is still under the radar compared to Malang's more famous colorful kampung (the Jodipan rainbow village), so you won't fight crowds here, but that also means you're walking through someone's actual front yard.
 
 - Keep your voice down and ask before photographing residents or their doorways directly
-- Residents fund the repainting themselves, so a polite greeting and respect for their space matters more than any donation
+- A paint company's community program paid for the blue, but these are people's homes, so greet residents politely and respect their space
 - Pay for any snacks or drinks from local stalls in cash, small rupiah notes, nothing card-based here
 - Skip the football jersey theatrics; a respectful, quiet walkthrough is the norm
-- Combine it with a stop at Jodipan village or the Alun-Alun Malang square, both a short ride away, to make a half-day of Malang's street-art side
+- Combine it with Jodipan village just across the river, or the Alun-Alun Malang square a short ride away, to make a half-day of Malang's street-art side
 
 The biggest mistake visitors make is treating it like a photo set rather than someone's home, slow down, greet people with a smile, and you'll likely get warmer responses than a rushed snap-and-go visit ever earns.
 

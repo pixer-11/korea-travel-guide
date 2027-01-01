@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: byron-bay-bangalow-heritage-house-museum
-srcHash: 'd79d518b7ab2'
+srcHash: '39cb0080dc3d'
 title: 'Museo Bangalow Heritage House: guía de viaje de Byron Bay'
 description: En el número 4 de Ashton St, en Bangalow, se encuentra el Bangalow Heritage House Museum, dedicado a la historia del pueblo y su comarca. Bangalow es una localidad del interior situada a unos 15–20 minutos en coche de Byron Bay.
-quickAnswer: 'En el número 4 de Ashton St, en Bangalow, se encuentra el Bangalow Heritage House Museum, dedicado a la historia del pueblo y su comarca. Esta localidad del interior queda a unos 15–20 minutos en coche de Byron Bay. El museo solo abre algunos días a la semana: de miércoles a viernes de 10am a 2pm y los sábados de 10am a 1pm. De domingo a martes permanece cerrado. Calcule una hora de visita y aproveche después para pasear junto a las fachadas con porche de Byron Street.'
+quickAnswer: 'En el número 4 de Ashton St, en Bangalow, se encuentra el Bangalow Heritage House Museum, dedicado a la historia del pueblo y su comarca. Esta localidad del interior queda a unos 15–20 minutos en coche de Byron Bay. El museo solo abre algunos días a la semana: de miércoles a viernes de 10am a 2pm, además de los sábados. Los horarios publicados para el sábado difieren, pero la franja de 10am a 1pm entra en ambos. De domingo a martes permanece cerrado. Calcule una hora de visita y aproveche después para pasear junto a las fachadas con porche de Byron Street.'
 faq:
   - q: ¿Qué horario tiene el Bangalow Heritage House Museum?
-    a: Abre de miércoles a viernes de 10am a 2pm y los sábados de 10am a 1pm. Domingos, lunes y martes está cerrado. Como el horario puede variar según la temporada y en días festivos, conviene comprobarlo antes de ir.
+    a: Abre de miércoles a viernes de 10am a 2pm, además de los sábados. Los horarios publicados para el sábado difieren, pero la franja de 10am a 1pm entra en ambos. Domingos, lunes y martes está cerrado. Como el horario puede variar según la temporada y en días festivos, conviene comprobarlo antes de ir.
   - q: ¿A qué distancia está Bangalow de Byron Bay?
     a: Se encuentra a unos 14 km al suroeste, es decir, a unos 15–20 minutos en coche por Bangalow Road. El transporte público es escaso, así que, si no va a conducir, consulte el planificador de rutas de Transport for NSW.
   - q: ¿Cuánto tiempo hay que dedicar al museo?
@@ -38,9 +38,9 @@ Como las exposiciones de los museos pequeños cambian, tómese estos temas como 
 
 ## Cómo organizar la visita en un horario reducido
 
-Los días de apertura sorprenden a casi todo el mundo. El museo abre los miércoles, jueves y viernes de 10am a 2pm, y los sábados de 10am a 1pm. Domingos, lunes y martes permanece cerrado.
+Los días de apertura sorprenden a casi todo el mundo. El museo abre los miércoles, jueves y viernes de 10am a 2pm. Los horarios publicados para el sábado difieren: la sociedad histórica local indica de 10am a 2pm y un organismo estatal de museos, de 9am a 1pm. Domingos, lunes y martes permanece cerrado.
 
-Esto significa que el concurrido mercado de Bangalow (Bangalow Market), que se celebra un domingo al mes en el recinto ferial, coincide con un día de cierre. En fin de semana, la mejor opción es el sábado por la mañana. Llegue antes del mediodía, ya que ese día se cierra una hora antes que entre semana.
+Esto significa que el concurrido mercado de Bangalow (Bangalow Market), que se celebra un domingo al mes en el recinto ferial, coincide con un día de cierre. En fin de semana, la mejor opción es el sábado por la mañana. Llegue entre las 10am y el mediodía, una franja que encaja con cualquiera de los dos horarios.
 
 Los horarios de los espacios patrimoniales varían a lo largo del año y en torno a los festivos. Antes de ponerse en camino, consulte el horario más reciente. A la mayoría de los visitantes les basta con una hora, que deja margen para hacer preguntas.
 
@@ -57,7 +57,7 @@ Los pequeños museos locales funcionan a otro ritmo que las grandes institucione
 - **Infórmese sobre la entrada en la puerta.** Si hay que pagar o existe una caja de donativos, se indicará en la entrada. Conviene llevar algo de efectivo por si no se acepta el pago con tarjeta.
 - **Pregunte antes de hacer fotos.** Algunas piezas pueden estar cedidas por familias del lugar.
 - **Converse con la persona de turno.** Quienes atienden los museos de historia local suelen conocer bien la comarca. Una pregunta sobre una fotografía o un objeto puede convertirse en los mejores diez minutos de la visita.
-- **Llegue con tiempo.** Si se presenta a la 1:45pm un día laborable o a las 12:45pm un sábado, tendrá que ir con prisas hasta el cierre.
+- **Llegue con tiempo.** Si se presenta a la 1:45pm un día laborable, tendrá que ir con prisas hasta el cierre, y el sábado no cuente con que esté abierto después de la 1pm.
 
 Es un hallazgo más tranquilo que la mayoría de los atractivos de Byron Shire y no recibe grupos en autocar, por lo que a menudo tendrá las salas para usted solo.
 

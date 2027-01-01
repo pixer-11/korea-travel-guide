@@ -64,7 +64,7 @@ place:
 tags:
   - giza
   - Grand Egyptian Museum
-quickAnswer: The Grand Egyptian Museum sits on the Cairo–Alexandria Desert Road in Giza, about 2 km from the Pyramids plateau. It opens 9am–6pm, staying open until 9pm on Wednesdays and Saturdays. The calmest times to arrive are from 9am to 11am and on Saturday evenings from 6pm until last entry at 8pm, so avoid weekend afternoons between 1pm and 5pm.
+quickAnswer: The Grand Egyptian Museum sits on the Cairo–Alexandria Desert Road in Giza, about 2 km from the Pyramids plateau. It opens 9am–6pm, staying open until 9pm on Wednesdays and Saturdays. The museum says tickets must be booked online in advance, with a set entry time. The calmest times to arrive are from 9am to 11am and on Saturday evenings from 6pm until last entry at 8pm, so avoid weekend afternoons between 1pm and 5pm.
 faq:
   - q: When is the quietest time to visit the Grand Egyptian Museum?
     a: BestTime's forecast shows 9am–11am as the calmest window every day. On Wednesdays, 6pm to 7pm is also quiet, and on Saturdays aim to arrive between 6pm and 8pm. Avoid weekend afternoons between 1pm and 5pm, which are the busiest.
@@ -78,7 +78,7 @@ faq:
     a: Yes. The plateau is a short drive away. Visit the pyramids early while it's cooler, then spend the afternoon or a Wednesday or Saturday evening at the museum.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 From the forecourt you can see the Pyramids of Giza over the museum's roofline. That view explains the whole project. The Grand Egyptian Museum was built on the edge of the desert plateau so the collection could sit within sight of the monuments it came from. The building is a huge wedge of glass and pale stone, and it angles itself toward Khufu's pyramid.
@@ -134,7 +134,7 @@ Timing matters more here than at almost any other museum in Cairo. Follow the fo
 - **Avoid weekend afternoons.** 1pm–5pm is the busiest stretch, when tour coaches overlap and the Tutankhamun rooms fill up.
 - **Go straight to what matters most.** If the gold mask is your priority, head there first while the rooms are thin, then work back to the staircase.
 
-Buy tickets in advance on the museum's official ticket site, tickets.gem.eg, where current prices are posted. You pick a date and an entry time, and each ticket is good for a single entry. Foreign visitors pay a separate, higher rate than Egyptian residents, so check which category applies to you. Some areas may be ticketed separately, and the official site lists what is included.
+The museum says all tickets must be booked online in advance, so use its official ticket site, tickets.gem.eg, where prices are posted. You pick a date and an entry time, and each ticket is good for a single entry. Foreign visitors pay a separate, higher rate than Egyptian residents, so check which category applies to you. Some areas may be ticketed separately, and the official site lists what is included.
 
 Photography rules and fees can change, so check the current policy at the entrance before you start shooting. Cards are widely accepted inside. Small cash in Egyptian pounds helps with taxis and tips outside.
 

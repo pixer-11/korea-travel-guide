@@ -44,7 +44,7 @@ tags:
 quickAnswer: Benesse House Museum is Tadao Ando's hillside contemporary art museum on the south coast of Naoshima, a short free shuttle ride from the Tsutsuji-so stop and about twenty minutes by bus or bike from Miyanoura Port. It is normally open 8am–9pm every day, which makes it the easiest major Naoshima museum to fit around ferry times. Give it one to two hours inside, plus time for the outdoor works along the shore. It is closed for maintenance from 12 to 18 January 2027.
 faq:
   - q: How do I get to Benesse House Museum from the ferry?
-    a: Ferries from Uno Port (Okayama) and Takamatsu Port arrive at Miyanoura Port. Take the town bus to Tsutsuji-so and transfer to the free Benesse Art Site shuttle, or rent a bicycle or e-bike near the port. The last stretch is uphill.
+    a: Ferries from Uno Port (Okayama) and Takamatsu Port arrive at Miyanoura Port. Take the town bus to Tsutsuji-so and transfer to the free Benesse Art Site shuttle, or rent a bicycle or e-bike near the port. Bikes cannot pass through part of the museum area unless you are staying at Benesse House, so leave yours by the East Gate and walk or take the free shuttle.
   - q: What are the opening hours?
     a: The museum is normally open every day, 8am–9pm, with last entry at 8pm. It is closed for maintenance from 12 to 18 January 2027, and the official Benesse Art Site website posts other changes.
   - q: How long should I spend there?
@@ -56,7 +56,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-24'
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Concrete, glass and the Inland Sea
@@ -101,10 +101,10 @@ The museum's address is Gotanji (琴弾地), on Naoshima's southern shore. Most 
 From Miyanoura you have three options:
 
 - **Town bus** to the Tsutsuji-so stop, then the free Benesse Art Site shuttle up to the museum.
-- **Rental bicycle or e-bike** from the shops near the port. The coast road is pleasant, but the final climb is steep, which is why e-bikes are popular.
+- **Rental bicycle or e-bike** from the shops near the port. The coast road is pleasant and e-bikes are popular.
 - **Walking** the last stretch from Tsutsuji-so along the shoreline, past outdoor works.
 
-Private cars have limited access to the Benesse House area, so plan on the shuttle, a bike or your feet.
+Private cars and bikes cannot pass through part of the museum area unless you are staying at Benesse House. Cyclists can park by the East Gate, then walk or take the shuttle.
 
 ## Inside the galleries: how it works here
 

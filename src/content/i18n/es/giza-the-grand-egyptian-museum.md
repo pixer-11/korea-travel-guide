@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: giza-the-grand-egyptian-museum
-srcHash: '2d9cc39af57a'
+srcHash: '8dc8984bcf6a'
 title: 'Gran Museo Egipcio: guía de viaje de Guiza (4.7★)'
 description: A unos 2 km de la meseta de las Pirámides, el Gran Museo Egipcio se levanta junto a la carretera desértica El Cairo–Alejandría, en Guiza. Con 4.7★ (29,707 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y algunos consejos prácticos.
-quickAnswer: A unos 2 km de la meseta de las Pirámides, el Gran Museo Egipcio se levanta junto a la carretera desértica El Cairo–Alejandría, en Guiza. Abre de 9am a 6pm, y los miércoles y sábados prolonga su horario hasta las 9pm. Las horas más tranquilas para llegar son de 9am a 11am y los sábados desde las 6pm hasta las 8pm, hora del último acceso. Conviene evitar las tardes del fin de semana entre la 1pm y las 5pm.
+quickAnswer: A unos 2 km de la meseta de las Pirámides, el Gran Museo Egipcio se levanta junto a la carretera desértica El Cairo–Alejandría, en Guiza. Abre de 9am a 6pm, y los miércoles y sábados prolonga su horario hasta las 9pm. Según el museo, las entradas deben reservarse en línea con antelación y tienen una hora de acceso fijada. Las horas más tranquilas para llegar son de 9am a 11am y los sábados desde las 6pm hasta las 8pm, hora del último acceso. Conviene evitar las tardes del fin de semana entre la 1pm y las 5pm.
 faq:
   - q: ¿Cuándo hay menos gente en el Gran Museo Egipcio?
     a: La previsión de BestTime señala la franja de 9am a 11am como la más tranquila de todos los días. También hay poca afluencia los miércoles de 6pm a 7pm. Los sábados, procure llegar entre las 6pm y las 8pm. Las tardes del fin de semana, entre la 1pm y las 5pm, son las de mayor afluencia, así que es mejor evitarlas.
@@ -71,7 +71,7 @@ Aquí la hora de la visita importa más que en casi cualquier otro museo de El C
 - **Evite las tardes del fin de semana.** De 1pm a 5pm se registra la mayor afluencia: coinciden los autocares de los grupos organizados y las salas de Tutankamón se llenan.
 - **Vaya directamente a lo que más le interese.** Si su prioridad es la máscara de oro, diríjase allí en primer lugar, mientras las salas siguen despejadas, y después vuelva hacia la escalera.
 
-Compre las entradas con antelación en la web oficial de venta del museo, tickets.gem.eg, donde figuran los precios vigentes. Se eligen el día y la hora, y cada entrada solo vale para un acceso. Los visitantes extranjeros pagan una tarifa propia, más elevada que la de los residentes en Egipto, así que compruebe qué categoría le corresponde. Es posible que algunas zonas requieran una entrada aparte; en la web oficial se detalla qué incluye cada una.
+Según el museo, todas las entradas deben reservarse en línea con antelación, así que utilice su web oficial de venta, tickets.gem.eg, donde figuran los precios. Se eligen el día y la hora, y cada entrada solo vale para un acceso. Los visitantes extranjeros pagan una tarifa propia, más elevada que la de los residentes en Egipto, así que compruebe qué categoría le corresponde. Es posible que algunas zonas requieran una entrada aparte; en la web oficial se detalla qué incluye cada una.
 
 Las normas y tarifas para hacer fotografías pueden cambiar, por lo que conviene informarse en la entrada antes de empezar a disparar. Dentro del museo se aceptan tarjetas en casi todas partes. Fuera, para los taxis y las propinas, le vendrá bien llevar algo de efectivo en libras egipcias.
 

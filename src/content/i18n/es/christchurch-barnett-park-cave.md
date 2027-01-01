@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: christchurch-barnett-park-cave
-srcHash: '0a86a48917ca'
+srcHash: '678a0f53d2e8'
 title: 'Cueva de Barnett Park (Barnett Park Cave): guía de viaje de Christchurch (4.7★)'
-description: 'En una tranquila reserva de Redcliffs, en Christchurch, un breve sendero remonta un valle de las Port Hills hasta la cueva de Barnett Park, un abrigo de roca volcánica. 4.7★ (139 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En una tranquila reserva de Redcliffs, en Christchurch, se encuentra la cueva de Barnett Park, un abrigo de roca volcánica al que se llega por un breve sendero que remonta un valle de las Port Hills. Como casi todo el mundo pasa de largo en coche camino de Sumner, la excursión resulta muy apacible. Calcule alrededor de una hora, lleve calzado con buen agarre y, antes de salir, consulte en el Ayuntamiento de Christchurch (Christchurch City Council) si el sendero está abierto.
+description: 'En una tranquila reserva de Redcliffs, en Christchurch, un sendero remonta un valle de las Port Hills hasta la cueva de Barnett Park, un abrigo de roca volcánica. 4.7★ (139 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En una tranquila reserva de Redcliffs, en Christchurch, se encuentra la cueva de Barnett Park, un abrigo de roca volcánica al que se llega por un sendero que remonta un valle de las Port Hills. Como casi todo el mundo pasa de largo en coche camino de Sumner, la excursión resulta muy apacible. Calcule alrededor de una hora y cuarto, lleve calzado con buen agarre y, antes de entrar, consulte las actualizaciones sobre los senderos del Ayuntamiento de Christchurch (Christchurch City Council) y los carteles que haya.
 faq:
   - q: ¿Dónde se encuentra exactamente la cueva de Barnett Park?
-    a: Está en el extremo superior de Barnett Park, una reserva situada en un valle detrás del centro de Redcliffs, en la carretera de la costa que une Ferrymead y Sumner, en Christchurch. Desde el parque, un breve sendero sube hasta la cueva.
+    a: Está en el extremo superior de Barnett Park, una reserva situada en un valle detrás del centro de Redcliffs, en la carretera de la costa que une Ferrymead y Sumner, en Christchurch. Desde el parque, un sendero sube hasta la cueva.
   - q: ¿Cómo puedo llegar sin coche?
     a: Tome el autobús de la línea 3 de Metro en dirección a Sumner y bájese en el centro de Redcliffs. Desde allí, suba a pie hasta Barnett Park y siga el sendero valle arriba.
   - q: ¿Cuánto dura el paseo?
-    a: La mayoría de la gente dedica entre 45 minutos y una hora a la ida y vuelta, incluido el rato en la cueva. La subida es corta y bastante suave, aunque el firme es de tierra y piedra irregular.
+    a: Calcule alrededor de 1 hora y 15 minutos para el circuito de 2.5 km. Es una subida constante hasta una escalera que lleva a la cueva, así que hace falta una forma física moderada, y el firme es de tierra y piedra irregular.
   - q: ¿Está abierto el sendero y es seguro desde los terremotos?
-    a: Desde 2011, los senderos y cuevas de las Port Hills se han cerrado en ocasiones por riesgo de desprendimientos. Antes de ir, consulte las actualizaciones sobre los senderos de las Port Hills del Ayuntamiento de Christchurch y respete cualquier cartel o vallado que encuentre allí.
+    a: 'Desde 2011, los senderos y cuevas de las Port Hills se han cerrado en ocasiones por riesgo de desprendimientos, y las informaciones sobre esta cueva no coinciden: el Ayuntamiento incluye un sendero circular que sube hasta ella, mientras que un artículo de prensa antiguo la daba por cerrada definitivamente. Antes de ir, consulte las actualizaciones sobre los senderos de las Port Hills del Ayuntamiento de Christchurch y respete cualquier cartel o vallado que encuentre allí.'
   - q: ¿Qué más hay cerca?
     a: A poca distancia en coche por la misma costa se encuentran Sumner Beach y Cave Rock, Shag Rock (Rapanui) en Moncks Bay, Ferrymead Heritage Park y Taylors Mistake.
 ---
@@ -26,22 +26,22 @@ Al final del paseo aguarda la cueva. No se trata de un túnel que se adentra en 
 
 ## Qué le espera en el camino
 
-El paseo comienza en la explanada de hierba del parque. Las laderas del valle no tardan en cerrarse y el sendero se convierte en una pista de tierra y piedra de pendiente suave. A ambos lados crece vegetación autóctona y en regeneración, y por encima asoman afloramientos escarpados.
+El paseo comienza en la explanada de hierba del parque. Las laderas del valle no tardan en cerrarse y el sendero se convierte en una pista de tierra y piedra que sube de forma constante. A ambos lados crece vegetación autóctona y en regeneración, y por encima asoman afloramientos escarpados.
 
-En lo alto se abre la cueva. Esto es lo que encontrará:
+La cueva está en lo alto. Entre solo si ningún cartel ni vallado indica que está cerrada. Esto es lo que encontrará:
 
 - Un saliente ancho y de boca abierta, sin pasadizos por los que haya que arrastrarse
 - Roca volcánica oscura y rugosa, la misma que dibuja el perfil de las Port Hills
 - Un suelo seco y resguardado bajo la cornisa, ideal para hacer una pausa
 - Vistas valle abajo hacia la zona del estuario de Redcliffs
 
-Una vez bajo el saliente, el ruido del tráfico de Main Road prácticamente desaparece, y en eso reside buena parte de su encanto. Christchurch cuenta con miradores mucho más imponentes, pero pocos parecen tan escondidos estando a diez minutos de una parada de autobús.
+Arriba, en la cueva, el ruido del tráfico de Main Road prácticamente desaparece, y en eso reside buena parte de su encanto. Christchurch cuenta con miradores mucho más imponentes, pero pocos parecen tan escondidos estando a diez minutos de una parada de autobús.
 
 ## Cómo llegar a Redcliffs y al sendero
 
 Redcliffs se encuentra en la carretera de la costa entre Ferrymead y Sumner, a unos 20–25 minutos en coche del centro de la ciudad. El autobús de la línea 3 de Metro, antes llamada Purple Line, recorre Main Road en dirección a Sumner. Bájese en el centro de Redcliffs y suba a pie hasta el parque.
 
-Si va en coche, aparque en la calle cerca de la entrada del parque y no bloquee los accesos de los vecinos, ya que se trata de calles residenciales tranquilas. Desde el parque, la subida hasta la cueva es corta, por lo que la ida y vuelta resulta sencilla.
+Si va en coche, aparque en la calle cerca de la entrada del parque y no bloquee los accesos de los vecinos, ya que se trata de calles residenciales tranquilas. El sendero puede recorrerse como circuito en cualquiera de los dos sentidos.
 
 ## Leer la roca: seguridad tras los terremotos
 

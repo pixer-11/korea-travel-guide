@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mestia-koruldi-lakes
-srcHash: '52eed8947d0c'
+srcHash: '44d88e6068ec'
 title: 'Lagos Koruldi: guía de viaje de Mestia (4.7★)'
 description: 'Sobre la cresta que domina Mestia, en la región georgiana de Esvanetia, se reparten los pequeños lagos alpinos de Koruldi. 4.7★ (275 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'Sobre la cresta que domina Mestia, en la región georgiana de Esvanetia, se reparten los lagos Koruldi, un conjunto de pequeños lagos alpinos. Desde el pueblo, subir a pie supone una jornada completa con unos 1,200m de desnivel positivo. Si sube en 4x4 por la pista, el paseo se acorta bastante. La mejor época va de principios del verano a principios del otoño. Conviene salir por la mañana: en un día sin viento, el monte Ushba se refleja en el agua.'
@@ -20,7 +20,7 @@ faq:
 
 ## Una cresta de agua por encima de las torres
 
-Mestia ocupa el fondo de su valle, apiñada en torno a sus torres esvanas de piedra. Muy por encima de ellas, en un hombro verde y desnudo del Cáucaso, a unos 2,700m de altitud, se encuentran los lagos Koruldi. Allí arriba, el límite del bosque queda muy por debajo y las dos cumbres del Ushba ocupan todo el cielo del este.
+Mestia ocupa el fondo de su valle, apiñada en torno a sus torres esvanas de piedra. Muy por encima de ellas, en un hombro verde y desnudo del Cáucaso, a unos 2,700m de altitud, se encuentran los lagos Koruldi. Allí arriba, el límite del bosque queda muy por debajo y las dos cumbres del Ushba ocupan todo el cielo del noroeste.
 
 Son lagos pequeños, poco profundos y de origen glaciar, desperdigados por una pradera ondulada. Cuando no sopla el viento, el agua devuelve la imagen de la doble cima del Ushba. Esa fotografía es lo que empuja a la mayoría de la gente a subir.
 
@@ -70,4 +70,4 @@ Durante el descenso, las torres se ven cada vez más grandes en cada curva. Mere
 
 Si quiere dedicar otro día al senderismo, la ruta al glaciar Chalaadi es más suave. Al otro lado del valle, la zona del telesilla de Hatsvali ofrece otra perspectiva del Ushba. Muchos viajeros pasan tres o cuatro noches en Mestia: así pueden esperar a que pase un día nublado y aun así ver los lagos con sol.
 
-A Mestia se llega en minibús o en taxi compartido desde Zugdidi por una sinuosa carretera de montaña. También hay vuelos en avioneta desde Tiflis, que dependen del tiempo.
+A Mestia se llega en minibús o en taxi compartido desde Zugdidi por una sinuosa carretera de montaña. También hay vuelos en avioneta desde el aeródromo de Natakhtari, cerca de Tiflis, que dependen del tiempo.

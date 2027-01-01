@@ -46,6 +46,7 @@ faq:
     a: "No. They are private homes. Stay on the lane, keep off steps and stoops, and leave doorways clear for the residents."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## One block, laid in stone
@@ -90,7 +91,7 @@ On its own, Acorn Street takes a quarter of an hour. The good part is how much i
 - **Mount Vernon Street:** wide and grand, the street the service lanes were built to serve.
 - **Charles Street:** the flat street at the foot of the Hill, lined with antique shops, cafés and small groceries. It's the place to sit down afterwards.
 - **Massachusetts State House:** the gold dome at the top of the Hill, facing Boston Common.
-- **Black Heritage Trail:** it starts on the Hill's north slope and traces Boston's 19th-century free Black community and the abolitionist movement.
+- **Black Heritage Trail:** it starts at the Shaw Memorial opposite the State House, or at the African Meeting House, and traces Boston's 19th-century free Black community and the abolitionist movement.
 - **Boston Common and the Public Garden:** the green open space at the bottom, a natural finish.
 
 Allow an hour or two for the loop, depending on how often you stop. The Freedom Trail also passes the State House, so you can easily start or finish your route there.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hiroshima-itsukushima-jinja
-srcHash: '865900969703'
+srcHash: 'e3bf5f757890'
 title: 'Itsukushima Jinja: Guía de viaje de Hiroshima'
 description: Itsukushima Jinja se encuentra en la isla de Miyajima, en la bahía de Hiroshima, a la que se llega en ferri JR desde la estación de Miyajimaguchi, y es famoso por su torii bermellón que parece flotar durante la marea alta.
 quickAnswer: Itsukushima Jinja se encuentra en la isla de Miyajima, en la bahía de Hiroshima, a la que se llega en ferri JR desde la estación de Miyajimaguchi, y es famoso por su torii bermellón que parece flotar durante la marea alta. Planifica una escapada de medio día y consulta las tablas de mareas para ver el torii con la marea alta o llegar hasta él a pie cuando el nivel de la marea baje de 100 cm. Llega a primera hora de la mañana, antes de que desembarquen las multitudes de excursionistas. Combínalo con el teleférico del monte Misen y el paseo marítimo lleno de ciervos para disfrutar de un día completo en Miyajima.
@@ -34,7 +34,7 @@ Los ferris de JR de la ruta del Gran Torii salen de Miyajimaguchi entre las 9:10
 
 El santuario en sí es un complejo de salas y corredores lacados en bermellón, junto con un escenario de teatro noh, conectados por pasarelas de madera cubiertas y elevadas sobre pilotes; calcula entre 45 minutos y una hora para recorrerlo por completo y llegar al mirador del torii en el mar. Entre las estructuras principales se encuentran el Honsha (santuario principal), el escenario Takabutai, utilizado para las representaciones de danza bugaku, y el escenario Noh, uno de los más antiguos de su tipo en Japón.
 
-La pagoda de cinco pisos y el Senjokaku ("Salón de las Mil Esteras") se encuentran en una colina justo encima del santuario y merecen un breve desvío. Después del santuario, la mayoría de los visitantes continúa hacia el parque Momijidani y toma el teleférico de Miyajima hacia el monte Misen, el pico sagrado de la isla, para disfrutar de las vistas de la bahía. En determinados días es obligatorio reservar con antelación, así que consulta la web del teleférico para saber si es el caso en la fecha de tu visita. Reserva de 2 a 3 horas de ida y vuelta si haces a pie el tramo final hasta la cima.
+La pagoda de cinco pisos y el Senjokaku ("Salón de las Mil Esteras") se encuentran en una colina justo encima del santuario y merecen un breve desvío. Después del santuario, la mayoría de los visitantes continúa hacia el parque Momijidani y toma el teleférico de Miyajima (cerrado por inspección del 18 de enero al 1 de marzo de 2027) hacia el monte Misen, el pico sagrado de la isla, para disfrutar de las vistas de la bahía. En determinados días es obligatorio reservar con antelación, así que consulta la web del teleférico para saber si es el caso en la fecha de tu visita. Reserva de 2 a 3 horas de ida y vuelta si haces a pie el tramo final hasta la cima.
 
 En cuanto a la comida, la calle de acceso (Omotesando) está llena de puestos que venden anguila de mar a la parrilla (anagomeshi), ostras al natural y momiji manju (pasteles con forma de hoja de arce rellenos de pasta dulce de judía roja o crema pastelera); este es el lugar para probar los platos típicos de Miyajima en lugar de dejarlos para más tarde.
 

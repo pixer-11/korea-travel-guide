@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chamonix-argentiere-grands-montets
-srcHash: '566637b4f4e0'
+srcHash: '34208e589e23'
 title: 'Argentière - Grands Montets: guía de viaje de Chamonix (4.8★)'
 description: 'Sobre el pueblo de Argentière, a unos 10 km valle arriba del centro de Chamonix, se alza Argentière - Grands Montets, una montaña con remontes. Valoración de 4.8★ (101 opiniones): qué cuentan los visitantes, horarios y consejos.'
 quickAnswer: Argentière - Grands Montets es la montaña equipada con remontes que domina el pueblo de Argentière, a unos 10 km valle arriba del centro de Chamonix. Sus grandes atractivos son las vistas cercanas del glaciar de Argentière y de la Aiguille Verte, además de uno de los terrenos de freeride más empinados del macizo del Mont Blanc. Como el horario varía según la temporada, conviene consultar antes la web de la Compagnie du Mont-Blanc para saber qué tramos de remontes están en funcionamiento.
@@ -20,7 +20,7 @@ faq:
 
 ## El extremo más abrupto del valle
 
-Los Grands Montets son la montaña del freeride en Chamonix. Se elevan directamente sobre Argentière, el último pueblo de cierto tamaño antes de que la carretera suba hacia el Col des Montets y Suiza. La zona de salida se encuentra en el fondo del valle, a unos 1,250 m, y desde allí los remontes ascienden hacia Lognan y la cresta superior, cuyo punto más alto ronda los 3,300 m.
+Los Grands Montets son la montaña del freeride en Chamonix. Se elevan directamente sobre Argentière, el último pueblo de cierto tamaño antes de que la carretera suba hacia el Col des Montets y Suiza. La zona de salida se encuentra en el fondo del valle, a unos 1,250 m, y desde allí una telecabina sube hasta Lognan; por encima, la zona de esquí alcanza unos 2,800 m. El remonte de Lognan a la cima, a 3,275 m, dejó de funcionar tras un incendio en 2018, y su sustituto está previsto para el invierno 2027–28.
 
 Recibe menos turistas que la Aiguille du Midi. Quienes suben son, en su mayoría, esquiadores y alpinistas, no grupos organizados, de modo que hay bastante menos gente. Los visitantes que se animan a hacer la excursión la valoran muy positivamente.
 
@@ -54,7 +54,7 @@ Aquí las normas de conducta en la montaña importan más que en las tiendas:
 
 - **Fuera de pista, siempre con guía.** Los descensos más célebres atraviesan glaciares con grietas ocultas. Los lugareños contratan guía a través de la Compagnie des Guides de Chamonix en lugar de seguir huellas que no conocen.
 - **Lleve DVA, pala y sonda** si abandona las pistas balizadas. Cada mañana, el servicio de pistas publica en la base el nivel de riesgo de aludes.
-- **Respete la altitud.** Por encima de los 3,000 m suele hacer mucho más frío y viento que en Argentière. Incluso en julio, lleve chaqueta cortavientos, guantes y gafas de sol.
+- **Respete la altitud.** En la parte alta de la montaña suele hacer mucho más frío y viento que en Argentière. Incluso en julio, lleve chaqueta cortavientos, guantes y gafas de sol.
 - **Suba temprano.** Los primeros remontes se adelantan a quienes llegan desde Chamonix a media mañana, y la luz sobre las caras norte es más nítida antes de que se formen las nubes de la tarde.
 
 Para comer o tomar algo, vuelva al pueblo de Argentière, donde encontrará cafés a lo largo de la calle principal, cerca de la iglesia.

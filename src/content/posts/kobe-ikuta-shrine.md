@@ -1,6 +1,6 @@
 ---
 title: 'Ikuta Shrine: Kobe Travel Guide (4.3★)'
-description: Ikuta Shrine sits at 1-chōme-2-1 Shimoyamatedōri in Chuo Ward, a five-minute walk north of Sannomiya Station, Kobe's main downtown hub. 4.3★ (12,896 reviews). What visitors say, hours, and tips.
+description: Ikuta Shrine sits at 1-chōme-2-1 Shimoyamatedōri in Chuo Ward, about a 10-minute walk north of Sannomiya Station, Kobe's main downtown hub. 4.3★ (12,896 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Kobe
 category: attraction
@@ -52,10 +52,10 @@ place:
 tags:
   - kobe
   - historic site
-quickAnswer: Ikuta Shrine sits at 1-chōme-2-1 Shimoyamatedōri in Chuo Ward, a five-minute walk north of Sannomiya Station, Kobe's main downtown hub. The gates open daily at 7am and close around 5pm, or around 6pm in summer. Being one of the most visited shrines in the city, it's calmest between 7am and 9am and fills up fast from 9am to 4pm on weekends. Budget 30–45 minutes, longer if you want to sit at the shrine's own café or browse the forested grounds behind the main hall.
+quickAnswer: Ikuta Shrine sits at 1-chōme-2-1 Shimoyamatedōri in Chuo Ward, about a 10-minute walk north of Sannomiya Station, Kobe's main downtown hub. The gates open daily at 7am and close around 5pm, or around 6pm in summer. Being one of the most visited shrines in the city, it's calmest between 7am and 9am and fills up fast from 9am to 4pm on weekends. Budget 30–45 minutes, longer if you want to sit at the shrine's own café or browse the forested grounds behind the main hall.
 faq:
   - q: How do I get to Ikuta Shrine?
-    a: It's about a 5-minute walk north from Sannomiya Station (JR, Hankyu, Hanshin, and subway lines all converge there) through the Ikuta-shinmichi arcade. It's also roughly a 10-minute walk from Kobe's Motomachi area.
+    a: It's about a 10-minute walk north from Sannomiya Station (JR, Hankyu, Hanshin, and subway lines all converge there), up the Ikuta Road approach across Sannomiya Center-gai and Ikuta-shinmichi. It's also roughly a 10-minute walk from Kobe's Motomachi area.
   - q: What are the opening hours?
     a: Ikuta Shrine's gates open daily at 7am and close around 5pm, or around 6pm in summer. Check for special extended hours around New Year, when shrines nationwide often adjust schedules.
   - q: When is it least crowded?
@@ -66,16 +66,16 @@ faq:
     a: No, entry to the shrine grounds is free. Small optional costs apply if you buy an omikuji fortune slip or an ema plaque.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
-Most visitors reach Ikuta Shrine by walking straight up the covered arcade from Sannomiya, and the transition is abrupt: neon and department stores give way, within a couple of blocks, to a vermilion torii gate and a gravel forecourt. That contrast is the whole point of the place. This is claimed to be one of Japan's oldest shrines, with roots traced to the early 3rd century, sitting only a few minutes' walk from Kobe's busiest train station.
+Most visitors reach Ikuta Shrine by walking up Ikuta Road from Sannomiya, and the transition is abrupt: neon and department stores give way, within a couple of blocks, to a vermilion torii gate and a gravel forecourt. That contrast is the whole point of the place. This is claimed to be one of Japan's oldest shrines, with roots traced to the early 3rd century, sitting about ten minutes' walk from Kobe's busiest train station.
 
 The shrine is dedicated to Wakahirume-no-Mikoto, a Shinto deity associated with weaving and, more broadly, with Kobe's own identity; the city's name is sometimes linked to "kanbe," meaning people who served this shrine. The original structures were destroyed in WWII air raids, and the rebuilt shrine suffered damage in the 1995 Great Hanshin earthquake. The layout still follows the traditional approach: torii, temizuya (water basin) for purification, then the main hall.
 
 ## The approach from Sannomiya
 
-Walk out of Sannomiya Station toward the Ikuta-shinmichi arcade and you'll see the first torii within a few minutes on foot. Pass through it and the shrine's forecourt opens up, gravel underfoot, vermilion and white buildings ahead.
+Walk southwest from Sannomiya Station to the foot of Ikuta Road and you'll see the first torii within a few minutes. Follow the approach north through Center-gai and across Ikuta-shinmichi to the second torii and on to the shrine, with vermilion and white buildings ahead.
 
 Behind the main hall is a small wooded area called Ikuta no Mori, a patch of forest that feels startlingly dense given how central the location is. It's a short loop, maybe ten minutes, but worth the detour before you head back into the city.
 
@@ -83,9 +83,9 @@ Behind the main hall is a small wooded area called Ikuta no Mori, a patch of for
 
 Beyond the main worship hall, a few things are worth building time for:
 
-- **Ikuta no Mori forest**: the wooded grove behind the main hall, a quiet contrast to the arcade out front.
-- **Suijin-sha and smaller sub-shrines**: scattered around the grounds, each tied to different blessings (safe childbirth, matchmaking, and similar).
-- **Ema plaques and omikuji fortune slips**: available near the main hall if you want a tangible souvenir of a visit.
+- **Ikuta no Mori forest**: the wooded grove behind the main hall, a quiet contrast to the shopping streets out front.
+- **Smaller sub-shrines**: scattered around the grounds, including ones to Inari, Hachiman, Sumiyoshi and Matsuo, the last linked to sake brewing.
+- **Ema plaques and omikuji fortune slips**: available near the main hall if you want a tangible souvenir of a visit. The amulet counter is open from 9am to 4:30pm.
 - **A small on-site café**: a rest stop if you want to sit down without leaving the grounds.
 
 None of this takes long individually, but together it turns a five-minute photo stop into something closer to 30–45 minutes.
@@ -96,7 +96,7 @@ Ikuta Shrine is genuinely busy, not a quiet backstreet find, and the crowd data 
 
 Both weekdays and weekends are calmest between 7am and 9am, right after opening. If you want the forecourt without a crowd of tour groups and photo-takers, that early window is your best shot.
 
-Arriving right at 7am also means the arcade leading up to it is still half-shuttered, which has its own appeal if you like seeing the city before the shops open.
+Arriving right at 7am also means the shopping streets leading up to it are still half-shuttered, which has its own appeal if you like seeing the city before the shops open.
 
 ## Paying respects the way visitors here typically do
 

@@ -1,6 +1,6 @@
 ---
 title: "Son Tra Viewpoint: Da Nang Travel Guide (4.9★)"
-description: Son Tra Viewpoint is a small, moderately priced coffee stop in Son Tra district, Da Nang, listed under the plus code 4835+97. 4.9★ (211 reviews). What visitors say, hours, and tips.
+description: Son Tra Viewpoint is a small, moderately priced coffee stop in the Son Tra area of Da Nang, listed under the plus code 4835+97. 4.9★ (211 reviews). What visitors say, hours, and tips.
 country: "Vietnam"
 region: "Da Nang"
 category: "attraction"
@@ -31,7 +31,7 @@ place:
 tags:
   - "da nang"
   - "viewpoint"
-quickAnswer: "Son Tra Viewpoint is a small, moderately priced coffee stop in Son Tra district, Da Nang, listed under the plus code 4835+97. The view is the reason to come, and so far few visitors know about it. Paste the plus code into Grab or Google Maps rather than searching the name, and check opening hours before you ride out, because none are published."
+quickAnswer: Son Tra Viewpoint is a small, moderately priced coffee stop in the Son Tra area of Da Nang, listed under the plus code 4835+97. The view is the reason to come, and so far few visitors know about it. Paste the plus code into Grab or Google Maps rather than searching the name, and check opening hours before you ride out, because none are published.
 faq:
   - q: "How do I get to Son Tra Viewpoint?"
     a: "Paste the plus code 4835+97, Son Tra, Da Nang into Grab or Google Maps. Searching by name can send you to other lookouts on the peninsula with similar names. A Grab car is the easiest option if you aren't confident riding a scooter on steep roads."
@@ -45,11 +45,11 @@ faq:
     a: "Linh Ung Pagoda with its Lady Buddha statue, Ban Co Peak, and the forest roads where red-shanked douc langurs live are all on the Son Tra Peninsula. My Khe Beach is just to the south."
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## A coffee stop that takes its name from the view
 
-The view gets top billing, and the name says so. Son Tra Viewpoint is a coffee shop in Son Tra district, the part of Da Nang that sits east of the Han River and runs up onto the forested Son Tra Peninsula. Nearly everyone who reviews it gives it top marks. The total number of reviews is still small, so it's still a relatively undiscovered spot.
+The view gets top billing, and the name says so. Son Tra Viewpoint is a coffee shop in Son Tra, the part of Da Nang that sits east of the Han River and runs up onto the forested Son Tra Peninsula. Nearly everyone who reviews it gives it top marks. The total number of reviews is still small, so it's still a relatively undiscovered spot.
 
 Expect what a Vietnamese café usually serves:
 
@@ -63,7 +63,7 @@ The menu, seating and specialities are the shop's business, so look at what's on
 
 The plus code is what gets you there. If you search by name, the map apps can send you to the peninsula's other lookouts, which carry similar names. Paste **4835+97, Son Tra** into Google Maps or Grab instead.
 
-From the beach hotels along My Khe, Son Tra district starts just to the north. Getting there is a short Grab car or motorbike ride. The peninsula roads climb hard and switch back often. If you aren't used to riding a scooter on steep, wet bends, book a driver. On the way back down, downhill braking is the usual trouble.
+From the beach hotels along My Khe, Son Tra starts just to the north. Getting there is a short Grab car or motorbike ride. The peninsula roads climb hard and switch back often. If you aren't used to riding a scooter on steep, wet bends, book a driver. On the way back down, downhill braking is the usual trouble.
 
 ## Pairing it with the rest of Son Tra
 

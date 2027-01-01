@@ -70,39 +70,28 @@ tags:
 quickAnswer: Shing Mun River Promenade Garden No. 1 is a stretch of riverside park on Tai Chung Kiu Road in Sha Tin, open around the clock, with no entry fee. It's best used as a leg-stretch between Sha Tin's malls and the river cycle track rather than a headline destination. Allow 20-40 minutes. Weekends between 9am and 9pm draw the most joggers, cyclists and families, so early morning or after dark is calmer.
 faq:
   - q: How do I get to Shing Mun River Promenade Garden No. 1?
-    a: >-
-      Walk about 8-10 minutes east from Sha Tin MTR station along Tai Chung Kiu
-      Road, or access it directly from the riverside cycle track that runs
-      through Sha Tin.
+    a: The garden is on Tai Chung Kiu Road, which runs along the east side of the Shing Mun River, so from Sha Tin MTR station you need to cross the river. You can also arrive along the riverside cycle track.
   - q: Is there an entry fee?
-    a: 'No. It''s a free public park and promenade, open 24 hours every day.'
+    a: No. It's a free public park and promenade, open 24 hours every day.
   - q: When is it least crowded?
-    a: >-
-      Weekends from 9am to 9pm are the busiest, with joggers, cyclists and
-      families out along the river. Weekday mornings and evenings after dark are
-      noticeably quieter.
+    a: Weekends from 9am to 9pm are the busiest, with joggers, cyclists and families out along the river. Weekday mornings and evenings after dark are noticeably quieter.
   - q: How long should I plan to spend here?
-    a: >-
-      Around 20-40 minutes is typical — enough for a riverside walk, a sit on a
-      bench, or a short stretch of the cycle track.
+    a: Around 20-40 minutes is typical — enough for a riverside walk, a sit on a bench, or a short stretch of the cycle track.
   - q: What else is nearby?
-    a: >-
-      New Town Plaza shopping mall is a short walk back toward Sha Tin station,
-      and the promenade connects to the wider Sha Tin river cycle track for a
-      longer ride.
+    a: New Town Plaza shopping mall is across the river by Sha Tin station, and the promenade connects to the wider Sha Tin river cycle track for a longer ride.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-22'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
-This isn't a park you plan a whole day around. It's a park you walk into by accident and end up lingering in anyway. Garden No. 1 sits right on the Shing Mun River, a long ribbon of paved promenade that laces together much of Sha Tin. You come here for the water, the breeze, and the sudden quiet after the shopping-mall bustle a few streets back.
+This isn't a park you plan a whole day around. It's a park you walk into by accident and end up lingering in anyway. Garden No. 1 sits right on the Shing Mun River, a long ribbon of paved promenade that laces together much of Sha Tin. You come here for the water, the breeze, and the sudden quiet after the bustle of the shopping malls.
 
 ## Getting there
 
-The garden is at 17 Tai Chung Kiu Road, on the Sha Tin side of the river. From Sha Tin MTR station, it's a flat 8-10 minute walk east along Tai Chung Kiu Road toward the water.
+The garden is at 17 Tai Chung Kiu Road, across the Shing Mun River from Sha Tin MTR station.
 
-If you're coming from New Town Plaza, exit toward the river and follow the footbridges down to the promenade level. Cyclists using the New Territories cycle track can simply roll in, this stretch connects to the wider riverside path that runs toward Tai Wai and beyond.
+If you're coming from New Town Plaza, head toward the river and cross to the other bank. Cyclists using the New Territories cycle track can simply roll in, this stretch connects to the wider riverside path that runs toward Tai Wai and beyond.
 
 ## What you'll find
 
@@ -125,7 +114,7 @@ For a quieter walk, aim for a weekday morning or early evening, when the light a
 
 Garden No. 1 works best as a connector rather than a standalone stop. Combine it with:
 
-- New Town Plaza for shopping and food, a short walk back toward the station
+- New Town Plaza for shopping and food, back by Sha Tin station
 - The riverside cycle track if you've rented a bike nearby
 - Sha Tin's dragon-boat viewing points if you're visiting during racing season
 

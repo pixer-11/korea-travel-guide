@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: can-tho-cai-rang-market
-srcHash: 'd7a6f42241b4'
+srcHash: 'a6aad6398851'
 title: 'Mercado de Cai Rang: guía de viaje de Can Tho (4,4★)'
 description: 'El mercado flotante de Cai Rang funciona todos los días entre las 5 y las 8 de la mañana aproximadamente, antes de que el sol del Mekong apriete y de que los barcos mayoristas se dispersen. 4,4★ (831 reseñas): lo que opinan los visitantes, horarios y consejos.'
 quickAnswer: El mercado flotante de Cai Rang funciona todos los días entre las 5 y las 8 de la mañana aproximadamente, antes de que el sol del Mekong apriete y de que los barcos mayoristas se dispersen. Conviene contratar un barco en el embarcadero de Ninh Kieu, en el centro de Can Tho (unos 30-45 minutos de trayecto), o reservar un tour con salida desde un homestay hacia las 5 de la mañana. Vale la pena ir por los barcos cargados de fruta, las varas "bẹo" que anuncian la mercancía y un tazón de fideos cocinados directamente sobre el agua.
@@ -15,18 +15,18 @@ faq:
   - q: ¿Cuánto tiempo conviene pasar en el mercado?
     a: Conviene calcular entre 2 y 3 horas de ida y vuelta desde el embarcadero de Ninh Kieu, incluyendo el tiempo navegando por el propio mercado. Muchos recorridos añaden también un breve desvío por canales más estrechos, un contraste más tranquilo y pausado.
   - q: ¿Está Cai Rang lleno de turistas?
-    a: Se mantiene relativamente poco conocido en comparación con los mercados cercanos a Ciudad Ho Chi Minh, y sigue siendo principalmente un mercado mayorista en funcionamiento. Los días laborables son más tranquilos que los fines de semana, cuando llegan más tours en grupo.
+    a: 'Es mucho más pequeño que antes: muchos de sus barcos llevan visitantes o les venden comida y fruta, aunque todavía continúa parte del comercio mayorista. Los días laborables son más tranquilos que los fines de semana, cuando llegan más tours en grupo.'
 ---
 
 ## Por qué vale la pena madrugar para ir a Cai Rang
 
-La alarma suena a una hora absurdamente temprana, y ese es precisamente el punto. Cai Rang es un mercado mayorista en funcionamiento, no un montaje para fotos, y hacia media mañana los barcos ya han vendido su mercancía y se han dispersado.
+La alarma suena a una hora absurdamente temprana, y ese es precisamente el punto. En Cai Rang todavía hay comercio mayorista de verdad, aunque muchos barcos con visitantes comparten el río, y hacia media mañana los barcos ya han vendido su mercancía y se han dispersado.
 
 Aquí se navega por el río Can Tho, a unos 6 km del centro de la ciudad. Barcos de madera cargados de piñas, sandías, pitahayas y yacas se disputan el espacio entre el traqueteo de los motores y el suave choque de los cascos.
 
 ## Cómo llegar
 
-La mayoría de los visitantes parte del embarcadero de Ninh Kieu, el muelle principal junto al río en Can Tho. Desde allí, pequeños barcos con motor remontan el río Can Tho y tardan entre 30 y 45 minutos en llegar al mercado.
+La mayoría de los visitantes parte del embarcadero de Ninh Kieu, el muelle principal junto al río en Can Tho. Desde allí, pequeños barcos con motor remontan el río Can Tho y tardan entre 30 y 45 minutos en llegar al mercado. No conviene contar con embarcar en el muelle propio del mercado flotante de Cai Rang: la recogida de pasajeros allí quedó suspendida desde el 22 de febrero de 2026 hasta nuevo aviso.
 
 - Es recomendable reservar a través del hotel o el homestay la noche anterior, ya que la mayoría organiza el barco y el conductor.
 - Los viajeros independientes pueden negociar directamente con los barqueros en Ninh Kieu, aunque el precio dependerá de la habilidad para regatear.
@@ -41,7 +41,7 @@ Este sistema se llama "bẹo" y funciona como una especie de cartel publicitario
 
 Entre los grandes barcos mayoristas se cuelan embarcaciones más pequeñas que venden el desayuno: café helado servido sobre hielo picado, tazones de hủ tiếu (sopa de fideos de arroz) servidos directamente desde una cocina flotante, y arroz glutinoso envuelto en hoja de banano. Conviene comprar el café en el propio barco, ya que forma parte de la experiencia y no es solo un tentempié.
 
-También merece la pena fijarse más allá de los barcos con productos frescos. Algunos vendedores ofrecen combustible, ferretería e incluso máquinas de karaoke instaladas en sus cubiertas, lo que recuerda que se trata de una economía flotante completa y no de una puesta en escena para turistas.
+También merece la pena fijarse más allá de los barcos con productos frescos. Algunos vendedores ofrecen combustible, ferretería e incluso máquinas de karaoke instaladas en sus cubiertas, lo que recuerda cuánto se llegó a comerciar sobre el agua.
 
 ## Cuándo ir
 
@@ -51,7 +51,7 @@ Hacia las 8:30 o las 9 de la mañana, muchos vendedores ya han agotado su mercan
 
 ## Cómo visitarlo como un local
 
-Cai Rang no está tan saturado como pueden estarlo los mercados más cercanos a Ciudad Ho Chi Minh, y los locales todavía lo usan para el comercio mayorista real, no como una atracción turística.
+Unos pocos hábitos hacen más fácil la mañana en el agua.
 
 - Conviene llevar billetes pequeños de dong vietnamita: los vendedores venden fruta fresca y café por unos pocos miles de dong a la vez, y nadie quiere andar dando cambio de un billete grande sobre un barco que se balancea.
 - Mejor evitar el drama de la negociación una vez en marcha: hay que acordar el precio con el barquero antes de salir, ya sea a través del hotel o de manera independiente en el embarcadero.
@@ -61,4 +61,4 @@ Cai Rang no está tan saturado como pueden estarlo los mercados más cercanos a 
 
 Conviene combinar la visita al mercado con un paseo tranquilo por los canales más estrechos de los alrededores, donde pequeñas embarcaciones "sampán" se deslizan entre casas sobre pilotes y huertos frutales, un contraste más sereno frente al bullicio del propio Cai Rang. Muchos operadores de barcos incluyen esto en el viaje de vuelta sin costo adicional, así que conviene preguntar antes de zarpar.
 
-Vale la pena reservarse toda la mañana. Apresurar la visita significa perderse la transición entre el caos mayorista de la madrugada y las horas más suaves de venta al por menor, cuando el mercado se transforma en algo más parecido a una parada flotante para desayunar.
+Vale la pena reservarse toda la mañana. Apresurar la visita significa perderse la transición entre el comercio mayorista de primera hora y las horas más suaves de venta al por menor, cuando el mercado se transforma en algo más parecido a una parada flotante para desayunar.

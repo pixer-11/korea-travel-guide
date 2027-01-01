@@ -26,22 +26,13 @@ gallery:
 place:
   id: ChIJWeMZOrEPNhQR9r7tnsV88jc
   name: Crocodile Museum
-  address: 'FW3H+636, Nagoa Ash Shatb, Draw, Aswan Governorate 1281301, Egypt'
+  address: FW3H+636, Nagoa Ash Shatb, Draw, Aswan Governorate 1281301, Egypt
   rating: 4.3
   userRatingsTotal: 617
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=4031421804666797814&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=4031421804666797814&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 24.453032
   lng: 32.927648
-  openingHours:
-    - 'Monday: 7:00 AM – 9:00 PM'
-    - 'Tuesday: 7:00 AM – 9:00 PM'
-    - 'Wednesday: 7:00 AM – 9:00 PM'
-    - 'Thursday: 7:00 AM – 9:00 PM'
-    - 'Friday: 7:00 AM – 9:00 PM'
-    - 'Saturday: 7:00 AM – 9:00 PM'
-    - 'Sunday: 7:00 AM – 9:00 PM'
   busyness:
     updated: 2026-11-11T00:00:00.000Z
     weekdayQuiet:
@@ -61,6 +52,7 @@ place:
       - 19
       - 20
     venueId: ven_636a383856736e743772395251684e5045724f5a4d65574a496843
+  hoursOmitted: Published closing times differ, see the guide
 tags:
   - kom ombo
   - museum
@@ -80,10 +72,10 @@ faq:
   - q: What will I see inside?
     a: Mummified crocodiles in glass cases, crocodile eggs and embalmed hatchlings, clay coffins, and images of the crocodile god Sobek, all in one dim room.
   - q: When is the museum open?
-    a: It opens at 7am every day and stays open into the evening. The temple, where you buy the ticket, closes at 9pm and lets its last visitors in at 8pm.
+    a: 'It opens at 7am every day. Published closing times differ: 10pm for the museum and 9pm for the temple where you buy the ticket, so arrive before the ticket window closes at 8pm. In Ramadan the museum opens 9am to 3pm, with last tickets at 2pm.'
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Sobek's Own Collection
@@ -109,7 +101,7 @@ Most people come one of three ways:
 - **Road from Aswan:** about 45 km north, usually on a day trip that also takes in Edfu.
 - **Kom Ombo town:** a short taxi or tuk-tuk ride from the town centre and the railway station.
 
-The museum opens at 7am every day and stays open into the evening. The temple, where you buy the ticket, closes at 9pm and lets its last visitors in at 8pm, so plan a late visit around that.
+The museum opens at 7am every day, and its published closing time is 10pm. The temple, where you buy the ticket, closes at 9pm and lets its last visitors in at 8pm, so plan a late visit around that. Ramadan hours are shorter, 9am to 3pm, with last tickets at 2pm.
 
 ## Timing Around the Cruise Boats
 
@@ -123,7 +115,7 @@ The museum gets far less attention than the temple, and on a quiet morning you m
 
 The museum has a few habits of its own, and knowing them saves time.
 
-- **Tickets:** buy at the main temple ticket office, not at the museum door. Ask there whether your ticket covers the museum. Prices are posted at the office and on the official antiquities website.
+- **Tickets:** buy at the main temple ticket office, not at the museum door. One inclusive ticket covers both the temple and the museum. Prices are posted at the office and on the official antiquities website.
 - **Order:** see the temple first. Sobek's reliefs and the Nilometer make the mummies far more interesting afterwards.
 - **Pace:** when a group arrives, step to the side cases and wait. Groups move through in a few minutes.
 - **Photos:** rules can change, so check the sign at the entrance or ask the guard before you raise your camera.

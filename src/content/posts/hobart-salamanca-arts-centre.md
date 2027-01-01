@@ -19,33 +19,26 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/4b96e3a6f964a520a1eb34e3"
 place:
-  id: "ChIJTQAH2Yd1bqoRzwUyCk77eCQ"
-  name: "Salamanca Arts Centre"
-  address: "77 Salamanca Pl, Battery Point TAS 7004, Australia"
+  id: ChIJTQAH2Yd1bqoRzwUyCk77eCQ
+  name: Salamanca Arts Centre
+  address: 77 Salamanca Pl, Battery Point TAS 7004, Australia
   rating: 4.6
   userRatingsTotal: 297
-  googleMapsUrl: "https://maps.google.com/?cid=2628126695167755727&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=2628126695167755727&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -42.886930199999995
   lng: 147.3334918
-  phone: "+61 3 6234 8414"
-  openingHours:
-    - "Monday: 9:00 AM – 5:00 PM"
-    - "Tuesday: 9:00 AM – 5:00 PM"
-    - "Wednesday: 9:00 AM – 5:00 PM"
-    - "Thursday: 9:00 AM – 5:00 PM"
-    - "Friday: 9:00 AM – 5:00 PM"
-    - "Saturday: 9:00 AM – 5:00 PM"
-    - "Sunday: 9:00 AM – 5:00 PM"
+  phone: +61 3 6234 8414
+  hoursOmitted: Hours differ by gallery, see the guide
 tags:
   - "hobart"
   - "art gallery"
-quickAnswer: Salamanca Arts Centre is a set of 19th-century sandstone warehouses at 77 Salamanca Place in Battery Point, Hobart, now filled with galleries, artist studios, theatres and small shops. It's open 9am–5pm daily, so plan an hour or two in daylight. Pair it with the Saturday Salamanca Market outside or a walk up Kelly's Steps into Battery Point.
+quickAnswer: Salamanca Arts Centre is a set of 19th-century sandstone warehouses at 77 Salamanca Place in Battery Point, Hobart, now filled with galleries, artist studios, theatres and small shops. Opening times differ from venue to venue, so check before you go and plan an hour or two in daylight. Pair it with the Saturday Salamanca Market outside or a walk up Kelly's Steps into Battery Point.
 faq:
   - q: Where exactly is Salamanca Arts Centre?
     a: It's at 77 Salamanca Pl, Battery Point, on Hobart's southern waterfront. It occupies a run of the old sandstone warehouses on Salamanca Place, a short walk from the city centre and from Brooke Street Pier.
   - q: What are the opening hours?
-    a: The building is open 9am–5pm every day. Individual studios, shops and theatre events keep their own times, so check the official website for that week's program before you go.
+    a: Opening times differ from gallery to gallery. Studios, shops and theatre events keep their own hours too, so check the official website for that week's program before you go.
   - q: How long should I spend there?
     a: One to two hours covers the galleries, studios and shops at an unhurried pace. Allow longer if you're seeing a performance or pairing it with Salamanca Market and a walk up Kelly's Steps into Battery Point.
   - q: Is it better to visit on a Saturday or a weekday?
@@ -55,7 +48,7 @@ faq:
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-14'
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
 
 ## Sandstone first, art second
@@ -102,7 +95,7 @@ The layout rewards patience. The centre spreads across connected warehouses on s
 A few habits help:
 
 - **Pick up a printed program or check signage near the entrance** to see which galleries and events are open that day.
-- **Come before mid-afternoon.** The building is open 9am–5pm every day, and individual studios and shops can close earlier.
+- **Check the hours.** Individual studios and shops can close early.
 - **Buy directly from makers.** When artists sell from their studios or from the centre's shops, the money goes closer to the person who made the work. Card payment is standard across Hobart.
 - **Keep voices down near studios.** These are working spaces, not just display rooms.
 

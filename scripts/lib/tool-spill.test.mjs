@@ -101,6 +101,16 @@ test('the JSON form of a spill is caught; an ordinary quotation is not', () => {
 
 // 2026-11-14 도쿄 5일 일정: 답이 "quickAnswer 없음"으로 두 번 거부됐는데, 문장은 description 끝에 다 들어 있었다
 // (keys=days,title,description,whys,rainWhys,faq spill-in=description). 다시 묻지 않고 제자리로 돌려놓는다.
+test('stripToolMarkup: 줄글에 섞인 도구·인용 태그만 걷고 말은 남긴다', async () => {
+  const { stripToolMarkup } = await import('./tool-spill.mjs');
+  // 2027-01-01 인도 안내에 실제로 실린 문장
+  assert.equal(stripToolMarkup('or US$40 for a year</parameter>, with the five-year visa'), 'or US$40 for a year, with the five-year visa');
+  assert.equal(stripToolMarkup('<cite index="1-2">ITX</cite> runs <parameter name="x">daily'), 'ITX runs daily');
+  // 글에 있을 수 있는 태그와 부등호는 그대로 둔다
+  const plain = 'See <a href="/x">this</a>, **bold**, 3 < 5, <em>parameter</em>.';
+  assert.equal(stripToolMarkup(plain), plain);
+});
+
 test('restoreSpilledFields: 앞 칸에 이어 쓴 다음 칸을 제자리로', async () => {
   const { restoreSpilledFields, findToolSpill } = await import('./tool-spill.mjs');
   const out = { title: 'T', description: 'Five days in Tokyo.</description>\n<parameter name="quickAnswer">Start in Asakusa, end in Odaiba.', days: [], whys: {}, faq: [] };

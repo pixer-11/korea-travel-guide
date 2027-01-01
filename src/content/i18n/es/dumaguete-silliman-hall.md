@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: dumaguete-silliman-hall
-srcHash: 'dfc94177a9e5'
+srcHash: 'c714ac5f1c03'
 title: 'Silliman Hall: Guía de viaje de Dumaguete'
-description: Silliman Hall se encuentra dentro del campus principal, arbolado, de la Universidad Silliman, en la avenida Hibbard, y abre todos los días de 7:00 a 21:00.
-quickAnswer: Silliman Hall se encuentra dentro del campus principal, arbolado, de la Universidad Silliman, en la avenida Hibbard, y abre todos los días de 7:00 a 21:00. Es el edificio más antiguo de la época estadounidense en Dumaguete, y hoy funciona como museo con hallazgos antropológicos que se remontan al año 200 a. C. Calcule entre 30 y 45 minutos, y visítelo un día entre semana por la mañana, cuando el campus está tranquilo y la luz que entra por las viejas ventanas es más bonita.
+description: Silliman Hall, el edificio más antiguo de la Universidad Silliman, se alza en el arbolado campus principal, en la avenida Hibbard.
+quickAnswer: Silliman Hall, el edificio más antiguo de la Universidad Silliman, se alza en el arbolado campus principal, en la avenida Hibbard. Es el edificio más antiguo de la época estadounidense en Dumaguete y alberga en su interior una sala de patrimonio; la colección antropológica se trasladó a Hibbard Hall en 2015. Calcule entre 30 y 45 minutos, y concierte con antelación cualquier visita al interior, ya que la sala de patrimonio se muestra a los grupos de visita del campus que lo soliciten.
 faq:
   - q: ¿Cuál es el horario de Silliman Hall?
-    a: Abre todos los días de 7:00 a 21:00, un horario inusualmente extenso para tratarse de un museo, lo que da bastante flexibilidad para combinarlo con otros planes.
+    a: La sala de patrimonio se muestra a los grupos de visita del campus que lo soliciten a través de la Oficina de Antiguos Alumnos y Relaciones Externas (Alumni and External Affairs Office). El Museo de Antropología, que se ha trasladado a Hibbard Hall, abre de lunes a viernes, de 8:30 a 11:30 y de 14:00 a 16:30, con cita previa.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
-    a: Entre 30 y 45 minutos bastan para ver las exhibiciones y apreciar el propio edificio sin sentirse apurado.
+    a: Entre 30 y 45 minutos bastan para ver la sala de patrimonio y apreciar el propio edificio sin sentirse apurado.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Las mañanas entre semana, antes de que las clases de la universidad llenen el campus, suelen ser las más tranquilas, ya que el flujo de personas aquí responde al calendario académico y no a la afluencia turística.
   - q: ¿Cómo se llega a Silliman Hall?
@@ -20,18 +20,13 @@ faq:
 
 ## Por qué visitarlo
 
-Silliman Hall es el edificio más antiguo del campus de la Universidad Silliman y una de las construcciones estadounidenses más antiguas de la región de Visayas. De madera, estilo "stick" y pintado del blanco suave típico de las escuelas misioneras de principios del siglo XX, hoy funciona como un pequeño museo en lugar de un aula. Aquí se viene en busca de una dosis compacta de historia profunda, no de una atracción extensa.
+Silliman Hall es el edificio más antiguo del campus de la Universidad Silliman y una de las construcciones estadounidenses más antiguas de la región de Visayas. De madera, estilo "stick" y pintado del blanco suave típico de las escuelas misioneras de principios del siglo XX, hoy alberga una sala de patrimonio. Aquí se viene por el edificio y por la historia de la propia universidad, no en busca de una atracción extensa.
 
 ## Qué encontrará dentro
 
-La colección es de carácter antropológico y se remonta a una época muy anterior al propio edificio. Las vitrinas exhiben cerámica, jarras funerarias y adornos metálicos excavados en yacimientos de Negros Oriental.
+La sala de patrimonio Laura Hibbard (Laura Hibbard Heritage Room) está en el segundo piso.
 
-Los carteles explicativos trazan los vínculos comerciales precoloniales de la región con China y el sudeste asiático continental. En las salas del piso superior suele darse paso a los artefactos y fotografías de los primeros años de la universidad, de modo que el recorrido lleva al visitante desde la prehistoria profunda hasta el Dumaguete de comienzos del siglo XX en una sola visita.
-
-- Cerámica y jarras precoloniales
-- Adornos de bronce y concha
-- Fotografías antiguas de los años fundacionales de la universidad
-- Muebles y documentos de la época misionera
+La colección antropológica que antes estaba en este edificio se encuentra ahora en el Museo de Antropología de Hibbard Hall, con piezas que se remontan hasta el período de 500 a 200 a. C. Las visitas allí requieren cita previa, y la entrada puede restringirse si hay menos de diez visitantes confirmados.
 
 ## El edificio en sí
 
@@ -43,24 +38,24 @@ Vale la pena levantar la vista hacia el entramado de vigas y observar las profun
 
 Silliman Hall se encuentra dentro de la puerta principal de la universidad, en la avenida Hibbard, a poca distancia a pie del centro de Dumaguete y del malecón. Los trisikads (pedicabs) y los triciclos desde cualquier punto del centro de la ciudad llegan a la puerta en pocos minutos.
 
-El edificio abre todos los días de 7:00 a 21:00, un horario generoso para un museo de este tamaño. Reserve entre 30 y 45 minutos: es lo bastante pequeño como para no necesitar más tiempo, pero lo bastante denso como para no recorrerlo con prisa.
+Póngase en contacto con la universidad antes de ir, en lugar de presentarse sin más. Reserve entre 30 y 45 minutos: es lo bastante pequeño como para no necesitar más tiempo, pero lo bastante denso como para no recorrerlo con prisa.
 
 ## Cómo visitarlo como un local
 
-Como se encuentra dentro de un campus universitario activo, el flujo de visitantes aquí sigue el calendario académico y no la temporada turística. Las mañanas de los días entre semana, antes de que las clases llenen los patios, son el momento más tranquilo para recorrerlo; a menudo tendrá una sala entera para usted solo.
+Como se encuentra dentro de un campus universitario activo, el flujo de visitantes aquí sigue el calendario académico y no la temporada turística. Las mañanas de los días entre semana, antes de que las clases llenen los patios, son el momento más tranquilo para pasear por allí.
 
 Se trata de una atracción genuinamente poco conocida para tratarse de un edificio tan antiguo: la mayoría de los visitantes de Dumaguete va directo al malecón o a los sitios de buceo y se la salta por completo, así que aquí no tendrá que lidiar con multitudes.
 
 - Vístase como si visitara una escuela y no una playa: cubrirse los hombros es un gesto de respeto, ya que se camina por terrenos universitarios en funcionamiento
-- La entrada suele ser informal en un museo de este tamaño; conviene llevar billetes pequeños por si hay una modesta caja de donativos o una tarifa de ingreso
+- El Museo de Antropología de Hibbard Hall cobra entrada, así que lleve billetes pequeños si va
 - Pregunte al personal o a algún estudiante cercano sobre la arquitectura de estilo "stick" del edificio: es un detalle que la mayoría de los visitantes pasa por alto
 - Combine la visita con un recorrido pausado por el resto del campus, cuyos senderos bordeados de acacias son, en sí mismos, un símbolo de Dumaguete
 - Hable en voz baja: en los edificios cercanos siguen funcionando aulas y oficinas mientras usted está dentro
 
-El error más común entre quienes visitan el lugar por primera vez es tratarlo como una parada rápida de cinco minutos para tomar fotos. El verdadero valor está en leer con detenimiento los carteles de las vitrinas: si se recorre el lugar deprisa, es fácil pasar por alto el material más antiguo.
+El error más común entre quienes visitan el lugar por primera vez es tratarlo como una parada rápida de cinco minutos para tomar fotos. El verdadero valor está en dedicar tiempo al edificio y a la historia de la universidad.
 
 ## Qué visitar cerca
 
 Una vez terminada la visita, el propio campus merece un paseo tranquilo. Los terrenos de la Universidad Silliman están sombreados por acacias centenarias, y el conjunto del campus se considera uno de los rincones más agradables y transitables a pie de Dumaguete.
 
-Desde la puerta principal, se llega caminando en poco tiempo al malecón de Rizal (Rizal Boulevard) para tomar un descanso frente al mar, o al centro de la ciudad para almorzar. Ambos son destinos naturales después del museo y permiten convertir una visita de 45 minutos en un recorrido de medio día por el casco histórico de la ciudad.
+Desde la puerta principal, se llega caminando en poco tiempo al malecón de Rizal (Rizal Boulevard) para tomar un descanso frente al mar, o al centro de la ciudad para almorzar. Ambos son destinos naturales después del edificio y permiten convertir una visita de 45 minutos en un recorrido de medio día por el casco histórico de la ciudad.

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: sha-tin-shing-mun-river-promenade-garden-no-1
-srcHash: 'c460b4b6877a'
+srcHash: 'bb2cbb0283f9'
 title: 'Jardín n.º 1 del Paseo del Río Shing Mun: guía de viaje de Sha Tin'
 description: 'El Jardín n.º 1 del Paseo del Río Shing Mun es un tramo de parque junto al río en Tai Chung Kiu Road, en Sha Tin, abierto las 24 horas y sin coste de entrada. 4,1★ (194 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Jardín n.º 1 del Paseo del Río Shing Mun es un tramo de parque junto al río en Tai Chung Kiu Road, en Sha Tin, abierto las 24 horas y sin coste de entrada. Conviene aprovecharlo como un respiro entre los centros comerciales de Sha Tin y el carril bici del río, más que como destino principal: basta con 20-40 minutos. Los fines de semana entre las 9:00 y las 21:00 atraen a la mayoría de corredores, ciclistas y familias, así que las primeras horas de la mañana o después del anochecer resultan más tranquilas.'
 faq:
   - q: ¿Cómo se llega al Jardín n.º 1 del Paseo del Río Shing Mun?
-    a: Camine unos 8-10 minutos hacia el este desde la estación de MTR de Sha Tin por Tai Chung Kiu Road, o acceda directamente desde el carril bici junto al río que atraviesa Sha Tin.
+    a: El jardín está en Tai Chung Kiu Road, que discurre por la orilla este del río Shing Mun, así que desde la estación de MTR de Sha Tin hay que cruzar el río. También se puede llegar por el carril bici junto al río.
   - q: ¿Hay que pagar entrada?
     a: No. Es un parque y paseo público gratuito, abierto las 24 horas todos los días.
   - q: ¿Cuándo hay menos gente?
@@ -15,18 +15,18 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Lo habitual son entre 20 y 40 minutos, suficiente para un paseo junto al río, sentarse en un banco o recorrer un tramo corto del carril bici.
   - q: ¿Qué más hay cerca?
-    a: El centro comercial New Town Plaza está a poca distancia a pie de vuelta hacia la estación de Sha Tin, y el paseo conecta con el carril bici más amplio del río de Sha Tin para quienes quieran prolongar el recorrido.
+    a: El centro comercial New Town Plaza está al otro lado del río, junto a la estación de Sha Tin, y el paseo conecta con el carril bici más amplio del río de Sha Tin para quienes quieran prolongar el recorrido.
 ---
 
 ## Por qué ir
 
-No es un parque para planificar todo un día, sino uno en el que se entra casi por casualidad y, aun así, se acaba quedando un buen rato. El Jardín n.º 1 se asienta justo a orillas del río Shing Mun, una larga cinta de paseo pavimentado que enlaza buena parte de Sha Tin. Se viene aquí por el agua, por la brisa y por ese silencio repentino que sustituye al bullicio de los centros comerciales a apenas unas calles de distancia.
+No es un parque para planificar todo un día, sino uno en el que se entra casi por casualidad y, aun así, se acaba quedando un buen rato. El Jardín n.º 1 se asienta justo a orillas del río Shing Mun, una larga cinta de paseo pavimentado que enlaza buena parte de Sha Tin. Se viene aquí por el agua, por la brisa y por ese silencio repentino tras el bullicio de los centros comerciales.
 
 ## Cómo llegar
 
-El jardín se encuentra en el número 17 de Tai Chung Kiu Road, en el lado de Sha Tin del río. Desde la estación de MTR de Sha Tin, son unos 8-10 minutos a pie en llano, caminando hacia el este por Tai Chung Kiu Road en dirección al agua.
+El jardín se encuentra en el número 17 de Tai Chung Kiu Road, al otro lado del río Shing Mun desde la estación de MTR de Sha Tin.
 
-Si se viene desde New Town Plaza, hay que salir hacia el río y seguir las pasarelas peatonales hasta bajar al nivel del paseo. Quienes lleguen en bicicleta por el carril bici de los Nuevos Territorios pueden entrar directamente, ya que este tramo conecta con la senda ribereña más amplia que se dirige hacia Tai Wai y más allá.
+Si se viene desde New Town Plaza, hay que dirigirse hacia el río y cruzar a la otra orilla. Quienes lleguen en bicicleta por el carril bici de los Nuevos Territorios pueden entrar directamente, ya que este tramo conecta con la senda ribereña más amplia que se dirige hacia Tai Wai y más allá.
 
 ## Qué encontrará
 
@@ -49,7 +49,7 @@ Para disfrutar de un paseo más tranquilo, conviene ir un día laborable por la 
 
 El Jardín n.º 1 funciona mejor como punto de paso que como parada independiente. Se puede combinar con:
 
-- New Town Plaza, para compras y comida, a poca distancia a pie de vuelta hacia la estación
+- New Town Plaza, para compras y comida, de vuelta junto a la estación de Sha Tin
 - El carril bici junto al río, si se ha alquilado una bicicleta cerca
 - Los puntos de observación de las carreras de barcas-dragón de Sha Tin, si la visita coincide con la temporada de competiciones
 

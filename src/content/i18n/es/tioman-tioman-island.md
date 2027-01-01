@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tioman-tioman-island
-srcHash: 'c8d722031cfa'
+srcHash: '7dcbef923375'
 title: 'Isla Tioman: Guía de viaje (4.8★)'
 description: 'La isla Tioman se encuentra frente a la costa este de Malasia, en Pahang, y se llega a ella en ferri desde Mersing o Tanjung Gemok. 4.8★ (1.528 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La isla Tioman se encuentra frente a la costa este de Malasia, en Pahang, y se llega a ella en ferri desde Mersing o Tanjung Gemok. Ven por sus playas respaldadas por selva, el buceo con tubo y submarinismo en arrecifes de coral justo desde la arena, y las cómodas caminatas de un día entre kampungs. Elige entre marzo y octubre, cuando el mar está en calma y la visibilidad para el buceo es mejor.
@@ -35,7 +35,7 @@ Los ferris dejan a los pasajeros en varios muelles de la isla: Kampung Tekek, Ai
 Los kampungs (pueblos) de la isla tienen cada uno su propio carácter, desde Air Batang, ideal para mochileros, hasta el más urbanizado Kampung Tekek, cerca del aeropuerto.
 
 - Bucea con tubo o con equipo alrededor de Renggis Island y Coral Island para ver peces de arrecife y tortugas
-- Recorre el sendero en la selva entre Kampung Tekek y Air Batang, unos 45 minutos a través de la selva tropical
+- Camina desde Kampung Tekek hasta Air Batang, 3,5 km bastante llanos por un camino de hormigón
 - Camina hasta la cascada Asah (Asah Waterfall) para darte un baño de agua dulce después de una subida sudorosa
 - Toma un paseo en barco hasta los picos gemelos de Bukit Nenek Semukut para la clásica foto postal de Tioman
 - Únete a una excursión de un día a la cercana isla Tulai (Tulai Island), conocida por su agua excepcionalmente clara
@@ -55,7 +55,7 @@ Tioman ya es lo bastante conocida como para que en temporada alta las playas y l
 - Reserva los ferris y las excursiones de buceo populares con unos días de antelación en julio y agosto
 - Paga a los operadores de buceo y en los homestays en efectivo (ringgits); la aceptación de tarjetas es irregular fuera de los resorts más grandes
 - Usa protector solar que no dañe los arrecifes y enjuágate antes de nadar: el coral aquí es realmente frágil y se daña fácilmente con los residuos de protector solar
-- Utiliza el sendero de la selva entre pueblos en lugar de pagar siempre un taxi acuático; es gratuito, panorámico y está bien señalizado
+- Ve a pie entre los pueblos donde haya camino en lugar de pagar siempre un taxi acuático; es gratuito y panorámico
 - Respeta las normas del parque marino: Tioman se encuentra dentro de un parque marino protegido, y se recomienda no tocar ni pisar el coral en todas partes, no solo en los sitios señalizados
 - Lleva un horario de ferris impreso o descargado, ya que las salidas pueden cambiar según el clima y no siempre se publican con claridad en línea
 

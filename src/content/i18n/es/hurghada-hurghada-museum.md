@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: hurghada-hurghada-museum
-srcHash: '40c21874ce04'
+srcHash: 'a6236cb1770c'
 title: 'Museo de Hurghada: guía de viaje (4.4★)'
 description: El Museo de Hurghada, situado en El-Nasr, es el museo de antigüedades de esta ciudad turística y reúne piezas egipcias que abarcan desde la época faraónica hasta la islámica. Con una valoración de 4.4★ (1,962 reseñas), aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
-quickAnswer: En El-Nasr, en Hurghada, se encuentra el museo de antigüedades de esta ciudad turística, cuyas piezas recorren la historia de Egipto desde la época faraónica hasta la islámica. Abre en dos turnos diarios, de 10am a 1pm y de 5 a 10pm. Los fines de semana, la franja más tranquila es la de 9pm a 10pm.
+quickAnswer: En El-Nasr, en Hurghada, se encuentra el museo de antigüedades de esta ciudad turística, cuyas piezas recorren la historia de Egipto desde la época faraónica hasta la islámica. Abre en dos turnos diarios, de 10am a 1pm y de nuevo a partir de las 5pm. Los fines de semana, la franja más tranquila es la de 9pm a 10pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo de Hurghada?
     a: Los fines de semana suele haber menos gente entre las 9pm y las 10pm. Conviene evitar las franjas de 11am a 1pm y de 5pm a 8pm, que suelen ser las de mayor afluencia. Los días laborables suele haber más gente de 11am a 1pm y de 5pm a 9pm.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días en dos turnos, de 10am a 1pm y de 5pm a 10pm, y permanece cerrado entre la 1pm y las 5pm. El último acceso al turno de mañana es a mediodía. Durante el Ramadán, el turno de tarde comienza a las 8pm.
+    a: 'Abre todos los días de 10am a 1pm y de nuevo a partir de las 5pm, y permanece cerrado entre un turno y otro. Las horas de cierre vespertino publicadas no coinciden: la web del propio museo indica las 10pm y la página del Ministerio de Turismo y Antigüedades, las 11pm. El último acceso al turno de mañana es a mediodía. Durante el Ramadán, el turno de tarde comienza a las 8pm, y según la página del ministerio el de mañana termina a mediodía.'
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con 1–1.5 horas aproximadamente podrá recorrer las salas con calma.
   - q: ¿Cómo se llega al Museo de Hurghada?
@@ -28,21 +28,21 @@ Reserve entre 1 y 1.5 horas. Es tiempo suficiente para leer sin prisas las carte
 
 ## Cómo llegar a El-Nasr y organizarse con el horario partido
 
-La dirección es El-Nasr, Hurghada 1. El museo no está en la franja de complejos turísticos, sino en la parte de la ciudad situada tierra adentro. La mayoría de los visitantes llega de alguna de estas maneras:
+La dirección es El-Nasr, Hurghada 1, y el museo se encuentra en el sur de la ciudad, cerca del Paseo de los Turistas (Tourists' Promenade) y del Aeropuerto Internacional de Hurghada. La mayoría de los visitantes llega de alguna de estas maneras:
 
 - En un taxi del hotel o en uno tomado en la calle (acuerde la tarifa antes de subir)
 - Mediante una aplicación de transporte, con la que se evita regatear
 - Con un paquete contratado en el mostrador de excursiones, a menudo combinado con una visita por la ciudad
 
-El horario es lo que más sorprende a los visitantes. El museo abre todos los días en dos turnos, **de 10am a 1pm y de 5pm a 10pm**, y entre uno y otro permanece cerrado. Si llega fuera de esas franjas, podría tener que esperar varias horas hasta la siguiente apertura.
+El horario es lo que más sorprende a los visitantes. El museo abre todos los días **de 10am a 1pm** y de nuevo **a partir de las 5pm**, y entre uno y otro turno permanece cerrado. La web del propio museo da las 10pm como hora de cierre vespertino y la página del ministerio, las 11pm, así que planee salir antes de las 10pm. Si llega fuera de esas franjas, podría tener que esperar varias horas hasta la siguiente apertura.
 
-El último acceso al turno de mañana es a mediodía. Durante el Ramadán, el turno de tarde comienza a las 8pm en lugar de las 5pm.
+El último acceso al turno de mañana es a mediodía. Durante el Ramadán, el turno de tarde comienza a las 8pm en lugar de las 5pm, y según la página del ministerio el de mañana termina a mediodía.
 
 ## Cómo esquivar a los grupos organizados el fin de semana
 
 Los fines de semana siguen una pauta muy clara. **Los sábados y domingos, evite las franjas de 11am a 1pm y de 5pm a 8pm.** Son los momentos de mayor afluencia, cuando los grupos de excursión llenan las salas.
 
-La franja más tranquila del fin de semana es la de **9pm a 10pm**, es decir, la última hora del turno de tarde. Como el margen es de apenas una hora, procure llegar a las 9pm en punto y dirigirse directamente a las salas que más le interesen.
+La franja más tranquila del fin de semana es la de **9pm a 10pm**. Si piensa salir antes de las 10pm, el margen es de apenas una hora, así que procure llegar a las 9pm en punto y dirigirse directamente a las salas que más le interesen.
 
 Los días laborables, las franjas de mayor afluencia suelen ser de 11am a 1pm y de 5pm a 9pm. Aun así, lo más sensato es acudir en el turno de tarde, después de pasar el día en la playa: el edificio cuenta con aire acondicionado y para entonces ya habrá pasado el calor del mediodía.
 
@@ -59,4 +59,4 @@ Vístase como lo haría para hacer un recado en la ciudad, no para ir a un chiri
 
 Cerca de la entrada, a veces hay guías que ofrecen sus servicios. Si contrata uno, acuerde de antemano la duración y el precio; si no, puede prescindir de ellos y leer usted mismo las cartelas bilingües.
 
-Complete la visita con una velada en el paseo de Hurghada Marina o con un paseo por El Dahar, el centro histórico. Ambos planes encajan bien después del cierre del museo, a las 10pm, o entre los dos turnos si ha ido por la mañana.
+Complete la visita con una velada en el paseo de Hurghada Marina o con un paseo por El Dahar, el centro histórico. Ambos planes encajan bien después de una visita en el turno de tarde, o entre los dos turnos si ha ido por la mañana.

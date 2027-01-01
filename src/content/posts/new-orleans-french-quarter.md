@@ -28,21 +28,21 @@ place:
 tags:
   - new orleans
   - French Quarter
-quickAnswer: The French Quarter is New Orleans' original 18th-century grid, bounded roughly by Canal Street, Rampart Street, Esplanade Avenue, and the Mississippi River — walkable in a day but worth two nights for the food and music. Base yourself near Jackson Square, walk everything (it's about 13 blocks long by 6 wide), and go early morning or weekday to see it without the Bourbon Street crowds.
+quickAnswer: The French Quarter is New Orleans' original 18th-century grid, bounded roughly by Canal Street, Rampart Street, Esplanade Avenue, and the Mississippi River — walkable in a day but worth two nights for the food and music. Base yourself near Jackson Square, walk everything (it's about 13 blocks long by 7 to 9 wide), and go early morning or weekday to see it without the Bourbon Street crowds.
 faq:
   - q: How do I get to the French Quarter from the airport?
     a: Louis Armstrong International Airport is about 20–30 minutes away by taxi or rideshare; there's no direct streetcar from the airport, so a car is the practical option.
   - q: How long should I spend in the French Quarter?
     a: A full day covers the highlights (Jackson Square, Royal Street, a meal), but two days lets you catch live music on Frenchmen Street and explore courtyards and side streets at a slower pace.
   - q: Is the French Quarter walkable?
-    a: Yes, it's only about 13 blocks by 6 blocks, and nearly everything worth seeing is within a 15–20 minute walk of Jackson Square. Driving inside the Quarter is discouraged.
+    a: Yes, it's only about 13 blocks by 7 to 9 blocks, and nearly everything worth seeing is within a 15–20 minute walk of Jackson Square. Driving inside the Quarter is discouraged.
   - q: What's the best time of year to visit?
     a: Spring and fall offer the most comfortable weather. Mardi Gras and French Quarter Fest are highlights but bring heavy crowds; summer is very hot and humid.
   - q: What should I eat in the French Quarter?
     a: Beignets at Café du Monde, a muffuletta from Central Grocery, and Creole classics like gumbo or po'boys are essential; Galatoire's and Antoine's offer a formal sit-down version of the cuisine.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -69,7 +69,7 @@ Budget half a day just walking without a destination: the balconies, cast-iron g
 
 ## When to go
 
-Spring (March–May) and fall (October–November) bring pleasant temperatures and major events, Mardi Gras (February or March, date shifts yearly) and French Quarter Fest (mid-April, free music) are peak but crowded. Summer is brutally hot and humid; if you go then, plan mornings and evenings outdoors, middays indoors. Early morning, before 9am, is the best window to photograph the Quarter's streets empty and see it as a lived-in neighborhood rather than a party district.
+Spring (March–May) and fall (October–November) bring pleasant temperatures and major events, Mardi Gras (February or March, date shifts yearly) and French Quarter Fest (April, free music; April 8 to 11 in 2027) are peak but crowded. Summer is brutally hot and humid; if you go then, plan mornings and evenings outdoors, middays indoors. Early morning, before 9am, is the best window to photograph the Quarter's streets empty and see it as a lived-in neighborhood rather than a party district.
 
 ## Nearby & tips
 

@@ -76,7 +76,7 @@ faq:
     a: Most people spend 15 to 30 minutes, a bit longer if you linger in the courtyard to look at the roof carvings.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-13'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -102,13 +102,13 @@ Most visitors spend 15 to 30 minutes here, longer if you linger in the courtyard
 
 The temple sits directly on the Kuching waterfront, an easy walk from most riverside hotels and guesthouses. If you're exploring Chinatown or the Old Court House on Main Bazaar, it's a five-minute stroll along the promenade.
 
-Grab or a local taxi are the simplest options if you're coming from further out, since Kuching's public bus network isn't built for tourist hopping. Many people fold this in as one stop on a longer waterfront walk that also takes in the Sarawak River and the nearby Chinese History Museum.
+Grab or a local taxi are the simplest options if you're coming from further out, since Kuching's public bus network isn't built for tourist hopping. Many people fold this in as one stop on a longer waterfront walk that also takes in the Sarawak River and passes the nearby Chinese History Museum.
 
 ## When to go
 
 The temple opens daily from 6am to 6pm, so plan your visit inside that window. There's no evening access. Early morning brings soft light and the smell of fresh incense as caretakers open up for the day.
 
-Midday sun is strong and the courtyard offers little shade, so many visitors prefer late afternoon instead. Foot-traffic data backs this up: weekdays it's quietest from 5pm to 6pm, and on weekends the calm stretch runs from 3pm to 6pm.
+Midday sun is strong and the courtyard offers little shade, so many visitors prefer late afternoon instead. On weekdays it's quietest from 5pm to 6pm, and on weekends the calm stretch runs from 3pm to 6pm.
 
 Aim for one of those windows if you want the courtyard to yourself, and remember the doors close at 6pm sharp, so don't arrive right at the edge of that window expecting extra time.
 

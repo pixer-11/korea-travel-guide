@@ -65,17 +65,17 @@ faq:
   - q: When is the museum quietest?
     a: Evenings from 6pm, Tuesday to Friday, see the fewest visitors. The ticket desk closes at 7:45pm. Weekends, especially Saturday between 10am and 8pm, are the busiest window, so aim for opening time (9:30am) or later afternoon if visiting on a Saturday; on Sundays and public holidays the museum closes at 3pm, so an early visit is best.
   - q: Can I combine this with other Madrid museums in one day?
-    a: Yes, the Prado, Thyssen-Bornemisza, and Reina Sofía are all within a 15-20 minute walk down Paseo del Prado, and Retiro park is five to ten minutes away for a break in between.
+    a: Yes, the Prado and Thyssen-Bornemisza are within a 15-20 minute walk down Paseo del Prado, the Reina Sofía is about half an hour, and Retiro park is five to ten minutes away for a break in between.
   - q: Is the famous Altamira cave art the real thing?
     a: No, it's a replica of part of the painted ceiling, in an underground chamber in the museum garden. The actual Altamira cave in Cantabria is closed to general public visits to preserve the paintings, so this is the most accessible way to see them up close.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-You come up out of the Salamanca district's grid of shuttered boutiques and quiet apartment blocks and suddenly there's this long neoclassical façade on Serrano, columns and pale stone, looking more like a ministry than a museum. That's deliberate. Built in the 1860s to house the royal collections, the building still has the bones of a nineteenth-century palace of learning, with high ceilings, long galleries and natural light pooling on stone floors.
+You come up out of the Salamanca district's grid of shuttered boutiques and quiet apartment blocks and suddenly there's this long neoclassical façade on Serrano, columns and pale stone, looking more like a ministry than a museum. That's deliberate. Built between 1866 and 1892 for the National Library and the national museums, the building still has the bones of a nineteenth-century palace of learning, with high ceilings, long galleries and natural light pooling on stone floors.
 
 Inside, the scale of what's collected catches people off guard. This isn't a single-civilization museum. You move from Paleolithic flint tools to Iberian warrior sculpture to Roman mosaics lifted whole from Hispania's villas, then into Visigothic votive crowns and Islamic lusterware, and it keeps going into the medieval and early modern period. Few museums in Europe let you walk this much continuous human history in one afternoon.
 
@@ -97,7 +97,7 @@ If your schedule is flexible, a weekday visit generally beats a weekend one acro
 
 ## Nearby
 
-Retiro park is a five-to-ten-minute walk south, good for decompressing afterward with a paseo around the Estanque lake. The Prado, Thyssen-Bornemisza, and Reina Sofía, Madrid's "Golden Triangle" of art museums, are all within a 15–20 minute walk down Paseo del Prado, so it's realistic to pair the archaeology museum with one of them in the same day if you start early.
+Retiro park is a five-to-ten-minute walk south, good for decompressing afterward with a paseo around the Estanque lake. The Prado, Thyssen-Bornemisza, and Reina Sofía, Madrid's "Golden Triangle" of art museums, lie down Paseo del Prado, the first two 15–20 minutes on foot and the Reina Sofía about half an hour, so it's realistic to pair the archaeology museum with one of them in the same day if you start early.
 
 ## How to visit like a local
 

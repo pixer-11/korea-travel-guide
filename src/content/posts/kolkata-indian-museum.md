@@ -68,17 +68,12 @@ place:
 tags:
   - kolkata
   - museum
-quickAnswer: >-
-  The Indian Museum on Jawaharlal Nehru Road is Asia's oldest and largest
-  museum, worth two to three hours for its Egyptian mummy, meteorite collection
-  and whale skeleton. It's open 10am–6pm every day except Monday. Arrive right
-  at opening, especially on weekends, since crowds build fast between 12pm and
-  6pm. The calmest window is 10am–11am.
+quickAnswer: The Indian Museum on Jawaharlal Nehru Road is Asia's oldest and largest museum, worth two to three hours for its Egyptian mummy, meteorite collection and whale skeleton. It's normally open 10am–6pm every day except Monday. Arrive right at opening, especially on weekends, since crowds build fast between 12pm and 6pm. The calmest window is 10am–11am.
 faq:
   - q: How much time should I set aside for the Indian Museum?
     a: Plan on two to three hours to see the main galleries properly, including the mummy, whale skeleton and geology hall.
   - q: What are the opening hours?
-    a: It's open 10am–6pm Tuesday through Sunday, and closed all day Monday.
+    a: It's open 10am–6pm Tuesday through Sunday, and closed all day Monday and on some public holidays.
   - q: When is it least crowded?
     a: On weekends, the quietest window is 10am–11am right after opening. Crowds build steadily from noon and stay heavy until closing at 6pm.
   - q: How do I get there by public transport?
@@ -87,7 +82,7 @@ faq:
     a: New Market and Park Street are both a short walk away for food and shopping, while the Victoria Memorial is a quick cab ride south.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -103,12 +98,12 @@ The building itself is a colonial-era Italianate structure wrapped around a cour
 Highlights to prioritize:
 - The Egyptian mummy gallery, usually the single biggest draw for families and school groups
 - The geological and meteorite hall, including sizeable meteorite fragments
-- The Egyptian and Art sections, covering textiles, bronzes and Mughal miniature paintings (the museum lists its Cultural Anthropology gallery as closed for renovation)
+- The Egyptian and Art sections, covering textiles, bronzes and Mughal miniature paintings
 - The skeleton hall, with a full whale skeleton hanging from the ceiling
 
 Give yourself at least two hours, or closer to three if you want to read the labels properly.
 
-The Bharhut, Gandhara, Coin, Human Evolution & Culture, Siwalik and Long Archaeology galleries are closed for now, with no reopening dates announced.
+The Bharhut, Gandhara, Coin, Human Evolution & Culture, Siwalik and Long Archaeology galleries are closed for now, with no reopening dates announced. The Cultural Anthropology and Pre & Proto History galleries are also closed, for renovation.
 
 ## Getting there
 
@@ -118,7 +113,7 @@ Yellow taxis and app-cabs (Ola, Uber) are plentiful in this part of central Kolk
 
 ## When to go
 
-The museum is closed on Mondays, so plan around that. On all other days it runs 10am to 6pm, with the ticket counter typically closing before the galleries do.
+The museum is closed on Mondays and on some public holidays, so check the dates on its website before you go. On all other days it runs 10am to 6pm, with the ticket counter typically closing before the galleries do.
 
 Weekends get busy fast: crowds build steadily from noon and stay heavy right through to closing at 6pm. If you're visiting on a Saturday or Sunday, aim to arrive in the quieter 10am–11am window right after opening, before school groups and family outings fill the corridors.
 

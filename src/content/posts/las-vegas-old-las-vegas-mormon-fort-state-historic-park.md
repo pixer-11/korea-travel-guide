@@ -37,7 +37,7 @@ place:
 tags:
   - las vegas
   - historic site
-quickAnswer: Old Las Vegas Mormon Fort State Historic Park, at 500 E Washington Ave just north of downtown, is the oldest non-native structure in Nevada — a chunk of 1855 adobe wall preserved inside a small visitor center and outdoor museum. Budget 45 minutes to an hour, go on a morning from Tuesday to Friday before the desert heat builds, and pair it with a walk into the nearby Springs Preserve or a downtown Fremont Street stroll. It's a low-key, easy add-on to a Vegas trip, not an all-day destination.
+quickAnswer: Old Las Vegas Mormon Fort State Historic Park, at 500 E Washington Ave just north of downtown, is the oldest non-native structure in Nevada — a chunk of 1855 adobe wall preserved inside a small visitor center and outdoor museum. Budget 45 minutes to an hour, go on a morning from Tuesday to Friday before the desert heat builds, and pair it with a short drive to the Springs Preserve or a downtown Fremont Street stroll. It's a low-key, easy add-on to a Vegas trip, not an all-day destination.
 faq:
   - q: How much time should I budget for the Old Las Vegas Mormon Fort?
     a: About 45 minutes to an hour is enough to see the visitor center exhibits and walk the small outdoor courtyard and adobe wall.
@@ -51,7 +51,7 @@ faq:
     a: The Springs Preserve is about a 10-minute drive away and expands on the same natural-spring history. Downtown's Fremont Street Experience, the Neon Museum, and the Arts District are all a short drive or walk south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## Why this patch of adobe matters
 

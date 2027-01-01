@@ -25,6 +25,7 @@ import { dropDeadSources } from './lib/official-link.mjs';
 import { REQUIRED_H2, carryExtraSections, datedSentences, keepQuotedSection, requiredOnly } from './lib/essentials-sections.mjs';
 import { runBatch } from './lib/claude-batch.mjs';
 import { withArticle } from '../src/i18n/country-article.mjs';
+import { stripToolMarkup } from './lib/tool-spill.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
@@ -156,6 +157,8 @@ async function main() {
       let body = await research(c.name, baseline, firsts.get(c.name) ?? null);
       // strip an accidental leading markdown fence
       body = body.replace(/^```(markdown)?\n/i, '').replace(/\n```\s*$/i, '').trim();
+      // Stray tool tags in the prose ("for a year</parameter>, with", India, 2027-01-01).
+      body = stripToolMarkup(body);
       // A web-search run interleaves the model's working notes between tool
       // calls — "Now I have enough information to write the guide." — and
       // joining every text block published them: 29 of these meta-sentences

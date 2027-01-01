@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: bohol-philippine-tarsier-sanctuary
-srcHash: 'bb1db481f9c5'
+srcHash: '14cfbc145365'
 title: 'Santuario de Tarseros Filipinos: Guía de Viaje de Bohol'
-description: El Santuario de Tarseros Filipinos (Philippine Tarsier Sanctuary) en Corella, a unos 20–25 minutos de Tagbilaran City, es el lugar más fiable de Bohol para ver tarseros salvajes de cerca en un bosque protegido y no en una jaula.
-quickAnswer: El Santuario de Tarseros Filipinos (Philippine Tarsier Sanctuary) en Corella, a unos 20–25 minutos de Tagbilaran City, es el lugar más fiable de Bohol para ver tarseros salvajes de cerca en un bosque protegido y no en una jaula. Calcula entre 45 minutos y una hora, ve a primera hora de la mañana, cuando los animales están menos estresados y el bosque está más fresco, y combínalo con el circuito de las Chocolate Hills y el río Loboc, ya que se encuentran en la misma ruta del interior.
+description: El Santuario de Tarseros Filipinos (Philippine Tarsier Sanctuary) en Corella, a unos 20–25 minutos de Tagbilaran City, es el lugar más fiable de Bohol para ver tarseros de cerca en un bosque protegido.
+quickAnswer: El Santuario de Tarseros Filipinos (Philippine Tarsier Sanctuary) en Corella, a unos 20–25 minutos de Tagbilaran City, es el lugar más fiable de Bohol para ver tarseros de cerca en un bosque protegido. Calcula entre 45 minutos y una hora, ve a primera hora de la mañana, cuando los animales están menos estresados y el bosque está más fresco, y combínalo con el circuito de las Chocolate Hills y el río Loboc, ya que se encuentran en la misma ruta del interior.
 faq:
   - q: ¿Cómo llego al Santuario de Tarseros Filipinos desde Tagbilaran?
-    a: Está a unos 14 km tierra adentro, en Corella, aproximadamente entre 20 y 25 minutos en coche, furgoneta o habal-habal (mototaxi). No hay autobús público directo, así que la mayoría de los visitantes va en vehículo alquilado o como parte de un tour privado por el interior de la isla.
+    a: Está a unos 14 km tierra adentro, en Corella, aproximadamente entre 20 y 25 minutos en coche, furgoneta o habal-habal (mototaxi). Desde Tagbilaran hay jeepneys con destino a Sikatuna que llegan hasta allí, pero la mayoría de los visitantes va en vehículo alquilado o como parte de un tour privado por el interior de la isla.
   - q: ¿Cuánto tiempo debería reservar para la visita?
     a: El recorrido por la pasarela del bosque dura entre 30 y 45 minutos a ritmo tranquilo; con las exhibiciones de la entrada, la mayoría de las visitas duran menos de una hora en total.
   - q: ¿Cuál es el mejor momento del día para ir?
@@ -30,7 +30,7 @@ Los tarseros son de los primates más pequeños del mundo, con un cuerpo apenas 
 
 El santuario se encuentra en Tarsier Sanctuary Road, en Corella, un pueblo del interior de Bohol situado a unos 14 kilómetros de Tagbilaran City, el principal centro urbano de la isla. Los vuelos aterrizan en el Aeropuerto Internacional de Bohol-Panglao, en la vecina isla de Panglao. La mayoría de los visitantes llega al santuario en furgoneta alquilada o en triciclo, o bien en un tour privado por el campo que recorre las Chocolate Hills y el río Loboc, en el interior, antes de hacer una parada en la Iglesia de Baclayon, en la ruta costera de regreso a Tagbilaran.
 
-No hay tren ni autobús público que deje a los visitantes en la entrada; un habal-habal (mototaxi) o un conductor contratado es la forma más práctica de llegar si no se va en un tour organizado.
+En transporte público, se puede tomar en Tagbilaran un jeepney con destino a Sikatuna; un habal-habal (mototaxi) o un conductor contratado es la forma más fácil de llegar si no se va en un tour organizado.
 
 ## Lo que realmente verás
 

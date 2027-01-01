@@ -48,7 +48,7 @@ faq:
     a: Yes, if you're already heading to Yangshuo for the karst scenery or a river cruise. It's not worth a special trip from Guilin city on its own for a very tight itinerary.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-05'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -68,7 +68,7 @@ From there it's a 10-15 minute walk or short taxi ride to the street itself, whi
 The street itself is the attraction. Plan to wander rather than tick off sights.
 
 - Ming and Qing dynasty shopfront architecture, now housing shops rather than museums
-- Riverside terraces along the Li River at the street's southern end, with karst peaks as backdrop
+- Riverside terraces along the Li River at the street's eastern end, with karst peaks as backdrop
 - Local snacks like beer fish (啤酒鱼) and stuffed rice noodles sold from small storefronts
 - Craft and textile stalls selling batik, embroidery and calligraphy
 - Bars and cafés that fill the upper floors, many with balconies over the pedestrian flow
@@ -95,4 +95,4 @@ Confirm current opening hours for specific shops and restaurants before you go, 
 
 ## Nearby
 
-Once you're done with Xijie, Yangshuo's countryside is the real draw. Rent a bicycle and ride out toward Moon Hill or the rice terraces along the Yulong River, both reachable within 30-40 minutes. The Li River docks near the street's end are also the starting or ending point for many river cruises back toward Guilin, so Xijie works well as a bookend to a longer day rather than a standalone trip.
+Once you're done with Xijie, Yangshuo's countryside is the real draw. Rent a bicycle and ride out toward Moon Hill or the rice fields along the Yulong River, both reachable within 30-40 minutes. The Li River docks near the street's end are also the starting or ending point for many river cruises back toward Guilin, so Xijie works well as a bookend to a longer day rather than a standalone trip.

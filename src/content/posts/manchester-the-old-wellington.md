@@ -45,12 +45,12 @@ place:
 tags:
   - manchester
   - old quarter
-quickAnswer: The Old Wellington is a half-timbered Tudor pub on Shambles Square in Manchester city centre, beside Manchester Cathedral and a short walk from Victoria station. Come for real ale and hearty pub food inside Manchester's oldest timber-framed building. It opens at 10am daily, and an early visit beats the after-work crowd.
+quickAnswer: The Old Wellington is a half-timbered Tudor pub on Shambles Square in Manchester city centre, beside Manchester Cathedral and a short walk from Victoria station. It is the oldest of its kind in the city centre. Come for real ale and hearty pub food. It opens at 10am daily, and an early visit beats the after-work crowd.
 faq:
   - q: Where exactly is The Old Wellington?
     a: It is at 4 Cathedral Gates, Shambles Square, Manchester M3 1SW. That puts it next to Manchester Cathedral and beside Sinclair's Oyster Bar, about two minutes from the Exchange Square Metrolink stop and five minutes' walk from Manchester Victoria.
   - q: Is The Old Wellington really Tudor?
-    a: Yes. The timber frame dates from around 1552. The building was moved to Shambles Square in 1999, after the 1996 IRA bomb, and it is Manchester's oldest timber-framed building.
+    a: Yes. The timber frame dates from around 1552. The building was moved to Shambles Square in 1999, after the 1996 IRA bomb.
   - q: What are the opening hours?
     a: It opens at 10am every day. It closes at 11pm Monday to Thursday, at midnight on Friday and Saturday, and at 10:30pm on Sunday. Check with the pub before you go, because hours can change.
   - q: Do I need to book, and how do I order?
@@ -59,12 +59,12 @@ faq:
     a: Manchester Cathedral is next door. Chetham's Library, the National Football Museum and the Corn Exchange are all within a few minutes' walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Black beams among the glass
 
-The building dates from around 1552. Its black-and-white timber frame stands out against the glass of the modern city centre around Exchange Square. It is Manchester's oldest surviving timber-framed building, and it has been moved twice.
+The building dates from around 1552. Its black-and-white timber frame stands out against the glass of the modern city centre around Exchange Square. It is the oldest half-timbered pub in Manchester city centre, and it has been moved twice.
 
 It once stood on the old Market Place. In the 1970s it was raised up to make room for the Arndale development. After the 1996 IRA bomb it was taken apart and rebuilt about 300 metres away, in Shambles Square, in 1999. It now shares the square with Sinclair's Oyster Bar. In 1692 the poet John Byrom was born here. He wrote the hymn "Christians, Awake" and devised a system of shorthand.
 
@@ -98,7 +98,7 @@ Current hours:
 An hour is enough for a pint and a look around. Allow two if you're eating. Pair it with these neighbours, all within a few minutes' walk:
 
 - **Manchester Cathedral**, right next door
-- **Chetham's Library**, the oldest public library in the English-speaking world
+- **Chetham's Library**, the oldest public library in the English-speaking world (closed from 20 December 2026 to 11 January 2027)
 - **The National Football Museum**, in the glass Urbis building
 - **The Corn Exchange**, now restaurants under a domed roof
 

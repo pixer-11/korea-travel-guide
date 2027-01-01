@@ -42,21 +42,21 @@ place:
 tags:
   - new delhi
   - top attraction
-quickAnswer: India Gate is New Delhi's 42-metre sandstone war memorial on Kartavya Path, best seen at sunset or after dark when the fountains and floodlights come on and the heat breaks. It's open 24 hours daily, though some areas are inaccessible after dark. Weekend evenings are busiest, so come early in the morning, or after 8pm on a weekday, for breathing room. Give it 45 minutes to an hour, longer if you linger on the lawns.
+quickAnswer: India Gate is New Delhi's 42-metre sandstone war memorial on Kartavya Path, best seen at sunset or after dark when the fountains and floodlights come on and the heat breaks. It's open 24 hours daily, though some areas are inaccessible after dark. Weekend evenings are busiest, so come early in the morning, or after 8pm on a weekday, for breathing room. Give it 45 minutes to an hour, longer if you linger.
 faq:
   - q: How do I get to India Gate by metro?
     a: Take the Yellow or Violet Line to Central Secretariat station, then walk about 20–25 minutes or grab a short auto-rickshaw ride. Khan Market on the Violet Line and Supreme Court on the Blue Line are alternatives about 2 km away.
   - q: Is there an entry fee for India Gate?
     a: No, it's a public monument open 24 hours daily, though some areas are inaccessible after dark. Be cautious of anyone offering to sell you tickets.
   - q: How long should I spend there?
-    a: Most visitors spend 45 minutes to an hour walking the arch and lawns; add extra time if you plan to picnic on the grass or walk toward the National War Memorial nearby.
+    a: Most visitors spend 45 minutes to an hour around the arch; add extra time if you plan to walk to the National War Memorial nearby. Bags, food and pets haven't been allowed into the India Gate complex since July 2025.
   - q: When is the best time to visit to avoid crowds?
-    a: Weekday mornings are noticeably quieter than weekend evenings, which is when families and photographers pack the lawns for the sunset floodlighting.
+    a: Weekday mornings are noticeably quieter than weekend evenings, which is when families and photographers pack the area for the sunset floodlighting.
   - q: What's the best time of year to go?
     a: October to March offers cooler, more comfortable weather for standing outdoors; if visiting April to June, aim for early morning or after sunset to avoid the midday heat.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -71,9 +71,9 @@ The nearest metro station is Central Secretariat on the Yellow and Violet Lines,
 
 ## What to see and do
 
-Walk the length of the arch first, reading the regimental names cut into the sandstone, then step back onto the lawns for the classic postcard view with the canopy, the sandstone pavilion nearby that once held a statue of King George V, visible across the way. At night the whole monument is floodlit and the pools in front of it catch the reflection, which is when most of the photography happens.
+Start at the arch, where the regimental names are cut into the sandstone, then step back for the classic postcard view with the canopy across the way, the sandstone pavilion that once held a statue of King George V and has held one of Subhas Chandra Bose since 2022. At night the whole monument is floodlit and the pools in front of it catch the reflection, which is when most of the photography happens.
 
-Families spread out on the grass with kulfi and roasted corn from the vendors that line the perimeter; it's as much a public park ritual as a monument visit. On Republic Day in January, the surrounding boulevard becomes the parade route for India's biggest annual military and cultural procession, so expect road closures and heavy security if you're in Delhi that week.
+Don't plan a picnic: since July 2025, food, bags, bed sheets and pets haven't been allowed into the India Gate complex. On Republic Day in January, the surrounding boulevard becomes the parade route for India's biggest annual military and cultural procession, so expect road closures and heavy security if you're in Delhi that week.
 
 ## When to go
 
@@ -81,11 +81,11 @@ Delhi's climate makes timing matter more than usual. October through March bring
 
 ## How to visit like a local
 
-India Gate is one of Delhi's most visited landmarks, so don't expect solitude. The smart move is timing, not searching for a quiet corner that doesn't exist. Weekend evenings, especially Saturday and Sunday after 6pm, draw the thickest crowds; if you want space to actually see the carved names and take a clean photo, go on a weekday morning instead, when the lawns are still being watered and the vendors are just setting up.
+India Gate is one of Delhi's most visited landmarks, so don't expect solitude. The smart move is timing, not searching for a quiet corner that doesn't exist. Weekend evenings, especially Saturday and Sunday after 6pm, draw the thickest crowds; if you want space to take a clean photo, go on a weekday morning instead, when the lawns are still being watered and the vendors are just setting up.
 
-There's no entry fee and no ticket counter. You simply walk onto the lawns from Kartavya Path, so be wary of anyone approaching you claiming to sell tickets or offer a "guided entry". Vendors selling snacks, balloons, and photo services work the perimeter and expect cash in small denominations; haggle lightly and gently for anything beyond food. Wear shoes you can walk in, since the boulevard and lawns are far larger than they look in photos, and there's little shade before evening.
+There's no entry fee and no ticket counter. You simply walk up from Kartavya Path, so be wary of anyone approaching you claiming to sell tickets or offer a "guided entry". Vendors selling snacks, balloons, and photo services work the perimeter and expect cash in small denominations; haggle lightly and gently for anything beyond food. Wear shoes you can walk in, since the boulevard and lawns are far larger than they look in photos, and there's little shade before evening.
 
-Security checks are common near the canopy, particularly around Republic Day, so keep bags light and be patient with barricades. If you want the monument almost to yourself, an early weekday morning before the heat and crowds arrive is genuinely your best window.
+Security checks are common near the canopy, particularly around Republic Day, so be patient with barricades. If you want the monument almost to yourself, an early weekday morning before the heat and crowds arrive is genuinely your best window.
 
 ## Nearby to combine
 

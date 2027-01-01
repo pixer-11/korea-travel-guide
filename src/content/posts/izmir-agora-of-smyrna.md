@@ -41,7 +41,7 @@ tags:
 quickAnswer: The Agora of Smyrna, tucked into Izmir's Namazgah district in Konak, is the excavated marketplace of the Roman city rebuilt after a 178 AD earthquake, with a triple-arched basilica, a colonnaded courtyard, and vaulted cisterns you can still walk beneath. It opens at 8:30am every day and closes at 7pm from April to September and at 5:30pm from October to March. Give it 45–75 minutes, go in the morning before the sun climbs over the open courtyard, and pair it with the nearby Kemeraltı Bazaar and Kadifekale for a full half-day loop through old Izmir.
 faq:
   - q: How do I get to the Agora of Smyrna without a car?
-    a: Take the İZBAN or metro to Konak station, then walk about 15–20 minutes uphill through the edge of Kemeraltı Bazaar toward Namazgah; taxis and dolmuş minibuses also serve the area if you'd rather skip the walk.
+    a: Take the metro to Konak station, then walk about 15–20 minutes uphill through the edge of Kemeraltı Bazaar toward Namazgah; taxis and dolmuş minibuses also serve the area if you'd rather skip the walk.
   - q: How long should I plan to spend there?
     a: Most visitors spend 45 minutes to an hour, longer if you read the on-site information panels and explore the underground vaulted galleries in detail.
   - q: What's the best time of day to visit?
@@ -49,28 +49,28 @@ faq:
   - q: Is there an entrance fee and how do I pay?
     a: Yes, there's a ticketed entrance fee typical of Turkish state/municipal heritage sites; carry some cash as a backup alongside a card, since payment options can vary, and confirm current pricing before you go since it changes periodically.
   - q: What else is nearby worth combining with this visit?
-    a: Kemeraltı Bazaar is a short walk downhill for shopping and tea, the Izmir History and Art Museum holds statues excavated from this agora, and Kadifekale fortress overlooks the city from the hill above — all fit into a half-day loop.
+    a: Kemeraltı Bazaar is a short walk downhill for shopping and tea, and Kadifekale fortress overlooks the city from the hill above, so both fit into a half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 You come down off the busy Anafartalar Caddesi traffic, cut through a gap between low apartment blocks, and the ground just drops away, a sunken rectangle of grey-white stone, columns standing at odd heights, and suddenly the city noise thins out. That's the Agora of Smyrna, the Roman-era marketplace of ancient Smyrna, sitting several meters below the modern street grade of Konak because two thousand years of rebuilding simply buried it in place.
 
 ## Why it's worth the detour
 
-What survives isn't a reconstruction guess. It's the actual commercial and civic heart of the city, rebuilt by Emperor Marcus Aurelius after an earthquake flattened the earlier agora in 178 AD. You walk the north portico, where rows of stone arches once fronted shops, and duck into the vaulted basement galleries that supported the upper courtyard: cool, dim brick-vaulted corridors that feel more like a cistern than a marketplace, with water channels still visible in the floor.
+What survives isn't a reconstruction guess. It's the actual commercial and civic heart of the city, rebuilt by Emperor Marcus Aurelius after an earthquake flattened the earlier agora in 178 AD. You walk the western portico and its columns, and duck into the vaulted basement galleries that supported the upper courtyard: cool, dim brick-vaulted corridors that feel more like a cistern than a marketplace, with water channels still visible in the floor.
 
 Above ground, a triple-arched basilica facade is the single most photographed feature: three tall stone arches framing nothing but sky, with Roman inscriptions still legible on scattered fragments and column drums lying where they fell.
 
 ## Getting there
 
-The site sits in Namazgah, Konak, at Tarik Sarı Sokağı No:29, an easy walk from the harbor. From Konak Square or the Konak İZBAN/metro stop, it's roughly a 15–20 minute walk uphill through the edges of Kemeraltı Bazaar, or a short taxi/dolmuş ride if you'd rather skip the incline. Trace the route via Anafartalar Caddesi and you'll pass fabric stalls, spice vendors, and old coffeehouses before the bazaar noise suddenly gives way to the quiet, sunken ruin field.
+The site sits in Namazgah, Konak, at Tarik Sarı Sokağı No:29, an easy walk from the harbor. From Konak Square or the Konak metro stop, it's roughly a 15–20 minute walk uphill through the edges of Kemeraltı Bazaar, or a short taxi/dolmuş ride if you'd rather skip the incline. Trace the route via Anafartalar Caddesi and you'll pass fabric stalls, spice vendors, and old coffeehouses before the bazaar noise suddenly gives way to the quiet, sunken ruin field.
 
 ## What to see once inside
 
-Budget 45 minutes to an hour, more if you like reading site placards closely. Start at the basilica arches on the west side, then work along the northern stoa where column bases mark the old shop line. Descend into the underground vaults. Bring a phone flashlight, as lighting is minimal and the brickwork textures are worth a slow look.
+Budget 45 minutes to an hour, more if you like reading site placards closely. Start at the basilica arches on the north side, then work along the western stoa and its columns. Descend into the underground vaults. Bring a phone flashlight, as lighting is minimal and the brickwork textures are worth a slow look.
 
-Look for the carved marble fragments and inscribed blocks gathered along the walls; many were found in situ and simply left in place rather than moved to a museum case. The site connects historically (though not by a direct walking path) to Kadifekale, the hilltop fortress above the city, and to the Izmir History and Art Museum, which holds statuary excavated from this very agora, worth visiting before or after to see what once stood among these columns.
+Look for the carved marble fragments and inscribed blocks gathered along the walls; many were found in situ and simply left in place rather than moved to a museum case. The site connects historically (though not by a direct walking path) to Kadifekale, the hilltop fortress above the city.
 
 ## When to go
 

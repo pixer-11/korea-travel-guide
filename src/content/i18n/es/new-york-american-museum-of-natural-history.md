@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-american-museum-of-natural-history
-srcHash: 'b4f78dd30891'
+srcHash: '47b64544d424'
 title: 'Museo Americano de Historia Natural: guía de viaje de Nueva York'
 description: 'El Museo Americano de Historia Natural está en Central Park West con la calle 79, frente al parque, y conviene visitarlo entre semana, cuando hay menos gente, o justo a la apertura si solo puedes ir en fin de semana. 4.6★ (27.782 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Museo Americano de Historia Natural está en Central Park West con la calle 79, frente al parque. Lo mejor es visitarlo entre semana, cuando está más tranquilo, o justo a la apertura si solo dispones de un fin de semana. Calcula al menos tres horas, o media jornada si quieres recorrer con calma el Rose Center for Earth and Space y las salas de dinosaurios. Las tardes de fin de semana, entre el mediodía y las 5 de la tarde, son el momento de más aglomeración y conviene evitarlas; en cambio, las mañanas de fin de semana, justo a la apertura a las 10 de la mañana, son mucho más tranquilas.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Al doblar la esquina desde Central Park, el edificio se anuncia antes incluso de que cruces la calle: torreones de granito rosado, un arco ecuestre triunfal en la entrada y una fachada que recuerda más a una fortaleza que a un museo. Por dentro, la escala no deja de crecer. El Barosaurus erguido en el Theodore Roosevelt Rotunda es solo el comienzo: más allá se despliegan 45 salas repartidas en cuatro plantas, dedicadas a los dinosaurios, la vida marina, los orígenes humanos, las gemas y minerales, y la esfera del planetario, que parece flotar sin apoyo dentro de su cubo de cristal.
+Al doblar la esquina desde Central Park, el edificio se anuncia antes incluso de que cruces la calle: torreones de granito rosado, un arco triunfal en la entrada y una fachada que recuerda más a una fortaleza que a un museo. Por dentro, la escala no deja de crecer. El Barosaurus erguido en el Theodore Roosevelt Rotunda es solo el comienzo: más allá se despliegan 45 salas repartidas en cuatro plantas, dedicadas a los dinosaurios, la vida marina, los orígenes humanos, las gemas y minerales, y la esfera del planetario, que parece flotar sin apoyo dentro de su cubo de cristal.
 
 Este no es un museo para "pasar un rato". Es una inmersión sensorial total en la idea de escala: la ballena azul suspendida sobre el Milstein Hall of Ocean Life mide 29 metros de largo y resulta imposible de fotografiar bien, se mire desde donde se mire.
 

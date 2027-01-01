@@ -56,7 +56,7 @@ tags:
 quickAnswer: Spicy Salt HK is a late-night, no-frills spot in Yau Ma Tei/Jordan for salt-and-pepper style fried plates and cold beer, open 4pm to 4am (5am on weekends). It's quiet and roomy from 4pm–7pm on weekends. Go then to skip the 7pm–11pm crowd. Cash or a local mobile pay app is the norm; expect no English menu translations for every item, so point and ask.
 faq:
   - q: What's the best time to visit to avoid crowds?
-    a: Weekend afternoons between 4pm and 7pm are the quietest window in the forecast. Weekend evenings from 7pm to 11pm are the busiest. Try to avoid arriving then.
+    a: Weekend afternoons between 4pm and 7pm are the quietest window. Weekend evenings from 7pm to 11pm are the busiest. Try to avoid arriving then.
   - q: How do I get to Spicy Salt HK?
     a: It's at 31 Wai Ching St in Yau Ma Tei, a short walk from Jordan MTR Station (Tsuen Wan line), Exit A.
   - q: What should I order?
@@ -66,7 +66,7 @@ faq:
   - q: Is this a tourist spot or a local place?
     a: It's under-the-radar even within Jordan, drawing a mostly local, late-night crowd rather than tour groups.
 aiGenerated: true
-updatedDate: '2026-12-09'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -99,7 +99,7 @@ Portions are meant for sharing across a table, not plating solo. Order two or th
 
 This kitchen runs from 4pm to 4am most nights, and until 5am on Friday and Saturday, genuinely late-night territory, built for shift workers, clubbers, and anyone who's hungry after the MTR stops running.
 
-Weekend evenings get busy fast. The forecast quiet window is 4pm–7pm on weekends, and the crowd data flags 7pm–11pm as the peak crush to avoid if you want a table without a wait.
+Weekend evenings get busy fast. The quiet window is 4pm–7pm on weekends, and 7pm–11pm is the peak to avoid if you want a table without a wait.
 
 If you're after a calmer meal with room to actually hear your table talk, aim for that early weekend window, right after opening.
 
@@ -113,7 +113,7 @@ That's part of the appeal. You're eating where the neighborhood eats, at the hou
 
 ## How to visit like a local
 
-Skip the evening rush if you can: 7pm to 11pm on weekends is when it fills up, per the crowd forecast. Weekend afternoons, from 4pm to 7pm, are noticeably calmer.
+Skip the evening rush if you can: 7pm to 11pm on weekends is when it fills up. Weekend afternoons, from 4pm to 7pm, are noticeably calmer.
 
 - **Pay**: cash is safest to have on hand; some small Yau Ma Tei kitchens haven't fully switched to card or mobile pay, so don't rely on Apple Pay alone.
 - **Order**: point at what looks good if the menu isn't translated, salt-and-pepper dishes are usually labeled clearly enough to recognize by the fry style.

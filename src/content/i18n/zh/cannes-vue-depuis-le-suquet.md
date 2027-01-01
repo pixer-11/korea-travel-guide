@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: cannes-vue-depuis-le-suquet
-srcHash: '55dc92c8afd9'
+srcHash: 'd2291aa7aaa9'
 title: 苏凯山丘望景:戛纳旅行指南
-description: 登上戛纳老城区的山丘苏凯(Le Suquet),你将在拉卡斯特博物馆(Musée de La Castre)旁及其方形苏凯塔(Tour du Suquet)一带收获绝佳回报:整个戛纳湾尽收眼底。
-quickAnswer: 登上戛纳老城区的山丘苏凯(Le Suquet),你将在拉卡斯特博物馆(Musée de La Castre)旁及其方形苏凯塔(Tour du Suquet)一带收获绝佳回报:整个戛纳湾(Baie de Cannes)尽收眼底，拉克鲁瓦塞特大道(La Croisette)沿海岸线蜿蜿展开，莱兰群岛(Îles de Lérins)漂浮于海面之上，而埃斯特雷尔山地(Estérel massif)在日落时泛起红光。这里免费开放，从港口步行上山约需20-30分钟，清晨或日落前一小时人最少。
+description: 登上戛纳老城区的山丘苏凯(Le Suquet),你将在世界探索博物馆(Musée des explorations du monde)旁及其方形苏凯塔(Tour du Suquet)一带收获绝佳回报:整个戛纳湾尽收眼底。
+quickAnswer: 登上戛纳老城区的山丘苏凯(Le Suquet),你将在世界探索博物馆(Musée des explorations du monde)旁及其方形苏凯塔(Tour du Suquet)一带收获绝佳回报:整个戛纳湾(Baie de Cannes)尽收眼底，拉克鲁瓦塞特大道(La Croisette)沿海岸线蜿蜿展开，莱兰群岛(Îles de Lérins)漂浮于海面之上，而埃斯特雷尔山地(Estérel massif)在日落时泛起红光。这里免费开放，从港口步行上山约需10-15分钟，清晨或日落前一小时人最少。
 faq:
   - q: 如何前往苏凯(Le Suquet)观景点?
     a: 从老港(Vieux Port)或戛纳火车站出发，沿Rue Saint-Antoine或Rue du Suquet步行上山——大约10-15分钟，途中多为石阶和鹅卵石小路，最终到达苏凯塔(Tour du Suquet)旁的拉卡斯特广场(Place de la Castre)。
   - q: 观赏这处景色需要门票吗?
-    a: 不需要，拉卡斯特博物馆(Musée de La Castre)周边的露台和广场都是开放的公共空间。只有想进入博物馆本身参观时才需要付费。
+    a: 不需要，世界探索博物馆(Musée des explorations du monde)周边的露台和广场都是开放的公共空间。只有想进入博物馆本身参观时才需要付费。
   - q: 什么时候前往人最少?
     a: 清晨或日落前一小时通常最为安静;7月和8月的正午时段则会有更多做老城环线游览的游客。
   - q: 应该在这里停留多长时间?
@@ -20,7 +20,7 @@ faq:
 
 ## 为何是这个观景点，而非其他
 
-戛纳有不少明信片般的取景角度，但几乎都是从海平面高度、沿着海滩平视拍摄的。苏凯的景色则不同——你是在*俯视*整座城市——从老城区最高点出发，越过拉卡斯特博物馆(Musée de La Castre)带垛口的塔楼，越过一片红瓦屋顶，越过节日宫(Palais des Festivals)的圆顶，望向海湾对面的莱兰群岛(Îles de Lérins)。你能一眼看清戛纳的地理格局：这座城市有多紧凑，山丘如何环抱着港湾，以及为何云层从埃斯特雷尔山地(Estérel)散去时，这里的光线会变化得如此之快。
+戛纳有不少明信片般的取景角度，但几乎都是从海平面高度、沿着海滩平视拍摄的。苏凯的景色则不同——你是在*俯视*整座城市——从老城区最高点出发，越过世界探索博物馆(Musée des explorations du monde)带垛口的塔楼，越过一片红瓦屋顶，越过节日宫(Palais des Festivals)的圆顶，望向海湾对面的莱兰群岛(Îles de Lérins)。你能一眼看清戛纳的地理格局：这座城市有多紧凑，山丘如何环抱着港湾，以及为何云层从埃斯特雷尔山地(Estérel)散去时，这里的光线会变化得如此之快。
 
 ## 如何前往
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: khiva-toshhovli-palace
-srcHash: '99b4707aeb43'
+srcHash: 'a7c74acaeb2d'
 title: 'Palacio de Toshhovli: Guía de Viaje de Jiva (4,7★)'
 description: 'El Palacio de Toshhovli se encuentra dentro de Ichan-Qala, la ciudad amurallada de Jiva, a cinco minutos a pie de la ciudadela de Kunya-Ark. 4,7★ (606 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Palacio de Toshhovli se encuentra dentro de Ichan-Qala, la ciudad amurallada de Jiva, a cinco minutos a pie de la ciudadela de Kunya-Ark. Construido entre 1830 y 1840 por el kan Allakuli, recibe menos visitantes que los sitios más famosos de Jiva a pesar de su tamaño, así que conviene ir a media mañana o al final de la tarde y reservar entre 45 y 60 minutos. La entrada suele estar incluida en el ticket combinado de museos de Ichan-Qala, que se vende en las puertas.
 faq:
   - q: ¿Cuánto tiempo debería reservar para visitar el Palacio de Toshhovli?
-    a: Calcula entre 45 y 60 minutos para ver los dos patios, la sala del trono y las salas del museo de artesanía sin apuros.
+    a: Calcula entre 45 y 60 minutos para ver los patios, la sala del trono y las salas del museo de artesanía sin apuros.
   - q: ¿La entrada está incluida en el ticket general de Jiva?
     a: 'Sí: Ichan-Qala vende un ticket combinado de museos en sus puertas principales que normalmente incluye Toshhovli junto con la mayoría de los demás monumentos de la ciudad vieja. Cómpralo en la puerta en lugar de buscar una taquilla independiente.'
   - q: ¿Cuál es el mejor momento del día para visitarlo?
@@ -15,12 +15,12 @@ faq:
   - q: ¿Cómo se llega a Toshhovli desde fuera de Jiva?
     a: Se puede volar o tomar el tren hasta Urgench, y luego un taxi de unos 30-40 minutos hasta Jiva. Una vez dentro de las murallas de Ichan-Qala, es un corto paseo al este de la ciudadela de Kunya-Ark.
   - q: ¿Qué más hay cerca para combinar con la visita?
-    a: La ciudadela de Kunya-Ark está a dos minutos, y la Mezquita de Juma, con sus columnas de madera talladas, se encuentra a un corto paseo dentro de las mismas murallas de la ciudad vieja.
+    a: La ciudadela de Kunya-Ark está a unos cinco minutos, y la Mezquita de Juma, con sus columnas de madera talladas, se encuentra a un corto paseo dentro de las mismas murallas de la ciudad vieja.
 ---
 
 ## Por qué Toshhovli destaca
 
-Uno espera encontrar otra fortaleza de adobe. En cambio, se topa con 150 habitaciones distribuidas alrededor de dos patios, revestidas de suelo a techo en azules y dorados que tardaron casi una década en completarse.
+Uno espera encontrar otra fortaleza de adobe. En cambio, se topa con más de 150 habitaciones distribuidas alrededor de tres patios principales (el del harén, el de recepción y el de justicia), revestidas de suelo a techo en azules y dorados que tardaron casi una década en completarse.
 
 El kan Allakuli lo mandó construir en la década de 1830 porque la antigua ciudadela de Kunya-Ark le resultaba demasiado pequeña para su familia y su administración. Quería algo que proclamara la riqueza de Jiva ante cualquier enviado que la visitara. Al entrar, se entiende de inmediato por qué los lugareños lo apodaron la "Casa de Piedra" —toshhovli—, aunque bajo el revestimiento de cerámica los muros sean en realidad de adobe.
 
@@ -57,8 +57,8 @@ Compra el ticket combinado de Ichan-Qala en cualquiera de las puertas principale
 - Lleva calcetines que no te importe mostrar, ya que en algunas salas piden quitarse los zapatos, aunque no en todas.
 - Visita antes o después de las dos franjas de mayor afluencia de autobuses turísticos (media mañana y última hora de la tarde) para disfrutar de un recorrido más tranquilo.
 
-El error que cometen la mayoría de quienes visitan Toshhovli por primera vez es tratarlo como una parada fotográfica de cinco minutos, por ser "un palacio más" en el mapa. En realidad, recompensa una mirada pausada: solo el trabajo de azulejería ya justifica recorrer ambos patios dos veces, una para la vista general y otra de cerca.
+El error que cometen la mayoría de quienes visitan Toshhovli por primera vez es tratarlo como una parada fotográfica de cinco minutos, por ser "un palacio más" en el mapa. En realidad, recompensa una mirada pausada: solo el trabajo de azulejería ya justifica recorrer los patios dos veces, una para la vista general y otra de cerca.
 
 ## Qué combinar con la visita
 
-La ciudadela de Kunya-Ark está a dos minutos a pie y ofrece un contraste más antiguo y tosco frente al refinamiento de Toshhovli. El bosque de columnas de madera talladas de la Mezquita de Juma y el minarete de Islom Hoja se encuentran también dentro de las murallas de Ichan-Qala, y se pueden combinar fácilmente en un recorrido a pie de medio día.
+La ciudadela de Kunya-Ark está a cinco minutos a pie y ofrece un contraste más antiguo y tosco frente al refinamiento de Toshhovli. El bosque de columnas de madera talladas de la Mezquita de Juma y el minarete de Islom Hoja se encuentran también dentro de las murallas de Ichan-Qala, y se pueden combinar fácilmente en un recorrido a pie de medio día.

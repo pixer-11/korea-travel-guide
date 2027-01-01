@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: koh-rong-long-beach
-srcHash: '7cb2c23759a9'
+srcHash: '2a87a457c74c'
 title: 'Long Beach: guía de viaje de Koh Rong (4,7★)'
-description: 'Long Beach (también llamada Sok San Beach) es la franja de siete kilómetros de arena blanca en el lado occidental de Koh Rong, a la que se llega en barco hasta la aldea de Sok San o por una pista accidentada en tuk-tuk o moto que cruza la isla. 4,7★ (231 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'Long Beach (también llamada Sok San Beach) es la franja de siete kilómetros de arena blanca en el lado occidental de Koh Rong, a la que se llega en barco hasta la aldea de Sok San o por una pista accidentada en tuk-tuk o moto que cruza la isla. Es más tranquila y está mucho menos desarrollada que las playas junto al muelle de Koh Touch, así que conviene ir por el paseo, la puesta de sol y la arena casi vacía, más que por la vida nocturna. Reserva medio día o un día completo, y lleva efectivo, agua y algo para hacer sombra: pasada la primera franja apenas hay infraestructura.'
+description: 'Long Beach (también llamada Sok San Beach) es la franja de siete kilómetros de arena blanca en el lado occidental de Koh Rong, a la que se llega en barco hasta la aldea de Sok San o cruzando la isla en tuk-tuk o moto. 4,7★ (231 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: 'Long Beach (también llamada Sok San Beach) es la franja de siete kilómetros de arena blanca en el lado occidental de Koh Rong, a la que se llega en barco hasta la aldea de Sok San o cruzando la isla en tuk-tuk o moto. Es más tranquila y está mucho menos desarrollada que las playas junto al muelle de Koh Touch, así que conviene ir por el paseo, la puesta de sol y la arena casi vacía, más que por la vida nocturna. Reserva medio día o un día completo, y lleva efectivo, agua y algo para hacer sombra: pasada la primera franja apenas hay infraestructura.'
 faq:
   - q: ¿Cómo se llega a Long Beach desde Sihanoukville?
-    a: Toma una lancha rápida desde el puerto de Sihanoukville hasta Koh Rong y, una vez allí, cruza en barco o por la pista de moto hasta la aldea de Sok San, en el lado occidental de la isla, donde se encuentra Long Beach.
+    a: Toma una lancha rápida desde el puerto de Sihanoukville hasta Koh Rong y, una vez allí, cruza en barco o en moto hasta la aldea de Sok San, en el lado occidental de la isla, donde se encuentra Long Beach.
   - q: ¿Long Beach y Sok San Beach son la misma playa?
     a: 'Sí: los locales y las pensiones usan ambos nombres para referirse a la misma franja de siete kilómetros de arena frente a la aldea de Sok San.'
   - q: ¿Cuánto tiempo conviene dedicarle a Long Beach?
@@ -31,10 +31,10 @@ Long Beach se encuentra en el lado occidental de Koh Rong, frente a la aldea de 
 Desde Koh Touch, las opciones incluyen:
 
 - Un traslado en lancha larga (long-tail) o rápida bordeando la costa hasta Sok San (la opción más veloz, que suele organizarse a través de la pensión)
-- Un mototaxi o una moto de alquiler por la pista de tierra central de la isla, pintoresca pero irregular, sobre todo después de la lluvia
+- Un mototaxi o una moto de alquiler en un recorrido pintoresco a través de la isla
 - Una excursión guiada en tuk-tuk, habitual entre quienes hacen una visita de un día desde Koh Touch
 
-Aquí no existe una red de carreteras pavimentadas, así que conviene calcular tiempo extra para cualquier trayecto por tierra.
+Conviene calcular tiempo extra para cualquier trayecto por tierra.
 
 ## Qué ver y hacer
 

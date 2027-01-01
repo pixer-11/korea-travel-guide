@@ -39,7 +39,7 @@ tags:
 quickAnswer: Hac Sa Park sits on Estrada Nova de Hac Sa in Coloane, Macau, directly behind Hac Sa Beach, the black-sand beach that gives the area its name. The grounds are open around the clock, and the easiest way in is a public bus from the Macau Peninsula, Taipa or Cotai to the Hac Sa Beach stop. Plan on half a day if you'll combine lawns, beach and a meal nearby, and check pool and facility hours separately before you go.
 faq:
   - q: How do I get to Hac Sa Park by public transport?
-    a: Take a bus to the Hac Sa Beach stop on Coloane. Routes 25 and 26A have long served it from the Peninsula, Taipa and Cotai. Check the DSAT website for current routes. The park is right behind the beach.
+    a: Take a bus to the Hac Sa Beach stop on Coloane. Routes 21A and 26A run there from the Peninsula, Taipa and Cotai. Check the DSAT website for current routes. The park is right behind the beach.
   - q: Is Hac Sa Park open at night?
     a: The grounds are open around the clock, every day. The swimming pool and other facilities keep their own shorter hours, so check those before you go. Most people visit in daylight.
   - q: When is the best time of year to visit?
@@ -50,7 +50,7 @@ faq:
     a: Hac Sa Beach is next door and Fernando's restaurant is at the end of the beach. Cheoc Van Beach and Coloane Village, with the Chapel of St. Francis Xavier and Lord Stow's Bakery, are a short bus ride west.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Shade first, sea second
@@ -72,7 +72,7 @@ Because it's not a big-ticket sight, Hac Sa Park stays quieter than most of Maca
 
 ## Getting out to Coloane
 
-Public buses do the job. Several routes run from the Macau Peninsula and Taipa down through Cotai to Coloane and stop at Hac Sa Beach. Route 25 and route 26A are the long-standing options, and you can check current routes on the Macau transport bureau's (DSAT) site before you set out.
+Public buses do the job. Several routes run from the Macau Peninsula and Taipa down through Cotai to Coloane and stop at Hac Sa Beach. Routes 21A and 26A both go there, and you can check current routes on the Macau transport bureau's (DSAT) site before you set out.
 
 From the stop, the park and the beach are right in front of you. A taxi from Cotai is quick too. Getting one back from Hac Sa can mean a wait, though, so many people simply ride the bus home. The address to show a driver is Estrada Nova de Hac Sa.
 

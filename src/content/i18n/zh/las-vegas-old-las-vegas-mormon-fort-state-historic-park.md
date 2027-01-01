@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: las-vegas-old-las-vegas-mormon-fort-state-historic-park
-srcHash: '681eaf729226'
+srcHash: '3cbf019699e4'
 title: 拉斯维加斯摩门堡州立历史公园（Old Las Vegas Mormon Fort State Historic Park）旅行指南
 description: 拉斯维加斯摩门堡州立历史公园位于市中心（downtown）以北不远的500 E Washington Ave，是内华达州现存最古老的非原住民建筑——一段建于1855年的土坯墙，被保存在一座小型游客中心兼户外博物馆内。4.6星（850条评价）。看看游客怎么说，附开放时间与游览贴士。
-quickAnswer: 拉斯维加斯摩门堡州立历史公园位于市中心以北不远的500 E Washington Ave，是内华达州现存最古老的非原住民建筑——一段建于1855年的土坯墙，被完好保存在一座小型游客中心兼户外博物馆里。建议预留45分钟到1小时游览时间，最好选在周二到周五的上午，趁沙漠还没热起来时前往，还可以顺路去附近的泉水保护区（Springs Preserve）走走，或者到市中心的弗里蒙特街（Fremont Street）逛逛。这是一处轻松惬意、很适合顺路加入拉斯维加斯行程的小景点，不是能耗上一整天的目的地。
+quickAnswer: 拉斯维加斯摩门堡州立历史公园位于市中心以北不远的500 E Washington Ave，是内华达州现存最古老的非原住民建筑——一段建于1855年的土坯墙，被完好保存在一座小型游客中心兼户外博物馆里。建议预留45分钟到1小时游览时间，最好选在周二到周五的上午，趁沙漠还没热起来时前往，还可以开一小段车去泉水保护区（Springs Preserve），或者到市中心的弗里蒙特街（Fremont Street）逛逛。这是一处轻松惬意、很适合顺路加入拉斯维加斯行程的小景点，不是能耗上一整天的目的地。
 faq:
   - q: 参观拉斯维加斯摩门堡（Old Las Vegas Mormon Fort）应该预留多少时间？
     a: 大约45分钟到1小时就足够了，能看完游客中心的展览，再走完户外的小庭院和土坯墙。

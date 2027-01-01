@@ -47,7 +47,7 @@ faq:
     a: The paths are steep and uneven, and they get slippery in the rain, so wear shoes with good grip. Wheelchair and pushchair access beyond the lower areas is difficult. The summit is exposed to the wind, so bring a warm layer.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A city of the dead on a hill
@@ -62,7 +62,7 @@ Above everything stands the John Knox monument. The column was put up in 1825, b
 
 Worth tracking down as you climb:
 
-- **The Monteath Mausoleum**, a round, domed tomb that stands out from the rows of obelisks.
+- **The Monteath Mausoleum**, a large, tiered, eight-sided tomb in neo-Norman style that stands out from the rows of obelisks.
 - **The Egyptian Vaults**, set into the slope near the lower paths.
 - **The Alexander McCall headstone**, an early design by Charles Rennie Mackintosh, in the form of a Celtic cross.
 - **Monuments by Alexander "Greek" Thomson**, the city's other great Victorian architect.

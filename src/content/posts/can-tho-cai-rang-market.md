@@ -58,21 +58,21 @@ faq:
   - q: How long should I spend at the market?
     a: Budget 2-3 hours round trip from Ninh Kieu wharf, including time drifting through the market itself. Many trips also add a short detour into narrower canals for a quieter, slower contrast.
   - q: Is Cai Rang crowded with tourists?
-    a: It stays relatively under-the-radar compared to markets nearer Ho Chi Minh City, and is still primarily a working wholesale market. Weekdays are calmer than weekends, when more group tours arrive.
+    a: 'It is much smaller than it once was: many of its boats carry visitors or sell them food and fruit, though some wholesale trade goes on. Weekdays are calmer than weekends, when more group tours arrive.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Cai Rang is worth the early wake-up
 
-The alarm goes off absurdly early, and that's the point. Cai Rang is a working wholesale market, not a staged photo-op, and by mid-morning the boats have already sold off and scattered.
+The alarm goes off absurdly early, and that's the point. Cai Rang still has real wholesale trade, though many visitor boats share the river, and by mid-morning the boats have already sold off and scattered.
 
 You're floating on the Can Tho River, roughly 6km from the city center. Wooden boats stacked with pineapples, watermelons, dragon fruit and jackfruit jostle for space, engines puttering, hulls knocking gently against each other.
 
 ## Getting there
 
-Most visitors start at Ninh Kieu wharf, Can Tho's main riverfront dock. From there, small motorized boats take about 30-45 minutes up the Can Tho River to reach the market.
+Most visitors start at Ninh Kieu wharf, Can Tho's main riverfront dock. From there, small motorized boats take about 30-45 minutes up the Can Tho River to reach the market. Don't plan on boarding at the Cai Rang floating market's own pier: passenger pick-up there was suspended from 22 February 2026 until further notice.
 
 - Book through your hotel or homestay the night before, most arrange a boat and driver
 - Independent travelers can negotiate directly with boatmen at Ninh Kieu, though prices vary with bargaining skill
@@ -87,7 +87,7 @@ This system is called "bẹo," and it's essentially a floating billboard, unique
 
 Smaller boats weave between the big wholesale vessels selling breakfast: iced coffee poured over crushed ice, bowls of hủ tiếu (rice noodle soup) ladled straight from a floating kitchen, and sticky rice wrapped in banana leaf. Buy your coffee from the boat itself. It's part of the experience, not just a snack.
 
-Look past the produce boats too. Some vendors sell fuel, hardware, even karaoke machines rigged onto their decks, a reminder this is a full floating economy, not a tourist set piece.
+Look past the produce boats too. Some vendors sell fuel, hardware, even karaoke machines rigged onto their decks, a reminder of how much was once traded on the water.
 
 ## When to go
 
@@ -97,7 +97,7 @@ By 8:30 or 9am, many vendors have already sold their stock and headed home, leav
 
 ## How to visit like a local
 
-Cai Rang isn't overrun the way markets closer to Ho Chi Minh City can be, and locals still use it for actual wholesale trade, not tourist theater.
+A few habits make the morning on the water easier.
 
 - Bring small Vietnamese dong notes, vendors sell fresh fruit and coffee for a few thousand dong at a time, and nobody wants to make change from a large bill on a rocking boat
 - Skip the negotiation drama over your ride, agree on a price with your boatman before departing, whether from a hotel or independently at the wharf
@@ -107,4 +107,4 @@ Cai Rang isn't overrun the way markets closer to Ho Chi Minh City can be, and lo
 
 Combine the market with a slow paddle through the narrower canals nearby, where sampan boats thread past stilt houses and fruit orchards. A quieter contrast to the open-water bustle of Cai Rang itself. Many boat operators build this into the return trip without extra charge, so ask before you set off.
 
-Give yourself the full morning. Rushing the visit means missing the transition from dead-of-night wholesale chaos to the gentler retail hours when the market softens into something closer to a floating breakfast stop.
+Give yourself the full morning. Rushing the visit means missing the transition from early wholesale trading to the gentler retail hours when the market softens into something closer to a floating breakfast stop.

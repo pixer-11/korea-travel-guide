@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: macau-peninsula-wong-chi-kei
-srcHash: '5c5d11a346af'
+srcHash: 'd4b237f906d5'
 title: 'Wong Chi Kei: dónde comer en la península de Macao (4.1★)'
 description: En la Rua de Cinco de Outubro, en la península de Macao, Wong Chi Kei sirve fideos cantoneses a precios económicos. Con 4.1★ y 285 reseñas, le contamos qué opinan los visitantes, su horario y algunos consejos.
 quickAnswer: En la Rua de Cinco de Outubro, en la península de Macao, se encuentra Wong Chi Kei, una casa de fideos cantonesa de precios económicos. Lo más recomendable son los fideos con wonton, los fideos secos con huevas de gamba o un cuenco de congee. Abre todos los días de 10 a. m. a medianoche, así que sirve tanto para un almuerzo temprano como para una cena tardía después de recorrer las calles antiguas que se extienden al oeste de la plaza del Senado (Largo do Senado).
@@ -13,16 +13,16 @@ faq:
   - q: ¿Cómo se llega a Wong Chi Kei en la Rua de Cinco de Outubro?
     a: Está a un breve paseo al oeste de la plaza del Senado, cerca de la Rua das Estalagens y la Rua da Felicidade. Como el metro ligero no da servicio a esta zona, lo mejor es ir andando desde el centro o tomar un taxi con la dirección por escrito.
   - q: ¿Es el mismo Wong Chi Kei que el de la plaza del Senado?
-    a: Pertenece a la misma marca de fideos, pero se trata de otro local, situado en la Rua de Cinco de Outubro, entre las calles más antiguas que bajan hacia el Puerto Interior.
+    a: 'Pertenece a la misma marca de fideos, y este local de la Rua de Cinco de Outubro, entre las calles más antiguas que bajan hacia el Puerto Interior, es el más antiguo: abrió en 1959, y el de la plaza del Senado llegó después, en 2000.'
   - q: ¿Cuánto tiempo hay que reservar para comer aquí?
     a: Entre 20 y 30 minutos, aproximadamente. En las casas de fideos sirven rápido, así que la comida encaja sin dificultad en un paseo por el casco antiguo.
 ---
 
 ## Un nombre con mucha historia en el mundo del fideo
 
-En Macao, el nombre de Wong Chi Kei no necesita presentación. La marca nació en los años cuarenta como un puesto de fideos en Cantón (Guangzhou) y más tarde se trasladó a Macao. Su fama se debe a unos fideos de huevo muy elásticos y a unos wonton pequeños y bien cargados de gamba.
+En Macao, el nombre de Wong Chi Kei no necesita presentación. La familia abrió su tienda de fideos en Dongguan en 1946 y en 1959 se instaló en la Rua de Cinco de Outubro, en Macao. Su fama se debe a unos fideos de huevo muy elásticos y a unos wonton pequeños y bien cargados de gamba.
 
-Su local más conocido está frente a la plaza del Senado. Este, en cambio, ocupa el número 51 de la Rua de Cinco de Outubro, una calle comercial con vida de barrio en la parte occidental y más antigua de la península. Acumula muchas menos reseñas que los grandes nombres de los alrededores, pero quienes dan con él lo puntúan bien de forma constante.
+Su local más conocido está frente a la plaza del Senado. Este, en el número 51 de la Rua de Cinco de Outubro, es el local original de Macao y está en una calle comercial con vida de barrio, en la parte occidental y más antigua de la península.
 
 ## Qué llega a la mesa
 

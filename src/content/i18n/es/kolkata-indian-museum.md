@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: kolkata-indian-museum
-srcHash: 'e52aafb8416d'
+srcHash: '3b1af8888f47'
 title: 'Museo Indio: Guía de viaje de Calcuta (4,5★)'
 description: 'El Museo Indio, en Jawaharlal Nehru Road, es el museo más antiguo y más grande de Asia, y merece dos o tres horas de visita por su momia egipcia, su colección de meteoritos y su esqueleto de ballena. 4,5★ (58.904 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo Indio, en Jawaharlal Nehru Road, es el museo más antiguo y más grande de Asia, y merece dos o tres horas de visita por su momia egipcia, su colección de meteoritos y su esqueleto de ballena. Abre de 10:00 a 18:00 todos los días excepto los lunes. Conviene llegar justo a la apertura, sobre todo los fines de semana, ya que las aglomeraciones aumentan rápido entre las 12:00 y las 18:00; el momento más tranquilo es entre las 10:00 y las 11:00.
+quickAnswer: El Museo Indio, en Jawaharlal Nehru Road, es el museo más antiguo y más grande de Asia, y merece dos o tres horas de visita por su momia egipcia, su colección de meteoritos y su esqueleto de ballena. Normalmente abre de 10:00 a 18:00 todos los días excepto los lunes. Conviene llegar justo a la apertura, sobre todo los fines de semana, ya que las aglomeraciones aumentan rápido entre las 12:00 y las 18:00; el momento más tranquilo es entre las 10:00 y las 11:00.
 faq:
   - q: ¿Cuánto tiempo debo reservar para el Museo Indio?
     a: Calcule entre dos y tres horas para recorrer bien las galerías principales, incluidos la momia, el esqueleto de ballena y la sala de geología.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre de 10:00 a 18:00 de martes a domingo, y permanece cerrado todo el lunes.
+    a: Abre de 10:00 a 18:00 de martes a domingo, y permanece cerrado todo el lunes y algunos días festivos.
   - q: ¿Cuándo hay menos aglomeración?
     a: Los fines de semana, el momento más tranquilo es entre las 10:00 y las 11:00, justo después de la apertura. A partir del mediodía las aglomeraciones aumentan de forma constante y se mantienen fuertes hasta el cierre, a las 18:00.
   - q: ¿Cómo se llega en transporte público?
@@ -31,12 +31,12 @@ El edificio en sí es una construcción colonial de estilo italianizante que env
 Lo más destacado, por orden de prioridad:
 - La galería de la momia egipcia, generalmente la mayor atracción para familias y grupos escolares
 - La sala de geología y meteoritos, que incluye fragmentos de meteorito de buen tamaño
-- Las secciones egipcia y de arte, con textiles, bronces y miniaturas mogolas (el museo indica que su galería de antropología cultural está cerrada por renovación)
+- Las secciones egipcia y de arte, con textiles, bronces y miniaturas mogolas
 - La sala de esqueletos, con un esqueleto completo de ballena colgado del techo
 
 Conviene reservar al menos dos horas, o cerca de tres si se quieren leer detenidamente los carteles explicativos.
 
-Las galerías de Bharhut, Gandhara, Numismática, Evolución y Cultura Humanas, Siwalik y Long Archaeology permanecen cerradas por el momento y aún no se han anunciado las fechas de reapertura.
+Las galerías de Bharhut, Gandhara, Numismática, Evolución y Cultura Humanas, Siwalik y Long Archaeology permanecen cerradas por el momento y aún no se han anunciado las fechas de reapertura. Las galerías de Antropología Cultural y de Prehistoria y Protohistoria también están cerradas, por renovación.
 
 ## Cómo llegar
 
@@ -46,7 +46,7 @@ Los taxis amarillos y las aplicaciones de transporte (Ola, Uber) abundan en esta
 
 ## Cuándo ir
 
-El museo cierra los lunes, así que conviene tenerlo en cuenta al planificar la visita. El resto de los días abre de 10:00 a 18:00, aunque la taquilla suele cerrar antes que las galerías.
+El museo cierra los lunes y algunos días festivos, así que conviene consultar las fechas en su web antes de ir. El resto de los días abre de 10:00 a 18:00, aunque la taquilla suele cerrar antes que las galerías.
 
 Los fines de semana se llenan rápido: las aglomeraciones aumentan de forma constante desde el mediodía y se mantienen intensas hasta el cierre, a las 18:00. Si la visita es en sábado o domingo, conviene llegar en la franja más tranquila, entre las 10:00 y las 11:00, justo después de la apertura, antes de que los grupos escolares y las familias llenen los pasillos.
 

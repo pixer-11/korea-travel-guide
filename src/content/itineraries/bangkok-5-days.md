@@ -73,7 +73,7 @@ itinerary:
           transit: false
       - slug: bangkok-piscari
         slot: evening
-        why: Book a rooftop table for dinner after drinks at The NORM. Share Mediterranean dishes such as grilled octopus and cured ocean trout.
+        why: Book a rooftop table for dinner after drinks at The NORM. Share a few Mediterranean plates around the table.
         dwellMin: 60
         walkToNext: null
     rainSwapSlug: bangkok-khao-san-sek

@@ -42,18 +42,19 @@ tags:
   - "local market"
 quickAnswer: "Oton Public Market sits on Mabini Street in the town centre of Oton, Iloilo, a short jeepney ride west of Iloilo City. It opens every day from 5:00 AM to 6:00 PM, and the hours just after opening are when the fish and produce are freshest. Plan on 45 minutes to an hour, bring small bills, and walk over to the town plaza and church afterwards."
 faq:
-  - q: "What are Oton Public Market's opening hours?"
-    a: "It's open every day, Monday through Sunday, from 5:00 AM to 6:00 PM. Some stalls, especially in the fish section, sell out and close before 6:00 PM."
-  - q: "How do I get to Oton Public Market from Iloilo City?"
-    a: "Take a jeepney with 'Oton' on its signboard from the Molo or Mandurriao side of the city. Ask to be dropped at the palengke or plaza in the town centre. Grab cars and taxis also make the trip."
-  - q: "What is the best time to visit?"
-    a: "Come early, soon after the 5:00 AM opening, for the freshest seafood and the widest choice. Mid-morning works fine if you're just browsing and snacking."
-  - q: "How long should I spend there?"
-    a: "Allow 45 minutes to an hour for the market. Add another hour if you also want to walk to the town plaza and St. Bartholomew Parish Church nearby."
-  - q: "Do vendors accept cards?"
-    a: "Mostly no. Bring small peso bills and coins. A few stalls may take GCash, but cash is the safe bet."
+  - q: What are Oton Public Market's opening hours?
+    a: It's open every day, Monday through Sunday, from 5:00 AM to 6:00 PM. Some stalls, especially in the fish section, sell out and close before 6:00 PM.
+  - q: How do I get to Oton Public Market from Iloilo City?
+    a: Take a jeepney with 'Oton' on its signboard from the Molo or Mandurriao side of the city. Ask to be dropped at the palengke or plaza in the town centre. Grab cars and taxis also make the trip.
+  - q: What is the best time to visit?
+    a: Come early, soon after the 5:00 AM opening, for the freshest seafood and the widest choice. Mid-morning works fine if you're just browsing and snacking.
+  - q: How long should I spend there?
+    a: Allow 45 minutes to an hour for the market. Add another hour if you also want to walk to the town plaza and the Immaculate Conception Parish Church nearby.
+  - q: Do vendors accept cards?
+    a: Mostly no. Bring small peso bills and coins. A few stalls may take GCash, but cash is the safe bet.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## A town market on Mabini Street
@@ -105,6 +106,6 @@ If you're only browsing and eating, mid-morning is fine. Start with a snack of k
 
 ## Around the plaza afterwards
 
-The market is a few minutes from the town plaza and the Parish Church of St. Bartholomew. The town has deep roots: Oton was one of the earliest Spanish-era settlements on Panay. It is also where the gold Oton Death Mask was dug up. The mask dates from before the Spanish arrived and is now held by the National Museum of the Philippines.
+The market is a few minutes from the town plaza and the Immaculate Conception Parish Church. The town has deep roots: Oton was one of the earliest Spanish-era settlements on Panay. It is also where the gold Oton Death Mask was dug up. The mask dates from before the Spanish arrived and is now held by the National Museum of the Philippines.
 
 To make a half day of it, pair the market with the church and plaza. Then head back into Iloilo City for lunch, or carry on west along the coast towards Tigbauan and Miagao. Miagao Church is a UNESCO World Heritage Site.

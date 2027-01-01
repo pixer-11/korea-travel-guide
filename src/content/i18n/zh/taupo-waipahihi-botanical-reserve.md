@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: taupo-waipahihi-botanical-reserve
-srcHash: 'a841841cc19a'
+srcHash: '0a37b8321df2'
 title: 怀帕希希植物保护区：陶波旅行指南（4.6★）
 description: 怀帕希希植物保护区（Waipahihi Botanical Reserve）位于Hyde Avenue与Shepherd Road交会处，坐落在湖滨小区怀帕希希（Waipahihi）上方的山坡上，从陶波市中心往南开车不远即到。评分4.6★（579条评价），本文汇总游客评价、开放时间和游览贴士。
-quickAnswer: 怀帕希希植物保护区（Waipahihi Botanical Reserve）位于Hyde Avenue与Shepherd Road交会处，坐落在湖滨小区怀帕希希（Waipahihi）上方的山坡上，从陶波市中心往南开车不远即到。园区不收门票，随意捐款即可入内。这里有步道、野餐桌，还能看到不少珍稀开花植物，春季花开最盛。建议预留一到两个小时，出发前请先查好最新开放时间。
+quickAnswer: 怀帕希希植物保护区（Waipahihi Botanical Reserve）位于Hyde Avenue与Shepherd Road交会处，坐落在湖滨小区怀帕希希（Waipahihi）上方的山坡上，从陶波市中心往南开车不远即到。园区免费开放，欢迎捐款。这里有步道、野餐桌，还能看到不少珍稀开花植物，春季花开最盛。建议预留一到两个小时，出发前请先查好最新开放时间。
 faq:
   - q: 怀帕希希植物保护区具体在哪里？
     a: 地址是Hyde Avenue与Shepherd Road路口，Waipahihi, Taupō 3330。保护区就在Lake Terrace上方的山坡上，从镇中心往南开车不远即到。
@@ -13,14 +13,14 @@ faq:
   - q: 需要玩多久？
     a: 走完一圈环形步道约需一小时。如果想在步道旁的野餐桌吃顿野餐，就留出两小时。
   - q: 需要买票吗？
-    a: 不需要。入园全凭自愿捐款，金额随意，投进入口处的捐款箱就行。
+    a: 不需要。入园免费，欢迎向负责照料保护区的志愿者协会捐款。
   - q: 附近还有什么可去？
     a: 下山就是Lake Terrace和热水海滩（Hot Water Beach）一带的湖岸。沿湖往北开几分钟，就到陶波镇中心。
 ---
 
 ## 从Lake Terrace上山
 
-从湖滨公路拐进去，沿着住宅区的街道一路往上，房子渐渐稀疏起来。到了Hyde Avenue与Shepherd Road的交会处，就是保护区的入口。这里没有售票亭，入园全凭捐款，直接走进去就行。
+从湖滨公路拐进去，沿着住宅区的街道一路往上，房子渐渐稀疏起来。到了Hyde Avenue与Shepherd Road的交会处，就是保护区的入口。这里没有售票亭，直接走进去就行。
 
 整座花园铺展在陶波湖上方的山坡上，所以园内的小路高低起伏，很少有平路。透过植物间的空隙，可以俯瞰湖面。天气晴朗时，隔着湖往南望去，还能看见汤加里罗国家公园的火山群峰。
 
@@ -47,7 +47,7 @@ faq:
 
 ## 捐款、步道与游园礼仪
 
-门票多少由你自己决定，钱投进入口处的捐款箱即可，记得带点现金。园区的日常维护就靠游客的捐款，空着手进去逛一圈，是这里最常见的失误。
+保护区由怀帕希希植物协会（Waipahihi Botanical Society）照料，协会靠捐款运作，欢迎捐赠。
 
 注意以下几点，游览会更顺利：
 

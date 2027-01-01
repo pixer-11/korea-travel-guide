@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: manchester-the-old-wellington
-srcHash: 'e3e27391fa5f'
+srcHash: '516f5e437077'
 title: 'The Old Wellington: guía de viaje de Mánchester (4.6★)'
 description: En pleno centro de Mánchester, junto a la catedral y a pocos minutos a pie de la estación Victoria, el Old Wellington es un pub Tudor con entramado de madera situado en Shambles Square. Tiene una valoración de 4.6★ (5,260 reseñas). Aquí encontrará lo que opinan los visitantes, el horario y algunos consejos.
-quickAnswer: El Old Wellington es un pub Tudor de entramado de madera que se alza en Shambles Square, en pleno centro de Mánchester. Queda junto a la catedral y a un corto paseo de la estación Victoria. Merece la visita por su cerveza de barril tradicional y su contundente comida de pub, servidas en el edificio con estructura de madera más antiguo de la ciudad. Abre todos los días a las 10am, y si llega temprano se adelantará a la multitud que acude al salir del trabajo.
+quickAnswer: El Old Wellington es un pub Tudor de entramado de madera que se alza en Shambles Square, en pleno centro de Mánchester. Queda junto a la catedral y a un corto paseo de la estación Victoria. Es el más antiguo de su estilo en el centro de Mánchester. Merece la visita por su cerveza de barril tradicional y su contundente comida de pub. Abre todos los días a las 10am, y si llega temprano se adelantará a la multitud que acude al salir del trabajo.
 faq:
   - q: ¿Dónde se encuentra exactamente el Old Wellington?
     a: Su dirección es 4 Cathedral Gates, Shambles Square, Manchester M3 1SW. Está junto a la catedral de Mánchester y al lado del Sinclair's Oyster Bar. La parada de Metrolink Exchange Square queda a unos dos minutos, y la estación Manchester Victoria, a cinco minutos a pie.
   - q: ¿De verdad es un edificio Tudor?
-    a: Sí. Su estructura de madera data aproximadamente de 1552. Tras el atentado del IRA de 1996, el edificio se trasladó a Shambles Square en 1999. Es el edificio con entramado de madera más antiguo de Mánchester.
+    a: Sí. Su estructura de madera data aproximadamente de 1552. Tras el atentado del IRA de 1996, el edificio se trasladó a Shambles Square en 1999.
   - q: ¿Cuál es el horario?
     a: Abre todos los días a las 10am. De lunes a jueves cierra a las 11pm; el viernes y el sábado, a medianoche, y el domingo, a las 10:30pm. Como el horario puede cambiar, consúltelo con el propio pub antes de ir.
   - q: ¿Hay que reservar? ¿Cómo se pide?
@@ -20,7 +20,7 @@ faq:
 
 ## Vigas negras entre cristaleras
 
-El edificio data aproximadamente de 1552. Su entramado de madera en blanco y negro contrasta con los muros de cristal del moderno centro urbano que rodea Exchange Square. Es el edificio con estructura de madera más antiguo que se conserva en Mánchester, y ya lo han trasladado dos veces.
+El edificio data aproximadamente de 1552. Su entramado de madera en blanco y negro contrasta con los muros de cristal del moderno centro urbano que rodea Exchange Square. Es el pub con entramado de madera más antiguo del centro de Mánchester, y ya lo han trasladado dos veces.
 
 Originalmente se encontraba en la antigua plaza del mercado (Market Place). En la década de 1970 se elevó para dejar sitio al complejo comercial Arndale. Tras el atentado del IRA de 1996, se desmontó pieza a pieza y en 1999 volvió a levantarse en Shambles Square, a unos 300 metros de su emplazamiento anterior. Hoy comparte la plaza con el Sinclair's Oyster Bar. Aquí nació en 1692 el poeta John Byrom, autor del himno «Christians, Awake» y creador de un sistema de taquigrafía.
 
@@ -54,7 +54,7 @@ Horario:
 Para tomarse una pinta y echar un vistazo basta con una hora. Si piensa comer, reserve dos. Puede combinar la visita con estos lugares vecinos, todos a pocos minutos a pie:
 
 - **La catedral de Mánchester**, justo al lado
-- **La biblioteca Chetham (Chetham's Library)**, la biblioteca pública más antigua del mundo anglófono
+- **La biblioteca Chetham (Chetham's Library)**, la biblioteca pública más antigua del mundo anglófono (cerrada del 20 de diciembre de 2026 al 11 de enero de 2027)
 - **El Museo Nacional del Fútbol (National Football Museum)**, en el acristalado edificio Urbis
 - **El Corn Exchange**, que hoy alberga restaurantes bajo su cúpula
 

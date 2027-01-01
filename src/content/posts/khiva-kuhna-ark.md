@@ -62,7 +62,7 @@ faq:
     a: Khiva frequently sells combined tickets covering several Ichan Qala monuments. Ask at the entrance desk, since this can save money if you're visiting multiple sites the same day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-11'
+updatedDate: '2027-01-02'
 ---
 
 You spot Kuhna Ark before you reach it, a long mud-brick wall punctuated by a gateway flanked by two round towers, standing at the western edge of Ichan Qala, Khiva's walled inner city. This was the seat of the Khivan khans, part fortress and part residence, built up over centuries as successive rulers added rooms, courtyards and defensive walls.
@@ -80,7 +80,7 @@ The complex unfolds in a few distinct spaces, each worth pausing in:
 - **The summer mosque**, tiled floor to cornice in blue and white majolica
 - **The harem quarters**, plain from outside, richly decorated within
 - **The mint (zarbxona)**, now a small museum of coins and everyday objects
-- **The watchtower**, climbed via a steep staircase for a rooftop view over Ichan Qala's domes and minarets
+- **The watchtower**, with its own fee, up a steep staircase to a rooftop view over Ichan Qala's domes and minarets
 
 That last climb is the payoff. From the top you get the clearest orientation in the city, Kalta Minor's turquoise band to one side, the Juma Mosque's flat roof and wooden columns somewhere in the maze below, and the mud-brick walls tracing the old city's rectangle.
 

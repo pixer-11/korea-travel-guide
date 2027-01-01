@@ -25,14 +25,6 @@ place:
   businessStatus: OPERATIONAL
   lat: 27.1605512
   lng: 33.8214559
-  openingHours:
-    - "Monday: 10:00 AM – 1:00 PM, 5:00 – 10:00 PM"
-    - "Tuesday: 10:00 AM – 1:00 PM, 5:00 – 10:00 PM"
-    - "Wednesday: 10:00 AM – 1:00 PM, 5:00 – 10:00 PM"
-    - "Thursday: 10:00 AM – 1:00 PM, 5:00 – 10:00 PM"
-    - "Friday: 10:00 AM – 1:00 PM, 5:00 – 10:00 PM"
-    - "Saturday: 10:00 AM – 1:00 PM, 5:00 – 10:00 PM"
-    - "Sunday: 10:00 AM – 1:00 PM, 5:00 – 10:00 PM"
   busyness:
     updated: 2026-11-10T00:00:00.000Z
     weekdayBusy:
@@ -51,15 +43,16 @@ place:
       - 18
       - 19
     venueId: ven_417646586a6d456c4f354352516855424f7a34344f367a4a496843
+  hoursOmitted: Published closing times differ, see the guide
 tags:
   - hurghada
   - museum
-quickAnswer: Hurghada Museum sits on El-Nasr in Hurghada. It's the resort town's antiquities museum, with artefacts from Egypt's Pharaonic through Islamic periods. It runs two sessions a day, 10am–1pm and 5–10pm, and on weekends it's calmest from 9pm to 10pm.
+quickAnswer: Hurghada Museum sits on El-Nasr in Hurghada. It's the resort town's antiquities museum, with artefacts from Egypt's Pharaonic through Islamic periods. It runs two sessions a day, 10am–1pm and again from 5pm, and on weekends it's calmest from 9pm to 10pm.
 faq:
   - q: When is the quietest time to visit Hurghada Museum?
     a: On weekends it's typically quietest from 9pm to 10pm. Avoid 11am–1pm and 5pm–8pm on weekends, when it usually gets busiest. On weekdays it's usually busiest from 11am to 1pm and from 5pm to 9pm.
   - q: What are the opening hours?
-    a: It opens in two sessions every day, 10am–1pm and 5pm–10pm, and it's closed between 1pm and 5pm. Last entry to the morning session is at noon. During Ramadan the evening session starts at 8pm.
+    a: 'It opens every day from 10am to 1pm and again from 5pm, and it''s closed in between. Published evening closing times differ: the museum''s own site says 10pm, the Ministry of Tourism and Antiquities page says 11pm. Last entry to the morning session is at noon. During Ramadan the evening session starts at 8pm, and the ministry page has the morning one ending at noon.'
   - q: How long should I spend there?
     a: About 1–1.5 hours covers the galleries at a comfortable pace.
   - q: How do I get to Hurghada Museum?
@@ -68,7 +61,7 @@ faq:
     a: El Dahar, the older downtown, and the Hurghada Marina promenade are both a short ride away. Either makes a good evening after the museum.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Pharaohs without the Nile Valley drive
@@ -81,21 +74,21 @@ Plan on 1–1.5 hours. That's enough to read the labels in each gallery without 
 
 ## Finding El-Nasr and timing the split day
 
-The address is El-Nasr, Hurghada 1, on the mainland side of town rather than out along the resort strip. Most visitors arrive by:
+The address is El-Nasr, Hurghada 1, and the museum stands in the south of town, near the Tourists' Promenade and Hurghada International Airport. Most visitors arrive by:
 
 - Hotel taxi or a street taxi (agree the fare before you get in)
 - A ride-hailing app, which avoids the haggling
 - An excursion desk package, often paired with a city tour
 
-The schedule is the detail that catches people out. The museum runs two sessions every day, **10am–1pm and 5pm–10pm**, with the doors shut in between. Arrive outside those windows and you could be left waiting for hours until the next session opens.
+The schedule is the detail that catches people out. The museum runs two sessions every day, **10am–1pm** and again **from 5pm**, with the doors shut in between. The museum's own site gives 10pm as the evening closing time and the ministry page 11pm, so plan to be out by 10pm. Arrive outside those windows and you could be left waiting for hours until the next session opens.
 
-Last entry to the morning session is at noon. During Ramadan the evening session starts at 8pm instead of 5pm.
+Last entry to the morning session is at noon. During Ramadan the evening session starts at 8pm instead of 5pm, and the ministry page has the morning one ending at noon.
 
 ## Beating the tour groups on weekends
 
 Weekends have a clear pattern. **Avoid 11am–1pm and 5pm–8pm on Saturdays and Sundays.** Those are the usual busy stretches, when excursion groups fill the galleries.
 
-The quietest weekend window is **9pm–10pm**, the last hour of the evening session. That leaves a tight hour, so arrive right at 9pm and go straight to the rooms you care about most.
+The quietest weekend window is **9pm–10pm**. If you plan to be out by 10pm, that is a tight hour, so arrive right at 9pm and go straight to the rooms you care about most.
 
 On weekdays the busiest hours are usually 11am–1pm and 5pm–9pm. Still, coming in the evening session after a day at the beach is the obvious move. The building is air-conditioned and the midday heat is behind you.
 
@@ -112,4 +105,4 @@ Dress as you would for a city errand, not a beach bar. Cover your shoulders and 
 
 Guides sometimes offer tours near the entrance. Agree the length and fee before you start, or skip them and read the bilingual labels yourself.
 
-Pair the visit with an evening on the Hurghada Marina promenade or a walk through El Dahar, the older downtown. Both work well once the museum closes at 10pm, or between sessions if you came for the morning slot.
+Pair the visit with an evening on the Hurghada Marina promenade or a walk through El Dahar, the older downtown. Both work well after an evening visit, or between sessions if you came for the morning slot.

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: hsinchu-leofoo-village-theme-park
-srcHash: '7566855888b6'
+srcHash: '1350b66352aa'
 title: 'Leofoo Village Theme Park: Guía de viaje de Hsinchu (4,6★)'
-description: 'Leofoo Village Theme Park, en el municipio de Guanxi, condado de Hsinchu, es el parque temático más grande de Taiwán, dividido en seis zonas temáticas que van de Arabia al Viejo Oeste, con un safari africano recorrible en vehículo como atracción estrella. 4,6★ (58.697 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: Leofoo Village Theme Park, en el municipio de Guanxi, condado de Hsinchu, es el parque temático más grande de Taiwán, dividido en seis zonas temáticas que van de Arabia al Viejo Oeste, con un safari africano recorrible en vehículo como atracción estrella. El horario habitual es de 9:00 a 17:00 y puede ampliarse en verano, durante el Año Nuevo lunar y en festivos especiales. Es un lugar muy concurrido, así que conviene llegar a la apertura y subirse primero a las atracciones más populares.
+description: 'Leofoo Village Theme Park, en el municipio de Guanxi, condado de Hsinchu, es el parque temático más grande de Taiwán, dividido en seis zonas temáticas que van de Arabia al Viejo Oeste, con un safari africano como atracción estrella. 4,6★ (58.697 reseñas): qué dicen los visitantes, horarios y consejos.'
+quickAnswer: Leofoo Village Theme Park, en el municipio de Guanxi, condado de Hsinchu, es el parque temático más grande de Taiwán, dividido en seis zonas temáticas que van de Arabia al Viejo Oeste, con un safari africano como atracción estrella. El horario habitual es de 9:00 a 17:00 y puede ampliarse en verano, durante el Año Nuevo lunar y en festivos especiales. Es un lugar muy concurrido, así que conviene llegar a la apertura y subirse primero a las atracciones más populares.
 faq:
   - q: ¿Cómo se llega a Leofoo Village Theme Park desde Hsinchu?
     a: Se puede tomar un autobús lanzadera desde la estación de alta velocidad de Hsinchu (Hsinchu HSR Station) o ir en auto por la autopista nacional 3; no existe una línea de tren directa hasta el parque, y quienes conduzcan encontrarán estacionamiento en el propio recinto.
@@ -15,12 +15,12 @@ faq:
   - q: ¿Vale más la pena ir entre semana o en fin de semana?
     a: Entre semana hay menos gente, mientras que los fines de semana las filas son mucho más largas, sobre todo en las montañas rusas principales.
   - q: ¿Cuál es la atracción más destacada del parque?
-    a: El safari africano, una zona de vida silvestre que se recorre en vehículo —tranvía del parque o auto propio, según el día— y donde se pueden ver leones, jirafas y cebras.
+    a: El safari africano, una zona de vida silvestre con leones, jirafas y cebras.
 ---
 
 ## Qué hay realmente dentro del parque
 
-Leofoo Village se encuentra en el municipio de Guanxi (Guanxi Township), a unos 40 minutos en auto al sur de la ciudad de Hsinchu, y se despliega en seis zonas temáticas. Arabia, el Pacífico Sur, el Viejo Oeste y Oriente se Encuentra con Occidente concentran la mayoría de las atracciones; la zona del safari africano, por su parte, es un área de vida silvestre que se recorre en vehículo, con leones, jirafas y cebras que se observan desde un tranvía del parque o, en días seleccionados, desde el propio auto del visitante.
+Leofoo Village se encuentra en el municipio de Guanxi (Guanxi Township), a unos 40 minutos en auto al este de la ciudad de Hsinchu, y se despliega en seis zonas temáticas. Arabia, el Pacífico Sur y el Viejo Oeste concentran la mayoría de las atracciones; la zona del safari africano, por su parte, es un área de vida silvestre con leones, jirafas y cebras.
 
 Un tren de vapor recorre parte del terreno, un toque de época que contrasta con la zona del Viejo Oeste, cargada de montañas rusas. Los espectáculos con animales siguen un horario fijo diario en el anfiteatro cercano a la entrada del safari; conviene revisar el tablero de horarios que hay justo pasando la puerta principal en lugar de calcularlo a ojo.
 
@@ -39,7 +39,7 @@ Este no es un destino discreto ni poco conocido: es uno de los parques temático
 Algunas recomendaciones prácticas:
 
 - Llegar a la puerta antes de la apertura e ir directo a la zona de montañas rusas del Viejo Oeste, que es la primera en llenarse.
-- Dejar el recorrido del safari africano para el final de la mañana, cuando la afluencia inicial ya se ha repartido por todo el parque.
+- Dejar el safari africano para el final de la mañana, cuando la afluencia inicial ya se ha repartido por todo el parque.
 - Estar atento a los horarios de los espectáculos con animales que se anuncian en la entrada, y organizar las filas de las atracciones en función de ellos, no al revés.
 - Quienes visiten el parque entre semana encontrarán filas notablemente más cortas que las de fin de semana.
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: teshima-teshima-yokoo-house
-srcHash: 'd82307870ba3'
+srcHash: 'e543421c32e6'
 title: 'Casa Yokoo de Teshima (Teshima Yokoo House): guía de viaje (4.2★)'
 description: 'En Ieura, el pueblo portuario de Teshima, una antigua vivienda particular se ha convertido en galería dedicada al artista Tadanori Yokoo: es la Casa Yokoo de Teshima. 4.2★ (573 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La Casa Yokoo de Teshima ocupa una antigua vivienda particular de Ieura, el pueblo portuario de Teshima, reconvertida en galería dedicada al artista Tadanori Yokoo. Se llega en pocos minutos a pie desde el puerto de Ieura y la visita dura alrededor de una hora. Abre de 10am a 5pm de marzo a septiembre y de 10am a 4pm de octubre a febrero. Cierra los martes y, de diciembre a febrero, también los miércoles y jueves, así que conviene consultar la página oficial de Benesse Art Site antes de reservar el ferri.
+quickAnswer: La Casa Yokoo de Teshima ocupa una antigua vivienda particular de Ieura, el pueblo portuario de Teshima, reconvertida en galería dedicada al artista Tadanori Yokoo. Se llega en pocos minutos a pie desde el puerto de Ieura y la visita dura alrededor de una hora. Abre de 10am a 5pm de marzo a septiembre y de 10am a 4pm de octubre a febrero. Cierra los martes y, de diciembre a febrero, también los miércoles y jueves, así que conviene comprobar que su fecha no coincida con esos días antes de reservar el ferri.
 faq:
   - q: ¿Cómo se llega a la Casa Yokoo de Teshima?
     a: Hay que tomar un barco hasta el puerto de Ieura, en Teshima, desde Takamatsu, el puerto de Uno, Miyanoura (en Naoshima) o Tonosho (en Shodoshima). Desde el muelle de Ieura, la casa queda a pocos minutos a pie, subiendo por las callejuelas del pueblo. Como hay pocas salidas, consulte el horario correspondiente a su fecha de viaje.
   - q: ¿Qué días cierra?
-    a: Cierra los martes y, de diciembre a febrero, también los miércoles y jueves. Abre de 10am a 5pm de marzo a septiembre y de 10am a 4pm de octubre a febrero. El horario también puede cambiar durante la Trienal de Setouchi, así que consulte la web oficial de Benesse Art Site Naoshima para el mes de su visita.
+    a: Cierra los martes y, de diciembre a febrero, también los miércoles y jueves. Abre de 10am a 5pm de marzo a septiembre y de 10am a 4pm de octubre a febrero. El horario también puede cambiar durante la Trienal de Setouchi, así que consulte la web oficial de Benesse Art Site Naoshima para el mes de su visita cuando vuelva a estar en línea.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Entre 45 minutos y una hora bastan para ver los cuadros, el jardín, la torre de espejos con las postales de cascadas y la instalación del aseo. Reserve algo de tiempo extra para volver a pie al puerto de Ieura antes de que salga su ferri.
   - q: ¿Se puede combinar con el Museo de Arte de Teshima en un mismo día?
@@ -61,7 +61,7 @@ Las salidas son escasas y el horario varía según la temporada. Organice la jor
 
 Algunas costumbres facilitan la visita.
 
-**Consulte primero con Benesse.** La web oficial de Benesse Art Site Naoshima gestiona las entradas y publica los horarios vigentes de los espacios de Teshima. El Museo de Arte de Teshima, al otro lado de la isla, funciona con entradas con hora asignada, y su venta por internet se suspendió a finales de diciembre de 2026. Si para su fecha se ofrece reserva en línea de la Casa Yokoo, utilizarla le evitará sorpresas en la puerta. Los precios figuran en la web y en la recepción.
+**Compre en la taquilla.** La web oficial de Benesse Art Site Naoshima se suspendió tras detectarse un acceso no autorizado, así que compre las entradas en la taquilla de cada espacio. El Museo de Arte de Teshima, al otro lado de la isla, funciona con entradas con hora asignada, y su venta por internet se suspendió a finales de diciembre de 2026. Los precios figuran en la recepción.
 
 **Prepárese para descalzarse.** Se trata de una antigua casa japonesa y en algunas zonas se camina en calcetines. Ayuda llevar zapatos fáciles de quitar y, más aún, calcetines sin agujeros.
 
@@ -83,4 +83,4 @@ Un orden razonable consiste en visitar la Casa Yokoo nada más llegar o justo an
 
 Abre de 10am a 5pm de marzo a septiembre y de 10am a 4pm de octubre a febrero, y cierra los martes. De diciembre a febrero cierra también los miércoles y jueves. Los espacios de Benesse en Teshima tienen además aperturas especiales durante la Trienal de Setouchi.
 
-Consulte la web oficial para el mes de su viaje y compárela con los días de cierre del Museo de Arte de Teshima, porque pasar por alto un cierre puede echar a perder toda la travesía. Fuera de los años de Trienal, la casa suele estar bastante tranquila: una parada discreta que muchos viajeros que recorren las islas se saltan de camino a otro lugar.
+Cuando la web oficial vuelva a estar en línea, consúltela para el mes de su viaje y compárela con los días de cierre del Museo de Arte de Teshima, porque pasar por alto un cierre puede echar a perder toda la travesía. Fuera de los años de Trienal, la casa suele estar bastante tranquila: una parada discreta que muchos viajeros que recorren las islas se saltan de camino a otro lugar.

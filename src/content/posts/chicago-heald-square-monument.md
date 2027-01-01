@@ -51,12 +51,12 @@ faq:
     a: The Chicago Riverwalk is directly below. The Chicago Architecture Center, the Wrigley Building, the Michigan Avenue Bridge and 35 East Wacker are all within a few blocks.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
 
 ## Three men on a granite block
 
-Washington is in the middle, holding hands with two men. The bronze trio stands on a granite pedestal where Wacker Drive meets Wabash Avenue. Traffic loops around it, and the green steel of the Wabash Avenue Bridge rises just to the north.
+Washington is in the middle, holding hands with two men. The bronze trio stands on a granite pedestal where Wacker Drive meets Wabash Avenue. Traffic loops around it, and the Wabash Avenue Bridge rises just to the north.
 
 Most people crossing the bridge on their way to Michigan Avenue walk straight past it. That's what makes it a good stop. It's a serious piece of civic sculpture on one of downtown's busiest corners, and you'll usually have the plinth mostly to yourself.
 

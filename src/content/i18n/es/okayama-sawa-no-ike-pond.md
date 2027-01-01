@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: okayama-sawa-no-ike-pond
-srcHash: 'e133beb1fd48'
+srcHash: 'c965caf033b0'
 title: 'Estanque Sawa-no-Ike: guía de viaje de Okayama'
 description: El mayor estanque del jardín Korakuen de Okayama es Sawa-no-Ike. Se encuentra en el distrito de Kita, al otro lado del río Asahi respecto al castillo de Okayama.
 quickAnswer: Sawa-no-Ike es el estanque más grande del jardín Korakuen de Okayama. Está en el distrito de Kita, frente al castillo de Okayama, del que lo separa el río Asahi. Se llega a pie tras cruzar la puerta principal del jardín. Rodear la orilla lleva entre 30 y 45 minutos, y desde lo alto de la colina Yuishinzan se disfruta de la mejor vista sobre el agua.
@@ -22,11 +22,11 @@ faq:
 
 Todo el jardín gira en torno al estanque. Korakuen es un jardín de paseo de la época Edo que los señores Ikeda de Okayama mandaron construir y que se terminó hacia 1700. Junto con Kenrokuen, en Kanazawa, y Kairakuen, en Mito, forma parte de los Tres Grandes Jardines de Japón. Sawa-no-Ike es su mayor masa de agua, y caminos, praderas y miradores están dispuestos de tal modo que el visitante vuelve a encontrarla una y otra vez con la mirada.
 
-Varias islas pequeñas salpican la superficie. La mayor, Naka-no-shima, alberga una sencilla casa de té, y muy cerca se halla Mitsuki-shima. Para llegar a ellas desde la orilla hay puentes bajos de piedra y pasaderas. Al fondo, por encima de los árboles de la ribera opuesta, asoma la torre negra del castillo de Okayama. Es el llamado paisaje prestado, una técnica antigua que consiste en enmarcar dentro del jardín un elemento lejano.
+Varias islas pequeñas salpican la superficie. La mayor, Naka-no-shima, alberga una sencilla casa de té, y muy cerca se halla Mino-shima, con su pabellón de pesca. Para llegar a ellas desde la orilla hay puentes bajos de piedra y pasaderas. Al fondo, por encima de los árboles de la ribera opuesta, asoma la torre negra del castillo de Okayama. Es el llamado paisaje prestado, una técnica antigua que consiste en enmarcar dentro del jardín un elemento lejano.
 
 ## Cómo llegar a la orilla
 
-La dirección es 1-1 Kōrakuen, en el distrito de Kita. Desde la estación JR de Okayama hay tres maneras de llegar:
+La dirección es 1-5 Kōrakuen, en el distrito de Kita. Desde la estación JR de Okayama hay tres maneras de llegar:
 
 - **Tranvía:** tome la línea Higashiyama hasta la parada Shiroshita y, desde allí, cruce a pie el puente Tsurumi en unos 10 minutos.
 - **Autobús:** los autobuses urbanos de Okayama paran en Korakuen-mae.
@@ -42,7 +42,7 @@ Por el camino merece la pena fijarse en:
 
 - **Enyo-tei**, la residencia del señor feudal, cuyas vistas se abren sobre las praderas en dirección al estanque.
 - **La plantación de té y el bosquecillo de ciruelos**, en los márgenes del jardín.
-- **El recinto de las grullas.** En Korakuen se crían grullas de Manchuria desde los tiempos del dominio feudal.
+- **El recinto de las grullas.** En Korakuen se criaban grullas de Manchuria en los tiempos del dominio feudal. La práctica se interrumpió después de la guerra y se recuperó en 1956 con el regalo de dos ejemplares.
 - **Los colores de cada estación:** los ciruelos florecen a finales del invierno, los cerezos de la ribera en primavera y los arces se tiñen en noviembre.
 
 Para el estanque bastan entre 30 y 45 minutos. Si además desea ver el resto del jardín y acercarse al castillo, calcule unas dos horas.

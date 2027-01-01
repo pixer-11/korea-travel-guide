@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: cannes-vue-depuis-le-suquet
-srcHash: '55dc92c8afd9'
+srcHash: 'd2291aa7aaa9'
 title: 'Vista desde Le Suquet: Guía de viaje de Cannes'
-description: 'Sube a Le Suquet, el antiguo barrio de Cannes en lo alto de la colina, y la recompensa es la vista junto al Musée de La Castre y su Tour du Suquet cuadrada: toda la Baie de Cannes desplegada abajo, La Croisette curvándose junto al agua, las Îles de Lérins flotando frente a la costa, y el macizo del Estérel tiñéndose de rojo al atardecer.'
-quickAnswer: 'Sube a Le Suquet, el antiguo barrio de Cannes en lo alto de la colina, y la recompensa es la vista junto al Musée de La Castre y su Tour du Suquet cuadrada: toda la Baie de Cannes desplegada abajo, La Croisette curvándose junto al agua, las Îles de Lérins flotando frente a la costa, y el macizo del Estérel tiñéndose de rojo al atardecer. Es gratis, se tarda unos 20-30 minutos en subir andando desde el puerto, y está más tranquilo temprano por la mañana o una hora antes del anochecer.'
+description: 'Sube a Le Suquet, el antiguo barrio de Cannes en lo alto de la colina, y la recompensa es la vista junto al Musée des explorations du monde y su Tour du Suquet cuadrada: toda la Baie de Cannes desplegada abajo, La Croisette curvándose junto al agua, las Îles de Lérins flotando frente a la costa, y el macizo del Estérel tiñéndose de rojo al atardecer.'
+quickAnswer: 'Sube a Le Suquet, el antiguo barrio de Cannes en lo alto de la colina, y la recompensa es la vista junto al Musée des explorations du monde y su Tour du Suquet cuadrada: toda la Baie de Cannes desplegada abajo, La Croisette curvándose junto al agua, las Îles de Lérins flotando frente a la costa, y el macizo del Estérel tiñéndose de rojo al atardecer. Es gratis, se tarda unos 10-15 minutos en subir andando desde el puerto, y está más tranquilo temprano por la mañana o una hora antes del anochecer.'
 faq:
   - q: ¿Cómo se llega al mirador de Le Suquet?
     a: 'Sube andando desde el Vieux Port o la estación de tren de Cannes por la Rue Saint-Antoine o la Rue du Suquet: unos 10-15 minutos a pie, sobre todo escalones y callejuelas empedradas, hasta llegar a la Place de la Castre, junto a la Tour du Suquet.'
   - q: ¿Hay que pagar entrada para ver la vista?
-    a: No, la terraza y la plaza alrededor del Musée de La Castre son un espacio público abierto. Solo se paga si quieres entrar al museo en sí.
+    a: No, la terraza y la plaza alrededor del Musée des explorations du monde son un espacio público abierto. Solo se paga si quieres entrar al museo en sí.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Temprano por la mañana o la hora antes del atardecer suelen ser los momentos más tranquilos; al mediodía en julio y agosto acude más gente que hace el recorrido del casco antiguo.
   - q: ¿Cuánto tiempo hay que dedicarle?
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué esta vista y no otra
 
-Cannes tiene muchos ángulos de postal, pero casi todos se toman a nivel del mar, mirando en horizontal a lo largo de la playa. La vista desde Le Suquet es distinta porque mira *hacia abajo* sobre la ciudad — desde el punto más alto del casco antiguo, pasando por la torre almenada del Musée de La Castre, sobre los tejados de tejas de terracota, más allá de las cúpulas del Palais des Festivals, hasta la bahía y las Îles de Lérins.
+Cannes tiene muchos ángulos de postal, pero casi todos se toman a nivel del mar, mirando en horizontal a lo largo de la playa. La vista desde Le Suquet es distinta porque mira *hacia abajo* sobre la ciudad — desde el punto más alto del casco antiguo, pasando por la torre almenada del Musée des explorations du monde, sobre los tejados de tejas de terracota, más allá de las cúpulas del Palais des Festivals, hasta la bahía y las Îles de Lérins.
 
 De un solo vistazo captas la geografía de Cannes: lo compacta que es, cómo las colinas envuelven el puerto, por qué la luz cambia tan rápido aquí cuando las nubes se apartan del Estérel.
 

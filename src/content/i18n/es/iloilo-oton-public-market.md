@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: iloilo-oton-public-market
-srcHash: '3cdc9d2f71b5'
+srcHash: 'a00291d0bd14'
 title: 'Mercado Público de Oton: Guía de Viaje de Iloilo (4,2★)'
 description: 'El Mercado Público de Oton está en la calle Mabini, en el centro del municipio de Oton, Iloilo, a un corto viaje en jeepney al oeste de la ciudad de Iloilo. 4,2★ (610 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Mercado Público de Oton está en la calle Mabini, en el centro del municipio de Oton, Iloilo, a un corto viaje en jeepney al oeste de la ciudad de Iloilo. Abre todos los días de 5:00 a. m. a 6:00 p. m., y las primeras horas tras la apertura son cuando el pescado y los productos frescos están en su mejor momento. Calcule entre 45 minutos y una hora para la visita, lleve billetes pequeños y, después, camine hasta la plaza y la iglesia del pueblo.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el mejor momento para visitarlo?
     a: Conviene llegar temprano, poco después de la apertura a las 5:00 a. m., para encontrar el marisco más fresco y la mayor variedad. Media mañana también funciona bien si solo se va a mirar y a comer algo.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Calcule entre 45 minutos y una hora para recorrer el mercado. Sume otra hora más si también quiere caminar hasta la plaza del pueblo y la Iglesia Parroquial de San Bartolomé, que está cerca.
+    a: Calcule entre 45 minutos y una hora para recorrer el mercado. Sume otra hora más si también quiere caminar hasta la plaza del pueblo y la Iglesia Parroquial de la Inmaculada Concepción, que está cerca.
   - q: ¿Los vendedores aceptan tarjetas?
     a: En general, no. Lleve billetes y monedas pequeños en pesos. Algunos puestos podrían aceptar GCash, pero lo más seguro es llevar efectivo.
 ---
@@ -67,6 +67,6 @@ Si solo va a mirar y a comer algo, media mañana está bien. Empiece con una mer
 
 ## La plaza, después del mercado
 
-El mercado queda a pocos minutos de la plaza del pueblo y de la Iglesia Parroquial de San Bartolomé. El municipio tiene raíces profundas: Oton fue uno de los primeros asentamientos de la era española en Panay. Allí también se descubrió la Máscara Mortuoria de Oro de Oton, que data de antes de la llegada de los españoles y que hoy conserva el Museo Nacional de Filipinas.
+El mercado queda a pocos minutos de la plaza del pueblo y de la Iglesia Parroquial de la Inmaculada Concepción. El municipio tiene raíces profundas: Oton fue uno de los primeros asentamientos de la era española en Panay. Allí también se descubrió la Máscara Mortuoria de Oro de Oton, que data de antes de la llegada de los españoles y que hoy conserva el Museo Nacional de Filipinas.
 
 Para hacer de esto un plan de medio día, combine el mercado con la iglesia y la plaza. Después, puede volver a la ciudad de Iloilo para almorzar, o seguir hacia el oeste por la costa, en dirección a Tigbauan y Miagao. La Iglesia de Miagao es Patrimonio de la Humanidad por la UNESCO.

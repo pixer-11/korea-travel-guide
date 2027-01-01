@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: niagara-falls-skylon-tower
-srcHash: '4e711ec22ea2'
+srcHash: '4271f62e48d4'
 title: 'Skylon Tower: guía de viaje de Niagara Falls (4.4★)'
 description: Situada en 5200 Robinson St, en Niagara Falls (Ontario), la Skylon Tower es la torre mirador que domina el barrio de Fallsview. Desde su plataforma, en parte cubierta y en parte al aire libre, se contemplan de frente el desfiladero y las cataratas de la Herradura y Americanas. Con 4.4★ (14,766 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
-quickAnswer: La Skylon Tower se encuentra en 5200 Robinson St, en Niagara Falls (Ontario). Esta torre mirador domina el barrio de Fallsview y cuenta con una plataforma, en parte cubierta y en parte al aire libre, desde la que se ve de frente el desfiladero con las cataratas de la Herradura (Horseshoe Falls) y las cataratas Americanas (American Falls). Cualquier día de la semana suele haber menos gente de 9am a 11am. Por la noche, la franja más tranquila va de 9pm a 11pm entre semana y de 10pm a 11pm los fines de semana. Los fines de semana conviene evitar la franja de 12pm a 10pm, que es cuando más se alargan las colas de los ascensores.
+quickAnswer: La Skylon Tower se encuentra en 5200 Robinson St, en Niagara Falls (Ontario). Esta torre mirador domina el barrio de Fallsview y cuenta con una plataforma, en parte cubierta y en parte al aire libre, desde la que se ve de frente el desfiladero con las cataratas de la Herradura (Horseshoe Falls) y las cataratas Americanas (American Falls). Fuera del invierno, cualquier día de la semana suele haber menos gente de 9am a 11am. Por la noche, la franja más tranquila va de 9pm a 11pm entre semana y de 10pm a 11pm los fines de semana. En invierno el horario es más corto, así que compruebe la hora de cierre antes de planear una visita nocturna. Los fines de semana conviene evitar la franja de 12pm a 10pm, que es cuando más se alargan las colas de los ascensores.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Skylon Tower?
-    a: Todos los días suele haber menos afluencia de 9am a 11am. Por la noche, la calma llega de 9pm a 11pm entre semana y de 10pm a 11pm los fines de semana. Los fines de semana es mejor no ir de 12pm a 10pm, ya que es entonces cuando las colas de los ascensores están más concurridas.
+    a: Fuera del invierno, cuando el horario es más amplio, todos los días suele haber menos afluencia de 9am a 11am. Por la noche, la calma llega de 9pm a 11pm entre semana y de 10pm a 11pm los fines de semana. Los fines de semana es mejor no ir de 12pm a 10pm, ya que es entonces cuando las colas de los ascensores están más concurridas.
   - q: ¿Cuánto tiempo conviene dedicar a la Skylon Tower?
     a: Para la plataforma de observación basta con calcular entre 45 minutos y una hora. Si piensa comer en el Revolving Dining Room o en el bufé del Summit Suite (de temporada; en 2027 reabre a mediados de mayo), reserve unas dos horas.
   - q: ¿Se puede ver desde la torre la iluminación de las cataratas o los fuegos artificiales?
@@ -37,12 +37,12 @@ Si solo va a visitar la plataforma, calcule entre 45 minutos y una hora. Si adem
 
 ## Cuándo ir para evitar las colas de los ascensores
 
-Como la capacidad de los ascensores es limitada, el verdadero cuello de botella está en la cola de la planta baja. Estas son las franjas más tranquilas:
+Como la capacidad de los ascensores es limitada, el verdadero cuello de botella está en la cola de la planta baja. Estas son las franjas más tranquilas fuera del horario de invierno:
 
 - **Entre semana:** de 9am a 11am y de 9pm a 11pm
 - **Fines de semana:** de 9am a 11am y de 10pm a 11pm
 
-Procure no llegar un fin de semana entre las 12pm y las 10pm, que es cuando se forman las colas. La torre abre a las 9am y cierra a las 11pm, salvo los sábados, en que permanece abierta hasta medianoche. Dado que los miradores modifican su horario según la temporada, compruebe en la web oficial el de este mes.
+Procure no llegar un fin de semana entre las 12pm y las 10pm, que es cuando se forman las colas. El horario de invierno, que empieza a principios de enero, es de 10am a 10pm de lunes a viernes, de 9am a 11pm los sábados y de 9am a 10pm los domingos. El horario ampliado que se anuncia para las fiestas de fin de año es de 9am a 11pm, y hasta medianoche los sábados. Dado que los miradores modifican su horario según la temporada, compruebe en la web oficial el de este mes.
 
 Ir a última hora merece la pena. Todas las noches, cuando oscurece, las cataratas se iluminan con luces de colores, y en verano hay fuegos artificiales programados sobre el desfiladero. Ambos espectáculos se disfrutan mejor desde arriba.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fergana-al-farg-oniy-haykali
-srcHash: 'd0dc9f65d6a6'
+srcHash: '2f163b6e880e'
 title: 'Estatua de Al-Farghani: Guía de viaje de Fergana'
 description: La estatua de Al-Farghani es un monumento dedicado al erudito del siglo IX al-Farghani, situado en Quva, una pequeña localidad a una hora en coche al este de la ciudad de Fergana.
 quickAnswer: La estatua de Al-Farghani es un monumento dedicado al erudito del siglo IX al-Farghani, situado en Quva, una pequeña localidad a una hora en coche al este de la ciudad de Fergana. Se trata de una parada tranquila y sin grandes pretensiones, mejor pensada como complemento de una excursión más amplia por el valle de Fergana que como destino en sí misma. Calcule entre 20 y 30 minutos, y vaya un día laborable por la mañana si quiere tener la plaza completamente para usted.
@@ -58,6 +58,6 @@ Conviene tratarlo como una pausa dentro de un itinerario más largo por el valle
 - Vista con recato, como convendría en cualquier zona provincial de Uzbekistán, con hombros y rodillas cubiertos
 - Pregunte al dueño de alguna casa de té por el legado de al-Farghani; los vecinos suelen alegrarse de poder hablar de la relación de su pueblo con él
 
-El error habitual de los visitantes es esperar una experiencia a escala de museo y marcharse decepcionados. Se trata de un monumento cívico en un pueblo auténtico, no de un espacio turístico cuidado al detalle; su valor está en el contexto, no en la magnitud. Conviene combinarlo con una visita a la plaza Al Bakr de la ciudad de Fergana o a los enclaves cercanos del kanato de Kokand, para que el trayecto merezca la pena.
+El error habitual de los visitantes es esperar una experiencia a escala de museo y marcharse decepcionados. Se trata de un monumento cívico en un pueblo auténtico, no de un espacio turístico cuidado al detalle; su valor está en el contexto, no en la magnitud. Conviene combinarlo con un paseo por Quva o una parada en la ciudad de Fergana, para que el trayecto merezca la pena.
 
 Si puede, llévese consigo alguna frase en uzbeko o en ruso: el inglés escasea a esta distancia de la capital regional, y un pequeño esfuerzo con los saludos cambia por completo la calidez con la que responden tenderos y transeúntes.

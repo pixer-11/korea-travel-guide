@@ -85,11 +85,11 @@ faq:
   - q: How long should I plan for the meal?
     a: Expect a relaxed 1.5–2 hour seated dinner if ordering a multi-course or chef's selection menu, which is typical at small Nakagyo dining spots.
   - q: What's nearby if I arrive early or stay after?
-    a: Nishiki Market for snacking and browsing, the Pontocho alley for a classic evening atmosphere, and the Kamogawa riverbank for a stroll are all within easy walking distance in Nakagyo Ward.
+    a: Nishiki Market for snacking and browsing (go before dinner, as many shops close by early evening), the Pontocho alley for a classic evening atmosphere, and the Kamogawa riverbank for a stroll are all within easy walking distance in Nakagyo Ward.
   - q: Is it better to go for lunch or dinner?
     a: Dinner service tends to offer the fuller menu experience at this style of restaurant; lunch may have a shorter or set menu. Confirm current hours before visiting since small Kyoto restaurants often close between lunch and dinner service.
 aiGenerated: true
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why Yoichiba stands out
 
@@ -117,6 +117,6 @@ Cherry blossom season (late March–early April) and autumn foliage weeks (mid-t
 
 ## Nearby & tips
 
-Because Yoichiba sits inside Nakagyo Ward's core, you can easily bookend a meal with a walk through Nishiki Market for pre-dinner snacking or post-dinner dessert stalls, or continue toward the Pontocho alley and the Kamogawa riverbank for a classic Kyoto evening view. Nijo Castle is also within a moderate walk or short bus ride to the north, making it a natural daytime pairing before an evening reservation.
+Because Yoichiba sits inside Nakagyo Ward's core, you can easily bookend a meal with a walk through Nishiki Market for pre-dinner snacking (many shops close by early evening), or continue toward the Pontocho alley and the Kamogawa riverbank for a classic Kyoto evening view. Nijo Castle is also within a moderate walk or short bus ride to the northwest, making it a natural daytime pairing before an evening reservation.
 
 As with most small, high-demand Kyoto restaurants, call or book online in advance rather than assuming walk-in availability, confirm whether English menus are offered, and double-check current hours directly, since small izakaya-style spots frequently adjust days off seasonally.

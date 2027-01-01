@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gili-islands-gili-meno-beach
-srcHash: 'be265054896b'
+srcHash: '29bde1f1be83'
 title: 'Playa de Gili Meno: Guía de viaje de las Islas Gili (4.7★)'
 description: 'La playa de Gili Meno es la más tranquila de las tres islas Gili: arena blanca y fina, agua turquesa y ninguna de las multitudes nocturnas de Gili Trawangan. 4.7★ (226 reseñas). Qué dicen los visitantes, horarios y consejos.'
 quickAnswer: 'La playa de Gili Meno es la más tranquila de las tres islas Gili: arena blanca y fina, agua turquesa y ninguna de las multitudes nocturnas de Gili Trawangan. Está abierta las 24 horas, es mejor recorrerla al amanecer o al atardecer, y solo se puede llegar en barco, ya que en la isla no hay vehículos motorizados. Lleva efectivo, calzado acuático y protector solar apto para arrecifes.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo se debe pasar en la playa de Gili Meno?
     a: Unas pocas horas son suficientes para nadar y hacer snorkel, pero quedarse a pasar la noche en la isla te permite disfrutar de la playa vacía en las primeras horas de la mañana, muy distinta de la escena de mediodía con excursionistas de un día.
   - q: ¿Qué hay cerca de la playa de Gili Meno?
-    a: El Gili Meno Bird Park, un lago salado en el interior, un pequeño santuario de tortugas cerca del puerto y un parque de esculturas submarinas justo en la costa están todos a poca distancia a pie o a nado.
+    a: El Gili Meno Bird Park, un lago salado en el interior, un pequeño santuario de tortugas cerca del puerto y una escultura submarina frente a la costa oeste están todos a poca distancia a pie o a nado.
 ---
 
 El barco apaga el motor y se deja llevar los últimos metros hasta una arena tan pálida que parece blanqueada. No hay bocinazos de autos ni el zumbido de las motos: solo el chapoteo del agua contra el casco y alguien rastrillando un sendero de playa con una escoba de bambú. Esta es Gili Meno, la más pequeña y tranquila de las tres islas Gili frente a la costa noroeste de Lombok.
@@ -28,7 +28,7 @@ La arena aquí es fina, casi como harina, y el agua pasa de un jade pálido en l
 
 ## Cómo llegar
 
-No hay aeropuerto ni puente: todos los visitantes llegan en barco. Los barcos públicos salen desde Bangsal Harbour, cerca de Pemenang, en el norte de Lombok, o puedes tomar un fast boat directamente desde Bali (Padangbai o Serangan) que hace parada en las tres islas Gili.
+No hay aeropuerto ni puente: todos los visitantes llegan en barco. Los barcos públicos salen desde Bangsal Harbour, cerca de Pemenang, en el norte de Lombok, o puedes tomar un fast boat desde Bali (Padangbai o Serangan) que pasa por Gili Trawangan o Gili Air.
 
 - Desde Bangsal: los barcos públicos operan con un horario aproximadamente cada hora durante las horas de luz
 - Desde Bali: los fast boats tardan alrededor de 2 a 2.5 horas y suelen requerir un cambio de barco en Gili Trawangan o Gili Air
@@ -38,9 +38,9 @@ Los carros tirados por caballos (cidomo) y las bicicletas son el único "tráfic
 
 ## Qué hacer en la playa
 
-El snorkel es el principal atractivo. Tanto el arrecife frente a la costa este como el parque de esculturas submarinas justo en la costa se pueden alcanzar caminando por el agua o con una breve nadada. Trae tu propia máscara si tienes una, aunque hay cabañas de alquiler a lo largo de los tramos más concurridos.
+El snorkel es el principal atractivo. Tanto al arrecife frente a la costa este como a la escultura submarina de la costa oeste se puede llegar desde la playa; la escultura está a entre 3 y 6 metros de profundidad, así que hay que nadar hasta ella. Trae tu propia máscara si tienes una, aunque hay cabañas de alquiler a lo largo de los tramos más concurridos.
 
-El atardecer reúne a un grupo pequeño y relajado en el lado oeste, donde un puñado de bares de playa colocan pufs y sirven Bintang fría mientras el cielo se torna naranja sobre la silueta volcánica de Lombok. El amanecer, en cambio, casi siempre está vacío, y vale la pena madrugar si te quedas a pasar la noche.
+El atardecer reúne a un grupo pequeño y relajado en el lado oeste, donde un puñado de bares de playa colocan pufs y sirven Bintang fría mientras el cielo se torna naranja hacia Bali y el monte Agung. El amanecer, en cambio, casi siempre está vacío, y vale la pena madrugar si te quedas a pasar la noche.
 
 Los avistamientos de tortugas son lo bastante frecuentes como para que muchos visitantes hagan snorkel específicamente para encontrarlas, y un pequeño santuario de tortugas cerca del puerto permite ver crías antes de que sean liberadas.
 
@@ -64,4 +64,4 @@ El error más común es tratar a Gili Meno como una parada rápida para almorzar
 
 ## Lugares cercanos para combinar con tu visita
 
-Combina la playa con el Gili Meno Bird Park en el interior, o con el lago salado cerca del centro de la isla, hogar de aves estacionales. Un breve trayecto en barco te conecta con la escena de cafés de Gili Air o con la vida nocturna de Gili Trawangan si quieres más energía después de la tranquilidad de Meno.
+Combina la playa con el Gili Meno Bird Park en el interior, o con el pequeño lago salado del lado oeste de la isla, hogar de aves estacionales. Un breve trayecto en barco te conecta con la escena de cafés de Gili Air o con la vida nocturna de Gili Trawangan si quieres más energía después de la tranquilidad de Meno.

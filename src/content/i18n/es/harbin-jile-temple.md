@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: harbin-jile-temple
-srcHash: '6fd793e0e4df'
+srcHash: '1623d93b800e'
 title: 'Templo Jile: Guía de viaje de Harbin'
 description: El Templo Jile (极乐寺) se encuentra en Dong Da Zhi Jie, en el distrito de Nangang; es un monasterio budista en pleno funcionamiento y no una atracción turística al uso, así que espera humo de incienso, cánticos y muchos menos visitantes que en los grandes emblemas de Harbin.
-quickAnswer: El Templo Jile (极乐寺) se encuentra en Dong Da Zhi Jie, en el distrito de Nangang; es un monasterio budista en pleno funcionamiento y no una atracción turística al uso, así que espera humo de incienso, cánticos y muchos menos visitantes que en los grandes emblemas de Harbin. Calcula entre 45 y 90 minutos, ve un día laborable por la mañana para disfrutar de la visita más tranquila y contemplativa, y combínala con un paseo por Dong Da Zhi Jie o una parada en las atracciones cercanas del lado de Songbei. Viste con recato y lleva billetes pequeños para las donaciones de incienso.
+quickAnswer: El Templo Jile (极乐寺) se encuentra en Dong Da Zhi Jie, en el distrito de Nangang; es un monasterio budista en pleno funcionamiento y no una atracción turística al uso, así que espera humo de incienso, cánticos y muchos menos visitantes que en los grandes emblemas de Harbin. Calcula entre 45 y 90 minutos, ve un día laborable por la mañana para disfrutar de la visita más tranquila y contemplativa, y combínala con un paseo por Dong Da Zhi Jie. Viste con recato y lleva billetes pequeños para las donaciones de incienso.
 faq:
   - q: ¿Cómo llego al Templo Jile en Harbin?
     a: Está en el número 9 de Dong Da Zhi Jie, en el distrito de Nangang, al que se llega fácilmente en taxi o con una app de transporte privado desde la estación de tren de Harbin o desde el centro. Si ya estás en Nangang, se puede ir andando.
@@ -34,7 +34,7 @@ Si ya estás explorando las calles arboladas de Nangang, puedes simplemente ir c
 
 Al cruzar la puerta principal, entras en una sucesión de patios, cada uno enmarcado por columnas rojas y salones de ladrillo gris. La disposición sigue el diseño clásico de los templos budistas chinos: una torre de campana, una torre de tambor y un salón central presidido por una estatua de Buda sentado.
 
-Mira hacia arriba en el salón principal y notarás una pagoda blanca de siete pisos que se eleva detrás, uno de los elementos más fotografiados del templo. Los salones laterales albergan altares más pequeños, a menudo con algunos devotos arrodillados en cojines, murmurando sutras en voz baja.
+En el patio este se alza una pagoda de siete pisos, uno de los elementos más fotografiados del templo. Los salones laterales albergan altares más pequeños, a menudo con algunos devotos arrodillados en cojines, murmurando sutras en voz baja.
 
 Si recorres el perímetro encontrarás rincones más tranquilos: tablillas de piedra, plantas de loto en macetas según la temporada y, de vez en cuando, algún cuidador barriendo hojas caídas. Recompensa más el paseo pausado que el recorrido de casillas por marcar.
 
@@ -60,6 +60,6 @@ El error que comete la mayoría de los visitantes es tratar el Templo Jile como 
 
 ## Alrededores y notas prácticas
 
-La propia calle Dong Da Zhi Jie merece un paseo antes o después de la visita, flanqueada por arquitectura antigua de Harbin y pequeños restaurantes locales. Es un añadido sencillo a una mañana en el distrito de Nangang si también vas a visitar los campus universitarios de Harbin o, algo más lejos, el Parque del Tigre Siberiano.
+La propia calle Dong Da Zhi Jie merece un paseo antes o después de la visita, flanqueada por arquitectura antigua de Harbin y pequeños restaurantes locales. Es un añadido sencillo a una mañana en el distrito de Nangang si también vas a visitar los campus universitarios de Harbin.
 
 Confirma los horarios de apertura actuales antes de ir, ya que los lugares religiosos en China a veces ajustan sus horarios por festividades o labores de renovación. Calcula menos de dos horas en total, incluyendo el tiempo para sentarte en silencio y disfrutar del ambiente, en lugar de simplemente recorrerlo.

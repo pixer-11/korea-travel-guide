@@ -22,38 +22,24 @@ gallery:
 place:
   id: ChIJ_4wVyrN3uzgR7iD9WerVpOk
   name: Yodgorlik Silk Factory
-  address: 'FPG9+H45, Ul.zukhro, Margilan, Fergana Region, Uzbekistan'
+  address: FPG9+H45, Ul.zukhro, Margilan, Fergana Region, Uzbekistan
   rating: 4.2
   userRatingsTotal: 224
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=16835816509526581486&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=16835816509526581486&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 40.4763964
   lng: 71.71786689999999
   phone: +998 99 757 85 50
-  openingHours:
-    - 'Monday: 8:00 AM – 5:00 PM'
-    - 'Tuesday: 8:00 AM – 5:00 PM'
-    - 'Wednesday: 8:00 AM – 5:00 PM'
-    - 'Thursday: 8:00 AM – 5:00 PM'
-    - 'Friday: 8:00 AM – 5:00 PM'
-    - 'Saturday: 8:00 AM – 5:00 PM'
-    - 'Sunday: 8:00 AM – 5:00 PM'
+  hoursOmitted: Check hours before you go, see the guide
 tags:
   - margilan
   - top attraction
-quickAnswer: >-
-  Yodgorlik Silk Factory in Margilan runs a hands-on tour showing every stage of
-  Uzbek silk-making, from boiling cocoons to hand-looming khan-atlas fabric.
-  It's open daily 8am–5pm, and since it stays under-the-radar even by Fergana
-  Valley standards, you can usually walk straight in without a wait. Budget
-  about an hour, and bring cash if you want to buy scarves or fabric from the
-  attached shop.
+quickAnswer: Yodgorlik Silk Factory in Margilan runs a hands-on tour showing every stage of Uzbek silk-making, from boiling cocoons to hand-looming khan-atlas fabric. Plan a daytime visit between 10am and 5pm, and check before a weekend trip. Since it stays under-the-radar even by Fergana Valley standards, you can usually walk straight in without a wait. Budget about an hour, and bring cash if you want to buy scarves or fabric from the attached shop.
 faq:
   - q: How long should I spend at Yodgorlik Silk Factory?
     a: Plan for about an hour to walk through all the stages (cocoon boiling, hand-reeling, dyeing, and weaving) without feeling rushed.
   - q: What are the opening hours?
-    a: Open daily, including weekends, from 8:00 AM to 5:00 PM. There's no midday closure, so any time in that window works.
+    a: Plan on a daytime visit between 10:00 AM and 5:00 PM. Check before you go, especially for a weekend, when the factory may be closed.
   - q: When is the quietest time to visit?
     a: Weekday mornings tend to be calmest. The factory is under-the-radar compared to other Fergana Valley stops, so it's rarely crowded at any hour, but arriving a couple of hours before the 5pm close avoids feeling rushed.
   - q: How do I get to Margilan and the factory?
@@ -62,7 +48,7 @@ faq:
     a: Yes, there's a small on-site shop selling khan-atlas scarves, fabric by the meter, and finished garments. Bring cash, as card payment can be unreliable in this area.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-16'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -87,15 +73,15 @@ Finally you reach the looms. This is where Margilan's famous khan-atlas fabric t
 
 ## Getting there
 
-Yodgorlik sits on Ul. Zukhro in Margilan, in Uzbekistan's Fergana Valley. Most visitors reach Margilan from Fergana city, about 12km away, by shared taxi or private car. The ride takes roughly 20-30 minutes.
+Yodgorlik is at Imam Zakhriddin 138 in Margilan, in Uzbekistan's Fergana Valley. Most visitors reach Margilan from Fergana city, about 12km away, by shared taxi or private car. The ride takes roughly 20-30 minutes.
 
 If you're coming from Tashkent, it's a full-day trip: a domestic flight or a scenic 5-6 hour drive over the Kamchik Pass. Many travelers combine the factory with a stop at Margilan's Kumtepa Bazaar, one of the region's great silk and textile markets.
 
-A local taxi or hotel-arranged driver is the easiest way to find the exact address, since it's tucked into a residential side street rather than a main road.
+The factory is in the city center, a block west of the central Dekon Bazaar.
 
 ## When to go
 
-The factory is open daily from 8am to 5pm, so there's no early-morning or evening slot to plan around. Weekday mornings tend to be the calmest, since most visitors here are independent travelers rather than tour buses.
+Plan to visit between 10am and 5pm, and don't count on a weekend visit without checking first. Weekday mornings tend to be the calmest, since most visitors here are independent travelers rather than tour buses.
 
 Because Yodgorlik stays relatively under-the-radar compared to bigger Fergana Valley stops, you're unlikely to encounter real crowds at any hour. Still, aim to arrive a couple of hours before closing so you're not rushed through the dye and weaving rooms.
 

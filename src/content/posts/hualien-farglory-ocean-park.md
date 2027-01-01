@@ -1,6 +1,6 @@
 ---
 title: 'Farglory Ocean Park: Hualien Travel Guide (4.4★)'
-description: Farglory Ocean Park, in Shoufeng Township south of Hualien City, is a combined aquarium, animal-show theme park and gondola ride built around a mock 19th-century British pier. 4.4★ (28,483 reviews). What visitors say, hours, and tips.
+description: Farglory Ocean Park, in Shoufeng Township south of Hualien City, is a combined aquarium, animal-show theme park and gondola ride spread over eight themed zones. 4.4★ (28,483 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Hualien
 category: attraction
@@ -49,7 +49,7 @@ place:
 tags:
   - hualien
   - park
-quickAnswer: Farglory Ocean Park, in Shoufeng Township south of Hualien City, is a combined aquarium, animal-show theme park and gondola ride built around a mock 19th-century British pier. Standard hours are from 9:30am to 5pm, with different weekday and weekend hours in summer, and in 2027 the park closes on some Wednesdays outside the holidays, so plan on a full day rather than a half-day stop. Crowds are heaviest on weekends, so a weekday visit gives you more room to move between the aquarium halls and rides.
+quickAnswer: Farglory Ocean Park, in Shoufeng Township south of Hualien City, is a combined aquarium, animal-show theme park and gondola ride spread over eight themed zones. Standard hours are from 9:30am to 5pm, with different weekday and weekend hours in summer, and in 2027 the park closes on some Wednesdays outside the holidays, so plan on a full day rather than a half-day stop. Crowds are heaviest on weekends, so a weekday visit gives you more room to move between the aquarium halls and rides.
 faq:
   - q: How do I get to Farglory Ocean Park from Hualien City?
     a: It's about a 20-minute drive south along the coast road to Shoufeng Township. There's no direct train station nearby, so most visitors use a rental car, scooter, or a pre-booked shuttle or tour bus.
@@ -60,13 +60,13 @@ faq:
   - q: How long should I plan to spend there?
     a: Plan on a full day, roughly 5-6 hours, to cover the gondola ride, aquarium halls, and animal shows without rushing.
   - q: What's the signature ride or attraction?
-    a: The gondola that lifts visitors up the hillside from the pier-front entrance is the park's best-known feature, offering wide views over the coast and the park's mock-Victorian buildings below.
+    a: The gondola that runs from Discovery Island up to the Crystal Castle is the park's best-known feature, offering wide views over the coast and the park below.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
-Farglory Ocean Park sits on the coast road south of Hualien City, close enough to the sea that the theme park's Victorian-pier design reads as a deliberate joke on English seaside resorts, transplanted to a stretch of Taiwan's east coast backed by the Coastal Mountain Range. It's a full day out, not a quick stop: the park combines an aquarium, a gondola ride up the hillside, animal shows and a handful of rides, and 28,000-plus reviews put it among the most visited attractions on this coast.
+Farglory Ocean Park sits on the coast road south of Hualien City, on a stretch of Taiwan's east coast backed by the Coastal Mountain Range. It's a full day out, not a quick stop: the park combines an aquarium, a gondola ride up the hillside, animal shows and a handful of rides, and 28,000-plus reviews put it among the most visited attractions on this coast.
 
 ## Getting there and getting in
 
@@ -81,15 +81,15 @@ Check the official calendar for your date before you go. The trick is which day 
 
 ## The gondola climb
 
-The park's signature feature is a cable-car ride that lifts you from the pier-front entrance up the hillside, giving a wide view back over Hualien's coastline and the Pacific beyond the mock-Victorian rooftops below. It's included in general admission and is usually the first thing arriving crowds queue for, so riding it early or deliberately later in the afternoon avoids the worst of the midday bunching.
+The park's signature feature is a cable-car ride from Discovery Island up to the Crystal Castle, giving a wide view back over Hualien's coastline and the Pacific beyond the rooftops below. It's included in general admission and is usually the first thing arriving crowds queue for, so riding it early or deliberately later in the afternoon avoids the worst of the midday bunching.
 
 The ride itself is short, more a scenic transfer between park zones than a standalone attraction, but it's the best vantage point in the park for photos of the coast and the layout of the grounds below.
 
 ## Inside the aquarium halls
 
-The aquarium is built around large tanks and themed galleries rather than a single showcase tank, with the animal shows, dolphin and sea lion performances among them, run on a fixed daily timetable that's posted at the entrance and on park signage. Check that schedule as soon as you arrive so you can plan your route around show times instead of backtracking across the park.
+The aquarium is built around large tanks and themed galleries rather than a single showcase tank, with the animal shows, including a sea lion show and a dolphin presentation, run on a fixed daily timetable that's posted at the entrance and on park signage. Check that schedule as soon as you arrive so you can plan your route around show times instead of backtracking across the park.
 
-Expect the usual aquarium mix of reef tanks, touch pools and larger marine mammal enclosures, laid out so the walking route naturally loops you from the entrance pier zone toward the show stadiums and back past the gondola base.
+Expect the usual aquarium mix of reef tanks, touch pools and larger marine mammal enclosures, laid out so you can walk between the aquarium, the show theatres and the gondola.
 
 ## Beating the weekend crush
 
@@ -103,7 +103,7 @@ Weekdays are the quieter option, and 10am is a good time to arrive. If your sche
 
 ## Eating and resting between zones
 
-Like most large theme parks, Farglory spreads food stalls and sit-down options across the grounds rather than concentrating them in one area, so you're rarely far from a place to refuel between the gondola ride and the next animal show. Bring a refillable water bottle if you're visiting in Hualien's warmer months, since a lot of the walking route is outdoors and exposed along the pier-front sections.
+Like most large theme parks, Farglory spreads food stalls and sit-down options across the grounds rather than concentrating them in one area, so you're rarely far from a place to refuel between the gondola ride and the next animal show. Bring a refillable water bottle if you're visiting in Hualien's warmer months, since a lot of the walking route is outdoors and exposed.
 
 Benches and covered rest areas are dotted along the main walkways between the aquarium halls and show stadiums, useful if you're pacing a full day with kids or older family members in the group.
 

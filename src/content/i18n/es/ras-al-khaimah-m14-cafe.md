@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ras-al-khaimah-m14-cafe
-srcHash: 'f94942dbfbf6'
+srcHash: '27cdcce3dfb0'
 title: 'M14 Cafe: guía de viaje de Ras Al Khaimah'
 description: Junto al New Mall, en la carretera Sheikh Humaid Al Mohammad Al Qasimi del barrio de Seih Al Araibi (Ras Al Khaimah), se esconde M14 Cafe, una cafetería de especialidad de ambiente relajado. Merece el desvío si busca un buen flat white o un brunch lejos del bullicio de los patios de comidas de los centros comerciales.
 quickAnswer: Junto al New Mall, en la carretera Sheikh Humaid Al Mohammad Al Qasimi del barrio de Seih Al Araibi (Ras Al Khaimah), se esconde M14 Cafe, una cafetería de especialidad de ambiente relajado. Merece el desvío si busca un buen flat white o un brunch lejos del bullicio de los patios de comidas de los centros comerciales. Tiene una valoración de 4.4 sobre 706 reseñas y precios intermedios para lo habitual en la ciudad; el mejor momento para ir es a media mañana en un día laborable. Calcule entre 45 y 90 minutos de visita, que puede completar con un paseo por el New Mall o con un trayecto en coche hacia Jebel Jais.
@@ -42,7 +42,7 @@ En los Emiratos, este tipo de cafeterías suele apostar por interiores minimalis
 
 ## Cuándo ir
 
-En esta zona de Ras Al Khaimah, las cafeterías suelen estar más tranquilas las mañanas de los días laborables, aproximadamente de 9 a 11, antes del ajetreo del mediodía y mucho antes de que llegue el público que sale del trabajo por la tarde. Los fines de semana hay más movimiento en todas las cafeterías del emirato, sobre todo durante el brunch del viernes. Si quiere mesa sin esperar, lo mejor es ir entre semana o justo a la hora de apertura.
+En esta zona de Ras Al Khaimah, las cafeterías suelen estar más tranquilas las mañanas de los días laborables, aproximadamente de 9 a 11, antes del ajetreo del mediodía y mucho antes de que llegue el público que sale del trabajo por la tarde. Los fines de semana hay más movimiento en todas las cafeterías del emirato, sobre todo durante el brunch del viernes. Si quiere mesa sin esperar, lo mejor es ir entre semana o a primera hora de la mañana.
 
 El clima de Ras Al Khaimah también influye. De noviembre a marzo resulta de lo más agradable sentarse fuera o junto a la ventana, mientras que en los meses de verano (de junio a septiembre) casi todo el mundo se refugia dentro. Es entonces cuando el aire acondicionado del local deja de ser un simple extra para convertirse en su principal atractivo.
 

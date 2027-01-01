@@ -78,7 +78,7 @@ faq:
     a: Gyeonggijeon Shrine, Jeondong Catholic Church, and Omokdae pavilion are all within a 10–15 minute walk, making it easy to combine with a hanbok-rental stroll through the rest of the Hanok Village.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-09'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -88,7 +88,7 @@ Jeonju Hanok Village is packed with cafés chasing the "trendy hanok" aesthetic,
 
 The address is 100 Jeondongseongdang-gil, Wansan-gu, Jeonju, placing it in the Jeondong pocket of the Hanok Village, right around the corner from Jeondong Catholic Church, one of the most recognizable Western-style buildings in the district and a useful landmark if GPS gets confused among the narrow hanok alleys. If arriving by train, Jeonju Station is roughly a 15–20 minute taxi or bus ride away; by intercity bus, Jeonju Bus Terminal is a similar distance.
 
-Once in the Hanok Village itself, everything is walkable. This is a pedestrian-heavy district with limited car access, so plan to arrive on foot from wherever you're staying or park at one of the public lots near the village entrance and walk in. From the village's main gate area near Gyeonggijeon Shrine, it's roughly a 5–10 minute walk northeast toward the church.
+Once in the Hanok Village itself, everything is walkable. This is a pedestrian-heavy district with limited car access, so plan to arrive on foot from wherever you're staying or park at one of the public lots near the village entrance and walk in. Jeondong Catholic Church stands directly across from Gyeonggijeon Shrine.
 
 ## What to see and eat
 

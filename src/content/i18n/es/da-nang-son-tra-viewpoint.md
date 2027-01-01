@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: da-nang-son-tra-viewpoint
-srcHash: 'c6f51e33d37a'
+srcHash: 'c55f84859d79'
 title: 'Son Tra Viewpoint: guía de viaje de Da Nang (4.9★)'
-description: En el distrito de Son Tra, en Da Nang, Son Tra Viewpoint es una pequeña cafetería de precios moderados que figura con el código plus 4835+97. Con 4.9★ (211 reseñas), aquí encontrará las opiniones de los visitantes, información sobre el horario y consejos prácticos.
-quickAnswer: En el distrito de Son Tra, en Da Nang, se encuentra Son Tra Viewpoint, una pequeña cafetería de precios moderados que figura con el código plus 4835+97. Lo que atrae a la gente es la vista, y de momento pocos visitantes conocen el lugar. En vez de buscarlo por su nombre, pegue el código plus en Grab o en Google Maps. Como no hay horario publicado, confirme que está abierto antes de ponerse en camino.
+description: En la zona de Son Tra, en Da Nang, Son Tra Viewpoint es una pequeña cafetería de precios moderados que figura con el código plus 4835+97. Con 4.9★ (211 reseñas), aquí encontrará las opiniones de los visitantes, información sobre el horario y consejos prácticos.
+quickAnswer: En la zona de Son Tra, en Da Nang, se encuentra Son Tra Viewpoint, una pequeña cafetería de precios moderados que figura con el código plus 4835+97. Lo que atrae a la gente es la vista, y de momento pocos visitantes conocen el lugar. En vez de buscarlo por su nombre, pegue el código plus en Grab o en Google Maps. Como no hay horario publicado, confirme que está abierto antes de ponerse en camino.
 faq:
   - q: ¿Cómo se llega a Son Tra Viewpoint?
     a: Pegue el código plus 4835+97, Son Tra, Da Nang en Grab o en Google Maps. Si lo busca por su nombre, puede acabar en algún otro mirador de la península con un nombre parecido. Si no se siente seguro conduciendo una motocicleta por carreteras empinadas, la opción más sencilla es pedir un coche de Grab.
@@ -20,7 +20,7 @@ faq:
 
 ## Una cafetería que debe su nombre a la vista
 
-Aquí la protagonista es la vista, y el propio nombre lo deja claro. Son Tra Viewpoint es una cafetería del distrito de Son Tra. Esta zona de Da Nang se extiende al este del río Han y asciende hasta la frondosa península de Son Tra. Casi todas las personas que la reseñan le otorgan la máxima puntuación. Todavía son pocas las reseñas, así que sigue siendo un lugar relativamente poco conocido.
+Aquí la protagonista es la vista, y el propio nombre lo deja claro. Son Tra Viewpoint es una cafetería de Son Tra, la zona de Da Nang que se extiende al este del río Han y asciende hasta la frondosa península de Son Tra. Casi todas las personas que la reseñan le otorgan la máxima puntuación. Todavía son pocas las reseñas, así que sigue siendo un lugar relativamente poco conocido.
 
 La oferta será probablemente la habitual de una cafetería vietnamita:
 
@@ -34,7 +34,7 @@ La carta, las mesas y las especialidades dependen del local, así que, al llegar
 
 Para llegar, lo que cuenta es el código plus. Si busca por el nombre, las aplicaciones de mapas pueden llevarle a alguno de los otros miradores de la península, que tienen nombres parecidos. Lo mejor es pegar **4835+97, Son Tra** en Google Maps o en Grab.
 
-Desde los hoteles de playa de My Khe, el distrito de Son Tra empieza justo al norte. Se llega con un trayecto corto en coche de Grab o en moto. Las carreteras de la península tienen pendientes muy pronunciadas y muchas curvas cerradas. Si no está acostumbrado a llevar una motocicleta por curvas empinadas y mojadas, contrate a un conductor. Lo que suele dar problemas es frenar durante el descenso.
+Desde los hoteles de playa de My Khe, la zona de Son Tra empieza justo al norte. Se llega con un trayecto corto en coche de Grab o en moto. Las carreteras de la península tienen pendientes muy pronunciadas y muchas curvas cerradas. Si no está acostumbrado a llevar una motocicleta por curvas empinadas y mojadas, contrate a un conductor. Lo que suele dar problemas es frenar durante el descenso.
 
 ## Cómo combinarla con el resto de Son Tra
 

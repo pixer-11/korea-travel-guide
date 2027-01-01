@@ -52,34 +52,18 @@ quickAnswer: >-
   climb gets hot.
 faq:
   - q: How do I get to Gringo Gulch?
-    a: >-
-      Walk to the Church of Our Lady of Guadalupe in Centro, a few blocks inland
-      from the Malecón, and take the Calle Zaragoza stairs that climb from
-      behind it. Cars can't go up the stairway, so taxis drop you at the
-      cathedral.
+    a: Walk to the Church of Our Lady of Guadalupe in Centro, a few blocks inland from the Malecón, and take the Calle Zaragoza stairs that climb from behind it. Cars can't go up the stairway, so taxis drop you at the cathedral.
   - q: Is Gringo Gulch open to visitors?
-    a: >-
-      Yes. It's a public residential neighbourhood, open 24 hours every day,
-      with no entrance or ticket. The houses themselves are private, so look
-      from the street.
+    a: Yes. It's a public residential neighbourhood, open 24 hours every day, with no entrance or ticket. The houses themselves are private, so look from the street.
   - q: Can I see Elizabeth Taylor's house?
-    a: >-
-      You can see Casa Kimberley and the footbridge across Calle Zaragoza from
-      the street. The property has operated as a boutique hotel, so check its
-      official site if you want to go inside.
+    a: You can see Casa Kimberly and the footbridge across Calle Zaragoza from the street. The property has operated as a boutique hotel, so check its official site if you want to go inside.
   - q: How long does a visit take and when should I go?
-    a: >-
-      Plan on 45 minutes to an hour and a half for a walking loop. Early morning
-      is the most comfortable time, since the steep stairs face the sun and the
-      stone heats up as the day goes on.
+    a: Plan on 45 minutes to an hour and a half for a walking loop. Early morning is the most comfortable time, since the steep stairs face the sun and the stone heats up as the day goes on.
   - q: What's nearby?
-    a: >-
-      The Church of Our Lady of Guadalupe sits at the foot of the stairs. The
-      Malecón is a few blocks downhill, Isla Río Cuale is just below, and the
-      Zona Romántica is across the river.
+    a: The Church of Our Lady of Guadalupe sits at the foot of the stairs. The Malecón is a few blocks downhill, Isla Río Cuale is just below, and the Zona Romántica is across the river.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-06'
+updatedDate: '2027-01-02'
 ---
 
 ## Stairs, not streets
@@ -90,9 +74,9 @@ The area takes its name from the foreigners who settled this slope from the mid-
 
 ## Taylor, Burton and the bridge
 
-The story most visitors come for begins in 1963. Richard Burton was filming *The Night of the Iguana* down the coast at Mismaloya, and Elizabeth Taylor came with him. Burton bought Casa Kimberley on this hill. The couple later linked it to the house across Calle Zaragoza with an arched footbridge over the lane.
+The story most visitors come for begins in 1963. Richard Burton was filming *The Night of the Iguana* down the coast at Mismaloya, and Elizabeth Taylor came with him. Burton bought Casa Kimberly on this hill. The couple later linked it to the house across Calle Zaragoza with an arched footbridge over the lane.
 
-That bridge is the photo everyone wants. Casa Kimberley has since operated as a boutique hotel, so treat it as a working property rather than a museum. Shoot the bridge from the public street below and leave the gates alone unless you are a guest or have arranged a visit.
+That bridge is the photo everyone wants. Casa Kimberly has since operated as a boutique hotel, so treat it as a working property rather than a museum. Shoot the bridge from the public street below and leave the gates alone unless you are a guest or have arranged a visit.
 
 The film itself put Puerto Vallarta on the international map. A quiet hillside of foreign-owned villas grew up partly on the back of that publicity.
 
@@ -101,7 +85,7 @@ The film itself put Puerto Vallarta on the international map. A quiet hillside o
 There is no fixed route, and no ticket booth, entrance or closing time. The area is open around the clock because it is simply a neighbourhood. A loop that covers the essentials:
 
 - **Start** behind the cathedral on Calle Hidalgo and take the Zaragoza steps uphill.
-- **Pass** under the Casa Kimberley bridge and keep climbing for views over the cathedral's crown toward Banderas Bay.
+- **Pass** under the Casa Kimberly bridge and keep climbing for views over the cathedral's crown toward Banderas Bay.
 - **Wander** the side lanes on the crest. They are narrow, cobbled and often dead-end in a staircase.
 - **Descend** toward the Río Cuale and drop onto Isla Río Cuale, the shaded river island with its market stalls and footbridges.
 

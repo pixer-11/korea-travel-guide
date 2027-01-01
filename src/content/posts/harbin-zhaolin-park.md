@@ -50,7 +50,7 @@ faq:
     a: As a quiet break, yes. There's a small lake with old wooden footbridges, and shade in summer. It isn't worth a special trip.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Where Harbin's ice lanterns began
@@ -63,7 +63,7 @@ In 1963 the park held its first ice lantern show, with lamps set inside blocks a
 
 The 53rd ice lantern garden party opened on December 30, 2026. It covers eight hectares and has more than 310 ice and snow works. There are heated cabins in the park and free hot ginger tea, which you'll be glad of after an hour outside.
 
-Last winter the show was open from 10am to 9pm. By day you can see the carving. The lamps go on as it gets dark, which is just before 4pm around New Year, and that's when most people come.
+In winter 2025–26 the show was open from 10am to 9pm. By day you can see the carving. The lamps go on as it gets dark, which is just before 4pm around New Year, and that's when most people come.
 
 ## Getting there
 

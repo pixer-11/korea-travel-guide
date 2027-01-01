@@ -47,6 +47,7 @@ faq:
     a: "From the terrace you look down on Alanya Castle and its peninsula. Down in town are the Kızıl Kule (Red Tower) at the harbour, plus Damlataş Cave and Cleopatra Beach on the western side of the peninsula."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## Alanya, laid out below you
 
@@ -54,7 +55,7 @@ Most visitors only see Alanya from the beach. Up on Bektaş Caddesi, you get the
 
 That rock is the reason to come. From down in town, Alanya Kalesi is a wall you crane your neck at. From this height you can follow the whole length of the peninsula, with the Mediterranean on both sides of it and the beaches curving away to the east and west.
 
-The terrace has stayed off most tour itineraries, and the people who do find it rate it well. Expect a modest viewpoint rather than a developed attraction. Mostly, you're coming for the view.
+The terrace has stayed off most tour itineraries, and the people who do find it rate it well. Expect a municipal park with viewing platforms, picnic areas and playgrounds. Mostly, you're coming for the view.
 
 ## The climb into Bektaş
 
@@ -80,7 +81,7 @@ Doing this hill comfortably comes down to one thing: arranging your ride both wa
 - **Check the meter.** Turkish taxis run a taksimetre. Make sure it's on when you pull away.
 - **Arrange the return.** Ask the driver to wait, or agree on a pickup time, before you get out. Another option is to save the number of a taxi rank in town.
 - **Pay in lira.** Most people round up the fare rather than tipping a percentage.
-- **Keep the noise down.** People live on this street. Treat it like the neighbourhood lookout it is, not a party spot.
+- **Look after the place.** This is a public park as well as a lookout, so take your litter with you.
 
 Bring water and something to cover your shoulders if the sun is still strong. Shade at viewpoints like this tends to be limited.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: leipzig-auerbachs-keller
-srcHash: '5bff56e3e671'
+srcHash: 'f9be98f59b40'
 title: 'Auerbachs Keller: dónde comer en Leipzig (4.4★)'
 description: 'Bajo el pasaje Mädler-Passage, en la Grimmaische Straße y a pocos pasos del Markt, se encuentra Auerbachs Keller, restaurante sajón en una bodega del centro de Leipzig. 4.4★ (10,164 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno centro de Leipzig, a pocos pasos del Markt, Auerbachs Keller ocupa una bodega bajo el pasaje Mädler-Passage, en la Grimmaische Straße, y sirve cocina sajona. Su mayor fama le viene de ser la taberna que Goethe incluyó en el Fausto. Si busca una mesa tranquila, lo ideal es ir entre semana de 9pm a 11pm. Conviene evitar los fines de semana entre las 12pm y las 8pm, y no olvide que los martes y los miércoles no abre hasta las 5pm.
@@ -36,14 +36,14 @@ La leyenda impregna todo el edificio. En las salas históricas cuelgan antiguos 
 
 Más que una única sala, la bodega reúne varias estancias de épocas distintas. La principal y más amplia, el Großer Keller, tiene techos abovedados y abundante madera labrada. Allí acaban sentados casi todos los clientes sin reserva y los grupos grandes.
 
-Las salas históricas, más antiguas, son de menor tamaño, y muchos comensales se acercan a verlas al terminar de comer. Sus nombres ya revelan su temática:
+Las salas históricas, más antiguas, son de menor tamaño. Se abren para ocasiones especiales y para eventos reservados de 20 o más personas. Sus nombres ya revelan su temática:
 
 - **Goethezimmer**, dedicada al poeta que dio fama al local
 - **Lutherzimmer**, por el vínculo de Leipzig con la época de la Reforma
 - **Fasskeller**, la bodega de los barriles
 - **Hexenküche**, la «cocina de la bruja» del Fausto
 
-Algunas de estas salas se reservan aparte para grupos y eventos. Pregunte al camarero cuáles pueden visitarse el día de su visita.
+La colección de arte de la casa, con numerosas pinturas originales murales y sobre tabla, se aprecia mejor en una visita guiada.
 
 ## Qué se sirve en la mesa
 
@@ -75,7 +75,7 @@ Los grupos organizados también conocen este restaurante, así que conviene plan
 - **Deje propina a la alemana.** Redondee o añada aproximadamente entre un 5 y un 10 por ciento. Al entregar el efectivo o la tarjeta, indique al camarero el importe total que desea pagar. No deje monedas sobre la mesa.
 - **Lleve tarjeta y algo de efectivo.** Pregunte por las formas de pago al reservar, porque en los restaurantes alemanes más antiguos la costumbre varía.
 
-La cena suele durar entre 90 minutos y dos horas, incluido el paseo por las salas históricas.
+La cena suele durar entre 90 minutos y dos horas.
 
 ## Cómo llegar y qué hay cerca
 

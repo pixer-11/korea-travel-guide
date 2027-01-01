@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kyoto-yoichiba
-srcHash: 'b47b44a5b29f'
+srcHash: 'f1ee10afce79'
 title: 'Yoichiba, Kioto (Nakagyo): menú, horarios y reservas — 4.8★'
 description: 'Yoichiba es un pequeño izakaya en Nakagyo, centro de Kioto, con 4.8★ en más de 400 reseñas: qué pedir, horarios, por qué reservar para la cena y cómo llegar.'
 quickAnswer: Yoichiba es un pequeño izakaya muy bien valorado en el barrio de Nakagyo, en el centro de Kioto. Con una nota de 4.8 sobre 421 reseñas, lo mejor es reservar con antelación para la cena. Conviene planear una comida tranquila de entre 1.5 y 2 horas, sin prisas, y combinarla con un paseo nocturno por las cercanas Kiyamachi o Pontocho. Reserva lo antes posible, ya que los locales pequeños de Kioto con este nivel de reseñas suelen llenarse rápido, sobre todo los fines de semana.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo debo planear para la comida?
     a: Calcula una cena tranquila de entre 1.5 y 2 horas si pides un menú de varios tiempos o una selección del chef, algo habitual en los pequeños locales gastronómicos de Nakagyo.
   - q: ¿Qué hay cerca si llego temprano o me quedo después?
-    a: El mercado Nishiki para picar algo y curiosear, el callejón de Pontocho para disfrutar del ambiente nocturno clásico, y la ribera del río Kamo (Kamogawa) para pasear, todo a poca distancia caminando dentro del barrio de Nakagyo.
+    a: El mercado Nishiki para picar algo y curiosear (conviene ir antes de cenar, ya que muchas tiendas cierran a última hora de la tarde), el callejón de Pontocho para disfrutar del ambiente nocturno clásico, y la ribera del río Kamo (Kamogawa) para pasear, todo a poca distancia caminando dentro del barrio de Nakagyo.
   - q: ¿Es mejor ir a almorzar o a cenar?
     a: El servicio de cena suele ofrecer la experiencia de menú más completa en este tipo de restaurante; el almuerzo puede tener un menú más corto o fijo. Confirma el horario actual antes de ir, ya que los pequeños restaurantes de Kioto suelen cerrar entre el servicio de almuerzo y el de cena.
 ---
@@ -48,6 +48,6 @@ La temporada de cerezos en flor (finales de marzo a principios de abril) y las s
 
 ## Alrededores y consejos
 
-Como Yoichiba está en pleno corazón de Nakagyo, es fácil completar la comida con un paseo por el mercado Nishiki, ya sea para picar algo antes de cenar o para buscar puestos de postre después, o bien continuar hacia el callejón de Pontocho y la ribera del Kamogawa para disfrutar de una vista nocturna clásica de Kioto. El castillo Nijo (Nijo Castle) también queda a una distancia moderada a pie o a un corto trayecto en autobús hacia el norte, lo que lo convierte en un buen plan diurno antes de una reserva nocturna.
+Como Yoichiba está en pleno corazón de Nakagyo, es fácil completar la comida con un paseo por el mercado Nishiki, para picar algo antes de cenar (muchas tiendas cierran a última hora de la tarde), o bien continuar hacia el callejón de Pontocho y la ribera del Kamogawa para disfrutar de una vista nocturna clásica de Kioto. El castillo Nijo (Nijo Castle) también queda a una distancia moderada a pie o a un corto trayecto en autobús hacia el noroeste, lo que lo convierte en un buen plan diurno antes de una reserva nocturna.
 
 Como con la mayoría de los restaurantes pequeños y muy demandados de Kioto, conviene llamar o reservar en línea con antelación en lugar de confiar en conseguir mesa sin reserva, confirmar si ofrecen menú en inglés y verificar directamente el horario vigente, ya que este tipo de izakayas pequeños suelen ajustar sus días de descanso según la temporada.

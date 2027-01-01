@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cotai-chelsea-garden
-srcHash: '75d3c4cae95c'
+srcHash: 'af0fd11ebf10'
 title: 'Chelsea Garden: dónde comer en Cotai (4.9★)'
 description: En la planta 1 del Londoner Grand, dentro de The Londoner Macao, en el Cotai Strip, se encuentra Chelsea Garden, un restaurante de precio medio con 4.9★ (565 reseñas). Opiniones de los visitantes, horario y consejos prácticos.
 quickAnswer: Chelsea Garden es un restaurante de precio medio situado en la planta 1 del Londoner Grand, dentro de The Londoner Macao, en el Cotai Strip. Abre las 24 horas todos los días. Viene muy bien a quien llega tarde, a quien busca cenar después de un espectáculo y a quien se despierta de madrugada por el desfase horario y quiere desayunar. Recibe valoraciones excelentes de forma constante, pero en un complejo de estas dimensiones es fácil pasarlo por alto, así que rara vez cuesta conseguir mesa.
@@ -37,7 +37,7 @@ Su gran baza es el horario: Chelsea Garden no cierra nunca, ni de día ni de noc
 Resulta especialmente práctico en estos casos:
 
 - si llega en un ferri nocturno o su vuelo al Aeropuerto Internacional de Macao sufre un retraso
-- si quiere cenar al salir de un espectáculo en la Cotai Arena de The Venetian
+- si quiere cenar al salir de un espectáculo en The Venetian Arena
 - si le apetece desayunar a una hora que su reloj biológico se empeña en tomar por la de cenar
 
 Para tratarse de un complejo de Cotai, sus precios son moderados. Queda muy por debajo de los comedores de chefs célebres de los alrededores, aunque un peldaño por encima de los patios de comidas de los Shoppes. La carta y los precios vigentes están expuestos en el propio restaurante; consúltelos allí en lugar de fiarse de listas de terceros.

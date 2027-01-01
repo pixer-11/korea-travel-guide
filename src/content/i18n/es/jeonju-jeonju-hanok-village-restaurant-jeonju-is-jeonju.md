@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: jeonju-jeonju-hanok-village-restaurant-jeonju-is-jeonju
-srcHash: '4071866e28e9'
+srcHash: '37f36157c3e3'
 title: 'Restaurantes en la Aldea Hanok de Jeonju: dónde comer'
 description: Ve a la Aldea Hanok de Jeonju (Wansan-gu) para probar el plato insignia de la ciudad, el bibimbap, junto con makgeolli (vino de arroz) y kongnamul-gukbap (sopa de brotes de soja con arroz).
-quickAnswer: Ve a la Aldea Hanok de Jeonju (Wansan-gu) para probar el plato insignia de la ciudad, el bibimbap, junto con makgeolli (vino de arroz) y kongnamul-gukbap (sopa de brotes de soja con arroz). Una dirección para orientar la visita es 31 Taejo-ro, Wansan-gu, un restaurante de la aldea hanok con una calificación de 4.1 sobre 315 reseñas, pero tómalo como punto de partida y prevé picar en varios puestos y pequeños comedores cercanos en lugar de comer una sola vez. Reserva entre 2 y 3 horas para comer y recorrer los callejones de alrededor.
+quickAnswer: Ve a la Aldea Hanok de Jeonju (Wansan-gu) para probar el plato insignia de la ciudad, el bibimbap, junto con makgeolli (vino de arroz) y kongnamul-gukbap (sopa de brotes de soja con arroz). Una dirección para orientar la visita es 31 Taejo-ro, Wansan-gu, un restaurante de la aldea hanok, pero tómalo como punto de partida y prevé picar en varios puestos y pequeños comedores cercanos en lugar de comer una sola vez. Reserva entre 2 y 3 horas para comer y recorrer los callejones de alrededor.
 faq:
   - q: ¿Cómo llego a la zona de restaurantes de la Aldea Hanok de Jeonju?
     a: Desde la estación de Jeonju (Jeonju Station) o las terminales de autobuses, toma un taxi (unos 15-20 minutos) o un autobús urbano local hacia Wansan-gu; Jeonju no tiene metro. La zona, incluida la dirección 31 Taejo-ro, se recorre completamente a pie una vez que llegas.
   - q: ¿Cuál es el plato que no debo dejar de probar?
-    a: El bibimbap estilo Jeonju, idealmente en un cuenco de piedra caliente (dolsot) con yema de huevo crudo y carne de res. Es el plato que da nombre a la ciudad y se prepara muy bien en casi todos los restaurantes de la aldea hanok.
+    a: El bibimbap estilo Jeonju, idealmente en un cuenco de piedra caliente (dolsot) con yema de huevo crudo y carne de res. Es el plato por el que es famosa la ciudad y se prepara muy bien en casi todos los restaurantes de la aldea hanok.
   - q: ¿Cuánto tiempo debo reservar?
     a: De dos a tres horas alcanzan para una comida sentada, algo de picoteo en los callejones y un paseo hasta el Santuario Gyeonggijeon (Gyeonggijeon Shrine) y la Catedral de Jeondong (Jeondong Cathedral), ambos a corta distancia a pie.
   - q: ¿Cuál es la mejor época para visitar por la comida?
@@ -26,7 +26,7 @@ Los restaurantes dentro de la aldea abrazan esta identidad con fuerza, que es ju
 
 ## Cómo llegar
 
-La Aldea Hanok de Jeonju se encuentra en Wansan-gu, al sur del río Jeonju, y se llega mejor desde la estación de Jeonju (Jeonju Station) o las terminales de autobuses interurbanos de Gomaji/Jeonju en taxi (unos 15-20 minutos) o en autobús urbano local. Jeonju no tiene sistema de metro, así que los autobuses y los taxis son la opción por defecto.
+La Aldea Hanok de Jeonju se encuentra en Wansan-gu, junto al arroyo Jeonjucheon, y se llega mejor desde la estación de Jeonju (Jeonju Station) o las terminales de autobuses en taxi (unos 15-20 minutos) o en autobús urbano local. Jeonju no tiene sistema de metro, así que los autobuses y los taxis son la opción por defecto.
 
 Una vez dentro de la aldea, todo se recorre a pie: el restaurante de 31 Taejo-ro se encuentra dentro de la densa cuadrícula de edificios de estilo hanok que forma el núcleo de la zona de restaurantes y comercios, a pocos minutos a pie del Santuario Gyeonggijeon (Gyeonggijeon Shrine) y de la Catedral de Jeonju (Iglesia Católica de Jeondong / Jeondong Catholic Church), ambos lugares que vale la pena combinar con una comida.
 
@@ -38,7 +38,7 @@ Pide **kongnamul-gukbap** si desayunas o necesitas algo después de una noche de
 
 Acompaña las comidas con **makgeolli**, el vino de arroz lechoso y ligeramente burbujeante; la versión de Jeonju suele servirse con un montaje completo en la mesa, con una docena de pequeños platos de acompañamiento (anju) incluidos en el precio, algo que forma parte de la costumbre local de bebida y no un recargo. Para comer algo mientras recorres los callejones, busca los pasteles de hallabong/choco de **PNB** o **Pungnyeon**, el **kkojangeo** (brochetas de anguila a la parrilla o pastelillos de pescado) y el **modu-tteok**.
 
-El restaurante de 31 Taejo-ro, con su calificación de 4.2 sobre 315 reseñas, es una opción razonable para probar bibimbap y acompañamientos tradicionales en un solo lugar si prefieres sentarte a comer en vez de ir picando.
+El restaurante de 31 Taejo-ro presenta el gimbap de carne de res cruda como su plato estrella y también sirve bibimbap, jeon y fideos fríos, por si prefieres sentarte a comer en vez de ir picando.
 
 ## Cuándo ir y cuánto tiempo quedarse
 

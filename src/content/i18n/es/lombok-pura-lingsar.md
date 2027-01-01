@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: lombok-pura-lingsar
-srcHash: '7e7f0028daef'
+srcHash: 'e027919964d9'
 title: 'Pura Lingsar: guía de viaje de Lombok (4.2★)'
-description: Construido en 1741 en la aldea de Batu Kumbung (distrito de Lingsar, Lombok Barat), Pura Lingsar es el templo compartido más antiguo e importante de Lombok, donde rinden culto tanto los hindúes balineses como los musulmanes sasak de la corriente wetu telu. Con 4.2★ (518 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: En la aldea de Batu Kumbung, dentro del distrito de Lingsar (Lombok Barat), se alza Pura Lingsar, el templo compartido más antiguo e importante de Lombok. Se construyó en 1741 para que en él pudieran rendir culto tanto los hindúes balineses como los musulmanes sasak de la corriente wetu telu. Desde Mataram se llega en coche en unos 20-30 minutos en dirección noreste, y la mayoría de los días hay tan poca gente que se pueden recorrer sus dos patios con total tranquilidad. Para una visita serena, lo ideal es acudir a media mañana de un día laborable cualquiera; si prefiere verlo lleno de vida, organice el viaje en torno al festival de Pujawali.
+description: Construido en el siglo XVIII en la aldea de Batu Kumbung (distrito de Lingsar, Lombok Barat), Pura Lingsar es el templo compartido más antiguo e importante de Lombok, donde rinden culto tanto los hindúes balineses como los musulmanes sasak de la corriente wetu telu. Con 4.2★ (518 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
+quickAnswer: En la aldea de Batu Kumbung, dentro del distrito de Lingsar (Lombok Barat), se alza Pura Lingsar, el templo compartido más antiguo e importante de Lombok. Se construyó en el siglo XVIII para que en él pudieran rendir culto tanto los hindúes balineses como los musulmanes sasak de la corriente wetu telu. Desde Mataram se llega en coche en unos 20-30 minutos en dirección noreste, y la mayoría de los días hay tan poca gente que se pueden recorrer sus dos patios con total tranquilidad. Para una visita serena, lo ideal es acudir a media mañana de un día laborable cualquiera; si prefiere verlo lleno de vida, organice el viaje en torno al festival de Pujawali.
 faq:
   - q: ¿Cómo se llega a Pura Lingsar desde Mataram o Senggigi?
     a: Puede ir en moto de alquiler, en coche privado o en una excursión de un día con conductor-guía. El templo queda a unos 20-30 minutos al noreste de Mataram y ningún autobús público llega directamente, así que necesitará transporte propio o contratar a un conductor.
@@ -18,7 +18,7 @@ faq:
     a: Durante el festival de Pujawali, que según el calendario sasak suele caer hacia noviembre o diciembre. Entonces se celebra el ritual del Perang Topat, en el que se lanza arroz, y se reúnen las comunidades balinesa y sasak. Consulte las fechas locales antes de planificar el viaje en función de él.
 ---
 
-En Lombok, casi todos los templos pertenecen a una sola fe. Pura Lingsar es la excepción. Se levantó en 1741 con el propósito expreso de que hindúes balineses y musulmanes sasak de la corriente wetu telu compartieran un mismo lugar de culto, y ese acuerdo se ha mantenido durante cerca de tres siglos.
+En Lombok, casi todos los templos pertenecen a una sola fe. Pura Lingsar es la excepción. Se levantó en el siglo XVIII con el propósito expreso de que hindúes balineses y musulmanes sasak de la corriente wetu telu compartieran un mismo lugar de culto, y ese acuerdo se ha mantenido durante bastante más de dos siglos.
 
 ## Dos patios, un solo templo
 

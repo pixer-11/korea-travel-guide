@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: north-point-north-point-promenade
-srcHash: 'ef3d79fc8d92'
+srcHash: '07fa431d2be3'
 title: 'Paseo Marítimo de North Point: Guía de Viaje'
-description: El Paseo Marítimo de North Point es una estrecha franja de parque frente al puerto Victoria, en North Point, abierta las 24 horas y perfecta para disfrutar a primera hora de la mañana o al caer la noche, cuando el aire del puerto de contenedores se refresca y el perfil de la ciudad se ilumina.
-quickAnswer: El Paseo Marítimo de North Point es una estrecha franja de parque frente al puerto Victoria, en North Point, abierta las 24 horas y perfecta para disfrutar a primera hora de la mañana o al caer la noche, cuando el aire del puerto de contenedores se refresca y el perfil de la ciudad se ilumina. Es un lugar poco conocido si se compara con el paseo marítimo de Central, y aquí no hay aglomeraciones, aunque los fines de semana de 8:00 a 22:00 atraen al mayor número de vecinos que caminan, corren o pescan. Calcule entre 30 y 45 minutos, más si se detiene a contemplar la vista hacia Kowloon.
+description: El Paseo Marítimo de North Point es una estrecha franja de parque frente al puerto Victoria, en North Point, abierta las 24 horas y perfecta para disfrutar a primera hora de la mañana o al caer la noche, cuando el aire del puerto se refresca y el perfil de la ciudad se ilumina.
+quickAnswer: El Paseo Marítimo de North Point es una estrecha franja de parque frente al puerto Victoria, en North Point, abierta las 24 horas y perfecta para disfrutar a primera hora de la mañana o al caer la noche, cuando el aire del puerto se refresca y el perfil de la ciudad se ilumina. Es un lugar poco conocido si se compara con el paseo marítimo de Central, y aquí no hay aglomeraciones, aunque los fines de semana de 8:00 a 22:00 atraen al mayor número de vecinos que caminan, corren o pescan. Calcule entre 30 y 45 minutos, más si se detiene a contemplar la vista hacia Kowloon.
 faq:
   - q: ¿Cómo llego al Paseo Marítimo de North Point en MTR?
     a: Baje en la estación de North Point (North Point Station), en la línea Island o en la línea Tseung Kwan O, y camine hacia el embarcadero de ferris. Al agua se llega en unos cinco a diez minutos.
@@ -20,9 +20,9 @@ faq:
 
 ## Por qué ir
 
-El Paseo Marítimo de North Point no es un monumento en torno al cual planear todo un viaje. Es un frente marítimo en pleno funcionamiento que los vecinos realmente utilizan, y ahí precisamente reside su atractivo.
+El Paseo Marítimo de North Point no es un monumento en torno al cual planear todo un viaje. Es un frente marítimo que los vecinos realmente utilizan, y ahí precisamente reside su atractivo.
 
-Desde aquí se contemplan vistas despejadas del puerto Victoria hacia Kowloon, con grúas portuarias trabajando a media distancia, sin el gentío de selfies que caracteriza a Tsim Sha Tsui. El aire huele a sal y a diésel, no a perfume. Ferris y buques de carga trazan estelas sobre un agua que se tiñe de cobre al atardecer.
+Desde aquí se contemplan vistas despejadas del puerto Victoria hacia Kowloon, con embarcaciones trabajando a media distancia, sin el gentío de selfies que caracteriza a Tsim Sha Tsui. El aire huele a sal y a diésel, no a perfume. Ferris y buques de carga trazan estelas sobre un agua que se tiñe de cobre al atardecer.
 
 ## Cómo llegar
 
@@ -32,12 +32,12 @@ Si viene desde Central o Wan Chai, el tranvía (conocido como "ding ding") le de
 
 ## Qué ver y hacer
 
-Esto no es un parque cuidado con setos ornamentales y fuentes: es un tramo de puerto en activo, y en eso radica precisamente su gracia.
+Esto no es un parque de setos ornamentales y fuentes. La gracia está en el puerto.
 
-- Observar de cerca el trabajo de buques portacontenedores y remolcadores en el puerto
+- Observar el trabajo de barcos de carga y remolcadores en el puerto
 - Fotografiar el perfil de Kowloon sin que nadie se cruce en el encuadre
 - Descubrir a pescadores locales lanzando el sedal desde la barandilla, sobre todo por la mañana temprano
-- Continuar por el paseo hacia Quarry Bay para disfrutar de un paseo marítimo más largo
+- Seguir el East Coast Boardwalk hasta Quarry Bay para disfrutar de un paseo marítimo más largo
 - Sentarse en uno de los bancos y simplemente contemplar durante un rato el tráfico marítimo
 
 En el propio paseo apenas hay puestos de comida o tiendas, por lo que combina bien con una parada en las calles más antiguas de North Point: el mercado tradicional y los cha chaan tengs, a pocos minutos tierra adentro, merecen el desvío antes o después de la visita.
@@ -60,4 +60,4 @@ Conviene tratarlo como una ruta a pie, no como un destino en el que pasar horas.
 - Aquí nadie paga entrada ni aparcamiento: es un frente marítimo público y gratuito, sin taquilla ni aplicación
 - Combínelo con un trayecto en tranvía o una travesía en ferri, de modo que el propio desplazamiento forme parte de la visita
 
-El error más frecuente entre los visitantes es esperar encontrar aquí el mismo paseo marítimo pulido de Central, con cafés, instalaciones artísticas o multitudes que marquen el camino. Nada de eso existe en este lugar: solo un tramo del frente marítimo de Hong Kong en pleno funcionamiento, cuyo atractivo reside precisamente en el trasfondo industrial y en el hecho de que no se ha adaptado para el turista. Venga por la vista y por la tranquilidad, no por los servicios, y se marchará satisfecho en lugar de decepcionado.
+No espere una hilera de cafés junto al agua. El paseo se ha mejorado con más zonas abiertas y enlaza con el East Coast Boardwalk, que cuenta con asientos para contemplar la puesta de sol, áreas de juego y de ejercicio y una plataforma de pesca. Venga por la vista y por la tranquilidad, y se marchará satisfecho.

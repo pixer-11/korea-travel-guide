@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuching-tua-pek-kong-temple
-srcHash: '2c41b71de56d'
+srcHash: '302e5e283ad1'
 title: 'Templo Tua Pek Kong: guía de viaje de Kuching (4,5★)'
 description: 'El templo Tua Pek Kong se encuentra justo en el paseo fluvial de Kuching, al pie del casco antiguo del barrio chino, abierto todos los días de 6:00 a 18:00, y su visita completa toma entre 20 y 30 minutos. 4,5★ (652 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El templo Tua Pek Kong se encuentra justo en el paseo fluvial de Kuching, al pie del casco antiguo del barrio chino, abierto todos los días de 6:00 a 18:00, y su visita completa toma entre 20 y 30 minutos. Es el templo taoísta más antiguo de Sarawak y, a pesar de su llamativa fachada roja y dorada, sigue siendo poco conocido, por lo que rara vez hay aglomeraciones. Para una visita más tranquila, conviene ir entre semana de 17:00 a 18:00 o los fines de semana de 15:00 a 18:00, justo antes del cierre.
@@ -47,7 +47,7 @@ Grab o un taxi local son las opciones más sencillas si se viene desde más lejo
 
 El templo abre todos los días de 6:00 a 18:00, así que conviene planear la visita dentro de ese horario, ya que no hay acceso por la noche. Por la mañana temprano, la luz es suave y se percibe el aroma del incienso recién encendido mientras los cuidadores abren el recinto.
 
-El sol del mediodía es intenso y el patio ofrece poca sombra, por lo que muchos visitantes prefieren ir por la tarde. Los datos de afluencia lo confirman: entre semana el momento de mayor calma va de 17:00 a 18:00, y los fines de semana ese tramo tranquilo se extiende de 15:00 a 18:00.
+El sol del mediodía es intenso y el patio ofrece poca sombra, por lo que muchos visitantes prefieren ir por la tarde. Entre semana el momento de mayor calma va de 17:00 a 18:00, y los fines de semana ese tramo tranquilo se extiende de 15:00 a 18:00.
 
 Conviene apuntar a una de esas franjas horarias si se quiere disfrutar del patio en soledad, y hay que recordar que las puertas cierran a las 18:00 en punto, así que no conviene llegar justo al límite de ese horario esperando tiempo extra.
 

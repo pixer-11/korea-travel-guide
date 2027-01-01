@@ -33,25 +33,26 @@ place:
 tags:
   - "taupo"
   - "park"
-quickAnswer: "Waipahihi Botanical Reserve sits on the hillside above Waipahihi, a lakeside suburb a short drive south of central Taupō, at the corner of Hyde Avenue and Shepherd Road. Entry is by donation, and you get walking trails, picnic tables and rare flowering plants, with spring the best time for blooms. Give it one to two hours and check the current opening times before you go."
+quickAnswer: Waipahihi Botanical Reserve sits on the hillside above Waipahihi, a lakeside suburb a short drive south of central Taupō, at the corner of Hyde Avenue and Shepherd Road. Entry is free and donations are welcome. You get walking trails, picnic tables and rare flowering plants, with spring the best time for blooms. Give it one to two hours and check the current opening times before you go.
 faq:
-  - q: "Where exactly is Waipahihi Botanical Reserve?"
-    a: "It's at the corner of Hyde Avenue and Shepherd Road in Waipahihi, Taupō 3330. That's on the hillside above Lake Terrace, a short drive south of the town centre."
-  - q: "When is the best time to visit?"
-    a: "Spring, roughly September to November, when the rhododendrons and azaleas flower. The rest of the year you get a quiet bush walk with lake views. Go on a clear day if you want to see the Tongariro volcanoes."
-  - q: "How long should I spend there?"
-    a: "One hour covers a loop walk. Allow two if you want to picnic at one of the tables along the trails."
-  - q: "Do I need a ticket?"
-    a: "No. Entry is by donation, and you leave whatever you choose in the donation box at the entrance."
-  - q: "What else is nearby?"
-    a: "Lake Terrace and the shoreline at Hot Water Beach are just downhill. Taupō's town centre is a few minutes' drive north along the lake."
+  - q: Where exactly is Waipahihi Botanical Reserve?
+    a: It's at the corner of Hyde Avenue and Shepherd Road in Waipahihi, Taupō 3330. That's on the hillside above Lake Terrace, a short drive south of the town centre.
+  - q: When is the best time to visit?
+    a: Spring, roughly September to November, when the rhododendrons and azaleas flower. The rest of the year you get a quiet bush walk with lake views. Go on a clear day if you want to see the Tongariro volcanoes.
+  - q: How long should I spend there?
+    a: One hour covers a loop walk. Allow two if you want to picnic at one of the tables along the trails.
+  - q: Do I need a ticket?
+    a: No. Entry is free, and donations to the volunteer society that looks after the reserve are welcome.
+  - q: What else is nearby?
+    a: Lake Terrace and the shoreline at Hot Water Beach are just downhill. Taupō's town centre is a few minutes' drive north along the lake.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## Up the hill from Lake Terrace
 
-You turn off the lakeside road and climb residential streets. The houses thin out, and the reserve begins where Hyde Avenue meets Shepherd Road. You won't find a ticket booth. You pay by donation, so you can walk straight in.
+You turn off the lakeside road and climb residential streets. The houses thin out, and the reserve begins where Hyde Avenue meets Shepherd Road. You won't find a ticket booth. You can walk straight in.
 
 The garden is spread over a slope above Lake Taupō, so the paths go up and down rather than along the flat. Gaps in the planting give you views down to the water. On a clear day you can see the volcanic peaks of Tongariro National Park across the lake to the south.
 
@@ -78,7 +79,7 @@ This is a garden, so hours can change with the season. Check the reserve's curre
 
 ## Donations, trails and garden manners
 
-You decide the entry fee, and the donation box at the entrance is where you pay it. Carry a little cash for it. The box is how visitors support the upkeep, and an empty-handed walk-through is the usual mistake people make here.
+The Waipahihi Botanical Society looks after the reserve and lives on donations, so a gift is welcome.
 
 A few habits keep the visit smooth:
 

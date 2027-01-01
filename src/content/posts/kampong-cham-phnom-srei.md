@@ -1,6 +1,6 @@
 ---
 title: 'Phnom Srei: Kampong Cham Travel Guide (4.3★)'
-description: Phnom Srei ("Woman's Mountain") is a modest hilltop temple in Kampong Siem District, just outside Kampong Cham town in Cambodia, best visited early morning or late afternoon when the heat and glare ease off. 4.3★ (302 reviews). What visitors say, hours, and tips.
+description: Phnom Srei ("Woman's Mountain") is a hilltop temple in Kampong Siem District, just outside Kampong Cham town in Cambodia, best visited early morning or late afternoon when the heat and glare ease off. 4.3★ (302 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Kampong Cham
 category: hidden-gem
@@ -36,14 +36,7 @@ place:
 tags:
   - kampong cham
   - hidden gem
-quickAnswer: >-
-  Phnom Srei ("Woman's Mountain") is a modest hilltop temple in Kampong Siem
-  District, just outside Kampong Cham town in Cambodia, best visited early
-  morning or late afternoon when the heat and glare ease off. It's a quiet
-  counterpart to its taller neighbor Phnom Pros, with a short staircase climb,
-  resident monkeys, and views over the surrounding rice paddies. Budget 45
-  minutes to an hour, and pair it with Phnom Pros for the full legend and a
-  half-day loop from town.
+quickAnswer: Phnom Srei ("Woman's Mountain") is a hilltop temple in Kampong Siem District, just outside Kampong Cham town in Cambodia, best visited early morning or late afternoon when the heat and glare ease off. It's a quiet counterpart to its lower neighbor Phnom Pros, with a climb of 308 steps, resident monkeys, and views over the surrounding rice paddies. Budget 45 minutes to an hour, and pair it with Phnom Pros for the full legend and a half-day loop from town.
 faq:
   - q: How do I get to Phnom Srei from Kampong Cham town?
     a: It's about a 15-20 minute ride by tuk-tuk, moto, or bicycle in Kampong Siem District. There's no direct public bus, so hiring a tuk-tuk driver for a half-day loop with Phnom Pros is the easiest option.
@@ -54,17 +47,17 @@ faq:
   - q: When is the best time to visit?
     a: Early morning or the couple of hours before sunset, especially in the dry season from November to March, when the heat and glare are lowest and the staircase is dry.
   - q: Is Phnom Srei worth visiting if I've already seen Phnom Pros?
-    a: Yes, it's smaller and quieter than Phnom Pros, with fewer visitors and a calmer atmosphere, making it a good contrast rather than a repeat.
+    a: Yes, it's the taller hill and quieter than Phnom Pros, with fewer visitors and a calmer atmosphere, making it a good contrast rather than a repeat.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-09'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Phnom Srei is worth the detour
 
-Phnom Srei means "Woman's Mountain," and it sits opposite its male counterpart, Phnom Pros, a few kilometers outside Kampong Cham. Locals tell a folk tale about a wager between the sexes over who could build their hill faster, the women supposedly won by trickery, which is why their mountain is smaller.
+Phnom Srei means "Woman's Mountain," and it sits opposite its male counterpart, Phnom Pros, a few kilometers outside Kampong Cham. Locals tell a folk tale about a wager between the sexes over who could build the higher hill by the time the morning star rose; the women supposedly won by trickery, which is why their mountain is taller.
 
-That backstory alone makes it worth the stop. But the real pleasure is quieter: a low hill, a modest staircase, and a view over flat green paddy fields that stretch to the Mekong.
+That backstory alone makes it worth the stop. But the real pleasure is quieter: a pointed hill, a long staircase, and a view over flat green paddy fields that stretch to the Mekong.
 
 Unlike bigger-name Cambodian temple sites, this one stays under the radar. You won't find tour buses idling in the lot or vendors hawking souvenirs in a crowd. It's the kind of place you can actually sit still in.
 
@@ -78,7 +71,7 @@ A tuk-tuk driver can usually be hired for a half-day loop that includes both Phn
 
 ## What you'll actually see
 
-The climb up is short, a stone staircase flanked by naga balustrades, nothing like the sweat-inducing stairs at some other Southeast Asian hilltop temples. At the top sits a small pagoda compound with resident monks and a handful of Buddha statues under tin-roofed shelters.
+The climb up is a stone staircase of 308 steps flanked by naga balustrades. At the top is a ruined temple with no resident monks, and a handful of Buddha statues under tin-roofed shelters.
 
 Look out for:
 
@@ -99,7 +92,7 @@ The wet season, June through October, turns the surrounding fields a deeper gree
 
 Come at golden hour. Late afternoon light over the rice paddies is the payoff here, and the heat has usually broken by 4 or 5pm.
 
-Bring small bills for the informal donation box at the pagoda. There's no formal entrance fee system, but a modest contribution is customary and appreciated by the resident monks.
+Bring small bills for the informal donation box at the pagoda. There's no formal entrance fee system, but a modest contribution is customary and appreciated by those who look after the temple.
 
 - Keep your bag zipped and food out of sight; the macaques are used to visitors and will grab anything loose
 - Dress modestly since it's an active religious site, shoulders and knees covered
@@ -110,6 +103,6 @@ The mistake most travelers make is treating Phnom Srei as a five-minute photo st
 
 ## Pairing it with Phnom Pros
 
-Phnom Srei rarely gets visited alone. Its taller, more visited sibling, Phnom Pros, sits just across the road and comes with its own monkey population and a larger pagoda complex.
+Phnom Srei rarely gets visited alone. Its lower, more visited sibling, Phnom Pros, stands close by and comes with its own monkey population and a larger pagoda complex.
 
-Together they make a natural half-day loop from Kampong Cham: climb one hill, cross over, climb the other, and you've covered the full legend along with two very different atmospheres, one lively and one distinctly calmer.
+Together they make a natural half-day loop from Kampong Cham: climb one hill, head over, climb the other, and you've covered the full legend along with two very different atmospheres, one lively and one distinctly calmer.

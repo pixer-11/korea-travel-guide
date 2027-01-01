@@ -69,6 +69,7 @@ faq:
     a: "Bogd Khan Uul is a Strictly Protected Area. Expect to register at the ranger posts at the main entry points, where current requirements and any charges are explained. A guide is recommended for the full traverse, because paths in the forest are often unmarked."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## Where the city stops
@@ -83,7 +84,7 @@ This is no ordinary city park. Bogd Khan Uul was set aside as a sacred, protecte
 
 Hunting and logging were forbidden for religious reasons long before conservation law existed. Today the range is a Strictly Protected Area and a UNESCO Biosphere Reserve, which is why a real forest still stands so close to a capital of well over a million people.
 
-On the southern side are the ruins of Manzushir Monastery. It was founded in the 1730s and largely destroyed during the purges of 1937. The rebuilt main temple and a small museum stand among scattered foundations and Buddhist rock paintings on the slope. It is a quiet, sobering place to start a walk.
+On the southern side are the ruins of Manzushir Monastery. It was founded in the 1730s and largely destroyed during the purges of 1937. The rebuilt main building, now a small museum, stands among scattered foundations and Buddhist rock paintings on the slope. It is a quiet, sobering place to start a walk.
 
 ## Choosing your trailhead
 

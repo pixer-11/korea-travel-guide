@@ -57,7 +57,7 @@ faq:
     a: Armenian Street's street art and heritage shophouses, Fort Cornwallis, and the Weld Quay ferry to Butterworth are all within a short walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 You smell it before you see it (salt, low tide, and creosote off old timber pilings) as you turn off Pengkalan Weld onto a narrow lane marked by a faded signboard reading "Chew Jetty." The ground changes underfoot almost immediately: solid pavement gives way to grey, weathered planks that creak and flex slightly as you walk, and suddenly you're not on land anymore, you're suspended over mudflats and green harbor water on a boardwalk lined with wooden houses.
@@ -78,7 +78,7 @@ Grab or taxi drivers all know it by name. There's no admission gate and no ticke
 
 The jetty itself is short, maybe 200 meters of main boardwalk with narrower side-planks branching toward individual homes, so you're not looking at hours of exploring. What you're here for is texture: corrugated zinc roofs patched with mismatched sheets, small family-run shrines with red lanterns and incense coils, hand-painted shopfronts selling batik sarongs, keychains, and cendol or ais kacang to cool down in the heat.
 
-Peer between the houses and you get a straight shot down to the water lapping against the pilings, with the container cranes of Swettenham Pier and passing ferries in the background, one of the more photographed views in George Town, and deservedly so. Some residents run small stalls or open their front rooms as informal shops; buying a drink or a souvenir here is a decent way to put a little money directly into the community whose homes you're walking through.
+Peer between the houses and you get a straight shot down to the water lapping against the pilings, with passing ferries in the background, one of the more photographed views in George Town, and deservedly so. Some residents run small stalls or open their front rooms as informal shops; buying a drink or a souvenir here is a decent way to put a little money directly into the community whose homes you're walking through.
 
 ## When to go
 

@@ -34,18 +34,19 @@ tags:
   - "Yolyn Am"
 quickAnswer: "Yolyn Am Canyon is a narrow gorge in the Zuun Saikhan range of Gobi Gurvansaikhan National Park, about an hour's drive west of Dalanzadgad in Mongolia's Ömnögovi province. Most visitors walk the flat trail of roughly 2 km from the road-end car park into the narrows and back, which takes 2–3 hours. For the best chance of seeing the ice in the gorge, go in late spring or early summer."
 faq:
-  - q: "How do I get to Yolyn Am Canyon?"
-    a: "Fly or drive from Ulaanbaatar to Dalanzadgad, the capital of Ömnögovi province. From there it's about an hour's drive west to the car park inside Gobi Gurvansaikhan National Park. Most people come with a 4x4 tour or a driver hired in Dalanzadgad."
-  - q: "Is there still ice in Yolyn Am in summer?"
-    a: "Not reliably. The ice used to last well into summer, but it now often melts by early summer. Late spring gives you the best chance of seeing it."
-  - q: "How long should I spend at Yolyn Am?"
-    a: "Allow 2–3 hours for the walk of roughly 2 km each way to the narrows, plus a short stop at the small museum near the entrance."
-  - q: "Can I ride a horse into the canyon?"
-    a: "Horses and camels are often for hire at the trailhead. Agree the price and how far you'll go before setting off, and pay the herder in cash."
-  - q: "What else is nearby?"
-    a: "Khongoryn Els sand dunes and the Flaming Cliffs of Bayanzag are usually done on the same multi-day Gobi loop, with Dalanzadgad as the base town."
+  - q: How do I get to Yolyn Am Canyon?
+    a: Fly or drive from Ulaanbaatar to Dalanzadgad, the capital of Ömnögovi province. From there it's about an hour's drive west to the car park inside Gobi Gurvansaikhan National Park. Most people come with a 4x4 tour or a driver hired in Dalanzadgad.
+  - q: Is there still ice in Yolyn Am in summer?
+    a: Not reliably. Some of the ice used to stay all year, but the ice field now tends to be gone by September. Late spring and early summer give you the best chance of seeing it.
+  - q: How long should I spend at Yolyn Am?
+    a: Allow 2–3 hours for the walk of roughly 2 km each way to the narrows, plus a short stop at the small museum near the entrance.
+  - q: Can I ride a horse into the canyon?
+    a: Horses and camels are often for hire at the trailhead. Agree the price and how far you'll go before setting off, and pay the herder in cash.
+  - q: What else is nearby?
+    a: Khongoryn Els sand dunes and the Flaming Cliffs of Bayanzag are usually done on the same multi-day Gobi loop, with Dalanzadgad as the base town.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 Out here the Gobi is gravel plain, and then the Zuun Saikhan mountains rise out of it. Yolyn Am cuts into them as a crack in grey rock. A stream runs over the valley floor and grass grows along the bottom. The walls close in until the sky above you is a thin strip.
 
@@ -53,7 +54,7 @@ Out here the Gobi is gravel plain, and then the Zuun Saikhan mountains rise out 
 
 The name means "Valley of the Lammergeier." The lammergeier is the bearded vulture, and it still rides the air over the ridges. The canyon is best known for its ice field. In the deepest shade, ice can build up several metres thick in winter.
 
-In the past that ice lasted well into summer. These days it often melts by early summer, so a July visit may just find a wet streambed. The other wildlife is easier to spot:
+In the past some of that ice stayed all year round. These days the ice field tends to disappear by September, so an early summer visit gives you a better chance of seeing it than a late summer one. The other wildlife is easier to spot:
 
 - **Pikas**, small round relatives of the rabbit, darting between burrows on the grassy floor
 - **Siberian ibex and argali sheep** on the high slopes, best scanned for with binoculars

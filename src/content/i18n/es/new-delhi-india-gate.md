@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: new-delhi-india-gate
-srcHash: '909df1a8cd08'
+srcHash: 'b110bf63f378'
 title: 'India Gate: Guía de viaje de Nueva Delhi'
 description: India Gate es el monumento de guerra de arenisca de 42 metros de Nueva Delhi en Kartavya Path, que se ve mejor al atardecer o después del anochecer, cuando se encienden las fuentes y los reflectores y baja el calor.
-quickAnswer: India Gate es el monumento de guerra de arenisca de 42 metros de Nueva Delhi en Kartavya Path, que se ve mejor al atardecer o después del anochecer, cuando se encienden las fuentes y los reflectores y baja el calor. Está abierto las 24 horas todos los días, aunque algunas zonas quedan cerradas al público al anochecer. Las noches de fin de semana son las más concurridas, así que, para tener más espacio, ve a primera hora de la mañana, o entre semana después de las 20:00. Calcula entre 45 minutos y una hora, más si te quedas un rato en el césped.
+quickAnswer: India Gate es el monumento de guerra de arenisca de 42 metros de Nueva Delhi en Kartavya Path, que se ve mejor al atardecer o después del anochecer, cuando se encienden las fuentes y los reflectores y baja el calor. Está abierto las 24 horas todos los días, aunque algunas zonas quedan cerradas al público al anochecer. Las noches de fin de semana son las más concurridas, así que, para tener más espacio, ve a primera hora de la mañana, o entre semana después de las 20:00. Calcula entre 45 minutos y una hora, más si te quedas un rato.
 faq:
   - q: ¿Cómo llego a India Gate en metro?
     a: Toma la Línea Amarilla o la Línea Violeta hasta la estación Central Secretariat y camina unos 20-25 minutos, o toma un breve viaje en auto-rickshaw. Khan Market, en la Línea Violeta, y Supreme Court, en la Línea Azul, son alternativas a unos 2 km de distancia.
   - q: ¿Se paga entrada para visitar India Gate?
     a: No, es un monumento público abierto las 24 horas todos los días, aunque algunas zonas quedan cerradas al público al anochecer. Ten cuidado con cualquiera que te ofrezca vender entradas.
   - q: ¿Cuánto tiempo debería dedicarle?
-    a: La mayoría de los visitantes pasan entre 45 minutos y una hora recorriendo el arco y el césped; suma tiempo extra si piensas hacer un picnic en el pasto o caminar hasta el Monumento Nacional a la Guerra (National War Memorial), que está cerca.
+    a: La mayoría de los visitantes pasan entre 45 minutos y una hora alrededor del arco; suma tiempo extra si piensas caminar hasta el Monumento Nacional a la Guerra (National War Memorial), que está cerca. Desde julio de 2025 no se permite entrar al recinto de India Gate con bolsos, comida ni mascotas.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
-    a: Las mañanas entre semana son notablemente más tranquilas que las noches de fin de semana, que es cuando las familias y los fotógrafos llenan el césped para ver la iluminación del atardecer.
+    a: Las mañanas entre semana son notablemente más tranquilas que las noches de fin de semana, que es cuando las familias y los fotógrafos llenan la zona para ver la iluminación del atardecer.
   - q: ¿Cuál es la mejor época del año para ir?
     a: De octubre a marzo el clima es más fresco y agradable para pasar tiempo al aire libre; si visitas entre abril y junio, procura ir temprano por la mañana o después del atardecer para evitar el calor del mediodía.
 ---
@@ -32,9 +32,9 @@ Dado el tráfico de Delhi y la enorme extensión del césped circundante, la may
 
 ## Qué ver y hacer
 
-Recorre primero todo el largo del arco, leyendo los nombres de los regimientos tallados en la arenisca, y luego regresa al césped para la clásica vista de postal con el "canopy" —el pabellón de arenisca cercano que alguna vez albergó una estatua del rey Jorge V— visible al otro lado. Por la noche, todo el monumento está iluminado con reflectores y los estanques frente a él capturan el reflejo, que es cuando ocurre la mayor parte de la actividad fotográfica.
+Empieza por el arco, donde están tallados en la arenisca los nombres de los regimientos, y luego aléjate un poco para la clásica vista de postal con el "canopy" al otro lado, el pabellón de arenisca que alguna vez albergó una estatua del rey Jorge V y que desde 2022 alberga una de Subhas Chandra Bose. Por la noche, todo el monumento está iluminado con reflectores y los estanques frente a él capturan el reflejo, que es cuando ocurre la mayor parte de la actividad fotográfica.
 
-Las familias se extienden sobre el césped con kulfi y maíz asado de los vendedores que bordean el perímetro; es tanto un ritual de parque público como una visita a un monumento. El Día de la República, en enero, el bulevar circundante se convierte en la ruta del desfile del mayor evento militar y cultural anual de India, así que espera cierres de calles y fuerte seguridad si estás en Delhi esa semana.
+No planees un picnic: desde julio de 2025 no se permite entrar al recinto de India Gate con comida, bolsos, sábanas ni mascotas. El Día de la República, en enero, el bulevar circundante se convierte en la ruta del desfile del mayor evento militar y cultural anual de India, así que espera cierres de calles y fuerte seguridad si estás en Delhi esa semana.
 
 ## Cuándo ir
 
@@ -44,11 +44,11 @@ Sea cual sea la temporada, la hora dorada justo antes y después del atardecer e
 
 ## Cómo visitarlo como un local
 
-India Gate es uno de los lugares más visitados de Delhi, así que no esperes soledad: la clave está en el momento elegido, no en buscar un rincón tranquilo que no existe. Las noches de fin de semana, especialmente sábados y domingos después de las 18:00, atraen a las multitudes más densas; si quieres espacio para realmente ver los nombres tallados y tomar una buena foto, ve mejor una mañana entre semana, cuando aún están regando el césped y los vendedores apenas están instalándose.
+India Gate es uno de los lugares más visitados de Delhi, así que no esperes soledad: la clave está en el momento elegido, no en buscar un rincón tranquilo que no existe. Las noches de fin de semana, especialmente sábados y domingos después de las 18:00, atraen a las multitudes más densas; si quieres espacio para tomar una buena foto, ve mejor una mañana entre semana, cuando aún están regando el césped y los vendedores apenas están instalándose.
 
-No hay costo de entrada ni ventanilla de boletos: simplemente caminas hacia el césped desde Kartavya Path, así que desconfía de cualquiera que se te acerque diciendo que vende entradas o que ofrece un "acceso guiado". Los vendedores de bocadillos, globos y servicios fotográficos trabajan en el perímetro y esperan pago en efectivo en billetes pequeños; regatea con suavidad para cualquier cosa que no sea comida.
+No hay costo de entrada ni ventanilla de boletos: simplemente llegas caminando desde Kartavya Path, así que desconfía de cualquiera que se te acerque diciendo que vende entradas o que ofrece un "acceso guiado". Los vendedores de bocadillos, globos y servicios fotográficos trabajan en el perímetro y esperan pago en efectivo en billetes pequeños; regatea con suavidad para cualquier cosa que no sea comida.
 
-Usa calzado cómodo para caminar, ya que el bulevar y el césped son mucho más grandes de lo que parecen en las fotos, y hay poca sombra antes del anochecer. Los controles de seguridad son habituales cerca del pabellón, sobre todo en torno al Día de la República, así que lleva pocas cosas y ten paciencia con las barreras.
+Usa calzado cómodo para caminar, ya que el bulevar y el césped son mucho más grandes de lo que parecen en las fotos, y hay poca sombra antes del anochecer. Los controles de seguridad son habituales cerca del pabellón, sobre todo en torno al Día de la República, así que ten paciencia con las barreras.
 
 Si quieres tener el monumento casi para ti solo, una mañana temprano entre semana, antes de que lleguen el calor y las multitudes, es realmente tu mejor opción.
 

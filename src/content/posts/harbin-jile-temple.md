@@ -31,7 +31,7 @@ place:
 tags:
   - harbin
   - historic site
-quickAnswer: Jile Temple (极乐寺) sits on Dong Da Zhi Jie in Nangang District, a working Buddhist monastery rather than a tourist set piece. Expect incense smoke, chanting, and far fewer visitors than Harbin's big-name sights. Plan on 45–90 minutes, go on a weekday morning for the calmest, most contemplative visit, and pair it with a walk down Dong Da Zhi Jie or a stop at nearby Songbei-side attractions. Dress modestly and bring small bills for incense donations.
+quickAnswer: Jile Temple (极乐寺) sits on Dong Da Zhi Jie in Nangang District, a working Buddhist monastery rather than a tourist set piece. Expect incense smoke, chanting, and far fewer visitors than Harbin's big-name sights. Plan on 45–90 minutes, go on a weekday morning for the calmest, most contemplative visit, and pair it with a walk down Dong Da Zhi Jie. Dress modestly and bring small bills for incense donations.
 faq:
   - q: How do I get to Jile Temple in Harbin?
     a: It's at 9 Dong Da Zhi Jie in Nangang District, easily reached by taxi or ride-hailing app from Harbin Railway Station or downtown. If you're already in Nangang, it's walkable.
@@ -44,7 +44,7 @@ faq:
   - q: What should I wear or bring?
     a: Dress modestly with shoulders and knees covered, and bring small bills if you'd like to light incense or leave a small donation.
 aiGenerated: true
-updatedDate: '2026-12-06'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -63,7 +63,7 @@ If you're already exploring Nangang's tree-lined streets, you can simply walk ov
 
 Pass through the main gate and you enter a sequence of courtyards, each one framed by red pillars and grey brick halls. The layout follows classic Chinese Buddhist temple design, a bell tower, a drum tower, and a central hall dominated by a seated Buddha statue.
 
-Look up in the main hall and you'll notice a seven-story white pagoda rising behind it, one of the temple's most photographed features. Side halls hold smaller shrines, often with a handful of worshippers kneeling on cushions, murmuring sutras under their breath.
+In the east courtyard stands a seven-story pagoda, one of the temple's most photographed features. Side halls hold smaller shrines, often with a handful of worshippers kneeling on cushions, murmuring sutras under their breath.
 
 Wander the perimeter and you'll find quieter corners, stone tablets, potted lotus plants in season, the occasional caretaker sweeping fallen leaves. It rewards slow walking more than checklist sightseeing.
 
@@ -89,7 +89,7 @@ The mistake most visitors make is treating Jile Temple like a quick photo stop b
 
 ## Nearby and practical notes
 
-Dong Da Zhi Jie itself is worth a stroll before or after your visit, lined with older Harbin architecture and small local eateries. It's an easy add-on to a Nangang District morning if you're also seeing Harbin's university campuses or the Siberian Tiger Park further out.
+Dong Da Zhi Jie itself is worth a stroll before or after your visit, lined with older Harbin architecture and small local eateries. It's an easy add-on to a Nangang District morning if you're also seeing Harbin's university campuses.
 
 Confirm current opening hours before you go, since religious sites in China occasionally adjust hours around festivals or renovation work. Budget under two hours total, including time to sit quietly and absorb the setting rather than just walk through it.
 

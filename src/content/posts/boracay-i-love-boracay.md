@@ -1,9 +1,6 @@
 ---
 title: 'I Love: Boracay Travel Guide'
-description: >-
-  "I Love Boracay" is the wooden-letter viewpoint/photo-stop tucked into the
-  Malay side of the island — a quiet, under-the-radar spot rather than a mobbed
-  selfie factory.
+description: '"I Love Boracay" is the wooden-letter viewpoint/photo-stop on Boracay Island — a quiet, under-the-radar spot rather than a mobbed selfie factory.'
 country: Philippines
 region: Boracay
 category: hidden-gem
@@ -28,16 +25,10 @@ place:
 tags:
   - boracay
   - hidden gem
-quickAnswer: >-
-  "I Love Boracay" is the wooden-letter viewpoint/photo-stop tucked into the
-  Malay side of the island — a quiet, under-the-radar spot rather than a mobbed
-  selfie factory. Go in the late afternoon on a weekday, budget 20-30 minutes,
-  and pair it with a walk toward White Beach a few minutes away. It's rated 4.7
-  from a small but enthusiastic set of reviewers, which tells you it rewards
-  travelers who seek it out rather than stumble onto it.
+quickAnswer: '"I Love Boracay" is the wooden-letter viewpoint/photo-stop on Boracay Island — a quiet, under-the-radar spot rather than a mobbed selfie factory. Go in the late afternoon on a weekday, budget 20-30 minutes, and pair it with some time on White Beach. It''s rated 4.7 from a small but enthusiastic set of reviewers, which tells you it rewards travelers who seek it out rather than stumble onto it.'
 faq:
   - q: How do I get to Boracay from the nearest airport?
-    a: Fly into Caticlan (Godofredo P. Ramos Airport, MPH) or Kalibo International Airport, then take a short van/tricycle ride to the Caticlan jetty port and a 5-10 minute boat crossing to Cagban or Tabon jetty on Boracay.
+    a: Fly into Caticlan (Godofredo P. Ramos Airport, MPH) or Kalibo International Airport, then go by road to the Caticlan jetty port (a short ride from Caticlan, well over an hour from Kalibo) and take a 5-10 minute boat crossing to Cagban or Tambisaan jetty on Boracay.
   - q: How much time should I set aside for the 'I Love Boracay' sign?
     a: About 20-30 minutes is enough. It's a photo/viewpoint stop, not a full attraction with exhibits or facilities.
   - q: Is it crowded?
@@ -45,29 +36,27 @@ faq:
   - q: What's the best time of year to visit Boracay overall?
     a: November through May is dry season; December to February has the coolest, most comfortable weather. Avoid the June-October wet season if you can.
   - q: What else is nearby?
-    a: White Beach, D'Mall (dining and shopping), and Bulabog Beach (kiteboarding, best November-April) are all a short tricycle ride away.
+    a: White Beach, D'Mall (dining and shopping), and Bulabog Beach (kiteboarding, best November-April) are the other places to put on your list.
 aiGenerated: true
-updatedDate: '2026-11-28'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
-Boracay's fame rests on four kilometers of White Beach, the powder sand and the sunset crowds at Station 2. "I Love Boracay" is a different kind of stop, a set of oversized wooden letters and a modest lookout point that hasn't been swallowed by the tourist machine the way the main beachfront has. You won't find tour buses idling outside or a queue snaking around the block.
-
-What you get instead is a slower few minutes: island light bouncing off corrugated rooftops, the smell of salt and frangipani drifting up from the shoreline below, a breeze that actually moves through the trees instead of the recycled hum of a beach bar's aircon.
+Boracay's fame rests on four kilometers of White Beach, the powder sand and the sunset crowds at Station 2. "I Love Boracay" is a different kind of stop, a set of oversized wooden letters that hasn't been swallowed by the tourist machine the way the main beachfront has. You won't find tour buses idling outside or a queue snaking around the block.
 
 ## Getting there
 
-The address places it in Malay, Aklan—the municipality on Panay Island that administers Boracay, reachable via Caticlan (Godofredo P. Ramos Airport, code MPH) or the slightly farther Kalibo International Airport. From either airport, it's a short tricycle or van ride to the Caticlan jetty port, then a five-to-ten-minute boat crossing to Boracay's Cagban or Tabon jetty. From the jetty, tricycles are the standard way to get around the island; flag one down or ask your hotel to arrange a ride, since there's no fixed public bus route.
+Boracay belongs to Malay, Aklan, a municipality on Panay Island, and is reachable via Caticlan (Godofredo P. Ramos Airport, code MPH) or the slightly farther Kalibo International Airport. The Caticlan jetty port is a short ride from Caticlan airport but well over an hour by road from Kalibo. From the port it's a five-to-ten-minute boat crossing to Boracay's Cagban or Tambisaan jetty. From the jetty, tricycles are the standard way to get around the island; flag one down or ask your hotel to arrange a ride, since there's no fixed public bus route.
 
-Most riders quote a fare on the spot; agree on it before you climb in. The spot sits inland from the main beach strip, so budget a short uphill walk or a tricycle drop-off rather than expecting beachfront access.
+Most riders quote a fare on the spot; agree on it before you climb in. Ask your hotel or the driver where the sign stands before you set out.
 
 ## What to see and do
 
-The core draw is straightforward: the giant "I Love Boracay" lettering makes for a clean, uncluttered photo, and the vantage point behind it opens up over rooftops toward the sea, a good spot to actually see the island's shape rather than just its sand. Bring a wide-angle lens or just your phone's panorama mode; the letters are large enough that getting the whole word in frame from up close takes some backing up.
+The core draw is straightforward: the giant "I Love Boracay" lettering makes for a clean, uncluttered photo. Bring a wide-angle lens or just your phone's panorama mode; the letters are large enough that getting the whole word in frame from up close takes some backing up.
 
 Because this isn't a ticketed attraction with a gift shop and a queue system, there's no formal "tour" to take, you look, you photograph, you move on, and the whole stop rarely needs more than 20 to 30 minutes.
 
-Afterward, most visitors continue on to the more famous fixtures nearby: White Beach for swimming and sunset drinks, D'Mall for food stalls and souvenir shopping, or Bulabog Beach on the other coast if you're there for kiteboarding season (roughly November to April, when the amihan wind blows steady).
+Afterward, most visitors continue on to the more famous fixtures: White Beach for swimming and sunset drinks, D'Mall for food stalls and souvenir shopping, or Bulabog Beach on the other coast if you're there for kiteboarding season (roughly November to April, when the amihan wind blows steady).
 
 ## When to go
 

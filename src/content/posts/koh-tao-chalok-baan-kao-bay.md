@@ -89,11 +89,11 @@ faq:
     a: Yes, the rocky points at either end of the bay have decent snorkeling, and several dive centers here run boats to nearby sites like Chumphon Pinnacle and Southwest Pinnacle.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-11'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
-Chalok Baan Kao sits on Koh Tao's southern tip, a shallow curve of sand hemmed in by coconut palms and low limestone headlands. It's calmer than the island's main strip at Sairee Beach, both in the water and in the mood.
+Chalok Baan Kao sits on Koh Tao's southern tip, a shallow curve of sand hemmed in by coconut palms and low rocky headlands. It's calmer than the island's main strip at Sairee Beach, both in the water and in the mood.
 
 You come here for the slow version of Koh Tao: a swim before the day heats up, a plate of grilled fish with your feet still sandy, a dive boat idling just offshore. It doesn't try to be a party beach, and that's the point.
 

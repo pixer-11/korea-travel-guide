@@ -63,6 +63,16 @@ export function stripCitations(s) {
   return String(s).replace(/<\/?cite\b[^>]*>/gi, '');
 }
 
+/**
+ * The same debris in free prose, where there is no field to refuse: a country
+ * guide is written as plain text, and the 2027-01-01 refresh published
+ * "or US$40 for a year</parameter>, with …" on the India page. The words stay;
+ * tool and citation tags go. Ordinary HTML is left alone.
+ */
+export function stripToolMarkup(s) {
+  return stripCitations(s).replace(/<\/?(?:antml:)?(?:invoke|function_calls|parameter)\b[^>]*>/gi, '');
+}
+
 /** Names of required fields that came back missing or blank. Empty = complete. */
 export function missingFields(out, required) {
   if (!out || typeof out !== 'object') return [...required];

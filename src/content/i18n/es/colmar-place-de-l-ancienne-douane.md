@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: colmar-place-de-l-ancienne-douane
-srcHash: '4652c7389834'
+srcHash: '8eaf70c1b1b0'
 title: 'Place de l''Ancienne Douane: guía de viaje de Colmar (4,8★)'
 description: 'La Place de l''Ancienne Douane es una plaza abierta en el casco antiguo de Colmar. 4,8★ (210 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Place de l'Ancienne Douane es una plaza abierta en el casco antiguo de Colmar, construida en torno al Koifhus (la antigua aduana de la ciudad, del siglo XV, con su tejado de tejas vidriadas) y a la Fuente Schwendi de Bartholdi. No cierra nunca, así que se puede entrar a cualquier hora, y queda a pocos minutos a pie de la Petite Venise. Conviene dedicarle entre 20 y 40 minutos y visitarla a primera hora de la mañana o al caer la noche, cuando las multitudes se han dispersado.
@@ -61,6 +61,6 @@ La sala del Koifhus se utiliza para exposiciones y eventos, no como museo perman
 
 ## Cómo combinarla con el resto de Colmar
 
-La plaza funciona mejor como una parada dentro de un recorrido más amplio. Empiece en el Musée Bartholdi, en la Rue des Marchands, para ver más obras del escultor, y baje después hasta la fuente. Desde allí, continúe hacia el sur hasta el Quai de la Poissonnerie y la Petite Venise.
+La plaza funciona mejor como una parada dentro de un recorrido más amplio. Empiece en el Musée Bartholdi, en la Rue des Marchands (cierra los lunes y, una vez al año, durante enero; en 2027 reabre el 2 de febrero), para ver más obras del escultor, y baje después hasta la fuente. Desde allí, continúe hacia el sur hasta el Quai de la Poissonnerie y la Petite Venise.
 
 Otra opción es dirigirse hacia el norte, pasando por la Maison Pfister, hasta la Colegiata de San Martín, cuyo propio tejado ornamentado recuerda al del Koifhus. El Musée Unterlinden y el Retablo de Isenheim quedan a poca distancia a pie más allá. Todo el recorrido puede hacerse con calma en medio día, y esta plaza es, precisamente, el lugar donde más sentido tiene detenerse a descansar.

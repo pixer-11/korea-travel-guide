@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: naples-museo-archeologico-nazionale-di-napoli
-srcHash: 'c7659781cf27'
+srcHash: '01fa977927bf'
 title: 'Museo Archeológico Nacional de Nápoles: Guía de viaje de Nápoles'
 description: 'El Museo Archeologico Nazionale di Napoli (MANN), justo al norte del centro histórico de Nápoles, en Piazza Museo 19, alberga la mejor colección de arte recuperado de Pompeya y Herculano de todo el mundo. 4.6★ (38,511 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo Archeologico Nazionale di Napoli (MANN), justo al norte del centro histórico de Nápoles, en Piazza Museo 19, alberga la mejor colección de arte recuperado de Pompeya y Herculano de todo el mundo. Normalmente abre todos los días excepto los martes, de 9:00 a 19:30. Conviene reservar entre dos y tres horas, y si lo visitas en fin de semana, ve justo a la apertura, a las 9:00, ya que entre las 10:00 y las 18:00 es cuando hay más aglomeración. Se llega desde la estación Museo (Línea 1 del metro) o Piazza Cavour (Línea 2), ambas a poca distancia a pie.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega en metro?
     a: Toma la Línea 1 del metro hasta Museo o la Línea 2 hasta Piazza Cavour. Desde ambas estaciones se llega a la entrada de Piazza Museo 19 en unos cinco minutos a pie como máximo.
   - q: ¿El museo cierra algún día de la semana?
-    a: Sí, normalmente cierra los martes. Si el martes es festivo, abre ese día y cierra el miércoles en su lugar. El resto de los días, incluidos los fines de semana, abre de 9:00 a 19:30. La taquilla cierra a las 18:30 y el personal empieza a desalojar las salas a las 19:00.
+    a: Sí, normalmente cierra los martes. Si el martes es festivo, abre ese día y cierra el miércoles en su lugar. El resto de los días, incluidos los fines de semana, abre de 9:00 a 19:30, excepto el 25 de diciembre, que permanece cerrado. La taquilla cierra a las 18:30 y el personal empieza a desalojar las salas a las 19:00.
   - q: ¿Conviene visitarlo antes o después de Pompeya?
     a: 'Cualquiera de las dos opciones funciona: muchos visitantes combinan una excursión de un día a Pompeya o Herculano con el museo, ya que los mejores frescos, mosaicos y bronces de esos yacimientos se conservan aquí, no en el propio sitio arqueológico.'
 ---
@@ -32,7 +32,7 @@ La última planta alberga los frescos y el célebre Gabinetto Segreto (Gabinete 
 
 ## Cómo llegar
 
-El museo se encuentra en Piazza Museo 19, en el extremo superior del centro storico, a poca distancia a pie de Via Toledo. Las paradas de metro más cercanas son Museo, en la Línea 1, y Piazza Cavour, en la Línea 2. Desde ambas se llega a la entrada en unos cinco minutos a pie como máximo. La propia estación Museo está decorada con arte de temática arqueológica, un pequeño adelanto de lo que espera dentro.
+El museo se encuentra en Piazza Museo 19, en el extremo superior del centro storico, a poca distancia a pie de Via Toledo. Mientras duren las obras de restauración, la entrada y la taquilla están en la puerta oeste, no en la principal. Las paradas de metro más cercanas son Museo, en la Línea 1, y Piazza Cavour, en la Línea 2. Desde ambas se llega a la entrada en unos cinco minutos a pie como máximo. La propia estación Museo está decorada con arte de temática arqueológica, un pequeño adelanto de lo que espera dentro.
 
 Si vienes desde la Estación de Nápoles Central (Napoli Centrale), el trayecto es corto en cualquiera de las dos líneas o de una media hora a pie.
 

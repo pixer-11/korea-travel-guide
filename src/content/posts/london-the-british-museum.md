@@ -72,7 +72,7 @@ faq:
     a: 'Entry to the permanent collection is free. The museum advises booking a free timed ticket on its website: it gives you priority at busy times, and without one, entry depends on how full the building is. Special exhibitions need their own ticket. For the Bayeux Tapestry, on show until 11 July 2027, everything up to 31 March 2027 is sold out, and the next tickets are due for release in 2027.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 Forty-odd Ionic columns line the front of a pale stone building on Great Russell Street, and a queue for the bag check shuffles through the forecourt below them. Robert Smirke designed this Greek Revival facade in the nineteenth century. The museum itself goes back further: it was founded in 1753, and it has been collecting the world ever since.
@@ -124,4 +124,4 @@ Several Underground stations are within a ten-minute walk:
 - **Russell Square**: Piccadilly line
 - **Goodge Street**: Northern line
 
-The full address is Great Russell St, London WC1B 3DG. Around it, Bloomsbury is a district of garden squares and Georgian terraces. Russell Square and Bedford Square are close by for a sit on a bench. Covent Garden is about fifteen minutes' walk south, and Sir John Soane's Museum in Lincoln's Inn Fields makes a much smaller, stranger second stop.
+The full address is Great Russell St, London WC1B 3DG. Around it, Bloomsbury is a district of garden squares and Georgian terraces. Russell Square and Bedford Square are close by for a sit on a bench. Covent Garden is about fifteen minutes' walk south, and Sir John Soane's Museum in Lincoln's Inn Fields makes a much smaller, stranger second stop. It opens Wednesday to Sunday and closes for conservation works from 4 to 12 January 2027.

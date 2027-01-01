@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kampong-cham-phnom-srei
-srcHash: 'dd9c3538ceb0'
+srcHash: 'bf5d8c604ba4'
 title: 'Phnom Srei: Guía de viaje de Kampong Cham (4,3★)'
-description: 'Phnom Srei ("la Montaña de la Mujer") es un modesto templo en lo alto de una colina en el distrito de Kampong Siem, a las afueras de la ciudad de Kampong Cham, en Camboya; conviene visitarlo temprano por la mañana o al final de la tarde, cuando bajan el calor y el resplandor. 4,3★ (302 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Phnom Srei ("la Montaña de la Mujer") es un modesto templo en lo alto de una colina en el distrito de Kampong Siem, a las afueras de la ciudad de Kampong Cham, en Camboya. Lo mejor es visitarlo temprano por la mañana o al final de la tarde, cuando bajan el calor y el resplandor. Es la versión tranquila de su vecino más alto, Phnom Pros, con una breve subida por escalera, monos residentes y vistas sobre los arrozales circundantes. Calcule entre 45 minutos y una hora, y combínelo con Phnom Pros para conocer la leyenda completa en un recorrido de medio día desde la ciudad.
+description: 'Phnom Srei ("la Montaña de la Mujer") es un templo en lo alto de una colina en el distrito de Kampong Siem, a las afueras de la ciudad de Kampong Cham, en Camboya; conviene visitarlo temprano por la mañana o al final de la tarde, cuando bajan el calor y el resplandor. 4,3★ (302 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Phnom Srei ("la Montaña de la Mujer") es un templo en lo alto de una colina en el distrito de Kampong Siem, a las afueras de la ciudad de Kampong Cham, en Camboya. Lo mejor es visitarlo temprano por la mañana o al final de la tarde, cuando bajan el calor y el resplandor. Es la versión tranquila de su vecino más bajo, Phnom Pros, con una subida de 308 escalones, monos residentes y vistas sobre los arrozales circundantes. Calcule entre 45 minutos y una hora, y combínelo con Phnom Pros para conocer la leyenda completa en un recorrido de medio día desde la ciudad.
 faq:
   - q: ¿Cómo llego a Phnom Srei desde la ciudad de Kampong Cham?
     a: El trayecto dura entre 15 y 20 minutos en tuk-tuk, moto o bicicleta por el distrito de Kampong Siem. No hay autobús público directo, así que lo más sencillo es contratar un tuk-tuk para un recorrido de medio día que incluya también Phnom Pros.
@@ -15,14 +15,14 @@ faq:
   - q: ¿Cuál es el mejor momento para visitarlo?
     a: Temprano por la mañana o un par de horas antes del atardecer, sobre todo en la estación seca, de noviembre a marzo, cuando el calor y el resplandor son menores y la escalera está seca.
   - q: ¿Vale la pena visitar Phnom Srei si ya conozco Phnom Pros?
-    a: 'Sí: es más pequeño y tranquilo que Phnom Pros, con menos visitantes y un ambiente más calmado, por lo que ofrece un buen contraste en lugar de repetir la experiencia.'
+    a: 'Sí: es la colina más alta y resulta más tranquilo que Phnom Pros, con menos visitantes y un ambiente más calmado, por lo que ofrece un buen contraste en lugar de repetir la experiencia.'
 ---
 
 ## Por qué vale la pena desviarse hacia Phnom Srei
 
-Phnom Srei significa "la Montaña de la Mujer" y se alza frente a su contraparte masculina, Phnom Pros, a pocos kilómetros de Kampong Cham. Los habitantes de la zona cuentan una leyenda sobre una apuesta entre hombres y mujeres para ver quién construía su colina más rápido: según se dice, las mujeres ganaron con una treta, y por eso su montaña es más pequeña.
+Phnom Srei significa "la Montaña de la Mujer" y se alza frente a su contraparte masculina, Phnom Pros, a pocos kilómetros de Kampong Cham. Los habitantes de la zona cuentan una leyenda sobre una apuesta entre hombres y mujeres para ver quién levantaba la colina más alta antes de que saliera el lucero del alba: según se dice, las mujeres ganaron con una treta, y por eso su montaña es más alta.
 
-Solo esa historia ya justifica la parada. Pero el verdadero placer está en algo más sereno: una colina baja, una escalera modesta y una vista sobre arrozales verdes y llanos que se extienden hasta el Mekong.
+Solo esa historia ya justifica la parada. Pero el verdadero placer está en algo más sereno: una colina puntiaguda, una larga escalera y una vista sobre arrozales verdes y llanos que se extienden hasta el Mekong.
 
 A diferencia de los templos camboyanos más conocidos, este pasa desapercibido. Aquí no encontrará autobuses turísticos aparcados ni vendedores ofreciendo souvenirs entre la multitud. Es de esos lugares donde realmente se puede permanecer en silencio.
 
@@ -36,7 +36,7 @@ Normalmente se puede contratar a un conductor de tuk-tuk para un recorrido de me
 
 ## Qué encontrará realmente
 
-La subida es corta: una escalera de piedra flanqueada por balaustradas de naga, muy distinta de las agotadoras escaleras de otros templos del sudeste asiático situados en colinas. En lo alto hay un pequeño recinto de pagoda con monjes residentes y algunas estatuas de Buda bajo cobertizos de techo de zinc.
+La subida es una escalera de piedra de 308 escalones flanqueada por balaustradas de naga. En lo alto hay un templo en ruinas sin monjes residentes, y algunas estatuas de Buda bajo cobertizos de techo de zinc.
 
 No deje de fijarse en:
 
@@ -57,7 +57,7 @@ La estación húmeda, de junio a octubre, tiñe los campos circundantes de un ve
 
 Vaya a la hora dorada. La luz de la tarde sobre los arrozales es la gran recompensa, y hacia las 4 o las 5 de la tarde el calor ya suele haber cedido.
 
-Lleve billetes pequeños para la caja de donaciones informal de la pagoda: no existe un sistema formal de entrada, pero una contribución modesta es costumbre y los monjes residentes la agradecen.
+Lleve billetes pequeños para la caja de donaciones informal de la pagoda: no existe un sistema formal de entrada, pero una contribución modesta es costumbre y quienes cuidan del templo la agradecen.
 
 - Mantenga la mochila cerrada y la comida fuera de la vista, ya que los macacos están acostumbrados a los visitantes y agarran cualquier cosa suelta
 - Vista con recato, dado que se trata de un templo en activo: hombros y rodillas cubiertos
@@ -68,6 +68,6 @@ El error que cometen la mayoría de los viajeros es tratar Phnom Srei como una p
 
 ## Cómo combinarlo con Phnom Pros
 
-Phnom Srei rara vez se visita en solitario. Su hermano más alto y visitado, Phnom Pros, se encuentra justo al otro lado de la carretera y cuenta con su propia población de monos y un complejo de pagoda más grande.
+Phnom Srei rara vez se visita en solitario. Su hermano más bajo y visitado, Phnom Pros, se encuentra muy cerca y cuenta con su propia población de monos y un complejo de pagoda más grande.
 
-Juntos forman un recorrido natural de medio día desde Kampong Cham: se sube una colina, se cruza al otro lado y se sube la segunda, con lo que se completa la leyenda entera junto con dos atmósferas muy distintas, una animada y otra claramente más tranquila.
+Juntos forman un recorrido natural de medio día desde Kampong Cham: se sube una colina, se pasa a la otra y se sube también, con lo que se completa la leyenda entera junto con dos atmósferas muy distintas, una animada y otra claramente más tranquila.

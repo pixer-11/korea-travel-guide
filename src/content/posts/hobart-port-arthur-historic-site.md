@@ -45,16 +45,16 @@ faq:
   - q: How far is Port Arthur Historic Site from Hobart?
     a: It is about a 90-minute drive southeast of Hobart. You cross the Tasman Bridge and take the Arthur Highway (A9) through Sorell and down the Tasman Peninsula. Coach day tours from Hobart are the main option if you are not driving.
   - q: What are the opening hours?
-    a: The site is open from 9am to 5pm every day except Christmas Day. Evening ghost tours run Wednesday to Sunday after closing and are booked separately, so check the official website for times.
+    a: The site is open from 9am to 5pm every day except Christmas Day. Evening ghost tours run after closing, daily from October to March and Wednesday to Sunday from April to September. They are booked separately, so check the official website for times.
   - q: How long should I spend at Port Arthur?
-    a: Plan on a full day. The introductory walk and harbour cruise, the Penitentiary, the Separate Prison, the church and the restored houses easily take five to six hours. That doesn't include an Isle of the Dead or Point Puer tour, or stops on the drive.
+    a: Plan on a full day. The harbour cruise, the Penitentiary, the Separate Prison, the church and the restored houses easily take five to six hours. That doesn't include the Isle of the Dead tour or stops on the drive.
   - q: How do I avoid the crowds?
     a: Leave Hobart early enough to arrive near the 9am opening. Coach tours tend to arrive mid-morning, so going early lets you see the Separate Prison and the Penitentiary before the groups get there.
   - q: What else is nearby?
     a: On the way you can stop at Eaglehawk Neck, the Tessellated Pavement, Tasman Arch and Devils Kitchen in Tasman National Park. Remarkable Cave is a short drive south of the site.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 Four storeys of sandstone with no roof, windows open to the sky, stand at the edge of Mason Cove. This is the Penitentiary. It started life as a flour mill and granary and was turned into convict cells in the 1850s. Bushfires gutted it in the late 1890s. It sits in the middle of the grounds, and you will walk past it again and again.
 
@@ -62,7 +62,7 @@ Port Arthur ran as a penal station from 1830 to 1877. It is now one of the eleve
 
 ## The ruins around Mason Cove
 
-Start at the Visitor Centre, then head down to the waterfront. Entry usually includes an introductory walking tour and a short harbour cruise. Doing both early gives you the layout and the main stories before you go off on your own.
+Start at the Visitor Centre, then head down to the waterfront. Entry includes a 20-minute harbour cruise and free guide talks of 10 to 15 minutes around the site. Doing the cruise and a talk early gives you the layout and the main stories before you go off on your own.
 
 These are the buildings to plan around:
 
@@ -106,6 +106,6 @@ Some things visitors are asked to remember:
 - **Don't question staff about the 1996 events.** Many guides and locals have personal connections to that day. The Memorial Garden says what needs saying.
 - **Keep your voice down in the Memorial Garden** and in the Separate Prison chapel. Both are quiet on purpose.
 - **Stay off the ruined walls.** The sandstone is fragile, and climbing is not allowed.
-- **Book extras on arrival or online.** The Isle of the Dead and Point Puer tours have limited places on busy days.
+- **Book extras on arrival or online.** The Isle of the Dead tour runs in small groups and must be booked.
 
 For the end of the day, walk back down to the cove. Look back at the Penitentiary from the water's edge before you leave, then drive north while there is still light on the Arthur Highway.

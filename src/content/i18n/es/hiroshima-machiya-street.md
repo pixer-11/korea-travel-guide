@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hiroshima-machiya-street
-srcHash: '5446a6fe5631'
+srcHash: '0e7d51f040f2'
 title: 'Calle Machiya: Guía de Viaje de Hiroshima'
 description: La calle Machiya es un tranquilo callejón de antiguas casas de madera en el distrito de Saiwaicho, en Miyajima (Hatsukaichi, Hiroshima), a solo una manzana tierra adentro de la concurrida galería comercial de Omotesando.
 quickAnswer: La calle Machiya es un tranquilo callejón de antiguas casas de madera en el distrito de Saiwaicho, en Miyajima (Hatsukaichi, Hiroshima), a solo una manzana tierra adentro de la concurrida galería comercial de Omotesando. Se trata de una vía pública, abierta a cualquier hora, y recorrerla lleva entre 20 y 40 minutos. Los fines de semana conviene evitar la franja de 10:00 a 17:00, cuando llegan los visitantes de un día, y acudir entre las 18:00 y las 20:00, el momento más tranquilo.
@@ -78,6 +78,6 @@ En las cafeterías instaladas dentro de casas antiguas, es posible que le pidan 
 
 Miyajima cambia con la marea, así que conviene consultar una tabla de mareas antes de fijar los horarios de visita. Con la marea alta, el Otorii y los pasillos del santuario parecen flotar sobre el agua. Con la marea baja, se puede caminar sobre la arena hasta el pie mismo del torii.
 
-Un buen plan para el fin de semana es llegar y subir en el **teleférico de Miyajima** (Miyajima Ropeway) o hacer la ruta al **monte Misen** mientras las multitudes ocupan la parte baja del pueblo. Después, bajar para ver el santuario con marea baja o alta, y reservar la calle Machiya para el tramo de 18:00 a 20:00, cuando alcanza su momento más tranquilo.
+Un buen plan para el fin de semana es llegar y subir en el **teleférico de Miyajima** (Miyajima Ropeway, cerrado por inspección del 18 de enero al 1 de marzo de 2027) o hacer la ruta al **monte Misen** mientras las multitudes ocupan la parte baja del pueblo. Después, bajar para ver el santuario con marea baja o alta, y reservar la calle Machiya para el tramo de 18:00 a 20:00, cuando alcanza su momento más tranquilo.
 
 En una jornada más larga, esta caminata puede combinarse con la visita al complejo del templo Daisho-in, situado un poco más arriba, detrás del santuario. El callejón es breve, pero basta para mostrar cómo era el pueblo antes de que la galería de recuerdos se adueñara de todo.

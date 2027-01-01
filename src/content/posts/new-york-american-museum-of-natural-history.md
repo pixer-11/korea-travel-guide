@@ -81,11 +81,11 @@ faq:
   - q: What's nearby if I want to extend my visit?
     a: Central Park is directly across the street, and The New York Historical (the former New-York Historical Society) is about a block south for a second museum stop.
 aiGenerated: true
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
-You come around the corner from Central Park and the building announces itself before you've even crossed the street: pink granite turrets, a triumphal equestrian arch out front, and a facade that looks more like a fortress than a museum. Inside, the scale keeps escalating. The Barosaurus rearing up in Theodore Roosevelt Rotunda is just the opening act. Beyond it are 45 halls spread across four floors, covering dinosaurs, ocean life, human origins, gems and minerals, and the planetarium sphere that seems to float, unsupported, inside its glass cube.
+You come around the corner from Central Park and the building announces itself before you've even crossed the street: pink granite turrets, a triumphal arch out front, and a facade that looks more like a fortress than a museum. Inside, the scale keeps escalating. The Barosaurus rearing up in Theodore Roosevelt Rotunda is just the opening act. Beyond it are 45 halls spread across four floors, covering dinosaurs, ocean life, human origins, gems and minerals, and the planetarium sphere that seems to float, unsupported, inside its glass cube.
 
 This isn't a museum you "pop into." It's a full sensory immersion in scale. The blue whale suspended over the Milstein Hall of Ocean Life is 94 feet long and impossible to photograph properly no matter where you stand.
 

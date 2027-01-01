@@ -47,7 +47,7 @@ tags:
 quickAnswer: La Concepción is a 23-hectare tropical garden on the northern edge of Málaga, easily worth a half-day visit for its century-old ficus trees, bamboo tunnels, and Mudéjar-tiled viewpoints. It's very popular, so don't expect a hidden retreat. The garden opens from 9:30am to 8:30pm from April to September and from 9:30am to 5:30pm from October to March, usually closing on Mondays. From April to September, the calmest hours are from 7pm to 8:30pm Tuesday to Friday, while weekends stay busy from noon to 8pm. Go on a Tuesday to Friday morning, wear closed shoes for the sloping paths, and budget two to three hours.
 faq:
   - q: How do I get to La Concepción from central Málaga?
-    a: It's about 4km north of the old town in the Ciudad Jardín district. Taxi or rideshare is quickest; local EMT buses also run toward the area, and there's an on-site car park if you're driving.
+    a: It's about 6km north of the old town in the Ciudad Jardín district. Taxi or rideshare is quickest; local EMT buses also run toward the area, and there's an on-site car park if you're driving.
   - q: How long should I plan to spend there?
     a: Budget two to three hours to walk the full loop comfortably, including the Historic Garden, palm grove, bamboo corridor, and the mirador viewpoint.
   - q: When is the quietest time to visit?
@@ -58,7 +58,7 @@ faq:
     a: Spring and autumn mornings are most comfortable, since Málaga's summer humidity and heat can make the lower, shaded paths sticky and the open miradors uncomfortable by early afternoon.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 You arrive expecting a garden and instead get a small jungle. La Concepción sits in a bend of the Guadalmedina river valley, just north of central Málaga, and the change in air as you step through the gate is immediate, cooler, damper, thick with the green smell of leaf litter and running water. Founded in 1855 by a local aristocratic couple obsessed with exotic botany, it's one of the oldest subtropical gardens in Europe, and the age shows in the scale of things: ficus trees with root systems like cathedral buttresses, a bamboo corridor that swallows the light overhead, and palms brought back from five continents by ships that took months to arrive.
 
@@ -70,7 +70,7 @@ You'll walk beneath a canopy of Australian araucarias, pass ponds thick with pap
 
 ## Getting there
 
-The garden sits at Camino del Jardín Botánico, 3, in the Ciudad Jardín district, about 4km north of Málaga's historic centre, too far to walk comfortably in the heat, so most people arrive by car, taxi, or the local bus routes that run from the city centre toward Ciudad Jardín (ask your hotel or check the current EMT Málaga routes, since numbers shift).
+The garden sits at Camino del Jardín Botánico, 3, in the Ciudad Jardín district, about 6km north of Málaga's historic centre, too far to walk comfortably in the heat, so most people arrive by car, taxi, or the local bus routes that run from the city centre toward Ciudad Jardín (ask your hotel or check the current EMT Málaga routes, since numbers shift).
 
 There's an on-site car park, which fills up on weekend mornings in high season. If you're combining it with other sights, it doesn't sit near the cathedral or Alcazaba cluster, so treat it as its own half-day trip rather than an add-on.
 
@@ -86,7 +86,7 @@ Weekends tend to draw larger crowds throughout the day, so if you're set on visi
 
 ## How to visit like a local
 
-Locals and repeat visitors tend to treat La Concepción as a slow morning outing rather than a quick photo stop. Arrive close to opening, walk the full loop before the heat builds, and save the mirador for last so you're rewarded with the view rather than rushing past it. Tickets are sold at the entrance and online; buying ahead online is worth it on weekends when the ticket line can back up, though tapping a card or phone at the gate is standard if you haven't.
+Locals and repeat visitors tend to treat La Concepción as a slow morning outing rather than a quick photo stop. Arrive close to opening, walk the full loop before the heat builds, and save the mirador for last so you're rewarded with the view rather than rushing past it. Tickets are sold only at the ticket office when you arrive, not online in advance, so allow a little time for the line on weekends.
 
 There's no tipping culture here (it's a municipal garden, not a restaurant), but do bring water, since shaded as it is, the humidity adds up over a two-hour walk. The mistake most first-timers make is treating it as a one-hour stop between other sights; the garden is large enough that rushing it means missing the bamboo tunnel or the Historic Garden entirely.
 

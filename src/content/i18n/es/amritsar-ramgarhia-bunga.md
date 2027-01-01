@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: amritsar-ramgarhia-bunga
-srcHash: 'db2f61e1a081'
+srcHash: '37260d823105'
 title: 'Ramgarhia Bunga: guía de viaje de Amritsar'
 description: Ramgarhia Bunga se encuentra en el límite del complejo del Templo Dorado, cerca de Guru Ka Langar, en Katra Ahluwalia, Amritsar, y es una de las pocas torres de vigilancia de la era sij que aún se conserva prácticamente libre de puestos de recuerdos.
-quickAnswer: Ramgarhia Bunga se encuentra en el límite del complejo del Templo Dorado, cerca de Guru Ka Langar, en Katra Ahluwalia, Amritsar, y es una de las pocas torres de vigilancia de la era sij que aún se conserva prácticamente libre de puestos de recuerdos. Conviene ir a última hora de la tarde, cuando la luz baña el ladrillo y la multitud todavía se concentra dentro del santuario principal. Verla desde fuera no cuesta nada y se llega caminando en unos veinte minutos desde el parikrama del Templo Dorado.
+quickAnswer: Ramgarhia Bunga se encuentra en el límite del complejo del Templo Dorado, cerca de Guru Ka Langar, en Katra Ahluwalia, Amritsar, y es una de las pocas torres de vigilancia de la era sij que aún se conserva prácticamente libre de puestos de recuerdos. Conviene ir a última hora de la tarde, cuando la luz baña el ladrillo y la multitud todavía se concentra dentro del santuario principal. Verla desde fuera no cuesta nada, y se puede entrar a pie desde el parikrama del Templo Dorado.
 faq:
   - q: ¿Dónde está exactamente Ramgarhia Bunga?
-    a: Se encuentra cerca de Guru Ka Langar, en Katra Ahluwalia, en el límite del complejo del Templo Dorado dentro de Amritsar Cantt, a unos cinco o siete minutos a pie del salón principal del langar.
+    a: Está contigua al salón de Guru Ka Langar, en el límite del complejo del Templo Dorado, en Amritsar, y se puede llegar desde el parikrama.
   - q: ¿Hay que pagar entrada?
-    a: No, no existe taquilla ni tarifa para ver las torres desde fuera. El acceso al interior no está garantizado, así que conviene preguntar en el lugar si se quiere entrar.
+    a: 'No, no existe taquilla ni tarifa para ver las torres desde fuera. También se puede entrar: tras su restauración, reabrió a los devotos en 2023, con acceso desde el parikrama.'
   - q: ¿Cuál es el mejor momento para visitarla?
     a: A última hora de la tarde, una o dos horas antes de la puesta de sol, cuando la luz ilumina la fachada de ladrillo y las callejuelas están menos concurridas que durante el servicio de langar del mediodía.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con quince o veinte minutos basta para recorrer el exterior y la callejuela inmediata; puede llevar más tiempo si te detienes en Guru Ka Langar, justo al lado.
   - q: ¿Es fácil combinarla con una visita al Templo Dorado?
-    a: Sí. Está lo bastante cerca del complejo como para llegar caminando directamente desde el parikrama o después de comer en el langar, sin necesidad de transporte.
+    a: Sí. Forma parte del complejo, así que se puede llegar caminando directamente desde el parikrama o después de comer en el langar, sin necesidad de transporte.
 ---
 
 ## Qué vas a ver
@@ -26,11 +26,11 @@ Esta es una de las pocas originales que siguen en pie, y tanto su ladrillo como 
 
 ## Cómo llegar, cerca de Guru Ka Langar
 
-Las torres se levantan cerca de Guru Ka Langar, en Katra Ahluwalia, en el borde norte del complejo del Templo Dorado, dentro de Amritsar Cantt. Desde la entrada de la torre del reloj del templo, hay que pasar junto al salón del langar y preguntar por Ramgarhia Bunga; los vecinos de la zona la conocen bien, aunque no cuenta con carteles grandes que la señalen.
+Las torres se levantan junto al salón de Guru Ka Langar, en Katra Ahluwalia, en el borde del complejo del Templo Dorado. Se entra desde el parikrama, el camino de mármol que rodea el sarovar, y desde allí se ven las dos torres.
 
-Está a poca distancia a pie del salón del langar, y se llega con facilidad si se viene directamente desde el parikrama.
+Es una parada fácil durante la vuelta.
 
-No hay taquilla ni horario de visita fijado, así que conviene tratarla como una parada arquitectónica al aire libre y no como un monumento con recorrido formal. Si se quiere entrar, lo mejor es confirmar el acceso en el propio lugar, ya que las visitas al interior no siempre están abiertas al público.
+No hay taquilla, y el edificio está abierto a los devotos desde su restauración, así que no hace falta quedarse en el exterior.
 
 ## Por qué se mantiene tranquila
 

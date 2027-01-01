@@ -32,7 +32,7 @@ faq:
   - q: How long should I spend at Sanbanggulsa?
     a: About 45 minutes to an hour for the cave and climb, plus extra time if you walk the adjacent Yongmeori Coast path.
   - q: Is there an entrance fee?
-    a: Yes, a small admission fee typically covers both Sanbanggulsa and the Yongmeori Coast area. Confirm the current price at the ticket booth since fees can change.
+    a: Yes, there is a small admission fee for Sanbanggulsa, and a combined ticket also covers Yongmeori Coast. Confirm the current price at the ticket booth since fees can change.
   - q: What's the best time to visit to avoid crowds?
     a: Sanbanggulsa stays fairly quiet even on weekends since it's less trafficked than Jeju's major sights, but early morning or late afternoon avoids the tour buses heading to Yongmeori.
   - q: How do I get to Sanbanggulsa without a car?
@@ -41,7 +41,7 @@ faq:
     a: Yongmeori Coast's volcanic rock shelf sits right below the temple, and Sagye Beach and Songaksan are both a short drive away for a longer coastal loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-08'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -54,7 +54,7 @@ The grotto sits about 200 steps up the cliff, and a stone Buddha occupies the ba
 
 The temple sits at 218-12 Sanbang-ro in Seogwipo, on Jeju's southwest coast. Most visitors arrive by rental car or taxi, since public buses to this stretch of coast run infrequently.
 
-If you're driving from Jeju City, it's roughly an hour along the coastal or cross-island routes, and there's a paid parking lot at the base of the mountain. Sanbanggulsa shares an entrance area with Yongmeori Coast, so you'll likely see both signposted together as you approach.
+If you're driving from Jeju City, it's roughly an hour along the coastal or cross-island routes, and there's a free public parking lot at the base of the mountain. Sanbanggulsa shares an entrance area with Yongmeori Coast, so you'll likely see both signposted together as you approach.
 
 ## What to see
 
@@ -66,7 +66,7 @@ Just downhill, Yongmeori Coast is worth folding into the same visit:
 
 - A wave-battered shoreline of layered volcanic tuff, exposed by tidal erosion
 - A walking path along the rocks (sometimes closed at high tide or after storms; check conditions locally)
-- A full-scale replica of Hendrick Hamel's shipwrecked Dutch vessel, marking the 17th-century castaway's landing here
+- A monument to Hendrick Hamel, the Dutch sailor shipwrecked on Jeju in the 17th century
 
 ## When to go
 
@@ -78,7 +78,7 @@ Because Sanbanggulsa is under the radar compared to Jeju's headline sights, you'
 
 Wear shoes with real grip. The stone steps get slick when wet, and there's no railing for most of the climb. Budget 45 minutes to an hour total, a bit longer if you're walking the Yongmeori shoreline afterward.
 
-Entry involves a small admission fee, usually covering both the temple and the coastal path, paid by cash or card at the ticket booth, confirm current pricing before you go since it does shift.
+Entry involves a small admission fee, with a combined ticket for both the temple and the coastal path, paid by cash or card at the ticket booth, confirm current pricing before you go since it does shift.
 
 - Bow or pause quietly if you reach the cave while someone is praying
 - Keep voices low near the shrine itself, even though the setting draws camera-toting visitors

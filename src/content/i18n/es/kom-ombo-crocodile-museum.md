@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kom-ombo-crocodile-museum
-srcHash: '241d80062b44'
+srcHash: '35754d881dd7'
 title: 'Museo del Cocodrilo: guía de viaje de Kom Ombo (4.3★)'
 description: Junto al Templo de Kom Ombo, en la orilla oriental del Nilo y a unos 45 km al norte de Asuán, el Museo del Cocodrilo reúne cocodrilos momificados vinculados a Sobek, el dios del templo. Con 4.3★ (617 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Junto al Templo de Kom Ombo, en la orilla oriental del Nilo y a unos 45 km al norte de Asuán, se encuentra el Museo del Cocodrilo. En él se conservan cocodrilos momificados vinculados a Sobek, el dios al que estaba consagrado el templo. La visita lleva entre 20–40 minutos. Entre semana, las horas más tranquilas van de 9am a 11am y de 1pm a 2pm. En fin de semana conviene evitar la franja de 4pm–9pm, que es cuando llegan los pasajeros de los cruceros.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué se puede ver en su interior?
     a: En una única sala en penumbra se exponen cocodrilos momificados en vitrinas, huevos de cocodrilo, crías embalsamadas, sarcófagos de arcilla e imágenes de Sobek, el dios cocodrilo.
   - q: ¿Cuál es el horario del museo?
-    a: Abre todos los días a las 7am y permanece abierto hasta la noche. El templo, donde se compra la entrada, cierra a las 9pm y admite a los últimos visitantes a las 8pm.
+    a: 'Abre todos los días a las 7am. Las horas de cierre publicadas no coinciden: las 10pm para el museo y las 9pm para el templo, donde se compra la entrada, así que llegue antes de que cierre la taquilla, a las 8pm. En Ramadán, el museo abre de 9am a 3pm, y las últimas entradas se venden a las 2pm.'
 ---
 
 ## La colección del propio Sobek
@@ -41,7 +41,7 @@ Casi todo el mundo llega por una de estas tres vías:
 - **Por carretera desde Asuán:** son unos 45 km hacia el norte, normalmente en una excursión de un día que incluye también Edfu.
 - **Desde la ciudad de Kom Ombo:** el trayecto en taxi o en tuk-tuk desde el centro y la estación de ferrocarril es corto.
 
-El museo abre todos los días a las 7am y permanece abierto hasta la noche. El templo, donde se compra la entrada, cierra a las 9pm y admite a los últimos visitantes a las 8pm, así que tenga en cuenta ese horario si planea una visita a última hora.
+El museo abre todos los días a las 7am y la hora de cierre publicada son las 10pm. El templo, donde se compra la entrada, cierra a las 9pm y admite a los últimos visitantes a las 8pm, así que tenga en cuenta ese horario si planea una visita a última hora. En Ramadán el horario es más corto, de 9am a 3pm, y las últimas entradas se venden a las 2pm.
 
 ## Cómo esquivar a los cruceros
 
@@ -55,7 +55,7 @@ El museo recibe mucha menos atención que el templo, y en una mañana tranquila 
 
 El museo tiene algunas particularidades, y conocerlas de antemano ahorra tiempo.
 
-- **Entradas:** se compran en la taquilla principal del templo, no en la puerta del museo. Pregunte allí si su entrada incluye el museo. Los precios están expuestos en la taquilla y en la web oficial de antigüedades.
+- **Entradas:** se compran en la taquilla principal del templo, no en la puerta del museo. Una sola entrada combinada sirve tanto para el templo como para el museo. Los precios están expuestos en la taquilla y en la web oficial de antigüedades.
 - **Orden:** visite primero el templo. Después de ver los relieves de Sobek y el nilómetro, las momias resultan mucho más interesantes.
 - **Ritmo:** cuando llegue un grupo, apártese hacia las vitrinas laterales y espere; los grupos tardan pocos minutos en pasar.
 - **Fotografías:** las normas pueden cambiar, de modo que lea el cartel de la entrada o pregunte al vigilante antes de sacar la cámara.

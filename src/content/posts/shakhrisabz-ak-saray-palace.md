@@ -77,32 +77,18 @@ quickAnswer: >-
   then wander the surrounding park and old town.
 faq:
   - q: How much does it cost to visit Ak-Saray Palace?
-    a: >-
-      The towers and surrounding park are open access with no gate ticket.
-      Nearby museums and mausoleums in Shakhrisabz may charge small separate
-      entry fees, so budget a little cash for those.
+    a: The towers and surrounding park are open access with no gate ticket. Nearby museums and mausoleums in Shakhrisabz may charge small separate entry fees, so budget a little cash for those.
   - q: How long should I spend there?
-    a: >-
-      Most visitors spend 30–45 minutes at the towers themselves. Add another
-      hour or two if you're combining it with the nearby Dorut Tilovat and Dorus
-      Saodat mausoleums.
+    a: Most visitors spend 30–45 minutes at the towers themselves. Add another hour or two if you're combining it with the nearby Dorut Tilovat and Dorus Saodat mausoleums.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 7am and 8am, or weekends between 7am and 10am. Weekend
-      afternoons and evenings, roughly 11am to 8pm, draw the biggest crowds.
+    a: Weekdays between 7am and 8am, or weekends between 7am and 10am. Weekend afternoons and evenings, roughly 11am to 8pm, draw the biggest crowds.
   - q: How do I get to Shakhrisabz from Samarkand?
-    a: >-
-      It's about an hour's drive over the Takhtakaracha pass by shared taxi,
-      private car, or day-tour minibus. Ak-Saray sits centrally in town, an easy
-      walk from the main bazaar.
+    a: It's a drive of about an hour and a half to two hours over the Takhtakaracha pass by shared taxi, private car, or day-tour minibus. Ak-Saray sits centrally in town, an easy walk from the main bazaar.
   - q: What's actually left of the original palace?
-    a: >-
-      Just the two flanking towers of the monumental entrance portal, with
-      original turquoise and navy mosaic tilework. The halls, courtyards, and
-      gardens described by historical visitors no longer survive.
+    a: Just the two flanking towers of the monumental entrance portal, with original turquoise and navy mosaic tilework. The halls, courtyards, and gardens described by historical visitors no longer survive.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-22'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -113,7 +99,7 @@ Timur began building this summer palace in 1380 to outshine anything his rivals 
 
 ## What you actually see
 
-Don't expect a palace. Earthquakes and centuries of stone-robbing left only the entrance portal's flanking towers standing, stripped of the halls, courtyards, and gardens they once framed.
+Don't expect a palace. The forces of Abdullah Khan II of Bukhara destroyed it in the 16th century, leaving only the entrance portal's flanking towers standing, stripped of the halls, courtyards, and gardens they once framed.
 
 What survives is still arresting up close. The turquoise, white, and navy tilework spells out geometric strapwork and Kufic script across the brickwork, faded in patches but original in feel. You're looking at real 14th-century ceramic mosaic, not a modern reconstruction.
 
@@ -121,9 +107,9 @@ Walk between the two towers and look up at the remaining fragment of the arch. I
 
 ## Getting there
 
-Shakhrisabz sits about an hour's drive south of Samarkand, over the Takhtakaracha mountain pass. Most visitors come as a day trip from Samarkand by shared taxi, private car, or organized tour, though staying overnight lets you see the town's other Timurid sites too.
+Shakhrisabz sits south of Samarkand, about an hour and a half to two hours' drive away, over the Takhtakaracha mountain pass. Most visitors come as a day trip from Samarkand by shared taxi, private car, or organized tour, though staying overnight lets you see the town's other Timurid sites too.
 
-Ak-Saray itself is unmissable once you're in town, it anchors the main pedestrian park at Shakhrisabz's center, a short walk from the bazaar and the mausoleums of Dorut Tilovat and Dorus Saodat.
+Ak-Saray itself is unmissable once you're in town, it anchors the main pedestrian park at Shakhrisabz's center, and you can walk on from there to the bazaar and the mausoleums of Dorut Tilovat and Dorus Saodat.
 
 ## When to go
 
@@ -147,4 +133,4 @@ Ak-Saray isn't a secret, but it's still under-the-radar compared to Samarkand's 
 - Locals use the park for evening strolls and family photos, so dress and behave as you would in any public square, not a fenced archaeological site
 - The mistake tourists make is rushing through in ten minutes; slow down, walk the full perimeter, and look at the tilework at both close range and from across the park to appreciate the scale
 
-Give the site 30 to 45 minutes on its own, longer if you're photographing the mosaics in changing light. Pair it with the mausoleums a few minutes' walk away and you've got a half-day easily covered on foot.
+Give the site 30 to 45 minutes on its own, longer if you're photographing the mosaics in changing light. Pair it with the mausoleums, more than a kilometer to the south, and you've got a half-day easily covered on foot.

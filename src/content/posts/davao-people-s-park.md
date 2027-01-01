@@ -67,7 +67,7 @@ faq:
   - q: How much does it cost to enter People's Park?
     a: Entry is generally free, but fees and policies can change, so it's worth checking current information locally or at the gate before you visit.
   - q: How long should I spend at People's Park?
-    a: Plan on 45 minutes to an hour for a full loop past the sculptures, fountain, and butterfly dome — longer if you're visiting with kids who want time at the splash area.
+    a: Plan on 45 minutes to an hour for a full loop past the sculptures, fountain, and Durian Dome — longer if you're visiting with kids who want time at the splash area.
   - q: What's the quietest time to visit?
     a: Right after opening (1pm) on weekdays is your best bet for a calm visit; the park gets progressively busier through the afternoon and is at its most crowded between 4pm and 6pm.
   - q: How do I get to People's Park from the airport or downtown?
@@ -76,15 +76,15 @@ faq:
     a: San Pedro Cathedral and Rizal Park are both within a 10-minute walk, making it easy to combine People's Park with a broader downtown Davao stroll.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 The gate itself tells you what kind of park this is: tall, deliberately grand, flanked by tropical planting that makes the downtown traffic on J. Palma Gil Street feel like it belongs to another city entirely. Step through and the noise drops away almost immediately, replaced by the click of cicadas and the splash coming from the central fountain area.
 
-This is Davao City's answer to a proper civic park, built in the mid-2000s on the site of a former plaza, and now one of the most visited public spaces in Mindanao.
+This is Davao City's answer to a proper civic park, built in the mid-2000s on the old PTA Grounds, once a sports and events venue, and now one of the most visited public spaces in Mindanao.
 
 ## Why go
 
-People's Park earns its reputation for a reason: it's the rare city park that's genuinely well-kept, thickly planted, and dotted with things worth stopping for. Life-size and larger bronze and stone sculptures of Filipino cultural figures, tribal warriors, and everyday scenes line the walkways, many depicting the indigenous Lumad and Moro peoples of the Davao region. A butterfly dome sits toward the back, and native tree species (including durian, the fruit Davao is famous for) are labeled along the paths.
+People's Park earns its reputation for a reason: it's the rare city park that's genuinely well-kept, thickly planted, and dotted with things worth stopping for. Life-size and larger bronze and stone sculptures of Filipino cultural figures, tribal warriors, and everyday scenes line the walkways, many depicting the indigenous Lumad and Moro peoples of the Davao region. The Durian Dome is one of the park's highlights, and native tree species (including durian, the fruit Davao is famous for) are labeled along the paths.
 
 There's also a koi pond and a splash fountain area that's less "ornamental water feature" and more "kids running through it screaming with joy," especially on weekend afternoons.
 

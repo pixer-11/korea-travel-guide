@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: bangkok-earth-house-restaurant-wine-bar
-srcHash: 'ef28b8f9b89e'
+srcHash: '14dd8235425b'
 title: 'Earth House | Restaurante | Bar de Vinos: Dónde Comer en Bangkok'
 description: Earth House es un restaurante y bar de vinos centrado en cocina vegetal, escondido en Soi Sukhumvit 53, en Watthana, a poca distancia del BTS Thong Lo. 4.8★ (459 reseñas). Lo que dicen los visitantes, horarios y consejos.
-quickAnswer: Earth House es un restaurante y bar de vinos centrado en cocina vegetal, escondido en Soi Sukhumvit 53, en Watthana, a poca distancia del BTS Thong Lo. Ve una mañana de fin de semana para el menú de brunch, antes del tramo concurrido que va del mediodía al cierre, o entre semana después del pico de 8–9pm; la previsión no marca ninguna franja tranquila. Cierra los lunes, y entre semana el servicio no empieza hasta las 1:30pm.
+quickAnswer: Earth House es un restaurante y bar de vinos centrado en cocina vegetal, escondido en Soi Sukhumvit 53, en Watthana, a poca distancia del BTS Thong Lo. Ve una mañana de fin de semana para el menú de brunch, antes del tramo concurrido que va del mediodía al cierre, o entre semana después del pico de 8–9pm; la previsión no marca ninguna franja tranquila. Cierra los lunes, y de martes a jueves el servicio no empieza hasta las 1:30pm.
 faq:
   - q: ¿Cómo llego a Earth House desde el BTS?
     a: Toma la Línea Sukhumvit hasta el BTS Thong Lo, y luego camina unos 10–15 minutos por Soi Sukhumvit 53, o toma un taxi corto o un mototaxi desde la estación.
@@ -48,7 +48,7 @@ Las porciones priorizan la calidad sobre la cantidad, así que calcula dos o tre
 
 ## Cuándo ir
 
-Los horarios cambian según el día de la semana, así que conviene revisarlos el día anterior a tu visita. Entre semana la apertura es más tardía, sin servicio de mañana ni de almuerzo esos días. Los fines de semana abre más temprano, lo que convierte a las mañanas de fin de semana en el momento ideal para el brunch. Cierra todo el día los lunes.
+Los horarios cambian según el día de la semana, así que conviene revisarlos el día anterior a tu visita. De martes a jueves la apertura es más tardía, sin servicio de mañana ni de almuerzo esos días. De viernes a domingo abre más temprano, y las mañanas de fin de semana son un buen momento para el brunch. Cierra todo el día los lunes.
 
 Los fines de semana son, en general, el tramo más concurrido, con flujo constante desde el mediodía hasta el cierre. Si quieres tener el comedor más para ti, ve una mañana de fin de semana antes del mediodía o entre semana después del pico de 8 a 9pm.
 
@@ -59,7 +59,7 @@ Earth House no es exactamente un sitio secreto, pero sigue pasando bastante desa
 - **Reserva para el brunch de fin de semana**: el tramo del fin de semana atrae a la mayoría de la gente, especialmente desde el mediodía en adelante.
 - **Esquiva las horas punta**: la previsión no marca ninguna franja tranquila, así que apunta a una mañana de fin de semana antes del mediodía o a después del pico de 8 a 9pm entre semana.
 - **Paga con tarjeta o móvil**: la mayoría de los restaurantes de Bangkok en esta categoría aceptan ambos; el efectivo no es imprescindible, pero llevar billetes pequeños ayuda para los taxis.
-- **Evita el almuerzo entre semana**: entre semana abre más tarde, así que no planees una parada de mediodía esos días.
+- **Evita el almuerzo de martes a jueves**: esos días abre más tarde, así que no planees una parada de mediodía.
 - **Ve con hambre de vino, no solo de comida**: la carta por copa rota, así que pregunta al personal qué tienen disponible esa semana en lugar de guiarte por un menú fijo.
 
 El error más común entre quienes visitan por primera vez es tratarlo como una parada rápida para un café. Earth House recompensa un ritmo más pausado: una comida completa, una copa o dos, y tiempo suficiente para notar cómo cambia la luz del jardín a lo largo de la tarde.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ulaanbaatar-lanzhou-beef-noodles-halal-restaurant
-srcHash: '25379b792b72'
+srcHash: 'd19797dd12b2'
 title: 'Lanzhou Beef Noodles (Halal restaurant): dónde comer en Ulán Bator'
 description: A los pies del Puente de la Paz (Peace Bridge), en el distrito de Khan-Uul (HUD 1st khoroo), Lanzhou Beef Noodles (Halal restaurant) sirve fideos halal a precios moderados. Queda a unos 20 minutos a pie al sur de la Plaza Sükhbaatar por la avenida Chinggis.
 quickAnswer: A los pies del Puente de la Paz (Peace Bridge), en el distrito de Khan-Uul (HUD 1st khoroo), Lanzhou Beef Noodles (Halal restaurant) sirve fideos halal a precios moderados. Se llega en unos 20 minutos a pie desde la Plaza Sükhbaatar, bajando hacia el sur por la avenida Chinggis. Abre de lunes a sábado de 9am–11pm y cierra los domingos. En una ciudad donde el invierno no da tregua, es una buena opción tanto para un desayuno caliente como para una cena tardía.
@@ -20,7 +20,7 @@ faq:
 
 ## Un tazón de fideos a los pies del Puente de la Paz
 
-Por el Puente de la Paz (Peace Bridge) la avenida Chinggis salva las vías del tren. Esta estructura de hormigón une el centro de Ulán Bator con los distritos del sur. Se construyó en 1958 con ayuda china, de modo que tomar allí mismo unos fideos del noroeste de China tiene todo el sentido.
+Por el Puente de la Paz (Peace Bridge) la avenida Chinggis salva las vías del tren. Esta estructura de hormigón une el centro de Ulán Bator con los distritos del sur. Se construyó entre 1958 y 1963 con ayuda china, de modo que tomar allí mismo unos fideos del noroeste de China tiene todo el sentido.
 
 El restaurante ocupa el extremo del puente que da a Khan-Uul, en el HUD 1st khoroo. Es una pequeña cocina halal que recibe buenas valoraciones de forma constante y ante la que la mayoría de los visitantes pasan de largo. Aquí se viene a por una sola cosa: la sopa de fideos con ternera al estilo de Lanzhou. Lo demás es secundario.
 
@@ -43,8 +43,7 @@ Ulán Bator es una ciudad de cordero y de empanadillas buuz, así que un caldo c
 Según la tradición, la masa se estira a mano en el momento y el comensal elige el grosor. Pregunte en el mostrador si esta cocina ofrece toda la gama. Las variedades habituales en Lanzhou, de la más fina a la más ancha, son estas:
 
 - **Maoxi (毛细):** finos como un cabello, se cuecen en segundos.
-- **Xi (细) y erxi (二细):** finos y semifinos, los que se piden a diario.
-- **Sanxi (三细):** redondos y algo más gruesos.
+- **Xi (细), sanxi (三细) y erxi (二细):** redondos, de finos a semifinos, los que se piden a diario.
 - **Jiuyezi (韭叶):** planos, del ancho de una hoja de cebollino.
 - **Kuan (宽) y dakuan (大宽):** cintas anchas que retienen más aceite de guindilla.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: okayama-okayama-castle
-srcHash: '909660b6c6d4'
+srcHash: 'b6b3cc4f6c43'
 title: 'Castillo de Okayama: guía de viaje (4.3★)'
 description: 'En pleno centro de Okayama, el castillo se alza en Marunouchi (distrito de Kita), frente al jardín Korakuen, al otro lado del río Asahi. Desde la estación JR de Okayama se llega en un corto trayecto en tranvía. 4.3★ (10,595 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno centro de Okayama, el castillo se alza en Marunouchi (distrito de Kita), frente al jardín Korakuen, al otro lado del río Asahi. Desde la estación JR de Okayama se llega en un corto trayecto en tranvía. Entre semana reina la calma durante toda la franja de 9am–5pm; los fines de semana, en cambio, conviene evitar las horas de mayor afluencia, entre las 10am y las 4pm.
@@ -28,10 +28,10 @@ Parte de las murallas de piedra se remonta a la época de los Ukita: fíjese en 
 
 ## El interior de la torre
 
-La torre del homenaje funciona por dentro como museo. Un ascensor recorre sus plantas y ahorra buena parte de la subida. En su interior encontrará:
+La torre del homenaje funciona por dentro como museo. Un ascensor llega hasta la cuarta planta y ahorra buena parte de la subida; a las dos plantas superiores se sube por escaleras. Dentro y alrededor de la torre encontrará:
 
 - Exposiciones dedicadas a los clanes Ukita e Ikeda, que gobernaron desde aquí, con armaduras, espadas y documentos
-- Un taller de cerámica de Bizen, donde puede pintar o modelar piezas al estilo de esta loza local sin esmaltar
+- Un taller de cerámica de Bizen en la parte baja del recinto del castillo, donde puede modelar piezas al estilo de esta loza local sin esmaltar (las reservas tienen prioridad)
 - Un rincón para probarse trajes de samurái o de princesa, con espacios preparados para fotografiarse
 - Un mirador en la planta superior con vistas al río, a Korakuen y a la cuadrícula urbana
 

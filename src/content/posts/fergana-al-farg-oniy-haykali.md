@@ -40,7 +40,7 @@ faq:
     a: No, it's genuinely under-the-radar, more meaningful to history enthusiasts tracing al-Farghani's legacy than a mainstream stop. Expect to have the square largely to yourself.
 aiGenerated: true
 photoless: true
-updatedDate: '2026-12-03'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -83,6 +83,6 @@ Treat this as a pause on a longer valley itinerary, not a headline stop. That's 
 - Dress modestly, as you would anywhere in provincial Uzbekistan, shoulders and knees covered
 - Ask a local teahouse owner about al-Farghani's legacy; residents are often glad to talk about their town's connection to him
 
-The mistake visitors make is expecting a museum-scale experience and leaving disappointed. This is a civic monument in a real town, not a curated tourist site, its value is context, not scale. Pair it with a stop in Fergana city's Al Bakr Square or the Kokand khanate sites nearby to make the drive worthwhile.
+The mistake visitors make is expecting a museum-scale experience and leaving disappointed. This is a civic monument in a real town, not a curated tourist site, its value is context, not scale. Pair it with a wander through Quva or a stop in Fergana city to make the drive worthwhile.
 
 Bring a phrase or two of Uzbek or Russian if you can, English is scarce this far from the regional capital, and a little effort with greetings changes how warmly shopkeepers and passersby respond.

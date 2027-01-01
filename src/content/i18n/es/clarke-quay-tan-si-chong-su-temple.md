@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: clarke-quay-tan-si-chong-su-temple
-srcHash: '7e8bc331251c'
+srcHash: '34867c35624d'
 title: 'Templo Tan Si Chong Su: Guía de viaje de Clarke Quay'
 description: El templo Tan Si Chong Su se encuentra en 15 Magazine Road, a cinco minutos a pie desde la ribera de Clarke Quay en dirección a Havelock Road, y abre todos los días de 9:00 a 21:00.
 quickAnswer: El templo Tan Si Chong Su se encuentra en 15 Magazine Road, a cinco minutos a pie desde la ribera de Clarke Quay en dirección a Havelock Road, y abre todos los días de 9:00 a 21:00. Es una parada que pasa bastante desapercibida frente a los bares y restaurantes cercanos, así que es habitual tener el patio para uno solo. Los fines de semana son más tranquilos de 10:00 a 18:00, mientras que entre las 18:00 y las 21:00 suele haber más movimiento.
 faq:
   - q: ¿Cómo se llega al templo Tan Si Chong Su desde Clarke Quay?
-    a: Camine de 5 a 8 minutos desde la estación Clarke Quay MRT (línea North East), salida E, hacia el oeste por Merchant Road hasta llegar a Magazine Road; el templo está en el número 15 de esa calle.
+    a: Camine de 5 a 8 minutos desde la estación Clarke Quay MRT (línea North East), hacia el oeste por Merchant Road hasta llegar a Magazine Road; el templo está en el número 15 de esa calle.
   - q: ¿Hay que pagar entrada?
     a: No, la entrada es gratuita. Se agradece una pequeña donación, aunque no es obligatoria.
   - q: ¿Cuál es el horario de apertura?
@@ -26,7 +26,7 @@ Precisamente por eso merece la pena desviarse. Se trata de un salón ancestral d
 
 Al dejar atrás Magazine Road, las columnas de granito y los aleros tallados aparecen casi de repente, encajonados entre edificios más modernos. El techo, cargado de figuras de cerámica y crestas en forma de cola de golondrina, es típico de la arquitectura de los templos del sur de China.
 
-Dentro, el ambiente cambia por completo. El humo del incienso se eleva entre las vigas de madera oscura, y la luz entra baja y dorada a través del patio delantero. Las tablillas ancestrales se alinean en el salón interior, un recordatorio de que la función principal de este edificio siempre ha sido el recuerdo de los antepasados, no el turismo.
+Dentro, el ambiente cambia por completo. El humo del incienso se eleva entre las vigas de madera oscura, y la luz entra baja y dorada a través del patio delantero. Las tablillas ancestrales se alinean en el salón trasero, un recordatorio de que la función principal de este edificio siempre ha sido el recuerdo de los antepasados, no el turismo.
 
 ## Lo que se puede ver
 
@@ -36,14 +36,14 @@ No hay que perderse:
 
 - Las tallas en piedra y las columnas de granito traídas del sur de China
 - Los soportes de madera del techo, con motivos florales y animales muy detallados
-- Las tablillas ancestrales del salón principal, algunas de las cuales se remontan varias generaciones atrás
+- Las tablillas ancestrales del salón trasero, algunas de las cuales se remontan varias generaciones atrás
 - Los murales desvaídos y los paneles de caligrafía a lo largo de las paredes laterales
 
 El espacio es compacto: se puede recorrer todo en 20 o 30 minutos, aunque conviene tomarse su tiempo en lugar de apresurarse.
 
 ## Cómo llegar desde Clarke Quay
 
-Desde la estación Clarke Quay MRT (línea North East), tome la salida E y camine hacia el oeste por Merchant Road hasta desviarse hacia Magazine Road. El trayecto dura entre 5 y 8 minutos.
+Desde la estación Clarke Quay MRT (línea North East), camine hacia el oeste por Merchant Road hasta desviarse hacia Magazine Road. El trayecto dura entre 5 y 8 minutos.
 
 De camino se pasa junto al río y una hilera de casas-tienda (shophouses), hasta llegar a la discreta fachada del templo, a mano izquierda. No hay carteles llamativos que lo señalen, así que conviene estar atento al acercarse: es fácil pasar de largo sin darse cuenta.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: namangan-yangi-o-zbekiston-yoshlar-ziyo-maskani
-srcHash: '378a8487b14c'
+srcHash: 'f7df0c22461c'
 title: 'Yangi O''zbekiston - Yoshlar ziyo maskani: Guía de viaje de Namangán'
 description: Yangi O'zbekiston - Yoshlar ziyo maskani es una biblioteca juvenil y centro de lectura en la calle Islama Karimova, en Namangán (Uzbekistán), a un corto trayecto en taxi del barrio del bazar central de la ciudad.
 quickAnswer: Yangi O'zbekiston - Yoshlar ziyo maskani es una biblioteca juvenil y centro de lectura ubicado en la calle Islama Karimova, en Namangán (Uzbekistán), a un corto trayecto en taxi del barrio del bazar central de la ciudad. Abre todos los días excepto el domingo, con un horario más reducido los sábados, y conserva un ambiente genuinamente tranquilo, ya que queda bastante alejado de la ruta turística habitual por el valle de Fergana. Conviene tratarlo como una parada de una hora para ver cómo una ciudad provincial uzbeka invierte en sus jóvenes lectores, no como una atracción principal.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el horario de apertura?
     a: Abre de 9:00 a 20:00 de lunes a viernes, de 9:00 a 18:00 los sábados, y permanece cerrado todo el día los domingos.
   - q: ¿Es una atracción turística o una biblioteca en funcionamiento?
-    a: Es una biblioteca juvenil y centro de lectura en pleno funcionamiento (un 'ziyo maskani') que utilizan estudiantes locales, no un museo ni un sitio turístico, por lo que no debe esperarse señalización en inglés ni servicios pensados para visitantes.
+    a: Es una biblioteca juvenil y centro de lectura en pleno funcionamiento (un 'ziyo maskani') que utilizan estudiantes locales, no un museo ni un sitio turístico, por lo que no debe esperarse señalización en inglés ni instalaciones turísticas.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
     a: Para la mayoría de los visitantes bastan entre veinte y cuarenta minutos, ya que se trata de un edificio cívico en funcionamiento y no de una atracción con exposiciones que recorrer.
   - q: ¿Qué más hay cerca en Namangán para combinar con esta parada?
@@ -26,7 +26,7 @@ Se trata de un ziyo maskani, término que se usa en todo Uzbekistán para design
 
 La versión de Namangán, además, lleva el sello "Yangi O'zbekiston", vinculado al impulso que el país viene dando desde 2016 para modernizar sus instituciones públicas y sus programas para jóvenes.
 
-Lo que puede esperarse son salas de lectura, estanterías y probablemente un salón destinado a charlas o pequeños eventos, más que un interior con algún elemento espectacular. Más allá de eso, no conviene hacer demasiadas suposiciones sobre la distribución del edificio: hay que ir con la expectativa de encontrar funcionalidad antes que espectáculo.
+La biblioteca abrió en 2021 en un edificio de tres plantas con capacidad para 1.200 lectores a la vez. Lo que puede esperarse son zonas de lectura alrededor de la fuente de la entrada y en las escaleras, una sección infantil para niños de 7 a 11 años y una biblioteca digital en la tercera planta. A los lectores se les entrega un carné de identificación en la entrada.
 
 ## Cómo llegar por la calle Islama Karimova
 
@@ -60,7 +60,7 @@ Si se decide entrar, lo más respetuoso es actuar como en cualquier biblioteca e
 
 El uzbeko es la lengua que se oirá con más frecuencia, y muchos visitantes y trabajadores de mayor edad entienden el ruso; el inglés, en cambio, resulta mucho menos fiable aquí que en Tashkent. Un simple "Salom", acompañado de un gesto para indicar que se quiere mirar alrededor, suele funcionar mejor que lanzarse a hablar en inglés. Si hay alguien en el mostrador o algún bibliotecario visible, es la mejor fuente para saber si se puede recorrer libremente las salas de lectura o si alguna sección está reservada solo para socios.
 
-Al ser un espacio pensado para jóvenes, no hay que esperar tienda de recuerdos, cafetería ni el tipo de servicios que suelen incluir las atracciones de pago. Es probable que no exista nada de eso, y es perfectamente normal en este tipo de edificio.
+Al ser un espacio pensado para jóvenes, no hay que esperar tienda de recuerdos ni el tipo de servicios que suelen incluir las atracciones de pago. Eso sí, abrió con un café-librería en las dos primeras plantas.
 
 ## Por qué una biblioteca poco conocida merece un desvío
 

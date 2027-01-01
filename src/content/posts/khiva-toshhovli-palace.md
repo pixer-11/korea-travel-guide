@@ -41,7 +41,7 @@ quickAnswer: >-
   usually covered by Ichan-Qala's combined museum ticket, sold at the gates.
 faq:
   - q: How much time should I budget for Toshhovli Palace?
-    a: Plan for 45-60 minutes to see both courtyards, the throne room, and the handicraft museum rooms without rushing.
+    a: Plan for 45-60 minutes to see the courtyards, the throne room, and the handicraft museum rooms without rushing.
   - q: Is entry included in a general Khiva ticket?
     a: Yes, Ichan-Qala sells a combined museum ticket at its main gates that typically covers Toshhovli along with most other old-city monuments. Buy it at the gate rather than seeking a separate ticket booth.
   - q: What's the best time of day to visit?
@@ -49,15 +49,15 @@ faq:
   - q: How do I get to Toshhovli from outside Khiva?
     a: Fly or take the train to Urgench, then a taxi of roughly 30-40 minutes into Khiva. Once inside the Ichan-Qala walls, it's a short walk east of the Kunya-Ark citadel.
   - q: What else is nearby worth combining with the visit?
-    a: Kunya-Ark citadel is two minutes away, and the Juma Mosque with its carved wooden columns is an easy walk within the same old-city walls.
+    a: Kunya-Ark citadel is about five minutes away, and the Juma Mosque with its carved wooden columns is an easy walk within the same old-city walls.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-11'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Toshhovli stands apart
 
-You expect another mudbrick fortress. Instead you get 150 rooms wrapped around two courtyards, tiled floor to ceiling in blues and golds that took nearly a decade to build.
+You expect another mudbrick fortress. Instead you get more than 150 rooms wrapped around three main courtyards (harem, reception and court of justice), tiled floor to ceiling in blues and golds that took nearly a decade to build.
 
 Khan Allakuli commissioned it in the 1830s because the old Kunya-Ark citadel felt too cramped for his household and administration. He wanted something that announced Khiva's wealth to any visiting envoy. Walking in, you understand immediately why locals nicknamed it the "Stone House", toshhovli, even though the walls are mudbrick beneath the ceramic skin.
 
@@ -94,8 +94,8 @@ Buy the combined Ichan-Qala ticket at any of the main gates rather than paying p
 - Wear socks you don't mind showing, some rooms expect shoes off, though not all.
 - Visit before or after the two big tour-bus windows (mid-morning and late afternoon) for a quieter walk through.
 
-The mistake most first-time visitors make is treating Toshhovli as a five-minute photo stop because it's "just another palace" on the map. It rewards slower looking, the tilework alone justifies circling both courtyards twice, once for the wide view and once at close range.
+The mistake most first-time visitors make is treating Toshhovli as a five-minute photo stop because it's "just another palace" on the map. It rewards slower looking, the tilework alone justifies circling the courtyards twice, once for the wide view and once at close range.
 
 ## Nearby to pair with your visit
 
-Kunya-Ark citadel is a two-minute walk and gives you the older, rougher counterpoint to Toshhovli's polish. The Juma Mosque's forest of carved wooden columns and the Islom Hoja minaret are both within Ichan-Qala's walls, easily combined into a half-day loop on foot.
+Kunya-Ark citadel is a five-minute walk and gives you the older, rougher counterpoint to Toshhovli's polish. The Juma Mosque's forest of carved wooden columns and the Islom Hoja minaret are both within Ichan-Qala's walls, easily combined into a half-day loop on foot.

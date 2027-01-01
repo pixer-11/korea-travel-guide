@@ -1,10 +1,6 @@
 ---
 title: 'vue depuis Le Suquet: Cannes Travel Guide'
-description: >-
-  Climb to Le Suquet, Cannes' old hilltop quarter, and the payoff is the view
-  from beside the Musée de La Castre and its square Tour du Suquet: the whole
-  Baie de Cannes laid out below, La Croisette curving along the water, the Îles
-  de Lérins floating offshore, and the Estérel massif turning red at sunset.
+description: 'Climb to Le Suquet, Cannes'' old hilltop quarter, and the payoff is the view from beside the Musée des explorations du monde and its square Tour du Suquet: the whole Baie de Cannes laid out below, La Croisette curving along the water, the Îles de Lérins floating offshore, and the Estérel massif turning red at sunset.'
 country: France
 region: Cannes
 category: hidden-gem
@@ -30,18 +26,12 @@ place:
 tags:
   - cannes
   - hidden gem
-quickAnswer: >-
-  Climb to Le Suquet, Cannes' old hilltop quarter, and the payoff is the view
-  from beside the Musée de La Castre and its square Tour du Suquet: the whole
-  Baie de Cannes laid out below, La Croisette curving along the water, the Îles
-  de Lérins floating offshore, and the Estérel massif turning red at sunset.
-  It's free, takes about 20–30 minutes to walk up from the port, and is quietest
-  in the early morning or an hour before dusk.
+quickAnswer: 'Climb to Le Suquet, Cannes'' old hilltop quarter, and the payoff is the view from beside the Musée des explorations du monde and its square Tour du Suquet: the whole Baie de Cannes laid out below, La Croisette curving along the water, the Îles de Lérins floating offshore, and the Estérel massif turning red at sunset. It''s free, takes about 10–15 minutes to walk up from the port, and is quietest in the early morning or an hour before dusk.'
 faq:
   - q: How do I get to the Le Suquet viewpoint?
     a: Walk up from the Vieux Port or Cannes train station via Rue Saint-Antoine or Rue du Suquet — about 10–15 minutes on foot, mostly steps and cobbled lanes, ending at Place de la Castre next to the Tour du Suquet.
   - q: Is there an entrance fee for the view?
-    a: No, the terrace and square around the Musée de La Castre are open public space. You only pay if you want to enter the museum itself.
+    a: No, the terrace and square around the Musée des explorations du monde are open public space. You only pay if you want to enter the museum itself.
   - q: When is the quietest time to visit?
     a: Early morning or the hour before sunset tend to be calmest; midday in July and August draws more day-trippers doing the old-town loop.
   - q: How long should I spend there?
@@ -50,7 +40,7 @@ faq:
     a: The Vieux Port and its harborfront restaurants are a short walk downhill, and the Marché Forville food market and the Palais des Festivals are both within about 15 minutes on foot.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 heroImage:
   url: >-
     https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Cannes_from_Suquet_Tower_03.jpg/3840px-Cannes_from_Suquet_Tower_03.jpg
@@ -64,7 +54,7 @@ heroImage:
 
 ## Why this view, and not another one
 
-Cannes has plenty of postcard angles, but almost all of them are taken from sea level, looking flat along the beach. The view from Le Suquet is different because it's looking *down* on the city, from the highest point of the old town, past the crenellated tower of the Musée de La Castre, over terracotta rooftops, past the domes of the Palais des Festivals, out across the bay to the Îles de Lérins.
+Cannes has plenty of postcard angles, but almost all of them are taken from sea level, looking flat along the beach. The view from Le Suquet is different because it's looking *down* on the city, from the highest point of the old town, past the crenellated tower of the Musée des explorations du monde, over terracotta rooftops, past the domes of the Palais des Festivals, out across the bay to the Îles de Lérins.
 
 You get the geography of Cannes in one glance: how compact it is, how the hills wrap around the harbor, why the light changes so fast here as clouds move off the Estérel.
 

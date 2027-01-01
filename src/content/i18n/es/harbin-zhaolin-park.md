@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: harbin-zhaolin-park
-srcHash: '0c94c19599e7'
+srcHash: '3d9da3ca6aa9'
 title: 'Parque Zhaolin: Guía de viaje de Harbin'
 description: El parque Zhaolin, junto a la calle Central, es donde nacieron en 1963 los faroles de hielo de Harbin. Qué esperar este invierno y el resto del año.
 quickAnswer: El parque Zhaolin es un parque pequeño y antiguo del distrito de Daoli, a una manzana de la calle Central, y el lugar donde nació en 1963 la muestra de faroles de hielo de Harbin. La muestra abre a finales de diciembre y dura hasta que el hielo se ablanda, en febrero; la 53.ª edición abrió el 30 de diciembre de 2026. Es gratuita y no hace falta entrada ni reserva. Lo mejor es ir de noche, cuando el hielo se ilumina por dentro, y dedicarle una hora. La parada de metro más cercana es Zhaolin Park, en la línea 3.
@@ -28,7 +28,7 @@ En 1963 el parque acogió la primera muestra de faroles de hielo, con lámparas 
 
 La 53.ª edición abrió el 30 de diciembre de 2026. Ocupa ocho hectáreas y reúne más de 310 obras de hielo y nieve. En el parque hay casetas con calefacción para entrar en calor y se reparte té de jengibre caliente gratis.
 
-El invierno pasado abría de 10:00 a 21:00. De día se aprecia la talla. Las lámparas se encienden al oscurecer, poco antes de las 16:00 por Año Nuevo, y es entonces cuando llega más gente.
+En el invierno de 2025–26 abría de 10:00 a 21:00. De día se aprecia la talla. Las lámparas se encienden al oscurecer, poco antes de las 16:00 por Año Nuevo, y es entonces cuando llega más gente.
 
 ## Cómo llegar
 

@@ -1,6 +1,6 @@
 ---
 title: 'Mural - Cannes Cinema: Travel Guide'
-description: The Cannes Cinema mural sits on Quai Saint-Pierre, right where the old port meets the Palais des Festivals, and it's a five-minute stop rather than a destination in itself. Pair it with a stroll along the quay.
+description: The Cannes Cinema mural sits on Quai Saint-Pierre, on the western side of the old port below Le Suquet, and it's a five-minute stop rather than a destination in itself. Pair it with a stroll along the quay.
 country: France
 region: Cannes
 category: attraction
@@ -41,21 +41,21 @@ place:
 tags:
   - cannes
   - top attraction
-quickAnswer: The Cannes Cinema mural sits on Quai Saint-Pierre, right where the old port meets the Palais des Festivals, and it's a five-minute stop rather than a destination in itself. Pair it with a stroll along the quay. It's genuinely under-the-radar, so you can usually get a clean photo without jostling for space, even in high season. Go in the soft early or late light of day for the best colour on the wall.
+quickAnswer: The Cannes Cinema mural sits on Quai Saint-Pierre, on the western side of the old port below Le Suquet, and it's a five-minute stop rather than a destination in itself. Pair it with a stroll along the quay. It's genuinely under-the-radar, so you can usually get a clean photo without jostling for space, even in high season. Go in the soft early or late light of day for the best colour on the wall.
 faq:
   - q: How much time should I budget for the mural?
     a: Five to ten minutes for the mural itself, but it's best folded into a longer walk around the Vieux Port, Palais des Festivals, and Le Suquet — an hour or two in total.
   - q: Is there an entry fee?
     a: No, it's a public mural on a building facade facing the harbor, viewable anytime from the quay at no cost.
   - q: What's the nearest landmark to orient myself?
-    a: It sits right on Quai Saint-Pierre, a couple of minutes' walk from the Palais des Festivals et des Congrès, at the eastern edge of the Vieux Port.
+    a: It sits where Quai Saint-Pierre meets Place Cornut-Gentille, by the bus station on the western side of the Vieux Port, a few minutes' walk from the Palais des Festivals et des Congrès.
   - q: When is the best time to visit for photos?
     a: Early morning or late afternoon light works best on the harborside wall; avoid the Cannes Film Festival fortnight in May if you want the quay quiet.
   - q: Is it worth visiting if I'm not a big film buff?
-    a: Yes, it's as much about the setting (old port, boats, Le Suquet backdrop) as the artwork, and it's a natural stop on the walk between the train station and La Croisette.
+    a: Yes, it's as much about the setting (old port, boats, Le Suquet backdrop) as the artwork, and it's a natural stop on a walk between Le Suquet and La Croisette.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-29'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -66,21 +66,21 @@ You won't find crowds stacked three-deep here the way you do at the Palais itsel
 
 ## Getting there
 
-The mural is at 1 Quai Saint-Pierre, right on the water at the eastern edge of the Vieux Port, only a couple of minutes' walk from the Palais des Festivals et des Congrès and the start of La Croisette. If you're coming from Cannes' main train station (Cannes-Ville), it's an easy 12–15 minute walk downhill through the old town. Head toward the port and you'll see the Palais's distinctive low white bulk before you see the wall.
+The mural is at the bus station on Place Cornut-Gentille (2 Quai Saint-Pierre), on the western side of the Vieux Port, a few minutes' walk from the Palais des Festivals et des Congrès and the start of La Croisette. If you're coming from Cannes' main train station (Cannes-Ville), it's an easy 12–15 minute walk downhill through the old town. Head toward the port and look for the painted wall beside the town hall.
 
-Coming by car, the Vieux Port has paid parking (Parking Vieux Port /Parking Suquet are the nearest structures); if you're staying central, walking is simpler than dealing with Cannes' tight one-way streets. Buses from the Gare Routière also stop within a few minutes of the quay.
+Coming by car, the Vieux Port has paid parking (Parking Vieux Port /Parking Suquet are the nearest structures); if you're staying central, walking is simpler than dealing with Cannes' tight one-way streets. Arriving by bus is easy too, since the mural is at the bus station itself.
 
 ## What to see
 
 The mural itself rewards a slow look rather than a snapshot-and-go. Painted directly onto the building facade facing the harbor, it layers imagery tied to Cannes' cinematic identity, figures, film reels, the kind of visual shorthand that nods to decades of the festival without needing a caption. Give it five to ten minutes: enough to walk the width of it, step back across the quay for the full composition, then get close enough to see the brushwork and how the artist has handled the scale of a building-sized canvas.
 
-The setting does a lot of the work too, boats bobbing in the Vieux Port on one side, the pastel facades of Le Suquet climbing the hill behind you, and the modern glass-and-concrete Palais just around the corner. It's as much a photograph of the quay's atmosphere as of the mural itself.
+The setting does a lot of the work too, boats bobbing in the Vieux Port on one side, the pastel facades of Le Suquet climbing the hill above the quay, and the modern glass-and-concrete Palais across the port. It's as much a photograph of the quay's atmosphere as of the mural itself.
 
 ## Pairing it with the neighborhood
 
-Because it's a quick stop, build it into a longer loop rather than a standalone trip. From the mural, it's a flat two-minute walk to the red-carpet steps of the Palais des Festivals (worth seeing even out of festival season, when it's eerily quiet), and from there La Croisette unspools along the beachfront with its grand hotels, the Martinez, the Carlton.
+Because it's a quick stop, build it into a longer loop rather than a standalone trip. From the mural, it's a flat walk of a few minutes around the port to the red-carpet steps of the Palais des Festivals (worth seeing even out of festival season, when it's eerily quiet), and from there La Croisette unspools along the beachfront with its grand hotels, the Martinez, the Carlton.
 
-In the other direction, Le Suquet's steep lanes lead up to the old town and Notre-Dame d'Espérance, with views back down over the port that put the mural's harbor setting into context. The Marché Forville, Cannes' produce and flower market, is a ten-minute walk inland if you want a break from postcards for actual local life.
+In the other direction, Le Suquet's steep lanes lead up to the old town and Notre-Dame d'Espérance, with views back down over the port that put the mural's harbor setting into context. The Marché Forville, Cannes' produce and flower market, is just behind the town hall if you want a break from postcards for actual local life.
 
 ## When to go
 

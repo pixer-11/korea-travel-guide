@@ -35,19 +35,20 @@ tags:
   - "historic site"
 quickAnswer: "Catedral Mar del Plata, the neo-Gothic Cathedral of Saints Peter and Cecilia, faces Plaza San Martín in Mar del Plata's city centre, a short walk inland from Playa Bristol and the Rambla. Give it 20–40 minutes, check the parish's current schedule before you go, and visit outside Mass if you want to walk the nave freely."
 faq:
-  - q: "Where exactly is Catedral Mar del Plata?"
-    a: "It faces Plaza San Martín in the city centre, on Pasaje Catedral. That is a few blocks inland from Playa Bristol and the Casino, at the top of the pedestrian San Martín street."
-  - q: "How long should I spend there?"
-    a: "Allow 20–40 minutes for the nave, side aisles and stained glass. Add time for Plaza San Martín and the Palacio Municipal next door, which make an easy hour together."
-  - q: "Can tourists go in during Mass?"
-    a: "Yes, but sit quietly at the back or wait until the service ends. Mass times vary, so check the parish's current schedule or the notice by the door before you go."
-  - q: "Is there a dress code?"
-    a: "Dress modestly, as for any working church. Cover swimwear if you are coming from the beach, and take off your hat inside."
-  - q: "What else is nearby?"
-    a: "The Palacio Municipal on the same plaza, the Peatonal San Martín, the Casino and Rambla with the sea lion statues, and Playa Bristol are all walkable within a few minutes."
+  - q: Where exactly is Catedral Mar del Plata?
+    a: It faces Plaza San Martín in the city centre, on Pasaje Catedral. That is a few blocks inland from Playa Bristol and the Casino, at the top of the pedestrian San Martín street.
+  - q: How long should I spend there?
+    a: Allow 20–40 minutes for the nave, side aisles and stained glass. Add time for Plaza San Martín and the Palacio Municipal across the square, which make an easy hour together.
+  - q: Can tourists go in during Mass?
+    a: Yes, but sit quietly at the back or wait until the service ends. Mass times vary, so check the parish's current schedule or the notice by the door before you go.
+  - q: Is there a dress code?
+    a: Dress modestly, as for any working church. Cover swimwear if you are coming from the beach, and take off your hat inside.
+  - q: What else is nearby?
+    a: The Palacio Municipal on the same plaza, the Peatonal San Martín, the Casino and Rambla with the sea lion statues, and Playa Bristol are all walkable within a few minutes.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-01'
+updatedDate: '2027-01-02'
 ---
 
 Mar del Plata's centre is mostly apartment blocks and shopfronts. Then a pointed stone tower rises over the treetops of Plaza San Martín, and the city suddenly looks a century older. That tower belongs to the Catedral de los Santos Pedro y Cecilia, the seat of the local diocese and a national historic monument.
@@ -56,7 +57,7 @@ Most visitors come to Mar del Plata for the beaches, the casino and the sea lion
 
 ## A Gothic church for a beach town
 
-It was built for summer visitors. In the 1890s Mar del Plata was turning into the seaside resort of Buenos Aires society. Those families wanted a church to match their villas, and the city's founder, Patricio Peralta Ramos, provided the land.
+It was built for summer visitors. In the 1890s Mar del Plata was turning into the seaside resort of Buenos Aires society. Those families wanted a church to match their villas, and the land was ceded jointly by Pedro Luro and the city's founder, Patricio Peralta Ramos.
 
 The design came from Pedro Benoit, the architect also tied to the planning of La Plata. He chose the neo-Gothic style then popular across Europe. Look for these features:
 
@@ -69,7 +70,7 @@ Construction began in the 1890s and the church opened in the early 1900s. It bec
 
 ## Why Cecilia shares the name
 
-The dedication is personal. Peralta Ramos named the church partly for his late wife, Cecilia Robles, pairing her patron saint with Saint Peter. That makes it more than a civic landmark: it is a founder's memorial, still in daily use.
+The dedication is personal. Saint Peter stands for Pedro Luro and Saint Cecilia for Cecilia Robles, the late wife of Peralta Ramos. That makes it more than a civic landmark: it carries the memory of two founding families and is still in daily use.
 
 Keep that in mind when you stand in the plaza. The square, the cathedral and the street grid around them belong to the same founding generation. It is the closest the centre gets to the original town before the high-rises arrived.
 

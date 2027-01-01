@@ -51,7 +51,7 @@ faq:
     a: It opened in 2025 and is Tadao Ando's tenth building on Naoshima. It focuses on contemporary art from Japan and across Asia.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Ando's tenth building on the island
@@ -86,7 +86,7 @@ Last admission is usually earlier than closing time, so don't turn up at 4pm. Gi
 
 - **1.5–2 hours** for the museum itself
 - **Half a day** if you add Honmura's Art House Project
-- **A full day** if you go on to Chichu and the Benesse area in the south
+- **A full day** if you go on to Chichu (closed for maintenance from 12 January to 19 March 2027) and the Benesse area in the south
 
 Arriving at 10am and starting with this museum works well. From there you can walk down into the village while the morning ferries are still unloading at Miyanoura.
 
@@ -109,4 +109,4 @@ The museum is the top of a walk you can do on foot. Below it, the Art House Proj
 
 The Ando Museum is also in the village. It is a small wooden house with a concrete interior, and it gives you the background on the architect whose building you've just walked through.
 
-Honmura has a handful of cafés and lunch spots tucked into old houses. Many keep short or irregular hours, so look at what's open on the day. Then take the town bus south toward Tsutsuji-so if you want to see the pumpkin before the last ferry.
+Honmura has a handful of cafés and lunch spots tucked into old houses. Many keep short or irregular hours, so look at what's open on the day. Then take the town bus south toward Tsutsuji-so if you want to see the pumpkin before the last ferry (it is off view from 12 to 18 January 2027).

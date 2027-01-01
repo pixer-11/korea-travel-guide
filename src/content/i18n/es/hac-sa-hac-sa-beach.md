@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: hac-sa-hac-sa-beach
-srcHash: '00640a07fe69'
+srcHash: '4c60d98a6d65'
 title: 'Playa de Hac Sa: guía de viaje (4.1★)'
 description: En la costa sureste de Coloane, en Macao, se extiende la larga playa de arena oscura de Hac Sa, a la que se llega en autobús público en bastante menos de una hora desde la península de Macao o desde Taipa. Con 4.1★ (391 reseñas), reunimos aquí las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: En la costa sureste de Coloane, en Macao, se extiende la larga playa de arena oscura de Hac Sa (Hac Sa Beach). Desde la península de Macao o desde Taipa se llega en autobús público en bastante menos de una hora. Es ideal para pasar una tarde tranquila entre la arena, las barbacoas y una comida portuguesa en los alrededores. Antes de bañarse, conviene fijarse en las banderas de los socorristas.
 faq:
   - q: ¿Cómo se llega a la playa de Hac Sa en transporte público?
-    a: En autobús público hasta la parada de Hac Sa. Desde la península de Macao salen las líneas 21A, 25 y 26A, y desde Taipa, la línea 15. Como los recorridos pueden cambiar, es aconsejable consultar los vigentes en la web de la DSAT.
+    a: En autobús público hasta la parada de Hac Sa. Desde la península de Macao salen las líneas 21A y 26A, y desde Taipa, la línea 15. Como los recorridos pueden cambiar, es aconsejable consultar los vigentes en la web de la DSAT.
   - q: ¿De verdad es negra la arena de la playa de Hac Sa?
     a: Solo en parte. Con el tiempo, la arena oscura original ha ido menguando y se ha añadido otra más clara, por lo que en la playa se mezclan granos de color gris oscuro y dorados.
   - q: ¿Se puede nadar en la playa de Hac Sa?
@@ -35,7 +35,7 @@ Esto es lo que ofrece la orilla:
 
 ## En autobús hasta Coloane
 
-La mayoría de los visitantes llega en autobús público, y el propio trayecto forma parte del encanto. Varias líneas tienen su final en la parada de Hac Sa o pasan por ella: desde la península de Macao, la 21A, la 25 y la 26A; desde Taipa, la 15. Como los recorridos cambian, es aconsejable consultarlos en la web de la Dirección de Transportes de Macao (DSAT) antes de salir.
+La mayoría de los visitantes llega en autobús público, y el propio trayecto forma parte del encanto. Varias líneas tienen su final en la parada de Hac Sa o pasan por ella: desde la península de Macao, la 21A y la 26A; desde Taipa, la 15. Como los recorridos cambian, es aconsejable consultarlos en la web de la Dirección de Transportes de Macao (DSAT) antes de salir.
 
 El autobús avanza hacia el sur por los puentes, atraviesa Cotai y se adentra en las colinas más verdes de Coloane. Desde el centro de Macao se tarda entre 45 minutos y una hora, según el tráfico. El taxi es más rápido, aunque a última hora del día encontrar uno para volver puede exigir paciencia.
 
@@ -54,7 +54,7 @@ Algunas costumbres hacen la jornada mucho más llevadera.
 - **Lleve sus propios suministros para la barbacoa.** Las barbacoas son públicas, pero el combustible y la comida corren de su cuenta. En los supermercados de Macao venden brochetas ya preparadas y carbón; cómprelos antes de subir al autobús.
 - **Llegue temprano en los días festivos.** Las barbacoas y los rincones a la sombra de los árboles son lo primero que se ocupa, y presentarse a media mañana suele permitir adelantarse a los grupos de la hora de comer.
 - **Báñese solo entre las banderas.** Durante la temporada de baño estival hay socorristas vigilando la playa, y el color de las banderas indica si está permitido entrar en el agua.
-- **Lleve una tarjeta Octopus o el importe exacto.** Los autobuses no devuelven cambio, y la tarjeta Octopus que se usa en Hong Kong también sirve en los autobuses de Macao.
+- **Lleve una tarjeta Macau Pass o el importe exacto.** Los autobuses no devuelven cambio. Una tarjeta de Hong Kong con el logotipo China T-Union también sirve, pero no cuente con una tarjeta Octopus corriente.
 - **Llévese su basura.** Hay papeleras, y dejar restos de la barbacoa en la arena está mal visto.
 
 Se puede vestir de manera informal, pero entrar en la aldea de Coloane en bañador recién salido de la playa atraerá miradas. Mejor ponerse una camiseta.

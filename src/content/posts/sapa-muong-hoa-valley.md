@@ -65,7 +65,7 @@ faq:
       cash.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-16'
+updatedDate: '2027-01-02'
 ---
 
 ## Terraces Stacked Down to the River
@@ -74,7 +74,7 @@ The road out of Sapa drops fast. Within a few kilometres the town's hotels give 
 
 This is the valley most Sapa treks go into. It still feels far from town, because the villages along it are farming communities first. Lao Chải is a Black Hmong village and Tả Van is mainly Giáy. You walk on paths the residents use every day, past buffalo, wooden houses and drying racks.
 
-Above the eastern side rises the Hoàng Liên Sơn range, with Fansipan, Vietnam's highest peak, at its top. The Fansipan cable car crosses the valley overhead. Even so, most visitors only look down on Mường Hoa from a car window or a gondola, and the paths through the fields stay fairly quiet.
+Above the western side rises the Hoàng Liên Sơn range, with Fansipan, Vietnam's highest peak, at its top. The Fansipan cable car crosses the valley overhead. Even so, most visitors only look down on Mường Hoa from a car window or a gondola, and the paths through the fields stay fairly quiet.
 
 ## Reading the Terrace Calendar
 
@@ -104,7 +104,7 @@ The stones sit out in the fields, and the carvings are easy to miss unless someo
 
 ## Getting Down From Sapa Town
 
-The valley begins a short drive southeast of Sapa town, and the address puts it in Lao Chải commune. Your options:
+The valley begins a short drive southeast of Sapa town, and Lao Chải and Tả Van are both in Tả Van commune. Your options:
 
 - **On foot:** walk straight out of town along the road to Lao Chải. It gets steep in places but is easy to follow.
 - **Motorbike taxi (xe ôm) or car:** take a ride to Lao Chải or Tả Van and start walking there.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ho-chi-minh-city-social-club-rooftop-bar
-srcHash: '3ede5211b69f'
+srcHash: '88dab1fa5904'
 title: 'Social Club, la azotea del Hôtel des Arts: guía de viaje de Ciudad Ho Chi Minh'
 description: En la planta 24 del Hôtel des Arts Saigon, el Social Club es un elegante bar de azotea con buena música, piscina y una amplia vista nocturna de la ciudad. Nuestro editor lo ha visitado en persona.
 quickAnswer: En la planta 24 del Hôtel des Arts Saigon, en 76-78 Nguyễn Thị Minh Khai, se encuentra el Social Club, un bar de azotea que a nuestro editor le pareció elegante. Tiene música de tendencia, piscina y una amplia panorámica de la ciudad, que luce mejor de noche, cuando se ilumina el perfil urbano. Su ubicación céntrica, a un breve trayecto de los principales atractivos del Distrito 1, lo convierte en un buen cierre para una jornada de turismo. Según el hotel, abre todos los días desde las 15:00 y cierra a medianoche de domingo a jueves y a la 1:00 los viernes y sábados.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el mejor momento para ir?
     a: Cuando ya ha anochecido. El gran atractivo es el perfil urbano, con la torre iluminada del Landmark 81. Si prefiere ver la puesta de sol, el hotel ofrece además una hora feliz diaria de 15:00 a 19:00.
   - q: ¿Hay piscina?
-    a: Sí. Junto al bar, una piscina infinita recorre la azotea, y nuestro editor comprobó que el local organiza fiestas en ella. Fuera de los eventos, es posible que el baño esté reservado a los huéspedes del hotel, así que consulte con el hotel si piensa nadar.
+    a: Sí. Junto al bar, una piscina infinita recorre la azotea, y nuestro editor comprobó que el local organiza fiestas en ella. La piscina en sí es solo para los huéspedes del hotel.
   - q: ¿Cómo se llega?
     a: Diríjase al Hôtel des Arts Saigon, en 76-78 Nguyễn Thị Minh Khai, y suba en ascensor hasta lo más alto. Está justo a las afueras del casco histórico del Distrito 1, a un breve trayecto en Grab desde Nguyen Hue o Ben Thanh.
   - q: ¿Cuál es el horario?
@@ -40,6 +40,6 @@ Diríjase al Hôtel des Arts Saigon, en 76-78 Nguyễn Thị Minh Khai, y suba e
 
 ## Consejos para su visita
 
-Para disfrutar de la vista completa, conviene ir cuando ya haya oscurecido. Si prefiere el atardecer, el hotel anuncia una hora feliz diaria de 15:00 a 19:00, aunque no rige en días festivos ni durante eventos especiales.
+Para disfrutar de la vista completa, conviene ir cuando ya haya oscurecido. Si prefiere el atardecer, el hotel anuncia una hora feliz diaria de 15:00 a 19:00, aunque no rige en días festivos ni durante eventos especiales. El código de vestimenta es smart casual (informal pero arreglado), y los menores de 18 años solo son bienvenidos hasta las 21:00.
 
 En el momento de redactar esta guía, la web del hotel indica un horario de 15:00 a medianoche de domingo a jueves y de 15:00 a 1:00 los viernes y sábados. Compruébelo antes de ir.

@@ -87,7 +87,7 @@ faq:
       29–31, so check the official site around the New Year.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-14'
+updatedDate: '2027-01-02'
 ---
 
 ## A black keep above the Asahi River
@@ -98,10 +98,10 @@ Ukita Hideie finished the castle in 1597. The keep burned in the 1945 air raids,
 
 ## Inside the keep
 
-Inside, the keep works as a museum. An elevator runs up through the floors, so you can skip most of the climb. Inside you'll find:
+Inside, the keep works as a museum. An elevator runs as far as the fourth floor, so you can skip most of the climb; the top two floors are by stairs. In and around the keep you'll find:
 
 - Displays on the Ukita and Ikeda clans who ruled from here, with armour, swords and documents
-- A Bizen-ware workshop, where you can paint or shape pieces in the local unglazed pottery style
+- A Bizen-ware workshop in the lower part of the castle grounds, where you can shape pieces in the local unglazed pottery style (bookings get priority)
 - Costume try-ons in samurai or princess dress, with photo spots
 - A top-floor lookout over the river, Korakuen and the city grid
 

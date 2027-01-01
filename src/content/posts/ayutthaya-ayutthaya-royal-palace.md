@@ -20,21 +20,14 @@ place:
   businessStatus: OPERATIONAL
   lat: 14.359035200000001
   lng: 100.5581617
-  openingHours:
-    - 'Monday: 8:00 AM – 6:30 PM'
-    - 'Tuesday: 8:00 AM – 6:30 PM'
-    - 'Wednesday: 8:00 AM – 6:30 PM'
-    - 'Thursday: 8:00 AM – 6:30 PM'
-    - 'Friday: 8:00 AM – 6:30 PM'
-    - 'Saturday: 8:00 AM – 6:30 PM'
-    - 'Sunday: 8:00 AM – 6:30 PM'
+  hoursOmitted: Published closing times differ, see the guide
 tags:
   - ayutthaya
   - old quarter
-quickAnswer: Ayutthaya Royal Palace sits on Khlong Tho Road in Ayutthaya's island old city, right beside Wat Phra Si Sanphet. It is a quiet field of brick foundations left from the 15th-century royal compound. It opens daily from 8:00 AM to 6:30 PM. Come at opening, before the heat builds, and give it 45 to 60 minutes on its own or half a day with its temple neighbours.
+quickAnswer: Ayutthaya Royal Palace sits on Khlong Tho Road in Ayutthaya's island old city, right beside Wat Phra Si Sanphet. It is a quiet field of brick foundations left from the 15th-century royal compound. It is open daily from 8:00 AM to 6:00 PM. Come at opening, before the heat builds, and give it 45 to 60 minutes on its own or half a day with its temple neighbours.
 faq:
   - q: What are the opening hours of Ayutthaya Royal Palace?
-    a: It opens every day of the week, 8:00 AM to 6:30 PM.
+    a: It opens every day of the week, 8:00 AM to 6:00 PM.
   - q: How long should I spend at the Royal Palace?
     a: The palace grounds take 45 to 60 minutes. Add Wat Phra Si Sanphet and Wihan Phra Mongkhon Bophit next door and you have half a day.
   - q: How do I get there from Ayutthaya train station?
@@ -53,6 +46,7 @@ heroImage:
   focus:
     x: 50
     'y': 55
+updatedDate: '2027-01-02'
 ---
 
 ## Where kings once slept
@@ -90,4 +84,4 @@ Most people treat this ground as sacred, even without a standing temple. Keep of
 
 Admission is posted at the gate. Pay in Thai baht cash, since card acceptance at small historical-park kiosks is unreliable. Keep your ticket until you leave the site.
 
-Go early. The gates open at 8:00 AM, and the brick holds heat through the afternoon. The tour coaches from Bangkok tend to head for Wat Phra Si Sanphet first, so starting at the palace usually keeps you ahead of them. Late afternoon, before the 6:30 PM close, brings softer light on the foundations. Bring water, a hat and a paper map of the island.
+Go early. The gates open at 8:00 AM, and the brick holds heat through the afternoon. The tour coaches from Bangkok tend to head for Wat Phra Si Sanphet first, so starting at the palace usually keeps you ahead of them. Late afternoon, before the 6:00 PM close, brings softer light on the foundations. Bring water, a hat and a paper map of the island.

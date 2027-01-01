@@ -46,11 +46,12 @@ faq:
     a: "In Mestia itself you have the Svaneti Museum of History and Ethnography, the Margiani House museum and the town's medieval Svan towers. For more walking, try the Chalaadi Glacier trail or the Hatsvali area across the valley."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## A ridge of water above the towers
 
-Mestia sits low in its valley, crowded with stone Svan towers. Koruldi Lakes sit far above them, on a bare green shoulder of the Caucasus at roughly 2,700m. Up there the tree line is well below you, and the twin peaks of Ushba fill the eastern sky.
+Mestia sits low in its valley, crowded with stone Svan towers. Koruldi Lakes sit far above them, on a bare green shoulder of the Caucasus at roughly 2,700m. Up there the tree line is well below you, and the twin peaks of Ushba fill the north-western sky.
 
 The lakes themselves are small, shallow and glacial, scattered across rolling meadow. When the air is still, the water holds a mirror image of Ushba's double summit. That photograph is the reason most people make the climb.
 
@@ -100,4 +101,4 @@ Coming down, the towers grow bigger at every switchback. Spend the evening in to
 
 For another day on the trails, the Chalaadi Glacier walk is gentler. Across the valley, the Hatsvali lift area gives a different angle on Ushba. Many visitors spend three or four nights in Mestia so they can wait out a cloudy day and still get the lakes in sunshine.
 
-Mestia is reached by minibus or shared taxi from Zugdidi along a winding mountain road. There are also small-plane flights from Tbilisi, which are weather-dependent.
+Mestia is reached by minibus or shared taxi from Zugdidi along a winding mountain road. There are also small-plane flights from Natakhtari airfield near Tbilisi, which are weather-dependent.

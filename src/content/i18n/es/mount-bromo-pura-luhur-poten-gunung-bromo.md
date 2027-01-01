@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: mount-bromo-pura-luhur-poten-gunung-bromo
-srcHash: 'a354377ee743'
+srcHash: '35c5711dbb2f'
 title: 'Pura Luhur Poten Gunung Bromo: guía de viaje al monte Bromo'
 description: 'Pura Luhur Poten Gunung Bromo es el templo hindú que se alza solitario sobre el Mar de Arena, al pie del monte Bromo, en Ngadisari, Probolinggo, Java Oriental. 4.7★ (738 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Pura Luhur Poten Gunung Bromo es el templo hindú que se alza solitario sobre el Mar de Arena, al pie del monte Bromo, en Ngadisari, Probolinggo, Java Oriental. Más que un destino en sí mismo, es una parada rápida en la mayoría de las excursiones en jeep para ver el amanecer, por lo que se mantiene tranquilo incluso cuando los miradores están a rebosar. Una vez al año se llena para el ritual de Yadnya Kasada, pero en los últimos años el parque ha cerrado toda la caldera a los turistas en esas fechas.
 faq:
   - q: ¿Hace falta entrada para acceder a Pura Luhur Poten?
-    a: 'No existe una entrada específica para el templo: se encuentra en terreno abierto dentro del Parque Nacional Bromo Tengger Semeru, cuyo acceso ya se paga en la puerta del parque.'
+    a: 'No existe una entrada específica para el templo: se encuentra en terreno abierto dentro del Parque Nacional Bromo Tengger Semeru, cuya entrada se compra por internet con antelación, porque en la puerta del parque no se vende.'
   - q: ¿Cuánto tiempo conviene dedicarle al templo?
     a: 'Con 10 o 15 minutos basta. Los escalones del cráter, más adelante, están cerrados por ahora: desde la erupción del 5 de noviembre de 2026 nadie puede acercarse a menos de 1 km del cráter.'
   - q: ¿Cuándo se celebra el Yadnya Kasada?
@@ -63,6 +63,6 @@ El jeep y el caballo son las dos formas en que la mayoría lo cruza, ya que reco
 
 ## Cómo planificar el resto de la parada
 
-La mayoría de los itinerarios siguen aquí un único recorrido: mirador del amanecer y, después, trayecto por el Mar de Arena pasando junto al templo, todo antes de que aprieten el calor y las multitudes. Al templo conviene dedicarle entre diez y quince minutos. No tiene taquilla propia, pero el parque solo admite visitantes de un día desde medianoche hasta las 17:00.
+La mayoría de los itinerarios siguen aquí un único recorrido: mirador del amanecer y, después, trayecto por el Mar de Arena pasando junto al templo, todo antes de que aprieten el calor y las multitudes. Al templo conviene dedicarle entre diez y quince minutos. No tiene taquilla propia, así que conviene reservar la entrada del parque por internet antes de ir. El parque solo admite visitantes de un día desde medianoche hasta las 17:00 y cierra la caldera algunos días al año, por lo que hay que consultar sus avisos antes de fijar las fechas.
 
 Los coches particulares no pueden entrar en el Mar de Arena, así que la mayoría de los viajeros contrata un paquete de jeep que ya incluye este tramo. Quien entre a pie desde Cemoro Lawang debería descargarse antes un mapa, ya que la señal del teléfono es irregular en la arena.

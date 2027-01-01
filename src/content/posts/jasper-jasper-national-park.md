@@ -39,14 +39,14 @@ faq:
   - q: What is the best time to visit Jasper National Park?
     a: Late June to September, when the lakes and mountain scenery are at their best. July and August are the busiest months. September is quieter and has the elk rut and autumn colour. Winter is good for skiing and dark-sky viewing.
   - q: How many days do I need in Jasper?
-    a: Plan for at least two to three full days. Spend one on the Maligne Road (Medicine Lake and Maligne Lake), one on the Icefields Parkway down to the Athabasca Glacier, and one on the SkyTram, Patricia Lake and Pyramid Lake.
+    a: Plan for at least two to three full days. Spend one on the Maligne Road (Medicine Lake and Maligne Lake), one on the Icefields Parkway down to the Athabasca Glacier, and one on Patricia Lake and Pyramid Lake.
   - q: Do I need a pass to enter Jasper National Park?
     a: Most adults need a Parks Canada pass, sold online and at the gates. Visitors aged 17 and under enter free, and seasonal exemptions may apply. Current prices are listed on the Parks Canada website.
   - q: Where can I see wildlife in Jasper?
     a: Elk graze around the townsite. Bighorn sheep are often seen near the east gate and the Miette Hot Springs road. Bears tend to be in roadside meadows along Maligne Road and the Icefields Parkway, especially at dawn and dusk. Keep 30 metres from elk and sheep and 100 metres from bears.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
 
 ## Eleven thousand square kilometres of valley and ice
@@ -64,7 +64,7 @@ Think of the park as a set of out-and-back drives from town. Each one makes a go
 - **Mount Edith Cavell Road:** this winding road to the Path of the Glacier trail closed after the 2024 wildfire. Check access before setting out.
 - **Pyramid Lake Road:** a short drive above town to Patricia and Pyramid lakes, a good choice for an evening.
 
-The Jasper SkyTram goes up Whistlers Mountain just south of town. Further east, Miette Hot Springs sits at the end of its own side road off Highway 16.
+The Jasper SkyTram, the ride up Whistlers Mountain just south of town, is closed for the 2027 season. Further east, Miette Hot Springs sits at the end of its own side road off Highway 16.
 
 ## Elk on the verges, bears in the meadows
 
@@ -95,4 +95,4 @@ Winter is a different park. Marmot Basin offers downhill skiing, and clear night
 
 Most visitors drive. Jasper is about four hours west of Edmonton on the Yellowhead Highway (16). From Banff and Lake Louise you come north on the Icefields Parkway, a trip that deserves a full day of stops. VIA Rail's *Canadian* also calls at Jasper station in the middle of town, and the station is walkable from the hotels.
 
-Staying in town keeps every scenic drive within easy reach. Campgrounds such as Whistlers and Wapiti sit just south of town. Give yourself three days if you can: one for the Maligne Road, one for the Parkway, and one for the SkyTram, Patricia Lake and an evening at Pyramid Lake.
+Staying in town keeps every scenic drive within easy reach. Campgrounds such as Whistlers and Wapiti sit just south of town. Give yourself three days if you can: one for the Maligne Road, one for the Parkway, and one for Patricia Lake and an evening at Pyramid Lake.

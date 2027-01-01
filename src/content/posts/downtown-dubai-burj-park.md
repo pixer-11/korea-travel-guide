@@ -74,34 +74,22 @@ quickAnswer: >-
   before sunset.
 faq:
   - q: Is Burj Park free to enter?
-    a: >-
-      Yes, there's no ticket or gate. It's an open public park at the base of
-      Burj Khalifa, unlike the paid observation decks inside the tower.
+    a: Yes, there's no ticket or gate on an ordinary day. On New Year's Eve (31 December), Emaar holds a separate ticketed event in the park. It's an open public park at the base of Burj Khalifa, unlike the paid observation decks inside the tower.
   - q: What's the quietest time to visit Burj Park?
-    a: >-
-      On weekends, 11am to noon is the calmest window. Crowds build through the
-      afternoon and the park stays busy from about 3pm to 11pm as fountain-show
-      visitors arrive.
+    a: On weekends, 11am to noon is the calmest window. Crowds build through the afternoon and the park stays busy from about 3pm to 11pm as fountain-show visitors arrive.
   - q: How do I get to Burj Park?
-    a: >-
-      Take the Metro to Burj Khalifa/Dubai Mall Station, then walk through or
-      around the Dubai Mall complex toward the Burj Khalifa Lake waterfront.
-      It's a flat, short walk from the mall's main entrances.
+    a: Take the Metro to Burj Khalifa/Dubai Mall Station, then walk through or around the Dubai Mall complex toward the Burj Khalifa Lake waterfront. Allow plenty of time, as the walk from the station is a long one.
   - q: How long should I plan for a visit?
-    a: >-
-      20 to 30 minutes covers photos and a walk along the lawn. Stay an hour or
-      more if you're timing it around a Dubai Fountain show.
+    a: 20 to 30 minutes covers photos and a walk along the lawn. Stay an hour or more if you're timing it around a Dubai Fountain show.
   - q: Is there shade or shelter in the park?
-    a: >-
-      Very little. Tree cover is minimal, so avoid midday visits between roughly
-      May and September and stick to early morning or evening instead.
+    a: Very little. Tree cover is minimal, so avoid midday visits between roughly May and September and stick to early morning or evening instead.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-19'
+updatedDate: '2027-01-02'
 ---
 Burj Park is a strip of grass and paved walkway wedged between the Burj Khalifa tower and the Dubai Fountain lake, and it does one job better than almost anywhere else in the city: it gets the whole 828-metre building into a single frame without you paying for a ticket up it. Locals and tour groups alike end up here for exactly that reason, though it stays notably calmer than the mall concourse or the fountain boardwalk a few hundred metres away.
 
-The park sits on reclaimed land at the edge of the Burj Khalifa Lake, accessible from the Dubai Mall side via the walkway that loops around past the Address Downtown hotel. It's a short, flat walk from Burj Khalifa/Dubai Mall Metro Station, and most people fold it into a longer loop that also takes in the mall and the fountain show rather than visiting it as a standalone stop.
+The park sits on reclaimed land at the edge of the Burj Khalifa Lake, accessible from the Dubai Mall side via the walkway that loops around past the Address Downtown hotel. It's a long walk from Burj Khalifa/Dubai Mall Metro Station, and most people fold it into a longer loop that also takes in the mall and the fountain show rather than visiting it as a standalone stop.
 
 ## The lawn and the sculptures
 
@@ -123,7 +111,7 @@ If the official boardwalk viewing areas are packed, walking into the park itself
 
 ## When to actually go
 
-The park runs 24 hours, every day, so there's no opening gate to time your arrival around.
+The park runs 24 hours, so outside New Year's Eve there's no gate to time your arrival around.
 
 On weekends the calmest window is 11am to noon, before the midday heat properly sets in and before afternoon crowds arrive. Things build steadily from early afternoon and the park stays busy from roughly 3pm through 11pm on weekends, driven by fountain-show timings and the cooler evening air drawing people outdoors.
 
@@ -142,7 +130,7 @@ A few practical notes for the walk over:
 
 ## Reading the crowd, not just the clock
 
-Because it's free, unticketed, and open around the clock, Burj Park doesn't have a queue system or entry gate to navigate, which is part of its appeal against the paid observation decks nearby. The behavioural trick is less about beating a line and more about beating the sun and the fountain-show surge.
+Because it's normally free, unticketed, and open around the clock, Burj Park doesn't have a queue system or entry gate to navigate, which is part of its appeal against the paid observation decks nearby. The behavioural trick is less about beating a line and more about beating the sun and the fountain-show surge.
 
 Arriving in that late-morning window means you get the lawn largely to yourself for photos, then can retreat mall-side for lunch before the afternoon crowd builds. If your priority is the fountain show itself rather than a quiet park, flip that logic: arrive in the early evening before showtime to claim a spot at the park's edge before the boardwalk overflow arrives.
 

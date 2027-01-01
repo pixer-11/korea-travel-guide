@@ -73,7 +73,7 @@ faq:
     a: The ancient Hellenistic theatre is a short uphill walk, and the harbor promenade with views toward Kastellorizo island is right at the Old Town's edge.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-10'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Kaş Old Town is worth your time
@@ -92,8 +92,8 @@ If you're coming from Antalya or Fethiye, intercity buses (or dolmuş minibuses)
 
 Give yourself at least an hour, though it's easy to lose two or three just following alleys that dead-end at sea views. A few things worth building your route around:
 
-- **The Hellenistic rock tombs and Lycian sarcophagus** wedged incongruously between houses partway up the hill
-- **The ancient theatre**, a short uphill walk from the center, with a clear view over the Aegean
+- **The Lycian sarcophagus** standing on Uzun Çarşı Street, and the **Lycian rock tombs** cut into the cliffs above town
+- **The ancient theatre**, a short uphill walk from the center, with a clear view over the Mediterranean
 - **Small artisan shops** selling ceramics, woven textiles, and local olive oil soap, tucked into ground floors of the old houses
 - **Courtyard cafés** shaded by grapevines, good for a glass of çay or a plate of mezze
 - **The harbor promenade**, where the lanes eventually spill out toward the boats and the mountains of Greek Kastellorizo across the water

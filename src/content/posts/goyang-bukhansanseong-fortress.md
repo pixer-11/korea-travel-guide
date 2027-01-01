@@ -30,18 +30,19 @@ tags:
   - "historic site"
 quickAnswer: "Bukhansanseong Fortress in Goyang is the 1700s mountain-wall circuit that climbs the northern side of Bukhansan National Park, reachable by bus to the Bukhansanseong trailhead in Bukhan-dong, Deogyang-gu. Best time is early morning on a weekday, spring or autumn, when the granite ridges and pine forest aren't sharing the trail with weekend crowds. Budget half a day if you want to walk even one full gate-to-gate stretch rather than just the entrance section."
 faq:
-  - q: "How do I get to Bukhansanseong Fortress from Seoul or central Goyang?"
-    a: "Take a bus to the Bukhansanseong trailhead area in Bukhan-dong, Deogyang-gu, Goyang; there's no direct subway stop at the entrance. Drivers can use paid lots near the entrance village, though these fill on clear weekends."
-  - q: "How long does it take to walk the fortress trail?"
-    a: "A short visit to the entrance gate and nearest wall section can take an hour or two. Walking gate to gate along the ridge, including Daedongmun and the smaller ammun, typically takes several hours round trip, so plan half a day if you want the full experience."
-  - q: "Is Bukhansanseong crowded like the main Bukhansan trails?"
-    a: "It's currently quieter than the Seoul-facing Bukhansan entrances near Gupabal or Suyu, drawing more regional day hikers than large tour groups. Weekday mornings are your best bet for an uncrowded walk."
-  - q: "What should I wear or bring for the hike?"
-    a: "Proper hiking shoes are essential since several sections are exposed granite scrambles requiring hand and foot placement. Bring water and snacks, as facilities are limited past the entrance information center."
-  - q: "What's nearby if I want to see more of Bukhansan National Park?"
-    a: "The fortress wall connects into the broader Bukhansan ridge system, with sightlines toward peaks like Baegundae on clear days. The park's Seoul-side entrances at Gupabal and Suyu offer alternative trailheads if you want to explore other sections another day."
+  - q: How do I get to Bukhansanseong Fortress from Seoul or central Goyang?
+    a: Take bus 34 or 704 from Gupabal Station (exit 2) to the Bukhansanseong trailhead area in Bukhan-dong, Deogyang-gu, Goyang; there's no direct subway stop at the entrance. Drivers can use paid lots near the entrance village, though these fill on clear weekends.
+  - q: How long does it take to walk the fortress trail?
+    a: A short visit to the entrance gate and nearest wall section can take an hour or two. Walking gate to gate along the ridge, including Daedongmun and the smaller ammun, typically takes several hours round trip, so plan half a day if you want the full experience.
+  - q: Is Bukhansanseong crowded like the main Bukhansan trails?
+    a: It's quieter than the Seoul-facing Bukhansan entrances near Suyu, drawing more regional day hikers than large tour groups. Weekday mornings are your best bet for an uncrowded walk.
+  - q: What should I wear or bring for the hike?
+    a: Proper hiking shoes are essential since several sections are exposed granite scrambles requiring hand and foot placement. Bring water and snacks, as facilities are limited past the entrance information center.
+  - q: What's nearby if I want to see more of Bukhansan National Park?
+    a: The fortress wall connects into the broader Bukhansan ridge system, with sightlines toward peaks like Baegundae on clear days. The park's Seoul-side entrances near Suyu offer alternative trailheads if you want to explore other sections another day.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## What you're actually walking into
 
@@ -51,27 +52,27 @@ Long stretches survive in stone; other sections have been reconstructed. You're 
 
 ## Getting to the Deogyang-gu side
 
-This entrance sits on the Goyang side of the park, in Deogyang-gu, distinct from the more famous Bukhansan approaches used by Seoul hikers coming from Gupabal or Suyu stations. There's no subway stop at the gate itself; the practical route is a bus to the Bukhansanseong trailhead area in Bukhan-dong, then walking in past the fortress ticket booth and information center. Drivers can use the paid lots near the entrance village, though spaces fill fast once a clear weekend arrives.
+This entrance sits on the Goyang side of the park, in Deogyang-gu, and Seoul hikers reach it by bus from Gupabal station. There's no subway stop at the gate itself; the practical route is a bus to the Bukhansanseong trailhead area in Bukhan-dong, then walking in past the fortress ticket booth and information center. Drivers can use the paid lots near the entrance village, though spaces fill fast once a clear weekend arrives.
 
 Because this is the Goyang-facing flank of the mountain, it tends to draw a different crowd than the Seoul-side trails: more regional day-trippers, fewer large tour groups. That matches its current reputation as a quieter way into Bukhansan rather than the default one.
 
-## The climb from Daedongmun to the ridge
+## The climb from Daeseomun to the ridge
 
-Most visitors start at Daedongmun, the fortress's grand east gate, and work along the wall toward smaller gates like Bomunneungseonmun or Yongammun. The path alternates between packed dirt through pine and oak forest and exposed granite scrambles where you're using both hands. Wear real hiking shoes, not sneakers; the rock sections are steep enough that grip matters.
+From this side the first gate you reach is Daeseomun, the west gate, a short walk up the road from the Bukhansanseong information center. Daedongmun, the grand east gate, is up on the ridge, near smaller gates such as Bogungmun and Yongammun. The path alternates between packed dirt through pine and oak forest and exposed granite scrambles where you're using both hands. Wear real hiking shoes, not sneakers; the rock sections are steep enough that grip matters.
 
 Expect the full ridge walk between gates to take several hours round trip. If you only have an hour or two, walk in from the entrance to the nearest secret gate, look at the stonework up close, and turn back rather than rushing a summit push you don't have time for.
 
-## Junghakmun and Wichon-ru, the pieces worth pausing at
+## Gates and views worth pausing at
 
 Two features reward a slower look rather than a fast pass-through. The gate structures themselves show variation, some rebuilt with heavier lintels, others still low enough that you have to duck through, a reminder they were built for soldiers moving quickly, not for parade traffic. On clear days the higher wall sections open onto views back toward Goyang's built-up plain on one side and deeper into Bukhansan's granite peaks on the other, including sightlines toward Baegundae in the distance.
 
 Trail markers along the wall note original construction versus restoration, so if you're the type who wants to know which rocks are actually 300 years old and which are 1990s-era rebuild, read the small signage rather than assuming every stone is original.
 
-## The water gate detour
+## The lost water gate and the walk to Jungseongmun
 
-The two suimun, or water gates, are easy to miss if you're focused on the main ridge trail, since they sit lower where streams cross the fortress line rather than up on the walkable wall. They're worth a short detour if the water is running, since they show a different engineering problem: letting a creek through a defensive wall without leaving a gap an army could use.
+The fortress also had water gates where streams passed through the wall line. The large one below Daeseomun was lost long ago, and only the walls on either side show where it stood. It posed a different engineering problem: letting a creek through a defensive wall without leaving a gap an army could use.
 
-Ask at the information center near the entrance for the shortest path to the nearer of the two; it's a flatter walk than the ridge sections and works as a lower-effort add-on if your knees are already done with granite steps.
+Ask at the information center near the entrance for the way up the valley to Jungseongmun; it's a flatter walk than the ridge sections and works as a lower-effort add-on if your knees are already done with granite steps.
 
 ## Timing it right on a quiet mountain
 
@@ -89,4 +90,4 @@ This is a national park trail overlapping a historic site, so the etiquette is m
 - Carry water and a trail snack. Facilities thin out fast once you're past the entrance village and information center.
 - If you're unsure which fork leads to a gate versus a dead-end spur, ask at the entrance information center before you commit; signage improves once you're deeper on the main ridge but can be sparse near junctions closer to the start.
 
-Locals and regular Bukhansan hikers treat this as a legitimate full hike, not a stroll to a viewpoint, so pace yourself accordingly and don't start a full gate-to-gate traverse in the last few hours of daylight.
+Locals and regular Bukhansan hikers treat this as a legitimate full hike, not a stroll to a viewpoint, so pace yourself accordingly and don't start a full gate-to-gate traverse in the last few hours of daylight. Entry to the trails is from 4am to 5pm, or to 4pm from December to February.

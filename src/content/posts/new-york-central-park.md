@@ -110,7 +110,7 @@ faq:
       charge their own separate fees.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -120,15 +120,15 @@ That design logic (curving drives, sunken transverse roads so cross-town traffic
 
 ## Getting there
 
-The park runs from 59th Street up to 110th Street, and it's genuinely huge, so where you enter matters more than "going to Central Park" as a single destination. For the classic postcard stretch (Bethesda Terrace, the Mall's elm-lined promenade, the Lake and Bow Bridge) enter at 72nd Street from either Fifth Avenue (east) or Central Park West (west); the B/C train's 72nd St station drops you two blocks from the west entrance.
+The park runs from 59th Street up to 110th Street, and it's genuinely huge, so where you enter matters more than "going to Central Park" as a single destination. For the classic postcard stretch (Bethesda Terrace, the Mall's elm-lined promenade, the Lake and Bow Bridge) enter at 72nd Street from either Fifth Avenue (east) or Central Park West (west); the B/C train's 72nd St station comes up right by the west entrance, on Central Park West.
 
 For the Central Park Zoo and the carousel, use the entrance at 5th Avenue and 64th Street, a short walk from the N/R/W at 5th Ave–59th St. Heading for the Reservoir's running loop, enter around 90th Street on either side. The park is open long hours every day, so early starts and evening strolls are both fair game, just note that after dark it's better stuck to the lit, populated paths near the transverse roads rather than the interior.
 
 ## What to see and do
 
-Budget at least half a day if you want more than a photo stop. Bethesda Terrace, with its tiled arcade and the Angel of the Waters fountain, is the park's architectural centerpiece and usually where first-time visitors linger longest. From there, Bow Bridge crosses the Lake toward the Ramble, 36 acres of deliberately tangled paths and birdwatching spots. Further north, the Great Lawn opens up for anyone wanting grass and sky rather than paths, with the Metropolitan Museum of Art and the Delacorte Theater nearby.
+Budget at least half a day if you want more than a photo stop. Bethesda Terrace, with its tiled arcade and the Angel of the Waters fountain, is the park's architectural centerpiece and usually where first-time visitors linger longest. The fountain is switched off while it is restored, but the terrace stays open. From there, Bow Bridge crosses the Lake toward the Ramble, 36 acres of deliberately tangled paths and birdwatching spots. Further north, the Great Lawn opens up for anyone wanting grass and sky rather than paths, with the Metropolitan Museum of Art and the Delacorte Theater nearby. The lawn closes for the winter and reopens in spring.
 
-Kids gravitate to the 1908 carousel and the Central Park Zoo near the 64th Street entrance; joggers and cyclists gravitate to the 1.58-mile path around the Jacqueline Kennedy Onassis Reservoir further north. Rowboats can be rented at Loeb Boathouse near 74th Street if you want the Lake from the water rather than the bank.
+Kids gravitate to the 1908 carousel and the Central Park Zoo near the 64th Street entrance; joggers and cyclists gravitate to the 1.58-mile path around the Jacqueline Kennedy Onassis Reservoir further north. Rowboats can be rented at Loeb Boathouse near 74th Street if you want the Lake from the water rather than the bank. Rentals stop for the winter, and the boathouse is closed for upgrades from December 28, 2026 to February 8, 2027.
 
 ## When to go
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gobi-gurvansaikhan-national-park-yolyn-am-canyon
-srcHash: '287442618e5a'
+srcHash: '7cb3c62a5758'
 title: 'Cañón de Yolyn Am: guía de viaje del Parque Nacional Gobi Gurvansaikhan'
 description: El cañón de Yolyn Am es un estrecho desfiladero de la cordillera de Zuun Saikhan, en el Parque Nacional Gobi Gurvansaikhan, a una hora en coche al oeste de Dalanzadgad, en la provincia mongola de Ömnögovi.
 quickAnswer: El cañón de Yolyn Am es un estrecho desfiladero de la cordillera de Zuun Saikhan, en el Parque Nacional Gobi Gurvansaikhan, a una hora en coche al oeste de Dalanzadgad, en la provincia mongola de Ömnögovi. La mayoría de los visitantes recorre a pie el sendero llano de unos 2 km que separa el aparcamiento, al final de la carretera, de la parte más angosta del cañón, y regresa por el mismo camino; la excursión completa lleva entre 2 y 3 horas. Si quiere tener más posibilidades de ver hielo en el desfiladero, vaya a finales de la primavera o a principios del verano.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega al cañón de Yolyn Am?
     a: Desde Ulán Bator hay que ir en avión o por carretera hasta Dalanzadgad, capital de la provincia de Ömnögovi. Desde allí, el aparcamiento situado dentro del Parque Nacional Gobi Gurvansaikhan queda a una hora en coche hacia el oeste. La mayoría de la gente llega con un circuito en 4x4 o con un conductor contratado en Dalanzadgad.
   - q: ¿Sigue habiendo hielo en Yolyn Am en verano?
-    a: No siempre. Antes el hielo duraba hasta bien entrado el verano, pero ahora suele derretirse a principios de la estación. Finales de la primavera es la época con más posibilidades de verlo.
+    a: No siempre. Antes parte del hielo se mantenía todo el año, pero ahora el campo de hielo suele haber desaparecido en septiembre. Finales de la primavera y principios del verano son la época con más posibilidades de verlo.
   - q: ¿Cuánto tiempo conviene dedicar a Yolyn Am?
     a: Reserve entre 2 y 3 horas para recorrer a pie los aproximadamente 2 km de ida y otros tantos de vuelta hasta la parte más angosta, además de una breve visita al pequeño museo situado junto a la entrada.
   - q: ¿Se puede entrar en el cañón a caballo?
@@ -24,7 +24,7 @@ En esta parte del Gobi, la llanura de grava se extiende hasta que de pronto se a
 
 Su nombre significa «Valle del Quebrantahuesos», un buitre barbado que todavía planea sobre las crestas. Lo que ha dado fama al cañón, sin embargo, es su campo de hielo: en los rincones más sombríos, el hielo acumulado durante el invierno puede alcanzar varios metros de espesor.
 
-Antaño ese hielo resistía hasta bien entrado el verano. Hoy suele derretirse a principios de la estación, de modo que en julio es posible que solo encuentre un cauce húmedo. La fauna, en cambio, resulta más fácil de observar:
+Antaño parte de ese hielo se mantenía durante todo el año. Hoy el campo de hielo suele desaparecer antes de septiembre, así que una visita a principios del verano ofrece más posibilidades de verlo que una a finales. La fauna, en cambio, resulta más fácil de observar:
 
 - **Picas**: estos pequeños parientes redondeados del conejo corretean de madriguera en madriguera por el fondo herboso del valle.
 - **Íbices siberianos y argalíes**: habitan las laderas altas, y conviene buscarlos con prismáticos.

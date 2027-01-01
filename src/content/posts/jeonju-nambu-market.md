@@ -54,7 +54,7 @@ faq:
     a: Plan for at least an hour to browse the produce section, try a few food stalls, and walk the craft alleys. If you're visiting during the night market, allow two hours or more.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Nambu Market is worth the walk
@@ -65,7 +65,7 @@ Nambu Market isn't dressed up for tourists. It's a working market, the kind Jeon
 
 ## Getting there and getting oriented
 
-The market sits at 19-3 Pungnammun 1-gil in Wansan-gu, right beside Pungnammun Gate, one of Jeonju's last surviving old city gates. It's a five-minute walk south from the edge of Jeonju Hanok Village, so most visitors fold it into a hanok-village stroll rather than making a special trip.
+The market sits at 19-3 Pungnammun 1-gil in Wansan-gu, right beside Pungnammun Gate, the only one of Jeonju's old city gates still standing. It's a five-minute walk south from the edge of Jeonju Hanok Village, so most visitors fold it into a hanok-village stroll rather than making a special trip.
 
 There's no subway in Jeonju. You'll arrive by bus, taxi, or on foot from your hanok guesthouse. Look for the covered arcades and the gate's stone silhouette; that's your landmark.
 
@@ -75,7 +75,7 @@ The ground floor is the traditional market proper: rows of banchan (side dishes)
 
 Look for:
 - **Kongnamul gukbap**, bean sprout soup and rice, a Jeonju specialty and hangover cure
-- **Modu (rice cake) and hotteok** stalls near the covered lanes
+- **Rice cake and hotteok** stalls near the covered lanes
 - **Makgeolli** poured from unmarked kettles at tiny standing bars
 - **Dried anchovies, gochujang, and doenjang** sold by the block or scoop
 

@@ -54,6 +54,7 @@ faq:
     a: "Petite Venise and the Quai de la Poissonnerie are a few minutes south. Maison Pfister, the Musée Bartholdi on Rue des Marchands and the Collégiale Saint-Martin are all a short walk north."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## A roof you read like a quilt
 
@@ -98,6 +99,6 @@ The Koifhus hall is used for exhibitions and events rather than as a permanent m
 
 ## Pairing it with the rest of Colmar
 
-The square works best as one stop on a loop. Start at the Musée Bartholdi on Rue des Marchands to see more of the sculptor's work, then walk down to the fountain. From there, carry on south to the Quai de la Poissonnerie and Petite Venise.
+The square works best as one stop on a loop. Start at the Musée Bartholdi on Rue des Marchands (closed on Mondays, and shut once a year for January; in 2027 it reopens on 2 February) to see more of the sculptor's work, then walk down to the fountain. From there, carry on south to the Quai de la Poissonnerie and Petite Venise.
 
 Alternatively, head north past Maison Pfister to the Collégiale Saint-Martin, whose own patterned roof echoes the Koifhus. The Unterlinden Museum and the Isenheim Altarpiece are a short walk beyond. The whole circuit takes a relaxed half-day, and this square is where it makes most sense to stop and sit down.

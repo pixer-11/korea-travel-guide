@@ -38,7 +38,7 @@ faq:
   - q: How do I get to Wangfujing Bookstore?
     a: Take Beijing Subway Line 1 or Line 8 to Wangfujing Station and follow the signs to Wangfujing Street. The bookstore is on the pedestrian section of the street in Dongcheng district.
   - q: Does Wangfujing Bookstore sell English books?
-    a: Yes, but the English section is small and most stock is in Chinese. For more English titles, walk along the same street to the Foreign Languages Bookstore.
+    a: Yes, but the English section is small and most stock is in Chinese. The Foreign Languages Bookstore on the same street, long the place for English titles, closed in December 2023 and its old building was demolished for rebuilding, so don't count on it.
   - q: How long should I spend there?
     a: About an hour gives you time to look through the Chinese-learning, map and art sections. Add more time if you want to walk on to St. Joseph's Church or the Forbidden City, which is roughly a kilometre west.
   - q: How do I pay?
@@ -47,13 +47,14 @@ faq:
     a: Check the opening hours on a current map listing or ask at the shop before planning your visit.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## A bookshop on Beijing's busiest shopping street
 
-Wangfujing Street is mostly glass malls and snack stalls. The bookstore is the exception. Its Chinese name is 王府井书店 (Wángfǔjǐng Shūdiàn), and it sells books across a huge range of subjects, from school textbooks and calligraphy manuals to maps, children's picture books and translated fiction.
+Wangfujing Street is mostly glass malls and big stores. The bookstore is the exception. Its Chinese name is 王府井书店 (Wángfǔjǐng Shūdiàn), and it sells books across a huge range of subjects, from school textbooks and calligraphy manuals to maps, children's picture books and translated fiction.
 
-Most visitors walking the pedestrian street go past it on their way to the food. That leaves the aisles far calmer than the pavement outside. It's a good place to get out of the crowds while still being in the centre of the city.
+Most visitors walking the pedestrian street go straight past it. That leaves the aisles far calmer than the pavement outside. It's a good place to get out of the crowds while still being in the centre of the city.
 
 ## What you'll find on the shelves
 
@@ -64,7 +65,7 @@ The shop is big, and nearly all of it is in Chinese. There is an English section
 - **Art and calligraphy books:** heavily illustrated, so you don't need to read Chinese to enjoy them.
 - **Children's books:** a simple picture book in Chinese makes a light gift to pack.
 
-If English titles are what you're after, the Foreign Languages Bookstore is a short walk along the same street and carries far more of them.
+The Foreign Languages Bookstore on the same street, long the place for English titles, closed in December 2023 and its old building was demolished for rebuilding, so don't count on it.
 
 ## Getting there and what's nearby
 
@@ -74,8 +75,7 @@ Places within walking distance:
 
 - **St. Joseph's Church (Dongtang):** a grey-brick Catholic church with a plaza out front, further up the same street.
 - **Oriental Plaza:** a large mall at the southern end, near Chang'an Avenue.
-- **Wangfujing Snack Street:** a lane of food stalls just off the main strip.
-- **Foreign Languages Bookstore:** the place to go for a bigger choice of English titles.
+- **Wangfujing Snack Street:** a side lane just off the main strip, long known for food stalls.
 
 ## Browsing and paying the Beijing way
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: mong-kok-beans-cafe
-srcHash: '56544202c315'
+srcHash: '4598194fbd69'
 title: 'Beans Cafe: Guía de viaje de Mong Kok (4.6★)'
-description: Beans Cafe es una pequeña cafetería bien valorada, escondida en el nivel 4A del centro comercial Langham Place, en Mong Kok, abierta todos los días de mediodía a 22:00.
-quickAnswer: 'Beans Cafe es una pequeña cafetería bien valorada, escondida en el nivel 4A del centro comercial Langham Place, en Mong Kok, abierta todos los días de mediodía a 22:00. Es un auténtico rincón tranquilo dentro de un centro comercial que suele estar repleto de compradores: conviene ir un día entre semana por la tarde (16:00–22:00) o, los fines de semana, después de las 21:00, para encontrarlo casi vacío. Los precios son asequibles a moderados, y resulta fácil de combinar con una visita de compras a Langham Place.'
+description: Beans Cafe es una pequeña cafetería bien valorada, escondida en el nivel 4 del centro comercial Langham Place, en Mong Kok, abierta todos los días de mediodía a 22:00.
+quickAnswer: 'Beans Cafe es una pequeña cafetería bien valorada, escondida en el nivel 4 del centro comercial Langham Place, en Mong Kok, abierta todos los días de mediodía a 22:00. Es un auténtico rincón tranquilo dentro de un centro comercial que suele estar repleto de compradores: conviene ir un día entre semana por la tarde (16:00–22:00) o, los fines de semana, después de las 21:00, para encontrarlo casi vacío. Los precios son asequibles a moderados, y resulta fácil de combinar con una visita de compras a Langham Place.'
 faq:
   - q: ¿Cómo se llega a Beans Cafe?
-    a: Se toma la salida C3 de la estación de metro (MTR) de Mong Kok, que conduce directamente al interior del centro comercial Langham Place. Beans Cafe está en el nivel 4A, local n.º 7, un entresuelo, así que conviene revisar el directorio del centro comercial cerca de las escaleras mecánicas del atrio principal.
+    a: Se toma la salida C3 de la estación de metro (MTR) de Mong Kok, que conduce directamente al interior del centro comercial Langham Place. Beans Cafe está en el nivel 4, local L4 07, así que conviene revisar el directorio del centro comercial cerca de las escaleras mecánicas del atrio principal.
   - q: ¿Cuál es el horario de apertura?
     a: Abre todos los días de 12:00 a 22:00, sin variaciones a lo largo de la semana.
   - q: ¿Cuál es el momento menos concurrido para visitarlo?
@@ -28,7 +28,7 @@ Con 4.6 estrellas de más de 200 reseñas, este local supera con creces lo que s
 
 Langham Place se encuentra justo encima de la estación de metro (MTR) de Mong Kok: basta con tomar la salida C3 para estar prácticamente dentro del centro comercial. La torre está dividida en tramos de escaleras mecánicas dispuestos en zigzag, lo cual suele desorientar a quienes visitan el lugar por primera vez.
 
-Beans Cafe está escondido en uno de los entresuelos superiores del centro comercial. Conviene buscar el directorio cerca de las escaleras mecánicas del atrio principal, ya que el nivel 4A es un entresuelo fácil de pasar por alto si uno sube directo hacia los pisos del cine.
+Beans Cafe está en el nivel 4, local L4 07. Conviene buscar el directorio cerca de las escaleras mecánicas del atrio principal, ya que es fácil pasarlo por alto si uno sube directo hacia los pisos del cine.
 
 ## Qué esperar
 
@@ -60,10 +60,10 @@ Combinar Beans Cafe con cualquiera de estos lugares tiene sentido como parada de
 
 ## Cómo visitarlo como un local
 
-Al estar escondido en un entresuelo y no en la planta principal, Beans Cafe no recibe el tráfico espontáneo que sí atraen las cadenas de la planta baja. Precisamente por eso conserva su calma: la mayoría de los visitantes nunca llega al nivel 4A a menos que vaya buscándolo a propósito.
+Al estar arriba, en el nivel 4, y no en la planta principal, Beans Cafe no recibe el tráfico espontáneo que sí atraen las cadenas de la planta baja. Precisamente por eso conserva su calma: la mayoría de los visitantes nunca lo encuentra a menos que vaya buscándolo a propósito.
 
 Se pide en el mostrador, como es habitual en los cafés de estilo hongkonés, sin necesidad de esperar servicio en la mesa. El pago suele hacerse en efectivo, con tarjeta o mediante la tarjeta Octopus, todos métodos comunes en los centros comerciales.
 
-El error más frecuente entre los visitantes es tratar Langham Place únicamente como una parada de compras y recorrerlo con prisa, sin revisar los entresuelos superiores, con lo cual se pierden por completo lugares como este. Para la visita más tranquila posible, lo ideal es ir entre semana después de las 16:00: lo más probable es que se pueda elegir mesa con libertad.
+El error más frecuente entre los visitantes es tratar Langham Place únicamente como una parada de compras y recorrerlo con prisa, sin revisar las plantas superiores, con lo cual se pierden por completo lugares como este. Para la visita más tranquila posible, lo ideal es ir entre semana después de las 16:00: lo más probable es que se pueda elegir mesa con libertad.
 
 No hay que esperar que siga siendo un secreto para siempre, pero por ahora se trata de un auténtico rincón poco conocido en uno de los puntos más concurridos de Kowloon.

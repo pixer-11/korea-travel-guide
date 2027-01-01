@@ -1,45 +1,45 @@
 ---
 lang: es
 slug: davao-museo-dabawenyo
-srcHash: '7bcea5ccc009'
+srcHash: '5296933b6bfa'
 title: 'Museo Dabawenyo: guía de viaje de Davao (4.4★)'
-description: En la calle Mabini, dentro del distrito de Poblacion de Davao, el Museo Dabawenyo repasa en pocas salas la gente, la historia, el arte y la cultura de la ciudad. Tiene una valoración de 4.4★ (545 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
-quickAnswer: En la calle Mabini, dentro del distrito de Poblacion de Davao, se encuentra el Museo Dabawenyo, un pequeño museo municipal dedicado a la gente, la historia, el arte y la cultura de Davao. Para recorrerlo basta con una hora aproximadamente. Tenga en cuenta que abre de lunes a sábado, de 9am a 6pm, y que los domingos permanece cerrado. La visita se combina fácilmente con un paseo hasta la catedral de San Pedro y el People's Park, ambos muy cerca.
+description: En el distrito de Poblacion de Davao, el Museo Dabawenyo repasa en pocas salas la gente, la historia, el arte y la cultura de la ciudad. Tiene una valoración de 4.4★ (545 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
+quickAnswer: En el distrito de Poblacion de Davao se encuentra el Museo Dabawenyo, un pequeño museo municipal dedicado a la gente, la historia, el arte y la cultura de Davao. Confirme la dirección antes de ir, ya que se indican tanto la calle Mabini como el edificio del Museo Nacional en el People's Park. Calcule aproximadamente una hora. Combina bien con una visita a la catedral de San Pedro y al People's Park.
 faq:
   - q: ¿Dónde se encuentra el Museo Dabawenyo?
-    a: Está en la calle Mabini, Barangay 10-A, en el distrito de Poblacion de Davao. Se puede ir a pie desde el ayuntamiento de Davao (Davao City Hall) y desde la catedral de San Pedro.
+    a: Se indican dos direcciones, ambas en el distrito de Poblacion. En mayo de 2025 la ciudad abrió una sede permanente en la calle Mabini, Barangay 10-A, detrás del Davao City National High School. El Museo Nacional, y una noticia de prensa de febrero de 2026, sitúan el museo en la quinta planta del edificio del Museo Nacional en el People's Park, en la calle J. Palma Gil. Confírmelo con el museo antes de ir.
   - q: ¿Abre el Museo Dabawenyo los domingos?
-    a: No. Cierra los domingos y abre de lunes a sábado, de 9am a 6pm. Como el horario puede cambiar en torno a los días festivos, consulte la página oficial del museo antes de ir.
+    a: Para la sede de la calle Mabini se anunció un horario de lunes a sábado, de 8:30am a 5:30pm, así que los domingos no abre. Confirme el día con el museo, sobre todo si va al edificio del Museo Nacional o en torno a un día festivo.
   - q: ¿Cuánto tiempo dura la visita?
-    a: Con unos 60-90 minutos se recorren las salas con calma. Si después quiere ir a pie hasta el People's Park y la catedral de San Pedro, sume una o dos horas más.
+    a: Con unos 60-90 minutos se recorren las salas con calma. Si después quiere ver también el People's Park y la catedral de San Pedro, sume una o dos horas más.
   - q: ¿Qué se puede ver en su interior?
     a: El museo está dedicado a la gente, la historia, el arte y la cultura de Davao. Inaugurado en 2008, ofrece una introducción breve a la ciudad y a la región.
   - q: ¿Cómo se llega desde otras zonas de Davao?
-    a: Lo más sencillo es tomar un taxi con taxímetro o un Grab hasta la calle Mabini, en Poblacion. Los jeepneys que van a Poblacion o a San Pedro también pasan cerca, y desde los hoteles del centro se puede llegar a pie.
+    a: Lo más sencillo es tomar un taxi con taxímetro o un Grab hasta la dirección que haya confirmado, en la calle Mabini o en la calle J. Palma Gil. Los jeepneys que van a Poblacion o a San Pedro también pasan cerca.
 ---
 
 ## La historia de una ciudad en unas pocas salas
 
-En 2008 abrió sus puertas el Museo Dabawenyo en la calle Mabini, en Poblacion, el antiguo centro de Davao. El museo gira en torno a la propia Davao: quiénes la habitan, cómo llegó a ser la ciudad que es hoy y qué arte y cultura producen sus vecinos.
+El Museo Dabawenyo abrió sus puertas en 2008 en la calle A. Pichon y desde entonces ha cambiado de sede. El museo gira en torno a la propia Davao: quiénes la habitan, cómo llegó a ser la ciudad que es hoy y qué arte y cultura producen sus vecinos.
 
 No se trata de un museo nacional, sino de una institución modesta, y ahí reside precisamente su encanto. Puede recorrerse entero en una sola visita sin prisas, y sus salas rara vez se llenan de gente. Quien llega sabiendo de Davao poco más que el durián y el monte Apo se marcha con una idea mucho más clara de quién vive en la región.
 
 Los visitantes que lo descubren le otorgan, de forma constante, muy buenas valoraciones. Además, recibe bastante menos público que los parques y centros comerciales de la ciudad, por lo que resulta un hallazgo tranquilo dentro de Poblacion.
 
-## Cómo llegar a la calle Mabini
+## Cómo llegar
 
-Como Davao carece de red ferroviaria, a Poblacion se llega por carretera. La dirección completa es Barangay 10-A, Mabini St, Poblacion District.
+Como Davao carece de red ferroviaria, a Poblacion se llega por carretera. Una de las direcciones es Barangay 10-A, Mabini St. La otra es el People's Park Compound, en J. Palma Gil Street, Barangay 4-A.
 
 - **Taxi:** En Davao abundan los taxis con taxímetro. Basta con enseñar al conductor el nombre de la calle y «Museo Dabawenyo».
 - **Grab:** Esta aplicación de transporte funciona en toda la ciudad y evita cualquier malentendido con la tarifa.
 - **Jeepney:** Los que indican Poblacion o San Pedro le dejarán a poca distancia a pie, aunque sus rutas cuestan de descifrar la primera vez.
-- **A pie:** Si se aloja en el centro, el museo queda a un corto paseo del ayuntamiento de Davao (Davao City Hall) y de la catedral de San Pedro.
+- **Qué dirección:** Las dos direcciones son lugares distintos, así que confirme cuál necesita antes de salir.
 
 ## Cuándo ir
 
-El horario es de 9am a 6pm, de lunes a sábado. Los domingos cierra, así que no conviene dejarlo para el final del fin de semana. Como el horario puede variar en torno a los días festivos, consulte la página oficial del museo antes de salir.
+El horario anunciado para la sede de la calle Mabini es de 8:30am a 5:30pm, de lunes a sábado, así que no lo deje para un domingo. Como el horario puede variar en torno a los días festivos, confírmelo antes de salir.
 
-Para las salas, calcule entre 60 y 90 minutos. En Davao hace calor y humedad durante todo el año; si llega por la mañana, poco después de la apertura de las 9am, podrá recorrer las calles de alrededor antes de que apriete el calor del mediodía.
+Para las salas, calcule entre 60 y 90 minutos. En Davao hace calor y humedad durante todo el año; si llega por la mañana, podrá recorrer las calles de alrededor antes de que apriete el calor del mediodía.
 
 En los meses de lluvias son habituales los chaparrones por la tarde, y una visita bajo techo como esta es una buena alternativa cuando se pone a diluviar.
 
@@ -51,6 +51,6 @@ Algunas costumbres locales le facilitarán la visita.
 - **Pregunte antes de hacer fotos.** Es posible que algunas piezas culturales no puedan fotografiarse; el personal le indicará cuáles.
 - **Respete las normas municipales.** Davao aplica una estricta prohibición de fumar en toda la ciudad, también en los espacios públicos que rodean el museo. No encienda un cigarrillo en la acera.
 - **Aprenda algo de bisaya.** El idioma de uso diario es el cebuano (bisaya). Un «Maayong buntag» (buenos días) y un «salamat» (gracias) le abrirán muchas puertas con el personal.
-- **Vístase para la ciudad, no para la playa.** Llevar los hombros cubiertos y calzado cerrado es lo adecuado tanto en un edificio público como en la catedral cercana.
+- **Vístase para la ciudad, no para la playa.** Llevar los hombros cubiertos y calzado cerrado es lo adecuado tanto en un edificio público como en la catedral.
 
-Al salir, quédese en Poblacion. A pocas manzanas se alza la **catedral de San Pedro**, antigua sede de la Iglesia católica en la ciudad. El **People's Park**, con senderos a la sombra y esculturas dedicadas a los pueblos indígenas de la región, prolonga al aire libre lo que acaba de ver en el museo. Para comer, las calles del centro están llenas de carinderias, comedores populares donde se elige señalando los platos expuestos. También puede acercarse al **Magsaysay Park**, cuyos puestos de fruta venden durián y pomelo.
+Al salir, quédese en Poblacion. Cerca del ayuntamiento (City Hall) se alza la **catedral de San Pedro**, antigua sede de la Iglesia católica en la ciudad. El **People's Park**, con senderos a la sombra y esculturas dedicadas a los pueblos indígenas de la región, prolonga al aire libre lo que acaba de ver en el museo. Para comer, las calles del centro están llenas de carinderias, comedores populares donde se elige señalando los platos expuestos. También puede acercarse al **Magsaysay Park**, cuyos puestos de fruta venden durián y pomelo.

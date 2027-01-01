@@ -46,17 +46,18 @@ faq:
     a: "Okayama Castle stands just across the Asahi River and is reached via the South Gate. Within Korakuen you also have Enyo-tei, the tea fields and the crane aviary."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## The water at the centre of Korakuen
 
 The pond holds the whole garden together. Korakuen is a stroll garden of the Edo period, built for the Ikeda lords of Okayama and completed around 1700. It is one of Japan's Three Great Gardens, along with Kenrokuen in Kanazawa and Kairakuen in Mito. Sawa-no-Ike is its largest body of water. The paths, lawns and viewpoints are laid out so that you keep getting it back in sight.
 
-Small islands break up the surface. Naka-no-shima is the largest and holds a modest teahouse. Mitsuki-shima sits close by. Low stone bridges and stepping stones link the shore to the islands. Beyond the far bank, Okayama Castle's black keep rises over the trees as borrowed scenery, the old technique of framing a distant landmark inside the garden.
+Small islands break up the surface. Naka-no-shima is the largest and holds a modest teahouse. Mino-shima, with its fishing pavilion, sits close by. Low stone bridges and stepping stones link the shore to the islands. Beyond the far bank, Okayama Castle's black keep rises over the trees as borrowed scenery, the old technique of framing a distant landmark inside the garden.
 
 ## Reaching the shore
 
-The address is 1-1 Kōrakuen, Kita Ward. From JR Okayama Station you have three options:
+The address is 1-5 Kōrakuen, Kita Ward. From JR Okayama Station you have three options:
 
 - **Tram:** Higashiyama line to Shiroshita stop, then about 10 minutes on foot across the Tsurumi Bridge.
 - **Bus:** Okayama city buses run to the Korakuen-mae stop.
@@ -72,7 +73,7 @@ Things to look for on the way round:
 
 - **Enyo-tei**, the lord's residence, which looks out over the lawns toward the pond.
 - **The tea plantation and plum grove** on the garden's edges.
-- **The crane aviary.** Red-crowned cranes have been kept at Korakuen since the domain era.
+- **The crane aviary.** Red-crowned cranes were kept at Korakuen in the domain era. The practice lapsed after the war and was revived in 1956 with a gift of two birds.
 - **Seasonal colour:** plum blossom in late winter, cherry along the river in spring, and maples in November.
 
 Give the pond itself 30–45 minutes. Allow two hours if you also want the rest of the garden and a walk over to the castle.

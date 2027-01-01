@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: alanya-alanya-seyir-terasi
-srcHash: '12a51a467f45'
+srcHash: '0710ff0b2496'
 title: 'ALANYA SEYİR TERASI: guía de viaje (4.6★)'
 description: En lo alto de las colinas que se alzan detrás de Alanya, en la calle Bektaş Caddesi del barrio de Büyükhasbahçe, se encuentra el mirador ALANYA SEYİR TERASI. Con una valoración de 4.6★ (321 reseñas), aquí encontrará las opiniones de los visitantes, información sobre el horario y consejos prácticos.
 quickAnswer: ALANYA SEYİR TERASI es un mirador situado en la calle Bektaş Caddesi, en el barrio de Büyükhasbahçe, en lo alto de las colinas que dominan Alanya. Desde allí se contemplan los tejados de la ciudad, la península del castillo y la bahía. Lo más cómodo es subir en taxi y dedicarle entre 30 y 45 minutos. La luz más suave llega al final de la tarde. Como no hay horario publicado, conviene consultar Google Maps antes de ponerse en camino.
@@ -24,7 +24,7 @@ La mayoría de quienes visitan Alanya solo la conocen desde la playa. En cambio,
 
 Esa roca es precisamente lo que justifica la subida. Desde abajo, el castillo de Alanya (Alanya Kalesi) es una muralla que obliga a estirar el cuello. Desde esta altura, en cambio, se recorre con la vista toda la península, rodeada por el Mediterráneo a ambos lados, mientras las playas se curvan hacia el este y hacia el oeste.
 
-Casi ningún circuito turístico incluye este mirador, aunque quienes lo descubren lo valoran muy bien. No espere una atracción acondicionada, sino un mirador sencillo. Lo que se viene a buscar aquí es, sobre todo, la vista.
+Casi ningún circuito turístico incluye este mirador, aunque quienes lo descubren lo valoran muy bien. Cuente con un parque municipal con plataformas de observación, zonas de pícnic y áreas de juegos infantiles. Lo que se viene a buscar aquí es, sobre todo, la vista.
 
 ## La subida hacia Bektaş
 
@@ -50,7 +50,7 @@ Para recorrer esta colina sin complicaciones basta con una cosa: tener resuelto 
 - **Compruebe el taxímetro.** Los taxis turcos funcionan con taksimetre; asegúrese de que esté en marcha al arrancar.
 - **Organice la vuelta.** Antes de bajarse, pida al conductor que le espere o acuerde con él una hora de recogida. Otra opción es guardar el número de una parada de taxis de la ciudad.
 - **Pague en liras.** Lo habitual es redondear el importe en lugar de dejar un porcentaje de propina.
-- **No haga ruido.** En esta calle vive gente. Trátela como lo que es, el mirador de un barrio, y no como un lugar de fiesta.
+- **Cuide el lugar.** Además de mirador, es un parque público, así que llévese su basura.
 
 Lleve agua y algo para cubrirse los hombros si el sol todavía aprieta, ya que en miradores como este la sombra suele escasear.
 

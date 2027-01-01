@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: margilan-yodgorlik-silk-factory
-srcHash: '187b8e9fc3e2'
+srcHash: '1076feb00a97'
 title: 'Fábrica de Seda Yodgorlik: Guía de Viaje de Margilán (4.2★)'
 description: 'La Fábrica de Seda Yodgorlik, en Margilán, ofrece un recorrido práctico por todas las etapas de la fabricación tradicional de seda uzbeka, desde el hervido de los capullos hasta el tejido a mano de la tela khan-atlas. 4.2★ (224 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: En la Fábrica de Seda Yodgorlik, en Margilán, se puede hacer un recorrido práctico por todas las etapas de la fabricación tradicional de seda uzbeka, desde el hervido de los capullos hasta el tejido a mano de la tela khan-atlas. Abre todos los días de 8:00 a 17:00 y, como se mantiene bastante desconocida incluso para los estándares del valle de Fergana, normalmente se puede entrar sin esperar. Conviene reservar una hora para la visita y llevar efectivo si se quiere comprar pañuelos o telas en la tienda del lugar.
+quickAnswer: En la Fábrica de Seda Yodgorlik, en Margilán, se puede hacer un recorrido práctico por todas las etapas de la fabricación tradicional de seda uzbeka, desde el hervido de los capullos hasta el tejido a mano de la tela khan-atlas. Conviene planear una visita diurna entre las 10:00 y las 17:00, y confirmar antes de ir en fin de semana. Como se mantiene bastante desconocida incluso para los estándares del valle de Fergana, normalmente se puede entrar sin esperar. Conviene reservar una hora para la visita y llevar efectivo si se quiere comprar pañuelos o telas en la tienda del lugar.
 faq:
   - q: ¿Cuánto tiempo hay que dedicarle a la Fábrica de Seda Yodgorlik?
     a: 'Conviene calcular una hora para recorrer con calma todas las etapas: el hervido de los capullos, el devanado a mano, el teñido y el tejido.'
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días, incluidos los fines de semana, de 8:00 a 17:00. No cierra al mediodía, así que se puede visitar en cualquier momento dentro de ese horario.
+    a: Conviene planear una visita diurna entre las 10:00 y las 17:00. Confirme antes de ir, sobre todo en fin de semana, cuando la fábrica puede estar cerrada.
   - q: ¿Cuál es el mejor momento para ir sin aglomeraciones?
     a: Las mañanas entre semana suelen ser las más tranquilas. Al ser una fábrica poco conocida en comparación con otras paradas del valle de Fergana, rara vez hay aglomeraciones a cualquier hora, aunque conviene llegar un par de horas antes del cierre, a las 17:00, para no sentirse apurado.
   - q: ¿Cómo se llega a Margilán y a la fábrica?
@@ -40,15 +40,15 @@ Finalmente se llega a los telares. Aquí es donde toma forma la famosa tela khan
 
 ## Cómo llegar
 
-Yodgorlik se encuentra en la calle Zukhro (Ul. Zukhro), en Margilán, dentro del valle de Fergana, en Uzbekistán. La mayoría de los visitantes llega desde la ciudad de Fergana, a unos 12 km de distancia, en taxi compartido o coche privado; el trayecto dura entre 20 y 30 minutos.
+Yodgorlik se encuentra en Imam Zakhriddin 138, en Margilán, dentro del valle de Fergana, en Uzbekistán. La mayoría de los visitantes llega desde la ciudad de Fergana, a unos 12 km de distancia, en taxi compartido o coche privado; el trayecto dura entre 20 y 30 minutos.
 
 Si se viene desde Taskent, es una excursión de un día completo: hay que tomar un vuelo doméstico o conducir entre 5 y 6 horas por una ruta panorámica que cruza el paso de Kamchik. Muchos viajeros aprovechan para combinar la visita a la fábrica con una parada en el Bazar Kumtepa de Margilán, uno de los grandes mercados de seda y textiles de la región.
 
-Como la fábrica está escondida en una calle residencial y no sobre una vía principal, lo más sencillo para encontrar la dirección exacta es tomar un taxi local o un conductor organizado por el hotel.
+La fábrica está en el centro de la ciudad, una manzana al oeste del bazar central Dekon.
 
 ## Cuándo ir
 
-La fábrica abre todos los días de 8:00 a 17:00, así que no hay que preocuparse por franjas horarias especiales de mañana o de noche. Las mañanas entre semana suelen ser las más tranquilas, ya que la mayoría de los visitantes son viajeros independientes y no grupos de turistas en autobús.
+Conviene planear una visita diurna entre las 10:00 y las 17:00, y confirmar antes de ir en fin de semana. Las mañanas entre semana suelen ser las más tranquilas, ya que la mayoría de los visitantes son viajeros independientes y no grupos de turistas en autobús.
 
 Como Yodgorlik se mantiene relativamente poco conocida en comparación con otras paradas más grandes del valle de Fergana, es difícil encontrarse con verdaderas multitudes a cualquier hora. Aun así, conviene llegar un par de horas antes del cierre para recorrer sin prisas las salas de teñido y tejido.
 

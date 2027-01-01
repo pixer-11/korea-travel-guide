@@ -33,18 +33,19 @@ tags:
   - "Hac Sa Beach"
 quickAnswer: "Hac Sa Beach is the long, dark-sanded beach on the southeast shore of Coloane, Macau, reached in well under an hour by public bus from the Macau peninsula or Taipa. Come for a lazy afternoon of sand, barbecue pits and a Portuguese meal nearby, and check the lifeguard flags before you swim."
 faq:
-  - q: "How do I get to Hac Sa Beach by public transport?"
-    a: "Take a public bus to the Hac Sa stop. Lines 21A, 25 and 26A run from the Macau peninsula and line 15 from Taipa. Check the DSAT website for current routes, as they can change."
-  - q: "Is the sand at Hac Sa Beach actually black?"
-    a: "Partly. The original dark sand has thinned over time and lighter sand has been added, so the beach is a mix of dark grey and golden grains."
-  - q: "Can I swim at Hac Sa Beach?"
-    a: "Yes, during the summer swimming season when lifeguards are on duty. Swim only between the flags, and stay out of the water when typhoon signals are raised. The water is naturally murky from Pearl River Delta silt."
-  - q: "How long should I spend at Hac Sa Beach?"
-    a: "Two to three hours for a walk and a meal, or a full afternoon if you plan to use the barbecue pits. Add Coloane Village nearby to make it a day."
-  - q: "What is there to do near Hac Sa Beach?"
-    a: "Fernando's Portuguese restaurant sits behind the beach, Hac Sa Reservoir Country Park has walking trails, and Coloane Village, with the Chapel of St. Francis Xavier and Lord Stow's Bakery, is a short bus ride west."
+  - q: How do I get to Hac Sa Beach by public transport?
+    a: Take a public bus to the Hac Sa stop. Lines 21A and 26A run from the Macau peninsula and line 15 from Taipa. Check the DSAT website for current routes, as they can change.
+  - q: Is the sand at Hac Sa Beach actually black?
+    a: Partly. The original dark sand has thinned over time and lighter sand has been added, so the beach is a mix of dark grey and golden grains.
+  - q: Can I swim at Hac Sa Beach?
+    a: Yes, during the summer swimming season when lifeguards are on duty. Swim only between the flags, and stay out of the water when typhoon signals are raised. The water is naturally murky from Pearl River Delta silt.
+  - q: How long should I spend at Hac Sa Beach?
+    a: Two to three hours for a walk and a meal, or a full afternoon if you plan to use the barbecue pits. Add Coloane Village nearby to make it a day.
+  - q: What is there to do near Hac Sa Beach?
+    a: Fernando's Portuguese restaurant sits behind the beach, Hac Sa Reservoir Country Park has walking trails, and Coloane Village, with the Chapel of St. Francis Xavier and Lord Stow's Bakery, is a short bus ride west.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 Hac Sa means "black sand" in Cantonese (黑沙). The name is the whole pitch. On the far side of Coloane, past the casinos and the Cotai skyline, a long curve of darker sand meets the South China Sea. On a calm day you can hear the water from the bus stop.
@@ -64,7 +65,7 @@ What you'll find along the shore:
 
 ## The bus ride out to Coloane
 
-Most visitors arrive by public bus, and the route is part of the appeal. Several lines terminate at or pass the Hac Sa stop, including the 21A, 25 and 26A from the Macau peninsula and the 15 from Taipa. Routes change, so confirm on the Macau Transport Bureau (DSAT) site before you set off.
+Most visitors arrive by public bus, and the route is part of the appeal. Several lines terminate at or pass the Hac Sa stop, including the 21A and 26A from the Macau peninsula and the 15 from Taipa. Routes change, so confirm on the Macau Transport Bureau (DSAT) site before you set off.
 
 The ride runs south over the bridges, through Cotai and into Coloane's greener hills. Allow roughly 45 minutes to an hour from central Macau depending on traffic. A taxi is quicker, though finding one for the return leg can take patience late in the day.
 
@@ -83,7 +84,7 @@ A few habits make the day smoother here.
 - **Bring your own barbecue supplies.** The pits are public, but fuel and food are on you. Supermarkets in Macau stock ready-made skewers and charcoal; buy before you board the bus.
 - **Arrive early on public holidays.** Pits and shady spots under the trees go first, and turning up mid-morning usually beats the lunchtime groups.
 - **Swim only between the flags.** Lifeguards cover the beach during the summer swimming season, and the flag colours tell you whether the water is open.
-- **Carry an Octopus card or exact change.** Buses do not give change, and the Octopus card used in Hong Kong works on Macau buses too.
+- **Carry a Macau Pass or exact change.** Buses do not give change. A Hong Kong card with the China T-Union logo also works, but do not count on an ordinary Octopus card.
 - **Pack your rubbish out.** Bins are provided, and leaving grill debris on the sand is frowned upon.
 
 Dress is casual, but walking into Coloane Village straight from the beach in swimwear will draw looks. Throw on a shirt.

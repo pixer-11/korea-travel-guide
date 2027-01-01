@@ -20,25 +20,17 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Grand_Balcon_Nord_6.jpg"
 place:
-  id: "ChIJIQUHKAhPiUcRVDVex4iVvBc"
-  name: "Grand Balcon Nord Chamonix"
-  address: "Panoramic View, Unnamed Road, 74400, 74400, 74400 Chamonix-Mont-Blanc, France"
+  id: ChIJIQUHKAhPiUcRVDVex4iVvBc
+  name: Grand Balcon Nord Chamonix
+  address: Panoramic View, Unnamed Road, 74400, 74400, 74400 Chamonix-Mont-Blanc, France
   rating: 4.9
   userRatingsTotal: 62
-  googleMapsUrl: "https://maps.google.com/?cid=1710406373186876756&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=1710406373186876756&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 45.9171465
   lng: 6.902595400000001
-  openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
   busyness:
-    updated: 2026-12-10
+    updated: 2026-12-10T00:00:00.000Z
     weekendQuiet:
       - 7
       - 18
@@ -48,7 +40,8 @@ place:
       - 22
     weekendBusy:
       - 7
-    venueId: "ven_6342765669347865564456526355695068414b485551494a496843"
+    venueId: ven_6342765669347865564456526355695068414b485551494a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - "chamonix"
   - "night view"
@@ -66,6 +59,7 @@ faq:
     a: "Montenvers, at the end of the trail, overlooks the Mer de Glace glacier. Lac Bleu is a short detour from Plan de l'Aiguille, and the Montenvers railway brings you back to the station next to Chamonix's SNCF station."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## A shelf cut beneath the Aiguilles
 
@@ -88,7 +82,7 @@ Moving steadily, most hikers take 2–3 hours. Build in more time for photos and
 
 ## When to walk it
 
-This is a summer trail. Snow often stays on the north-facing sections into late June, so July to September is the dependable window. The path itself never closes. The lifts at each end have seasonal timetables, and the Compagnie du Mont-Blanc site posts this month's hours.
+This is a summer trail. Snow often stays on the north-facing sections into late June, so July to September is the dependable window. The town's website lists the route from 15 June to 31 October, depending on the lifts, snow and weather. The lifts at each end have seasonal timetables, and the Compagnie du Mont-Blanc site posts this month's hours.
 
 At weekends, try not to start between 7am and 8am, when the first cable cars unload and the trail is at its busiest. The calmest weekend window is 6pm–11pm. By then the lifts and the Montenvers train have normally stopped running, so an evening walk means going down on foot and carrying a headtorch. In good light it is a beautiful walk, but it suits only experienced hikers.
 

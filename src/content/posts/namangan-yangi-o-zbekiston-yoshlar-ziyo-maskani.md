@@ -61,32 +61,18 @@ quickAnswer: >-
   sight.
 faq:
   - q: How do I get to Yangi O'zbekiston - Yoshlar ziyo maskani in Namangan?
-    a: >-
-      It's on Islama Karimova street in central Namangan. There's no metro in
-      the city, so a taxi or the Yandex Go rideshare app is the most reliable
-      way in; local marshrutka minibuses also pass through the central district.
+    a: It's on Islama Karimova street in central Namangan. There's no metro in the city, so a taxi or the Yandex Go rideshare app is the most reliable way in; local marshrutka minibuses also pass through the central district.
   - q: What are the opening hours?
-    a: >-
-      It's open 9:00 AM to 8:00 PM Monday through Friday, 9:00 AM to 6:00 PM on
-      Saturday, and closed all day Sunday.
+    a: It's open 9:00 AM to 8:00 PM Monday through Friday, 9:00 AM to 6:00 PM on Saturday, and closed all day Sunday.
   - q: Is this a tourist attraction or a working library?
-    a: >-
-      It's a working youth library and reading centre (a 'ziyo maskani') used by
-      local students, not a museum or tourist site, so expect no English signage
-      or visitor amenities.
+    a: It's a working youth library and reading centre (a 'ziyo maskani') used by local students, not a museum or tourist site, so don't expect English signage or tourist facilities.
   - q: How much time should I plan for a visit?
-    a: >-
-      Twenty to forty minutes is enough for most visitors, since it's a
-      functional civic building rather than a sight with exhibits to work
-      through.
+    a: Twenty to forty minutes is enough for most visitors, since it's a functional civic building rather than a sight with exhibits to work through.
   - q: What else is nearby in Namangan worth combining with this stop?
-    a: >-
-      Namangan's central bazaar and other civic buildings along Islama Karimova
-      street are within easy reach, and it fits naturally into a broader Fergana
-      Valley day trip that might also include Andijan or Fergana city.
+    a: Namangan's central bazaar and other civic buildings along Islama Karimova street are within easy reach, and it fits naturally into a broader Fergana Valley day trip that might also include Andijan or Fergana city.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-02'
 ---
 
 Namangan doesn't get many foreign visitors who wander past its civic buildings on purpose. Yangi O'zbekiston - Yoshlar ziyo maskani, whose name translates roughly as "New Uzbekistan: Youth Enlightenment Space," is exactly that kind of building: a public library aimed at young readers, tucked along Islama Karimova street in the regional capital of the Namangan Region.
@@ -95,7 +81,7 @@ Namangan doesn't get many foreign visitors who wander past its civic buildings o
 
 This is a ziyo maskani, a term used across Uzbekistan for community reading and learning centres built to serve a specific role: giving young people a free, quiet space to study, borrow books, and attend talks or workshops. It isn't a museum with placards for tourists. It's a working civic building, the kind every Uzbek city of this size has, and Namangan's version carries the "Yangi O'zbekiston" branding tied to the country's post-2016 push to modernise public institutions and youth programming.
 
-Expect reading rooms, shelving, and probably a hall used for lectures or small events rather than any single dramatic interior. The building's own layout isn't something to guess at beyond that; go in expecting function over spectacle.
+The library opened in 2021 in a three-storey building with room for 1,200 readers at once. Expect reading areas around the entrance fountain and on the stairs, a children's section for ages 7 to 11 and a digital library on the third floor. Readers are issued an ID card at the entrance.
 
 ## Finding it on Islama Karimova street
 
@@ -129,7 +115,7 @@ If you do walk in, the most respectful approach is the same one you'd use at any
 
 Uzbek is the primary language you'll hear, with Russian understood by many older visitors and staff; English is far less reliable here than in Tashkent. A simple "Salom" and a gesture toward looking around usually goes further than launching into English. If there's a front desk or librarian visible, they're your best source for whether wandering the reading rooms is fine or whether a specific section is off-limits to non-members.
 
-Since this is a youth-focused space, don't expect a gift shop, café, or the kind of visitor amenities built into paid attractions. There likely isn't one, and that's normal for this category of building.
+Since this is a youth-focused space, don't expect a gift shop or the kind of visitor amenities built into paid attractions. It did open with a book café on the first two floors, though.
 
 ## Why an under-the-radar library earns a detour
 

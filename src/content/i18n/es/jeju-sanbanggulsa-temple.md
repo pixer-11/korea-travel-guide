@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jeju-sanbanggulsa-temple
-srcHash: 'be2187509a4f'
+srcHash: '4c5a91a93f47'
 title: 'Templo Sanbanggulsa: Guía de viaje de Jeju (4.2★)'
 description: Sanbanggulsa es un pequeño templo-gruta excavado en un acantilado volcánico en la costa suroeste de Jeju, justo al lado de la costa de Yongmeori, en Sagye-ri. 4.2★ (191 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: Sanbanggulsa es un pequeño templo-gruta excavado en un acantilado volcánico en la costa suroeste de Jeju, justo al lado de la costa de Yongmeori, en Sagye-ri. Calcula entre 45 minutos y una hora, incluyendo la breve subida hasta el santuario de la cueva; ve a primera hora de la mañana o a última de la tarde para evitar las multitudes de autobuses turísticos y disfrutar de la luz costera. Combina de forma natural con un paseo por la plataforma rocosa tallada por las olas de Yongmeori.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuánto tiempo debería dedicar a Sanbanggulsa?
     a: Entre 45 minutos y una hora para la cueva y la subida, más tiempo extra si caminas por el sendero adyacente de la costa de Yongmeori.
   - q: ¿Hay tarifa de entrada?
-    a: Sí, una pequeña tarifa de admisión suele cubrir tanto Sanbanggulsa como el área de la costa de Yongmeori; confirma el precio actual en la taquilla, ya que las tarifas pueden cambiar.
+    a: Sí, Sanbanggulsa cobra una pequeña tarifa de admisión, y una entrada combinada incluye también la costa de Yongmeori; confirma el precio actual en la taquilla, ya que las tarifas pueden cambiar.
   - q: ¿Cuál es el mejor momento para visitar y evitar las multitudes?
     a: Sanbanggulsa se mantiene bastante tranquilo incluso los fines de semana, ya que recibe menos visitantes que los grandes sitios turísticos de Jeju, pero ir a primera hora de la mañana o a última de la tarde evita los autobuses turísticos que se dirigen a Yongmeori.
   - q: ¿Cómo llego a Sanbanggulsa sin coche?
@@ -28,7 +28,7 @@ La gruta se encuentra a unos 200 escalones de altura en el acantilado, y un Buda
 
 El templo se encuentra en 218-12 Sanbang-ro, en Seogwipo, en la costa suroeste de Jeju. La mayoría de los visitantes llega en coche de alquiler o en taxi, ya que los autobuses públicos a este tramo de la costa circulan con poca frecuencia.
 
-Si conduces desde la ciudad de Jeju, el trayecto dura aproximadamente una hora por las rutas costeras o las que cruzan la isla, y hay un estacionamiento de pago al pie de la montaña. Sanbanggulsa comparte zona de entrada con la costa de Yongmeori, así que probablemente verás ambos lugares señalizados juntos al acercarte.
+Si conduces desde la ciudad de Jeju, el trayecto dura aproximadamente una hora por las rutas costeras o las que cruzan la isla, y hay un estacionamiento público gratuito al pie de la montaña. Sanbanggulsa comparte zona de entrada con la costa de Yongmeori, así que probablemente verás ambos lugares señalizados juntos al acercarte.
 
 ## Qué ver
 
@@ -40,7 +40,7 @@ Justo cuesta abajo, la costa de Yongmeori merece incluirse en la misma visita:
 
 - Una orilla azotada por las olas, de toba volcánica en capas, expuesta por la erosión de la marea
 - Un sendero peatonal por las rocas (a veces cerrado en marea alta o tras tormentas; conviene comprobar las condiciones en el lugar)
-- Una réplica a tamaño real del barco holandés naufragado de Hendrick Hamel, que marca el desembarco de este náufrago del siglo XVII
+- Un monumento a Hendrick Hamel, el marinero holandés que naufragó en Jeju en el siglo XVII
 
 ## Cuándo ir
 
@@ -52,7 +52,7 @@ Como Sanbanggulsa pasa bastante desapercibido frente a los grandes atractivos de
 
 Usa calzado con buen agarre: los escalones de piedra se vuelven resbaladizos cuando están húmedos, y no hay pasamanos en la mayor parte de la subida. Calcula entre 45 minutos y una hora en total, un poco más si luego caminas por la orilla de Yongmeori.
 
-La entrada incluye una pequeña tarifa de admisión, que suele cubrir tanto el templo como el sendero costero, pagadera en efectivo o con tarjeta en la taquilla; confirma el precio actual antes de ir, ya que puede variar.
+El acceso tiene una pequeña tarifa de admisión, con una entrada combinada para el templo y el sendero costero, pagadera en efectivo o con tarjeta en la taquilla; confirma el precio actual antes de ir, ya que puede variar.
 
 - Inclínate o haz una pausa en silencio si llegas a la cueva mientras alguien está rezando
 - Mantén la voz baja cerca del santuario, aunque el entorno atraiga a visitantes con cámara en mano

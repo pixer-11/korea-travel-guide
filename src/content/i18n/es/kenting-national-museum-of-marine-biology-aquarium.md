@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kenting-national-museum-of-marine-biology-aquarium
-srcHash: 'be85210fee49'
+srcHash: '4c088176ce8e'
 title: 'Museo Nacional de Biología Marina y Acuario: guía de viaje de Kenting'
 description: 'El Museo Nacional de Biología Marina y Acuario se encuentra en el distrito de Checheng, a unos 20 minutos en coche al norte de la localidad de Kenting. Normalmente abre de 9:00 a 17:00 y cierra la mayoría de los martes. 4,6★ (46.166 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo Nacional de Biología Marina y Acuario se encuentra en el distrito de Checheng, a unos 20 minutos en coche al norte de la localidad de Kenting. Normalmente abre de 9:00 a 17:00 y cierra la mayoría de los martes. Conviene reservar medio día para ver con calma el tanque de arrecife de coral, el túnel transitable y las exhibiciones polares con pingüinos. Para evitar lo peor de la aglomeración de fin de semana, que alcanza su punto máximo entre las 11:00 y las 17:00, lo mejor es llegar justo a las 9:00.
@@ -40,7 +40,7 @@ Conviene empezar por el pabellón del Reino de Coral, donde el tanque de arrecif
 
 La gran atracción es el túnel submarino: un largo corredor de acrílico donde tiburones y rayas se deslizan por encima mientras bancos de peces plateados giran alrededor en movimientos sincronizados y cerrados. Es uno de los túneles de este tipo más largos de Asia, y es normal que la multitud reduzca el paso aquí, con los teléfonos en alto y el cuello estirado hacia arriba.
 
-La sorpresa del recorrido es la sección polar de Aguas del Mundo. Los pingüinos caminan dando tumbos tras el cristal de una sala refrigerada en la que una ráfaga de aire frío recibe al visitante nada más entrar, un contraste deliberado tras la humedad de los pabellones tropicales. Esta sección se completa con exhibiciones de peces polares y especies cercanas a las belugas.
+La sorpresa del recorrido es la sección polar de Aguas del Mundo. Los pingüinos caminan dando tumbos tras el cristal de una sala refrigerada en la que una ráfaga de aire frío recibe al visitante nada más entrar, un contraste deliberado tras la humedad de los pabellones tropicales.
 
 Si durante la visita hay función en el cine 3D, no conviene perdérsela: suele estar incluida en la mayoría de las opciones de entrada y ofrece un buen descanso para las piernas a mitad del recorrido.
 

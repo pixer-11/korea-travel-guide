@@ -47,11 +47,12 @@ faq:
     a: "It is included in the Mont Blanc Multipass and the Mont Blanc Unlimited pass, along with the valley's other lift areas. Current prices are posted on the Compagnie du Mont-Blanc website."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## The steep end of the valley
 
-The Grands Montets is Chamonix's freeride mountain. It rises straight out of Argentière, the last sizeable village before the road climbs to the Col des Montets and Switzerland. The base area sits on the valley floor at roughly 1,250 m. Lifts climb towards Lognan and the high ridge, which reaches about 3,300 m at its top.
+The Grands Montets is Chamonix's freeride mountain. It rises straight out of Argentière, the last sizeable village before the road climbs to the Col des Montets and Switzerland. The base area sits on the valley floor at roughly 1,250 m. A gondola climbs from Argentière to Lognan, and the ski area above reaches about 2,800 m. The lift from Lognan to the 3,275 m summit stopped after a 2018 fire, and its replacement is due in winter 2027–28.
 
 It draws fewer sightseers than the Aiguille du Midi. Most people who come up are skiers and mountaineers, not tour groups, so the crowds are thinner. Visitors who do make the trip rate it very highly.
 
@@ -85,7 +86,7 @@ Mountain etiquette matters more here than in the shops:
 
 - **Off-piste means a guide.** The famous descents cross glacier with hidden crevasses. Locals hire through the Compagnie des Guides de Chamonix rather than following tracks they don't know.
 - **Carry transceiver, shovel and probe** if you leave marked runs. The ski patrol posts avalanche risk at the base each morning.
-- **Respect the altitude.** At over 3,000 m it is usually far colder and windier than in Argentière. Bring a shell, gloves and sunglasses even in July.
+- **Respect the altitude.** High on the mountain it is usually far colder and windier than in Argentière. Bring a shell, gloves and sunglasses even in July.
 - **Go up early.** The first lifts beat the late-morning arrivals from Chamonix, and the light on the north faces is clearest before the afternoon cloud builds.
 
 Have lunch or a drink back in Argentière village. Cafés line the main street near the church.

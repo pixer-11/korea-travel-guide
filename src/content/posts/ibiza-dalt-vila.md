@@ -65,44 +65,26 @@ quickAnswer: >-
   hours to climb from the harbour gate to the cathedral square.
 faq:
   - q: How long does it take to visit Dalt Vila?
-    a: >-
-      Plan on two to three hours to walk up from the harbour gate to the
-      cathedral, explore the walls, and stop for a drink along the way. History
-      lovers visiting the museum should add another 45 minutes.
+    a: Plan on two to three hours to walk up from the harbour gate to the cathedral, explore the walls, and stop for a drink along the way. The archaeological museum beside the cathedral is closed, so don't plan time for it.
   - q: Is Dalt Vila free to visit?
-    a: >-
-      Yes, the walled old town itself is open 24 hours with no entry ticket
-      since it's a public neighbourhood of streets and squares. The cathedral
-      and archaeological museum charge their own separate, modest admission
-      fees.
+    a: Yes, the walled old town itself is open 24 hours with no entry ticket since it's a public neighbourhood of streets and squares. The cathedral keeps its own opening hours.
   - q: When is the quietest time to visit Dalt Vila?
-    a: >-
-      Weekend evenings between 7pm and 9pm are the calmest stretch, according to
-      visitor patterns, and the stone walls take on a warm glow at that hour.
-      Try to avoid the 1pm–2pm weekend peak, when day-trip groups cluster near
-      the cathedral.
+    a: Weekend evenings between 7pm and 9pm are the calmest stretch, according to visitor patterns, and the stone walls take on a warm glow at that hour. Try to avoid the 1pm–2pm weekend peak, when day-trip groups cluster near the cathedral.
   - q: How do you get to Dalt Vila from the port or airport?
-    a: >-
-      From Ibiza Town's harbour or the main bus station on Avinguda d'Isidor
-      Macabich, it's about a 10 to 15 minute walk uphill. From Ibiza Airport,
-      taxis or the bus into Ibiza Town take roughly 15-20 minutes, then it's on
-      foot from there since the old town is pedestrian-only.
+    a: From Ibiza Town's harbour it's about a 10 to 15 minute walk uphill. The main bus station, CETIS, is farther out near Can Misses. From Ibiza Airport, taxis or the bus into Ibiza Town take roughly 15-20 minutes, then it's on foot from there since the old town is pedestrian-only.
   - q: What's nearby if I want to combine the visit?
-    a: >-
-      The old port (Marina Botafoch and Sa Penya) sits right below the walls,
-      good for a post-walk seafood lunch, and the modern town's shopping streets
-      are a five-minute walk from the Portal de ses Taules gate.
+    a: The old port and the Sa Penya quarter sit right below the walls, good for a post-walk seafood lunch, and the modern town's shopping streets are a five-minute walk from the Portal de ses Taules gate.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-08'
+updatedDate: '2027-01-02'
 ---
-Dalt Vila means "upper town" in Ibicenco, and that's exactly what it is: a fortified hill rising straight out of Ibiza Town's harbour, ringed by Renaissance walls that UNESCO listed as a World Heritage Site in 1999. You enter through the Portal de ses Taules, the main gate facing the sea, flanked by two worn Roman statues and a dry moat that once kept pirates out.
+Dalt Vila means "upper town" in Ibicenco, and that's exactly what it is: a fortified hill rising straight out of Ibiza Town's harbour, ringed by Renaissance walls that UNESCO listed as a World Heritage Site in 1999. You enter through the Portal de ses Taules, the main gate facing the sea, flanked by copies of two Roman statues and a dry moat that once kept pirates out.
 
 Once inside, the streets narrow and steepen fast. Whitewashed houses lean over cobbled ramps, and every so often a gap in the buildings frames the harbour and Formentera on a clear day. There's no single "route" here; the fun is in getting slightly lost within walls that only span a few hundred metres.
 
 ## Climbing to the cathedral
 
-The main pull is the walk itself, up curling ramps and stone stairways toward the Catedral d'Eivissa at the summit. Built on the site of a former mosque, the cathedral mixes Catalan Gothic bones with an 18th-century Baroque facade. Next to it sits the Museu Arqueològic d'Eivissa i Formentera, worth a stop if Phoenician and Carthaginian history interests you.
+The main pull is the walk itself, up curling ramps and stone stairways toward the Catedral d'Eivissa at the summit. Built on the site of a former mosque, the cathedral mixes Catalan Gothic bones with a Baroque nave. Next to it stands the Museu Arqueològic d'Eivissa i Formentera, closed to the public since 2010 with no reopening date given; for Phoenician history, head to its Puig des Molins museum outside the walls.
 
 Budget 20 to 30 minutes for the climb alone if you go slowly and stop for photos. The gradient is real: wear shoes with grip, not sandals, since the stone gets polished smooth by centuries of foot traffic.
 
@@ -120,9 +102,9 @@ For a quieter walk, come in the early morning before the heat sets in, or return
 
 ## Getting there and getting around
 
-Dalt Vila sits directly above Ibiza Town's old port, an easy 10 to 15 minute walk from the ferry terminal or the main bus station on Avinguda d'Isidor Macabich. There's no vehicle access for visitors inside the walls, and the interior lanes are pedestrian-only, so leave the car below and go on foot.
+Dalt Vila sits directly above Ibiza Town's old port, an easy 10 to 15 minute walk from the ferry terminal. The main bus station, CETIS, is farther out near Can Misses, so allow longer from there. There's no vehicle access for visitors inside the walls, and the interior lanes are pedestrian-only, so leave the car below and go on foot.
 
-Because it's open 24 hours as public streets, you can visit at any hour, day or night, without a ticket. The cathedral and museum charge separate small entry fees and keep their own opening hours, so check those specifically if either is your main goal.
+Because it's open 24 hours as public streets, you can visit at any hour, day or night, without a ticket. The cathedral keeps its own opening hours, so check those if it is your main goal.
 
 ## Eating and resting on the way up
 

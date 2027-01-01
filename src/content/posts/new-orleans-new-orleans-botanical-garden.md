@@ -1,9 +1,6 @@
 ---
 title: 'New Orleans Botanical Garden: Travel Guide (4.7★)'
-description: >-
-  The New Orleans Botanical Garden sits inside City Park at 5 Victory Ave, open
-  Tuesday–Sunday from 10am to 4:30pm (closed Mondays). 4.7★ (1,653 reviews).
-  What visitors say, hours, and tips.
+description: The New Orleans Botanical Garden sits inside City Park at 5 Victory Ave, open Tuesday–Sunday from 10am to 4:30pm, with earlier closing on some Fridays and Saturdays (closed Mondays). 4.7★ (1,653 reviews). What visitors say, hours, and tips.
 country: United States
 region: New Orleans
 category: attraction
@@ -25,23 +22,14 @@ gallery:
 place:
   id: ChIJQ5_Ht2ivIIYRtuFz9D-6d0M
   name: New Orleans Botanical Garden
-  address: '5 Victory Ave, New Orleans, LA 70119, USA'
+  address: 5 Victory Ave, New Orleans, LA 70119, USA
   rating: 4.7
   userRatingsTotal: 1653
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=4861559106616680886&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=4861559106616680886&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 29.987332199999997
   lng: -90.0971328
   phone: +1 504-483-9488
-  openingHours:
-    - 'Monday: Closed'
-    - 'Tuesday: 10:00 AM – 4:30 PM'
-    - 'Wednesday: 10:00 AM – 4:30 PM'
-    - 'Thursday: 10:00 AM – 4:30 PM'
-    - 'Friday: 10:00 AM – 4:30 PM'
-    - 'Saturday: 10:00 AM – 4:30 PM'
-    - 'Sunday: 10:00 AM – 4:30 PM'
   busyness:
     updated: 2026-08-08T00:00:00.000Z
     weekendBusy:
@@ -52,18 +40,14 @@ place:
       - 14
       - 15
     venueId: ven_4d3064362d44397a4675745259494976693274485f35514a496843
+  hoursOmitted: Friday and Saturday hours vary, see the guide
 tags:
   - new orleans
   - park
-quickAnswer: >-
-  The New Orleans Botanical Garden sits inside City Park at 5 Victory Ave, open
-  Tuesday–Sunday from 10am to 4:30pm (closed Mondays). Give yourself 90 minutes
-  to two hours to wander the Art Deco walkways, orchid house, and cactus
-  collection. Weekends between 10am and 4pm draw the biggest crowds, so aim for
-  a weekday morning if you can.
+quickAnswer: The New Orleans Botanical Garden sits inside City Park at 5 Victory Ave, open Tuesday–Sunday from 10am to 4:30pm, with earlier closing on some Fridays and Saturdays (closed Mondays). Give yourself 90 minutes to two hours to wander the Art Deco walkways, orchid house, and cactus collection. Weekends between 10am and 4pm draw the biggest crowds, so aim for a weekday morning if you can.
 faq:
   - q: What are the opening hours?
-    a: Tuesday through Sunday, 10am to 4:30pm, with last entry at 4pm. It closes an hour earlier on some days, such as Fridays and Saturdays in December. The garden is closed on Mondays. Hours can shift around holidays, so check the official City Park site before visiting.
+    a: 'Tuesday through Sunday, 10am to 4:30pm, with last entry at 4pm. Friday and Saturday hours vary: the garden can close at 3:30pm, with last entry at 3pm. The garden is closed on Mondays. Hours can shift around holidays, so check the official City Park site before visiting.'
   - q: When is the quietest time to visit?
     a: Weekday mornings tend to be calmest. Weekends from 10am to 4pm are the busiest window, so avoid that stretch if you want a quieter walk through the greenhouses.
   - q: How long should I plan to spend there?
@@ -74,7 +58,7 @@ faq:
     a: Yes, the New Orleans Museum of Art sits right nearby, and City Park's oak-lined paths and, on weekends, the Train Garden make for an easy add-on to the same visit.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -105,7 +89,7 @@ Outside, follow the garden's original WPA-era paths past reflecting pools and sc
 
 ## When to go
 
-The garden opens at 10am from Tuesday to Sunday and closes at 4:30pm, with last entry at 4pm. On some days it closes at 3:30pm, as it does on Fridays and Saturdays in December. Confirm hours on the official site before you go, since seasonal adjustments do happen around holidays.
+The garden opens at 10am from Tuesday to Sunday. It usually closes at 4:30pm, with last entry at 4pm, but Friday and Saturday hours vary and can end at 3:30pm, with last entry at 3pm. Confirm hours on the official site before you go, since seasonal adjustments do happen around holidays.
 
 Weekends tend to be the busiest time to visit, so if your schedule allows it, go on a weekday morning instead. Spring is the showcase season for camellias and azaleas, but the greenhouses make this a worthwhile stop even in the muggier summer months when you'll appreciate the shade and air conditioning inside them.
 

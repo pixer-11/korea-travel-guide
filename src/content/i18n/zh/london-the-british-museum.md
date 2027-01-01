@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: london-the-british-museum
-srcHash: 'ee558a799e21'
+srcHash: 'f2a38bfa92fa'
 title: 大英博物馆伦敦旅行指南（4.5★）
 description: 大英博物馆坐落在伦敦市中心布卢姆斯伯里（Bloomsbury）的大罗素街（Great Russell Street），从托特纳姆法院路站和霍尔本站步行过去都不远。评分4.5★（3,066条评价），本文汇总游客评价、开放时间和参观建议。
 quickAnswer: 大英博物馆坐落在伦敦市中心布卢姆斯伯里（Bloomsbury）的大罗素街（Great Russell Street），从托特纳姆法院路站和霍尔本站走过去都不远。参观免费，提前在网上预约免费的定时门票，人多时可以优先入馆。每天上午10点至下午5点开放，周五开到晚上8:30。工作日人最少。周末建议上午10点一开门就进馆，赶在中午12点至下午4点的高峰之前走进展厅深处。
@@ -67,4 +67,4 @@ faq:
 - **罗素广场站（Russell Square）**：皮卡迪利线
 - **古吉街站（Goodge Street）**：北线
 
-详细地址为 Great Russell St, London WC1B 3DG。周边的布卢姆斯伯里街区遍布花园广场和乔治王时代的联排房屋。罗素广场和贝德福德广场（Bedford Square）就在附近，可以找张长椅坐坐。往南步行约十五分钟就是考文特花园（Covent Garden）。林肯律师学院广场（Lincoln's Inn Fields）上的约翰·索恩爵士博物馆（Sir John Soane's Museum）规模小得多，也更加奇特，适合作为第二站。
+详细地址为 Great Russell St, London WC1B 3DG。周边的布卢姆斯伯里街区遍布花园广场和乔治王时代的联排房屋。罗素广场和贝德福德广场（Bedford Square）就在附近，可以找张长椅坐坐。往南步行约十五分钟就是考文特花园（Covent Garden）。林肯律师学院广场（Lincoln's Inn Fields）上的约翰·索恩爵士博物馆（Sir John Soane's Museum）规模小得多，也更加奇特，适合作为第二站。该馆周三至周日开放，2027年1月4日至12日因保护修缮工程闭馆。

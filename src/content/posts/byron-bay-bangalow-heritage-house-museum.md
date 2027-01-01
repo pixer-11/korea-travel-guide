@@ -16,31 +16,24 @@ heroImage:
     y: 50
 gallery: []
 place:
-  id: "ChIJu2OH2IWIkGsRM27Y4wVcyK8"
-  name: "Bangalow Heritage House Museum"
-  address: "4 Ashton St, Bangalow NSW 2479, Australia"
+  id: ChIJu2OH2IWIkGsRM27Y4wVcyK8
+  name: Bangalow Heritage House Museum
+  address: 4 Ashton St, Bangalow NSW 2479, Australia
   rating: 4.5
   userRatingsTotal: 69
-  googleMapsUrl: "https://maps.google.com/?cid=12666475132346723891&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=12666475132346723891&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -28.686658800000004
   lng: 153.5279227
-  phone: "+61 2 6687 2183"
-  openingHours:
-    - "Monday: Closed"
-    - "Tuesday: Closed"
-    - "Wednesday: 10:00 AM – 2:00 PM"
-    - "Thursday: 10:00 AM – 2:00 PM"
-    - "Friday: 10:00 AM – 2:00 PM"
-    - "Saturday: 10:00 AM – 1:00 PM"
-    - "Sunday: Closed"
+  phone: +61 2 6687 2183
+  hoursOmitted: Published Saturday hours differ, see the guide
 tags:
   - "byron bay"
   - "museum"
-quickAnswer: 'Bangalow Heritage House Museum sits at 4 Ashton St in Bangalow, the hinterland village roughly a 15–20 minute drive inland from Byron Bay, and tells the local story of the town and its district. It''s only open part of the week: Wednesday to Friday 10am–2pm and Saturday 10am–1pm, closed Sunday to Tuesday. Plan an hour, then pair it with a walk along Byron Street''s verandahed shopfronts.'
+quickAnswer: 'Bangalow Heritage House Museum sits at 4 Ashton St in Bangalow, the hinterland village roughly a 15–20 minute drive inland from Byron Bay, and tells the local story of the town and its district. It''s only open part of the week: Wednesday to Friday 10am–2pm, plus Saturday. Published Saturday hours differ, but 10am to 1pm falls within both. It is closed Sunday to Tuesday. Plan an hour, then pair it with a walk along Byron Street''s verandahed shopfronts.'
 faq:
   - q: When is Bangalow Heritage House Museum open?
-    a: Wednesday to Friday 10am–2pm and Saturday 10am–1pm. It's closed Sunday, Monday and Tuesday. Hours can change seasonally and on public holidays, so check before you go.
+    a: Wednesday to Friday 10am–2pm, plus Saturday. Published Saturday hours differ, but 10am to 1pm falls within both. It's closed Sunday, Monday and Tuesday. Hours can change seasonally and on public holidays, so check before you go.
   - q: How far is Bangalow from Byron Bay?
     a: Roughly 14 km southwest, about a 15–20 minute drive via Bangalow Road. Public transport is limited, so use the Transport for NSW trip planner if you're not driving.
   - q: How long should I spend at the museum?
@@ -51,6 +44,7 @@ faq:
     a: The museum is at 4 Ashton St, a short walk from Byron Street. Street parking around the village centre is generally easy on weekdays.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## A small museum in the hills behind the beach
 
@@ -72,9 +66,9 @@ Displays at small museums change, so treat these as threads to follow, not a gua
 
 ## Timing your visit around short hours
 
-The opening days catch out most people. The museum opens Wednesday, Thursday and Friday from 10am to 2pm. On Saturday it opens 10am to 1pm. It is closed Sunday, Monday and Tuesday.
+The opening days catch out most people. The museum opens Wednesday, Thursday and Friday from 10am to 2pm. Published Saturday hours differ: the local historical society gives 10am to 2pm, a state museums body 9am to 1pm. It is closed Sunday, Monday and Tuesday.
 
-That means the popular Bangalow Market, held at the showground on a Sunday each month, falls on a closed day. Saturday mornings are your best weekend option. Get there before noon, because the doors close an hour earlier than on weekdays.
+That means the popular Bangalow Market, held at the showground on a Sunday each month, falls on a closed day. Saturday mornings are your best weekend option. Arrive between 10am and noon, which suits either timetable.
 
 Hours at heritage venues shift through the year and around public holidays. Check the latest times before you drive up. An hour is enough for most visitors, with time to ask questions.
 
@@ -91,7 +85,7 @@ Small local museums run on a different rhythm from big institutions, and a littl
 - **Check entry at the door.** Any charge or donation box will be posted at the entrance. Carrying a little cash is sensible in case card payment isn't available.
 - **Ask before photographing.** Some items may be on loan from local families.
 - **Talk to whoever is on duty.** The people staffing local history museums often know the district well. A question about a photo or object can turn into the best ten minutes of the visit.
-- **Arrive with time to spare.** Arrive at 1:45pm on a weekday or 12:45pm on a Saturday and you'll be rushed at closing.
+- **Arrive with time to spare.** Arrive at 1:45pm on a weekday and you'll be rushed at closing, and on a Saturday don't count on it being open after 1pm.
 
 This is a quieter find than most things in Byron Shire, and it doesn't draw coach groups. You'll often have the rooms to yourself.
 

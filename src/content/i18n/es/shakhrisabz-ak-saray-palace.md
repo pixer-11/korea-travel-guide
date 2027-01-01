@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: shakhrisabz-ak-saray-palace
-srcHash: '3b1a5d72292a'
+srcHash: 'f26d2b3f44d6'
 title: 'Palacio Ak-Saray: Guía de viaje de Shakhrisabz (4.5★)'
 description: El Palacio Ak-Saray es un par de colosales torres-puerta en ruinas en Shakhrisabz, Uzbekistán, todo lo que queda del palacio de verano de Timur del siglo XIV. 4.5★ (660 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: El Palacio Ak-Saray es un par de colosales torres-puerta en ruinas en Shakhrisabz, Uzbekistán, todo lo que queda del palacio de verano de Timur del siglo XIV. Está abierto las 24 horas y es gratis acercarse a pie, así que conviene ir entre las 7:00 y las 8:00 en días laborables o antes de las 10:00 los fines de semana, bien antes de la avalancha de visitantes de 11:00 a 20:00 en fin de semana. Calcula entre 30 y 45 minutos, y luego pasea por el parque circundante y el casco antiguo.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Entre semana, de 7:00 a 8:00, o los fines de semana de 7:00 a 10:00. Las tardes y noches de fin de semana, aproximadamente de 11:00 a 20:00, atraen a la mayor cantidad de gente.
   - q: ¿Cómo llego a Shakhrisabz desde Samarcanda?
-    a: Es aproximadamente una hora en auto cruzando el paso de Takhtakaracha, ya sea en taxi compartido, auto privado o minibús de excursión de un día. Ak-Saray está en el centro de la ciudad, a poca distancia a pie del bazar principal.
+    a: Es un trayecto en auto de aproximadamente una hora y media a dos horas cruzando el paso de Takhtakaracha, ya sea en taxi compartido, auto privado o minibús de excursión de un día. Ak-Saray está en el centro de la ciudad, a poca distancia a pie del bazar principal.
   - q: ¿Qué queda realmente del palacio original?
     a: Solo las dos torres laterales del portal de entrada monumental, con el mosaico original de azulejos turquesa y azul marino. Los salones, patios y jardines descritos por visitantes históricos ya no existen.
 ---
@@ -26,7 +26,7 @@ Timur comenzó a construir este palacio de verano en 1380 con la intención de s
 
 ## Qué se ve realmente
 
-No esperes encontrar un palacio. Los terremotos y siglos de expolio de piedra dejaron en pie únicamente las torres laterales del portal de entrada, despojadas de los salones, patios y jardines que antes enmarcaban.
+No esperes encontrar un palacio. Las fuerzas de Abdullah Khan II de Bujará lo destruyeron en el siglo XVI y dejaron en pie únicamente las torres laterales del portal de entrada, despojadas de los salones, patios y jardines que antes enmarcaban.
 
 Lo que sobrevive sigue siendo impresionante de cerca. El mosaico de azulejos turquesa, blanco y azul marino traza entrelazados geométricos y caligrafía cúfica sobre el ladrillo, desvaído en algunas zonas pero auténtico en esencia: lo que ves es un verdadero mosaico cerámico del siglo XIV, no una reconstrucción moderna.
 
@@ -34,9 +34,9 @@ Camina entre las dos torres y mira hacia arriba, al fragmento del arco que todav
 
 ## Cómo llegar
 
-Shakhrisabz se encuentra a una hora en auto al sur de Samarcanda, cruzando el paso de montaña de Takhtakaracha. La mayoría de los visitantes llega en una excursión de un día desde Samarcanda, en taxi compartido, auto privado o tour organizado, aunque quedarse a pasar la noche permite ver también los otros sitios timúridas de la ciudad.
+Shakhrisabz se encuentra al sur de Samarcanda, a una hora y media o dos horas en auto, cruzando el paso de montaña de Takhtakaracha. La mayoría de los visitantes llega en una excursión de un día desde Samarcanda, en taxi compartido, auto privado o tour organizado, aunque quedarse a pasar la noche permite ver también los otros sitios timúridas de la ciudad.
 
-Una vez en la ciudad, Ak-Saray es imposible de pasar por alto: es el eje del parque peatonal principal en el centro de Shakhrisabz, a poca distancia a pie del bazar y de los mausoleos de Dorut Tilovat y Dorus Saodat.
+Una vez en la ciudad, Ak-Saray es imposible de pasar por alto: es el eje del parque peatonal principal en el centro de Shakhrisabz, y desde allí puedes seguir a pie hasta el bazar y los mausoleos de Dorut Tilovat y Dorus Saodat.
 
 ## Cuándo ir
 
@@ -60,4 +60,4 @@ Ak-Saray no es un secreto, pero sigue siendo menos conocido que los grandes siti
 - Los locales usan el parque para pasear al atardecer y hacerse fotos familiares, así que viste y compórtate como lo harías en cualquier plaza pública, no como en un sitio arqueológico vallado
 - El error habitual de los turistas es recorrerlo en diez minutos; tómate tu tiempo, camina todo el perímetro y observa el mosaico tanto de cerca como desde el otro lado del parque para apreciar bien la escala
 
-Dedica entre 30 y 45 minutos al sitio en sí, más si vas a fotografiar los mosaicos con distintas luces. Combínalo con los mausoleos, a pocos minutos a pie, y tendrás fácilmente cubierta media jornada caminando.
+Dedica entre 30 y 45 minutos al sitio en sí, más si vas a fotografiar los mosaicos con distintas luces. Combínalo con los mausoleos, a más de un kilómetro al sur, y tendrás fácilmente cubierta media jornada caminando.

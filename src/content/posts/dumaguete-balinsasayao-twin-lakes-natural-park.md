@@ -74,7 +74,7 @@ faq:
       the water.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-22'
+updatedDate: '2027-01-02'
 ---
 
 Two volcanic crater lakes sit inside old-growth forest at roughly 900 meters elevation, about 45 minutes to an hour by road from Dumaguete through Sibulan. The park protects one of the last significant rainforest patches on Negros, and it shows: the air is noticeably cooler than the coast, thick with birdsong, and the canopy overhead blocks out most direct sun on the trail down.
@@ -89,7 +89,7 @@ There's a barangay checkpoint before the park proper where you register and wher
 
 From the ranger station, it's a steep descent, roughly 20 to 30 minutes down a dirt and stone path, to reach the shore of Lake Balinsasayao. The return climb takes noticeably longer and will leave most people out of breath, so pace yourself and take the handrails on the steeper switchbacks.
 
-The lake itself is a flat sheet of dark green water ringed by forest, with no development on the shoreline beyond a small viewing area. Swimming is generally not allowed, as the lake is a protected water source, but you can rent a small paddle boat or bamboo raft to get out on the water.
+The lake itself is a flat sheet of dark green water ringed by forest, with the park's restaurant and view deck looking out over it. Swimming is generally not allowed, as the lake is a protected water source, but you can rent a small paddle boat or bamboo raft to get out on the water.
 
 The second lake, Danao, sits further along a rougher trail and sees far fewer visitors; ask your guide whether it's accessible on the day you go, since conditions and permissions can vary.
 
@@ -116,7 +116,7 @@ Guides are paid per group rather than per person in most cases, so traveling wit
 Wear real shoes with grip, not sandals; the descent path is uneven stone and packed dirt that gets slick fast.
 
 - Bring a dry bag or plastic sleeve for phones and cameras near the boat area
-- Pack water and a light snack, since there are no shops past the checkpoint
+- Pack water and a light snack; the park has a restaurant, but don't count on shops
 - Bring insect repellent for the forested sections
 - Wear layers; it's cooler here than in coastal Dumaguete
 - Start as early in the 8am to 4pm window as your transport allows

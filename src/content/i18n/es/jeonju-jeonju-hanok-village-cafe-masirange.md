@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jeonju-jeonju-hanok-village-cafe-masirange
-srcHash: '0f9ae476e804'
+srcHash: 'be5e7903341c'
 title: 'Café Masirange en la aldea hanok de Jeonju: Guía de viaje'
 description: Masirange es una cafetería de estilo hanok escondida en el sector de Jeondong de la Aldea Hanok de Jeonju (Jeonju Hanok Village), a poca distancia a pie de la Iglesia Católica de Jeondong; lo ideal es visitarla en una mañana de semana o a última hora de la tarde para evitar la avalancha de grupos turísticos.
 quickAnswer: Masirange es una cafetería de estilo hanok escondida en el sector de Jeondong de la Aldea Hanok de Jeonju (Jeonju Hanok Village), a poca distancia a pie de la Iglesia Católica de Jeondong; lo ideal es visitarla en una mañana de semana o a última hora de la tarde para evitar la avalancha de grupos turísticos. Espera té tradicional, postres inspirados en el estilo hanok y un entorno de patio o terraza en la azotea ideal para fotos; reserva entre 45 y 60 minutos para tomar algo y echar un vistazo. Combina de manera natural con un paseo por la aldea alquilando un hanbok y una parada en el Santuario Gyeonggijeon (Gyeonggijeon Shrine) cercano.
@@ -30,7 +30,7 @@ La dirección es 100 Jeondongseongdang-gil, Wansan-gu, Jeonju, lo que la ubica e
 
 Si llegas en tren, la Estación de Jeonju (Jeonju Station) está a unos 15-20 minutos en taxi o autobús; si llegas en autobús interurbano, la Terminal de Autobuses de Jeonju (Jeonju Bus Terminal) está a una distancia similar.
 
-Una vez dentro de la Aldea Hanok, todo se recorre a pie: es un distrito muy peatonal con acceso limitado para vehículos, así que conviene llegar caminando desde donde te alojes o dejar el coche en uno de los estacionamientos públicos cerca de la entrada de la aldea y entrar a pie. Desde la zona de la puerta principal, cerca del Santuario Gyeonggijeon (Gyeonggijeon Shrine), hay aproximadamente 5-10 minutos caminando hacia el noreste en dirección a la iglesia.
+Una vez dentro de la Aldea Hanok, todo se recorre a pie: es un distrito muy peatonal con acceso limitado para vehículos, así que conviene llegar caminando desde donde te alojes o dejar el coche en uno de los estacionamientos públicos cerca de la entrada de la aldea y entrar a pie. La Iglesia Católica de Jeondong se encuentra justo enfrente del Santuario Gyeonggijeon (Gyeonggijeon Shrine).
 
 ## Qué ver y comer
 

@@ -68,6 +68,7 @@ faq:
     a: The street is public and open 24 hours, but many of the machiya are private homes. Only those that now run as cafés, guesthouses or shops can be entered, during their own business hours. Please don't photograph into residences.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## One block inland from Omotesando
@@ -130,6 +131,6 @@ In cafés set up inside old houses, you may be asked to take your shoes off at a
 
 Miyajima changes with the tide, so check a tide table before you pick your hours. At high tide the Otorii and the shrine's corridors seem to float on the water. At low tide you can walk out across the sand to the foot of the gate.
 
-A good weekend plan is to arrive and ride the **Miyajima Ropeway** or hike **Mount Misen** while the crowds fill the lower town. Come down for low or high tide at the shrine. Then save Machiya Street for 6pm to 8pm, when it's at its quietest.
+A good weekend plan is to arrive and ride the **Miyajima Ropeway** (closed for inspection from 18 January to 1 March 2027) or hike **Mount Misen** while the crowds fill the lower town. Come down for low or high tide at the shrine. Then save Machiya Street for 6pm to 8pm, when it's at its quietest.
 
 On a longer day, you can combine the walk with the Daisho-in temple complex, which sits a little uphill behind the shrine. The lane is short, but it shows you what the town looked like before the souvenir arcade took over.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sukhothai-ramkhamhaeng-national-museum
-srcHash: '92617d0ae3e5'
+srcHash: '863c0c364436'
 title: 'Museo Nacional Ramkhamhaeng: guía de viaje de Sukhothai (4.4★)'
 description: 'El Museo Nacional Ramkhamhaeng se encuentra dentro del Parque Histórico de Sukhothai, en Mueang Kao, y abre todos los días de 9:00 a 16:00. Valoración de 4.4★ (344 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'El Museo Nacional Ramkhamhaeng se encuentra dentro del Parque Histórico de Sukhothai, en Mueang Kao, y abre todos los días de 9:00 a 16:00. Es la mejor primera parada antes de recorrer las ruinas: sus exhibiciones explican el arte y la escritura del reino de Sukhothai antes de ver los templos que los produjeron. La visita suele ser tranquila y con pocos turistas, ya que este museo pasa desapercibido para la mayoría.'
@@ -22,7 +22,7 @@ faq:
 
 Los templos de Sukhothai cobran más sentido una vez que se ha visto lo que albergaban. Este museo conserva las imágenes de Buda, las inscripciones y la cerámica que antes ocupaban esos cascarones de ladrillo.
 
-El edificio se encuentra justo fuera de las antiguas murallas de la ciudad, a poca distancia a pie de la entrada principal del parque histórico. La mayoría de los visitantes va directo a las ruinas, por lo que el museo permanece relativamente vacío incluso en temporada alta.
+El edificio se encuentra dentro de las antiguas murallas de la ciudad, en el lado este, a poca distancia a pie de la entrada principal del parque histórico. La mayoría de los visitantes va directo a las ruinas, por lo que el museo permanece relativamente vacío incluso en temporada alta.
 
 ## Qué hay dentro
 

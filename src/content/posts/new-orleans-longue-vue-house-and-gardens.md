@@ -63,7 +63,7 @@ faq:
     a: City Park, the New Orleans Museum of Art, and the Botanical Garden are all just minutes away, making Longue Vue an easy add-on to a City Park day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 You turn off a residential street near City Park and the city noise just stops. Live oaks lean over the drive, clipped hedges line up in tidy rows, and there's no line, no ticket-scanning crowd, just a gravel path and the sound of a fountain somewhere ahead.
 
@@ -75,7 +75,7 @@ The real draw for many visitors is outside. Eight acres of Ellen Biddle Shipman-
 
 ## What to see
 
-Inside, docent-led tours walk you through the main rooms. You can only enter the house on a guided tour. Outside, you're free to roam at your own pace.
+Inside, docent-led tours walk you through the main rooms. You can only enter the house on a guided tour. The second floor is closed for preservation work from January 4 to February 5, 2027, and tours then take in the first floor and some behind-the-scenes spaces. Outside, you're free to roam at your own pace.
 
 Don't skip:
 

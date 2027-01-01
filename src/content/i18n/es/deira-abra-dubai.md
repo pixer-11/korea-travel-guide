@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: deira-abra-dubai
-srcHash: 'c9d6bbe5c5f3'
+srcHash: '557a571b67d5'
 title: 'Abra de Dubái: guía de viaje de Deira (4.7★)'
-description: 'La abra de Deira cruza la ría de Dubái (Dubai Creek) las 24 horas por una tarifa muy económica y, en unos cinco a diez minutos, le deja en Al Seef o Al Fahidi, en la orilla de Bur Dubai. 4.7★ (613 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La abra de Deira funciona las 24 horas y cruza la ría de Dubái (Dubai Creek) por una tarifa muy económica. En unos cinco a diez minutos llega a Al Seef o Al Fahidi, en la orilla de Bur Dubai. Si va un fin de semana entre las 8am y las 10am, encontrará la barca casi vacía y una luz matinal muy suave. Conviene evitar la franja de 6pm–11pm, cuando a todo el mundo se le ocurre lo mismo y se forman aglomeraciones.
+description: 'La abra de Deira cruza la ría de Dubái (Dubai Creek) desde Al Sabkha hasta Dubai Old Souq las 24 horas por una tarifa muy económica, en unos cinco a diez minutos. 4.7★ (613 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: La abra de Deira cruza la ría de Dubái (Dubai Creek) desde Al Sabkha hasta Dubai Old Souq, funciona las 24 horas y tiene una tarifa muy económica. La travesía dura unos cinco a diez minutos. Si va un fin de semana entre las 8am y las 10am, encontrará la barca casi vacía y una luz matinal muy suave. Conviene evitar la franja de 6pm–11pm, cuando a todo el mundo se le ocurre lo mismo y se forman aglomeraciones.
 faq:
   - q: ¿Cuánto cuesta el trayecto en abra?
     a: Tiene una tarifa única y muy económica, que se paga en efectivo directamente al barquero o en una pequeña taquilla del muelle.
@@ -13,22 +13,22 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para subir?
     a: Las mañanas de fin de semana, entre las 8am y las 10am, son las de menos pasajeros. Conviene evitar los fines de semana de 6pm–11pm, cuando se concentra mucha gente para ver el perfil de la ciudad al atardecer.
   - q: ¿Cuál es la estación de metro más cercana?
-    a: Tanto Al Ras como Baniyas Square, ambas de la Línea Verde, quedan a poca distancia a pie de la estación de abras de Deira, en Baniyas Road.
+    a: Tanto Al Ras como Baniyas Square, ambas de la Línea Verde, quedan a poca distancia a pie de la estación de abras de Al Sabkha, en Baniyas Road.
   - q: ¿Hay que reservar con antelación?
-    a: No hace falta reservar. Las abras salen sin interrupción las 24 horas del día, y basta con subir a la siguiente que esté embarcando en el muelle.
+    a: No hace falta reservar. La abra entre Al Sabkha y Dubai Old Souq funciona las 24 horas del día, y basta con subir a la siguiente que esté embarcando en el muelle.
 ---
 
 ## Por qué ir
 
 Olvídese de los taxis acuáticos acristalados. La abra es un transbordador de madera cuya forma apenas ha cambiado en un siglo, y sigue siendo el trayecto en barco más barato de Dubái.
 
-En la estación de abras de Deira, en Baniyas Road, se bajan unos pocos escalones de piedra y el barquero le invita a subir antes incluso de que haya pagado. Al olor de la ría se suma el del gasóleo. Al cabo de un minuto ya se desliza junto a dhows cargados de sacos de arroz y neumáticos, mientras al frente se alza el perfil urbano de Bur Dubai.
+En la estación de abras de Al Sabkha, en Baniyas Road, se bajan unos pocos escalones de piedra y el barquero le invita a subir antes incluso de que haya pagado. Al olor de la ría se suma el del gasóleo. Al cabo de un minuto ya se desliza junto a dhows cargados de sacos de arroz y neumáticos, mientras al frente se alza el perfil urbano de Bur Dubai.
 
 ## Cómo llegar y orientarse
 
 La estación se encuentra en 90 Baniyas Rd, en la zona de Al Sabkha (Deira), junto al zoco de las especias (Spice Souk) y el zoco del oro (Gold Souk).
 
-Quien viaje en el metro de Dubái tiene a poca distancia a pie tanto la estación de Al Ras como la de Baniyas Square, ambas de la Línea Verde. En taxi basta con decir «Deira abra station, Al Sabkha»: los conductores la conocen de sobra.
+Quien viaje en el metro de Dubái tiene a poca distancia a pie tanto la estación de Al Ras como la de Baniyas Square, ambas de la Línea Verde. En taxi, pida ir a «Al Sabkha abra station».
 
 No hace falta reservar nada. Una vez allí, se baja al muelle, se entrega el importe del billete y se sube a la abra que esté embarcando en ese momento.
 
@@ -36,7 +36,7 @@ No hace falta reservar nada. Una vez allí, se baja al muelle, se entrega el imp
 
 Las barcas son de madera, abiertas por los costados y de casco bajo. Llevan un único motor fueraborda y bancos para unas 20 personas. Irá codo con codo con estibadores, turistas y abuelas vestidas con abaya que vuelven a casa cargadas con bolsas de la compra.
 
-La travesía dura entre cinco y diez minutos y, según la línea que tome, termina en el muelle de Al Sabkha, en el de Al Seef o en el del Zoco Antiguo (Old Souk) de Bur Dubai. No hay horario fijo: la barca zarpa cuando el barquero considera que va lo bastante llena, algo que suele ocurrir en pocos minutos.
+La travesía dura entre cinco y diez minutos y, según la línea que tome, termina en el muelle de Dubai Old Souq o en el de Al Fahidi, en Bur Dubai. La línea de Al Fahidi no funciona durante toda la noche. No hay horario fijo: la barca zarpa cuando el barquero considera que va lo bastante llena, algo que suele ocurrir en pocos minutos.
 
 - Tarifa: una cantidad simbólica que se paga en efectivo al barquero o, en algunos muelles, en una taquilla de fichas
 - Duración: 5–10 minutos por trayecto
@@ -52,9 +52,9 @@ Antes de embarcar puede dar un paseo por el zoco de las especias, en la orilla d
 
 ## Cuándo ir
 
-Este lugar pasa bastante desapercibido frente a las grandes atracciones de Dubái, y el servicio funciona las 24 horas, todos los días.
+Este lugar pasa bastante desapercibido frente a las grandes atracciones de Dubái, y en la línea de Dubai Old Souq se puede cruzar a cualquier hora.
 
-Las mañanas de fin de semana, entre las 8am y las 10am, son el momento más tranquilo: apenas hay unos pocos pasajeros más y la luz se refleja suavemente en el agua. Si puede, evite los fines de semana de 6pm a 8pm. A esas horas el muelle se llena de fotógrafos que buscan el perfil de la ciudad al atardecer, y la espera hasta completar una barca se alarga.
+Las mañanas de fin de semana, entre las 8am y las 10am, son el momento más tranquilo: apenas hay unos pocos pasajeros más y la luz se refleja suavemente en el agua. Si puede, evite los fines de semana de 6pm a 11pm. A esas horas el muelle se llena de fotógrafos que buscan el perfil de la ciudad al atardecer, y la espera hasta completar una barca se alarga.
 
 Madrugar tiene además la ventaja de un aire más fresco, algo nada desdeñable en una ciudad donde el calor del mediodía puede hacer incómodo incluso el breve paseo hasta el muelle.
 

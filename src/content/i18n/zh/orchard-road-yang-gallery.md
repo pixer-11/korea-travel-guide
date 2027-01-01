@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: orchard-road-yang-gallery
-srcHash: '3b75bdca65bb'
+srcHash: 'd8f4b13d1c02'
 title: YANG Gallery：乌节路旅行指南
 description: YANG Gallery位于新加坡乌节路，具体在乌节voco酒店（Voco Orchard，581 Orchard Rd）底层的#01-11单位。
-quickAnswer: YANG Gallery位于新加坡乌节路，具体在乌节voco酒店（Voco Orchard，581 Orchard Rd）底层的#01-11单位。画廊每天上午10点至晚上7点开放，一周七天无休，逛一圈需要20–40分钟。搭乘地铁可在乌节站（Orchard）或乌节大道站（Orchard Boulevard）下车，再沿大道向西步行即可到达。
+quickAnswer: YANG Gallery位于新加坡乌节路，具体在乌节voco酒店（Voco Orchard，581 Orchard Rd）底层的#01-11单位。画廊每天上午10点至晚上7点开放，一周七天无休，逛一圈需要20–40分钟。从乌节地铁站（Orchard）出发，沿乌节路向西走；从乌节大道站（Orchard Boulevard）出发，则向东北方向走。
 faq:
   - q: YANG Gallery在乌节路的具体位置在哪里？
-    a: 画廊地址为581 Orchard Rd，#01-11单位，位于乌节路西端乌节voco酒店（Voco Orchard）的底层，对面是福临购物中心（Forum The Shopping Mall）和远东购物中心（Far East Shopping Centre）。
+    a: 画廊地址为581 Orchard Rd，#01-11单位，位于乌节路西端乌节voco酒店（Voco Orchard）的底层，紧邻福临购物中心（Forum The Shopping Mall），离远东购物中心（Far East Shopping Centre）也很近。
   - q: 最近的地铁站是哪一站？
     a: 从乌节地铁站（南北线、汤申—东海岸线）出发，向西经过乌节置地坊（Landmark Orchard，原会德丰广场），步行约8–10分钟即到。汤申—东海岸线上的乌节大道站离得也很近。
   - q: 开放时间是怎样的？
@@ -26,10 +26,10 @@ faq:
 
 ## 怎样找到#01-11单位
 
-地址为：581 Orchard Rd, #01-11 Voco Orchard, Singapore 238883。乌节voco酒店（Voco Orchard）位于马路北侧，对面就是福临购物中心（Forum The Shopping Mall）和远东购物中心（Far East Shopping Centre）。
+地址为：581 Orchard Rd, #01-11 Voco Orchard, Singapore 238883。乌节voco酒店（Voco Orchard）位于马路南侧，紧邻福临购物中心（Forum The Shopping Mall），离远东购物中心（Far East Shopping Centre）也很近。
 
 - **乌节地铁站（Orchard）**（南北线、汤申—东海岸线）：从乌节ION购物中心一侧出站，向西经过乌节置地坊（Landmark Orchard，原会德丰广场），沿有顶棚的人行道走约8–10分钟即到。
-- **乌节林荫道地铁站（Orchard Boulevard）**（汤申—东海岸线）：如果搭乘汤申—东海岸线前来，从这一站走过去路程更短。
+- **乌节林荫道地铁站（Orchard Boulevard）**（汤申—东海岸线）：车站位于酒店西南方向，出站后往东北走即可。
 - **乘坐巴士**：许多线路都在乌节路福临购物中心和远东购物中心门前设有站点。
 
 画廊位于一楼，无需乘坐电梯或扶梯。在底层的一排铺面中留意画廊的门面即可。
@@ -49,7 +49,7 @@ faq:
 
 乌节路西段相对清静，画廊很适合纳入一条节奏舒缓的散步路线：
 
-- **福临购物中心和远东购物中心**，就在乌节路正对面。
+- **福临购物中心和远东购物中心**，就在乌节路同一侧的不远处。
 - **乌节置地坊和乌节ION购物中心**，往东朝地铁站方向走即到，看完展若想尽情逛商场，可以去这里。
 - **东陵购物中心（Tanglin Mall）及东陵路（Tanglin Road）一带**，再往西走一小段路就到，独立小店更多。
 - **新加坡植物园**，从乌节大道站搭乘汤申—东海岸线坐一站到纳比雅站（Napier）即可，在一片绿意中为行程收尾。

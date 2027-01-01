@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: koh-tao-chalok-baan-kao-bay
-srcHash: '072abe133d82'
+srcHash: '076915f8b1d7'
 title: 'Chalok Baan Kao Bay: guía de viaje de Koh Tao (4.4★)'
 description: 'Chalok Baan Kao Bay es una bahía curva bordeada de cocoteros en la costa sur de Koh Tao, más tranquila y con más ambiente local que Sairee Beach, al norte. 4.4★ (659 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Chalok Baan Kao Bay es una bahía curva bordeada de cocoteros en la costa sur de Koh Tao, más tranquila y con más ambiente local que Sairee Beach, al norte. Está abierta las 24 horas y se disfruta mejor al amanecer, cuando prácticamente no hay nadie (de 7:00 a 8:00 los días de semana y de 7:00 a 10:00 los fines de semana). Funciona bien como base para media jornada de nadar, bucear y disfrutar de un almuerzo de mariscos sin prisas. Conviene evitar la franja de 15:00 a 23:00 los fines de semana si se quiere tener la arena para uno mismo.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Chalok Baan Kao se encuentra en el extremo sur de Koh Tao, en una bahía poco profunda y curva, rodeada de cocoteros y de bajos promontorios de piedra caliza. Tanto el mar como el ambiente son más tranquilos aquí que en la zona principal de la isla, Sairee Beach.
+Chalok Baan Kao se encuentra en el extremo sur de Koh Tao, en una bahía poco profunda y curva, rodeada de cocoteros y de bajos promontorios rocosos. Tanto el mar como el ambiente son más tranquilos aquí que en la zona principal de la isla, Sairee Beach.
 
 Aquí se viene a vivir la versión pausada de Koh Tao: un baño antes de que apriete el calor, un plato de pescado a la parrilla con los pies todavía llenos de arena, un barco de buceo balanceándose frente a la costa. No pretende ser una playa de fiesta, y precisamente ahí radica su encanto.
 

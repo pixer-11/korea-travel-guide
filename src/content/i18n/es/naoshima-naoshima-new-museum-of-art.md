@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: naoshima-naoshima-new-museum-of-art
-srcHash: '1e565a915a4f'
+srcHash: 'a2e842bb60c7'
 title: 'Nuevo Museo de Arte de Naoshima: guía de viaje (4.5★)'
 description: En el distrito de Honmura, en Naoshima, se encuentra el Nuevo Museo de Arte de Naoshima. Con 4.5★ (557 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y algunos consejos útiles.
 quickAnswer: El Nuevo Museo de Arte de Naoshima se encuentra en Honmura, uno de los distritos de la isla. Es el edificio más reciente de Tadao Ando en Naoshima y está dedicado al arte contemporáneo de Japón y del resto de Asia. Abre de martes a domingo, de 10am a 4:30pm, y cierra los lunes. Conviene combinar la visita con el Art House Project de Honmura y consultar la web oficial de Benesse Art Site Naoshima para las entradas antes de subir al ferri. El museo cierra por mantenimiento del 12 al 18 de enero de 2027.
@@ -50,7 +50,7 @@ Como la última entrada suele ser anterior a la hora de cierre, no conviene lleg
 
 - **De 1.5 a 2 horas** para el museo
 - **Media jornada** si añade el Art House Project de Honmura
-- **Una jornada completa** si continúa hacia Chichu y la zona de Benesse, en el sur
+- **Una jornada completa** si continúa hacia Chichu (cerrado por mantenimiento del 12 de enero al 19 de marzo de 2027) y la zona de Benesse, en el sur
 
 Lo ideal es llegar a las 10am y empezar por este museo. Así podrá bajar al pueblo mientras los ferris de la mañana todavía desembarcan pasajeros en Miyanoura.
 
@@ -73,4 +73,4 @@ El museo marca el punto más alto de un paseo que puede hacerse a pie. Más abaj
 
 En el pueblo se encuentra también el Ando Museum, una pequeña casa de madera con el interior de hormigón que permite conocer mejor al arquitecto cuyo edificio acaba de recorrer.
 
-Honmura cuenta con unos pocos cafés y locales para comer instalados en casas antiguas. Muchos tienen horarios reducidos o irregulares, por lo que conviene comprobar cuáles abren ese día. Si quiere ver la calabaza antes del último ferri, tome después el autobús municipal hacia el sur, en dirección a Tsutsuji-so.
+Honmura cuenta con unos pocos cafés y locales para comer instalados en casas antiguas. Muchos tienen horarios reducidos o irregulares, por lo que conviene comprobar cuáles abren ese día. Si quiere ver la calabaza antes del último ferri, tome después el autobús municipal hacia el sur, en dirección a Tsutsuji-so (la calabaza no se expone del 12 al 18 de enero de 2027).

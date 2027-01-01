@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jeonju-nambu-market
-srcHash: '2e09a7a46b8e'
+srcHash: '66da8d97d528'
 title: 'Mercado Nambu: guía de viaje de Jeonju (4.0★)'
 description: 'El mercado Nambu está justo al sur del Pueblo Hanok de Jeonju, junto a la puerta Pungnammun, y abre todos los días a las 9:30. 4.0★ (6.248 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El mercado Nambu está justo al sur del Pueblo Hanok de Jeonju, junto a la puerta Pungnammun, y abre todos los días a las 9:30. Ven de día a comprar frutas, verduras y guarniciones y quédate para el mercado nocturno juvenil, que se celebra los viernes y sábados de 5 de la tarde a medianoche, cuando los puestos de comida toman el relevo. De lunes a jueves, de 9 a 10 de la noche, es cuando hay más tranquilidad, aunque cada tienda fija su propio horario. Los fines de semana se llena a partir de las 4 de la tarde, así que conviene organizarse teniendo esto en cuenta.
@@ -26,7 +26,7 @@ El mercado Nambu no está pensado para turistas. Es un mercado de verdad, de eso
 
 ## Cómo llegar y ubicarse
 
-El mercado se encuentra en 19-3 Pungnammun 1-gil, en el distrito de Wansan-gu, justo al lado de la puerta Pungnammun, una de las últimas puertas antiguas que quedan en pie en Jeonju. Desde el borde del Pueblo Hanok de Jeonju hay apenas cinco minutos caminando hacia el sur, así que la mayoría de los visitantes lo incluye dentro de su paseo por el pueblo hanok en lugar de hacer un viaje aparte.
+El mercado se encuentra en 19-3 Pungnammun 1-gil, en el distrito de Wansan-gu, justo al lado de la puerta Pungnammun, la única de las antiguas puertas de Jeonju que sigue en pie. Desde el borde del Pueblo Hanok de Jeonju hay apenas cinco minutos caminando hacia el sur, así que la mayoría de los visitantes lo incluye dentro de su paseo por el pueblo hanok en lugar de hacer un viaje aparte.
 
 Jeonju no tiene metro, así que hay que llegar en autobús, taxi o a pie desde el alojamiento hanok. El punto de referencia son los pasillos cubiertos del mercado y la silueta de piedra de la puerta.
 
@@ -36,7 +36,7 @@ La planta baja alberga el mercado tradicional propiamente dicho: hileras de banc
 
 Cosas que no hay que perderse:
 - **Kongnamul gukbap**, sopa de brotes de soja con arroz, especialidad de Jeonju y remedio clásico contra la resaca
-- Puestos de **modu (pastel de arroz) y hotteok** cerca de los pasillos cubiertos
+- Puestos de **pasteles de arroz y hotteok** cerca de los pasillos cubiertos
 - **Makgeolli** servido de teteras sin marca en pequeños bares de pie
 - **Anchoas secas, gochujang y doenjang**, vendidos por bloque o a cucharadas
 

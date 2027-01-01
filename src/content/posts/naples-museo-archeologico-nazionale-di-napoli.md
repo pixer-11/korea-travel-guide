@@ -68,12 +68,12 @@ faq:
   - q: How do I get there by metro?
     a: Take Metro Line 1 to Museo or Line 2 to Piazza Cavour. Both are within about five minutes of the entrance at Piazza Museo 19 on foot.
   - q: Is the museum closed on any day of the week?
-    a: Yes, it's normally closed on Tuesdays. If Tuesday is a public holiday, it opens that day and closes on the Wednesday instead. On other days, weekends included, it opens from 9am to 7:30pm. The ticket office closes at 6:30pm and staff start clearing the galleries at 7pm.
+    a: Yes, it's normally closed on Tuesdays. If Tuesday is a public holiday, it opens that day and closes on the Wednesday instead. On other days, weekends included, it opens from 9am to 7:30pm, except on 25 December, when it is shut. The ticket office closes at 6:30pm and staff start clearing the galleries at 7pm.
   - q: Should I visit before or after Pompeii?
     a: Either works — many visitors pair a Pompeii or Herculaneum day trip with the museum since the best frescoes, mosaics and bronzes from those sites are housed here, not on-site.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -89,7 +89,7 @@ The top floor holds the frescoes and the notorious Gabinetto Segreto (Secret Cab
 
 ## Getting there
 
-The museum sits at Piazza Museo 19, at the top edge of the centro storico, an easy walk from Via Toledo. The closest metro stops are Museo on Line 1 and Piazza Cavour on Line 2, each within about five minutes' walk of the entrance. Museo station itself is decorated with archaeological-themed art, a nice preview. If you're coming from the main train station, Napoli Centrale, it's a short ride on either line or a walk of about half an hour.
+The museum sits at Piazza Museo 19, at the top edge of the centro storico, an easy walk from Via Toledo. While restoration work goes on, the entrance and ticket office are at the western door, not the main one. The closest metro stops are Museo on Line 1 and Piazza Cavour on Line 2, each within about five minutes' walk of the entrance. Museo station itself is decorated with archaeological-themed art, a nice preview. If you're coming from the main train station, Napoli Centrale, it's a short ride on either line or a walk of about half an hour.
 
 The museum is also a natural pairing with a Pompeii or Herculaneum day trip: many visitors see the ruins in the morning and the museum's finds in the afternoon, or vice versa, since seeing both in either order deepens the other.
 

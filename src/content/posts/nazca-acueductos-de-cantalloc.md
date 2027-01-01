@@ -1,6 +1,6 @@
 ---
 title: "Acueductos de Cantalloc: Nazca Travel Guide (4.6★)"
-description: Acueductos de Cantalloc is an archaeological site about 4 km east of Nazca town, where dozens of spiral stone shafts drop down to underground water channels built by the Nazca culture. 4.6★ (956 reviews). What visitors say, hours, and tips.
+description: Acueductos de Cantalloc is an archaeological site about 4 km east of Nazca town, where a line of spiral stone shafts drops down to underground water channels built by the Nazca culture. 4.6★ (956 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Nazca"
 category: "hidden-gem"
@@ -55,7 +55,7 @@ place:
 tags:
   - "nazca"
   - "Cantalloc Aqueducts"
-quickAnswer: "Acueductos de Cantalloc is an archaeological site about 4 km east of Nazca town, where dozens of spiral stone shafts drop down to underground water channels built by the Nazca culture. Plan on about an hour and go early. It is quietest from 8am–10am on weekdays and 8am–9am on weekends, and busiest on weekend afternoons from 1pm–6pm."
+quickAnswer: Acueductos de Cantalloc is an archaeological site about 4 km east of Nazca town, where a line of spiral stone shafts drops down to underground water channels built by the Nazca culture. Plan on about an hour and go early. It is quietest from 8am–10am on weekdays and 8am–9am on weekends, and busiest on weekend afternoons from 1pm–6pm.
 faq:
   - q: How do I get to the Acueductos de Cantalloc from Nazca town?
     a: The site is roughly 4 km east of the centre, about a 10–15 minute drive. Take a taxi and agree the fare first, then ask the driver to wait. You can also join a short tour, which often combines Cantalloc with the Los Paredones ruins.
@@ -69,6 +69,7 @@ faq:
     a: Yes. Many visitors take an overflight in the morning and visit Cantalloc afterwards. For a quieter visit, go to the aqueducts at 8am and fly later in the day.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## A field of stone funnels in the desert

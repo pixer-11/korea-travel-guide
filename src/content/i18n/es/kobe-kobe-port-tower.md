@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kobe-kobe-port-tower
-srcHash: '0c2b9754cd5c'
+srcHash: 'e13e45d7593c'
 title: 'Kobe Port Tower: Guía de viaje (4.2★)'
-description: 'Kobe Port Tower es el emblemático edificio rojo con forma de reloj de arena en Naka Pier, dentro del Meriken Park de Kobe, abierto todos los días de 9:00 a 23:00 con un mirador a unos 90-100 m de altura. 4.2★ (12,343 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Kobe Port Tower es el emblemático edificio rojo con forma de reloj de arena en Naka Pier, dentro del Meriken Park de Kobe, abierto todos los días de 9:00 a 23:00 con un mirador a unos 90-100 m de altura. Es más concurrida entre las 11:00 y las 20:00 los fines de semana, así que lo ideal es visitarla por la mañana justo tras la apertura o después del anochecer para ver el perfil urbano iluminado. Dedícale entre 45 y 60 minutos, y luego camina por el paseo marítimo hasta el Kobe Maritime Museum, justo al lado.
+description: 'Kobe Port Tower es el emblemático edificio rojo con forma de reloj de arena en Naka Pier, dentro del Meriken Park de Kobe, abierto todos los días de 9:00 a 23:00 con plantas de observación a partir de unos 75 m de altura y una terraza en la azotea. 4.2★ (12,343 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: Kobe Port Tower es el emblemático edificio rojo con forma de reloj de arena en Naka Pier, dentro del Meriken Park de Kobe, abierto todos los días de 9:00 a 23:00 con plantas de observación a partir de unos 75 m de altura y una terraza en la azotea. Es más concurrida entre las 11:00 y las 20:00 los fines de semana, así que lo ideal es visitarla por la mañana justo tras la apertura o después del anochecer para ver el perfil urbano iluminado. Para subir se necesita una entrada con hora asignada. Dedícale entre 45 y 60 minutos, y luego camina por el paseo marítimo hasta el Kobe Maritime Museum, justo al lado.
 faq:
   - q: ¿Cuál es el horario de apertura?
     a: Kobe Port Tower abre todos los días de 9:00 a 23:00, con última entrada a las 22:30. Si la visita es para una ocasión especial, conviene consultar antes la web oficial por si hay trabajos de mantenimiento o eventos privados.
@@ -54,7 +54,7 @@ Se trata de uno de los lugares más visitados de Kobe, así que evitar las aglom
 
 - Llega justo a las 9:00 de un día laborable para encontrar la cola del ascensor más vacía y las fotos más claras desde el mirador
 - Si solo puedes ir en fin de semana, procura hacerlo en la primera hora tras la apertura, antes de la avalancha de las 11:00
-- El pago en la taquilla se hace normalmente en efectivo o con tarjeta; por lo general no se necesita reserva para una visita individual, pero conviene comprobar los detalles actuales de venta de entradas antes de ir, ya que los procedimientos pueden cambiar
+- Las plantas de observación y la azotea requieren una entrada con hora asignada, que se compra en línea o en la taquilla de la primera planta, donde solo se venden entradas para el mismo día mientras queden plazas
 - Combina la visita con un paseo por el malecón del Meriken Park y los bancos cercanos del Kobe Port Tower Park, donde los locales se sientan por la tarde en lugar de aglomerarse en el propio mirador
 - El error habitual de los turistas es tratarla como una parada rápida para hacer fotos y bajar corriendo en el ascensor; así es fácil pasar por alto el nivel de la cafetería y el suelo de cristal
 
@@ -62,7 +62,7 @@ Se trata de uno de los lugares más visitados de Kobe, así que evitar las aglom
 
 El Meriken Park recompensa a quien se toma su tiempo una vez que ya está allí.
 
-- El Kobe Maritime Museum, justo al lado, recorre la historia marítima del puerto
+- El Kobe Maritime Museum, justo al lado, recorre la historia marítima del puerto (cierra los lunes, o el siguiente día laborable cuando el lunes es festivo)
 - La iluminación nocturna de Kobe Port Tower combina bien con un paseo hasta Harborland, a 10-15 minutos a pie hacia el oeste, para cenar y hacer compras
 - El cartel de BE KOBE, cerca de la entrada del parque, es una parada fotográfica popular que la mayoría de los visitantes aprovecha en la misma salida
 

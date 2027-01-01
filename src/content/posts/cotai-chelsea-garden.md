@@ -56,6 +56,7 @@ faq:
     a: "Inside The Londoner you have the Big Ben replica and the Crystal Palace atrium. The Venetian's canals and The Parisian's Eiffel Tower are a short indoor walk away. City of Dreams is across the road, and Taipa Village is a short taxi ride north."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## Finding Level 1 of Londoner Grand
@@ -77,7 +78,7 @@ The schedule is the main selling point. Chelsea Garden is open around the clock,
 That makes it useful for:
 
 - a late ferry or a delayed flight through Macau International Airport
-- a meal after a show at the Cotai Arena in The Venetian
+- a meal after a show at The Venetian Arena
 - breakfast at an hour your body clock insists is dinner
 
 It is mid-range for a Cotai resort. That puts it well below the celebrity-chef dining rooms nearby and a step above the food courts in the Shoppes. The current menu and prices are posted at the restaurant, so check there rather than relying on secondhand lists.

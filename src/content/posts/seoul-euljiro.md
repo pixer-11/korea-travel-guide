@@ -39,11 +39,12 @@ faq:
     a: Yes, Gwangjang Market (famous for bindaetteok and mayak gimbap) is a short walk northeast, and Cheonggyecheon Stream runs just north of Euljiro-ro, connecting toward Dongdaemun and Jongno.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## Why Euljiro Is Worth Your Time
 
-Euljiro sits in the heart of Jung-gu, sandwiched between Myeongdong and Jongno, but it feels like a different city. For decades this was Seoul's manufacturing backbone, block after block of tiny workshops making everything from custom lighting fixtures to printing plates, tools, and industrial hardware. Rather than being demolished for redevelopment, much of that grit survived, and in the last several years a wave of bars, coffee shops, and galleries has moved into the upper floors and back alleys of these same buildings.
+Euljiro sits in the heart of Jung-gu, sandwiched between Myeongdong and Jongno, but it feels like a different city. For decades this was Seoul's manufacturing backbone, block after block of tiny workshops making everything from custom lighting fixtures to printing plates, tools, and industrial hardware. Redevelopment has since torn down much of the old alley workshop area, but pockets of that grit survive, and in the last several years a wave of bars, coffee shops, and galleries has moved into the upper floors and back alleys of the buildings that remain.
 
 Locals call the phenomenon "newtro" (new + retro): a bare-concrete stairwell leads past a welding shop to a hidden bar with vintage furniture and natural wine. The contrast (industrial daytime, bohemian nighttime) is what makes Euljiro genuinely distinctive rather than a manufactured "hidden gem."
 
@@ -59,11 +60,11 @@ Because the interesting parts of Euljiro are the narrow side alleys off the main
 
 ## What to See, Do, and Eat
 
-Spend an hour simply walking the alleys between Euljiro 3-ga and 4-ga during daylight to see the workshop culture still in operation: metal shops, lighting fixture makers, and tile suppliers with merchandise spilling onto the sidewalk. Many of these craftsmen have operated from the same storefronts for 40-plus years.
+Spend an hour simply walking the alleys that remain between Euljiro 3-ga and 4-ga during daylight to see the workshop culture still in operation: metal shops, lighting fixture makers, and tile suppliers with merchandise spilling onto the sidewalk. Many of these craftsmen have operated from the same storefronts for 40-plus years.
 
 As evening falls, the same blocks reveal small bars and cafés on the second and third floors of nondescript buildings. Look for QR-code menus, warm lighting through frosted glass, or a cluster of people waiting near an unmarked door. This is intentional; many venues keep a low profile.
 
-For food, Euljiro is also known for old-school Korean comfort dishes rather than trendy fusion. Look for **hoehoe-jang (raw beef) alleys** and unassuming *sikdang* (diners) serving **kalguksu** (knife-cut noodle soup), **golbaengi muchim** (spicy whelk salad, a classic pairing with soju), and grilled offal at plastic-stool pojangmacha-style spots. Portions and prices tend to be aimed at office workers, so it's inexpensive by Seoul standards.
+For food, Euljiro is also known for old-school Korean comfort dishes rather than trendy fusion. Head to **Euljiro Golbaengi Street** for **golbaengi muchim** (spicy whelk salad, a classic pairing with soju), and look for unassuming *sikdang* (diners) serving **kalguksu** (knife-cut noodle soup) and grilled offal at plastic-stool pojangmacha-style spots. Portions and prices tend to be aimed at office workers, so it's inexpensive by Seoul standards.
 
 Adjacent points of reference: **Gwangjang Market**, one of Seoul's oldest traditional markets (famous for bindaetteok and mayak gimbap), is a short walk northeast near Jongno 5-ga, and **Cheonggyecheon Stream** runs parallel to Euljiro just to the north, making an easy connector walk toward Dongdaemun.
 

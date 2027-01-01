@@ -1,6 +1,6 @@
 ---
 title: 'Green Cathedral: Kampot Travel Guide (4.2★)'
-description: The Green Cathedral in Kampot, Cambodia is a bamboo-and-jungle canopy walkway a short drive from Kampot town, best visited in the cooler early morning or late afternoon light before the heat sets in. 4.2★ (142 reviews). What visitors say, hours, and tips.
+description: The Green Cathedral in Kampot, Cambodia is a leafy river channel a short drive from Kampot town, best paddled in the cooler early morning or late afternoon light. 4.2★ (142 reviews). What visitors say, hours, and tips.
 country: Cambodia
 region: Kampot
 category: attraction
@@ -20,83 +20,64 @@ place:
 tags:
   - kampot
   - top attraction
-quickAnswer: >-
-  The Green Cathedral in Kampot, Cambodia is a bamboo-and-jungle canopy walkway
-  a short drive from Kampot town, best visited in the cooler early morning or
-  late afternoon light before the heat sets in. It's still under-the-radar, so
-  you can often have the trail to yourself. Budget 30-45 minutes, and check with
-  your guesthouse or a tuk-tuk driver on current access before heading out.
+quickAnswer: The Green Cathedral in Kampot, Cambodia is a leafy river channel a short drive from Kampot town, best paddled in the cooler early morning or late afternoon light. It's still under-the-radar, so it is often quiet. Budget at least an hour on the water, and ask at your guesthouse about kayak rental before heading out.
 faq:
   - q: How do I get to the Green Cathedral in Kampot?
-    a: >-
-      It's about 15-20 minutes from central Kampot by tuk-tuk, moto, or bicycle.
-      There's no street address, so share the map coordinates with your driver
-      rather than a written address.
+    a: It's about 15-20 minutes from central Kampot by tuk-tuk, moto, or bicycle. There's no street address, so share the map coordinates with your driver rather than a written address.
   - q: Is there an entrance fee?
-    a: >-
-      No, it's an open stretch of road and canopy, not a ticketed attraction.
-      There's no booth, signage, or facilities on site.
+    a: 'There''s no gate to pass, since it''s a river channel. You do need a boat: guesthouses along and near it rent out kayaks.'
   - q: What's the best time to visit?
-    a: >-
-      Early morning or late afternoon gives the softest light through the canopy
-      and avoids Kampot's midday heat. Dry season (November-April) also keeps
-      the dirt paths easier to walk or cycle.
+    a: Early morning or late afternoon gives the softest light through the canopy and avoids Kampot's midday heat. Dry season (November-April) also makes the ride out easier.
   - q: How much time should I plan for?
-    a: >-
-      Most visitors spend 30-45 minutes walking the canopy and taking photos. It
-      pairs well with other nearby stops like pepper farms or the Phnom Chhnork
-      caves.
+    a: The loop takes about an hour of paddling without stops. It pairs well with other nearby stops like pepper farms or the Phnom Chhnork caves.
   - q: Is it crowded?
-    a: >-
-      It's still under-the-radar, so it's usually quiet, especially on weekday
-      mornings. Weekends can bring modest extra traffic from other travelers
-      doing the same loop.
+    a: It's still under-the-radar, so it's usually quiet, especially on weekday mornings. Weekends can bring modest extra traffic from other travelers doing the same loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-10'
+updatedDate: '2027-01-02'
 photoless: true
 ---
 
 ## Why go
 
-The Green Cathedral isn't a building at all. It's a stretch of riverside road and pathway where trees on either side have grown together overhead, forming a tunnel of green that filters the Kampot light into something soft and dappled. You come here for that light: the way it falls in patches on the dirt track, the rustle of leaves overhead drowning out the distant hum of traffic.
+The Green Cathedral isn't a building at all. It's a side channel of the Tuek Chhou River where plants reach across the water, forming a tunnel of green that filters the Kampot light into something soft and dappled. You come here for that light: the way it falls in patches on the water, and the rustle of leaves overhead.
 
-It's a quiet contrast to Kampot's riverside bars and pepper-farm tours. Few visitors know about it, which is exactly the appeal. You can walk it slowly without dodging tour groups.
+It's a quiet contrast to Kampot's riverside bars and pepper-farm tours. Few visitors know about it, which is exactly the appeal. You can paddle it slowly and take your time.
 
 ## Getting there
 
-Green Cathedral sits just outside Kampot town, reachable in about 15-20 minutes by tuk-tuk, moto, or bicycle from the riverside area. There's no formal address beyond a rough map pin (M52J+HW), so it helps to show a driver the location on your phone rather than trying to describe it.
+Green Cathedral sits north of Kampot town, reachable in about 15-20 minutes by tuk-tuk, moto, or bicycle from the riverside area. There's no formal address beyond a rough map pin (M52J+HW), so it helps to show a driver the location on your phone rather than trying to describe it.
 
-Roads leading in are unpaved in stretches, so a moto or bicycle gives you more control than a car if you want to stop for photos along the way. Many guesthouses in Kampot can arrange a driver for a half-day loop that includes this stop.
+Head for one of the riverside guesthouses that rent kayaks. Many guesthouses in Kampot can arrange a driver for a half-day loop that includes this stop.
 
 ## What you'll see
 
-The core of the experience is the canopy itself, a natural arch of branches stretching over the road for a few hundred metres. Walk it slowly, and you'll notice the light change every few steps as gaps in the leaves let through shafts of sun.
+The core of the experience is the canopy itself, a natural arch of leaves over parts of the water. Paddle slowly, and you'll notice the light change as gaps in the leaves let through shafts of sun.
 
-Beyond the tunnel, the surrounding area is quiet farmland and scattered houses, giving you a glimpse of rural life outside Kampot's tourist center. Bring a camera. The tunnel effect is the main draw, and it photographs best without direct overhead sun.
+The channel is a loop with a few small islands, so keep a map on your phone, and carry the phone in a waterproof bag. Bring a camera. The tunnel effect is the main draw, and it photographs best without direct overhead sun.
 
-There isn't a ticket booth, gift shop, or formal signage here. It's a natural feature, not a curated attraction, so manage expectations: this is about the walk and the atmosphere, not facilities.
+It's a natural feature, not a curated attraction, so manage expectations: this is about the paddle and the atmosphere.
 
 ## When to go
 
-Early morning or late afternoon light works best, both for photos and for comfort, Kampot's midday heat is intense and there's limited shade once you're past the canopy itself. Dry season, roughly November through April, keeps the dirt paths firm and easy to walk or cycle.
+Early morning or late afternoon light works best, both for photos and for comfort, as Kampot's midday heat is intense and parts of the loop are open to the sun. Dry season, roughly November through April, makes the ride out to the river easier.
 
-During the wet season (May to October), the same tracks can turn muddy, so a moto or bicycle becomes trickier. Plan for 30-45 minutes on-site, more if you're stopping often for photos.
+During the wet season (May to October), tracks can turn muddy, so a moto or bicycle becomes trickier. Plan for about an hour on the water, more if you're stopping often for photos.
 
 ## How to visit like a local
 
-Because Green Cathedral is still a lesser-known stop, there's no set etiquette or queue system, you simply arrive and walk. That's part of its appeal, and one reason not to rush it.
+Because Green Cathedral is still a lesser-known stop, there's no queue system, you simply rent a kayak and set off. That's part of its appeal, and one reason not to rush it.
 
 A few practical habits go a long way:
 
-- Agree on a return time or fare with your tuk-tuk or moto driver before you set off, since there's no taxi rank waiting at the site
-- Wear closed shoes rather than sandals. The path is dirt and can have loose stones or roots
-- Carry water; there are no shops or stalls directly at the site
-- Visit on a weekday morning if you want the path to yourself, since even modest weekend traffic from other travelers can break the stillness
+- Agree on a return time or fare with your tuk-tuk or moto driver before you set off, since there may be no taxi waiting when you come off the water
+- Bring a change of clothes, because you will get wet, and wear a life jacket if you are not a strong swimmer
+- Carry water for the paddle
+- Go on a weekday morning if you want the water to yourself, since even modest weekend traffic from other travelers can break the stillness
 
-The mistake most visitors make is trying to combine this with too many other stops in one rushed loop. Give it its own slow half hour rather than squeezing it between a pepper farm and a cave temple.
+The mistake most visitors make is trying to combine this with too many other stops in one rushed loop. Give it its own slow hour or two rather than squeezing it between a pepper farm and a cave temple.
 
-There's no fee to walk through, and no formal hours to work around. It's an open stretch of road, not a gated attraction. That said, conditions and access can shift with weather or local development, so it's worth asking current guesthouse staff or your driver whether the road is passable before you set out, especially after heavy rain.
+Conditions can shift with weather or local development, so ask guesthouse staff about the water before you set out, especially after heavy rain.
 
 ## Nearby to pair it with
 

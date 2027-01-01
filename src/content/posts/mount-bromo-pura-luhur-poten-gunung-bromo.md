@@ -42,7 +42,7 @@ tags:
 quickAnswer: Pura Luhur Poten Gunung Bromo is the Hindu temple sitting alone on the Sea of Sand at the foot of Mount Bromo, in Ngadisari, Probolinggo, East Java. It's a quick stop on most sunrise jeep trips rather than a destination on its own, so it stays quiet even when the viewpoints are crowded. It fills up once a year, for the Yadnya Kasada ritual, but the park has closed the whole caldera to tourists on those days in recent years.
 faq:
   - q: Do you need a ticket to enter Pura Luhur Poten?
-    a: There's no separate ticket for the temple itself; it sits on open ground within the Bromo Tengger Semeru National Park, which you'll already have paid an entrance fee for at the park gate.
+    a: There's no separate ticket for the temple itself; it sits on open ground within the Bromo Tengger Semeru National Park, whose entrance ticket you buy online in advance, because none is sold at the park gate.
   - q: How long should I spend at the temple?
     a: '10 to 15 minutes is plenty. The crater steps further on are closed for now: since the eruption of 5 November 2026 nobody may go within 1 km of the crater.'
   - q: When is Yadnya Kasada held?
@@ -52,7 +52,7 @@ faq:
   - q: What should I wear or bring?
     a: Closed shoes for the loose volcanic sand, a scarf for windblown dust, and your own water, since there's no shade or vendors at the temple itself.
 aiGenerated: true
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
 
 Most people crossing the Sea of Sand have their eyes on the volcano, and they barely register the temple until they're almost on top of it. Pura Luhur Poten sits by itself on the grey volcanic plain, walled in black stone, with the cone of Bromo smoking gently behind it. There's no village around it, no row of stalls pressing in. Just sand, wind, and a temple that looks like it grew out of the ash rather than being built on it.
@@ -96,6 +96,6 @@ Jeeps and horses are the two ways most people cross it since walking the full di
 
 ## Planning the rest of your stop
 
-Most itineraries here run on a single pass: sunrise viewpoint, then the drive across the Sea of Sand past the temple, all before the heat and crowds build. Give the temple itself ten to fifteen minutes. It has no ticket booth of its own, but the park admits day visitors only from midnight to 5pm.
+Most itineraries here run on a single pass: sunrise viewpoint, then the drive across the Sea of Sand past the temple, all before the heat and crowds build. Give the temple itself ten to fifteen minutes. It has no ticket booth of its own, so book the park ticket online before you come. The park admits day visitors only from midnight to 5pm, and it closes the caldera for some days a year, so check its notices before you fix your dates.
 
 Private cars aren't allowed onto the Sea of Sand, so most travelers book a jeep package that already includes this stretch. If you walk in from Cemoro Lawang, download a map first, since phone signal on the sand is patchy.

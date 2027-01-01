@@ -1,6 +1,6 @@
 ---
 title: 'National Museum of the Philippines: Bohol Travel Guide'
-description: The National Museum of the Philippines – Bohol occupies the old Capitol building in Poblacion, Tagbilaran City, open daily 9am–6pm. 4.6★ (432 reviews). What visitors say, hours, and tips.
+description: The National Museum of the Philippines – Bohol occupies the old Capitol building in Poblacion, Tagbilaran City. 4.6★ (432 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Bohol
 category: attraction
@@ -17,25 +17,14 @@ heroImage:
 place:
   id: ChIJF-YN6rBNqjMRUJ7NFzwG0bw
   name: National Museum of the Philippines - Bohol
-  address: >-
-    Old Capitol Complex, Carlos P. Garcia Avenue, corner J.S. Torralba St,
-    Poblacion, Tagbilaran City, Bohol, Philippines
+  address: Old Capitol Complex, Carlos P. Garcia Avenue, corner J.S. Torralba St, Poblacion, Tagbilaran City, Bohol, Philippines
   rating: 4.6
   userRatingsTotal: 432
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=13605662804430134864&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=13605662804430134864&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 9.640203
   lng: 123.8564854
   phone: +63 38 501 9166
-  openingHours:
-    - 'Monday: 9:00 AM – 6:00 PM'
-    - 'Tuesday: 9:00 AM – 6:00 PM'
-    - 'Wednesday: 9:00 AM – 6:00 PM'
-    - 'Thursday: 9:00 AM – 6:00 PM'
-    - 'Friday: 9:00 AM – 6:00 PM'
-    - 'Saturday: 9:00 AM – 6:00 PM'
-    - 'Sunday: 9:00 AM – 6:00 PM'
   busyness:
     updated: 2026-08-18T00:00:00.000Z
     weekendQuiet:
@@ -48,37 +37,25 @@ place:
       - 15
       - 16
     venueId: ven_77623047777a464e374a55524d6a714e4272364e592d464a496843
+  hoursOmitted: Published hours differ, see the guide
 tags:
   - bohol
   - museum
-quickAnswer: The National Museum of the Philippines – Bohol occupies the old Capitol building in Poblacion, Tagbilaran City, open daily 9am–6pm. It's a compact, well-curated stop covering Bohol's archaeology, ethnography and art. Plan on an hour or so. Weekends are calmest 9am–10am and 1pm–3pm, so avoid the 3–5pm crush if you can.
+quickAnswer: The National Museum of the Philippines – Bohol occupies the old Capitol building in Poblacion, Tagbilaran City. Published hours differ, so go Tuesday to Sunday between 9am and 5pm. It's a compact, well-curated stop covering Bohol's archaeology, ethnography and art. Plan on an hour or so. Weekends are calmest 9am–10am and 1pm–3pm, so avoid the 3–5pm crush if you can.
 faq:
   - q: How much does it cost to enter?
-    a: >-
-      Admission fees for Philippine national museums change from time to time,
-      so check the official National Museum website or ask at the entrance for
-      the current rate before you go.
+    a: Admission to the museum is free.
   - q: How long should I spend at the museum?
-    a: >-
-      Most visitors are comfortably done in an hour to ninety minutes, since
-      it's a compact, focused museum rather than a sprawling one.
+    a: Most visitors are comfortably done in an hour to ninety minutes, since it's a compact, focused museum rather than a sprawling one.
   - q: When is the quietest time to visit?
-    a: >-
-      On weekends, 9am to 10am and 1pm to 3pm are the calmer windows based on
-      typical visitor patterns. Try to avoid 3pm to 5pm on Saturday and Sunday,
-      when it gets busiest.
+    a: On weekends, 9am to 10am and 1pm to 3pm are the calmer windows based on typical visitor patterns. Try to avoid 3pm to 5pm on Saturday and Sunday, when it gets busiest.
   - q: Is it open every day?
-    a: >-
-      Yes, it's open daily from 9am to 6pm, including weekends, with no separate
-      closing day to plan around.
+    a: Published hours differ. The National Museum's booking page gives 9am to 6pm every day, while a 2023 notice from the museum gives Tuesdays to Sundays, 9am to 5pm. Both cover Tuesday to Sunday, 9am to 5pm.
   - q: What's nearby if I want to combine this with other sights?
-    a: >-
-      It's in central Tagbilaran, close to Plaza Rizal, the Dagohoy Monument,
-      and the city pier, and it works well as a morning stop before heading
-      inland to the Chocolate Hills or Loboc River.
+    a: It's in central Tagbilaran, close to Plaza Rizal, the Dagohoy Monument, and the city pier, and it works well as a morning stop before heading inland to the Chocolate Hills or Loboc River.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-28'
+updatedDate: '2027-01-02'
 ---
 You spot the building before you spot the sign: a squat, colonial-era capitol with thick columns and a wide staircase, the kind of structure that used to run a province and now quietly houses its story instead. That's the National Museum of the Philippines – Bohol, tucked into the Old Capitol Complex on Carlos P. Garcia Avenue in Tagbilaran City's Poblacion district.
 
@@ -109,17 +86,17 @@ Labels are in English and Filipino, and the pacing feels more like a well-organi
 
 ## When to go
 
-The museum is open daily from 9am to 6pm, so there's no early-closing day to plan around here, a rarity worth appreciating.
+Published hours differ, including on whether the museum opens on Mondays, so the safe choice is Tuesday to Sunday between 9am and 5pm.
 
-If you're visiting on a weekend, aim for the 9am–10am or 1pm–3pm windows, which the foot-traffic forecast shows are the calmer stretches. Try to avoid rolling in between 3pm and 5pm on Saturday or Sunday, when visitor numbers climb toward the day's peak.
+If you're visiting on a weekend, aim for the 9am–10am or 1pm–3pm windows, which are the calmer stretches. Try to avoid rolling in between 3pm and 5pm on Saturday or Sunday, when visitor numbers climb toward the day's peak.
 
-Weekday mornings tend to be a safe, unhurried bet if your itinerary allows it.
+Tuesday to Friday mornings tend to be a safe, unhurried bet if your itinerary allows it.
 
 ## How to visit like a local
 
 This is still very much an under-the-radar stop on most Bohol itineraries, which means you can move through it without jostling for space in front of a display case.
 
-- **Check in at the entrance**, follow whatever check-in process the staff have in place, and bring small bills just in case.
+- **Check in at the entrance**, and follow whatever check-in process the staff have in place.
 - **Dress respectfully**. It's a heritage government building, not a beach, so shorts and slippers are fine but swimwear isn't appropriate.
 - **Go slow with the ground-floor architecture**, many visitors rush to the exhibits and miss the building's own restored details.
 - **Ask the staff**, attendants are often happy to point out which galleries are new or being rotated, since not everything is signposted from the entrance.

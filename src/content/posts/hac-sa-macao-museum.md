@@ -36,20 +36,21 @@ place:
 tags:
   - macau peninsula
   - museum
-quickAnswer: "The Macao Museum sits inside Mount Fortress (Fortaleza do Monte) on the Macau Peninsula, right above the Ruins of St. Paul's. The museum opens 10am to 6pm Tuesday to Sunday and is closed Mondays, so plan on 1.5 to 2 hours, then walk out onto the fort's cannon terraces for the view."
+quickAnswer: The Macao Museum sits inside Mount Fortress (Fortaleza do Monte) on the Macau Peninsula, right above the Ruins of St. Paul's. The museum opens 10am to 6pm Tuesday to Sunday and is closed Mondays unless Monday is a public holiday, so plan on 1.5 to 2 hours, then walk out onto the fort's cannon terraces for the view.
 faq:
-  - q: "Where exactly is the Macao Museum?"
-    a: "At 112 Praceta do Museu de Macau, inside Mount Fortress on the Macau Peninsula, beside the Ruins of St. Paul's."
-  - q: "When is the Macao Museum open?"
-    a: "Tuesday to Sunday, 10am to 6pm. It is closed all day Monday. Arriving at 10am usually puts you ahead of the midday crowds at St. Paul's below."
-  - q: "How long should I spend there?"
-    a: "Allow 1.5 to 2 hours for the three gallery levels. Add 20 to 30 minutes for the cannon terraces and views on top of Mount Fortress."
-  - q: "How do I get to the museum?"
-    a: "Walk from Senado Square to the Ruins of St. Paul's in about ten minutes, then climb the path to the fort's gate. Escalators on the eastern side of the hill make the climb easier. Buses on Avenida de Almeida Ribeiro stop near Senado Square."
-  - q: "What else is nearby?"
-    a: "The Ruins of St. Paul's and Na Tcha Temple are at the foot of the hill. St. Dominic's Church, Senado Square and the Leal Senado Building are a short walk downhill."
+  - q: Where exactly is the Macao Museum?
+    a: At 112 Praceta do Museu de Macau, inside Mount Fortress on the Macau Peninsula, beside the Ruins of St. Paul's.
+  - q: When is the Macao Museum open?
+    a: Tuesday to Sunday, 10am to 6pm, with last admission at 5:30pm. It is closed on Mondays unless Monday is a public holiday. Arriving at 10am usually puts you ahead of the midday crowds at St. Paul's below.
+  - q: How long should I spend there?
+    a: Allow 1.5 to 2 hours for the three gallery levels. Add 20 to 30 minutes for the cannon terraces and views on top of Mount Fortress.
+  - q: How do I get to the museum?
+    a: Walk from Senado Square to the Ruins of St. Paul's in about ten minutes, then climb the path to the fort's gate. Escalators on the eastern side of the hill make the climb easier. Buses on Avenida de Almeida Ribeiro stop near Senado Square.
+  - q: What else is nearby?
+    a: The Ruins of St. Paul's and Na Tcha Temple are at the foot of the hill. St. Dominic's Church, Senado Square and the Leal Senado Building are a short walk downhill.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## A museum built into a fortress
 
@@ -88,7 +89,7 @@ From Senado Square, the walk to St. Paul's along Rua de São Paulo and the lanes
 Most tour groups stop at the ruins, take their photos and turn back down the hill. The museum, a few minutes' climb higher, gets a fraction of that traffic. That makes it one of the quieter cultural stops in the historic centre. A few ways to make the most of that quiet:
 
 - **Go in the morning.** Doors open at 10am. Arriving at opening usually puts you ahead of the midday rush on the steps below.
-- **Skip Mondays.** The museum is closed all day Monday. It is open the same hours, 10am to 6pm, every other day, weekends included.
+- **Check Mondays.** The museum is closed on Mondays unless it is a public holiday. It is open 10am to 6pm on the other days, weekends included.
 - **Do the museum first, the ruins second.** Afterwards, walk down past the facade instead of fighting your way up through it.
 - **Have the right money.** Macau's currency is the pataca, but Hong Kong dollars are widely accepted. Current ticket details are posted at the entrance counter and on the official museum website. Check there before you go and don't rely on figures you've read elsewhere.
 - **Keep your voice down underground.** The galleries are enclosed and sound carries, so people tend to talk quietly.

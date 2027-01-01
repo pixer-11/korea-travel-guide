@@ -67,7 +67,7 @@ faq:
     a: It sits about 20 minutes north of Kenting town along the coast road, so many visitors pair it with a beach stop or continue on to Kenting's main strip afterward.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Why this place, not just another aquarium
@@ -92,7 +92,7 @@ Start with the Coral Kingdom hall, where the reef tank glows blue-green and parr
 
 The main draw is the underwater tunnel, a long acrylic corridor where sharks and rays glide overhead while schools of silver fish wheel around you in tight, synchronized turns. It's one of the longer viewing tunnels of its kind in Asia, and the crowd naturally slows to a shuffle here, phones up, necks craned.
 
-The polar section of Waters of the World is the surprise. Penguins waddle behind glass in a chilled room that hits you with a wall of cold air the moment you step in, a deliberate contrast after the humid tropical halls. Beluga-adjacent and polar fish displays round this section out.
+The polar section of Waters of the World is the surprise. Penguins waddle behind glass in a chilled room that hits you with a wall of cold air the moment you step in, a deliberate contrast after the humid tropical halls.
 
 Don't skip the 3-D theater if it's running a show during your visit. It's included in most ticket options and gives your legs a break partway through.
 

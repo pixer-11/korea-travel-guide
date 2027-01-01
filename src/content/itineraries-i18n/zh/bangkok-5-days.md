@@ -2,7 +2,7 @@
 lang: zh
 slug: bangkok-5-days
 sourceHash: 13e8746593157a0bd31dc6bf0b3a5cd3501a39e0
-sourceText: 66b684da7451f233515508455552d3057fb59399
+sourceText: 80c84d478f9b2572329f5f1f0f6629bc98a7d4f4
 title: 曼谷五日游:寺庙、市场、天台与花园
 description: 游览曼谷大皇宫和河畔寺庙，从玻璃地板观景台俯瞰城市，再沿着耀华力路尝遍街头小吃。留一个周末上午逛恰图恰市场，再找个下午去九世皇公园漫步。
 quickAnswer: 第一天参观大皇宫和卧佛，再渡河去郑王庙。第二天游览水族馆和King Power Mahanakhon，去The NORM喝一杯，再到Piscari吃晚餐。第三天一早逛孔堤市场，天黑后去唐人街尝尝街头小吃。第四天上午逛恰图恰市场，下午参观金·汤普森之家博物馆，再去天台泳池酒吧看日落。第五天在Song Wat附近喝咖啡，去九世皇公园散步，晚上到艾卡迈用餐。
@@ -35,7 +35,7 @@ whys:
   bangkok-sea-life-bangkok-ocean-world: 从BTS暹罗站出来，去暹罗百丽宫地下的水族馆。上午穿过玻璃隧道，慢慢看鲨鱼和鳐鱼游来游去。
   bangkok-king-power-mahanakhon: 上午在暹罗百丽宫地下看完水族馆，下午换个角度，站上是隆高空的玻璃地板。天气晴朗时，可以先饱览曼谷市景，再步行去The NORM。
   bangkok-saladaeng: 晚饭前先到42楼喝一杯，看看城市天际线。走过不同主题的区域时，还可以留意一下Fritz Hansen的家具。
-  bangkok-piscari: 提前订好天台的晚餐座位，在The NORM喝完一杯就可以过来。点几道地中海风味的菜一起分享，比如烤章鱼和腌海鳟鱼。
+  bangkok-piscari: 提前订好天台的晚餐座位，在The NORM喝完一杯就可以过来。点几道地中海风味的菜一起分享。
   bangkok-khlong-toei-market: 清早来，生鲜摊位已经忙起来了，过道里却还不算挤。从MRT诗丽吉王后国家会议中心站往南走一小段就到市场。
   bangkok-earth-house-restaurant-wine-bar: 逛完市场，下午坐下来尝尝以蔬菜为主的菜肴。去Treehouse咖啡馆之前，时间足够慢慢吃顿饭。
   bangkok-treehouse-cafe-bar: 从Earth House走过来，正好坐在藤蔓和串灯下喝杯咖啡歇歇脚。下午来还能避开晚上的客流高峰。

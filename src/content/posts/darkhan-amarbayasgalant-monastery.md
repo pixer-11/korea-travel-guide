@@ -42,10 +42,11 @@ faq:
     a: Ritual schedules affect which halls are open. Check with your driver, guesthouse or the monastery before you set off.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## A Walled City in an Empty Valley
 
-The walls come into view long before anything else. Amarbayasgalant sits alone on the floor of the Iven Valley, below Mount Bürengiin Nuruu. Its symmetrical compound faces south across open grassland, and there are no other buildings to compete with it.
+The walls come into view long before anything else. Amarbayasgalant sits alone on the floor of the Iven Valley, below Mount Büren-Khaan. Its symmetrical compound faces south across open grassland, and there are no other buildings to compete with it.
 
 The Yongzheng Emperor of the Qing dynasty commissioned it in 1727 to honour Zanabazar, Mongolia's first Bogd Gegeen. Zanabazar was a revered sculptor and spiritual leader. Today a number of temples survive inside the walls, out of a much larger original layout. Many halls were destroyed during the 1937 purges, and the complex was restored in the decades that followed.
 

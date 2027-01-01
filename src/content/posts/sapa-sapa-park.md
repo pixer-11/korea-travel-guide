@@ -78,7 +78,7 @@ faq:
   - q: What else is nearby?
     a: Sapa Lake, Sapa Stone Church, and the central market are all within walking distance, making it easy to combine into one town loop.
 aiGenerated: true
-updatedDate: '2026-11-16'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -107,7 +107,7 @@ There's no metro or bus line to worry about, Sapa is a hill town, and everything
 
 ## When to go
 
-Because it's rated under-the-radar rather than a major draw, you won't fight crowds here the way you might at Sapa's viewpoints or the cable car station. Still, timing shapes the experience.
+Because it's not a major draw, you won't fight crowds here the way you might at Sapa's viewpoints or the cable car station. Still, timing shapes the experience.
 
 Weekday mornings tend to be the quietest, worth choosing if you want the benches to yourself. Weekend evenings tend to draw the biggest crowds, as locals and tourists gather after dinner.
 

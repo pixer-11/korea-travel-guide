@@ -1,40 +1,40 @@
 ---
 lang: es
 slug: causeway-bay-tin-hau-temple-causeway-bay
-srcHash: '2f6066bbed42'
+srcHash: '1a5867da6af3'
 title: 'Templo de Tin Hau: Guía de Viaje de Causeway Bay (4.0★)'
-description: 'El templo de Tin Hau está en Tin Hau Temple Road, a poca distancia a pie del bullicio comercial de Causeway Bay, y abre todos los días de 9:00 a 16:00. 4.0★ (330 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El templo de Tin Hau está en Tin Hau Temple Road, a poca distancia a pie del bullicio comercial de Causeway Bay, y abre todos los días de 9:00 a 16:00. El momento de mayor calma es justo a la apertura, entre las 9:00 y las 10:00, antes de que el humo del incienso se espese y lleguen los visitantes del fin de semana entre las 11:00 y las 15:00. Basta con 20-30 minutos, ya que se trata de un pequeño santuario de barrio y no de un gran complejo.
+description: 'El templo de Tin Hau está en Tin Hau Temple Road, a poca distancia a pie del bullicio comercial de Causeway Bay. 4.0★ (330 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El templo de Tin Hau está en Tin Hau Temple Road, a poca distancia a pie del bullicio comercial de Causeway Bay. El momento de mayor calma es entre las 9:00 y las 10:00, antes de que el humo del incienso se espese y lleguen los visitantes del fin de semana entre las 11:00 y las 15:00. Basta con 20-30 minutos, ya que se trata de un pequeño santuario de barrio y no de un gran complejo.
 faq:
   - q: ¿Cómo se llega al templo de Tin Hau en Causeway Bay?
-    a: 'Tome la Island Line del MTR hasta la estación de Tin Hau y use la salida A2: el templo, en Tin Hau Temple Road, queda a unos dos minutos a pie desde allí.'
+    a: Tome la Island Line del MTR hasta la estación de Tin Hau y consulte allí el plano de salidas para ir hacia Tin Hau Temple Road. El templo queda a un corto paseo.
   - q: ¿Cuál es el horario de apertura?
-    a: El templo abre todos los días de 9:00 a 16:00. No hay acceso por la tarde-noche, así que conviene planear la visita dentro de ese horario.
+    a: 'Los horarios publicados no coinciden: la Oficina de Antigüedades y Monumentos (Antiquities and Monuments Office) indica de 8:00 a 17:00 todos los días, así que lo más seguro es ir entre las 9:00 y las 16:00.'
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Justo a la apertura, entre las 9:00 y las 10:00, tanto entre semana como los fines de semana. Los fines de semana se llena más entre las 11:00 y las 15:00, así que conviene evitar ese tramo si se busca una visita más tranquila.
+    a: De 9:00 a 10:00, tanto entre semana como los fines de semana. Los fines de semana se llena más entre las 11:00 y las 15:00, así que conviene evitar ese tramo si se busca una visita más tranquila.
   - q: ¿Hay que pagar entrada?
     a: No, la entrada es gratuita. Hay pequeñas cajas de donativos disponibles por si desea encender incienso o dejar una ofrenda.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: La mayoría de los visitantes pasa entre 20 y 30 minutos. Es un templo pequeño de una sola sala, no un complejo extenso, por lo que resulta fácil combinarlo con una visita al cercano Victoria Park.
+    a: La mayoría de los visitantes pasa entre 20 y 30 minutos. Es un templo pequeño de dos salas principales y dos salas laterales, no un complejo extenso, por lo que resulta fácil combinarlo con una visita al cercano Victoria Park.
 ---
 
 ## Por qué ir
 
 Aquí se viene en busca de contraste, no de grandeza. Basta cruzar una pequeña puerta para dejar atrás las calles congestionadas de Causeway Bay y sentir que el ruido desaparece casi de inmediato.
 
-El templo en sí es modesto: un santuario de una sola sala con siglos de antigüedad, dedicado a Tin Hau, la diosa taoísta del mar. Las comunidades pesqueras rendían culto aquí cuando este tramo de Causeway Bay todavía era costa, mucho antes de que la recuperación de tierras hiciera retroceder el agua y se levantaran los rascacielos.
+El templo en sí es modesto: un edificio de dos salas con siglos de antigüedad, dedicado a Tin Hau, la diosa taoísta del mar. Las comunidades pesqueras rendían culto aquí cuando este tramo de Causeway Bay todavía era costa, mucho antes de que la recuperación de tierras hiciera retroceder el agua y se levantaran los rascacielos.
 
 De los aleros cuelgan farolillos rojos. Del techo penden espirales de incienso tan gruesas como platos de mesa, que arden lentamente durante días y dejan caer la ceniza en volutas perezosas.
 
 ## Cómo llegar
 
-El templo da nombre a la estación de MTR Tin Hau, en la Island Line, una parada al este de la estación de Causeway Bay. La salida A2 lo deja prácticamente en Tin Hau Temple Road.
+El templo da nombre a la estación de MTR Tin Hau, en la Island Line, una parada al este de la estación de Causeway Bay. Consulte el plano de salidas de la estación para ir hacia Tin Hau Temple Road.
 
-Desde allí hay dos minutos a pie. Busque el templo a lo largo de Tin Hau Temple Road: está encajado en la planta baja de un bloque residencial, fácil de pasar por alto si no se está atento al humo de incienso que flota sobre la entrada.
+Desde la estación es un corto paseo. Busque el templo a lo largo de Tin Hau Temple Road.
 
 ## Qué verá en el interior
 
-Por dentro, la distribución es compacta: un altar principal dedicado a Tin Hau, flanqueado por santuarios más pequeños a otras deidades populares, entre ellas Guan Yin y el Dios de la Tierra, presencias habituales en los templos locales de Hong Kong.
+Por dentro, la distribución es compacta: la sala principal tiene altares dedicados a Tin Hau, a Bao Kung (el juez Bao) y al Dios de la Riqueza.
 
 Fieles de edad avanzada acuden a encender varillas de incienso, hacer tres reverencias y dejar pequeñas ofrendas de fruta o flores. Cerca de la entrada, palos de la fortuna repiquetean en cubiletes de madera para quienes buscan orientación.
 
@@ -42,9 +42,9 @@ El aire lleva el olor resinoso y particular del incienso de sándalo mezclado co
 
 ## Cuándo ir
 
-El horario de apertura es de 9:00 a 16:00 todos los días, así que conviene planear la visita dentro de ese margen, ya que no hay acceso por la tarde-noche.
+Los horarios de apertura publicados no coinciden, así que conviene planear la llegada entre las 9:00 y las 16:00.
 
-El tramo más tranquilo es justo al abrir, entre las 9:00 y las 10:00, tanto entre semana como los fines de semana. En ese momento el patio queda prácticamente para uno solo, con apenas un puñado de fieles habituales atendiendo el altar.
+El tramo más tranquilo es entre las 9:00 y las 10:00, tanto entre semana como los fines de semana. En ese momento el patio queda prácticamente para uno solo, con apenas un puñado de fieles habituales atendiendo el altar.
 
 El templo se anima a media mañana y hasta bien entrada la tarde, cuando coinciden fieles locales y visitantes curiosos. Si busca fotos sin gente, llegue antes de las 10:00.
 
@@ -52,7 +52,7 @@ El templo se anima a media mañana y hasta bien entrada la tarde, cuando coincid
 
 El templo de Tin Hau combina bien con un recorrido matutino más pausado antes de sumergirse en el ajetreo comercial de Causeway Bay.
 
-- Victoria Park: el parque más grande de Hong Kong, a cinco minutos a pie hacia el sur, ideal para sentarse en un banco y tomar un café después del templo.
+- Victoria Park: el parque más grande de Hong Kong, a un corto paseo hacia el oeste, ideal para sentarse en un banco y tomar un café después del templo.
 - La zona comercial de Causeway Bay: Times Square y los grandes almacenes SOGO, a diez minutos, para disfrutar el contraste entre lo antiguo y lo moderno.
 - Noon Day Gun: a un breve trayecto en taxi, un peculiar cañón de la era colonial que dispara todos los días al mediodía.
 

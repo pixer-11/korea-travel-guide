@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guilin-xijie-pedestrian-street
-srcHash: 'b9821228021b'
+srcHash: '6886829255f6'
 title: 'Calle Peatonal Xijie: Guía de Viaje de Guilin (4.1★)'
 description: 'Xijie (calle Oeste) es el antiguo núcleo peatonal de Yangshuo: un callejón empedrado de fachadas de las dinastías Ming y Qing convertidas en cafés, bares y puestos de artesanía, encajado entre el río Li y los picos kársticos. 4.1★ (259 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Xijie (calle Oeste) es el antiguo núcleo peatonal de Yangshuo: un callejón empedrado de fachadas de las dinastías Ming y Qing convertidas en cafés, bares y puestos de artesanía, encajado entre el río Li y los picos kársticos. En realidad pertenece al condado de Yangshuo, dentro del área metropolitana de Guilin, a una hora u hora y media en autobús o coche desde la ciudad de Guilin. Calcula entre 2 y 3 horas tranquilas, más si te quedas a tomar una cerveza junto al río al atardecer.'
@@ -35,7 +35,7 @@ Desde allí, un paseo de 10 a 15 minutos o un taxi corto llevan hasta la propia 
 La calle en sí es la atracción principal: lo mejor es pasear sin prisa, más que ir marcando lugares de una lista.
 
 - Fachadas comerciales de las dinastías Ming y Qing, hoy ocupadas por tiendas en lugar de museos
-- Terrazas junto al río Li, en el extremo sur de la calle, con los picos kársticos como telón de fondo
+- Terrazas junto al río Li, en el extremo este de la calle, con los picos kársticos como telón de fondo
 - Bocados locales como el pescado a la cerveza (啤酒鱼) y los fideos de arroz rellenos, que se venden en pequeños puestos
 - Puestos de artesanía y textiles con batik, bordados y caligrafía
 - Bares y cafés que ocupan los pisos superiores, muchos con balcones sobre el ir y venir de los peatones
@@ -62,4 +62,4 @@ Antes de ir, confirma los horarios actuales de las tiendas y restaurantes que te
 
 ## Cerca de allí
 
-Una vez termines con Xijie, el verdadero atractivo es el campo de Yangshuo. Alquila una bicicleta y sal hacia Moon Hill o hacia las terrazas de arroz junto al río Yulong; ambos lugares están a 30-40 minutos de distancia. Los embarcaderos del río Li, cerca del final de la calle, son también punto de salida o de llegada de muchos cruceros de regreso hacia Guilin, así que Xijie funciona bien como remate de un día más largo, más que como una excursión aparte.
+Una vez termines con Xijie, el verdadero atractivo es el campo de Yangshuo. Alquila una bicicleta y sal hacia Moon Hill o hacia los arrozales junto al río Yulong; ambos lugares están a 30-40 minutos de distancia. Los embarcaderos del río Li, cerca del final de la calle, son también punto de salida o de llegada de muchos cruceros de regreso hacia Guilin, así que Xijie funciona bien como remate de un día más largo, más que como una excursión aparte.

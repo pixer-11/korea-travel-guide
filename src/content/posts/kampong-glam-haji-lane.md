@@ -42,18 +42,19 @@ tags:
   - "old quarter"
 quickAnswer: "Haji Lane is a narrow, mural-covered lane of two-storey shophouses in Kampong Glam, Singapore, a short walk from Bugis MRT and one block from Sultan Mosque. The lane itself is open 24 hours, but plan on late morning for the shops and photos, then come back after dark for the bars. An hour covers it; give it half a day if you add Arab Street, Bussorah Street and the mosque."
 faq:
-  - q: "What is the nearest MRT station to Haji Lane?"
-    a: "Bugis Station, on the East-West and Downtown Lines, is about a ten-minute walk. Nicoll Highway Station on the Circle Line is another option from the Beach Road side."
-  - q: "Is Haji Lane open at night?"
-    a: "Yes. It's a public street and accessible 24 hours. Each shop and bar sets its own hours, though: boutiques generally open from late morning, and the bars are livelier in the evening."
-  - q: "How long should I spend at Haji Lane?"
-    a: "About an hour for the lane itself. Allow half a day if you combine it with Sultan Mosque, Bussorah Street, Arab Street and the Malay Heritage Centre."
-  - q: "When is the best time to photograph the murals?"
-    a: "Early in the day, before most shops open. You'll find fewer people in your shots, and the painted shutters are still down."
-  - q: "Can I visit Sultan Mosque on the same trip?"
-    a: "Yes, it's a couple of minutes' walk away. Dress modestly (robes are lent at the entrance) and check the mosque's official site for visiting times, which pause around prayers, especially on Fridays."
+  - q: What is the nearest MRT station to Haji Lane?
+    a: Bugis Station, on the East-West and Downtown Lines, is about a ten-minute walk. Nicoll Highway Station on the Circle Line is another option from the Beach Road side.
+  - q: Is Haji Lane open at night?
+    a: 'Yes. It''s a public street and accessible 24 hours. Each shop and bar sets its own hours, though: boutiques generally open from late morning, and the bars are livelier in the evening.'
+  - q: How long should I spend at Haji Lane?
+    a: About an hour for the lane itself. Allow half a day if you combine it with Sultan Mosque, Bussorah Street, Arab Street and the Malay Heritage Centre.
+  - q: When is the best time to photograph the murals?
+    a: Early in the day, before most shops open. You'll find fewer people in your shots, and the painted shutters are still down.
+  - q: Can I visit Sultan Mosque on the same trip?
+    a: Yes, it's a couple of minutes' walk away. Dress modestly (robes are lent at the entrance). Walk-in visits run Saturday to Thursday, 10am to 12pm and 2pm to 4pm, and the mosque is closed to visitors on Fridays.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## A lane barely wider than a delivery van
@@ -92,7 +93,7 @@ The lane is small, and the people who work here deal with cameras all day. A few
 - **Paying is easy.** Cards, contactless and PayNow-style QR codes are common in Singapore. Carry a little cash for the smallest shops.
 - **Don't tip.** It isn't customary here. Many sit-down places add a service charge to the bill.
 
-Kampong Glam is still a Muslim neighbourhood with a working mosque at its centre. Dress for that if you plan to step inside Sultan Mosque. The mosque lends robes at the entrance, and visitor hours pause around prayer times, especially at midday on Friday. Its official site lists the current visiting times.
+Kampong Glam is still a Muslim neighbourhood with a working mosque at its centre. Dress for that if you plan to step inside Sultan Mosque. The mosque lends robes at the entrance. Walk-in visits run Saturday to Thursday, 10am to 12pm and 2pm to 4pm, with none on Fridays.
 
 ## Around the corner in Kampong Glam
 
@@ -101,8 +102,8 @@ Haji Lane makes more sense as part of a loop through the district.
 - **Sultan Mosque (Masjid Sultan):** the golden-domed mosque at the end of Bussorah Street, the heart of the quarter's history.
 - **Bussorah Street:** a palm-lined pedestrian street with a direct view of the mosque's domes.
 - **Arab Street:** textile, batik and carpet shops, one block over.
-- **Malay Heritage Centre:** housed in the former Istana Kampong Gelam, the old sultan's palace.
+- **Malay Heritage Centre:** housed in the former Istana Kampong Gelam, the old sultan's palace (closed on Mondays).
 - **North Bridge Road:** long-running eateries known for murtabak and biryani, facing the mosque.
 - **Bali Lane:** a smaller, quieter lane close by with a similar shophouse scale.
 
-An easy plan is a late-morning walk down Haji Lane, lunch on North Bridge Road, the mosque and heritage centre in the afternoon, then back to the lane for an evening drink.
+An easy plan is a late-morning walk down Haji Lane, lunch on North Bridge Road, the mosque (by 4pm, not on a Friday) and the heritage centre (not on a Monday) in the afternoon, then back to the lane for an evening drink.

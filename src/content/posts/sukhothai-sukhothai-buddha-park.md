@@ -1,6 +1,6 @@
 ---
 title: 'Sukhothai Buddha Park: Travel Guide (4.5★)'
-description: Sukhothai Buddha Park is a quiet, gently overgrown compound of Buddha statues on Soi Si Sukho, open daily 6am–6pm, that most visitors pair with a bike ride around the nearby Sukhothai Historical Park. 4.5★ (167 reviews). What visitors say, hours, and tips.
+description: Sukhothai Buddha Park is a quiet, gently overgrown compound of Buddha statues on Soi Si Sukho, open daily 6am–6pm, in the modern town, about 12 km from Sukhothai Historical Park. 4.5★ (167 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Sukhothai
 category: attraction
@@ -50,16 +50,10 @@ place:
 tags:
   - sukhothai
   - top attraction
-quickAnswer: >-
-  Sukhothai Buddha Park is a quiet, gently overgrown compound of Buddha statues
-  on Soi Si Sukho, open daily 6am–6pm, that most visitors pair with a bike ride
-  around the nearby Sukhothai Historical Park. Go on a weekday between 11am and
-  3pm for near-total solitude, or on weekends after 2pm — the early morning
-  hours before noon on Saturday and Sunday draw the biggest crowds. Budget 45
-  minutes to an hour, and bring water since shade is limited.
+quickAnswer: Sukhothai Buddha Park is a quiet, gently overgrown compound of Buddha statues on Soi Si Sukho, open daily 6am–6pm, in the modern town, about 12 km from Sukhothai Historical Park. Go on a weekday between 11am and 3pm for near-total solitude, or on weekends after 2pm — the early morning hours before noon on Saturday and Sunday draw the biggest crowds. Budget 45 minutes to an hour, and bring water since shade is limited.
 faq:
   - q: How do I get to Sukhothai Buddha Park?
-    a: It's a short scooter or bicycle ride from Sukhothai's old town at 30 Soi Si Sukho, Tambon Thani. There's no train station nearby; most travelers arrive in Sukhothai by bus from Bangkok, Chiang Mai, or Phitsanulok.
+    a: It's at 30 Soi Si Sukho, Tambon Thani, in the modern town of Sukhothai, about 12 km from the old city. There's no train station nearby; most travelers arrive in Sukhothai by bus from Bangkok, Chiang Mai, or Phitsanulok.
   - q: What are the opening hours?
     a: The park is open daily from 6:00 AM to 6:00 PM, with no closing days listed.
   - q: When is the quietest time to visit?
@@ -67,7 +61,7 @@ faq:
   - q: How long should I spend there?
     a: Most visitors spend 45 minutes to an hour walking the grounds at an unhurried pace.
   - q: What else is nearby?
-    a: Sukhothai Historical Park, a UNESCO World Heritage Site with the city's famous temple ruins, is close enough to combine into the same day trip.
+    a: Sukhothai Historical Park, a UNESCO World Heritage Site with the city's famous temple ruins, is about 12 km away, so you can combine the two on the same day.
 aiGenerated: true
 draft: false
 photoless: true
@@ -79,20 +73,20 @@ heroImage:
   focus:
     x: 42
     'y': 35
-updatedDate: '2026-11-22'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-You come here for the quiet, not the crowds. Sukhothai Buddha Park scatters dozens of Buddha images (some seated, some reclining, some worn down to a grey stone silhouette) across an open, semi-wild compound a short ride from the old city walls.
+You come here for the quiet, not the crowds. Sukhothai Buddha Park scatters dozens of Buddha images (some seated, some reclining, some worn down to a grey stone silhouette) across an open, semi-wild compound in the modern town, about 12 km from the old city.
 
 There's no ticket booth barking at you, no tour buses idling in a car park. Just rows of statues under a wide sky, moss creeping up a few pedestals, weeds pushing through cracked paving. It feels less like a polished monument and more like a place time genuinely forgot for a while.
 
 ## Getting there
 
-The park sits at 30 Soi Si Sukho, in Tambon Thani, a few minutes outside Sukhothai's main historical zone. Most visitors reach it by rented bicycle or scooter, the same ones used to explore Sukhothai Historical Park, which lies close enough to combine into one loop.
+The park sits at 30 Soi Si Sukho, in Tambon Thani, part of the modern town of Sukhothai, about 12 km east of the historical park. From elsewhere in the town it is a short ride.
 
-There's no train station nearby; Sukhothai itself is reached by bus from Bangkok, Chiang Mai, or Phitsanulok, with Phitsanulok's airport the closest by air. From central Sukhothai old town, expect a short ride of well under 20 minutes by scooter.
+There's no train station nearby; Sukhothai itself is reached by bus from Bangkok, Chiang Mai, or Phitsanulok, and Sukhothai also has its own airport, north of the town. From the old city, allow for a longer ride.
 
 Roads are flat and easy, so cycling is genuinely pleasant here, no steep hills, just paddy fields and the occasional temple spire on the horizon.
 
@@ -127,4 +121,4 @@ The most common mistake visitors make is treating it as a five-minute add-on bef
 
 ## Nearby
 
-Sukhothai Historical Park, a UNESCO World Heritage Site, is the natural pairing and easily reachable by the same bike or scooter. Combine an early morning at the Buddha Park with a longer afternoon exploring the historical park's temple ruins, moat, and lotus ponds once the day's crowds have thinned out there too.
+Sukhothai Historical Park, a UNESCO World Heritage Site, is the natural pairing. Combine an early morning at the Buddha Park with a longer afternoon exploring the historical park's temple ruins, moat, and lotus ponds once the day's crowds have thinned out there too.

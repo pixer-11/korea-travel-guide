@@ -60,7 +60,7 @@ faq:
     a: "It's a stone-and-timber building from 1913–14, designed by A.M. Calderon as the park's administration building. It's now a National Historic Site of Canada."
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Rubble stone and a steep roof
@@ -111,10 +111,10 @@ Don't skip the lawn outside. The grass in front of the building is where people 
 From here the town is easy to use as a base:
 
 - **Patricia Street**, one block back, has most of the shops and places to eat
-- **Jasper-Yellowhead Museum and Archives**, a short walk up Pyramid Lake Road, covers fur traders, railways and early park history
+- **Jasper-Yellowhead Museum and Archives**, a short walk up Pyramid Lake Road, covers fur traders, railways and early park history (open Thursday to Sunday only from mid-October to mid-May)
 - **Pyramid and Patricia Lakes**, about a ten-minute drive north
 - **Maligne Canyon**, a short drive east, is closed: Parks Canada calls it unsafe because of infrastructure damaged in the 2024 wildfire, so ask at the centre whether it has reopened
-- **Jasper SkyTram**, south of town, for a ride up Whistlers Mountain
+- **Jasper SkyTram**, south of town and the usual ride up Whistlers Mountain, is closed for the 2027 season, and no reopening date has been given
 
 ## Timing your visit through the year
 

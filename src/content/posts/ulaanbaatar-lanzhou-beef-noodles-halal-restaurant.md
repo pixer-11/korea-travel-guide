@@ -56,11 +56,12 @@ heroImage:
   focus:
     x: 50
     'y': 25
+updatedDate: '2027-01-02'
 ---
 
 ## A noodle bowl at the foot of Peace Bridge
 
-Peace Bridge carries Chinggis Avenue over the railway tracks. It is the concrete link between central Ulaanbaatar and the southern districts. It went up in 1958 with Chinese assistance, so a bowl of northwest Chinese noodles at its foot fits the place.
+Peace Bridge carries Chinggis Avenue over the railway tracks. It is the concrete link between central Ulaanbaatar and the southern districts. It was built from 1958 to 1963 with Chinese assistance, so a bowl of northwest Chinese noodles at its foot fits the place.
 
 This restaurant sits at the bridge's Khan-Uul end, in HUD 1st khoroo. It is a small, consistently well rated halal kitchen that most visitors walk straight past. You come for one thing, a bowl of beef noodle soup in the Lanzhou style. Everything else is secondary.
 
@@ -83,8 +84,7 @@ In Ulaanbaatar, a city built on mutton and buuz dumplings, a light, clear broth 
 In the classic style, the dough is hand-pulled to order and you choose the thickness. Whether this kitchen offers the full range is something to check at the counter. The standard Lanzhou options, from thinnest to widest, are:
 
 - **Maoxi (毛细):** hair-thin, cooks in seconds.
-- **Xi (细) and erxi (二细):** thin and medium-thin, the everyday choice.
-- **Sanxi (三细):** a slightly thicker round noodle.
+- **Xi (细), sanxi (三细) and erxi (二细):** thin to medium-thin round noodles, the everyday choices.
 - **Jiuyezi (韭叶):** flat, the width of a chive leaf.
 - **Kuan (宽) and dakuan (大宽):** wide ribbons that hold more chilli oil.
 

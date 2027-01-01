@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: orchard-road-yang-gallery
-srcHash: '3b75bdca65bb'
+srcHash: 'd8f4b13d1c02'
 title: 'YANG Gallery: guía de viaje de Orchard Road'
 description: 'En la planta baja del hotel Voco Orchard (581 Orchard Rd), en el local #01-11, se encuentra YANG Gallery, sobre la célebre Orchard Road de Singapur.'
-quickAnswer: 'En la planta baja del hotel Voco Orchard (581 Orchard Rd), en el local #01-11, se encuentra YANG Gallery, sobre la célebre Orchard Road de Singapur. Abre todos los días de la semana, de 10am–7pm, y recorrerla lleva entre 20–40 minutos. Para llegar, conviene bajarse en la estación de MRT Orchard o en la de Orchard Boulevard y caminar hacia el oeste por la avenida.'
+quickAnswer: 'En la planta baja del hotel Voco Orchard (581 Orchard Rd), en el local #01-11, se encuentra YANG Gallery, sobre la célebre Orchard Road de Singapur. Abre todos los días de la semana, de 10am–7pm, y recorrerla lleva entre 20–40 minutos. Desde la estación de MRT Orchard, camine hacia el oeste por Orchard Road; desde la de Orchard Boulevard, hacia el noreste.'
 faq:
   - q: ¿Dónde se encuentra exactamente YANG Gallery en Orchard Road?
-    a: 'La dirección es 581 Orchard Rd, local #01-11, en la planta baja del Voco Orchard. Queda en el extremo occidental de Orchard Road, enfrente de los centros comerciales Forum The Shopping Mall y Far East Shopping Centre.'
+    a: 'La dirección es 581 Orchard Rd, local #01-11, en la planta baja del Voco Orchard. Queda en el extremo occidental de Orchard Road, al lado del centro comercial Forum The Shopping Mall y cerca de Far East Shopping Centre.'
   - q: ¿Cuál es la estación de MRT más cercana?
     a: Desde la estación Orchard, en las líneas Norte-Sur (North-South) y Thomson-East Coast, hay unos 8–10 minutos a pie en dirección oeste, pasando por delante de Landmark Orchard, el antiguo Wheelock Place. También queda cerca la estación Orchard Boulevard, de la línea Thomson-East Coast.
   - q: ¿Cuál es el horario de apertura?
@@ -26,10 +26,10 @@ En eso reside precisamente parte de su encanto. Este extremo de Orchard recibe b
 
 ## Cómo llegar al local #01-11
 
-La dirección completa es 581 Orchard Rd, #01-11 Voco Orchard, Singapore 238883. El Voco Orchard se levanta en la acera norte de la avenida, frente a los centros comerciales Forum The Shopping Mall y Far East Shopping Centre.
+La dirección completa es 581 Orchard Rd, #01-11 Voco Orchard, Singapore 238883. El Voco Orchard se levanta en la acera sur de la avenida, al lado del centro comercial Forum The Shopping Mall y cerca de Far East Shopping Centre.
 
 - **MRT Orchard** (líneas Norte-Sur y Thomson-East Coast): salga por el lado de ION Orchard y camine hacia el oeste dejando atrás Landmark Orchard (antes Wheelock Place). Son unos 8–10 minutos por aceras cubiertas.
-- **MRT Orchard Boulevard** (línea Thomson-East Coast): si llega por esta línea, el trayecto a pie es más corto.
+- **MRT Orchard Boulevard** (línea Thomson-East Coast): la estación queda al suroeste del hotel, así que camine hacia el noreste.
 - **En autobús**: numerosas líneas tienen parada en Orchard Road, delante de Forum y de Far East.
 
 Como el local está en la planta 1, no hace falta tomar ascensor ni escalera mecánica. Basta con buscar la fachada de la galería entre los comercios de la planta baja.
@@ -49,7 +49,7 @@ Abre los siete días de la semana, de 10am–7pm. Al abrir a las 10am, encaja bi
 
 La galería se integra sin dificultad en un recorrido pausado por el extremo occidental de la avenida, el más tranquilo:
 
-- **Forum The Shopping Mall y Far East Shopping Centre**, justo al otro lado de Orchard Road.
+- **Forum The Shopping Mall y Far East Shopping Centre**, muy cerca, en la misma acera de Orchard Road.
 - **Landmark Orchard e ION Orchard**, hacia el este en dirección al MRT, para quien quiera después la experiencia completa de los centros comerciales.
 - **Tanglin Mall y los alrededores de Tanglin Road**, a un breve paseo más hacia el oeste, con más tiendas independientes.
 - **Jardín Botánico de Singapur (Singapore Botanic Gardens)**, para terminar entre vegetación. Queda a una parada de Orchard Boulevard por la línea Thomson-East Coast, en la estación Napier.

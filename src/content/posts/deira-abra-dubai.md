@@ -1,6 +1,6 @@
 ---
 title: 'Abra Dubai: Deira Travel Guide (4.7★)'
-description: The Deira abra crossing over Dubai Creek runs 24 hours and costs a budget-friendly fare, taking about five to ten minutes to reach Al Seef or Al Fahidi on the Bur Dubai side. 4.7★ (613 reviews). What visitors say, hours, and tips.
+description: The Deira abra crossing over Dubai Creek from Al Sabkha to Dubai Old Souq runs 24 hours and costs a budget-friendly fare, taking about five to ten minutes. 4.7★ (613 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Deira
 category: attraction
@@ -52,48 +52,33 @@ place:
 tags:
   - deira
   - top attraction
-quickAnswer: >-
-  The Deira abra crossing over Dubai Creek runs 24 hours and costs a
-  budget-friendly fare, taking about five to ten minutes to reach Al Seef or Al
-  Fahidi on the Bur Dubai side. Go between 8am and 10am on weekends for a
-  near-empty boat and soft morning light; avoid the 6pm–11pm crush when everyone
-  else has the same idea.
+quickAnswer: The Deira abra crossing over Dubai Creek from Al Sabkha to Dubai Old Souq runs 24 hours and costs a budget-friendly fare, taking about five to ten minutes. Go between 8am and 10am on weekends for a near-empty boat and soft morning light; avoid the 6pm–11pm crush when everyone else has the same idea.
 faq:
   - q: How much does the abra ride cost?
-    a: >-
-      It's a flat, budget-friendly fare, paid in cash directly to the boatman or
-      at a small booth on the dock.
+    a: It's a flat, budget-friendly fare, paid in cash directly to the boatman or at a small booth on the dock.
   - q: How long does the crossing take?
-    a: >-
-      About five to ten minutes one way, depending on which dock you land at on
-      the Bur Dubai side.
+    a: About five to ten minutes one way, depending on which dock you land at on the Bur Dubai side.
   - q: When is the quietest time to ride?
-    a: >-
-      Weekend mornings between 8am and 10am see the fewest passengers. Avoid
-      6pm–11pm on weekends, when crowds gather for skyline views at dusk.
+    a: Weekend mornings between 8am and 10am see the fewest passengers. Avoid 6pm–11pm on weekends, when crowds gather for skyline views at dusk.
   - q: Which metro station is closest?
-    a: >-
-      Al Ras or Baniyas Square, both on the Green Line, are a short walk from
-      the Deira abra station on Baniyas Road.
+    a: Al Ras or Baniyas Square, both on the Green Line, are a short walk from Al Sabkha abra station on Baniyas Road.
   - q: Do I need to book in advance?
-    a: >-
-      No booking needed — abras run continuously, 24 hours a day, and you simply
-      board the next one loading at the dock.
+    a: No booking needed. The abra between Al Sabkha and Dubai Old Souq runs 24 hours a day, and you simply board the next one loading at the dock.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
 Forget the glass-walled water taxis. An abra is a wooden ferry, unchanged in shape for a century, and it's still the cheapest boat ride in Dubai.
 
-You step down a short flight of stone stairs at the Deira abra station on Baniyas Road, and the boatman waves you aboard before you've even paid. Diesel fumes mix with the smell of the creek. Within a minute you're gliding past dhows stacked with sacks of rice and car tyres, the skyline of Bur Dubai rising ahead.
+You step down a short flight of stone stairs at Al Sabkha abra station on Baniyas Road, and the boatman waves you aboard before you've even paid. Diesel fumes mix with the smell of the creek. Within a minute you're gliding past dhows stacked with sacks of rice and car tyres, the skyline of Bur Dubai rising ahead.
 
 ## Getting there and orientation
 
 The station sits at 90 Baniyas Rd, in the Al Sabkha area of Deira, right by the Spice Souk and Gold Souk.
 
-If you're on the Dubai Metro, Al Ras or Baniyas Square stations (Green Line) are both a short walk away. Taxis simply say "Deira abra station, Al Sabkha" and drivers know it instantly.
+If you're on the Dubai Metro, Al Ras or Baniyas Square stations (Green Line) are both a short walk away. In a taxi, ask for "Al Sabkha abra station".
 
 Once there, you don't book anything, you just walk down to the dock, hand over your fare, and board whichever abra is loading.
 
@@ -101,7 +86,7 @@ Once there, you don't book anything, you just walk down to the dock, hand over y
 
 The boats are open-sided, wooden, and low in the water, with a single outboard motor and bench seating for maybe 20 people. You sit shoulder to shoulder with dockworkers, tourists, and abaya-clad grandmothers heading home with shopping bags.
 
-The crossing itself takes five to ten minutes, landing you at either Al Sabkha, Al Seef, or the Old Souk (Bur Dubai) dock, depending on which line you catch. There's no schedule, the boat leaves once it's full enough for the boatman's liking, usually within a few minutes.
+The crossing itself takes five to ten minutes, landing you at either the Dubai Old Souq or the Al Fahidi dock in Bur Dubai, depending on which line you catch. The Al Fahidi line does not run through the night. There's no schedule, the boat leaves once it's full enough for the boatman's liking, usually within a few minutes.
 
 - Fare: a small, nominal amount, paid in cash to the boatman or via a token booth at some docks
 - Duration: 5–10 minutes one way
@@ -117,9 +102,9 @@ Pair the ride with a walk through the Spice Souk on the Deira side beforehand, o
 
 ## When to go
 
-This attraction is under the radar compared to Dubai's big-ticket sights, and the crossing runs 24 hours a day, every day.
+This attraction is under the radar compared to Dubai's big-ticket sights, and you can cross at any hour on the Dubai Old Souq line.
 
-Weekend mornings between 8am and 10am are the calmest window, with just a handful of other passengers and soft light bouncing off the water. Try to avoid 6pm to 8pm on weekends, when the dock fills with photographers chasing the skyline at dusk and queues for a full boat stretch longer.
+Weekend mornings between 8am and 10am are the calmest window, with just a handful of other passengers and soft light bouncing off the water. Try to avoid 6pm to 11pm on weekends, when the dock fills with photographers chasing the skyline at dusk and queues for a full boat stretch longer.
 
 Early morning also means cooler air, a real factor in a city where midday heat can make even a short walk to the dock uncomfortable.
 

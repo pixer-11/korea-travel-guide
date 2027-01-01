@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: taiping-bukit-larut
-srcHash: 'ac16784b6545'
+srcHash: '6379505b7dac'
 title: 'Bukit Larut: Guía de viaje de Taiping (4.3★)'
-description: 'Bukit Larut (antes Maxwell Hill) es la estación de montaña más antigua de Malasia, a la que solo se llega en un taxi Land Rover gubernamental que sube por una carretera estrecha desde la ciudad de Taiping. 4.3★ (623 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Bukit Larut (antes Maxwell Hill) es la estación de montaña más antigua de Malasia, a la que solo se llega en un taxi Land Rover gubernamental que sube serpenteando por una carretera estrecha desde la ciudad de Taiping. Ve temprano en un día de semana para disfrutar de la niebla fresca y los miradores vacíos, y reserva medio día para la subida, un paseo por los claros del jardín de té y el regreso. Las puertas abren a las 4am los fines de semana y a las 5am los días de semana, y cierran a las 5pm.
+description: 'Bukit Larut (antes Maxwell Hill) es la estación de montaña más antigua de Malasia, en la que los visitantes de un día suben a pie por la carretera estrecha desde la ciudad de Taiping y los Land Rover del gobierno solo llevan a los huéspedes de los bungalós. 4.3★ (623 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Bukit Larut (antes Maxwell Hill) es la estación de montaña más antigua de Malasia, en la que los visitantes de un día suben a pie por la carretera estrecha desde la ciudad de Taiping y los Land Rover del gobierno solo llevan a los huéspedes de los bungalós. Ve temprano en un día de semana para disfrutar de la niebla fresca y los miradores vacíos, y reserva un día completo para la subida a pie, un recorrido por los claros del jardín de té y el regreso caminando. Las puertas abren a las 4am los fines de semana y a las 5am los días de semana, y cierran a las 5pm.
 faq:
   - q: ¿Cómo se llega a Bukit Larut?
-    a: Solo mediante los taxis Land Rover gubernamentales, compartidos o contratados en exclusiva, que salen de la estación base cerca de Taiping Lake Gardens; no se permiten vehículos privados en la carretera empinada y estrecha.
+    a: A pie desde la estación base cercana a Taiping Lake Gardens, salvo que alquiles un bungaló en la colina, porque los Land Rover del gobierno solo llevan a los huéspedes de los bungalós. Los visitantes escanean un código QR al entrar y al salir. No se permiten vehículos privados en la carretera empinada y estrecha.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
-    a: 'Planea medio día: unos 45 minutos de subida, 2-3 horas explorando los bungalós, el jardín de té y los miradores, además del trayecto de regreso.'
+    a: 'Planea un día completo: la subida a pie, tiempo en los bungalós, el jardín de té y los miradores, y luego la bajada caminando.'
   - q: ¿Cuál es el mejor momento del día para visitar?
     a: Temprano por la mañana, justo a la apertura (4am los fines de semana, 5am los días de semana), antes de que lleguen las nubes y la lluvia de la tarde, que suelen aparecer entre las 2 y las 3pm.
   - q: ¿Hay mucha gente en Bukit Larut?
     a: No; sigue siendo un lugar poco conocido en comparación con otras estaciones de montaña de Malasia, y los días de semana son especialmente tranquilos, ya que los fines de semana las puertas abren una hora antes para los excursionistas.
   - q: ¿Qué se debe llevar?
-    a: Una chaqueta o suéter ligero, ya que las temperaturas en la cima son notablemente más frescas que en la ciudad de Taiping, además de efectivo para pagar la tarifa del Land Rover.
+    a: Una chaqueta o suéter ligero, ya que las temperaturas en la cima son notablemente más frescas que en la ciudad de Taiping, además de agua potable y un buen calzado para caminar.
 ---
 
 ## Por qué ir
@@ -26,19 +26,19 @@ La colina se encuentra justo detrás de Taiping, y la recompensa es la temperatu
 
 ## Cómo llegar
 
-No se puede subir con vehículo propio. El acceso es exclusivamente mediante los taxis Land Rover compartidos del gobierno, que salen de la estación base cerca de Taiping Lake Gardens cuando hay suficientes pasajeros, o contratando uno en exclusiva si no quieres esperar.
+No se puede subir con vehículo propio. Los Land Rover del gobierno que salen de la estación base cercana a Taiping Lake Gardens solo llevan a quienes alquilan un bungaló, así que los visitantes de un día suben a pie.
 
-La carretera es de un solo sentido en direcciones alternas, por lo que las salidas siguen un horario aproximado en lugar de partir cuando uno quiera. Confirma el horario y la tarifa actuales del transporte en el mostrador de la base antes de hacer fila, ya que estos detalles cambian de un año a otro.
+Si te alojas en un bungaló, confirma los horarios del Land Rover con el Consejo Municipal de Taiping al reservar.
 
 - Estación base: cerca de Taman Tasik Taiping (Lake Gardens)
-- Trayecto de subida: unos 45 minutos de curvas cerradas
+- Trayecto de subida: una larga ascensión a pie
 - Horario de puertas: 4am–5pm los fines de semana, 5am–5pm los días de semana
 
 ## Qué ver y hacer
 
-El principal atractivo es simplemente el propio trayecto: una curva cerrada tras otra a través de la selva tropical, con el motor del Land Rover esforzándose en las pendientes más pronunciadas. En la cima, un puñado de bungalós de la época colonial, una antigua plantación de té y un pequeño jardín llamado Speaker's Corner ofrecen lugares para pasear.
+El principal atractivo es simplemente la propia subida: una curva cerrada tras otra a través de la selva tropical. En la cima, un puñado de bungalós de la época colonial, una antigua plantación de té y un pequeño jardín llamado Speaker's Corner ofrecen lugares para pasear.
 
-Bukit Larut Tea Garden, en una parada más baja durante la subida, merece una breve pausa si el conductor lo permite. Más arriba, Gunung Hijau y las antiguas casas de descanso ofrecen vistas de vuelta hacia Taiping y, en una mañana clara, hacia el estrecho de Malaca.
+Bukit Larut Tea Garden, más abajo en la colina, merece una breve pausa. Más arriba, Gunung Hijau y las antiguas casas de descanso ofrecen vistas de vuelta hacia Taiping y, en una mañana clara, hacia el estrecho de Malaca.
 
 Los excursionistas más decididos continúan hacia el sendero de la cumbre de Gunung Hijau o hacia la ruta más larga hasta el pico propiamente dicho de Bukit Larut, pero la mayoría de los visitantes se conforman con pasar dos o tres horas explorando las terrazas de los bungalós y los jardines antes de bajar.
 
@@ -50,12 +50,12 @@ Los días de semana son más tranquilos que los fines de semana en general. Los 
 
 ## Cómo visitarlo como un local
 
-Los locales tratan el Land Rover compartido como transporte público, no como un autobús turístico: haces fila, pagas directamente al conductor o en el mostrador, y te acomodas donde haya un asiento libre. El efectivo es la norma en la estación base.
+Escanea el código QR al entrar y vuelve a hacerlo al salir.
 
 Ve temprano. La apertura a las 5am o 4am no es solo para quienes buscan el amanecer; es cuando la niebla es más densa y la colina se siente más cercana a como debió sentirse hace un siglo, antes de que el calor del día empuje las nubes hacia las laderas.
 
-Lleva una chaqueta ligera aunque Taiping esté abrasando cuando salgas; el descenso de temperatura es real y repentino. La mayoría de los visitantes lo subestima y termina tiritando durante la subida.
+Lleva una chaqueta ligera aunque Taiping esté abrasando cuando salgas; el descenso de temperatura es real y repentino. La mayoría de los visitantes lo subestima.
 
-El error habitual es tratar esto como una parada rápida para fotos. Como las salidas dependen del horario compartido, bajar apurado después de veinte minutos suele significar una larga espera por el próximo asiento disponible. Planea una salida de medio día, no una visita exprés.
+El error habitual es tratar esto como una parada rápida para fotos. La subida y la bajada a pie ocupan casi todo el día.
 
 Este sigue siendo un rincón poco conocido de la ruta turística de Malasia: sin multitudes, sin tiendas de recuerdos, solo el ambiente de estación de montaña que atrajo hasta aquí a los funcionarios coloniales en primer lugar. Vale la pena preservarlo yendo con calma y sin esperar el acabado pulido de un resort.

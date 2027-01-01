@@ -69,18 +69,19 @@ faq:
   - q: What is the nearest MTR station?
     a: Austin Station on the Tuen Ma Line, which connects underground to West Kowloon Station. Kowloon Station (Tung Chung Line and Airport Express) and Jordan Station (Tsuen Wan Line) are both walkable.
   - q: What are the opening hours?
-    a: It opens 7am–10pm every day. Check before you go, because station access arrangements can change.
+    a: It opens 7am–10pm every day. The corridor and deck can close temporarily in bad weather or for operational reasons.
   - q: How long should I spend there?
     a: Allow 30–45 minutes. Stay longer if you want to watch the skyline light up after dark.
   - q: What else is nearby?
-    a: M+, the Hong Kong Palace Museum and Art Park are all in the West Kowloon Cultural District. Elements mall and Sky100 at the ICC are next to Kowloon Station. Temple Street Night Market is in Jordan, to the east.
+    a: M+, the Hong Kong Palace Museum and Art Park are all in the West Kowloon Cultural District. Elements mall is next to Kowloon Station; the Sky100 observation deck at the ICC there is closed for a major renovation, and no reopening date has been given. Temple Street Night Market is in Jordan, to the east.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## A harbour view on a station roof
 
-Most people pass beneath it with a suitcase. The Sky Corridor runs along the upper level of Hong Kong West Kowloon Station, the cross-border high-speed rail terminus on Austin Road West. It is a glass-walled walkway that ends at an open sightseeing deck.
+Most people pass beneath it with a suitcase. The Sky Corridor runs along the upper level of Hong Kong West Kowloon Station, the cross-border high-speed rail terminus on Austin Road West. It is an outdoor walkway that ends at a sightseeing deck.
 
 From the deck you look south and east across Victoria Harbour to the towers of Central and Wan Chai. Ferries and barges cross the water below. Behind you, the station's curved steel-and-glass roof sweeps down toward street level.
 
@@ -94,7 +95,7 @@ There are two MTR lines close by:
 - **Kowloon Station (Tung Chung Line and Airport Express)** is a short walk west, through or past the Elements mall.
 - **Jordan Station (Tsuen Wan Line)** works if you are already in Yau Ma Tei or on Nathan Road. Walk west along Austin Road.
 
-Once you are inside the terminus, look for signs to the Sky Corridor. Escalators and lifts carry you up through the station's levels to the roof.
+Outside the station, head for the Green Plaza and walk up the Sky Corridor to the roof.
 
 ## Timing the light, and the crowds
 
@@ -116,6 +117,6 @@ Pair it with neighbours that are a short walk away:
 
 - **West Kowloon Cultural District:** M+ and the Hong Kong Palace Museum sit along the waterfront to the south.
 - **Art Park and the harbourfront promenade:** these give you a ground-level version of the same skyline.
-- **Sky100 in the ICC:** the paid, much higher observation deck across Austin Road West, for anyone who wants the full aerial view after seeing the station's.
+- **Sky100 in the ICC:** a much higher observation deck across Austin Road West, closed for a major renovation with no reopening date given.
 
 For street food and markets, continue east to Jordan and the Temple Street Night Market, which comes alive in the evening.

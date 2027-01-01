@@ -109,7 +109,7 @@ faq:
       the arcade entrance. People rub Faust's foot on the statue for luck.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-05'
+updatedDate: '2027-01-02'
 ---
 
 ## Down the Steps from the Mädler-Passage
@@ -130,14 +130,14 @@ The legend shows up all over the building. Old paintings of the barrel ride hang
 
 The cellar is several rooms of different ages, not one hall. The big main room, the Großer Keller, has vaulted ceilings and a lot of decorated woodwork. Most walk-in guests and larger groups end up here.
 
-The older historic rooms are smaller. Many people walk to them after the meal just to look. Their names tell you what they are about:
+The older historic rooms are smaller. They open for special occasions and booked events with 20 or more guests. Their names tell you what they are about:
 
 - **Goethezimmer**, named for the poet who made the place famous
 - **Lutherzimmer**, after the Reformation-era link to Leipzig
 - **Fasskeller**, the barrel cellar
 - **Hexenküche**, the "witches' kitchen" from Faust
 
-Some of these rooms are booked separately for groups and events. Ask your server which ones are open to look into on the day you visit.
+The house's art collection, with many original wall and panel paintings, is best explored on a guided tour.
 
 ## What Goes on the Table
 
@@ -169,7 +169,7 @@ The tour groups know this restaurant too, so plan ahead. Here is how a visit usu
 - **Tip the German way.** Round up or add roughly 5 to 10 percent. Tell the server the total you want to pay as you hand over cash or card. Don't leave coins on the table.
 - **Carry a card and some cash.** Ask about payment when you book, since practice in older German restaurants varies.
 
-Dinner usually takes 90 minutes to two hours, including a walk through the historic rooms.
+Dinner usually takes 90 minutes to two hours.
 
 ## Getting There and What's Nearby
 

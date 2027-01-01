@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: cinque-terre-punta-mesco
-srcHash: 'f5ff143d1c32'
+srcHash: 'a9ff108d5484'
 title: 'Punta Mesco: guía de viaje de Cinque Terre (4.7★)'
 description: 'En el extremo occidental de Monterosso al Mare, en Cinque Terre, se alza Punta Mesco, un promontorio boscoso desde cuya cima se divisa la costa de los cinco pueblos. 4.7★ (319 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el extremo occidental de Monterosso al Mare, en Cinque Terre, se alza Punta Mesco, un promontorio boscoso desde cuya cima se divisa la costa de los cinco pueblos. Para llegar hay que afrontar una subida empinada de alrededor de una hora por escalones de piedra. El camino parte de la playa de Fegina y sigue el sendero de Monterosso a Levanto. Si quiere disfrutar de las vistas más nítidas y subir con el fresco, vaya por la mañana y con buen tiempo. Lleve también su propia agua, porque en la cima no hay dónde comprar nada.
+quickAnswer: En el extremo occidental de Monterosso al Mare, en Cinque Terre, se alza Punta Mesco, un promontorio boscoso desde cuya cima se divisa la costa de los cinco pueblos. Para llegar hay que afrontar una subida empinada de alrededor de una hora y cuarto por escalones de piedra. El camino parte de la playa de Fegina y sigue el sendero de Monterosso a Levanto. Si quiere disfrutar de las vistas más nítidas y subir con el fresco, vaya por la mañana y con buen tiempo. Lleve también su propia agua, porque en la cima no hay dónde comprar nada.
 faq:
   - q: ¿Cómo se llega a Punta Mesco desde Monterosso?
-    a: Camine hasta el extremo occidental de la playa de Fegina, deje atrás la estatua del Gigante y tome cuesta arriba el sendero de Monterosso a Levanto (sendero 591). La estación de tren de Monterosso está en Fegina, así que el inicio del camino queda a pocos pasos del andén.
+    a: Camine hasta el extremo occidental de la playa de Fegina, deje atrás la estatua del Gigante y tome cuesta arriba el sendero de Monterosso a Levanto (sendero 590). La estación de tren de Monterosso está en Fegina, así que el inicio del camino queda a pocos pasos del andén.
   - q: ¿Cuánto dura la excursión?
-    a: Cuente con alrededor de una hora de subida empinada hasta las ruinas de la ermita y algo menos para el descenso. Si sigue por la cresta hasta Levanto, el recorrido completo lleva unas tres horas.
+    a: Cuente con alrededor de una hora y cuarto de subida empinada hasta las ruinas de la ermita y algo menos para el descenso. Si sigue por la cresta hasta Levanto, el recorrido completo lleva unas tres horas.
   - q: ¿Es difícil el sendero?
     a: Es empinado y consiste sobre todo en escalones de piedra, con tramos de piedra suelta en la parte alta. Cualquier persona en una forma física razonable puede hacerlo con un calzado de buen agarre. No es apto para sandalias, y con el calor del mediodía en verano se vuelve muy duro.
   - q: ¿Cuál es la mejor época para subir a Punta Mesco?
@@ -32,12 +32,12 @@ Cerca de la cima se encuentran las ruinas del Eremo di Sant'Antonio del Mesco. D
 
 ## La subida desde Fegina
 
-La ruta sigue el sendero costero de Monterosso a Levanto, señalizado con el número 591. Su inicio está en el extremo occidental de Fegina, pasada la estatua del Gigante. Como la estación de tren de Monterosso se encuentra en Fegina, basta con bajar del andén para estar en el camino en pocos minutos.
+La ruta sigue el sendero costero de Monterosso a Levanto, señalizado con el número 590 hasta Sant'Antonio al Mesco. Su inicio está en el extremo occidental de Fegina, pasada la estatua del Gigante. Como la estación de tren de Monterosso se encuentra en Fegina, basta con bajar del andén para estar en el camino en pocos minutos.
 
 La pendiente es pronunciada desde el primer momento. Tenga en cuenta lo siguiente:
 
 - En el primer tramo hay largas escalinatas de piedra irregular que suben por encima de los hoteles y de los bancales de limoneros
-- La mayoría de los caminantes en buena forma tarda alrededor de una hora de ascenso constante en llegar a la ermita
+- La mayoría de los caminantes en buena forma tarda alrededor de una hora y cuarto de ascenso constante en llegar a la ermita
 - Los pinos dan sombra durante buena parte del recorrido, aunque hay tramos abiertos donde el sol aprieta con fuerza
 - En la parte alta abundan las piedras sueltas y las raíces, así que conviene llevar calzado con buen agarre y no sandalias de playa
 

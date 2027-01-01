@@ -1,6 +1,6 @@
 ---
 title: 'Tin Hau Temple: Causeway Bay Travel Guide (4.0★)'
-description: Tin Hau Temple sits on Tin Hau Temple Road, a short walk from Causeway Bay's shopping chaos, open daily 9am–4pm. 4.0★ (330 reviews). What visitors say, hours, and tips.
+description: Tin Hau Temple sits on Tin Hau Temple Road, a short walk from Causeway Bay's shopping chaos. 4.0★ (330 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Causeway Bay
 category: attraction
@@ -21,26 +21,15 @@ gallery:
       https://commons.wikimedia.org/wiki/File:Tin_Hau_temple_at_Causeway_Bay,_2013-09-21.jpg
 place:
   id: ChIJUT2Vu6oBBDQRsuPGgoetc9o
-  name: 'Tin Hau Temple, Causeway Bay'
-  address: >-
-    Ming Tak Mansion, 10號 Tin Hau Temple Rd, Causeway Bay, Hong Kong Island,
-    Hong Kong
+  name: Tin Hau Temple, Causeway Bay
+  address: Ming Tak Mansion, 10號 Tin Hau Temple Rd, Causeway Bay, Hong Kong Island, Hong Kong
   rating: 4
   userRatingsTotal: 330
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=15741115920116278194&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=15741115920116278194&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 22.282185899999998
   lng: 114.1927491
   phone: +852 2570 1937
-  openingHours:
-    - 'Monday: 9:00 AM – 4:00 PM'
-    - 'Tuesday: 9:00 AM – 4:00 PM'
-    - 'Wednesday: 9:00 AM – 4:00 PM'
-    - 'Thursday: 9:00 AM – 4:00 PM'
-    - 'Friday: 9:00 AM – 4:00 PM'
-    - 'Saturday: 9:00 AM – 4:00 PM'
-    - 'Sunday: 9:00 AM – 4:00 PM'
   busyness:
     updated: 2026-08-12T00:00:00.000Z
     weekdayQuiet:
@@ -53,42 +42,43 @@ place:
       - 13
       - 14
     venueId: ven_6f396374656f674750757352514442426f3675563254554a496843
+  hoursOmitted: Published hours differ, check before you go
 tags:
   - causeway bay
   - top attraction
-quickAnswer: Tin Hau Temple sits on Tin Hau Temple Road, a short walk from Causeway Bay's shopping chaos, open daily 9am–4pm. It's calmest right at opening, 9am–10am, before the incense smoke thickens and weekend visitors arrive between 11am and 3pm. Budget 20–30 minutes. This is a small neighbourhood shrine, not a grand complex.
+quickAnswer: Tin Hau Temple sits on Tin Hau Temple Road, a short walk from Causeway Bay's shopping chaos. It's calmest from 9am to 10am, before the incense smoke thickens and weekend visitors arrive between 11am and 3pm. Budget 20–30 minutes. This is a small neighbourhood shrine, not a grand complex.
 faq:
   - q: How do I get to Tin Hau Temple in Causeway Bay?
-    a: Take the MTR Island Line to Tin Hau station and use Exit A2. The temple on Tin Hau Temple Road is about a two-minute walk from there.
+    a: Take the MTR Island Line to Tin Hau station and check the exit map there for Tin Hau Temple Road. The temple is a short walk away.
   - q: What are the opening hours?
-    a: The temple is open daily from 9am to 4pm. There's no late-afternoon or evening access, so plan your visit within that window.
+    a: 'Published hours differ: the Antiquities and Monuments Office gives 8am to 5pm daily, so a visit between 9am and 4pm is the safer plan.'
   - q: When is the quietest time to visit?
-    a: Right at opening, 9am–10am, on both weekdays and weekends. Weekends get busiest between 11am and 3pm, so avoid that window if you want a calmer visit.
+    a: From 9am to 10am, on both weekdays and weekends. Weekends get busiest between 11am and 3pm, so avoid that window if you want a calmer visit.
   - q: Is there an entrance fee?
     a: No, entry is free. Small donation boxes are available if you'd like to light incense or leave an offering.
   - q: How long should I spend here?
-    a: Most visitors spend 20–30 minutes. It's a small, single-hall temple rather than a sprawling complex, so it's easy to combine with a visit to nearby Victoria Park.
+    a: Most visitors spend 20–30 minutes. It's a small temple of two halls and two side halls rather than a sprawling complex, so it's easy to combine with a visit to nearby Victoria Park.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-30'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
 You come here for contrast, not scale. Step off Causeway Bay's traffic-choked streets and through a small gate, and the noise drops away almost immediately.
 
-The temple itself is modest, a single-hall shrine dating back centuries, dedicated to Tin Hau, the Taoist goddess of the sea. Fishing communities once worshipped here when this stretch of Causeway Bay was still shoreline, long before land reclamation pushed the water back and the skyscrapers rose.
+The temple itself is modest, a two-hall building dating back centuries, dedicated to Tin Hau, the Taoist goddess of the sea. Fishing communities once worshipped here when this stretch of Causeway Bay was still shoreline, long before land reclamation pushed the water back and the skyscrapers rose.
 
 Red lanterns hang from the eaves. Coils of incense, thick as dinner plates, spiral from the ceiling and burn slowly for days, dropping ash in lazy curls.
 
 ## Getting there
 
-The temple gives its name to Tin Hau MTR station, on the Island Line, one stop east of Causeway Bay station. Exit A2 puts you almost directly on Tin Hau Temple Road.
+The temple gives its name to Tin Hau MTR station, on the Island Line, one stop east of Causeway Bay station. Check the exit map at the station for Tin Hau Temple Road.
 
-From there it's a two-minute walk. Look for the temple along Tin Hau Temple Road. It's tucked into the ground level of a residential block, easy to miss if you're not watching for the incense smoke drifting above the doorway.
+From the station it's a short walk. Look for the temple along Tin Hau Temple Road.
 
 ## What you'll see inside
 
-Inside, the layout is compact: a main altar to Tin Hau flanked by smaller shrines to other folk deities, including Guan Yin and the Earth God, common companions in Hong Kong's local temples.
+Inside, the layout is compact: the main hall has altars to Tin Hau, Bao Kung (Judge Bao) and the God of Wealth.
 
 Elderly worshippers come to light incense sticks, bow three times, and leave small offerings of fruit or flowers. Fortune-telling sticks rattle in wooden cups near the entrance for those seeking guidance.
 
@@ -96,9 +86,9 @@ The air carries the specific, resinous smell of sandalwood incense mixed with th
 
 ## When to go
 
-Opening hours run 9am to 4pm every day, so plan your visit inside that window. There's no evening access.
+Published opening hours differ, so plan on arriving between 9am and 4pm.
 
-The quietest stretch is right at opening, between 9am and 10am, on both weekdays and weekends. That's when you'll have the courtyard largely to yourself, with just a handful of regulars tending the altar.
+The quietest stretch is between 9am and 10am, on both weekdays and weekends. That's when you'll have the courtyard largely to yourself, with just a handful of regulars tending the altar.
 
 The temple gets busier later in the morning and into the afternoon, as local worshippers and curious visitors overlap. If you want photos without people in frame, arrive before 10am.
 
@@ -106,7 +96,7 @@ The temple gets busier later in the morning and into the afternoon, as local wor
 
 Tin Hau Temple pairs naturally with a slower morning loop before you head into Causeway Bay's retail crush.
 
-- Victoria Park, Hong Kong's largest park, a five-minute walk south, good for a bench and a coffee after the temple
+- Victoria Park, Hong Kong's largest park, a short walk west, good for a bench and a coffee after the temple
 - Causeway Bay's shopping strip, Times Square and the SOGO department store, ten minutes away for the contrast of old and new
 - Noon Day Gun, a short taxi ride, a quirky colonial-era cannon fired daily at noon
 

@@ -21,33 +21,26 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/5f13b8b94ed78b3127ea9f8f"
 place:
-  id: "ChIJAwQGq6lxATQRtqaT84NoBMQ"
-  name: "teamLab SuperNature Macao"
-  address: "威尼斯人 3層, Estrada da Baia de Nossa Senhora da Esperanca, Macao"
+  id: ChIJAwQGq6lxATQRtqaT84NoBMQ
+  name: teamLab SuperNature Macao
+  address: 威尼斯人 3層, Estrada da Baia de Nossa Senhora da Esperanca, Macao
   rating: 4.5
   userRatingsTotal: 694
-  googleMapsUrl: "https://maps.google.com/?cid=14124529247277262518&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=14124529247277262518&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 22.1443063
   lng: 113.55868310000001
-  phone: "+853 2882 8818"
-  openingHours:
-    - "Monday: 11:00 AM – 6:15 PM"
-    - "Tuesday: 11:00 AM – 6:15 PM"
-    - "Wednesday: Closed"
-    - "Thursday: 11:00 AM – 6:15 PM"
-    - "Friday: 11:00 AM – 6:15 PM"
-    - "Saturday: 11:00 AM – 6:15 PM"
-    - "Sunday: 11:00 AM – 6:15 PM"
+  phone: +853 2882 8818
+  hoursOmitted: Closed days vary by date, see the guide
 tags:
   - "cotai"
   - "art gallery"
-quickAnswer: teamLab SuperNature Macao sits on level 3 of The Venetian Macao in Cotai. It's a darkened, walk-through digital art museum where the projections react to people moving through the rooms. It opens 11am–6:15pm and is closed on Wednesdays, so plan on one to two hours inside and book a time slot on the official site before you go.
+quickAnswer: teamLab SuperNature Macao sits on level 3 of The Venetian Macao in Cotai. It's a darkened, walk-through digital art museum where the projections react to people moving through the rooms. It opens 11am–7pm, though not every day. Plan on one to two hours inside and book a time slot on the official site before you go.
 faq:
   - q: Where exactly is teamLab SuperNature Macao?
     a: It's on level 3 of The Venetian Macao in Cotai, on Estrada da Baía de Nossa Senhora da Esperança. Once you're inside the resort, follow the signs up through the Grand Canal Shoppes.
   - q: Which day is it closed?
-    a: It's closed on Wednesdays. Every other day it opens 11am–6:15pm. Hours can change on holidays and with the seasons, so check the official site before you go.
+    a: The closed days are not the same all year, and they often fall on Wednesdays. On open days it runs 11am–7pm, with last entry at 6:15pm. Hours can change on holidays and with the seasons, so check the official site before you go.
   - q: How long should I allow?
     a: Most visitors spend one to two hours inside. Allow extra time to get through The Venetian itself, which is very large.
   - q: Do I need to book tickets in advance?
@@ -56,6 +49,7 @@ faq:
     a: The Grand Canal Shoppes are on the same floor, and The Parisian Macao's Eiffel Tower replica is across the road. Taipa Village and Rua do Cunha are a short taxi ride away for snacks.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## Above the casino, a different kind of dark
@@ -87,11 +81,11 @@ From the Macau Peninsula or the Taipa Ferry Terminal, a taxi drops you at the re
 
 Inside, follow the signs up through the Grand Canal Shoppes, where the painted-sky ceilings and the canal gondolas make a fitting warm-up.
 
-## Timing around a Wednesday closure
+## Timing around the closed days
 
-Wednesday is the day to avoid. The museum is closed then, and turning up at a locked door after crossing Cotai wastes half a day.
+Check the closed days first. They often fall on Wednesdays, and turning up at a locked door after crossing Cotai wastes half a day.
 
-It opens 11am–6:15pm every other day of the week. Last admission usually comes well before closing at timed-entry museums like this. If you book a late slot, confirm the final entry time on the official site, which also posts any holiday or seasonal changes.
+On open days it runs 11am–7pm. Last entry is at 6:15pm, and the official site also posts any holiday or seasonal changes.
 
 Since it's indoors and air-conditioned, it's a good refuge on a humid summer afternoon or a rainy day, when Macau's outdoor sights are miserable.
 
@@ -102,7 +96,7 @@ teamLab venues typically sell tickets by time slot, and buying online ahead is t
 A few habits make the visit smoother:
 
 - **Wear trousers or a longer skirt.** Some teamLab spaces use mirrored floors.
-- **Pick shoes you can slip off easily**, in case a room asks you to go barefoot.
+- **Choose your shoes with care.** High heels, flip-flops and sandals are not allowed inside, and neither are large bags.
 - **Turn off your flash.** Photos are part of the culture here, but flash flattens the projections and annoys everyone nearby.
 - **Keep moving in tight corridors**, then settle into the larger rooms to watch.
 - **Hold small children's hands**, since floors can be uneven or sloped and the light is low.
@@ -116,6 +110,6 @@ You come out into one of the densest resort districts in Asia. That's handy if y
 - **Grand Canal Shoppes**, on the same floor, with indoor canals and gondola rides
 - **The Parisian Macao** across the road, with its half-scale Eiffel Tower replica and an observation deck
 - **Taipa Village**, a short taxi ride away, where Rua do Cunha's snack shops sell pork chop buns, almond cookies and egg tarts
-- **Cotai Arena** inside The Venetian, if a concert or event is on
+- **The Venetian Arena**, if a concert or event is on
 
 Taipa Village works best as the follow-up. After two hours of projected nature, the low pastel houses and tiled lanes feel refreshingly solid.

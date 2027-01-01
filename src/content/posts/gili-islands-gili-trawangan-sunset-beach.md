@@ -77,7 +77,7 @@ faq:
       take cards. Carry rupiah since harbour ATMs can run dry on busy weekends.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-21'
+updatedDate: '2027-01-02'
 ---
 
 Gili Trawangan has no cars, no motorbikes, only bicycles and horse carts, so reaching this stretch of west-coast sand already feels unhurried. The beach faces directly toward Bali's Mount Agung across the strait, which is what makes it the island's default sunset point.
@@ -86,7 +86,7 @@ Gili Trawangan has no cars, no motorbikes, only bicycles and horse carts, so rea
 
 The beach runs along Jalan Pantai Gili Trawangan on the island's western side, a 10-15 minute walk from the main harbour where boats from Bali and Lombok dock. Cidomo (horse cart) drivers know it by name if you'd rather ride. There's no entrance fee and no gate; it's open beach, accessible 24 hours a day.
 
-Sand is pale and coarse rather than powder-fine, with coral rubble in patches near the waterline. Bring sandals for the walk in. The water here is calmer than the island's east side, which faces open ocean swell.
+Sand is pale and coarse rather than powder-fine, with coral rubble in patches near the waterline. Bring sandals for the walk in. The eastern side of the island is the sheltered one; winds and rough seas from the Lombok Strait very occasionally affect this western side.
 
 ## Why the sunset here is different
 

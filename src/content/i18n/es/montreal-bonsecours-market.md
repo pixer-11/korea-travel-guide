@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: montreal-bonsecours-market
-srcHash: 'b2d14cfb50ed'
+srcHash: '03734d0f660a'
 title: 'Mercado Bonsecours: guía de viaje de Montreal (4.1★)'
 description: 'En el 350 Rue Saint-Paul East, en pleno Viejo Montreal, se alza el Mercado Bonsecours, un antiguo mercado cubierto de la década de 1840 coronado por una cúpula que hoy acoge tiendas de diseño quebequense, galerías de arte y restaurantes. 4.1★ (8,553 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el 350 Rue Saint-Paul East, en pleno Viejo Montreal, se alza el Mercado Bonsecours (Marché Bonsecours), un antiguo mercado cubierto de la década de 1840 coronado por una cúpula que hoy acoge tiendas de diseño quebequense, galerías de arte y restaurantes. Todos los días, la franja más tranquila va de 10am a 11am; los jueves y viernes por la tarde también hay calma de 6pm a 7pm. Conviene evitar los fines de semana a partir de la 1pm, cuando se registra la mayor afluencia.
@@ -22,7 +22,7 @@ faq:
 
 La referencia es la cúpula plateada. Asoma por encima de los tejados del Viejo Montreal y corona un largo edificio de piedra gris con un pórtico de columnas: el Mercado Bonsecours (Marché Bonsecours). Se inauguró en la década de 1840 como principal mercado público de la ciudad y, entre 1852 y 1878, fue además sede del ayuntamiento de Montreal.
 
-Declarado Sitio Histórico Nacional, el edificio ocupa una manzana entera y presenta, por tanto, dos fachadas. La estrecha da a la Rue Saint-Paul Est, mientras que el costado alargado se asoma a la Rue de la Commune, frente al Viejo Puerto y el río San Lorenzo. Para fotografiarlo en toda su extensión, lo mejor es situarse del lado de la Commune.
+Declarado Sitio Histórico Nacional, el edificio ocupa una manzana entera entre dos calles. La fachada principal da a la Rue Saint-Paul Est, y una segunda fachada, en la Rue de la Commune, mira hacia el Viejo Puerto y el río San Lorenzo. Para fotografiarlo en toda su extensión, lo mejor es situarse del lado de la Commune.
 
 ## Por dentro
 

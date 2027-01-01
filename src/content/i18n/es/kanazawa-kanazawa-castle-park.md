@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kanazawa-kanazawa-castle-park
-srcHash: 'dd180ac5f49c'
+srcHash: '46122a42aeb1'
 title: 'Parque del Castillo de Kanazawa: Guía de Viaje (4.3★)'
 description: 'El Parque del Castillo de Kanazawa está justo al lado del Jardín Kenrokuen, en pleno centro de Kanazawa, y abre todos los días. 4.3★ (12.183 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Parque del Castillo de Kanazawa está justo al lado del Jardín Kenrokuen, en pleno centro de Kanazawa, y abre todos los días. El horario habitual es de 7:00 a 18:00 del 1 de marzo al 15 de octubre y de 8:00 a 17:00 del 16 de octubre a finales de febrero. Se trata de un castillo reconstruido del siglo XVI muy visitado, así que conviene llegar a la hora de apertura o, en los meses de horario ampliado, después de las 16:00 para evitar las aglomeraciones de los fines de semana entre las 11:00 y las 16:00. Calcule entre 60 y 90 minutos para recorrer los terrenos y las torretas, y más tiempo si visita el interior.
+quickAnswer: El Parque del Castillo de Kanazawa está justo al lado del Jardín Kenrokuen, en pleno centro de Kanazawa, y abre todos los días. El horario habitual es de 7:00 a 18:00 del 1 de marzo al 15 de octubre y de 8:00 a 17:00 del 16 de octubre a finales de febrero. Se trata de un castillo reconstruido del siglo XVI muy visitado, así que conviene llegar a la hora de apertura o, en los meses de horario ampliado, después de las 16:00 para evitar las aglomeraciones de los fines de semana entre las 11:00 y las 16:00. Calcule entre 60 y 90 minutos para recorrer los terrenos y las torretas, y más tiempo si visita el interior (de 9:00 a 16:30, último acceso a las 16:00).
 faq:
   - q: ¿Cómo se llega al Parque del Castillo de Kanazawa?
     a: Se puede llegar caminando poco desde la Estación de Kanazawa o tomando el autobús circular Kanazawa Loop Bus; hay que bajarse en la parada Kenrokuen-shita/Kanazawa Castle y cruzar el puente para entrar al parque.
@@ -18,7 +18,7 @@ faq:
     a: Sí, ambos lugares están conectados por un puente y la mayoría de los visitantes recorre los dos en una sola salida; normalmente se pueden adquirir entradas combinadas en el propio recinto.
 ---
 
-El Parque del Castillo de Kanazawa se alza en el corazón histórico de la ciudad, en 1-1 Marunouchi, justo enfrente del Jardín Kenrokuen. Lo que se ve hoy es una reconstrucción: el castillo original del siglo XVI ardió en varias ocasiones, y los muros blancos revestidos de estuco de plomo que se observan actualmente datan en su mayoría de las obras de restauración concluidas entre los años 2000 y 2010.
+El Parque del Castillo de Kanazawa se alza en el corazón histórico de la ciudad, en 1-1 Marunouchi, justo enfrente del Jardín Kenrokuen. Buena parte de lo que se ve hoy es una reconstrucción: el castillo original del siglo XVI ardió en varias ocasiones, y los muros de yeso blanco y las tejas de plomo de las torretas y puertas reconstruidas datan en su mayoría de las obras de restauración concluidas entre los años 2000 y 2010.
 
 Las estructuras más destacadas son la puerta Ishikawa-mon y el conjunto de torretas Hishi Yagura y Gojukken Nagaya. Su ensamblaje de madera se realizó siguiendo métodos tradicionales, visibles si se mira hacia los aleros durante la visita de pago al interior. La cantería varía de un muro a otro, en una muestra deliberada de los distintos estilos de mampostería de la era Edo.
 
@@ -39,7 +39,7 @@ El parque se conecta directamente con el Jardín Kenrokuen mediante un puente, p
 
 El parque abre todos los días de 7:00 a 18:00 del 1 de marzo al 15 de octubre y de 8:00 a 17:00 del 16 de octubre a finales de febrero.
 
-Los datos de afluencia no muestran ninguna franja tranquila diferenciada, ni entre semana ni el fin de semana: el tránsito de visitantes se mantiene constante durante toda la jornada. Llegar justo a la hora de apertura o, durante el período de horario ampliado, después de las 16:00 permite disfrutar de bastante más tranquilidad, especialmente para fotografiar la puerta Ishikawa-mon.
+Llegar justo a la hora de apertura o, durante el período de horario ampliado, después de las 16:00 permite disfrutar de bastante más tranquilidad, especialmente para fotografiar la puerta Ishikawa-mon. Eso sí, después de las 16:00 ya es tarde para entrar en las torretas, que abren a las 9:00 y cierran a las 16:30.
 
 ## Cómo visitarlo como un local
 

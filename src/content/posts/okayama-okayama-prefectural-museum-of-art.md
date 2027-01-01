@@ -48,12 +48,12 @@ place:
 tags:
   - "okayama"
   - "museum"
-quickAnswer: 'The Okayama Prefectural Museum of Art sits in Tenjinchō, Kita Ward, a short walk from Okayama Castle and Kōrakuen, and is the place to see art tied to the prefecture: ink painting by Sesshū and Miyamoto Musashi alongside later Japanese and Western-style work. It opens 9am–5pm Tuesday to Sunday and closes Mondays. Weekends stay busy from 9am to 5pm, so a weekday visit is your best chance at quieter rooms.'
+quickAnswer: 'The Okayama Prefectural Museum of Art sits in Tenjinchō, Kita Ward, a short walk from Okayama Castle and Kōrakuen, and is the place to see art tied to the prefecture: ink painting by Sesshū and Miyamoto Musashi alongside later Japanese and Western-style work. It opens 9am–5pm Tuesday to Sunday and closes Mondays, or the next day when Monday is a holiday. It also closes over the New Year and between exhibitions, so check its calendar. Weekends stay busy from 9am to 5pm, so a weekday visit is your best chance at quieter rooms.'
 faq:
   - q: How do I get to the Okayama Prefectural Museum of Art from Okayama Station?
     a: Walk east from the East Exit along Momotarō-Ōdōri for roughly 15–20 minutes. You can also ride the Okayama Electric Tramway (Higashiyama line) to Shiroshita and walk about five minutes.
   - q: When is the quietest time to visit?
-    a: Weekends are busy for the whole of opening hours, 9am–5pm, so go on a weekday instead. Tuesday to Friday it opens 9am–5pm. It is closed Mondays, and hours can change around exhibitions and holidays, so check the official site.
+    a: Weekends are busy for the whole of opening hours, 9am–5pm, so go on a weekday instead. It normally opens 9am–5pm Tuesday to Friday, but closing days shift around holidays and exhibition changeovers, so check the official site.
   - q: Will I definitely see Sesshū or Musashi paintings?
     a: Not necessarily. Ink works are light-sensitive and rotate on and off display, so check the official site for the current collection exhibition before you go.
   - q: How long should I spend there?
@@ -62,7 +62,7 @@ faq:
     a: The Okayama Orient Museum is next door, and the Hayashibara Museum of Art is a short walk away. Okayama Castle and Kōrakuen garden are just to the east, so all of them fit in one day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A gallery that collects its own prefecture
@@ -105,7 +105,7 @@ The tram is the easier choice in summer heat or if you are carrying luggage. Coi
 
 The typical foot-traffic is blunt about weekends. Saturdays and Sundays are busy for the whole of opening hours, from 9am to 5pm. No weekend slot reliably avoids the people who come for a popular special show.
 
-If your schedule allows it, come Tuesday to Friday. The museum opens 9am–5pm on those days and closes all day Monday. Hours can shift for exhibition changeovers and holidays, so check the official site for this month's schedule. Give it 1.5–2 hours for one special exhibition plus the collection rooms.
+If your schedule allows it, come Tuesday to Friday. The museum opens 9am–5pm on those days and closes all day Monday, or on Tuesday when Monday is a holiday. Hours can shift for exhibition changeovers and holidays, so check the official site for this month's schedule. Give it 1.5–2 hours for one special exhibition plus the collection rooms.
 
 ## Lockers, hushed rooms and the photo signs
 

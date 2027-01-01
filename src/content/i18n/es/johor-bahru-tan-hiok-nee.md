@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: johor-bahru-tan-hiok-nee
-srcHash: '4861dfb6bb45'
+srcHash: '734c1888fa86'
 title: 'Tan Hiok Nee: guía de viaje de Johor Bahru'
 description: En el casco antiguo de Bandar Johor Bahru, a pocos minutos a pie del paso fronterizo de la Causeway y de JB Sentral, se encuentra Tan Hiok Nee, una breve calle histórica de casas-tienda de antes de la guerra.
 quickAnswer: 'En el casco antiguo de Bandar Johor Bahru, a pocos minutos a pie del paso fronterizo de la Causeway y de JB Sentral, se encuentra Tan Hiok Nee, una breve calle histórica de casas-tienda de antes de la guerra. Bastan una o dos horas para recorrerla a pie, y conviene sumar a la visita dos lugares muy próximos: el Antiguo Templo Chino de Johor Bahru y el Museo del Patrimonio Chino. Lo ideal es ir temprano, antes de que apriete el calor y de que las tiendas se llenen de gente.'
@@ -60,7 +60,7 @@ Algo más allá, sobre la colina de Bukit Timbalan, el **Edificio Sultan Ibrahim
 
 Elegir bien la fecha puede transformar por completo la calle. Cada año, en torno al día 20 al 22 del primer mes lunar, el Antiguo Templo Chino celebra su procesión de Chingay: las deidades recorren el casco antiguo seguidas de danzas del león, tambores y carrozas. Se trata de uno de los grandes acontecimientos del calendario cultural de Johor Bahru.
 
-Si el viaje coincide con las semanas posteriores al Año Nuevo chino, consulte las fechas de ese año. Las noches de procesión el casco antiguo se llena de gente, así que es aconsejable reservar con antelación tanto el transporte como la comida. El resto del año, la calle es mucho más tranquila.
+Si el viaje coincide con las semanas posteriores al Año Nuevo chino, consulte las fechas de ese año. Las noches de procesión el casco antiguo se llena de gente, así que es aconsejable reservar con antelación tanto el transporte como la comida. El resto del año la calle es mucho más tranquila, salvo los sábados, cuando se cierra a los vehículos para acoger un mercado callejero.
 
 ## Respeto en una calle con vida propia
 

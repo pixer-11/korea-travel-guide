@@ -1,9 +1,6 @@
 ---
 title: 'North Point Promenade: Travel Guide'
-description: >-
-  North Point Promenade is a slim strip of waterfront park along Victoria
-  Harbour in North Point, open 24 hours and best enjoyed in the early morning or
-  after dark when the container-port air cools and the skyline lights up.
+description: North Point Promenade is a slim strip of waterfront park along Victoria Harbour in North Point, open 24 hours and best enjoyed in the early morning or after dark when the harbour air cools and the skyline lights up.
 country: Hong Kong
 region: North Point
 category: attraction
@@ -60,14 +57,7 @@ place:
 tags:
   - north point
   - top attraction
-quickAnswer: >-
-  North Point Promenade is a slim strip of waterfront park along Victoria
-  Harbour in North Point, open 24 hours and best enjoyed in the early morning or
-  after dark when the container-port air cools and the skyline lights up. It's
-  under-the-radar compared to Central's harbourfront, with none of the crowds —
-  though weekends from 8am to 10pm draw the most local walkers, joggers and
-  anglers. Budget 30–45 minutes, longer if you linger over the view toward
-  Kowloon.
+quickAnswer: North Point Promenade is a slim strip of waterfront park along Victoria Harbour in North Point, open 24 hours and best enjoyed in the early morning or after dark when the harbour air cools and the skyline lights up. It's under-the-radar compared to Central's harbourfront, with none of the crowds — though weekends from 8am to 10pm draw the most local walkers, joggers and anglers. Budget 30–45 minutes, longer if you linger over the view toward Kowloon.
 faq:
   - q: How do I get to North Point Promenade by MTR?
     a: Take North Point Station on the Island Line or Tseung Kwan O Line, then walk toward the ferry pier. It's about five to ten minutes to the water.
@@ -85,9 +75,9 @@ updatedDate: '2027-01-02'
 ---
 ## Why go
 
-North Point Promenade isn't a landmark you plan a whole trip around. It's a working harbourfront that locals actually use, and that's exactly the appeal.
+North Point Promenade isn't a landmark you plan a whole trip around. It's a harbourfront that locals actually use, and that's exactly the appeal.
 
-You get unobstructed views across Victoria Harbour toward Kowloon, container cranes working in the middle distance, and none of the selfie-stick crush of Tsim Sha Tsui. The air smells of salt and diesel, not perfume. Ferries and cargo vessels cut wakes across water that turns copper at sunset.
+You get unobstructed views across Victoria Harbour toward Kowloon, boats working in the middle distance, and none of the selfie-stick crush of Tsim Sha Tsui. The air smells of salt and diesel, not perfume. Ferries and cargo vessels cut wakes across water that turns copper at sunset.
 
 ## Getting there
 
@@ -97,12 +87,12 @@ If you're coming from Central or Wan Chai, the tram (the "ding ding") drops you 
 
 ## What to see and do
 
-This isn't a manicured park with topiary and fountains. It's a working stretch of harbour edge, and that's the point.
+This isn't a park of topiary and fountains. The harbour is the point.
 
-- Watch container ships and tugboats work the harbour up close
+- Watch cargo boats and tugboats work the harbour
 - Photograph the Kowloon skyline without a crowd in your frame
 - Spot local anglers casting lines off the railing, especially early morning
-- Follow the walkway toward Quarry Bay for a longer harbourside stroll
+- Follow the East Coast Boardwalk to Quarry Bay for a longer harbourside stroll
 - Sit on one of the benches and just watch the water traffic for a while
 
 There's little in the way of food stalls or shops directly on the promenade, so it pairs well with a stop in North Point's older streets, the wet market and cha chaan tengs a few minutes inland are worth the detour before or after.
@@ -125,4 +115,4 @@ Treat it as a walking route, not a destination to linger at for hours. Locals us
 - Nobody pays for entry or parking here. It's a free public waterfront, no ticket booth, no app
 - Combine it with a tram ride or ferry crossing so the journey itself becomes part of the visit
 
-The biggest mistake visitors make is treating this like Central's polished harbourfront and expecting cafés, art installations, or crowds to guide them. There's none of that here, just a working stretch of Hong Kong's waterfront, where the appeal is the industrial backdrop and the fact that it hasn't been dressed up for tourists. Come for the view and the quiet, not the amenities, and you'll leave satisfied rather than disappointed.
+Don't expect a string of waterside cafés. The promenade has been enhanced with more open areas, and it joins the East Coast Boardwalk, which has seating for watching the sunset, play and fitness areas and a fishing platform. Come for the view and the quiet, and you'll leave satisfied.

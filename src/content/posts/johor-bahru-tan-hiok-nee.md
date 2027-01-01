@@ -46,6 +46,7 @@ faq:
     a: "It's a public street, so you can walk it at any time. The shops, cafés and the museum nearby set their own hours, so check any specific place before you go."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 Most visitors cross the Causeway, head for a mall and never see this street. That's a mistake. Jalan Tan Hiok Nee is a single row of two-storey shophouses with a covered five-foot way under the upper floors. It's short, it's walkable, and it's one of the few stretches of Johor Bahru that still looks like the town before the towers went up.
@@ -90,7 +91,7 @@ Further along, the **Sultan Ibrahim Building** on Bukit Timbalan, with its tower
 
 Timing can change the street completely. Every year, around the twentieth to twenty-second day of the first lunar month, the Old Chinese Temple holds its Chingay procession. Deities are carried through the old town, followed by lion dancers, drummers and floats. It's one of the biggest events on Johor Bahru's cultural calendar.
 
-If your trip falls in the weeks after Chinese New Year, look up that year's dates. On procession nights the old streets are packed, so book your transport and your meal ahead. The rest of the year, the street is much quieter.
+If your trip falls in the weeks after Chinese New Year, look up that year's dates. On procession nights the old streets are packed, so book your transport and your meal ahead. The rest of the year it is much quieter, except on Saturdays, when the road closes to vehicles for a street market.
 
 ## Treading lightly on a working street
 

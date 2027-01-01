@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: osaka-hozenji-yokocho
-srcHash: '399bd1179d02'
+srcHash: '6dce17adf0b2'
 title: 'Hozenji Yokocho: guía de viaje de Osaka (4.4★)'
 description: A una breve manzana al sur del canal de Dotonbori y a unos diez minutos a pie de la estación de Namba se esconde Hozenji Yokocho, un estrecho callejón empedrado de Namba, en Osaka. Con 4.4★ (550 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En Namba, Osaka, a una breve manzana al sur del canal de Dotonbori y a unos diez minutos a pie de la estación de Namba, se esconde Hozenji Yokocho, un estrecho callejón empedrado. El gran atractivo es la estatua de Mizukake Fudo del templo Hozenji, cubierta de musgo. Después de visitarla, puede comer en alguno de los pequeños restaurantes, cafeterías y tabernas de la calle. El mejor momento para recorrerlo es al anochecer, cuando se encienden los farolillos.
@@ -50,7 +50,7 @@ Precios y cartas cambian, y muchos locales los exponen en la puerta o en el esca
 
 ## Meoto Zenzai: un pedido, dos cuencos
 
-La dulcería más famosa del callejón es Meoto Zenzai, que desde 1883 sirve un único plato: el zenzai, una sopa caliente y dulce de judías rojas con un pastelito de arroz tostado. Cada pedido llega repartido en dos cuencos pequeños. El nombre significa «zenzai de marido y mujer», y se dice que los dos cuencos traen buena suerte a las parejas.
+La dulcería más famosa del callejón es Meoto Zenzai, que desde 1883 sirve su plato estrella: el zenzai, una sopa caliente y dulce de judías rojas con tiernas bolitas de shiratama. Cada pedido llega repartido en dos cuencos pequeños. El nombre significa «zenzai de marido y mujer», y se dice que los dos cuencos traen buena suerte a las parejas.
 
 La fama literaria del local se la debe al escritor de Osaka Oda Sakunosuke. Su novela *Meoto Zenzai*, de 1940, narra las penurias de una pareja de este barrio que come aquí. El libro se llevó después al cine en una película muy conocida. Así, una simple dulcería de barrio se convirtió en lugar de peregrinación, sobre todo para las parejas.
 

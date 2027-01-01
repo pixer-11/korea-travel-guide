@@ -50,12 +50,7 @@ place:
 tags:
   - bangkok
   - vegetarian
-quickAnswer: >-
-  Earth House is a plant-forward restaurant and wine bar tucked down Soi
-  Sukhumvit 53 in Watthana, a short walk from Thong Lo BTS. Go on a weekend
-  morning for the brunch menu, before the busy stretch from noon to close, or on
-  a weekday after the 8–9pm peak; the forecast flags no standout quiet hour.
-  It's closed Mondays, and weekday service doesn't start until 1:30pm.
+quickAnswer: Earth House is a plant-forward restaurant and wine bar tucked down Soi Sukhumvit 53 in Watthana, a short walk from Thong Lo BTS. Go on a weekend morning for the brunch menu, before the busy stretch from noon to close, or on a weekday after the 8–9pm peak; the forecast flags no standout quiet hour. It's closed Mondays, and from Tuesday to Thursday service doesn't start until 1:30pm.
 faq:
   - q: How do I get to Earth House from the BTS?
     a: Take the Sukhumvit Line to Thong Lo BTS, then walk about 10–15 minutes down Soi Sukhumvit 53, or take a short taxi or motorbike taxi from the station.
@@ -74,7 +69,7 @@ heroImage:
   credit: 'Photo: Foursquare user content (Earth House)'
   license: foursquare
   source: 'https://foursquare.com/v/6606b91857de177eaeeb058d'
-updatedDate: '2026-11-26'
+updatedDate: '2027-01-02'
 ---
 You turn off the roar of Sukhumvit Road onto Soi 53, and the traffic noise drops away almost immediately. Low-rise houses, overhanging trees, the occasional motorbike taxi idling in the shade. This is one of Bangkok's quieter residential sois, and Earth House sits inside it like a house that decided to become a restaurant.
 
@@ -106,7 +101,7 @@ Portions favor quality over quantity, so plan on two or three dishes per person 
 
 ## When to go
 
-Hours shift through the week, so check the day before you plan around it. Weekdays see a later opening, with no morning or lunch service those days. Weekends open earlier, making weekend mornings the window for brunch. It's closed all day Monday.
+Hours shift through the week, so check the day before you plan around it. Tuesday to Thursday see a later opening, with no morning or lunch service those days. Friday to Sunday open earlier, and weekend mornings are a good window for brunch. It's closed all day Monday.
 
 Weekends are the busiest stretch overall, with steady traffic from noon straight through to closing. If you want the dining room closer to yourself, come on a weekend morning before noon, or on a weekday after the 8 to 9pm peak.
 
@@ -117,7 +112,7 @@ Earth House isn't a hidden name exactly, but it still flies well under the radar
 - **Book for weekend brunch**, the weekend stretch draws the most people, especially midday onward.
 - **Dodge the peaks**. The forecast flags no standout quiet hour, so aim for a weekend morning before noon or a weekday after the 8–9pm peak.
 - **Pay by card or mobile**, most Bangkok restaurants in this bracket accept both; cash isn't necessary but small bills help for taxis.
-- **Skip lunch on weekdays**. Weekdays open later, so don't plan a midday stop those days.
+- **Skip lunch from Tuesday to Thursday**. Doors open later then, so don't plan a midday stop those days.
 - **Come hungry for wine, not just food**, the by-the-glass list rotates, so ask staff what's open that week rather than sticking to a fixed menu.
 
 The mistake most first-timers make is treating it like a quick coffee stop. Earth House rewards a slower pace, a full meal, a glass or two, and enough time to notice the garden light shifting through the afternoon.

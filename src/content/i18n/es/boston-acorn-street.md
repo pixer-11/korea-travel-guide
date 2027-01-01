@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: boston-acorn-street
-srcHash: 'fa287c081d8b'
+srcHash: '1b63538e9348'
 title: 'Acorn Street: guía de viaje de Boston (4.7★)'
 description: 'En pleno Beacon Hill, en Boston, Acorn Street es un callejón empedrado de una sola manzana que une West Cedar Street con Willow Street, a un breve paseo cuesta arriba desde la estación Charles/MGH de la Red Line. 4.7★ (203 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno Beacon Hill, en Boston, Acorn Street es un callejón empedrado de una sola manzana que une West Cedar Street con Willow Street, a un breve paseo cuesta arriba desde la estación Charles/MGH de la Red Line. Conviene ir temprano por la mañana, cuando la luz es suave y apenas hay gente en el encuadre. Basta con dedicarle de 15 a 20 minutos, aunque también puede integrarse en un recorrido de una o dos horas por Beacon Hill, Louisburg Square y Charles Street.
@@ -60,7 +60,7 @@ Por sí sola, Acorn Street se ve en un cuarto de hora. Lo mejor es la cantidad d
 - **Mount Vernon Street:** amplia y señorial, es la calle a cuyo servicio se construyeron estos callejones.
 - **Charles Street:** esta calle llana al pie de la colina está repleta de tiendas de antigüedades, cafeterías y pequeños colmados. Es el sitio ideal para sentarse a descansar al terminar.
 - **Massachusetts State House:** su cúpula dorada corona la colina frente a Boston Common.
-- **Black Heritage Trail:** esta ruta, que arranca en la ladera norte de la colina, recorre la historia de la comunidad negra libre de Boston en el siglo XIX y del movimiento abolicionista.
+- **Black Heritage Trail:** esta ruta, que arranca en el Shaw Memorial, frente a la State House, o en el African Meeting House, recorre la historia de la comunidad negra libre de Boston en el siglo XIX y del movimiento abolicionista.
 - **Boston Common y el Public Garden:** el gran espacio verde al pie de la colina es el broche natural del paseo.
 
 Calcule una o dos horas para el circuito, según las paradas que haga. Como el Freedom Trail también pasa por la State House, resulta fácil empezar o terminar allí la ruta.

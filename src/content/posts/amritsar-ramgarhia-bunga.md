@@ -35,40 +35,21 @@ place:
 tags:
   - amritsar
   - historic site
-quickAnswer: >-
-  Ramgarhia Bunga sits at the edge of the Golden Temple complex, near Guru Ka
-  Langar in Katra Ahluwalia, Amritsar, and it's one of the few Sikh-era
-  watchtowers still standing largely untouched by souvenir stalls. Go in late
-  afternoon when the light hits the brickwork and the crowds are still inside
-  the main shrine. It costs nothing to see from outside and takes about twenty
-  minutes on foot from the Golden Temple's parikrama.
+quickAnswer: Ramgarhia Bunga sits at the edge of the Golden Temple complex, near Guru Ka Langar in Katra Ahluwalia, Amritsar, and it's one of the few Sikh-era watchtowers still standing largely untouched by souvenir stalls. Go in late afternoon when the light hits the brickwork and the crowds are still inside the main shrine. It costs nothing to see from outside, and you can walk into it from the Golden Temple's parikrama.
 faq:
   - q: Where exactly is Ramgarhia Bunga located?
-    a: >-
-      It's near Guru Ka Langar in Katra Ahluwalia, on the edge of the Golden
-      Temple complex in Amritsar Cantt, about a five to seven minute walk from
-      the main langar hall.
+    a: It adjoins the Guru Ka Langar hall on the edge of the Golden Temple complex in Amritsar, and you can reach it from the parikrama.
   - q: Is there an entry fee?
-    a: >-
-      No, there's no ticket counter or fee to view the towers from outside.
-      Interior access isn't guaranteed, so ask locally if you want to go in.
+    a: 'No, there''s no ticket counter or fee to view the towers from outside. You can also go in: it reopened to devotees in 2023 after restoration, with access from the parikrama.'
   - q: What's the best time to visit?
-    a: >-
-      Late afternoon, an hour or two before sunset, when the light catches the
-      brick facade and the lanes are less crowded than around midday langar
-      service.
+    a: Late afternoon, an hour or two before sunset, when the light catches the brick facade and the lanes are less crowded than around midday langar service.
   - q: How long should I plan to spend there?
-    a: >-
-      Fifteen to twenty minutes is enough for the exterior and a walk around the
-      immediate lane, more if you linger at Guru Ka Langar next door.
+    a: Fifteen to twenty minutes is enough for the exterior and a walk around the immediate lane, more if you linger at Guru Ka Langar next door.
   - q: Is it easy to combine with a Golden Temple visit?
-    a: >-
-      Yes. It sits close enough to the complex that you can walk over straight
-      from the parikrama or after eating at the langar, without needing
-      transport.
+    a: Yes. It's part of the complex, so you can walk over straight from the parikrama or after eating at the langar, without needing transport.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-19'
+updatedDate: '2027-01-02'
 ---
 ## What you're looking at
 
@@ -78,9 +59,9 @@ This is one of the few originals left standing, and its brickwork and slim arche
 
 ## Finding it near Guru Ka Langar
 
-The towers stand near Guru Ka Langar in Katra Ahluwalia, on the northern edge of the Golden Temple complex, inside Amritsar Cantt. From the temple's clock tower entrance, walk out past the langar hall and ask for Ramgarhia Bunga; locals in the lane know it even though it carries no big signage. It's a short walk from the langar hall, well within reach if you're coming straight off the parikrama.
+The towers rise beside the Guru Ka Langar hall in Katra Ahluwalia, on the edge of the Golden Temple complex. The way in is from the parikrama, the marble path around the sarovar, and you can see the two towers from there. It's an easy stop on your way round.
 
-There's no ticket counter and no fixed visiting hours posted, so treat it as an outdoor architectural stop rather than a monument with a formal circuit. Confirm access at the site itself if you want to go inside, since interior visits aren't always open to the public.
+There's no ticket counter, and the building has been open to devotees since its restoration, so you don't have to stop at the exterior.
 
 ## Why it stays quiet
 

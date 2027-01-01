@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: taupo-waipahihi-botanical-reserve
-srcHash: 'a841841cc19a'
+srcHash: '0a37b8321df2'
 title: 'Reserva Botánica de Waipahihi: guía de viaje de Taupō (4.6★)'
 description: En la ladera que domina Waipahihi, un barrio a orillas del lago situado a pocos minutos en coche al sur del centro de Taupō, se encuentra la Reserva Botánica de Waipahihi, en la esquina de Hyde Avenue con Shepherd Road. Tiene una valoración de 4.6★ (579 reseñas). Aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: La Reserva Botánica de Waipahihi ocupa la ladera que se alza sobre Waipahihi, un barrio junto al lago a pocos minutos en coche al sur del centro de Taupō, en la esquina de Hyde Avenue con Shepherd Road. La entrada funciona con donativo voluntario. El recinto ofrece senderos, mesas de pícnic y plantas con flor poco comunes, y la primavera es la mejor época para verlas florecidas. Conviene reservar entre una y dos horas para la visita y consultar el horario vigente antes de ir.
+quickAnswer: La Reserva Botánica de Waipahihi ocupa la ladera que se alza sobre Waipahihi, un barrio junto al lago a pocos minutos en coche al sur del centro de Taupō, en la esquina de Hyde Avenue con Shepherd Road. La entrada es gratuita y los donativos son bienvenidos. El recinto ofrece senderos, mesas de pícnic y plantas con flor poco comunes, y la primavera es la mejor época para verlas florecidas. Conviene reservar entre una y dos horas para la visita y consultar el horario vigente antes de ir.
 faq:
   - q: ¿Dónde se encuentra exactamente la Reserva Botánica de Waipahihi?
     a: Está en la esquina de Hyde Avenue con Shepherd Road, en Waipahihi, Taupō 3330. Ocupa la ladera situada sobre Lake Terrace, a pocos minutos en coche al sur del centro.
@@ -13,14 +13,14 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Basta una hora para recorrer uno de los circuitos. Si desea comer en alguna de las mesas de pícnic que hay junto a los senderos, cuente con dos.
   - q: ¿Hace falta entrada?
-    a: 'No. El acceso es con donativo: cada visitante deja lo que considere oportuno en la caja de donativos de la entrada.'
+    a: No. El acceso es gratuito, y los donativos a la sociedad de voluntarios que cuida la reserva son bienvenidos.
   - q: ¿Qué más hay en los alrededores?
     a: Lake Terrace y la orilla de Hot Water Beach quedan justo cuesta abajo. El centro de Taupō está a pocos minutos en coche hacia el norte, bordeando el lago.
 ---
 
 ## Cuesta arriba desde Lake Terrace
 
-Al dejar la carretera del lago, el camino sube por calles residenciales en las que las casas van escaseando poco a poco. La reserva empieza en el cruce de Hyde Avenue con Shepherd Road. No hay taquilla: como el pago es por donativo, se puede entrar directamente.
+Al dejar la carretera del lago, el camino sube por calles residenciales en las que las casas van escaseando poco a poco. La reserva empieza en el cruce de Hyde Avenue con Shepherd Road. No hay taquilla: se puede entrar directamente.
 
 El jardín se extiende por una pendiente sobre el lago Taupō, de modo que los caminos suben y bajan en lugar de discurrir por terreno llano. Entre la vegetación se abren claros desde los que se divisa el agua. Los días despejados se distinguen al sur, al otro lado del lago, las cumbres volcánicas del Parque Nacional de Tongariro.
 
@@ -47,7 +47,7 @@ Al tratarse de un jardín, el horario puede variar según la temporada. Antes de
 
 ## Donativos, senderos y normas de cortesía
 
-Es usted quien fija el precio de la entrada, que se deposita en la caja de donativos situada junto al acceso. Lleve algo de efectivo para ello. Con esas aportaciones los visitantes contribuyen al mantenimiento del jardín, y entrar sin dejar nada es el descuido más habitual.
+La Waipahihi Botanical Society cuida la reserva y vive de los donativos, así que cualquier aportación es bienvenida.
 
 Algunas costumbres ayudan a que la visita transcurra sin contratiempos:
 

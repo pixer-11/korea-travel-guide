@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chicago-heald-square-monument
-srcHash: '9ce580e81483'
+srcHash: '8354f9062673'
 title: 'Monumento Heald Square: Guía de viaje de Chicago (4.6★)'
 description: 'El monumento Heald Square se alza en la esquina de East Wacker Drive y North Wabash Avenue, en el Loop de Chicago, en la orilla sur del río Chicago, justo encima del Riverwalk. 4.6★ (153 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El monumento Heald Square se alza en la esquina de East Wacker Drive y North Wabash Avenue, en el Loop de Chicago, en la orilla sur del río Chicago, justo encima del Riverwalk. Es un grupo de bronce que representa a George Washington junto a los dos financistas de la Revolución, Robert Morris y Haym Salomon. Basta con dedicarle entre 15 y 20 minutos, e conviene incluirlo dentro de un paseo junto al río en lugar de hacer una visita aparte.
@@ -20,7 +20,7 @@ faq:
 
 ## Tres hombres sobre un bloque de granito
 
-Washington está en el centro, tomado de la mano de dos hombres. El trío de bronce se alza sobre un pedestal de granito justo donde Wacker Drive se cruza con Wabash Avenue. El tráfico gira a su alrededor, y hacia el norte se eleva el acero verde del puente de Wabash Avenue.
+Washington está en el centro, tomado de la mano de dos hombres. El trío de bronce se alza sobre un pedestal de granito justo donde Wacker Drive se cruza con Wabash Avenue. El tráfico gira a su alrededor, y hacia el norte se eleva el puente de Wabash Avenue.
 
 La mayoría de quienes cruzan el puente rumbo a Michigan Avenue pasan de largo sin detenerse, y precisamente por eso vale la pena parar aquí. Se trata de una pieza seria de escultura cívica situada en una de las esquinas más transitadas del centro, y aun así suele tenerse el pedestal casi para uno solo.
 

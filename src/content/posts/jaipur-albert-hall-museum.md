@@ -97,12 +97,12 @@ faq:
       photographed sights from outside the gates, even if you don't go in.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-The Albert Hall Museum is Jaipur's oldest museum, and it looks the part. Built in 1887 in Indo-Saracenic style, its domes and arches rise out of Ram Niwas Garden like a small palace transplanted into a public park.
+The Albert Hall Museum is Jaipur's oldest museum, and it looks the part. Opened in 1887 and built in Indo-Saracenic style, its domes and arches rise out of Ram Niwas Garden like a small palace transplanted into a public park.
 
 By day the sandstone glows honey-gold. After dark, floodlights turn the whole facade amber, and it becomes one of the most photographed buildings in the city, even from outside the gates.
 

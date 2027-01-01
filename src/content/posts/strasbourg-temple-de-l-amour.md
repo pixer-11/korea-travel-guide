@@ -81,10 +81,10 @@ faq:
       interior.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-22'
+updatedDate: '2027-01-02'
 ---
 
-The Parc de l'Orangerie is Strasbourg's oldest public garden, laid out in the late 1600s and reworked in the early 1800s under Josephine de Beauharnais, and the Temple de l'Amour is one of its quieter architectural leftovers. It's a small round pavilion, columned in the neoclassical style that was fashionable for garden follies across France in that period, set among trees rather than at any grand axis or entrance. You won't find it on the park's main sightlines; it rewards people who wander off the central paths.
+The Parc de l'Orangerie is Strasbourg's oldest public garden, laid out in the late 1600s and reworked in the early 1800s under Josephine de Beauharnais, and the Temple de l'Amour, an early 19th-century wooden kiosk that used to stand near the Parc du Contades, was moved into it in 1958. It's a small round pavilion, columned in the neoclassical style that was fashionable for garden follies across France in the early 19th century, set among trees rather than at any grand axis or entrance. You won't find it on the park's main sightlines; it rewards people who wander off the central paths.
 
 ## Finding it inside the park
 

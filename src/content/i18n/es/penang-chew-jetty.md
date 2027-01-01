@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: penang-chew-jetty
-srcHash: '2671746bd49c'
+srcHash: '871020629614'
 title: 'Chew Jetty: Guía de viaje de Penang'
 description: Chew Jetty es un asentamiento de casas sobre pilotes del siglo XIX, construido sobre el agua en Georgetown, Penang, y uno de los muelles de clanes (clan jetties) abiertos a los visitantes.
 quickAnswer: 'Chew Jetty es un asentamiento de casas sobre pilotes del siglo XIX construido sobre el agua en Georgetown, Penang, y uno de los muelles de clanes (clan jetties) abiertos a los visitantes: espera encontrar multitudes, así que procura ir antes de las 10am, o entre semana después de las 5pm, cuando disminuyen los autobuses de excursiones de un día. Caminar por el lugar es gratis, toma entre 30 y 45 minutos, y se encuentra a solo 10 minutos a pie al sur del núcleo UNESCO de Georgetown.'
@@ -36,7 +36,7 @@ Los conductores de Grab o taxi lo conocen todos por su nombre. No hay portón de
 
 El muelle en sí es corto —quizás 200 metros de pasarela principal, con tablones laterales más estrechos que se ramifican hacia las viviendas individuales— así que no estamos hablando de horas de exploración. Lo que vale la pena aquí es la textura: techos de zinc corrugado remendados con láminas dispares, pequeños santuarios familiares con faroles rojos y espirales de incienso, fachadas pintadas a mano que venden sarongs de batik, llaveros y cendol o ais kacang para refrescarse del calor.
 
-Si te asomas entre las casas, tienes una vista directa hacia el agua que golpea suavemente los pilotes, con las grúas contenedoras de Swettenham Pier y ferris pasando de fondo: una de las vistas más fotografiadas de George Town, y con razón. Algunos residentes tienen pequeños puestos o abren sus salas como tiendas informales; comprar una bebida o un recuerdo aquí es una buena manera de aportar directamente algo de dinero a la comunidad cuyas casas estás recorriendo.
+Si te asomas entre las casas, tienes una vista directa hacia el agua que golpea suavemente los pilotes, con ferris pasando de fondo: una de las vistas más fotografiadas de George Town, y con razón. Algunos residentes tienen pequeños puestos o abren sus salas como tiendas informales; comprar una bebida o un recuerdo aquí es una buena manera de aportar directamente algo de dinero a la comunidad cuyas casas estás recorriendo.
 
 ## Cuándo ir
 

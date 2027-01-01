@@ -1,6 +1,6 @@
 ---
 title: 'Kobe Port Tower: Travel Guide (4.2★)'
-description: Kobe Port Tower is the red, hourglass-shaped landmark on Naka Pier in Kobe's Meriken Park, open daily 9am–11pm with an observation deck around 90–100m up. 4.2★ (12,343 reviews). What visitors say, hours, and tips.
+description: Kobe Port Tower is the red, hourglass-shaped landmark on Naka Pier in Kobe's Meriken Park, open daily 9am–11pm with observation floors from about 75m up and a rooftop deck. 4.2★ (12,343 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Kobe
 category: attraction
@@ -61,12 +61,7 @@ place:
 tags:
   - kobe
   - top attraction
-quickAnswer: >-
-  Kobe Port Tower is the red, hourglass-shaped landmark on Naka Pier in Kobe's
-  Meriken Park, open daily 9am–11pm with an observation deck around 90–100m up.
-  It's busiest 11am–8pm on weekends, so aim for a morning visit right after
-  opening or after dark for the illuminated skyline. Give it 45–60 minutes, then
-  walk the harbor promenade to the Kobe Maritime Museum next door.
+quickAnswer: Kobe Port Tower is the red, hourglass-shaped landmark on Naka Pier in Kobe's Meriken Park, open daily 9am–11pm with observation floors from about 75m up and a rooftop deck. It's busiest 11am–8pm on weekends, so aim for a morning visit right after opening or after dark for the illuminated skyline. Going up takes a timed-entry ticket. Give it 45–60 minutes, then walk the harbor promenade to the Kobe Maritime Museum next door.
 faq:
   - q: What are the opening hours?
     a: Kobe Port Tower is open daily from 9am to 11pm, with last admission at 10:30pm. Check the official website before a special-occasion visit in case of maintenance or private events.
@@ -80,7 +75,7 @@ faq:
     a: The Kobe Maritime Museum sits right beside the tower, and Harborland's restaurants and shops are a 10–15 minute walk west along the waterfront.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 You spot it before you reach the water, a lattice of red steel pinched in the middle like an hourglass, rising 108 meters over Kobe's harbor. Kobe Port Tower has anchored Meriken Park since 1963, and it's still the silhouette most people picture when they think of this city.
@@ -119,7 +114,7 @@ This is one of Kobe's most-visited landmarks, so treat crowd-avoidance as your m
 
 - Arrive right at 9am on a weekday for the emptiest elevator queue and clearest photos from the deck
 - If you can only go on a weekend, aim for the first hour after opening, before the 11am surge
-- Payment at the ticket counter is standard cash-or-card; no reservation is typically needed for a single visit, but check current ticketing details before you go since procedures do shift
+- The observation floors and rooftop need a timed-entry ticket, bought online or at the first-floor counter, which sells same-day tickets only while slots remain
 - Pair the visit with a walk around Meriken Park's waterfront promenade and the nearby Kobe Port Tower Park benches, where locals sit in the evening rather than crowding the deck itself
 - The common tourist mistake is treating this as a quick photo-stop and rushing the elevator back down. The café level and the glass floor are easy to miss if you're moving fast
 
@@ -127,7 +122,7 @@ This is one of Kobe's most-visited landmarks, so treat crowd-avoidance as your m
 
 Meriken Park rewards a slower pace once you're already here.
 
-- Kobe Maritime Museum, right next door, covers the port's shipping history
+- Kobe Maritime Museum, right next door, covers the port's shipping history (closed Mondays, or the next weekday when Monday is a holiday)
 - Kobe Port Tower's night illumination pairs well with a stroll to Harborland, a 10–15 minute walk west, for dinner and shopping
 - The BE KOBE sign near the park entrance is a popular photo stop most visitors hit on the same trip
 

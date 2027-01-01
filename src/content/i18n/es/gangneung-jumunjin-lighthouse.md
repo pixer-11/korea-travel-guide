@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: gangneung-jumunjin-lighthouse
-srcHash: '94f0eadf0cf8'
+srcHash: 'f2922bf3b045'
 title: 'Faro de Jumunjin (주문진등대): guía de viaje de Gangneung'
-description: El faro de Jumunjin (주문진등대) es una pequeña torre blanca construida en 1918 sobre una colina que domina el puerto de Jumunjin, en Gangneung, y su mejor momento de visita es al final de la tarde, cuando ofrece vistas de la puesta de sol sobre el mar del Este.
-quickAnswer: El faro de Jumunjin (주문진등대) es una pequeña torre blanca construida en 1918 sobre una colina que domina el puerto de Jumunjin, en Gangneung. Lo mejor es visitarlo al final de la tarde, cuando el atardecer ilumina el mar del Este. Conviene reservar entre 30 y 45 minutos para la colina y aprovechar para combinar la visita con el famoso mercado de pescado de Jumunjin y la playa donde se rodó "Goblin" (Dokkaebi), situada justo debajo. Subir es gratuito, el lugar tiene una valoración de 4.4 sobre 766 reseñas, y la forma más sencilla de llegar es en taxi o coche, ya que el transporte público hasta la colina es limitado.
+description: El faro de Jumunjin (주문진등대) es una pequeña torre blanca construida en 1918 sobre una colina que domina el puerto de Jumunjin, en Gangneung, y su mejor momento de visita es al final de la tarde, por las vistas sobre el mar del Este.
+quickAnswer: El faro de Jumunjin (주문진등대) es una pequeña torre blanca construida en 1918 sobre una colina que domina el puerto de Jumunjin, en Gangneung. Lo mejor es visitarlo al final de la tarde para disfrutar de las vistas sobre el mar del Este. Conviene reservar entre 30 y 45 minutos para la colina y aprovechar para combinar la visita con el famoso mercado de pescado de Jumunjin y el rompeolas de la playa de Yeongjin donde se rodó "Goblin" (Dokkaebi), a un corto trayecto en coche. Subir es gratuito, el lugar tiene una valoración de 4.4 sobre 766 reseñas, y la forma más sencilla de llegar es en taxi o coche, ya que el transporte público hasta la colina es limitado.
 faq:
   - q: ¿Cómo se llega al faro de Jumunjin desde Gangneung sin coche?
     a: Se puede tomar un autobús urbano o un taxi hasta Jumunjin-eup; en taxi el trayecto dura unos 20-25 minutos desde el centro de Gangneung. Desde la parada de autobús cercana al puerto, hay que caminar entre 10 y 15 minutos cuesta arriba hasta llegar al faro.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Se recomienda reservar entre 30 y 45 minutos para el faro y el mirador, además de una hora adicional si se quiere explorar el mercado de pescado de Jumunjin y comer marisco en el puerto.
   - q: ¿Cuál es el mejor momento del día para visitarlo?
-    a: El final de la tarde hasta la puesta de sol ofrece la mejor luz sobre el puerto y el mar; las mañanas son más tranquilas y frescas para hacer fotos sin problemas de contraluz.
+    a: El final de la tarde ofrece la mejor luz sobre el puerto y el mar, y el recinto cierra a las 18:00; las mañanas son más tranquilas y frescas para hacer fotos sin problemas de contraluz.
   - q: ¿Qué más hay cerca?
     a: El puerto y el mercado de pescado de Jumunjin están justo al pie de la colina, y la playa de Jumunjin queda a poca distancia en coche, ofreciendo una alternativa más tranquila que la playa de Gyeongpo en el centro de Gangneung.
 ---
@@ -24,7 +24,7 @@ El faro de Jumunjin se alza sobre un modesto acantilado con vistas al puerto de 
 
 Sin embargo, el verdadero atractivo está en el panorama que se contempla desde su base, con una vista amplia de la flota pesquera del puerto, el mar del Este abierto y, en los días despejados, la costa rocosa que se extiende hacia Sokcho.
 
-El lugar también se ha convertido en un pequeño punto de peregrinación para los aficionados a la cultura pop, ya que los acantilados y la escalera cercanos aparecieron en el exitoso drama coreano "Goblin" (Guardián: el dios solitario y grande). Esto ha mantenido un flujo constante de visitantes que suben la colina, aunque el faro es un siglo anterior a la serie.
+Los seguidores del exitoso drama coreano "Goblin" (Guardián: el dios solitario y grande) suelen sumar a la visita el rompeolas de Jumunjin, en la playa de Yeongjin, a un corto trayecto en coche, donde los dos protagonistas se conocen.
 
 ## Cómo llegar
 
@@ -36,20 +36,18 @@ Muchos visitantes combinan esta excursión con un día de coche de alquiler que 
 
 El camino principal es una escalera y un paseo bien pavimentados que suben desde el puerto hasta la plataforma del faro. Hay que contar entre 5 y 10 minutos de subida, más si se hacen paradas para fotos. En la parte superior, el recinto del faro cuenta con una pequeña zona de mirador y varios puntos fotográficos con vistas al rompeolas y a los barcos pesqueros de abajo.
 
-Vale la pena buscar el cartel conmemorativo del rodaje de "Goblin" cerca de la escalera junto al acantilado, un fondo muy popular entre los fans de la serie para hacerse fotos.
-
 Al nivel del mar, el propio puerto de Jumunjin merece un paseo antes o después de la subida: se trata de uno de los puertos de desembarco de calamar y pescado más grandes de la costa este, y el mercado de pescado de Jumunjin, situado justo al lado, vende marisco fresco y seco, incluido el famoso calamar seco (ojingeo) de la región y el pescado semiseco (gwamegi, en temporada).
 
 Tomar un guiso de pescado o sashimi fresco en alguno de los restaurantes frente al puerto combina de maravilla con la visita, y los precios en estos locales suelen ser bastante asequibles para la zona.
 
 ## Cuándo ir
 
-El mejor momento es a última hora de la tarde, hasta la puesta de sol: el faro está orientado hacia el mar de tal manera que la luz dorada del atardecer resulta especialmente favorecedora, y la actividad del puerto suele intensificarse al anochecer, cuando regresan los barcos. Las mañanas son más tranquilas y frescas, ideales para quienes quieran evitar aglomeraciones y fotografiar sin problemas de contraluz.
+El mejor momento es a última hora de la tarde: el faro está orientado hacia el mar de tal manera que la luz resulta especialmente intensa, y la actividad del puerto suele animarse cuando regresan los barcos. El área exterior cierra a las 18:00 y las instalaciones interiores a las 17:00, así que en verano la visita termina antes de la puesta de sol. Las mañanas son más tranquilas y frescas, ideales para quienes quieran evitar aglomeraciones y fotografiar sin problemas de contraluz.
 
 La primavera y el otoño ofrecen el clima más agradable para la subida; en verano también se puede visitar, aunque la escalera, muy expuesta y con poca sombra, se calienta bastante al mediodía. En invierno puede hacer viento y frío debido a la exposición costera, así que conviene vestir por capas si se visita entre diciembre y febrero.
 
 ## Alrededores y consejos
 
-Subir al faro es gratuito, y el lugar suele estar abierto a los visitantes todo el año, aunque conviene confirmar localmente el horario de acceso vigente, ya que las instalaciones costeras a veces lo ajustan por mantenimiento o por condiciones meteorológicas. Además del puerto y el mercado, la playa de Jumunjin se encuentra a poca distancia en coche y ofrece una alternativa más tranquila que la más concurrida playa de Gyeongpo, cerca del centro de Gangneung.
+Subir al faro es gratuito, y el lugar abre todo el año, sin acceso por la noche, aunque las instalaciones costeras a veces hacen ajustes por mantenimiento o por condiciones meteorológicas. Además del puerto y el mercado, la playa de Jumunjin se encuentra a poca distancia en coche y ofrece una alternativa más tranquila que la más concurrida playa de Gyeongpo, cerca del centro de Gangneung.
 
 Si el tiempo lo permite, el trayecto en coche entre Jumunjin y el centro de Gangneung pasa por varios pueblos pesqueros más pequeños que merecen una parada rápida para tomar un café; este tramo de costa se ha hecho conocido por sus cafeterías panorámicas con ventanales frente al mar. Conviene llevar calzado con buen agarre para la escalera, especialmente después de la lluvia, y consultar la marea y el pronóstico del tiempo si se planea combinar la visita al faro con un rato de playa.

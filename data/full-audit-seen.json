@@ -21,7 +21,7 @@
   }
  },
  "jaipur-albert-hall-museum": {
-  "bodyHash": "9aa411139d88",
+  "bodyHash": "5ec1ed5f8852",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T08:59:22.967Z",
   "result": null
@@ -33,7 +33,7 @@
   "result": null
  },
  "kolkata-indian-museum": {
-  "bodyHash": "e4fc3f28d1d8",
+  "bodyHash": "96b1a4db7ce2",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T08:59:22.967Z",
   "result": null
@@ -70,7 +70,7 @@
   "result": null
  },
  "ibiza-dalt-vila": {
-  "bodyHash": "397b4623f7e8",
+  "bodyHash": "fdc07226409f",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-17T20:56:03.195Z",
   "result": {
@@ -561,7 +561,7 @@
   "result": null
  },
  "kanazawa-kanazawa-castle-park": {
-  "bodyHash": "09c48872c9b1",
+  "bodyHash": "8cdb7dd615e4",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T17:00:47.783Z",
   "result": null
@@ -867,7 +867,7 @@
   "result": null
  },
  "siem-reap-south-gate-angkor-thom": {
-  "bodyHash": "d486854306a4",
+  "bodyHash": "9ba5a35ffd6b",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-12T20:55:19.993Z",
   "result": null
@@ -879,7 +879,7 @@
   "result": null
  },
  "kampot-green-cathedral": {
-  "bodyHash": "e65ef591b1e9",
+  "bodyHash": "c8992cb70ea0",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-12T20:55:20.574Z",
   "result": null
@@ -957,7 +957,7 @@
   "result": null
  },
  "clarke-quay-tan-si-chong-su-temple": {
-  "bodyHash": "aa03bc035c3d",
+  "bodyHash": "2e1a1c4616bb",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-12T20:55:23.243Z",
   "result": null
@@ -1188,7 +1188,7 @@
   "result": null
  },
  "kampong-cham-phnom-srei": {
-  "bodyHash": "d574ecba467b",
+  "bodyHash": "79f95f681f6b",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-12T20:55:30.554Z",
   "result": null
@@ -1493,7 +1493,7 @@
   "result": null
  },
  "koh-rong-long-beach": {
-  "bodyHash": "3921d8d4a9ce",
+  "bodyHash": "d5d995101a9a",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-12T20:55:38.066Z",
   "result": null
@@ -1746,7 +1746,7 @@
   "result": null
  },
  "fujairah-al-bithnah-fort": {
-  "bodyHash": "23b8a467311f",
+  "bodyHash": "d5aef1642b84",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-12T20:55:46.321Z",
   "result": null
@@ -1782,7 +1782,7 @@
   "result": null
  },
  "khiva-toshhovli-palace": {
-  "bodyHash": "b21b993791e8",
+  "bodyHash": "0ac022b3b051",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-12T20:55:47.305Z",
   "result": null
@@ -1806,7 +1806,7 @@
   "result": null
  },
  "khiva-kuhna-ark": {
-  "bodyHash": "9fa6a7123dda",
+  "bodyHash": "3e0164518230",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-12T20:55:48.392Z",
   "result": null
@@ -1878,7 +1878,7 @@
   "result": null
  },
  "kokand-modari-khan-mausoleum": {
-  "bodyHash": "15643bdd7626",
+  "bodyHash": "81de1bf132fa",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-12T20:55:50.539Z",
   "result": null
@@ -1976,7 +1976,7 @@
   "result": null
  },
  "kuching-tua-pek-kong-temple": {
-  "bodyHash": "81b623c430bb",
+  "bodyHash": "3cb8b180ab1e",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-12T20:55:53.308Z",
   "result": null
@@ -2208,7 +2208,7 @@
   "result": null
  },
  "kenting-national-museum-of-marine-biology-aquarium": {
-  "bodyHash": "d50a7e78ef3e",
+  "bodyHash": "04cc99e10e7a",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T08:59:22.967Z",
   "result": null
@@ -2643,7 +2643,7 @@
   "result": null
  },
  "bohol-national-museum-of-the-philippines-bohol": {
-  "bodyHash": "ab940e1be951",
+  "bodyHash": "186eeb318faa",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-05T18:39:53.002Z",
   "result": null
@@ -2788,7 +2788,7 @@
   }
  },
  "can-tho-cai-rang-market": {
-  "bodyHash": "0a0485b9e8ee",
+  "bodyHash": "1fdb3e56ab5b",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-19T20:59:13.906Z",
   "result": null
@@ -2831,7 +2831,7 @@
   "result": null
  },
  "bukhara-toqi-zargaron": {
-  "bodyHash": "e1362daa5b97",
+  "bodyHash": "30eddcab5ba5",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-21T18:43:19.718Z",
   "result": null
@@ -2927,7 +2927,7 @@
   "result": null
  },
  "jaipur-sheesh-mahal-amber-fort": {
-  "bodyHash": "575cc43b79ae",
+  "bodyHash": "d812b605d39b",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T08:59:22.967Z",
   "result": null
@@ -3198,7 +3198,7 @@
   "result": null
  },
  "santiago-de-compostela-parque-de-galeras": {
-  "bodyHash": "b85718d39ef3",
+  "bodyHash": "457b9ea7b835",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-12T20:54:32.296Z",
   "result": {
@@ -3512,7 +3512,7 @@
   "result": null
  },
  "lombok-pura-lingsar": {
-  "bodyHash": "c9c7fdf3179d",
+  "bodyHash": "f131d37388a3",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-12T20:54:41.028Z",
   "result": null
@@ -3572,7 +3572,7 @@
   "result": null
  },
  "bangkok-piscari": {
-  "bodyHash": "99d38b5b73e6",
+  "bodyHash": "cffd0e7774d5",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-12T20:54:43.861Z",
   "result": null
@@ -3982,7 +3982,7 @@
   "result": null
  },
  "dumaguete-balinsasayao-twin-lakes-natural-park": {
-  "bodyHash": "37a784377809",
+  "bodyHash": "56bcd57d29e1",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-19T20:57:58.423Z",
   "result": null
@@ -4149,7 +4149,7 @@
   "result": null
  },
  "gili-islands-gili-trawangan-sunset-beach": {
-  "bodyHash": "00fe0ba8f608",
+  "bodyHash": "f42011a0b3f0",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-19T20:58:03.317Z",
   "result": null
@@ -4173,7 +4173,7 @@
   "result": null
  },
  "strasbourg-temple-de-l-amour": {
-  "bodyHash": "91673b194338",
+  "bodyHash": "3f117a91ac8e",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-19T20:58:04.224Z",
   "result": null
@@ -4351,13 +4351,13 @@
   }
  },
  "hualien-farglory-ocean-park": {
-  "bodyHash": "baa904df61ff",
+  "bodyHash": "4d281e935fc7",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-28T05:37:53.144Z",
   "result": null
  },
  "sukhothai-ramkhamhaeng-national-museum": {
-  "bodyHash": "1132bcfec2d7",
+  "bodyHash": "b88de35f844d",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-19T20:58:08.428Z",
   "result": null
@@ -4463,7 +4463,7 @@
   }
  },
  "hua-hin-khao-sam-roi-yot-national-park": {
-  "bodyHash": "aa23f26e6988",
+  "bodyHash": "3b6aa888c1f7",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T19:16:13.174Z",
   "result": null
@@ -4518,7 +4518,7 @@
   "result": null
  },
  "cannes-croix-des-gardes": {
-  "bodyHash": "1ef800c03455",
+  "bodyHash": "e070dc580d0d",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-24T21:10:02.339Z",
   "result": null
@@ -4847,7 +4847,7 @@
   }
  },
  "downtown-dubai-burj-park": {
-  "bodyHash": "9fe55b88bec7",
+  "bodyHash": "2c224828a345",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-14T18:40:34.518Z",
   "result": null
@@ -4909,7 +4909,7 @@
   "result": null
  },
  "hsinchu-leofoo-village-theme-park": {
-  "bodyHash": "8873156cc5df",
+  "bodyHash": "aa6ea18534d0",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T17:00:47.783Z",
   "result": null
@@ -5079,13 +5079,13 @@
   }
  },
  "kobe-ikuta-shrine": {
-  "bodyHash": "8c9593d55258",
+  "bodyHash": "23013e81a279",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T17:00:47.783Z",
   "result": null
  },
  "amritsar-ramgarhia-bunga": {
-  "bodyHash": "4b815d19f16f",
+  "bodyHash": "4406c2baf6f8",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-24T21:10:03.528Z",
   "result": null
@@ -5242,7 +5242,7 @@
   "result": null
  },
  "harbin-zhaolin-park": {
-  "bodyHash": "e2ba7fe777f6",
+  "bodyHash": "28ae0e7c170b",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-28T07:26:55.270Z",
   "result": null
@@ -5422,7 +5422,7 @@
   "result": null
  },
  "deira-souk-deira": {
-  "bodyHash": "0d8e5e2d1c59",
+  "bodyHash": "997363d1703e",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-19T20:59:23.614Z",
   "result": null
@@ -5434,7 +5434,7 @@
   "result": null
  },
  "koh-tao-chalok-baan-kao-bay": {
-  "bodyHash": "53e3c79efa85",
+  "bodyHash": "ac6f410a0768",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-19T20:59:24.229Z",
   "result": null
@@ -5476,7 +5476,7 @@
   "result": null
  },
  "fergana-al-farg-oniy-haykali": {
-  "bodyHash": "fa16652b49f4",
+  "bodyHash": "953b4c15d613",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-19T20:59:25.298Z",
   "result": null
@@ -5518,7 +5518,7 @@
   "result": null
  },
  "mong-kok-beans-cafe": {
-  "bodyHash": "68339d7192f2",
+  "bodyHash": "b487ea6095c4",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-19T20:59:27.331Z",
   "result": {
@@ -5585,7 +5585,7 @@
   "result": null
  },
  "sukhothai-sukhothai-buddha-park": {
-  "bodyHash": "b3849049a618",
+  "bodyHash": "30a107c4fb7f",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-19T20:59:28.879Z",
   "result": null
@@ -5597,7 +5597,7 @@
   "result": null
  },
  "guilin-xijie-pedestrian-street": {
-  "bodyHash": "efe7e3469048",
+  "bodyHash": "e10a1440f16e",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-19T20:59:29.593Z",
   "result": null
@@ -5731,7 +5731,7 @@
   "result": null
  },
  "jordan-spicy-salt-hk": {
-  "bodyHash": "5f63bb6e9b48",
+  "bodyHash": "f86380118192",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-21T18:43:19.719Z",
   "result": {
@@ -5783,7 +5783,7 @@
   "result": null
  },
  "sapa-sapa-park": {
-  "bodyHash": "8c6c16e26194",
+  "bodyHash": "e276a1f4f694",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-17T20:56:04.279Z",
   "result": null
@@ -5801,7 +5801,7 @@
   "result": null
  },
  "harbin-jile-temple": {
-  "bodyHash": "c71a34142c2f",
+  "bodyHash": "c6338397f09c",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-19T20:59:35.972Z",
   "result": null
@@ -5912,7 +5912,7 @@
   "result": null
  },
  "iloilo-oton-public-market": {
-  "bodyHash": "f15e8eafd208",
+  "bodyHash": "f02796813f69",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-26T21:30:28.281Z",
   "result": null
@@ -5954,7 +5954,7 @@
   "result": null
  },
  "colmar-place-de-l-ancienne-douane": {
-  "bodyHash": "d730b4463a18",
+  "bodyHash": "a107c30d9c5d",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:45:22.339Z",
   "result": null
@@ -6252,7 +6252,7 @@
   "result": null
  },
  "labuan-bajo-pasar-malam": {
-  "bodyHash": "c3c2985fdf6e",
+  "bodyHash": "a10db56bfcc4",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-26T21:30:42.868Z",
   "result": null
@@ -6614,7 +6614,7 @@
   "result": null
  },
  "hiroshima-hondori-shopping-street": {
-  "bodyHash": "1089b1a58a11",
+  "bodyHash": "bee2cbecb6a1",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:45:29.042Z",
   "result": null
@@ -6726,7 +6726,7 @@
   "result": null
  },
  "namangan-yangi-o-zbekiston-yoshlar-ziyo-maskani": {
-  "bodyHash": "aeb3b497f86d",
+  "bodyHash": "24c3464b288c",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-26T21:31:09.222Z",
   "result": null
@@ -6756,13 +6756,13 @@
   "result": null
  },
  "istanbul-bosphorus-view-point": {
-  "bodyHash": "5d94e84ee2ba",
+  "bodyHash": "d43dbef389b4",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-26T21:31:10.434Z",
   "result": null
  },
  "paris-rue-mouffetard-market": {
-  "bodyHash": "abc7d099d0ec",
+  "bodyHash": "79e304229b20",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-26T21:31:10.985Z",
   "result": null
@@ -6814,7 +6814,7 @@
   "result": null
  },
  "goyang-bukhansanseong-fortress": {
-  "bodyHash": "33d439c42701",
+  "bodyHash": "4a9bf3cdd209",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-10T22:00:16.914Z",
   "result": null
@@ -6836,7 +6836,7 @@
   }
  },
  "koh-tao-view-point-resort": {
-  "bodyHash": "2d4d54d6c861",
+  "bodyHash": "4e1c54f3f7d0",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:45:31.036Z",
   "result": null
@@ -6984,7 +6984,7 @@
   }
  },
  "kyoto-kyoto-botanical-gardens": {
-  "bodyHash": "c9b12f7aba73",
+  "bodyHash": "f695c6a4cdad",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T17:00:47.783Z",
   "result": null
@@ -7044,7 +7044,7 @@
   "result": null
  },
  "margilan-yodgorlik-silk-factory": {
-  "bodyHash": "957cf1b434f0",
+  "bodyHash": "8ed406ab4257",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-26T21:31:42.440Z",
   "result": null
@@ -7178,13 +7178,13 @@
   "result": null
  },
  "taiping-bukit-larut": {
-  "bodyHash": "1ff6852721f3",
+  "bodyHash": "7835eded9725",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-26T21:31:46.902Z",
   "result": null
  },
  "katong-katong-park": {
-  "bodyHash": "5faebd18a968",
+  "bodyHash": "742418cf1776",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-10T22:00:22.990Z",
   "result": {
@@ -7212,7 +7212,7 @@
   "result": null
  },
  "shakhrisabz-ak-saray-palace": {
-  "bodyHash": "2518f56a3bbb",
+  "bodyHash": "911493bbdf6c",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-26T21:31:47.680Z",
   "result": null
@@ -7376,7 +7376,7 @@
   "result": null
  },
  "hong-kong-east-coast-boardwalk": {
-  "bodyHash": "e3d1014ef1af",
+  "bodyHash": "a66e655b3e4c",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-10T22:00:24.132Z",
   "result": {
@@ -7516,7 +7516,7 @@
   "result": null
  },
  "sai-kung-sai-kung-town": {
-  "bodyHash": "f6a9009bcede",
+  "bodyHash": "c9b65ce85a2a",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-21T18:43:19.719Z",
   "result": null
@@ -7544,7 +7544,7 @@
   "result": null
  },
  "sha-tin-shing-mun-river-promenade-garden-no-1": {
-  "bodyHash": "1323ba8eab09",
+  "bodyHash": "38006b3f6ed4",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-26T21:31:56.249Z",
   "result": {
@@ -7560,7 +7560,7 @@
   }
  },
  "north-point-north-point-promenade": {
-  "bodyHash": "792aa6b59a45",
+  "bodyHash": "c4494a7def07",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-26T21:31:56.381Z",
   "result": null
@@ -7640,7 +7640,7 @@
   }
  },
  "causeway-bay-tin-hau-temple-causeway-bay": {
-  "bodyHash": "9a9b7627dae1",
+  "bodyHash": "bb44ef4c87cf",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-31T21:51:42.679Z",
   "result": null
@@ -7910,7 +7910,7 @@
   "result": null
  },
  "malang-arema-blue-village": {
-  "bodyHash": "046c0b09be4a",
+  "bodyHash": "e8c893c5d58c",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-17T20:56:05.795Z",
   "result": null
@@ -7956,7 +7956,7 @@
   }
  },
  "dumaguete-silliman-hall": {
-  "bodyHash": "79bac40fc6db",
+  "bodyHash": "45f17f41d824",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-17T20:56:06.391Z",
   "result": null
@@ -8036,7 +8036,7 @@
   }
  },
  "kas-kas-old-town": {
-  "bodyHash": "5d9b3e817126",
+  "bodyHash": "87e180d71182",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-26T21:32:09.351Z",
   "result": {
@@ -8052,7 +8052,7 @@
   }
  },
  "tioman-tioman-island": {
-  "bodyHash": "1e8fa9e8733f",
+  "bodyHash": "e69d75083c52",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T19:16:13.174Z",
   "result": null
@@ -8122,7 +8122,7 @@
   "result": null
  },
  "gili-islands-gili-meno-beach": {
-  "bodyHash": "d5fea8ec5950",
+  "bodyHash": "c32e5562637f",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-26T21:32:11.056Z",
   "result": null
@@ -8242,7 +8242,7 @@
   }
  },
  "kobe-kobe-port-tower": {
-  "bodyHash": "9501a263e775",
+  "bodyHash": "c0b9a280d923",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T17:00:47.783Z",
   "result": null
@@ -8408,7 +8408,7 @@
   "result": null
  },
  "leipzig-auerbachs-keller": {
-  "bodyHash": "15736e7bb73a",
+  "bodyHash": "256692eddd2c",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:43:34.969Z",
   "result": null
@@ -8536,7 +8536,7 @@
   }
  },
  "hobart-royal-tasmanian-botanical-gardens": {
-  "bodyHash": "12582c3b293c",
+  "bodyHash": "cec7988b51b4",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T17:00:47.783Z",
   "result": null
@@ -8746,7 +8746,7 @@
   "result": null
  },
  "hobart-port-arthur-historic-site": {
-  "bodyHash": "3a4d323c9933",
+  "bodyHash": "28dfae11e527",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T17:00:47.783Z",
   "result": null
@@ -8990,7 +8990,7 @@
   "result": null
  },
  "inverness-fort-george": {
-  "bodyHash": "56d954688c88",
+  "bodyHash": "d2ca7f05cd00",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T17:00:47.783Z",
   "result": null
@@ -9715,7 +9715,7 @@
   }
  },
  "london-the-british-museum": {
-  "bodyHash": "57ac636760ad",
+  "bodyHash": "d3cf39fbeabc",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-28T07:26:55.270Z",
   "result": {
@@ -9847,7 +9847,7 @@
   "result": null
  },
  "osaka-hozenji-yokocho": {
-  "bodyHash": "f921c16d1367",
+  "bodyHash": "49d4fb6bec3b",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:44:52.111Z",
   "result": {
@@ -9895,7 +9895,7 @@
   }
  },
  "johor-bahru-tan-hiok-nee": {
-  "bodyHash": "bbf31edab387",
+  "bodyHash": "f9f942a30f73",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:44:53.126Z",
   "result": null
@@ -9945,7 +9945,7 @@
   "result": null
  },
  "ayutthaya-ayutthaya-royal-palace": {
-  "bodyHash": "0f7f7f4b1666",
+  "bodyHash": "ea5d6cd82a9e",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:44:54.924Z",
   "result": null
@@ -10133,7 +10133,7 @@
   }
  },
  "kennedy-town-old-hong-kong": {
-  "bodyHash": "07b29d6e5049",
+  "bodyHash": "53848b98fea9",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-10T22:00:15.326Z",
   "result": {
@@ -10155,7 +10155,7 @@
   "result": null
  },
  "koh-chang-salak-khok-fishing-village": {
-  "bodyHash": "e7a7c03dc2bf",
+  "bodyHash": "d6051b3d2bb8",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:45:02.028Z",
   "result": null
@@ -10529,7 +10529,7 @@
   }
  },
  "boston-acorn-street": {
-  "bodyHash": "ad3686f11283",
+  "bodyHash": "5a0a7883d11d",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:45:15.353Z",
   "result": null
@@ -10837,7 +10837,7 @@
   "result": null
  },
  "hiroshima-machiya-street": {
-  "bodyHash": "af5f49d5518a",
+  "bodyHash": "1f47f3da31b6",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:45:20.004Z",
   "result": null
@@ -10929,7 +10929,7 @@
   "result": null
  },
  "gangneung-gangmun-sotdae-bridge": {
-  "bodyHash": "4661e6bd8c34",
+  "bodyHash": "911df24f3fba",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-03T21:45:36.474Z",
   "result": null
@@ -11011,7 +11011,7 @@
   "result": null
  },
  "jeonju-nambu-market": {
-  "bodyHash": "692e9bedcad7",
+  "bodyHash": "c12c9dc9c2aa",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T19:16:13.174Z",
   "result": null
@@ -11069,7 +11069,7 @@
   "result": null
  },
  "los-angeles-los-angeles-county-arboretum-botanic-garden": {
-  "bodyHash": "73a56edc59da",
+  "bodyHash": "362ffe78b374",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T17:00:47.783Z",
   "result": null
@@ -11377,7 +11377,7 @@
   "result": null
  },
  "macau-peninsula-wong-chi-kei": {
-  "bodyHash": "400b0a7cf00f",
+  "bodyHash": "1d16ce4bcab3",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-10T21:58:52.592Z",
   "result": null
@@ -11501,7 +11501,7 @@
   }
  },
  "macau-red-market": {
-  "bodyHash": "1b431f72afa4",
+  "bodyHash": "28c6e1c7dd5b",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-10T21:58:54.239Z",
   "result": null
@@ -12554,7 +12554,7 @@
   }
  },
  "cotai-chelsea-garden": {
-  "bodyHash": "78f26e8dd222",
+  "bodyHash": "8b03c47d25d4",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-10T21:59:15.909Z",
   "result": null
@@ -12572,7 +12572,7 @@
   "result": null
  },
  "hac-sa-hac-sa-beach": {
-  "bodyHash": "30ba5213cb68",
+  "bodyHash": "7162653afe17",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-10T21:59:16.575Z",
   "result": null
@@ -12638,13 +12638,13 @@
   "result": null
  },
  "nape-macau-fisherman-s-wharf": {
-  "bodyHash": "4fabb902d0ce",
+  "bodyHash": "823adb15ffb1",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-10T21:59:17.458Z",
   "result": null
  },
  "hac-sa-hac-sa-park": {
-  "bodyHash": "9f4832cc3c15",
+  "bodyHash": "920e95e0d6a0",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-10T21:59:17.643Z",
   "result": {
@@ -13858,7 +13858,7 @@
   }
  },
  "puerto-vallarta-gringo-gulch": {
-  "bodyHash": "7c10fafcb290",
+  "bodyHash": "e7a1afdeb972",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-10T21:59:42.194Z",
   "result": null
@@ -14370,7 +14370,7 @@
   "result": null
  },
  "manchester-the-old-wellington": {
-  "bodyHash": "687f10a2f8e7",
+  "bodyHash": "f921c5ac40ec",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T20:22:30.269Z",
   "result": null
@@ -14911,7 +14911,7 @@
   "result": null
  },
  "ulaanbaatar-lanzhou-beef-noodles-halal-restaurant": {
-  "bodyHash": "2fd9b834a540",
+  "bodyHash": "e6515af5f3c6",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-17T20:55:01.618Z",
   "result": {
@@ -15135,7 +15135,7 @@
   "result": null
  },
  "ulaanbaatar-bogd-khan-uul": {
-  "bodyHash": "34cf09505eba",
+  "bodyHash": "9188923a1069",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-17T20:55:05.616Z",
   "result": null
@@ -15153,7 +15153,7 @@
   "result": null
  },
  "teshima-teshima-yokoo-house": {
-  "bodyHash": "0e5c9ba7c80f",
+  "bodyHash": "72ab83ea5b9a",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-17T20:55:05.829Z",
   "result": null
@@ -15195,7 +15195,7 @@
   "result": null
  },
  "glasgow-the-glasgow-necropolis": {
-  "bodyHash": "264a0c32ceb8",
+  "bodyHash": "f8fdab87b5ac",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-17T20:55:06.572Z",
   "result": {
@@ -15211,7 +15211,7 @@
   }
  },
  "sapa-muong-hoa-valley": {
-  "bodyHash": "c460b3811f81",
+  "bodyHash": "811e9f25c812",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-17T20:55:06.997Z",
   "result": null
@@ -15247,7 +15247,7 @@
   "result": null
  },
  "heidelberg-kurpfalzisches-museum": {
-  "bodyHash": "7b34a0a2639c",
+  "bodyHash": "340dfa9e2948",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T20:22:30.269Z",
   "result": null
@@ -15277,7 +15277,7 @@
   "result": null
  },
  "naoshima-naoshima-new-museum-of-art": {
-  "bodyHash": "075410fb4976",
+  "bodyHash": "c97bc4d00491",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-17T20:55:08.367Z",
   "result": null
@@ -16307,7 +16307,7 @@
   "result": null
  },
  "gobi-gurvansaikhan-national-park-yolyn-am-canyon": {
-  "bodyHash": "f52fe0031e78",
+  "bodyHash": "d780050fe21d",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-28T18:41:11.927Z",
   "result": null
@@ -16335,7 +16335,7 @@
   "result": null
  },
  "cotai-the-ritz-carlton-cafe": {
-  "bodyHash": "576575612c7a",
+  "bodyHash": "b4e90ecc0e08",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-17T20:55:26.939Z",
   "result": null
@@ -16357,7 +16357,7 @@
   }
  },
  "darkhan-amarbayasgalant-monastery": {
-  "bodyHash": "621db287a03a",
+  "bodyHash": "a5e1fb0d11f7",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-31T21:51:24.065Z",
   "result": null
@@ -16391,7 +16391,7 @@
   }
  },
  "tsetserleg-taikhar-rock": {
-  "bodyHash": "adcd0c2515ec",
+  "bodyHash": "5fa7fc2b8b6d",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-17T20:55:27.902Z",
   "result": {
@@ -16413,7 +16413,7 @@
   "result": null
  },
  "okayama-sawa-no-ike-pond": {
-  "bodyHash": "a2a34c77d43d",
+  "bodyHash": "efa1a661b531",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-17T20:55:28.254Z",
   "result": null
@@ -16425,7 +16425,7 @@
   "result": null
  },
  "okayama-okayama-prefectural-museum-of-art": {
-  "bodyHash": "c0df91d1bcda",
+  "bodyHash": "b9e3b4eab0f5",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-07T22:17:05.925Z",
   "result": {
@@ -16501,7 +16501,7 @@
   }
  },
  "okayama-okayama-castle": {
-  "bodyHash": "0c43d39dbad8",
+  "bodyHash": "6e5c8b238a61",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-07T22:17:06.979Z",
   "result": {
@@ -16853,13 +16853,13 @@
   }
  },
  "new-orleans-new-orleans-botanical-garden": {
-  "bodyHash": "0c9af1ef6f94",
+  "bodyHash": "6c845c041812",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-28T05:37:53.144Z",
   "result": null
  },
  "new-orleans-longue-vue-house-and-gardens": {
-  "bodyHash": "188878be4094",
+  "bodyHash": "7dd54c1e5d7b",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T17:00:47.783Z",
   "result": null
@@ -16981,7 +16981,7 @@
   "result": null
  },
  "tskaltubo-sanatorium-imereti": {
-  "bodyHash": "32081795a0bc",
+  "bodyHash": "06d6a18288af",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-24T21:08:59.613Z",
   "result": null
@@ -17907,7 +17907,7 @@
   "result": null
  },
  "taupo-waipahihi-botanical-reserve": {
-  "bodyHash": "f1776518bb0a",
+  "bodyHash": "1b0a1f4737f9",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-24T21:09:15.039Z",
   "result": null
@@ -18168,7 +18168,7 @@
   "result": null
  },
  "ho-chi-minh-city-social-club-rooftop-bar": {
-  "bodyHash": "7da47e5e02ff",
+  "bodyHash": "36f841b1667b",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-24T21:09:21.216Z",
   "result": null
@@ -19068,7 +19068,7 @@
   "result": null
  },
  "stepantsminda-gergeti-tower": {
-  "bodyHash": "b96d452d1c8a",
+  "bodyHash": "a0fecb976d62",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-24T21:09:37.197Z",
   "result": {
@@ -20133,7 +20133,7 @@
   "result": null
  },
  "kampong-glam-haji-lane": {
-  "bodyHash": "33415f35b3d2",
+  "bodyHash": "b3c1bf2de659",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-31T21:50:31.183Z",
   "result": null
@@ -20183,7 +20183,7 @@
   "result": null
  },
  "lake-louise-fairmont-chateau-lake-louise": {
-  "bodyHash": "b65b313b9e1f",
+  "bodyHash": "8bab55c54c46",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-31T21:50:32.100Z",
   "result": null
@@ -21354,7 +21354,7 @@
   }
  },
  "salta-valle-encantado": {
-  "bodyHash": "541df7fcc036",
+  "bodyHash": "4e98aa33dd17",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-31T21:50:56.265Z",
   "result": {
@@ -21848,7 +21848,7 @@
   }
  },
  "mestia-koruldi-lakes": {
-  "bodyHash": "fa20f2fae536",
+  "bodyHash": "5265177776c2",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-31T21:51:06.141Z",
   "result": null
@@ -22625,7 +22625,7 @@
   }
  },
  "bangkok-earth-house-restaurant-wine-bar": {
-  "bodyHash": "713655601897",
+  "bodyHash": "cca7e237fa7e",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-05T18:39:53.002Z",
   "result": null
@@ -22943,7 +22943,7 @@
   }
  },
  "amalfi-coast-valle-delle-ferriere": {
-  "bodyHash": "46cbcba5fd1e",
+  "bodyHash": "bc38fb9991b0",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-05T18:39:53.003Z",
   "result": null
@@ -23107,7 +23107,7 @@
   }
  },
  "madrid-national-museum-of-archaeology": {
-  "bodyHash": "ca7aa12959bc",
+  "bodyHash": "643a6c7613ca",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T08:59:22.967Z",
   "result": null
@@ -23153,7 +23153,7 @@
   "result": null
  },
  "kurashiki-achi-shrine": {
-  "bodyHash": "d1eee9eb8e26",
+  "bodyHash": "0a211e69b788",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-07T22:15:38.960Z",
   "result": {
@@ -23980,7 +23980,7 @@
   "result": null
  },
  "ottawa-confederation-square": {
-  "bodyHash": "d29363f2c16e",
+  "bodyHash": "d1fb9287adb0",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-07T22:15:57.635Z",
   "result": null
@@ -24020,7 +24020,7 @@
   "result": null
  },
  "davao-museo-dabawenyo": {
-  "bodyHash": "164272060a83",
+  "bodyHash": "843f4daba18c",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-07T22:15:58.589Z",
   "result": null
@@ -24046,7 +24046,7 @@
   }
  },
  "jasper-jasper-park-information-centre": {
-  "bodyHash": "addb8c77cb48",
+  "bodyHash": "aa0fd1458e0a",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-07T22:15:58.885Z",
   "result": {
@@ -24160,7 +24160,7 @@
   "result": null
  },
  "montreal-bonsecours-market": {
-  "bodyHash": "8816278f980e",
+  "bodyHash": "0c406c808f05",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T05:01:38.088Z",
   "result": null
@@ -24918,7 +24918,7 @@
   "result": null
  },
  "niagara-falls-skylon-tower": {
-  "bodyHash": "c5bb63b02320",
+  "bodyHash": "176010d95122",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-14T18:38:23.226Z",
   "result": null
@@ -25690,7 +25690,7 @@
   "result": null
  },
  "kom-ombo-crocodile-museum": {
-  "bodyHash": "f28108a63692",
+  "bodyHash": "782bcabfc332",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-14T18:39:00.636Z",
   "result": null
@@ -25824,7 +25824,7 @@
   "result": null
  },
  "giza-the-grand-egyptian-museum": {
-  "bodyHash": "8d215c4087ac",
+  "bodyHash": "9ea9c103f33f",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T09:00:58.104Z",
   "result": null
@@ -26958,7 +26958,7 @@
   "result": null
  },
  "hue-truong-tien-bridge": {
-  "bodyHash": "60254dc13b0d",
+  "bodyHash": "2b65dcc1faca",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-21T18:38:23.131Z",
   "result": null
@@ -26976,7 +26976,7 @@
   "result": null
  },
  "london-the-view-from-the-shard": {
-  "bodyHash": "db81c7343e43",
+  "bodyHash": "5c535d1c2e7a",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T20:22:30.269Z",
   "result": null
@@ -28833,7 +28833,7 @@
   "result": null
  },
  "miami-miami-skyline-view": {
-  "bodyHash": "989a85f25ea4",
+  "bodyHash": "ceb529fee50c",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-28T18:39:12.213Z",
   "result": {
@@ -29511,7 +29511,7 @@
   }
  },
  "hurghada-hurghada-museum": {
-  "bodyHash": "0b866b247394",
+  "bodyHash": "f0bfa5797946",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-28T18:40:05.616Z",
   "result": null
@@ -29553,7 +29553,7 @@
   "result": null
  },
  "naples-museo-archeologico-nazionale-di-napoli": {
-  "bodyHash": "eda416cec31a",
+  "bodyHash": "da7c1d178966",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T08:59:22.967Z",
   "result": null
@@ -29617,7 +29617,7 @@
   "result": null
  },
  "new-york-american-museum-of-natural-history": {
-  "bodyHash": "cc6285487d1a",
+  "bodyHash": "553b7e8bdff7",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T08:59:22.967Z",
   "result": null
@@ -30127,7 +30127,7 @@
   "result": null
  },
  "chamonix-argentiere-grands-montets": {
-  "bodyHash": "6ace0b981b93",
+  "bodyHash": "0be313a531fc",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-05T18:37:29.414Z",
   "result": null
@@ -30155,13 +30155,13 @@
   "result": null
  },
  "cotai-teamlab-supernature-macao": {
-  "bodyHash": "4baf9d823630",
+  "bodyHash": "6eacf395c3c6",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-05T18:37:29.414Z",
   "result": null
  },
  "jordan-sky-corridor-sightseeing-deck": {
-  "bodyHash": "1fb9308717a6",
+  "bodyHash": "0d78fc97fc40",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-05T18:37:29.415Z",
   "result": null
@@ -30713,7 +30713,7 @@
   "result": null
  },
  "alanya-alanya-seyir-terasi": {
-  "bodyHash": "2e92f153537d",
+  "bodyHash": "f6079852c7b5",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-26T18:40:46.610Z",
   "result": {
@@ -30735,7 +30735,7 @@
   "result": null
  },
  "orchard-road-yang-gallery": {
-  "bodyHash": "8886f0fe0f4d",
+  "bodyHash": "04ed353e40c8",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-26T18:40:46.610Z",
   "result": null
@@ -31453,7 +31453,7 @@
   "result": null
  },
  "new-york-central-park": {
-  "bodyHash": "a3b2e8eff742",
+  "bodyHash": "72da5d449b41",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-05T18:39:53.004Z",
   "result": {
@@ -32293,7 +32293,7 @@
   "result": null
  },
  "los-cabos-the-rooftop-at-the-cape-a-thompson-hotel": {
-  "bodyHash": "a7a2ad08ee01",
+  "bodyHash": "efbf7a482e0d",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-12T18:38:23.958Z",
   "result": null
@@ -32377,7 +32377,7 @@
   }
  },
  "chamonix-grand-balcon-nord-chamonix": {
-  "bodyHash": "1e53f668d249",
+  "bodyHash": "2d90f70cf343",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-26T18:39:39.821Z",
   "result": null
@@ -33851,7 +33851,7 @@
   "result": null
  },
  "malaga-jardin-botanico-historico-la-concepcion": {
-  "bodyHash": "f89d7e8d53e6",
+  "bodyHash": "caf563620fd9",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T17:00:47.783Z",
   "result": null
@@ -33911,7 +33911,7 @@
   }
  },
  "bohol-philippine-tarsier-sanctuary": {
-  "bodyHash": "851e046c0789",
+  "bodyHash": "360e2e8d5f26",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T19:16:13.174Z",
   "result": null
@@ -33923,7 +33923,7 @@
   "result": null
  },
  "taiyuan-jinci": {
-  "bodyHash": "20b54ac7bdb9",
+  "bodyHash": "40ed5893d1f1",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-12T18:40:35.179Z",
   "result": null
@@ -34537,7 +34537,7 @@
   "result": null
  },
  "cannes-vue-depuis-le-suquet": {
-  "bodyHash": "fccf7ef5fd84",
+  "bodyHash": "ad94b8def098",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-12T18:40:35.180Z",
   "result": null
@@ -34735,7 +34735,7 @@
   }
  },
  "new-delhi-india-gate": {
-  "bodyHash": "30532212fa95",
+  "bodyHash": "a732bfc057f9",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-28T11:50:30.718Z",
   "result": null
@@ -34835,7 +34835,7 @@
   "result": null
  },
  "naples-catacombs-of-san-gennaro": {
-  "bodyHash": "a361b084172e",
+  "bodyHash": "d6b7c54ba310",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-28T11:46:09.737Z",
   "result": null
@@ -34847,7 +34847,7 @@
   "result": null
  },
  "penang-chew-jetty": {
-  "bodyHash": "48668d6394f4",
+  "bodyHash": "f0304830cc59",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-28T11:46:09.737Z",
   "result": null
@@ -34941,7 +34941,7 @@
   "result": null
  },
  "davao-people-s-park": {
-  "bodyHash": "43d96943896e",
+  "bodyHash": "c946edd39418",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-28T11:46:09.737Z",
   "result": null
@@ -35091,7 +35091,7 @@
   }
  },
  "ipoh-gunung-lang-recreational-park": {
-  "bodyHash": "2df004a9aee9",
+  "bodyHash": "f24068dcaa68",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T19:16:13.174Z",
   "result": null
@@ -37026,7 +37026,7 @@
   "result": null
  },
  "cannes-mural-cannes-cinema": {
-  "bodyHash": "cf6557ee3898",
+  "bodyHash": "b6558b666f19",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-19T18:40:30.554Z",
   "result": null
@@ -37652,7 +37652,7 @@
   }
  },
  "tokyo-smith-wollensky": {
-  "bodyHash": "e965404133e1",
+  "bodyHash": "42c6cd036f27",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-28T11:50:30.718Z",
   "result": null
@@ -37703,7 +37703,7 @@
   "result": null
  },
  "ras-al-khaimah-rukn-al-falafel-cafeteria": {
-  "bodyHash": "b4e048751957",
+  "bodyHash": "8e22b1ae4b66",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-28T07:26:55.270Z",
   "result": {
@@ -37732,7 +37732,7 @@
   "result": null
  },
  "ras-al-khaimah-m14-cafe": {
-  "bodyHash": "80f081626264",
+  "bodyHash": "1b002dad069f",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-19T18:40:30.556Z",
   "result": {
@@ -38035,7 +38035,7 @@
   "result": null
  },
  "kampong-glam-kampong-glam": {
-  "bodyHash": "82a0c6aaa571",
+  "bodyHash": "4c868bd82ecb",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-19T18:40:30.557Z",
   "result": {
@@ -38057,7 +38057,7 @@
   "result": null
  },
  "marina-bay-gardens-by-the-bay": {
-  "bodyHash": "d38880bd5894",
+  "bodyHash": "bd84c7950aca",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T08:59:22.967Z",
   "result": null
@@ -40480,7 +40480,7 @@
   "result": null
  },
  "barcelona-gloria-osteria": {
-  "bodyHash": "bd37cdeb2a32",
+  "bodyHash": "8c4fb3103cbe",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T19:16:13.174Z",
   "result": null

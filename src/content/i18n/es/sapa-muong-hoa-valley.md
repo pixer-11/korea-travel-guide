@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sapa-muong-hoa-valley
-srcHash: 'e382967278b6'
+srcHash: 'bea95d6d5861'
 title: 'Valle de Mường Hoa: guía de viaje de Sapa (4.6★)'
 description: 'A los pies de Sapa se extiende el valle de Mường Hoa, cuyos arrozales en terrazas atraviesan las aldeas de Lao Chải y Tả Van, en la provincia de Lào Cai, y que constituye la excursión de un día por excelencia desde la ciudad. 4.6★ (851 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A los pies de Sapa se extiende el valle de Mường Hoa, un valle fluvial de arrozales en terrazas que atraviesa las aldeas de Lao Chải y Tả Van, en la provincia de Lào Cai, y que constituye la excursión de un día por excelencia desde la ciudad. Septiembre es el mes del arroz dorado, justo antes de la cosecha; entre junio y julio, en cambio, las terrazas lucen verdes. La ruta clásica va de Lao Chải a Tả Van y ocupa buena parte de la jornada, aunque también es posible pasar la noche en una casa de huéspedes de Tả Van.
@@ -24,7 +24,7 @@ Al salir de Sapa, la carretera desciende con rapidez. En pocos kilómetros, los 
 
 Es aquí donde se adentran casi todas las rutas de senderismo de Sapa. Aun así, el valle conserva una sensación de lejanía respecto a la ciudad, porque sus aldeas son, ante todo, comunidades agrícolas. Lao Chải está habitada por hmong negros, mientras que en Tả Van predominan los giáy. Los senderos son los mismos que los vecinos recorren a diario, entre búfalos, casas de madera y secaderos.
 
-Sobre la vertiente oriental se alza la cordillera de Hoàng Liên Sơn, coronada por el Fansipan, la cumbre más alta de Vietnam. El teleférico del Fansipan cruza el valle por encima. Pese a ello, la mayoría de los visitantes solo contempla Mường Hoa desde la ventanilla de un coche o desde una cabina, por lo que los caminos entre los campos siguen siendo bastante tranquilos.
+Sobre la vertiente occidental se alza la cordillera de Hoàng Liên Sơn, coronada por el Fansipan, la cumbre más alta de Vietnam. El teleférico del Fansipan cruza el valle por encima. Pese a ello, la mayoría de los visitantes solo contempla Mường Hoa desde la ventanilla de un coche o desde una cabina, por lo que los caminos entre los campos siguen siendo bastante tranquilos.
 
 ## El calendario de las terrazas
 
@@ -54,7 +54,7 @@ Las piedras están dispersas por los campos y, si nadie le indica dónde mirar, 
 
 ## Cómo bajar desde Sapa
 
-El valle comienza a poca distancia en coche al sureste de Sapa y, según su dirección, pertenece a la comuna de Lao Chải. Estas son las opciones:
+El valle comienza a poca distancia en coche al sureste de Sapa y tanto Lao Chải como Tả Van pertenecen a la comuna de Tả Van. Estas son las opciones:
 
 - **A pie:** basta con salir de la ciudad por la carretera de Lao Chải. Tiene algunas pendientes pronunciadas, pero no tiene pérdida.
 - **En mototaxi (xe ôm) o en coche:** puede hacerse llevar hasta Lao Chải o Tả Van y empezar a caminar desde allí.

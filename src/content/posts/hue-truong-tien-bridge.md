@@ -34,31 +34,32 @@ tags:
   - "night view"
 quickAnswer: "Truong Tien Bridge in Phu Xuan, Hue, is the 1890s steel bridge that crosses the Perfume River between the Citadel side and the southern new town. The best time to walk it is late afternoon into dusk: the river light is softest then, and after dark the trusses are lit in shifting colours. Allow 15–30 minutes to cross on foot and stop for photos."
 faq:
-  - q: "How do I get to Truong Tien Bridge from the Hue Citadel?"
-    a: "Walk east along the north bank of the Perfume River past Đông Ba Market. The bridge is roughly a 20-minute walk from the Ngọ Môn gate. A Grab bike or taxi also works; ask for \"Cầu Trường Tiền\"."
-  - q: "What is the best time to see Truong Tien Bridge?"
-    a: "Come in the late afternoon and stay until dusk. After dark the arches are lit with colour-changing lights, and the best view of all twelve arches is from the riverside park on the south bank along Lê Lợi street."
-  - q: "Can you walk across Truong Tien Bridge?"
-    a: "Yes. Footpaths run along both outer sides of the trusses, and the centre lane is for motorbikes. Crossing takes about 10 minutes, or longer if you stop for photos."
-  - q: "How long should I spend there?"
-    a: "Allow 15–30 minutes for the crossing and photos. Add time if you combine it with Đông Ba Market at the north end or an evening dragon boat from the south bank."
-  - q: "Is Truong Tien Bridge really designed by Gustave Eiffel?"
-    a: "Many people link it to Eiffel's firm, but that attribution is popular lore rather than settled fact. What is certain is that it was built in the late 1890s under Emperor Thành Thái and has been rebuilt several times since."
+  - q: How do I get to Truong Tien Bridge from the Hue Citadel?
+    a: Walk east along the north bank of the Perfume River; the bridge comes just before Đông Ba Market. The bridge is roughly a 20-minute walk from the Ngọ Môn gate. A Grab bike or taxi also works; ask for "Cầu Trường Tiền".
+  - q: What is the best time to see Truong Tien Bridge?
+    a: Come in the late afternoon and stay until dusk. After dark the arches are lit with colour-changing lights, and the best view of the arches is from the riverside park on the south bank along Lê Lợi street.
+  - q: Can you walk across Truong Tien Bridge?
+    a: Yes. Footpaths run along both outer sides of the trusses, and the centre lane is for motorbikes. Crossing takes about 10 minutes, or longer if you stop for photos.
+  - q: How long should I spend there?
+    a: Allow 15–30 minutes for the crossing and photos. Add time if you combine it with Đông Ba Market at the north end or an evening dragon boat from the south bank.
+  - q: Is Truong Tien Bridge really designed by Gustave Eiffel?
+    a: Eiffel's company did widen it between 1937 and 1939, but crediting the original design to Eiffel is popular lore rather than settled fact. What is certain is that it was built in the late 1890s under Emperor Thành Thái and has been rebuilt several times since.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## Six spans and twelve arches
 
-Count the arches from the riverbank. The bridge rests on six spans, and each one curves into two shallow steel arcs, so you get twelve humps of riveted truss. That rhythm is why a Hue folk song calls it "six spans, twelve arches". Locals still hum the line.
+Count the arches from the riverbank. The bridge rests on six spans, each with a shallow steel arch on either side, so from the bank you see six humps of riveted truss. A well-known Hue folk song about the bridge pairs the numbers six and twelve. Locals still hum it.
 
 It is called Cầu Trường Tiền in Vietnamese, and it stretches a little over 400 metres across the Perfume River (Sông Hương). The walkways sit outside the trusses on both sides, so you walk with open water below and the steel lattice at your shoulder. Motorbikes stream through the centre lane, and their hum carries through the deck.
 
 ## A bridge that kept being rebuilt
 
-The structure went up in the late 1890s under Emperor Thành Thái, in the years when French engineering was arriving in the imperial capital. It is often linked to Gustave Eiffel's firm. That attribution is popular rather than settled, so treat it as local lore.
+The structure went up in the late 1890s under Emperor Thành Thái, in the years when French engineering was arriving in the imperial capital. The Eiffel company widened it between 1937 and 1939. The claim that Gustave Eiffel's firm first designed the bridge is popular rather than settled, so treat that as local lore.
 
-Since then it has lost spans more than once. A major typhoon in 1904 twisted the steel, and fighting during the war years, especially in 1968, dropped sections into the river. The name changed too, from Thành Thái to Clemenceau and back again. The present name refers to the royal mint (trường tiền) that once stood near the northern end.
+Since then it has lost spans more than once. A major typhoon in 1904 twisted the steel, and fighting during the war years, especially in 1968, dropped sections into the river. The name changed too, from Thành Thái to Clemenceau under the French, then to Nguyễn Hoàng in 1945. The present name refers to the royal mint (trường tiền) that once stood near the northern end.
 
 ## Walking it properly
 
@@ -73,7 +74,7 @@ This is still a working city bridge rather than a ticketed sight. You won't find
 
 ## When the lights come on
 
-Dusk is the reason most people come back for a second crossing. After dark, LEDs run along the arches and cycle through colours, and the reflection stretches across the slow water. The best view of all twelve arches together is from the south bank, not from the bridge itself.
+Dusk is the reason most people come back for a second crossing. After dark, LEDs run along the arches and cycle through colours, and the reflection stretches across the slow water. The best view of the arches together is from the south bank, not from the bridge itself.
 
 Walk down to the riverside park along Lê Lợi street and look upstream. Dragon boats tie up along this stretch. In the evenings some take passengers out to hear ca Huế, the court-derived folk singing of the region. Prices are agreed at the wharf, so ask the boat crew directly.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kurashiki-achi-shrine
-srcHash: 'cead6e652559'
+srcHash: '819d35020b98'
 title: 'Santuario Achi: guía de viaje de Kurashiki (4.4★)'
 description: 'En lo alto de la colina Tsurugatayama, sobre el Barrio Histórico de Bikan de Kurashiki, se alza el Santuario Achi, al que se sube por una empinada escalinata de piedra desde las calles de los canales de Honmachi. 4.4★ (2,513 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En lo alto de la colina Tsurugatayama, sobre el Barrio Histórico de Bikan de Kurashiki, se alza el Santuario Achi, al que se llega por una empinada escalinata de piedra desde las calles de los canales de Honmachi. Puede visitarlo a cualquier hora, y el mostrador de amuletos y sellos abre de 9am a 5pm. Los días laborables, la franja más tranquila suele ser de 4pm a 5pm, mientras que los fines de semana la afluencia se mantiene alta durante toda la jornada, de 9am a 5pm.
@@ -62,7 +62,7 @@ Desde el canal, adéntrese en las callejuelas de Honmachi, en el lado del barrio
 El santuario encaja perfectamente en una jornada por Bikan. Lo ideal es subir después de recorrer el canal, porque así los tejados que verá abajo corresponderán a calles que ya conoce.
 
 - **Museo de Arte Ohara**: junto al canal, a un breve paseo cuesta abajo. Fue el primer museo de arte occidental de Japón.
-- **Kurashiki Ivy Square**: la antigua hilandería de algodón cubierta de hiedra, en el lado este del barrio.
+- **Kurashiki Ivy Square**: la antigua hilandería de algodón cubierta de hiedra, en el lado este del barrio (cerrada del 15 al 19 de febrero de 2027).
 - **Callejuelas de Honmachi y Higashimachi**: al pie de la colina, más tranquilas que la orilla del canal y flanqueadas por antiguas casas de comerciantes y pequeñas tiendas.
 
 Organice el día para subir un laborable a última hora de la tarde. Así disfrutará de las rocas, del árbol y de los tejados con la menor cantidad posible de gente alrededor.

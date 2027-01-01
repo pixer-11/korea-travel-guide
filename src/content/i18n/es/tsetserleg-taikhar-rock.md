@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: tsetserleg-taikhar-rock
-srcHash: 'f1f3e71ec9bd'
+srcHash: '57e5ea11d887'
 title: 'Roca de Taikhar: guía de viaje de Tsetserleg (4.3★)'
-description: 'A orillas del río Khoid Tamir, en el distrito de Ikh Tamir (Arkhangai), se alza la Roca de Taikhar (Taikhar Chuluu), un peñasco solitario de granito situado a poca distancia en coche al oeste de Tsetserleg. Valoración de 4.3★ (233 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: A orillas del río Khoid Tamir, en el distrito de Ikh Tamir (Arkhangai), se alza la Roca de Taikhar (Taikhar Chuluu), un peñasco solitario de granito situado a poca distancia en coche al oeste de Tsetserleg. Conviene reservar entre 45 y 90 minutos para la visita. Lo ideal es detenerse aquí durante el trayecto entre Tsetserleg y el lago Terkhiin Tsagaan, y la época más cómoda para ir es el verano (de junio a septiembre).
+description: 'A orillas del río Khoid Tamir, en el distrito de Ikh Tamir (Arkhangai), se alza la Roca de Taikhar (Taikhar Chuluu), un peñasco solitario de granito situado a poca distancia en coche al noroeste de Tsetserleg. Valoración de 4.3★ (233 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: A orillas del río Khoid Tamir, en el distrito de Ikh Tamir (Arkhangai), se alza la Roca de Taikhar (Taikhar Chuluu), un peñasco solitario de granito situado a poca distancia en coche al noroeste de Tsetserleg. Conviene reservar entre 45 y 90 minutos para la visita. Lo ideal es detenerse aquí durante el trayecto entre Tsetserleg y el lago Terkhiin Tsagaan, y la época más cómoda para ir es el verano (de junio a septiembre).
 faq:
   - q: ¿A qué distancia está la Roca de Taikhar de Tsetserleg?
-    a: Se encuentra a poca distancia en coche al oeste de Tsetserleg, en el distrito de Ikh Tamir, sobre la carretera principal hacia Tariat y el lago Terkhiin Tsagaan. La mayoría de los visitantes se detienen aquí en el trayecto entre ambos puntos.
+    a: Se encuentra a unos 22 km al noroeste de Tsetserleg, en el distrito de Ikh Tamir, sobre la carretera principal hacia Tariat y el lago Terkhiin Tsagaan. La mayoría de los visitantes se detienen aquí en el trayecto entre ambos puntos.
   - q: ¿Cuánto tiempo conviene dedicar a la Roca de Taikhar?
     a: Con unos 45 minutos basta para rodear la roca y el ovoo. Si desea pasear a orillas del río Khoid Tamir o hacer un pícnic, reserve hasta 90 minutos.
   - q: ¿Cuál es la leyenda de la Roca de Taikhar?
@@ -22,7 +22,7 @@ faq:
 
 En el fondo de un valle verde y llano se levanta un único bloque de granito gris, alto como un edificio de varias plantas, sin ninguna otra roca en los alrededores. Por un lado lo bordea el río Khoid Tamir. Por el otro, la pradera se extiende hasta las crestas boscosas de las estribaciones del Khangai. Tan llano es el terreno que la roca parece haber caído allí desde el cielo. Y, según la leyenda local, así fue.
 
-Los mongoles la llaman **Taikhar Chuluu** (Тайхар чулуу). En los mapas figura en Zaankhushuu, dentro del distrito de Ikh Tamir, al oeste de Tsetserleg, la capital de Arkhangai. Recibe pocos visitantes extranjeros en comparación con los grandes circuitos de Mongolia, de modo que es posible que no encuentre a nadie, salvo los caballos de los pastores paciendo junto a la orilla.
+Los mongoles la llaman **Taikhar Chuluu** (Тайхар чулуу). En los mapas figura en Zaankhushuu, dentro del distrito de Ikh Tamir, al noroeste de Tsetserleg, la capital de Arkhangai. Recibe pocos visitantes extranjeros en comparación con los grandes circuitos de Mongolia, de modo que es posible que no encuentre a nadie, salvo los caballos de los pastores paciendo junto a la orilla.
 
 ## La leyenda y las inscripciones de la piedra
 
@@ -32,7 +32,7 @@ Si observa con atención las caras inferiores, descubrirá inscripciones en vari
 
 ## Cómo llegar desde Tsetserleg
 
-La Roca de Taikhar queda a poca distancia en coche al oeste de Tsetserleg, en la carretera principal hacia Tariat y el lago Terkhiin Tsagaan. Por eso resulta una parada cómoda en una larga jornada al volante. Estas son las formas habituales de llegar:
+La Roca de Taikhar queda a poca distancia en coche al noroeste de Tsetserleg, en la carretera principal hacia Tariat y el lago Terkhiin Tsagaan. Por eso resulta una parada cómoda en una larga jornada al volante. Estas son las formas habituales de llegar:
 
 - **Con conductor o en excursión organizada.** Es la manera más común de desplazarse por el centro de Mongolia, y casi todos los itinerarios por el oeste de Arkhangai incluyen esta parada.
 - **En taxi desde Tsetserleg.** Antes de salir, pacte el precio del trayecto de ida y vuelta y el tiempo de espera.

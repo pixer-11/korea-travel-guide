@@ -77,14 +77,14 @@ faq:
       move between the museum and the historical park's temple zones.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-21'
+updatedDate: '2027-01-02'
 ---
 
 ## Why start here, not at the ruins
 
 Sukhothai's temples make more sense once you've seen what filled them. This museum holds the Buddha images, inscriptions and ceramics that once stood inside those brick shells.
 
-The building sits just outside the old city walls, a short walk from the historical park's main entrance. Most visitors skip straight to the ruins; the museum stays comparatively empty even in high season.
+The building sits inside the old city walls, on the eastern side, a short walk from the historical park's main entrance. Most visitors skip straight to the ruins; the museum stays comparatively empty even in high season.
 
 ## What's inside
 

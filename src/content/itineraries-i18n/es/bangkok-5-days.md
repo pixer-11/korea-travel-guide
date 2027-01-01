@@ -2,7 +2,7 @@
 lang: es
 slug: bangkok-5-days
 sourceHash: 13e8746593157a0bd31dc6bf0b3a5cd3501a39e0
-sourceText: 66b684da7451f233515508455552d3057fb59399
+sourceText: 80c84d478f9b2572329f5f1f0f6629bc98a7d4f4
 title: 'Bangkok en 5 días: templos, mercados, azoteas y jardines'
 description: Explore el Gran Palacio y los templos junto al río, contemple Bangkok desde un mirador de suelo de cristal y pruebe la comida callejera de Yaowarat Road. Reserve una mañana de fin de semana para Chatuchak y una tarde para los jardines de Suan Luang Rama IX.
 quickAnswer: El primer día, visite el Gran Palacio y el Buda Reclinado y cruce el río hasta Wat Arun. El segundo, visite el acuario y el King Power Mahanakhon antes de tomar algo en The NORM y cenar en Piscari. El tercero, vaya temprano al mercado de Khlong Toei y pruebe la comida callejera del barrio chino al anochecer. El cuarto, pase la mañana en Chatuchak, visite el Museo Casa de Jim Thompson y vea la puesta de sol desde un bar con piscina en la azotea. El quinto, tome café cerca de Song Wat, pasee por Suan Luang Rama IX y cene en Ekkamai.
@@ -35,7 +35,7 @@ whys:
   bangkok-sea-life-bangkok-ocean-world: Desde la estación de BTS Siam, baje al acuario del sótano de Siam Paragon. Dedique la mañana a recorrer el túnel de cristal y observar los tiburones y las rayas.
   bangkok-king-power-mahanakhon: Tras una mañana bajo Siam Paragon, pise el suelo de cristal sobre Silom. Si la tarde está despejada, podrá contemplar Bangkok antes de salir a pie hacia The NORM.
   bangkok-saladaeng: Tome algo antes de cenar y contemple la ciudad desde la planta 42. Al recorrer los distintos ambientes, fíjese en los muebles de Fritz Hansen.
-  bangkok-piscari: Reserve mesa en la azotea para cenar después de tomar algo en The NORM. Comparta platos mediterráneos como el pulpo a la parrilla y la trucha de mar curada.
+  bangkok-piscari: Reserve mesa en la azotea para cenar después de tomar algo en The NORM. Comparta unos cuantos platos mediterráneos.
   bangkok-khlong-toei-market: Vaya temprano para ver los puestos de productos frescos en plena actividad cuando aún se puede caminar con holgura. El mercado queda a un corto paseo al sur de la estación de MRT Queen Sirikit National Convention Centre.
   bangkok-earth-house-restaurant-wine-bar: Después del mercado, siéntese a comer sin prisas y pruebe los platos a base de verduras. Tendrá tiempo de sobra para disfrutarlos antes de ir a pie a Treehouse.
   bangkok-treehouse-cafe-bar: Descanse del paseo desde Earth House con un café entre enredaderas y guirnaldas de luces. Por la tarde se adelantará a la clientela de la noche.

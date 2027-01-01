@@ -73,9 +73,9 @@ quickAnswer: >-
   or beach trip out to the peninsula.
 faq:
   - q: How do I get to Sai Kung Town without a car?
-    a: Take green minibus 1A or 1 from Diamond Hill or Choi Hung MTR stations. It's about 20-25 minutes and drops you near the town centre and pier.
+    a: Take green minibus 1A from the Diamond Hill (Choi Hung Road) Public Transport Interchange, or green minibus 1 from outside Choi Hung MTR station. It's about 20-25 minutes and drops you near the town centre and pier.
   - q: What's the quietest time to visit?
-    a: On weekdays the forecast flags no standout quiet hour, so come before 5pm, when the evening rush starts. Weekends get busy from 9am to 2pm and again from 5pm, with day-trippers heading to the beaches.
+    a: On weekdays no single hour stands out as quiet, so come before 5pm, when the evening rush starts. Weekends get busy from 9am to 2pm and again from 5pm, with day-trippers heading to the beaches.
   - q: How long should I spend in Sai Kung Town?
     a: Budget 2-3 hours for the waterfront, market and a seafood meal, or a half day if you're combining it with a sampan ride or a hike into Sai Kung Country Park.
   - q: Is Sai Kung Town good for a day trip with kids?
@@ -84,7 +84,7 @@ faq:
     a: Cash is still preferred at market stalls and smaller sampan sellers, though most sit-down restaurants now accept cards or mobile payment.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Sai Kung Town is worth the trip
@@ -105,7 +105,7 @@ Sai Kung Public Pier, right on Chan Man Street, is the anchor point. Boats from 
 
 There's no MTR station directly in Sai Kung, which is part of why it still feels separate from the rest of the city.
 
-- From Diamond Hill or Choi Hung MTR stations, take minibus 1A or 1
+- Take minibus 1A from the Diamond Hill (Choi Hung Road) Public Transport Interchange, or minibus 1 from outside Choi Hung MTR station
 - Green minibuses run frequently from Choi Hung, roughly 20–25 minutes
 - By taxi from Kowloon, expect around 20–30 minutes depending on traffic
 - Buses 299X and 92 also connect from Sha Tin and Diamond Hill
@@ -125,7 +125,7 @@ For hikers, Sai Kung Town is the practical starting point for trails into Sai Ku
 
 ## When to go
 
-On weekdays the forecast flags no standout quiet hour, but late afternoon before 5pm beats the evening rush. The lunch crowd has cleared and dinner service hasn't ramped up yet. Weekends bring a steady flow of Hong Kong day-trippers heading to the beaches, so the promenade and minibus queues get noticeably busier from 9am to 2pm and again from 5pm.
+On weekdays no single hour stands out as quiet, but late afternoon before 5pm beats the evening rush. The lunch crowd has cleared and dinner service hasn't ramped up yet. Weekends bring a steady flow of Hong Kong day-trippers heading to the beaches, so the promenade and minibus queues get noticeably busier from 9am to 2pm and again from 5pm.
 
 Evenings are when the seafood restaurants really come alive, tanks lit up, tables filling along the water. If you want photos of the boats without crowds in frame, weekend mornings around 7–8am are quieter too, though fewer stalls are trading yet.
 

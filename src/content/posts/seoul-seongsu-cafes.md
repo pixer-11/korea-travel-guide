@@ -17,7 +17,7 @@ tags:
 quickAnswer: Seongsu-dong, Seoul's former shoe-factory district, is now the city's densest cluster of design-forward cafes housed in converted warehouses and workshops. Base yourself around Seongsu Station (Line 2) or Ttukseom Station (Line 2), and plan two to three hours of wandering plus one sit-down coffee stop. This is a neighborhood you explore on foot, not a single destination. Go on a weekday morning if you want to actually get a seat; weekends bring long queues at the most photogenic spots.
 faq:
   - q: How do I get to Seongsu's cafe district?
-    a: Take Line 2 to Seongsu Station and use Exit 3 for the main cafe cluster, or Exit 2 if heading toward Seoul Forest. Ttukseom Station, one stop away on the same line, is a good alternative entry point.
+    a: Take Line 2 to Seongsu Station and use Exit 3 for the main cafe cluster. Ttukseom Station, one stop away on the same line, is a good alternative entry point, especially for Seoul Forest, as is Seoul Forest Station on the Suin-Bundang Line.
   - q: How much time should I budget?
     a: Two to three hours covers a relaxed walk through the main streets plus one sit-down cafe visit. Add another hour if you want to include a walk through Seoul Forest.
   - q: What's the best time of day or week to visit?
@@ -28,7 +28,7 @@ faq:
     a: Seoul Forest Park is a short walk away for a green-space break, and Konkuk University area is one stop further on Line 2 for nightlife and student food if you want a change of pace.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
 ## Why Seongsu Became Seoul's Cafe District
 
@@ -38,9 +38,9 @@ That industrial-meets-minimalist aesthetic is now the area's signature look, and
 
 ## Getting There
 
-Take Seoul Subway Line 2 to **Seongsu Station**; Exit 3 puts you closest to the core cafe cluster around the old shoe-factory blocks, while Exit 2 leads toward newer developments near Seoul Forest. One stop further is **Ttukseom Station** (also Line 2), useful if you want to enter from the Seoul Forest side first and walk north into the cafe streets.
+Take Seoul Subway Line 2 to **Seongsu Station**; Exit 3 puts you closest to the core cafe cluster around the old shoe-factory blocks. Seoul Forest Station on the Suin-Bundang Line is handy for Seoul Forest. One stop from Seongsu is **Ttukseom Station** (also Line 2), useful if you want to enter from the Seoul Forest side first and walk north into the cafe streets.
 
-The neighborhood is compact enough to cover on foot once you're out of the station. Most of the notable cafes sit within a 15-minute walk of either exit, tucked into side streets rather than on the main road, so a map app is genuinely useful here rather than optional.
+The neighborhood is compact enough to cover on foot once you're out of the station. Most of the notable cafes sit within a 15-minute walk of the station, tucked into side streets rather than on the main road, so a map app is genuinely useful here rather than optional.
 
 ## What to See and Do
 

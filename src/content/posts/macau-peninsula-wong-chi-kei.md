@@ -40,25 +40,26 @@ tags:
   - "Wong Chi Kei"
 quickAnswer: "Wong Chi Kei on Rua de Cinco de Outubro is a budget-friendly Cantonese noodle shop on Macau Peninsula. Go for wonton noodles, dry shrimp roe noodles or a bowl of congee. It opens 10am to midnight every day, so it works for an early lunch or a late supper after walking the old streets west of Senado Square."
 faq:
-  - q: "What are Wong Chi Kei's opening hours?"
-    a: "This branch at 51 Rua de Cinco de Outubro opens 10am to midnight every day, including weekends."
-  - q: "What should I order at Wong Chi Kei?"
-    a: "Start with wonton noodles in broth, or dry shrimp roe noodles. Beef brisket noodles and plain congee are good second choices, with a plate of gai lan in oyster sauce on the side."
-  - q: "How do I get to Wong Chi Kei on Rua de Cinco de Outubro?"
-    a: "It's a short walk west of Senado Square, near Rua das Estalagens and Rua da Felicidade. The light rail doesn't serve this area, so walk from the centre or take a taxi with the address written down."
-  - q: "Is this the same as the Wong Chi Kei on Senado Square?"
-    a: "It's the same noodle brand. This is a separate branch on Rua de Cinco de Outubro, in the older streets towards the Inner Harbour."
-  - q: "How long should I plan for a meal here?"
-    a: "Around 20 to 30 minutes. Noodle shops serve quickly, so it fits easily into a walk around the old quarter."
+  - q: What are Wong Chi Kei's opening hours?
+    a: This branch at 51 Rua de Cinco de Outubro opens 10am to midnight every day, including weekends.
+  - q: What should I order at Wong Chi Kei?
+    a: Start with wonton noodles in broth, or dry shrimp roe noodles. Beef brisket noodles and plain congee are good second choices, with a plate of gai lan in oyster sauce on the side.
+  - q: How do I get to Wong Chi Kei on Rua de Cinco de Outubro?
+    a: It's a short walk west of Senado Square, near Rua das Estalagens and Rua da Felicidade. The light rail doesn't serve this area, so walk from the centre or take a taxi with the address written down.
+  - q: Is this the same as the Wong Chi Kei on Senado Square?
+    a: It's the same noodle brand. This shop on Rua de Cinco de Outubro, in the older streets towards the Inner Harbour, is the older one, opened in 1959; the Senado Square branch followed in 2000.
+  - q: How long should I plan for a meal here?
+    a: Around 20 to 30 minutes. Noodle shops serve quickly, so it fits easily into a walk around the old quarter.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## A noodle name with a long memory
 
-Wong Chi Kei is a name Macau already knows. The brand traces back to a Guangzhou noodle stall of the 1940s that moved to Macau. It built its reputation on springy egg noodles and small, shrimp-heavy wontons.
+Wong Chi Kei is a name Macau already knows. The family started its noodle shop in Dongguan in 1946 and opened on Rua de Cinco de Outubro in Macau in 1959. It built its reputation on springy egg noodles and small, shrimp-heavy wontons.
 
-Its best-known branch faces Senado Square. This one is at 51 Rua de Cinco de Outubro, a working shopping street in the older western part of the peninsula. It gets far fewer reviews than the big names nearby, but it is consistently well rated by the people who do find it.
+Its best-known branch faces Senado Square. This one, at 51 Rua de Cinco de Outubro, is the original Macau shop, on a working shopping street in the older western part of the peninsula.
 
 ## What lands on the table
 

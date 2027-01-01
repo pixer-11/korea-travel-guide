@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jasper-jasper-national-park
-srcHash: '8d1fcc1334ed'
+srcHash: '88c73b905237'
 title: 'Parque Nacional Jasper: guía de viaje (4.8★)'
 description: En las Montañas Rocosas de Alberta, el Parque Nacional Jasper rodea la localidad del mismo nombre, a unas cuatro horas en coche al oeste de Edmonton por la autopista 16. Con una valoración de 4.8★ (13,140 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En las Montañas Rocosas de Alberta, el Parque Nacional Jasper rodea la localidad del mismo nombre, a unas cuatro horas en coche al oeste de Edmonton por la autopista 16. Para la mayoría de los visitantes, la mejor época va de finales de junio a septiembre, una buena época para visitar el lago Maligne y recorrer la Icefields Parkway. Compruebe si ha reabierto la carretera del monte Edith Cavell. Conviene reservar al menos dos o tres días completos y comprobar antes de entrar si necesita comprar el pase de Parks Canada.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es la mejor época para visitar el Parque Nacional Jasper?
     a: De finales de junio a septiembre, la mejor época para disfrutar de los lagos y las montañas. Julio y agosto son los meses de mayor afluencia. Septiembre es más tranquilo y coincide con la berrea de los uapitís y los colores del otoño. El invierno es ideal para esquiar y observar el cielo nocturno.
   - q: ¿Cuántos días hacen falta para conocer Jasper?
-    a: Como mínimo, dos o tres días completos. Puede dedicar uno a la Maligne Road, con los lagos Medicine y Maligne, y otro a recorrer la Icefields Parkway hasta el glaciar Athabasca. El tercero puede repartirse entre el SkyTram y los lagos Patricia y Pyramid.
+    a: Como mínimo, dos o tres días completos. Puede dedicar uno a la Maligne Road, con los lagos Medicine y Maligne, y otro a recorrer la Icefields Parkway hasta el glaciar Athabasca. El tercero puede repartirse entre los lagos Patricia y Pyramid.
   - q: ¿Hace falta un pase para entrar en el Parque Nacional Jasper?
     a: La mayoría de los adultos necesita un pase de Parks Canada, disponible por internet y en las entradas. Los menores de 18 años entran gratis y hay exenciones según la temporada. Los precios vigentes aparecen en la web de Parks Canada.
   - q: ¿Dónde se puede ver fauna en Jasper?
@@ -33,7 +33,7 @@ Lo más práctico es concebir el parque como una serie de excursiones en coche d
 - **Carretera del monte Edith Cavell:** esta sinuosa vía de acceso al sendero Path of the Glacier cerró tras el incendio de 2024. Compruebe si ha reabierto antes de salir.
 - **Carretera del lago Pyramid:** un trayecto corto por encima del pueblo lleva a los lagos Patricia y Pyramid. Es una buena opción para la tarde.
 
-Justo al sur del pueblo, el teleférico Jasper SkyTram sube a la montaña Whistlers. Más al este, las aguas termales de Miette Hot Springs quedan al final de un desvío propio que sale de la autopista 16.
+El Jasper SkyTram, el teleférico que sube a la montaña Whistlers justo al sur del pueblo, está cerrado durante la temporada 2027. Más al este, las aguas termales de Miette Hot Springs quedan al final de un desvío propio que sale de la autopista 16.
 
 ## Uapitís en las cunetas y osos en los prados
 
@@ -64,4 +64,4 @@ En invierno el parque es otro. En Marmot Basin se puede esquiar y las noches des
 
 La mayoría de los visitantes llega en coche. Jasper está a unas cuatro horas al oeste de Edmonton por la autopista Yellowhead (16). Desde Banff y Lake Louise se sube hacia el norte por la Icefields Parkway, un recorrido que merece un día entero de paradas. El tren *Canadian* de VIA Rail también tiene parada en la estación de Jasper, en pleno centro, a la que se llega a pie desde los hoteles.
 
-Alojarse en el pueblo deja todas las rutas panorámicas a mano. Justo al sur se encuentran campings como Whistlers y Wapiti. Si puede, dedique tres días a la visita: uno a la Maligne Road, otro a la Parkway y el tercero al SkyTram, al lago Patricia y a una tarde en el lago Pyramid.
+Alojarse en el pueblo deja todas las rutas panorámicas a mano. Justo al sur se encuentran campings como Whistlers y Wapiti. Si puede, dedique tres días a la visita: uno a la Maligne Road, otro a la Parkway y el tercero al lago Patricia y a una tarde en el lago Pyramid.

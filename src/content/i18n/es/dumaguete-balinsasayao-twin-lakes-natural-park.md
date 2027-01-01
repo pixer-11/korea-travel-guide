@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dumaguete-balinsasayao-twin-lakes-natural-park
-srcHash: '7389d41ebddd'
+srcHash: 'fba5234d5415'
 title: 'Parque Natural de los Lagos Gemelos de Balinsasayao: Guía de Viaje de Dumaguete'
 description: 'El Parque Natural de los Lagos Gemelos de Balinsasayao, en las montañas sobre Sibulan cerca de Dumaguete, abre todos los días de 8:00 a 16:00, y todavía es lo bastante tranquilo como para no tener que pelear por espacio en los miradores. 4.5★ (603 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Parque Natural de los Lagos Gemelos de Balinsasayao, en las montañas sobre Sibulan cerca de Dumaguete, abre todos los días de 8:00 a 16:00, y todavía es lo bastante tranquilo como para no tener que pelear por espacio en los miradores. Calcula medio día: la entrada al parque se alcanza tras un trayecto en habal-habal por un camino lleno de baches desde la carretera principal, y después hay que bajar por una pendiente empinada hasta el propio Lago Balinsasayao. Si puedes, ve un día de semana por la mañana, ya que las nubes suelen aparecer a primera hora de la tarde y la subida de vuelta bajo la lluvia no es nada agradable.'
@@ -30,7 +30,7 @@ Antes de llegar al parque propiamente dicho hay un puesto de control del baranga
 
 Desde la estación de guardabosques, hay que descender por una pendiente empinada, de unos 20 a 30 minutos por un sendero de tierra y piedra, para llegar a la orilla del Lago Balinsasayao. La subida de regreso toma notablemente más tiempo y deja sin aliento a la mayoría de la gente, así que conviene mantener un ritmo tranquilo y sujetarse a los pasamanos en los tramos más empinados de las curvas.
 
-El lago en sí es una lámina plana de agua verde oscuro rodeada de bosque, sin ningún tipo de construcción en la orilla salvo un pequeño mirador. Por lo general no se permite nadar, ya que el lago es una fuente de agua protegida, pero se puede alquilar un pequeño bote de pedales o una balsa de bambú para salir al agua.
+El lago en sí es una lámina plana de agua verde oscuro rodeada de bosque, y el restaurante y la plataforma mirador del parque se asoman a él. Por lo general no se permite nadar, ya que el lago es una fuente de agua protegida, pero se puede alquilar un pequeño bote de pedales o una balsa de bambú para salir al agua.
 
 El segundo lago, Danao, se encuentra más adelante por un sendero más difícil y recibe muchos menos visitantes; conviene preguntarle al guía si es posible acceder a él el día de la visita, ya que las condiciones y los permisos pueden variar.
 
@@ -57,7 +57,7 @@ En la mayoría de los casos, los guías cobran por grupo y no por persona, así 
 Conviene usar zapatos cerrados con buen agarre, no sandalias, ya que el sendero de bajada tiene piedra irregular y tierra compacta que se vuelve resbaladiza con rapidez.
 
 - Llevar una bolsa estanca o una funda de plástico para el teléfono y la cámara cerca de la zona de los botes
-- Llevar agua y un snack ligero, ya que no hay tiendas después del puesto de control
+- Llevar agua y un snack ligero; el parque tiene un restaurante, pero no conviene contar con que haya tiendas
 - Llevar repelente de insectos para los tramos boscosos
 - Usar ropa en capas, porque aquí hace más fresco que en la costa de Dumaguete
 - Salir lo más temprano posible dentro del horario de 8:00 a 16:00, según lo permita el transporte

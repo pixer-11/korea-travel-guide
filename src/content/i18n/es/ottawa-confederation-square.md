@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ottawa-confederation-square
-srcHash: 'ea99c6741204'
+srcHash: 'e1bb0ef3e1d2'
 title: 'Plaza de la Confederación: guía de viaje de Ottawa'
 description: En pleno centro de Ottawa, entre las calles Elgin y Wellington, la Plaza de la Confederación (Confederation Square) forma un triángulo en torno al Monumento Nacional a los Caídos y a la Tumba del Soldado Desconocido, a pocos pasos al este de la Colina del Parlamento.
 quickAnswer: En pleno centro de Ottawa, entre las calles Elgin y Wellington, la Plaza de la Confederación (Confederation Square) forma un triángulo en torno al Monumento Nacional a los Caídos y a la Tumba del Soldado Desconocido, a pocos pasos al este de la Colina del Parlamento. Al tratarse de un espacio público abierto, puede visitarse a cualquier hora. Basta con dedicarle entre 30 y 45 minutos a pie. Después conviene seguir hacia las esclusas del canal Rideau, el ByWard Market o el Centro Nacional de las Artes, que quedan muy cerca.
@@ -35,10 +35,10 @@ Durante la temporada templada, desde la primavera hasta el Día del Recuerdo, un
 Si gira lentamente sobre sí mismo, la plaza le revelará cómo está organizada Ottawa. A finales de los años treinta, el urbanista Jacques Gréber la concibió para unir el distrito gubernamental con el canal y con la parte oriental del centro.
 
 - **Château Laurier**: al noreste, junto al canal, el antiguo hotel ferroviario de tejado de cobre
-- **Antigua Oficina Central de Correos**: en el lado norte, el edificio de piedra que mira al monumento
+- **Antigua Oficina Central de Correos**: en el borde oeste de la plaza, el edificio de piedra
 - **Centro Nacional de las Artes**: a lo largo del borde sureste, sobre la calle Elgin, el complejo de hormigón y vidrio
 - **Canal Rideau**: discurre bajo la plaza, y justo al norte las esclusas de Ottawa descienden hasta el río Ottawa
-- **Calle Sparks**: la vía peatonal que arranca una manzana al oeste
+- **Calle Sparks**: la vía peatonal que arranca junto a la antigua oficina de correos
 - **Colina del Parlamento**: a pocos minutos hacia el oeste por la calle Wellington
 
 Bajando por las escaleras hacia el canal se llega al Monumento a los Valientes (Valiants Memorial). Este círculo de bustos y estatuas rinde homenaje a figuras militares canadienses de todas las épocas del país, y muchos de quienes cruzan la plaza nunca llegan a verlo.

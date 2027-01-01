@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hobart-port-arthur-historic-site
-srcHash: 'b2ffa68fbf7c'
+srcHash: '4b37b7465b91'
 title: 'Sitio Histórico de Port Arthur: guía de viaje desde Hobart (4.6★)'
 description: Antiguo presidio en la península de Tasmania (Tasman Peninsula), el Sitio Histórico de Port Arthur queda a unos 90 minutos en coche al sureste de Hobart por la Arthur Highway. Con una valoración de 4.6★ (11,611 reseñas), aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: En la península de Tasmania (Tasman Peninsula), a unos 90 minutos en coche al sureste de Hobart por la Arthur Highway, se conserva el antiguo presidio que hoy es el Sitio Histórico de Port Arthur. Conviene reservarle el día entero. Abre todos los días de 9am a 5pm, excepto el día de Navidad, y quien llega hacia las 9am tiene tiempo para hacer el crucero por la bahía, recorrer las ruinas principales y visitar la Isla de los Muertos (Isle of the Dead) antes del cierre.
@@ -9,9 +9,9 @@ faq:
   - q: ¿A qué distancia de Hobart se encuentra el Sitio Histórico de Port Arthur?
     a: Se tarda unos 90 minutos en coche desde Hobart, en dirección sureste. Hay que cruzar el puente Tasman (Tasman Bridge) y tomar la Arthur Highway (A9), que pasa por Sorell y luego desciende por la península de Tasmania. Si usted no conduce, lo más habitual es apuntarse a una excursión de un día en autocar desde Hobart.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de 9am a 5pm, excepto el día de Navidad. Las visitas nocturnas de fantasmas se organizan de miércoles a domingo después del cierre y se reservan aparte. Consulte los horarios en la web oficial.
+    a: Abre todos los días de 9am a 5pm, excepto el día de Navidad. Las visitas nocturnas de fantasmas se organizan después del cierre, todos los días de octubre a marzo y de miércoles a domingo de abril a septiembre. Se reservan aparte. Consulte los horarios en la web oficial.
   - q: ¿Cuánto tiempo hay que dedicar a Port Arthur?
-    a: Lo ideal es pasar allí el día entero. Entre el paseo introductorio, el crucero por la bahía, la Penitenciaría, la Prisión Separada, la iglesia y las casas restauradas se van fácilmente cinco o seis horas. Y eso sin contar la visita a la Isla de los Muertos o a Point Puer, ni las paradas que haga por la carretera.
+    a: Lo ideal es pasar allí el día entero. Entre el crucero por la bahía, la Penitenciaría, la Prisión Separada, la iglesia y las casas restauradas se van fácilmente cinco o seis horas. Y eso sin contar la visita a la Isla de los Muertos ni las paradas que haga por la carretera.
   - q: ¿Cómo se pueden evitar las aglomeraciones?
     a: Salga de Hobart con tiempo suficiente para llegar en torno a la apertura de las 9am. Como los autocares suelen presentarse a media mañana, quien madruga puede ver la Prisión Separada y la Penitenciaría antes de que lleguen los grupos.
   - q: ¿Qué más se puede visitar en los alrededores?
@@ -24,7 +24,7 @@ Port Arthur funcionó como colonia penal entre 1830 y 1877. Hoy forma parte de l
 
 ## Las ruinas en torno a la cala Mason
 
-Empiece por el Centro de Visitantes (Visitor Centre) y baje después hasta la orilla. Por lo general, la entrada incluye una visita guiada a pie de introducción y un breve crucero por la bahía. Si hace ambas cosas a primera hora, se hará una idea de cómo está distribuido el recinto y conocerá las historias principales antes de recorrerlo por su cuenta.
+Empiece por el Centro de Visitantes (Visitor Centre) y baje después hasta la orilla. La entrada incluye un crucero de 20 minutos por la bahía y charlas gratuitas de los guías, de 10 a 15 minutos, en distintos puntos del recinto. Si hace el crucero y asiste a una charla a primera hora, se hará una idea de cómo está distribuido el recinto y conocerá las historias principales antes de recorrerlo por su cuenta.
 
 Estos son los edificios en torno a los cuales conviene organizar la visita:
 
@@ -68,6 +68,6 @@ Se pide a los visitantes que tengan presentes algunas normas:
 - **No pregunte al personal por los sucesos de 1996.** Muchos guías y vecinos de la zona tienen un vínculo personal con aquel día. El Jardín Conmemorativo ya dice lo que hay que decir.
 - **Hable en voz baja en el Jardín Conmemorativo** y en la capilla de la Prisión Separada. Ambos lugares están pensados para el silencio.
 - **No se suba a los muros en ruinas.** La arenisca es frágil y está prohibido escalar.
-- **Reserve las actividades adicionales al llegar o por internet.** En los días de mucha afluencia, las plazas para las visitas a la Isla de los Muertos y a Point Puer son limitadas.
+- **Reserve las actividades adicionales al llegar o por internet.** La visita a la Isla de los Muertos se hace en grupos reducidos y requiere reserva.
 
 Para terminar la jornada, vuelva a bajar hasta la cala. Antes de marcharse, contemple una última vez la Penitenciaría desde la orilla y emprenda el regreso hacia el norte mientras aún quede luz en la Arthur Highway.

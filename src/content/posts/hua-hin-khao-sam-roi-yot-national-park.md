@@ -57,7 +57,7 @@ faq:
     a: Sam Phraya beach for a swim after the hike, and Khao Daeng near the southern entrance for an estuary viewpoint and birdwatching, best November to March.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Getting there and getting oriented
@@ -84,7 +84,7 @@ Tham Kaeo, a smaller cave with stalactites, sits inland and needs a local guide 
 
 ## Practical notes for the day
 
-The park runs 8:00 AM to 4:30 PM every day; plan your boat and cave visit to finish well before closing, since the trail back down gets dark fast under tree cover.
+The park runs 8:00 AM to 4:30 PM every day, but the national parks department gives shorter hours for Phraya Nakhon Cave, 8:30 AM to 3:30 PM, so plan your boat ride and climb to fit inside them.
 
 - Bring cash for boat fares and park entry, paid at the respective checkpoints
 - Wear sturdy shoes for the cave climb and sun protection for the boat ride

@@ -43,7 +43,7 @@ place:
 tags:
   - "los cabos"
   - "night view"
-quickAnswer: The Rooftop at The Cape, a Thompson Hotel, is an evening-only rooftop restaurant and bar at Km 5 of the Tourist Corridor, a short drive east of central Cabo San Lucas. It looks out over the Pacific toward the rocks at Land's End. Doors open at 5pm daily, so arrive at opening to get a seat for sunset, and expect prices on the high end.
+quickAnswer: The Rooftop at The Cape, a Thompson Hotel, is an evening-only rooftop restaurant and bar at Km 5 of the Tourist Corridor, a short drive east of central Cabo San Lucas. It looks out over the Pacific toward the rocks at Land's End. Doors open at 5pm daily, so arrive at opening to get a seat for sunset, and expect prices on the high end. Children are welcome until 7:30pm; after that it is adults only.
 faq:
   - q: Where is The Rooftop at The Cape?
     a: It is on top of The Cape, a Thompson Hotel, at Km 5 of the Carretera Transpeninsular in the Tourist Corridor. That is about 10 minutes' drive east of central Cabo San Lucas, above Monuments Beach.
@@ -57,6 +57,7 @@ faq:
     a: From Los Cabos International Airport (SJD), take a taxi or a pre-booked transfer for roughly 40–45 minutes along the Tourist Corridor to the hotel entrance at Km 5.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## Above Monuments Beach
@@ -91,7 +92,7 @@ Nearby, combine it with:
 
 Book ahead through the hotel, and say in the request that you want a table on the rail facing west. Hotel guests use the same rooftop. In high season, from December to April, walk-ins can find the best seats already taken at golden hour.
 
-Resort-casual is the safe bet: a collared shirt or a sundress, and nothing straight from the beach. Expect wind off the Pacific on winter evenings, so bring a light layer.
+Families are welcome until 7:30pm, and from then until close it is adults only. Resort-casual is the safe bet: a collared shirt or a sundress, and nothing straight from the beach. Expect wind off the Pacific on winter evenings, so bring a light layer.
 
 This is one of the pricier tables on the corridor, and the menu lists current prices. Paying by card is normal. Pesos are the better cash choice, because dollar prices around Cabo are often rounded against you. Mexican custom is to tip 10–15% for good service. Check whether a service charge is already on the bill before you add more.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bukhara-toqi-zargaron
-srcHash: 'ce7e36a13e34'
+srcHash: 'f87a3f1235b5'
 title: 'Toqi Zargaron: guía de viaje de Bujará (4.6★)'
 description: 'Toqi Zargaron, la «Cúpula de los Joyeros», es una de las cuatro galerías comerciales abovedadas que aún se conservan en Bujará y forma parte del circuito de bazares cubiertos de la ciudad vieja. 4.6★ (186 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'En el circuito de bazares cubiertos de la ciudad vieja de Bujará (Bukhara) se esconde Toqi Zargaron, la «Cúpula de los Joyeros», una de las cuatro galerías comerciales abovedadas que han llegado hasta nuestros días. Aunque permanece abierta a cualquier hora, lo que de verdad merece la pena es ir temprano: entre semana, de 8 a 9 de la mañana; los fines de semana, de 8 a 11 de la mañana. A esas horas, ni los grupos organizados ni los puestos de joyería han alcanzado todavía su pleno ritmo. Bastan 15-20 minutos para recorrerla. Después, déjese llevar hacia Lyabi-Hauz y el minarete Kalyan, que quedan muy cerca.'
@@ -61,6 +61,6 @@ La ciudad vieja de Bujará se disfruta sin prisas y desde temprano, y Toqi Zarga
 - No fotografíe de cerca a los vendedores ni sus productos sin pedir permiso antes
 - El error más común es tomarla como una parada fotográfica de cinco minutos y pasar por alto las cúpulas vecinas con las que conecta, Toqi Sarrafon y Toqi Telpak Furushon. Juntas cuentan de forma mucho más completa la historia de las rutas comerciales cubiertas de Bujará
 
-Este rincón pasa bastante desapercibido frente a los grandes monumentos cercanos, y ningún autobús de excursiones organizadas para aquí expresamente. Precisamente por eso compensa el esfuerzo de venir temprano y sin prisas: podrá disfrutar de la arquitectura sin el bullicio de las multitudes y hacerse una idea más auténtica de cómo sigue funcionando hoy el bazar.
+Reserve tiempo para observar sin prisas la arquitectura y cómo funciona hoy el bazar.
 
 Después, puede acercarse a Lyabi-Hauz a tomar un té o seguir hacia el minarete Kalyan y la madrasa Mir-i-Arab. Ambos quedan a un corto paseo y forman parte del mismo casco histórico.

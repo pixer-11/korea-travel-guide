@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: taiyuan-jinci
-srcHash: 'a7cd0916b411'
+srcHash: 'becb2bf9c872'
 title: 'Jinci: guía de viaje de Taiyuan'
-description: Jinci (晋祠) es un extenso complejo de templos de la era Song del Norte situado en el extremo suroccidental de Taiyuan, construido alrededor de un manantial sagrado y un ciprés de 3.000 años de antigüedad.
-quickAnswer: Jinci (晋祠) es un extenso complejo de templos de la era Song del Norte situado en el extremo suroccidental de Taiyuan, construido alrededor de un manantial sagrado y un ciprés de 3.000 años de antigüedad. Conviene reservar entre dos y tres horas para recorrer con calma sus salones, jardines y patios. El lugar sigue estando gratamente libre de aglomeraciones en comparación con los grandes templos emblemáticos de China, así que basta con visitarlo una mañana entre semana para tener muchos rincones casi para uno solo.
+description: Jinci (晋祠) es un extenso complejo de templos con una sala principal de la era Song del Norte, situado en el extremo suroccidental de Taiyuan, construido alrededor de un manantial sagrado y un ciprés de 3.000 años de antigüedad.
+quickAnswer: Jinci (晋祠) es un extenso complejo de templos con una sala principal de la era Song del Norte, situado en el extremo suroccidental de Taiyuan, construido alrededor de un manantial sagrado y un ciprés de 3.000 años de antigüedad. Conviene reservar entre dos y tres horas para recorrer con calma sus salones, jardines y patios. El lugar sigue estando gratamente libre de aglomeraciones en comparación con los grandes templos emblemáticos de China, así que basta con visitarlo una mañana entre semana para tener muchos rincones casi para uno solo.
 faq:
   - q: ¿Cómo se llega a Jinci desde el centro de Taiyuan?
     a: Se encuentra a unos 25 km al suroeste del centro de Taiyuan, lo que supone un trayecto de entre 45 minutos y una hora en taxi o servicio de transporte privado. También se puede tomar un autobús local en dirección a Jinci Park (conviene confirmar la ruta actual con el hotel, ya que los números cambian).
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es la mejor época para visitarlo?
     a: La primavera y el otoño ofrecen el clima más agradable. Como Jinci recibe menos visitantes que los grandes templos de China, una mañana entre semana, poco después de la apertura, suele ser un buen momento para encontrarlo tranquilo.
   - q: ¿Cuál es la atracción más famosa del lugar?
-    a: El Salón Shengmu, de la dinastía Song, con sus 43 estatuas de arcilla policromada, y el ciprés inclinado de unos 3.000 años que se alza justo frente a él.
+    a: El Salón Shengmu, de la dinastía Song, con sus 43 estatuas de arcilla policromada, y el ciprés inclinado de unos 3.000 años que se alza junto a él.
   - q: ¿Es necesario reservar entradas con antelación?
     a: No, Jinci no es un recinto de acceso por horario, así que la entrada se compra directamente en la puerta. Basta con confirmar antes de ir el horario de apertura y el precio vigentes, ya que pueden variar según la temporada.
 ---
@@ -26,7 +26,7 @@ El complejo se asienta a los pies del monte Xuanweng, en el distrito de Jinyuan,
 
 La gran atracción es el Salón Shengmu (Salón de la Madre Sagrada), una estructura de la dinastía Song del Norte que data del año 1023, una de las edificaciones de madera más antiguas que aún se conservan en pie en China. Su tejado se curva hacia arriba con una ligereza que los salones posteriores, más pesados, de las dinastías Ming y Qing, ya no tendrían, y en su interior se hallan estatuas de arcilla policromada de la época Song que representan a asistentes de la corte, con rostros y posturas de una expresividad sorprendente que los historiadores del arte aún estudian por su realismo.
 
-Frente al salón se alza el motivo por el que muchos oyeron hablar de Jinci por primera vez: un ciprés de aproximadamente 3.000 años de antigüedad, que crece con una inclinación pronunciada, apuntalado en algunos tramos y todavía muy vivo. Cerca de allí, el Manantial de la Eterna Juventud ha alimentado el sitio durante siglos y le da a todo el complejo su carácter acuático y ajardinado: estanques, un entrecruzado "Puente Volador del Estanque de los Peces" (un diseño de puente cruciforme único en la arquitectura china) y canales que en su día irrigaban los campos de cultivo circundantes.
+Junto al salón se alza el motivo por el que muchos oyeron hablar de Jinci por primera vez: un ciprés de aproximadamente 3.000 años de antigüedad, que crece con una inclinación pronunciada, apuntalado en algunos tramos y todavía muy vivo. Cerca de allí, el Manantial de la Eterna Juventud ha alimentado el sitio durante siglos y le da a todo el complejo su carácter acuático y ajardinado: estanques, un entrecruzado "Puente Volador del Estanque de los Peces" (un diseño de puente cruciforme único en la arquitectura china) y canales que en su día irrigaban los campos de cultivo circundantes.
 
 ## Cómo llegar
 

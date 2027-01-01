@@ -44,7 +44,7 @@ faq:
     a: Air Batang (ABC) suits backpackers and a laid-back scene, Kampung Tekek is more developed and near the airport, and Salang and Genting offer quieter, dive-focused stays.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Tioman pulls you in
@@ -64,7 +64,7 @@ Ferries drop passengers at several jetties around the island. Kampung Tekek, Air
 The island's kampungs (villages) each have their own character, from backpacker-friendly Air Batang to the more built-up Kampung Tekek near the airport.
 
 - Snorkel or dive around Renggis Island and Coral Island for reef fish and turtles
-- Walk the jungle trail between Kampung Tekek and Air Batang, about 45 minutes through rainforest
+- Walk from Kampung Tekek to Air Batang, a fairly level 3.5 km along a concrete path
 - Hike to Asah Waterfall for a freshwater swim after a sweaty climb
 - Take a boat trip to the twin peaks of Bukit Nenek Semukut for the classic Tioman postcard shot
 - Join a day trip to nearby Tulai Island, known for exceptionally clear water
@@ -84,7 +84,7 @@ Tioman is well-known enough now that peak-season beaches and dive boats fill up,
 - Book ferries and popular dive trips a few days ahead in July and August
 - Pay dive operators and homestays in cash (ringgit); card acceptance is patchy outside the larger resorts
 - Wear reef-safe sunscreen and rinse off before swimming. The coral here is genuinely fragile and easily damaged by sunscreen runoff
-- Use the jungle trail between villages instead of always paying for a boat taxi; it's free, scenic and well-marked
+- Walk between villages where there is a path instead of always paying for a boat taxi; it's free and scenic
 - Respect the marine park rules. Tioman sits within a protected marine park, and touching or standing on coral is discouraged everywhere, not just at signposted sites
 - Bring a printed or downloaded ferry schedule, since departures can shift with weather and aren't always posted clearly online
 

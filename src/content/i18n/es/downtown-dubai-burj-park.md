@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: downtown-dubai-burj-park
-srcHash: 'c0dfa1b073e8'
+srcHash: '12f597d292cc'
 title: 'Burj Park: guía de viaje del centro de Dubái (4,5★)'
 description: 'Burj Park es el parque frente al agua a los pies del Burj Khalifa, en el centro de Dubái, abierto las 24 horas y de entrada gratuita. 4,5★ (423 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Burj Park es el parque frente al agua a los pies del Burj Khalifa, en el centro de Dubái, abierto las 24 horas y de entrada gratuita. Es el mejor lugar para fotografiar la torre sin pagar por un mirador, y los fines de semana está más tranquilo entre las 11:00 y el mediodía, antes de que las multitudes de la fuente se acumulen durante la tarde y la noche. Conviene ir por la vista, no por la sombra: apenas hay antes del atardecer.'
 faq:
   - q: ¿Se puede entrar gratis a Burj Park?
-    a: Sí, no hay entrada ni control de acceso. Es un parque público abierto a los pies del Burj Khalifa, a diferencia de los miradores de pago que hay dentro de la torre.
+    a: Sí, en un día normal no hay entrada ni control de acceso. En Nochevieja (31 de diciembre), Emaar organiza en el parque un evento aparte con entrada de pago. Es un parque público abierto a los pies del Burj Khalifa, a diferencia de los miradores de pago que hay dentro de la torre.
   - q: ¿Cuál es el momento más tranquilo para visitar Burj Park?
     a: Los fines de semana, la franja entre las 11:00 y el mediodía es la más tranquila. La afluencia aumenta durante la tarde y el parque se mantiene concurrido de aproximadamente las 15:00 a las 23:00, a medida que llegan los visitantes del espectáculo de la fuente.
   - q: ¿Cómo se llega a Burj Park?
-    a: Hay que tomar el metro hasta la estación Burj Khalifa/Dubai Mall y luego caminar a través o alrededor del complejo de Dubai Mall hacia el frente del lago Burj Khalifa. Es un trayecto corto y llano desde las entradas principales del centro comercial.
+    a: Hay que tomar el metro hasta la estación Burj Khalifa/Dubai Mall y luego caminar a través o alrededor del complejo de Dubai Mall hacia el frente del lago Burj Khalifa. Conviene reservar tiempo de sobra, porque la caminata desde la estación es larga.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
     a: Entre 20 y 30 minutos bastan para las fotos y un paseo por el césped. Conviene quedarse una hora o más si se coincide con el horario del espectáculo de la fuente de Dubái.
   - q: ¿Hay sombra o refugio en el parque?
@@ -20,7 +20,7 @@ faq:
 
 Burj Park es una franja de césped y senderos pavimentados encajada entre la torre Burj Khalifa y el lago de la Fuente de Dubái, y cumple una función mejor que casi cualquier otro lugar de la ciudad: permite encuadrar el edificio entero, de 828 metros, en una sola toma sin necesidad de pagar una entrada para subir. Tanto los residentes como los grupos turísticos terminan aquí precisamente por eso, aunque el ambiente sigue siendo notablemente más tranquilo que en la explanada del centro comercial o en el paseo de la fuente, situados a pocos cientos de metros.
 
-El parque se asienta sobre tierra ganada al mar, en el borde del lago Burj Khalifa, y se accede desde el lado de Dubai Mall por el sendero que bordea el hotel Address Downtown. Se llega en poco tiempo y sin cuestas desde la estación de metro Burj Khalifa/Dubai Mall, y la mayoría de los visitantes lo incluyen dentro de un recorrido más amplio que también abarca el centro comercial y el espectáculo de la fuente, en lugar de visitarlo como parada independiente.
+El parque se asienta sobre tierra ganada al mar, en el borde del lago Burj Khalifa, y se accede desde el lado de Dubai Mall por el sendero que bordea el hotel Address Downtown. Desde la estación de metro Burj Khalifa/Dubai Mall hay una larga caminata, y la mayoría de los visitantes lo incluyen dentro de un recorrido más amplio que también abarca el centro comercial y el espectáculo de la fuente, en lugar de visitarlo como parada independiente.
 
 ## El césped y las esculturas
 
@@ -42,7 +42,7 @@ Si las zonas oficiales de observación del paseo están abarrotadas, adentrarse 
 
 ## Cuándo ir en realidad
 
-El parque funciona las 24 horas, todos los días, así que no hay horario de apertura que condicione la llegada.
+El parque funciona las 24 horas, así que, salvo en Nochevieja, no hay ningún control de acceso que condicione la hora de llegada.
 
 Los fines de semana, la franja más tranquila va de las 11:00 al mediodía, antes de que el calor del mediodía apriete de verdad y antes de que lleguen las multitudes de la tarde. La afluencia aumenta de forma constante desde primera hora de la tarde, y el parque se mantiene concurrido aproximadamente de 15:00 a 23:00 los fines de semana, impulsado por los horarios del espectáculo de la fuente y por el aire más fresco de la noche, que anima a la gente a salir.
 
@@ -61,7 +61,7 @@ Algunas notas prácticas para el recorrido:
 
 ## Leer a la multitud, no solo el reloj
 
-Al ser gratuito, sin entradas y abierto las 24 horas, Burj Park no tiene fila ni control de acceso que sortear, lo cual es parte de su atractivo frente a los miradores de pago cercanos. El truco no está tanto en ganarle a una cola como en ganarle al sol y a la avalancha del espectáculo de la fuente.
+Al ser normalmente gratuito, sin entradas y abierto las 24 horas, Burj Park no tiene fila ni control de acceso que sortear, lo cual es parte de su atractivo frente a los miradores de pago cercanos. El truco no está tanto en ganarle a una cola como en ganarle al sol y a la avalancha del espectáculo de la fuente.
 
 Llegar en esa franja de última hora de la mañana permite tener el césped prácticamente para uno mismo para las fotos, y luego retirarse hacia el centro comercial a almorzar antes de que llegue la multitud de la tarde. Si la prioridad es el espectáculo de la fuente en sí y no un parque tranquilo, conviene invertir esa lógica: llegar a primera hora de la tarde-noche, antes del horario del espectáculo, para reservar un sitio en el borde del parque antes de que llegue el desbordamiento del paseo.
 

@@ -45,12 +45,12 @@ place:
 tags:
   - inverness
   - museum
-quickAnswer: Fort George is an 18th-century artillery fortress on a spit of land in the Moray Firth near Ardersier, about 11 miles northeast of Inverness, and it is still a working army barracks with the Highlanders' Museum inside. It opens daily from 9:30am to 5:30pm from April to September and normally from 10am to 4pm from October to March. The Highlanders' Museum is closed and no reopening date has been announced. Weekends stay quiet from 10am to 4pm, so give it at least two to three hours and start early enough to walk the full rampart circuit.
+quickAnswer: Fort George is an 18th-century artillery fortress on a spit of land in the Moray Firth near Ardersier, about 11 miles northeast of Inverness, and it is still a working army barracks with the Highlanders' Museum inside. Apart from some holiday closures, it opens daily from 9:30am to 5:30pm from April to September and normally from 10am to 4pm from October to March. The Highlanders' Museum is closed and no reopening date has been announced. Weekends stay quiet from 10am to 4pm, so give it at least two to three hours and start early enough to walk the full rampart circuit.
 faq:
   - q: When is the quietest time to visit Fort George?
-    a: Weekends stay quiet from 10am to 4pm, so there is no rush window to avoid. The fort opens daily from 9:30am to 5:30pm from April to September and normally from 10am to 4pm from October to March. Last entry is an hour before closing.
+    a: Weekends stay quiet from 10am to 4pm, so there is no rush window to avoid. Apart from some holiday closures, the fort opens daily from 9:30am to 5:30pm from April to September and normally from 10am to 4pm from October to March. Last entry is an hour before closing.
   - q: How do I get to Fort George from Inverness?
-    a: Drive the A96 toward Nairn, then take the B9006 through Ardersier to the fort, about 11 miles in total. There is parking on site. Buses go from Inverness to Ardersier, but you will need to walk the last stretch, so check timetables before you go.
+    a: Drive the A96 toward Nairn, then take the B9006 through Ardersier to the fort, about 11 miles in total. There is parking on site. Stagecoach bus number 1 connects Inverness with Fort George, and more frequent local services stop at Ardersier, a 1.4-mile walk away by a signposted shore path.
   - q: How long should I spend at Fort George?
     a: Allow two to three hours for the rampart walk, barrack rooms and Grand Magazine. The Highlanders' Museum is closed and no reopening date has been announced.
   - q: Can you see dolphins from Fort George?
@@ -59,7 +59,7 @@ faq:
     a: Yes. It is a working army barracks, so some areas are off limits to visitors. Follow the signs and ask before photographing military personnel.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## A fortress built to end a rebellion
@@ -99,7 +99,7 @@ The museum runs separately from the main fort. It is closed and no reopening dat
 Most visitors head straight for the buildings by the entrance. Turn the other way and do the rampart loop first, while you still have energy. Then work back through the barrack rooms and Grand Magazine.
 
 - **Dolphins:** watch the channel toward Chanonry Point. Sightings are best around a rising tide, so check tide times before you go.
-- **Timing:** the fort opens daily from 9:30am to 5:30pm from April to September and normally from 10am to 4pm from October to March. Last entry is an hour before closing. Check the official website for festive opening hours and closures. On weekends visitor numbers stay low from 10am to 4pm, so you won't have to dodge crowds. Arriving close to 10am still gives you time to see everything without rushing.
+- **Timing:** apart from holiday closures, the fort opens daily from 9:30am to 5:30pm from April to September and normally from 10am to 4pm from October to March. Last entry is an hour before closing. It shuts for several days around Christmas and New Year (25 to 28 December and 1 to 4 January in the 2026/27 season), with some 2pm closes around those dates, so check the official website before a holiday visit. On weekends visitor numbers stay low from 10am to 4pm, so you won't have to dodge crowds. Arriving close to 10am still gives you time to see everything without rushing.
 - **Paying:** card is accepted at the ticket desk. Fort George is run by Historic Environment Scotland, and current prices are on its website. Its membership and Explorer Pass are accepted here.
 - **Military rules:** obey the signs on restricted areas, and don't photograph soldiers or base operations without asking.
 
@@ -109,7 +109,7 @@ The most expensive mistake in winter is turning up mid-afternoon. With a 4pm clo
 
 Fort George is about 11 miles northeast of Inverness, beyond the village of Ardersier. By car, take the A96 toward Nairn, then follow the B9006 north through Ardersier to the fort. There is parking at the site. Inverness Airport is only a few minutes away, so the fort works well on an arrival or departure day.
 
-Public transport is possible but limited. Buses run from Inverness to Ardersier, leaving a final stretch on foot, so check current timetables first.
+Public transport is possible but limited. Stagecoach bus number 1 connects Inverness with the fort, and more frequent local services stop at Ardersier, a 1.4-mile walk away, so check timetables first.
 
 To fill a day, pair the fort with:
 

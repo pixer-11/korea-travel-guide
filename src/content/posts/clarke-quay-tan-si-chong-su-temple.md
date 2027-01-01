@@ -78,7 +78,7 @@ quickAnswer: >-
   with things busier between 6pm and 9pm.
 faq:
   - q: How do I get to Tan Si Chong Su Temple from Clarke Quay?
-    a: Walk 5–8 minutes from Clarke Quay MRT (North East Line), Exit E, west along Merchant Road and onto Magazine Road; the temple is at 15 Magazine Road.
+    a: Walk 5–8 minutes from Clarke Quay MRT (North East Line), west along Merchant Road and onto Magazine Road; the temple is at 15 Magazine Road.
   - q: Is there an entrance fee?
     a: No, entry is free. A small donation is welcome but not required.
   - q: What are the opening hours?
@@ -89,7 +89,7 @@ faq:
     a: Most visitors spend 20 to 30 minutes taking in the courtyard, carved pillars, and ancestral hall.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 You won't stumble on Tan Si Chong Su by accident. It sits a short walk inland from the Clarke Quay riverfront, on Magazine Road, in a pocket of the city that most visitors walk straight past on their way to dinner.
 
@@ -99,7 +99,7 @@ That's exactly what makes it worth the detour. The temple is a clan ancestral ha
 
 As you step off Magazine Road, the granite pillars and carved eaves appear almost suddenly, tucked between newer buildings. The roofline is heavy with ceramic figurines and swallowtail ridges typical of southern Chinese temple architecture.
 
-Inside, the air changes. Incense smoke curls up past dark wood beams, and the light comes in low and gold through the front courtyard. Ancestral tablets line the inner hall, a reminder this building's main job has always been remembrance, not tourism.
+Inside, the air changes. Incense smoke curls up past dark wood beams, and the light comes in low and gold through the front courtyard. Ancestral tablets line the rear hall, a reminder this building's main job has always been remembrance, not tourism.
 
 ## What you'll actually see
 
@@ -109,14 +109,14 @@ Look for:
 
 - Stone carvings and granite pillars imported from southern China
 - Timber roof brackets with detailed floral and animal motifs
-- Ancestral tablets in the main hall, some dating back generations
+- Ancestral tablets in the rear hall, some dating back generations
 - Faded murals and calligraphy panels along the side walls
 
 It's compact. You can see everything in 20 to 30 minutes, though it rewards slowing down rather than rushing through.
 
 ## Getting there from Clarke Quay
 
-From Clarke Quay MRT (North East Line), take Exit E and walk west along Merchant Road before cutting onto Magazine Road. It's roughly a 5 to 8 minute walk.
+From Clarke Quay MRT (North East Line), walk west along Merchant Road before cutting onto Magazine Road. It's roughly a 5 to 8 minute walk.
 
 You'll pass the river, a run of shophouses, and eventually the temple's understated frontage on your left. There's no signage screaming for attention here, so keep an eye out as you approach. It's easy to walk past without noticing.
 

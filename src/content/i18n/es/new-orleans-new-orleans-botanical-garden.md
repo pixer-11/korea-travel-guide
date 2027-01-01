@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: new-orleans-new-orleans-botanical-garden
-srcHash: 'a1ff05065838'
+srcHash: '881565decf94'
 title: 'Jardín Botánico de Nueva Orleans: Guía de viaje (4.7★)'
-description: El Jardín Botánico de Nueva Orleans (New Orleans Botanical Garden) se encuentra dentro de City Park, en 5 Victory Ave, abierto de martes a domingo de 10:00 a 16:30 (cerrado los lunes). 4.7★ (1,653 reseñas). Qué dicen los visitantes, horarios y consejos.
-quickAnswer: El Jardín Botánico de Nueva Orleans (New Orleans Botanical Garden) se encuentra dentro de City Park, en 5 Victory Ave, abierto de martes a domingo de 10:00 a 16:30 (cerrado los lunes). Reserva entre 90 minutos y dos horas para recorrer los senderos Art Deco, el invernadero de orquídeas y la colección de cactus. Los fines de semana entre las 10:00 y las 16:00 son los momentos de mayor afluencia, así que intenta ir un día de semana por la mañana si puedes.
+description: El Jardín Botánico de Nueva Orleans (New Orleans Botanical Garden) se encuentra dentro de City Park, en 5 Victory Ave, abierto de martes a domingo de 10:00 a 16:30, con cierre más temprano algunos viernes y sábados (cerrado los lunes). 4.7★ (1,653 reseñas). Qué dicen los visitantes, horarios y consejos.
+quickAnswer: El Jardín Botánico de Nueva Orleans (New Orleans Botanical Garden) se encuentra dentro de City Park, en 5 Victory Ave, abierto de martes a domingo de 10:00 a 16:30, con cierre más temprano algunos viernes y sábados (cerrado los lunes). Reserva entre 90 minutos y dos horas para recorrer los senderos Art Deco, el invernadero de orquídeas y la colección de cactus. Los fines de semana entre las 10:00 y las 16:00 son los momentos de mayor afluencia, así que intenta ir un día de semana por la mañana si puedes.
 faq:
   - q: ¿Cuáles son los horarios de apertura?
-    a: De martes a domingo, de 10:00 a 16:30, con último acceso a las 16:00. Algunos días, como los viernes y sábados de diciembre, cierra una hora antes. El jardín cierra los lunes. Los horarios pueden variar en días festivos, así que conviene consultar el sitio oficial de City Park antes de ir.
+    a: 'De martes a domingo, de 10:00 a 16:30, con último acceso a las 16:00. El horario de los viernes y sábados varía: el jardín puede cerrar a las 15:30, con último acceso a las 15:00. El jardín cierra los lunes. Los horarios pueden variar en días festivos, así que conviene consultar el sitio oficial de City Park antes de ir.'
   - q: ¿Cuál es el momento con menos gente para visitarlo?
     a: Las mañanas de días de semana suelen ser las más tranquilas. Los fines de semana de 10:00 a 16:00 son el momento de mayor afluencia, así que evita ese horario si quieres un paseo más tranquilo por los invernaderos.
   - q: ¿Cuánto tiempo debería planear pasar allí?
@@ -47,7 +47,7 @@ Afuera, sigue los senderos originales de la era WPA, que pasan junto a estanques
 
 ## Cuándo ir
 
-El jardín abre de martes a domingo a las 10:00 y cierra a las 16:30, con último acceso a las 16:00. Algunos días, como los viernes y sábados de diciembre, cierra a las 15:30. Confirma los horarios en el sitio oficial antes de ir, ya que sí se producen ajustes estacionales en torno a los días festivos.
+El jardín abre de martes a domingo a las 10:00 y normalmente cierra a las 16:30, con último acceso a las 16:00, pero el horario de los viernes y sábados varía y puede terminar a las 15:30, con último acceso a las 15:00. Confirma los horarios en el sitio oficial antes de ir, ya que sí se producen ajustes estacionales en torno a los días festivos.
 
 Los fines de semana suelen ser el momento de mayor afluencia, así que si tu agenda lo permite, mejor ve una mañana de semana. La primavera es la temporada estrella para las camelias y azaleas, pero los invernaderos hacen que valga la pena visitarlo incluso en los meses de verano más húmedos, cuando apreciarás la sombra y el aire acondicionado en su interior.
 

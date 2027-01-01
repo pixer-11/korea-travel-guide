@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: ayutthaya-ayutthaya-royal-palace
-srcHash: '671d3573b320'
+srcHash: 'a715e1f62745'
 title: 'Palacio Real de Ayutthaya: guía de viaje (4.5★)'
 description: 'En la calle Khlong Tho, dentro de la isla que ocupa la ciudad antigua de Ayutthaya, se encuentra el Palacio Real, pegado a Wat Phra Si Sanphet. Tiene 4.5★ (290 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Palacio Real de Ayutthaya se encuentra en la calle Khlong Tho (Khlong Tho Road), en la ciudad antigua de la isla, justo al lado de Wat Phra Si Sanphet. Del recinto real del siglo XV solo queda un apacible campo de cimientos de ladrillo. Abre todos los días de 8:00 AM a 6:30 PM. Lo ideal es llegar a la hora de apertura, antes de que apriete el calor. La visita al palacio por sí sola lleva entre 45 y 60 minutos; si se suman los templos vecinos, conviene reservar media jornada.
+quickAnswer: El Palacio Real de Ayutthaya se encuentra en la calle Khlong Tho (Khlong Tho Road), en la ciudad antigua de la isla, justo al lado de Wat Phra Si Sanphet. Del recinto real del siglo XV solo queda un apacible campo de cimientos de ladrillo. Abre todos los días de 8:00 AM a 6:00 PM. Lo ideal es llegar a la hora de apertura, antes de que apriete el calor. La visita al palacio por sí sola lleva entre 45 y 60 minutos; si se suman los templos vecinos, conviene reservar media jornada.
 faq:
   - q: ¿Cuál es el horario del Palacio Real de Ayutthaya?
-    a: Abre todos los días de la semana, de 8:00 AM a 6:30 PM.
+    a: Abre todos los días de la semana, de 8:00 AM a 6:00 PM.
   - q: ¿Cuánto tiempo conviene dedicar al Palacio Real?
     a: Para recorrer el recinto del palacio bastan entre 45 y 60 minutos. Si se añaden los vecinos Wat Phra Si Sanphet y Wihan Phra Mongkhon Bophit, la visita ocupa media jornada.
   - q: ¿Cómo se llega desde la estación de tren de Ayutthaya?
@@ -53,4 +53,4 @@ Aunque no quede en pie ningún templo, la mayoría de la gente considera sagrado
 
 El precio de la entrada figura en la puerta. Es preferible pagar en efectivo y en bahts tailandeses, porque en las pequeñas taquillas del parque histórico no siempre se aceptan tarjetas. Guarde la entrada hasta abandonar el recinto.
 
-Lo mejor es madrugar. Las puertas abren a las 8:00 AM, y el ladrillo retiene el calor durante toda la tarde. Los autocares turísticos que llegan de Bangkok suelen dirigirse primero a Wat Phra Si Sanphet, así que empezar por el palacio permite, por lo general, adelantarse a ellos. A última hora de la tarde, antes del cierre de las 6:30 PM, la luz sobre los cimientos es más suave. No olvide agua, un sombrero y un plano de la isla en papel.
+Lo mejor es madrugar. Las puertas abren a las 8:00 AM, y el ladrillo retiene el calor durante toda la tarde. Los autocares turísticos que llegan de Bangkok suelen dirigirse primero a Wat Phra Si Sanphet, así que empezar por el palacio permite, por lo general, adelantarse a ellos. A última hora de la tarde, antes del cierre de las 6:00 PM, la luz sobre los cimientos es más suave. No olvide agua, un sombrero y un plano de la isla en papel.

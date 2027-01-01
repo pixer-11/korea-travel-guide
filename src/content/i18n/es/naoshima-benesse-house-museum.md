@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: naoshima-benesse-house-museum
-srcHash: '46dc10e57f18'
+srcHash: '500556398e2d'
 title: 'Benesse House Museum: guía de viaje de Naoshima (4.3★)'
 description: 'En una ladera de la costa sur de Naoshima se alza el Benesse House Museum, el museo de arte contemporáneo de Tadao Ando, a un breve trayecto en lanzadera gratuita desde la parada de Tsutsuji-so y a unos veinte minutos en autobús o bicicleta del puerto de Miyanoura. 4.3★ (2,684 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En una ladera de la costa sur de Naoshima se alza el Benesse House Museum, el museo de arte contemporáneo de Tadao Ando. Se llega con un breve trayecto en lanzadera gratuita desde la parada de Tsutsuji-so, y desde el puerto de Miyanoura se tarda unos veinte minutos en autobús o en bicicleta. Normalmente abre todos los días de 8am–9pm, lo que lo convierte en el gran museo de Naoshima más fácil de encajar entre los horarios del ferri. Conviene reservar entre una y dos horas para el interior, además del tiempo necesario para recorrer las obras al aire libre junto a la costa. Cierra por mantenimiento del 12 al 18 de enero de 2027.
 faq:
   - q: ¿Cómo se llega al Benesse House Museum desde el ferri?
-    a: Los ferris procedentes del puerto de Uno (Okayama) y del puerto de Takamatsu atracan en el puerto de Miyanoura. Desde allí puede tomarse el autobús municipal hasta Tsutsuji-so y cambiar a la lanzadera gratuita de Benesse Art Site, o bien alquilar una bicicleta normal o eléctrica cerca del puerto. El último tramo es cuesta arriba.
+    a: Los ferris procedentes del puerto de Uno (Okayama) y del puerto de Takamatsu atracan en el puerto de Miyanoura. Desde allí puede tomarse el autobús municipal hasta Tsutsuji-so y cambiar a la lanzadera gratuita de Benesse Art Site, o bien alquilar una bicicleta normal o eléctrica cerca del puerto. Las bicicletas no pueden pasar por parte de la zona del museo salvo que se aloje en Benesse House, así que deje la suya junto a la Puerta Este (East Gate) y siga a pie o en la lanzadera gratuita.
   - q: ¿Cuál es el horario de apertura?
     a: El museo abre normalmente todos los días de 8am–9pm, con última entrada a las 8pm. Cierra por mantenimiento del 12 al 18 de enero de 2027, y los demás cambios se publican en la web oficial de Benesse Art Site.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -60,10 +60,10 @@ El museo se encuentra en Gotanji (琴弾地), en la orilla meridional de Naoshim
 Desde Miyanoura hay tres opciones:
 
 - **Autobús municipal** hasta la parada de Tsutsuji-so y, desde allí, la lanzadera gratuita de Benesse Art Site, que sube hasta el museo.
-- **Bicicleta normal o eléctrica**, que se alquila en las tiendas próximas al puerto. La carretera de la costa es agradable, pero la subida final es empinada; de ahí el éxito de las bicicletas eléctricas.
+- **Bicicleta normal o eléctrica**, que se alquila en las tiendas próximas al puerto. La carretera de la costa es agradable y las bicicletas eléctricas tienen mucho éxito.
 - **A pie**, recorriendo el último tramo desde Tsutsuji-so por la orilla y pasando junto a las obras al aire libre.
 
-El acceso de vehículos particulares a la zona de Benesse House está restringido, así que lo más sensato es contar con la lanzadera, la bicicleta o las propias piernas.
+Los vehículos particulares y las bicicletas no pueden pasar por parte de la zona del museo salvo que se aloje en Benesse House. Quienes vayan en bicicleta pueden aparcar junto a la Puerta Este y después caminar o tomar la lanzadera.
 
 ## En las salas: cómo funciona la visita
 

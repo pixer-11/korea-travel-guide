@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: seoul-seongsu-cafes
-srcHash: 'd02d12a4e27d'
+srcHash: 'b17d68bdc9ab'
 title: Cafeterías de Seongsu en Seúl
 description: Seongsu-dong, el antiguo distrito de fábricas de calzado de Seúl, es hoy la mayor concentración de cafeterías de diseño de la ciudad, instaladas en antiguos almacenes y talleres reconvertidos.
 quickAnswer: 'Seongsu-dong, el antiguo distrito de fábricas de calzado de Seúl, es hoy la mayor concentración de cafeterías de diseño de la ciudad, instaladas en antiguos almacenes y talleres reconvertidos. Instálate cerca de la estación de Seongsu (Línea 2) o de la estación de Ttukseom (Línea 2), y calcula entre dos y tres horas de paseo más una parada para tomar café con calma: este es un barrio que se explora a pie, no un destino puntual. Ve un día de semana por la mañana si quieres conseguir sitio de verdad; los fines de semana traen largas colas en los lugares más fotogénicos.'
 faq:
   - q: ¿Cómo llego al distrito de cafeterías de Seongsu?
-    a: Toma la Línea 2 hasta la estación de Seongsu y usa la Salida 3 para llegar al grupo principal de cafeterías, o la Salida 2 si te diriges hacia Seoul Forest. La estación de Ttukseom, una parada más adelante en la misma línea, es una buena entrada alternativa.
+    a: Toma la Línea 2 hasta la estación de Seongsu y usa la Salida 3 para llegar al grupo principal de cafeterías. La estación de Ttukseom, una parada más adelante en la misma línea, es una buena entrada alternativa, sobre todo para ir a Seoul Forest, igual que la estación Seoul Forest de la línea Suin-Bundang.
   - q: ¿Cuánto tiempo debería reservar?
     a: Entre dos y tres horas alcanzan para un paseo relajado por las calles principales más una visita a una cafetería para sentarse. Añade una hora más si quieres incluir un paseo por Seoul Forest.
   - q: ¿Cuál es el mejor momento del día o de la semana para ir?
@@ -26,9 +26,9 @@ Esa estética industrial y minimalista es hoy la seña de identidad de la zona, 
 
 ## Cómo llegar
 
-Toma la Línea 2 del metro de Seúl hasta la **estación de Seongsu**; la Salida 3 te deja lo más cerca posible del núcleo principal de cafeterías, en las antiguas manzanas de fábricas de calzado, mientras que la Salida 2 lleva hacia las urbanizaciones más nuevas cerca de Seoul Forest. Una parada más adelante está la **estación de Ttukseom** (también Línea 2), útil si quieres entrar primero por el lado de Seoul Forest y caminar hacia el norte hasta las calles de cafeterías.
+Toma la Línea 2 del metro de Seúl hasta la **estación de Seongsu**; la Salida 3 te deja lo más cerca posible del núcleo principal de cafeterías, en las antiguas manzanas de fábricas de calzado. La estación Seoul Forest de la línea Suin-Bundang resulta práctica para ir a Seoul Forest. A una parada de Seongsu está la **estación de Ttukseom** (también Línea 2), útil si quieres entrar primero por el lado de Seoul Forest y caminar hacia el norte hasta las calles de cafeterías.
 
-El barrio es lo bastante compacto como para recorrerlo a pie una vez que sales de la estación; la mayoría de las cafeterías destacadas están a unos 15 minutos a pie de cualquiera de las dos salidas, escondidas en calles secundarias en lugar de estar en la vía principal, así que una aplicación de mapas resulta realmente útil, más que opcional.
+El barrio es lo bastante compacto como para recorrerlo a pie una vez que sales de la estación; la mayoría de las cafeterías destacadas están a unos 15 minutos a pie de la estación, escondidas en calles secundarias en lugar de estar en la vía principal, así que una aplicación de mapas resulta realmente útil, más que opcional.
 
 ## Qué ver y hacer
 

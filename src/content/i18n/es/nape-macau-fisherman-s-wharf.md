@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: nape-macau-fisherman-s-wharf
-srcHash: 'e0708e55e5cc'
+srcHash: '26d2006bb5ed'
 title: 'Fisherman''s Wharf de Macao: guía de viaje por NAPE (4.1★)'
 description: En la Av. Dr. Sun Yat Sen, dentro de NAPE y a poca distancia a pie de la Terminal de Ferris del Puerto Exterior, se encuentra el Fisherman's Wharf de Macao. Con 4.1★ (6,505 reseñas), le contamos qué opinan los visitantes, cuáles son sus horarios y algunos consejos prácticos.
-quickAnswer: En la Av. Dr. Sun Yat Sen, dentro de NAPE y a poca distancia a pie de la Terminal de Ferris del Puerto Exterior, se encuentra el Fisherman's Wharf de Macao. Su recinto al aire libre abre las 24 horas y reúne junto al puerto fachadas temáticas de inspiración europea y china, un anfiteatro de estilo romano, hoteles, un casino, tiendas y restaurantes. Calcule entre 1 y 2 horas de visita, y si quiere ver las fachadas iluminadas, llegue al atardecer.
+quickAnswer: En la Av. Dr. Sun Yat Sen, dentro de NAPE y a poca distancia a pie de la Terminal de Ferris del Puerto Exterior, se encuentra el Fisherman's Wharf de Macao. Su recinto al aire libre abre las 24 horas y reúne junto al puerto fachadas temáticas de estilo occidental, un anfiteatro de estilo romano, hoteles, tiendas y restaurantes. Calcule entre 1 y 2 horas de visita, y si quiere ver las fachadas iluminadas, llegue al atardecer.
 faq:
   - q: ¿Cómo se llega al Fisherman's Wharf de Macao desde el ferri de Hong Kong?
     a: A pie. La Terminal de Ferris del Puerto Exterior queda a unos diez minutos caminando por el paseo marítimo de la Av. Dr. Sun Yat Sen, en NAPE.
   - q: ¿Cuál es el horario de apertura?
     a: El recinto está abierto las 24 horas. Las tiendas, los restaurantes y las atracciones del interior tienen horarios propios, así que consulte cada uno antes de ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Con una o dos horas puede recorrer el Anfiteatro Romano, Legend Wharf y el barrio de la dinastía Tang. Si piensa comer allí, reserve más tiempo.
+    a: Con una o dos horas puede recorrer el Anfiteatro Romano, Legend Wharf y Legend Boulevard. Si piensa comer allí, reserve más tiempo.
   - q: ¿Cuál es el mejor momento para visitarlo?
     a: El atardecer y la noche, cuando las fachadas temáticas están iluminadas y el calor ha remitido. A mediodía en verano, el paseo al descubierto puede resultar incómodo.
   - q: ¿Qué hay en los alrededores?
@@ -20,14 +20,14 @@ faq:
 
 ## Un frente marítimo concebido como un decorado
 
-A primera vista, el Fisherman's Wharf parece un plató de cine. Inaugurado a mediados de la década de 2000, fue uno de los primeros complejos de ocio temáticos de Macao y se extiende a lo largo del Puerto Exterior, en la Av. Dr. Sun Yat Sen, dentro de NAPE. Sus edificios imitan lugares de todo el mundo: hay terrazas mediterráneas en tonos pastel, frontones al estilo de Ámsterdam y un barrio de la dinastía Tang con columnas rojas y tejados de teja.
+A primera vista, el Fisherman's Wharf parece un plató de cine. Inaugurado a mediados de la década de 2000, fue uno de los primeros complejos de ocio temáticos de Macao y se extiende a lo largo del Puerto Exterior, en la Av. Dr. Sun Yat Sen, dentro de NAPE. Sus edificios imitan lugares de todo el mundo: hay terrazas mediterráneas en tonos pastel, frontones al estilo de Ámsterdam y fachadas al estilo de Ciudad del Cabo.
 
 Como el recinto no cierra nunca, puede recorrerlo a cualquier hora. Sus hitos principales se reconocen enseguida:
 
 - **El Anfiteatro Romano**: réplica de un Coliseo en color piedra, orientada hacia el agua, que acoge diversos eventos
 - **Rocks Hotel**: un edificio de estilo victoriano junto al agua, decorado con detalles de farolas de gas
 - **Legend Wharf**: una hilera de fachadas de aire europeo pintadas en colores vivos, repletas de tiendas y restaurantes
-- **Babylon Casino**: situado detrás del paseo del puerto
+- **Legend Boulevard**: una calle de compras y restaurantes bordeada de arquitectura de estilo occidental
 
 El lugar recibe una gran afluencia de turistas y las opiniones están divididas. A algunos les encanta su ambientación teatral; otros advierten que ciertas zonas se ven deterioradas o medio vacías.
 
@@ -48,7 +48,7 @@ Aunque el recinto abre las 24 horas, cada tienda y restaurante tiene su propio h
 Al tratarse de un lugar muy concurrido, conviene tener en cuenta las aglomeraciones. Los pasajeros de los ferris y los grupos organizados suelen llegar a la vez; si deja pasar a un grupo de autocar, los rincones para fotografiar quedan despejados en pocos minutos.
 
 - **Dinero:** tanto las patacas de Macao como los dólares de Hong Kong se aceptan ampliamente, a un cambio aproximadamente equivalente, aunque el cambio suele devolverse en patacas. Casi todos los restaurantes y establecimientos de los hoteles admiten tarjeta, pero los quioscos pequeños pueden pedir efectivo.
-- **Normas del casino:** solo pueden acceder a la sala de juego los mayores de 21 años. El personal de la entrada puede pedirle identificación, y en el interior no se permite hacer fotos.
+- **Normas del casino:** los casinos de Macao solo admiten a mayores de 21 años. El personal de la entrada puede pedirle identificación, y en el interior no se permite hacer fotos.
 - **Precios:** cada menú y cada atracción indican sus propias tarifas. En lugar de fiarse de una cifra antigua, consulte el cartel expuesto o la web oficial.
 - **Idioma:** la lengua principal es el cantonés. En los hoteles se habla inglés con frecuencia, pero en los locales más pequeños las cartas suelen estar en chino y portugués, así que señalar los platos funciona.
 - **Propinas:** por lo general no son necesarias. Los restaurantes de los hoteles suelen incluir un cargo por servicio, de modo que revise la cuenta antes de dejar algo más.

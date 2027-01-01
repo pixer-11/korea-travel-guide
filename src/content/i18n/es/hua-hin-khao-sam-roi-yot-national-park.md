@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hua-hin-khao-sam-roi-yot-national-park
-srcHash: 'cbbd0307dae3'
+srcHash: 'f65e59e5a8df'
 title: 'Parque Nacional Khao Sam Roi Yot: guía de viaje desde Hua Hin (4,6★)'
 description: 'El Parque Nacional Khao Sam Roi Yot se encuentra a una hora al sur de Hua Hin, entre los distritos de Kui Buri y Sam Roi Yot, en la costa de Prachuap Khiri Khan. 4,6★ (4.341 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Parque Nacional Khao Sam Roi Yot se encuentra a una hora al sur de Hua Hin, entre los distritos de Kui Buri y Sam Roi Yot, en la costa de Prachuap Khiri Khan. El parque abre todos los días de 8:00 a 16:30; conviene llegar temprano para subir a la cueva de Phraya Nakhon antes de que aprieten el calor del mediodía y el tráfico de embarcaciones en el muelle de Bang Pu. Reserve medio día o una jornada completa: la caminata a la cueva, la playa de Sam Phraya y el mirador calizo de Khao Daeng pueden ocupar entre cuatro y seis horas.'
@@ -42,7 +42,7 @@ Tierra adentro se encuentra Tham Kaeo, una cueva más pequeña con estalactitas 
 
 ## Consejos prácticos para el día
 
-El parque funciona todos los días de 8:00 a 16:30; conviene organizar la visita al barco y a la cueva para terminar bastante antes del cierre, ya que el sendero de bajada se oscurece rápidamente bajo la cubierta de árboles.
+El parque funciona todos los días de 8:00 a 16:30, pero el departamento de parques nacionales indica un horario más corto para la cueva Phraya Nakhon, de 8:30 a 15:30, así que conviene organizar el trayecto en barco y la subida para que encajen en esa franja.
 
 - Lleve efectivo para el pasaje del barco y la entrada al parque, que se pagan en los respectivos puestos de control
 - Use calzado resistente para la subida a la cueva y protección solar para el trayecto en barco

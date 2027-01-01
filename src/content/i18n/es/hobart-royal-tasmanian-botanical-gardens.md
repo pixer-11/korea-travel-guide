@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hobart-royal-tasmanian-botanical-gardens
-srcHash: '5223055b4697'
+srcHash: 'ea2cf815cf9a'
 title: 'Real Jardín Botánico de Tasmania: guía de viaje de Hobart'
 description: El Real Jardín Botánico de Tasmania (Royal Tasmanian Botanical Gardens) ocupa parte del Queens Domain de Hobart, en Lower Domain Road, a unos 2 km del centro de la ciudad, y abre todos los días a las 8am. Con una valoración de 4.7★ (7,810 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: El Real Jardín Botánico de Tasmania (Royal Tasmanian Botanical Gardens) se encuentra en el Queens Domain de Hobart, en Lower Domain Road, a unos 2 km del centro, y abre todos los días a las 8am. Cierra a las 5pm de abril a septiembre y a las 6:30pm de octubre a marzo. Entre semana reina la calma durante toda la jornada. Los fines de semana, en cambio, las horas más tranquilas van de 8am a 10am y la mayor afluencia se concentra entre 11am y 4pm.
@@ -20,9 +20,9 @@ faq:
 
 ## Un jardín más antiguo que casi todo Hobart
 
-El origen del jardín se remonta a 1818, lo que lo convierte en el segundo jardín botánico más antiguo de Australia, solo por detrás del de Sídney. Sus 14 hectáreas descienden por la ladera oriental del Queens Domain hacia el río Derwent. Desde casi todas las praderas se divisa, al otro lado del agua, la orilla oriental, y muy cerca, hacia el norte, se alza el puente Tasman.
+El origen del jardín se remonta a 1818, lo que lo convierte en el segundo jardín botánico más antiguo de Australia, solo por detrás del de Sídney. Sus 14 hectáreas descienden por la ladera oriental del Queens Domain hacia el río Derwent. Desde casi todas las praderas se divisa, al otro lado del agua, la orilla oriental, y muy cerca se alza el puente Tasman.
 
-Más que en los árboles, la antigüedad del lugar se aprecia en sus muros. Por todo el recinto se extienden tapias de ladrillo construidas por presidiarios. La más célebre es el muro Arthur (Arthur Wall), levantado en 1829 con chimeneas empotradas: el calor de los ladrillos ayudaba a madurar la fruta de los árboles en un clima tan fresco. Si recorre su base con la vista, todavía distinguirá las bocas de los antiguos hogares.
+Más que en los árboles, la antigüedad del lugar se aprecia en sus muros. Por todo el recinto se extienden tapias de ladrillo construidas por presidiarios. La más célebre es el muro Arthur (Arthur Wall), un muro calefactado levantado en 1829 para proteger las plantas sensibles a las heladas. Si recorre su base con la vista, todavía distinguirá las bocas de los antiguos hogares.
 
 ## Un paseo por las colecciones principales
 
@@ -64,6 +64,6 @@ Si piensa acudir con un cortejo nupcial o con un grupo numeroso para hacer fotog
 
 ## Cómo combinarlo con el resto del Domain
 
-Si se suman algunos puntos de interés cercanos, el jardín permite organizar sin esfuerzo una media jornada. En la colina que lo domina se levanta el Cenotafio, con amplias vistas sobre el curso del Derwent. Al lado del jardín se encuentra la Casa de Gobierno, aunque normalmente solo podrá contemplarla desde los senderos exteriores.
+Si se suman algunos puntos de interés cercanos, el jardín permite organizar sin esfuerzo una media jornada. Al sur, en el extremo del Domain más próximo a la ciudad, se levanta el Cenotafio, con amplias vistas sobre el curso del Derwent. Al lado del jardín se encuentra la Casa de Gobierno, aunque normalmente solo podrá contemplarla desde los senderos exteriores.
 
 Después, baje de nuevo hasta el puerto para dedicar la tarde a Salamanca Place y Battery Point. Si es sábado, empiece en el jardín a las 8am: así recorrerá primero el circuito en plena calma y todavía llegará a tiempo al mercado de Salamanca (Salamanca Market).

@@ -79,14 +79,14 @@ faq:
     a: Notre-Dame-de-Bon-Secours Chapel is next door. Place Jacques-Cartier, Château Ramezay and the Old Port promenade are all a few minutes' walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A dome over the Old Port
 
 Look for the silver dome. It rises above the rooftops of Old Montreal and marks a long grey-stone hall with a columned portico. That hall is Bonsecours Market. It opened in the 1840s as the city's main public market, and from 1852 to 1878 it also housed Montreal's city hall.
 
-The building is a National Historic Site. It runs a full block, so it has two faces. The narrow front is on Rue Saint-Paul East. The long side looks over Rue de la Commune toward the Old Port and the St. Lawrence River. If you want a photo, the Commune side gives you the whole length of it.
+The building is a National Historic Site. It runs a full block between two streets. The main front is on Rue Saint-Paul East, and a second facade on Rue de la Commune looks toward the Old Port and the St. Lawrence River. If you want a photo, the Commune side gives you the whole length of it.
 
 ## Inside the halls
 

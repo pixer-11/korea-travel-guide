@@ -39,12 +39,13 @@ faq:
   - q: When is the best time to go?
     a: After dark. The skyline, including the lit tower of Landmark 81, is the main event. The hotel also runs a daily happy hour from 3pm to 7pm if you would rather catch sunset.
   - q: Is there a pool?
-    a: Yes, an infinity pool runs along the rooftop next to the bar, and our editor noted that the venue holds pool parties. Swimming may be limited to hotel guests outside events, so check with the hotel if you plan to swim.
+    a: Yes, an infinity pool runs along the rooftop next to the bar, and our editor noted that the venue holds pool parties. The pool itself is for hotel guests only.
   - q: How do I get there?
     a: Go to Hôtel des Arts Saigon at 76-78 Nguyễn Thị Minh Khai and take the lift to the top. It is just outside the old District 1 core, a short Grab ride from Nguyen Hue or Ben Thanh.
   - q: What are the opening hours?
     a: The hotel's website lists 3pm to midnight from Sunday to Thursday and 3pm to 1am on Friday and Saturday at the time of writing. Check before you go, as hours can change.
 aiGenerated: true
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -69,6 +70,6 @@ Head to Hôtel des Arts Saigon at 76-78 Nguyễn Thị Minh Khai and take the li
 
 ## Tips for your visit
 
-Go after dark for the full view. If you prefer sunset, the hotel lists a daily happy hour from 3pm to 7pm, though it does not apply on public holidays or special events.
+Go after dark for the full view. If you prefer sunset, the hotel lists a daily happy hour from 3pm to 7pm, though it does not apply on public holidays or special events. Dress is smart casual, and guests under 18 are welcome only until 9pm.
 
 The hotel's website lists opening hours of 3pm to midnight from Sunday to Thursday and 3pm to 1am on Friday and Saturday at the time of writing. Check before you go.

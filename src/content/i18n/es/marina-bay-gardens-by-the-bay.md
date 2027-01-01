@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: marina-bay-gardens-by-the-bay
-srcHash: '234c051033cc'
+srcHash: '998d8d410f3f'
 title: 'Gardens by the Bay: Guía de viaje de Marina Bay'
 description: Gardens by the Bay es un parque frente al mar de 101 hectáreas en Marina Bay, conocido sobre todo por el imponente Supertree Grove y los dos invernaderos climatizados, Flower Dome y Cloud Forest.
 quickAnswer: Gardens by the Bay es un parque frente al mar de 101 hectáreas en Marina Bay, conocido sobre todo por el imponente Supertree Grove y los dos invernaderos climatizados, Flower Dome y Cloud Forest. Las zonas al aire libre (Supertree Grove, Dragonfly Lake y el paseo de Bay East) son gratuitas; los invernaderos y el OCBC Skyway cobran entrada aparte, así que conviene reservar medio día para ver tanto lo destacado en interiores como en exteriores y organizar la visita en torno al espectáculo de luces Garden Rhapsody de las 7:45pm y las 8:45pm.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo llego a Gardens by the Bay en MRT?
     a: Toma la Circle Line o la Downtown Line hasta la estación Bayfront MRT y sigue el pasaje subterráneo desde la salida B. Luego sal al exterior y cruza el Dragonfly Bridge o el Meadow Bridge para entrar a los jardines. La estación Marina Bay MRT (Circle, North-South, Thomson-East Coast Lines) queda a 10–15 minutos a pie por el paseo frente al mar.
   - q: ¿Gardens by the Bay es gratis?
-    a: Las zonas al aire libre —Supertree Grove, Dragonfly Lake y el paseo de Bay East— tienen entrada gratuita. La excepción son los eventos nocturnos con entrada propia, como Christmas Wonderland en diciembre, cuando después de las 5:30pm solo pueden acceder a Supertree Grove quienes tengan entrada para el evento. Flower Dome, Cloud Forest y el OCBC Skyway requieren entradas pagas por separado, que es mejor reservar en línea con anticipación para un horario determinado.
+    a: Las zonas al aire libre —Supertree Grove, Dragonfly Lake y el paseo de Bay East— tienen entrada gratuita. La excepción son los eventos nocturnos con entrada propia, como el Christmas Wonderland anual (del 27 de noviembre de 2026 al 3 de enero de 2027), cuando después de las 5:30pm solo pueden acceder a Supertree Grove quienes tengan entrada para el evento. Flower Dome, Cloud Forest y el OCBC Skyway requieren entradas pagas por separado, que es mejor reservar en línea con anticipación para un horario determinado.
   - q: ¿Cuánto tiempo debería reservar para la visita?
     a: Planea al menos medio día y calcula entre 45 y 60 minutos para recorrer Flower Dome y otro tanto para Cloud Forest, más el tiempo para el Skyway y un paseo por Supertree Grove. Si vas por la noche, el último ingreso suele ser a las 8pm en Cloud Forest y a las 8:30pm en Flower Dome y el Skyway.
   - q: ¿A qué hora es el espectáculo de luces de los Supertrees?
@@ -38,7 +38,7 @@ Los dos invernaderos son lo más destacado de las zonas interiores de pago. Flow
 
 Cada invernadero toma aproximadamente entre 45 y 60 minutos de recorrido sin apuro; combinado con los jardines exteriores, conviene reservar al menos medio día.
 
-Más allá de las zonas de pago, Dragonfly Lake ofrece áreas verdes gratuitas y más tranquilas, con vistas del perfil urbano hacia el Distrito Central de Negocios, y el césped de Meadow ocasionalmente acoge eventos al aire libre y festivales gastronómicos. Bay East Garden está cerrado por obras de remodelación y se espera que vuelva a abrir en 2027, aunque aún no se ha anunciado la fecha exacta. El paseo y la zona bajo el Benjamin Sheares Bridge siguen abiertos al público.
+Más allá de las zonas de pago, Dragonfly Lake ofrece áreas verdes gratuitas y más tranquilas, con vistas del perfil urbano hacia el Distrito Central de Negocios, y el césped de Meadow ocasionalmente acoge eventos al aire libre y festivales gastronómicos. Bay East Garden está cerrado por obras de desarrollo, y está previsto que el Founders' Memorial abra allí a finales de 2028. El paseo y la zona bajo el Benjamin Sheares Bridge siguen abiertos al público.
 
 ## Cuándo ir
 

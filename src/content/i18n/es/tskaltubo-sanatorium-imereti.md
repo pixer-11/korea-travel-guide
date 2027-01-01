@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tskaltubo-sanatorium-imereti
-srcHash: '03189dfbeea9'
+srcHash: 'dc48073eb524'
 title: 'Sanatorio Imereti: guía de viaje de Tskaltubo (4.4★)'
 description: El Sanatorio Imereti es uno de los balnearios soviéticos abandonados de la calle Sulkhan-Saba, en Tskaltubo, la antigua villa termal de aguas radónicas situada a unos 20 minutos por carretera de Kutaisi. Tiene 4.4★ (191 reseñas). Aquí encontrará la opinión de los visitantes, información sobre horarios y consejos prácticos.
 quickAnswer: En la calle Sulkhan-Saba de Tskaltubo, la antigua villa termal de aguas radónicas situada a unos 20 minutos por carretera de Kutaisi, se alzan varios balnearios abandonados de la época soviética. El Sanatorio Imereti es uno de ellos. Calcule alrededor de una hora para la visita, que conviene hacer de día y con calzado resistente. Si la combina con el Parque del Balneario de Tskaltubo y la cercana Cueva de Prometeo, tendrá cubierta media jornada.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega al Sanatorio Imereti desde Kutaisi?
     a: Tskaltubo queda a unos 10 km del centro de Kutaisi, es decir, a unos 20 minutos en coche. Puede ir en marshrutka (microbús), en taxi local o con Bolt. Una vez allí, introduzca el código plus 8JG5+9X4 de la calle Sulkhan-Saba para localizar el edificio.
   - q: ¿Es seguro entrar?
-    a: Se trata de un edificio en ruinas, sin gestión ni vigilancia de ningún tipo. Lleve calzado firme y una linterna. No suba a las plantas altas ni salga a los balcones con el suelo podrido o sin barandilla. Vaya de día y, a ser posible, acompañado.
+    a: No cuente con ello. Se trata de un edificio en ruinas, sin gestión ni vigilancia de ningún tipo, y no encontramos ninguna indicación oficial de que los visitantes puedan entrar. Si aun así entra, lleve calzado firme y una linterna. No suba a las plantas altas ni salga a los balcones con el suelo podrido o sin barandilla. Vaya de día y, a ser posible, acompañado.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: La mayoría de los visitantes necesita entre 60 y 90 minutos para recorrer Imereti. Si añade el Parque del Balneario, la Casa de Baños n.º 6 y otros sanatorios en ruinas de la ciudad, tendrá media jornada sin prisas.
   - q: ¿Sigue viviendo gente en los antiguos sanatorios de Tskaltubo?
@@ -28,7 +28,7 @@ Tskaltubo fue una villa termal soviética. El agua de sus manantiales brota a un
 
 Con la caída de la Unión Soviética dejaron de llegar visitantes. Tras la guerra de Abjasia, a principios de los años noventa, muchos de los sanatorios vacíos dieron refugio a familias desplazadas, y en algunos edificios de la ciudad todavía vive gente. Otros, como Imereti, han quedado a merced de la intemperie y de los fotógrafos.
 
-## Lo que encontrará dentro
+## Qué aspecto tiene la ruina
 
 Le espera un enorme armazón de mampostería en el que, pese al deterioro, todavía se adivina la grandeza de la época soviética. En el interior de los sanatorios en ruinas de Tskaltubo suele verse lo siguiente:
 
@@ -41,7 +41,7 @@ Lo que cautiva es la escala. Estos edificios se diseñaron para que un obrero de
 
 ## Cómo explorar las ruinas sin hacerse daño
 
-Nadie gestiona este edificio como atracción turística. No hay taquilla ni señalización, y tampoco nadie a quien avisar si se hunde un suelo. Considérelo una construcción que se está viniendo abajo, porque así es.
+Nadie gestiona este edificio como atracción turística. No hay taquilla ni señalización, y tampoco nadie a quien avisar si se hunde un suelo. Considérelo una construcción que se está viniendo abajo, porque así es. No encontramos ninguna indicación oficial de que los visitantes puedan entrar.
 
 - **Lleve botas o unas zapatillas resistentes.** Encontrará escombros, cristales y tablas podridas.
 - **No suba a las plantas altas ni salga a los balcones** si el suelo parece blando o hundido, o si falta la barandilla.
@@ -59,7 +59,7 @@ En Tskaltubo, los sanatorios se reparten alrededor del Parque del Balneario, en 
 
 ## Una jornada en Tskaltubo con Imereti como parada
 
-Lo ideal es incluir Imereti en un recorrido más amplio. A la mayoría le bastan entre sesenta y noventa minutos en el interior. Cerca hay otras visitas que merecen la pena:
+Lo ideal es incluir Imereti en un recorrido más amplio. A la mayoría le bastan entre sesenta y noventa minutos. Cerca hay otras visitas que merecen la pena:
 
 - **Parque del Balneario**, el frondoso corazón de la ciudad, rodeado de otros sanatorios en ruinas
 - **Casa de Baños n.º 6**, vinculada a Stalin y situada a un corto paseo del parque
@@ -67,7 +67,7 @@ Lo ideal es incluir Imereti en un recorrido más amplio. A la mayoría le bastan
 - **Reserva Natural de Sataplia**, famosa por sus huellas de dinosaurio y su mirador de cristal
 - **Catedral de Bagrati y Monasterio de Gelati**, en Kutaisi, para la tarde o el día siguiente
 
-La primavera y el otoño son las estaciones más agradables para trepar entre las ruinas. Los veranos de la región de Imericia son calurosos y húmedos, y en julio la maleza ya ha espesado alrededor de los edificios. En invierno, los árboles desnudos dejan ver mejor las fachadas, aunque las escaleras pueden resbalar.
+La primavera y el otoño son las estaciones más agradables para la visita. Los veranos de la región de Imericia son calurosos y húmedos, y en julio la maleza ya ha espesado alrededor de los edificios. En invierno, los árboles desnudos dejan ver mejor las fachadas, aunque las escaleras pueden resbalar.
 
 ## La cámara, la luz y la etiqueta de las ruinas
 

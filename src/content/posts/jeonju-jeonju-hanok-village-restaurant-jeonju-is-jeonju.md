@@ -61,36 +61,21 @@ place:
 tags:
   - jeonju
   - street food
-quickAnswer: Head to the Jeonju Hanok Village (Wansan-gu) for the city's signature dish, bibimbap, along with makgeolli (rice wine) and kongnamul-gukbap (bean-sprout soup with rice). One address to anchor a visit is 31 Taejo-ro, Wansan-gu (a hanok-village restaurant rated 4.1 from 315 reviews), but treat it as a starting point and plan on grazing across several stalls and small dining rooms nearby rather than eating just one meal. Budget 2-3 hours to eat and wander the surrounding alleys.
+quickAnswer: Head to the Jeonju Hanok Village (Wansan-gu) for the city's signature dish, bibimbap, along with makgeolli (rice wine) and kongnamul-gukbap (bean-sprout soup with rice). One address to anchor a visit is 31 Taejo-ro, Wansan-gu (a hanok-village restaurant), but treat it as a starting point and plan on grazing across several stalls and small dining rooms nearby rather than eating just one meal. Budget 2-3 hours to eat and wander the surrounding alleys.
 faq:
   - q: How do I get to the Jeonju Hanok Village restaurant area?
-    a: >-
-      From Jeonju Station or the bus terminals, take a taxi (about 15-20
-      minutes) or a local city bus toward Wansan-gu; there's no subway in
-      Jeonju. The area, including 31 Taejo-ro, is fully walkable once you
-      arrive.
+    a: From Jeonju Station or the bus terminals, take a taxi (about 15-20 minutes) or a local city bus toward Wansan-gu; there's no subway in Jeonju. The area, including 31 Taejo-ro, is fully walkable once you arrive.
   - q: What's the one dish I shouldn't skip?
-    a: >-
-      Jeonju-style bibimbap, ideally in a hot stone (dolsot) bowl with raw egg
-      yolk and beef. It's the dish the city is named for and is done well across
-      most hanok-village restaurants.
+    a: Jeonju-style bibimbap, ideally in a hot stone (dolsot) bowl with raw egg yolk and beef. It's the dish the city is famous for and is done well across most hanok-village restaurants.
   - q: How much time should I set aside?
-    a: >-
-      Two to three hours covers a sit-down meal plus some alley snacking and a
-      stroll to Gyeonggijeon Shrine and Jeondong Cathedral, both a short walk
-      away.
+    a: Two to three hours covers a sit-down meal plus some alley snacking and a stroll to Gyeonggijeon Shrine and Jeondong Cathedral, both a short walk away.
   - q: When is the best time to visit for food?
-    a: >-
-      Weekday lunches avoid the worst crowds. Spring and autumn have the best
-      weather, but they also bring festival crowds (Bibimbap Festival, film
-      festival), so plan for lines or book ahead.
+    a: Weekday lunches avoid the worst crowds. Spring and autumn have the best weather, but they also bring festival crowds (Bibimbap Festival, film festival), so plan for lines or book ahead.
   - q: Is this area cash-only?
-    a: >-
-      Larger restaurants generally take cards, but smaller stalls and street
-      vendors often prefer or require cash, so carry some Korean won as backup.
+    a: Larger restaurants generally take cards, but smaller stalls and street vendors often prefer or require cash, so carry some Korean won as backup.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-09'
+updatedDate: '2027-01-02'
 ---
 ## Why Jeonju is a food destination first
 
@@ -100,7 +85,7 @@ Restaurants inside the village lean into this identity hard, which is exactly wh
 
 ## Getting there
 
-The Jeonju Hanok Village sits in Wansan-gu, south of the Jeonju River, and is best reached from Jeonju Station or the Gomaji/Jeonju intercity bus terminals by taxi (roughly 15-20 minutes) or local city bus. There's no subway system in Jeonju, so buses and taxis are the default. Once inside the village, everything is walkable. The restaurant at 31 Taejo-ro sits among the dense grid of hanok-style buildings that make up the core dining and shopping strip, within a few minutes' walk of Gyeonggijeon Shrine and the Jeonju Cathedral (Jeondong Catholic Church), both worth pairing with a meal.
+The Jeonju Hanok Village sits in Wansan-gu, beside the Jeonjucheon stream, and is best reached from Jeonju Station or the bus terminals by taxi (roughly 15-20 minutes) or local city bus. There's no subway system in Jeonju, so buses and taxis are the default. Once inside the village, everything is walkable. The restaurant at 31 Taejo-ro sits among the dense grid of hanok-style buildings that make up the core dining and shopping strip, within a few minutes' walk of Gyeonggijeon Shrine and the Jeonju Cathedral (Jeondong Catholic Church), both worth pairing with a meal.
 
 ## What to eat here
 
@@ -108,7 +93,7 @@ Start with **Jeonju bibimbap**, the dish that put the city on the culinary map: 
 
 Pair meals with **makgeolli**, the milky, lightly fizzy rice wine; Jeonju's version is often served in a full table setting with a dozen small side dishes (anju) included in the price, which is part of the local drinking custom, not an upsell. For something to eat on the move through the alleys, look for **PNB** or **Pungnyeon** hallabong/choco pies, **kkojangeo** (grilled skewered eel or fish cakes), and **modu-tteok**.
 
-The restaurant at 31 Taejo-ro, with its 4.2 rating across 315 reviews, is a reasonable one-stop option for bibimbap and traditional sides if you'd rather sit down for a full meal than graze.
+The restaurant at 31 Taejo-ro lists raw-beef gimbap as its signature dish and also serves bibimbap, jeon and cold noodles if you'd rather sit down for a meal than graze.
 
 ## When to go and how long to stay
 

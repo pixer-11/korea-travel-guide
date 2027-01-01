@@ -1,9 +1,6 @@
 ---
 title: 'Philippine Tarsier Sanctuary: Bohol Travel Guide'
-description: >-
-  The Philippine Tarsier Sanctuary in Corella, about 20–25 minutes from
-  Tagbilaran City, is the most reliable place on Bohol to see wild tarsiers up
-  close in protected forest rather than in a cage.
+description: The Philippine Tarsier Sanctuary in Corella, about 20–25 minutes from Tagbilaran City, is the most reliable place on Bohol to see tarsiers up close in protected forest.
 country: Philippines
 region: Bohol
 category: hidden-gem
@@ -25,35 +22,21 @@ gallery:
 place:
   id: ChIJiygR7CVJqjMRN6KOwTPZm78
   name: Philippine Tarsier Sanctuary
-  address: 'Tarsier Sunctuary Rd, Corella, Bohol, Philippines'
+  address: Tarsier Sunctuary Rd, Corella, Bohol, Philippines
   rating: 4.3
   userRatingsTotal: 4071
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=13806867898948297271&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=13806867898948297271&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 9.6907827
   lng: 123.9526892
-  openingHours:
-    - 'Monday: 8:30 AM – 3:30 PM'
-    - 'Tuesday: 8:30 AM – 3:30 PM'
-    - 'Wednesday: 8:30 AM – 3:30 PM'
-    - 'Thursday: 8:30 AM – 3:30 PM'
-    - 'Friday: 8:30 AM – 3:30 PM'
-    - 'Saturday: 8:30 AM – 3:30 PM'
-    - 'Sunday: 8:30 AM – 3:00 PM'
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - bohol
   - hidden gem
-quickAnswer: >-
-  The Philippine Tarsier Sanctuary in Corella, about 20–25 minutes from
-  Tagbilaran City, is the most reliable place on Bohol to see wild tarsiers up
-  close in protected forest rather than in a cage. Budget 45 minutes to an hour,
-  go early in the morning when the animals are least stressed and the forest is
-  coolest, and combine it with the Chocolate Hills and Loboc River loop since
-  they sit along the same inland route.
+quickAnswer: The Philippine Tarsier Sanctuary in Corella, about 20–25 minutes from Tagbilaran City, is the most reliable place on Bohol to see tarsiers up close in protected forest. Budget 45 minutes to an hour, go early in the morning when the animals are least stressed and the forest is coolest, and combine it with the Chocolate Hills and Loboc River loop since they sit along the same inland route.
 faq:
   - q: How do I get to the Philippine Tarsier Sanctuary from Tagbilaran?
-    a: It's about 14 km inland in Corella, roughly 20–25 minutes by car, van, or habal-habal (motorcycle taxi). There's no direct public bus, so most visitors go by rented vehicle or as part of a private countryside tour.
+    a: It's about 14 km inland in Corella, roughly 20–25 minutes by car, van, or habal-habal (motorcycle taxi). Sikatuna-bound jeepneys run there from Tagbilaran, but most visitors go by rented vehicle or as part of a private countryside tour.
   - q: How long should I plan to spend there?
     a: The forest boardwalk loop takes 30–45 minutes at a relaxed pace; with the entrance displays, most visits run under an hour.
   - q: What's the best time of day to visit?
@@ -64,7 +47,7 @@ faq:
     a: Loboc River (river cruise) and the Chocolate Hills in Carmen sit along the same inland route, and Baclayon Church works well as a coastal stop on the way back to Tagbilaran.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## Why this sanctuary, and not the roadside stalls
 
@@ -78,7 +61,7 @@ Tarsiers are among the smallest primates on earth, with a body barely bigger tha
 
 The sanctuary sits on Tarsier Sanctuary Road in Corella, a town in Bohol's interior roughly 14 kilometers from Tagbilaran City, the island's main hub. Flights land at Bohol-Panglao International Airport, on neighboring Panglao Island. Most visitors reach the sanctuary by rented van or tricycle, or on a private countryside tour that takes in the Chocolate Hills and Loboc River inland before stopping at Baclayon Church on the coastal route back to Tagbilaran.
 
-There's no train or public bus that drops you at the gate; a habal-habal (motorcycle taxi) or arranged driver is the practical way in if you're not on a tour.
+By public transport, take a Sikatuna-bound jeepney from Tagbilaran; a habal-habal (motorcycle taxi) or arranged driver is the easier way in if you're not on a tour.
 
 ## What you'll actually see
 

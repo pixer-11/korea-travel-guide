@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kampong-glam-haji-lane
-srcHash: 'd77a10573574'
+srcHash: '8729a484363e'
 title: 'Haji Lane: guía de viaje de Kampong Glam (4.6★)'
 description: 'En Kampong Glam (Singapur), a poca distancia a pie de la estación de MRT de Bugis y a una manzana de la Mezquita del Sultán, se encuentra Haji Lane, un estrecho callejón de casas-tienda de dos plantas cubiertas de murales. Valoración de 4.6★ (626 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En Kampong Glam (Singapur), a poca distancia a pie de la estación de MRT de Bugis y a una manzana de la Mezquita del Sultán, se encuentra Haji Lane, un estrecho callejón de casas-tienda de dos plantas cubiertas de murales. Aunque la calle está abierta las 24 horas, conviene llegar a media mañana para recorrer las tiendas y hacer fotos, y regresar de noche para tomar algo en los bares. Basta una hora para verla; si además quiere conocer Arab Street, Bussorah Street y la mezquita, resérvele media jornada.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuál es el mejor momento para fotografiar los murales?
     a: A primera hora, antes de que abran la mayoría de las tiendas. Saldrá menos gente en las fotos y las persianas pintadas seguirán bajadas.
   - q: ¿Puedo visitar la Mezquita del Sultán en la misma salida?
-    a: Sí, está a un par de minutos a pie. Vístase con recato (en la entrada se prestan túnicas) y consulte en la web oficial de la mezquita los horarios de visita, que se interrumpen durante los rezos, sobre todo los viernes.
+    a: Sí, está a un par de minutos a pie. Vístase con recato (en la entrada se prestan túnicas) y tenga en cuenta que las visitas sin reserva son de sábado a jueves, de 10:00 a 12:00 y de 14:00 a 16:00, y que la mezquita está cerrada a los visitantes los viernes.
 ---
 
 ## Un callejón apenas más ancho que una furgoneta de reparto
@@ -54,7 +54,7 @@ El callejón es pequeño y quienes trabajan aquí conviven con las cámaras todo
 - **Pagar es fácil.** En Singapur se aceptan de forma habitual las tarjetas, el pago sin contacto y los códigos QR del tipo PayNow. Lleve algo de efectivo para las tiendas más pequeñas.
 - **No deje propina.** Aquí no es costumbre, y muchos restaurantes con servicio de mesa ya incluyen un cargo por servicio en la cuenta.
 
-Kampong Glam sigue siendo un barrio musulmán que gira en torno a una mezquita en activo, así que vístase en consecuencia si piensa entrar en la Mezquita del Sultán. En la entrada se prestan túnicas, y las visitas se interrumpen durante los rezos, sobre todo el viernes a mediodía. Los horarios de visita vigentes figuran en su web oficial.
+Kampong Glam sigue siendo un barrio musulmán que gira en torno a una mezquita en activo, así que vístase en consecuencia si piensa entrar en la Mezquita del Sultán. En la entrada se prestan túnicas. Las visitas sin reserva son de sábado a jueves, de 10:00 a 12:00 y de 14:00 a 16:00, y no hay ninguna los viernes.
 
 ## A la vuelta de la esquina, en Kampong Glam
 
@@ -63,8 +63,8 @@ Haji Lane cobra más sentido si se incluye en un recorrido por el barrio.
 - **Mezquita del Sultán (Masjid Sultan):** con sus cúpulas doradas, se alza al final de Bussorah Street y constituye el corazón histórico del barrio.
 - **Bussorah Street:** calle peatonal bordeada de palmeras desde la que se contemplan de frente las cúpulas de la mezquita.
 - **Arab Street:** a una manzana, reúne tiendas de tejidos, batik y alfombras.
-- **Malay Heritage Centre:** ocupa el antiguo Istana Kampong Gelam, el viejo palacio del sultán.
+- **Malay Heritage Centre:** ocupa el antiguo Istana Kampong Gelam, el viejo palacio del sultán (cierra los lunes).
 - **North Bridge Road:** frente a la mezquita se encuentran restaurantes de larga trayectoria, conocidos por su murtabak y su biryani.
 - **Bali Lane:** un callejón cercano, más pequeño y tranquilo, con casas-tienda de una escala parecida.
 
-Un plan sencillo: pasear por Haji Lane a media mañana, almorzar en North Bridge Road, visitar la mezquita y el centro patrimonial por la tarde y volver al callejón para tomar algo por la noche.
+Un plan sencillo: pasear por Haji Lane a media mañana, almorzar en North Bridge Road, visitar por la tarde la mezquita (antes de las 16:00 y nunca en viernes) y el centro patrimonial (no en lunes) y volver al callejón para tomar algo por la noche.

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: boracay-i-love-boracay
-srcHash: 'beadb05e8758'
+srcHash: 'b9caa1e32106'
 title: 'I Love: Guía de viaje de Boracay'
-description: '"I Love Boracay" es el mirador/punto fotográfico de letras de madera escondido en el lado de Malay de la isla, un rincón tranquilo y poco conocido, no una fábrica de selfies abarrotada.'
-quickAnswer: '"I Love Boracay" es el mirador/punto fotográfico de letras de madera escondido en el lado de Malay de la isla, un rincón tranquilo y poco conocido, no una fábrica de selfies abarrotada. Ve a última hora de la tarde en un día de semana, calcula entre 20 y 30 minutos, y combínalo con un paseo hacia White Beach, que queda a pocos minutos. Tiene una calificación de 4.7 según un grupo pequeño pero entusiasta de reseñadores, lo que indica que recompensa a quienes lo buscan deliberadamente y no a quienes pasan por casualidad.'
+description: '"I Love Boracay" es el mirador/punto fotográfico de letras de madera en la isla de Boracay, un rincón tranquilo y poco conocido, no una fábrica de selfies abarrotada.'
+quickAnswer: '"I Love Boracay" es el mirador/punto fotográfico de letras de madera en la isla de Boracay, un rincón tranquilo y poco conocido, no una fábrica de selfies abarrotada. Ve a última hora de la tarde en un día de semana, calcula entre 20 y 30 minutos, y combínalo con un rato en White Beach. Tiene una calificación de 4.7 según un grupo pequeño pero entusiasta de reseñadores, lo que indica que recompensa a quienes lo buscan deliberadamente y no a quienes pasan por casualidad.'
 faq:
   - q: ¿Cómo llego a Boracay desde el aeropuerto más cercano?
-    a: Vuela a Caticlan (Aeropuerto Godofredo P. Ramos, MPH) o al Aeropuerto Internacional de Kalibo, y luego toma un breve trayecto en van/triciclo hasta el puerto de embarque de Caticlan y una travesía en bote de 5 a 10 minutos hasta el muelle de Cagban o Tabon en Boracay.
+    a: Vuela a Caticlan (Aeropuerto Godofredo P. Ramos, MPH) o al Aeropuerto Internacional de Kalibo, y luego ve por carretera hasta el puerto de embarque de Caticlan (un trayecto corto desde Caticlan, bastante más de una hora desde Kalibo) y toma una travesía en bote de 5 a 10 minutos hasta el muelle de Cagban o Tambisaan en Boracay.
   - q: ¿Cuánto tiempo debo reservar para el letrero 'I Love Boracay'?
     a: 'Con unos 20 a 30 minutos es suficiente: es una parada fotográfica/mirador, no una atracción completa con exhibiciones o instalaciones.'
   - q: ¿Hay mucha gente?
@@ -15,28 +15,28 @@ faq:
   - q: ¿Cuál es la mejor época del año para visitar Boracay en general?
     a: De noviembre a mayo es temporada seca; de diciembre a febrero se da el clima más fresco y agradable. Si puedes, evita la temporada de lluvias de junio a octubre.
   - q: ¿Qué más hay cerca?
-    a: White Beach, D'Mall (restaurantes y tiendas) y Bulabog Beach (kiteboarding, mejor de noviembre a abril) están todos a un corto trayecto en triciclo.
+    a: White Beach, D'Mall (restaurantes y tiendas) y Bulabog Beach (kiteboarding, mejor de noviembre a abril) son los otros lugares que conviene apuntar en tu lista.
 ---
 
 ## Por qué ir
 
-La fama de Boracay se sustenta en los cuatro kilómetros de White Beach, su arena fina y las multitudes que se reúnen al atardecer en la Estación 2 (Station 2). "I Love Boracay" es una parada distinta: un conjunto de letras de madera de gran tamaño y un modesto mirador que no ha sido devorado por la maquinaria turística como sí le ha pasado al frente de playa principal.
+La fama de Boracay se sustenta en los cuatro kilómetros de White Beach, su arena fina y las multitudes que se reúnen al atardecer en la Estación 2 (Station 2). "I Love Boracay" es una parada distinta: un conjunto de letras de madera de gran tamaño que no ha sido devorado por la maquinaria turística como sí le ha pasado al frente de playa principal.
 
-Aquí no encontrarás autobuses turísticos estacionados afuera ni una fila que serpentea alrededor de la cuadra. Lo que obtienes, en cambio, son unos minutos más pausados: la luz de la isla rebotando en techos de lámina corrugada, el olor a sal y a frangipani que sube desde la costa de abajo, una brisa que de verdad se mueve entre los árboles en lugar del zumbido reciclado del aire acondicionado de un bar de playa.
+Aquí no encontrarás autobuses turísticos estacionados afuera ni una fila que serpentea alrededor de la cuadra.
 
 ## Cómo llegar
 
-La dirección lo ubica en Malay, Aklan, el municipio de la isla de Panay que administra Boracay, al que se llega vía Caticlan (Aeropuerto Godofredo P. Ramos, código MPH) o el algo más lejano Aeropuerto Internacional de Kalibo. Desde cualquiera de los dos aeropuertos, hay un breve trayecto en triciclo o van hasta el puerto de embarque de Caticlan, y luego una travesía en bote de cinco a diez minutos hasta el muelle de Cagban o Tabon en Boracay.
+Boracay pertenece a Malay, Aklan, un municipio de la isla de Panay, y se llega vía Caticlan (Aeropuerto Godofredo P. Ramos, código MPH) o el algo más lejano Aeropuerto Internacional de Kalibo. El puerto de embarque de Caticlan está a un corto trayecto del aeropuerto de Caticlan, pero a bastante más de una hora por carretera desde Kalibo. Desde el puerto hay una travesía en bote de cinco a diez minutos hasta el muelle de Cagban o Tambisaan en Boracay.
 
-Desde el muelle, los triciclos son el medio de transporte habitual para moverse por la isla: puedes parar uno en la calle o pedirle a tu hotel que te consiga uno, ya que no existe una ruta fija de autobús público. La mayoría de los conductores cotizan la tarifa en el momento; acuerda el precio antes de subir. El lugar se encuentra tierra adentro respecto a la franja principal de playa, así que calcula una breve caminata cuesta arriba o que te dejen ahí en triciclo, en lugar de esperar acceso directo a la playa.
+Desde el muelle, los triciclos son el medio de transporte habitual para moverse por la isla: puedes parar uno en la calle o pedirle a tu hotel que te consiga uno, ya que no existe una ruta fija de autobús público. La mayoría de los conductores cotizan la tarifa en el momento; acuerda el precio antes de subir. Antes de salir, pregunta en tu hotel o al conductor dónde está el letrero.
 
 ## Qué ver y hacer
 
-El atractivo principal es sencillo: las gigantescas letras de "I Love Boracay" ofrecen una foto limpia y despejada, y el mirador detrás de ellas se abre sobre los techos hacia el mar, un buen lugar para apreciar de verdad la forma de la isla y no solo su arena. Lleva un lente gran angular o simplemente el modo panorámico de tu teléfono; las letras son tan grandes que, para captar la palabra completa de cerca, hay que retroceder bastante.
+El atractivo principal es sencillo: las gigantescas letras de "I Love Boracay" ofrecen una foto limpia y despejada. Lleva un lente gran angular o simplemente el modo panorámico de tu teléfono; las letras son tan grandes que, para captar la palabra completa de cerca, hay que retroceder bastante.
 
 Como no es una atracción con boletos, tienda de regalos ni sistema de filas, no hay un "recorrido" formal que hacer: miras, fotografías y sigues tu camino, y toda la parada rara vez requiere más de 20 a 30 minutos.
 
-Después, la mayoría de los visitantes continúa hacia los sitios más famosos cercanos: White Beach para nadar y tomar algo al atardecer, D'Mall para puestos de comida y compras de recuerdos, o Bulabog Beach en la otra costa si viajas en temporada de kiteboarding (aproximadamente de noviembre a abril, cuando sopla constante el viento amihan).
+Después, la mayoría de los visitantes continúa hacia los sitios más famosos: White Beach para nadar y tomar algo al atardecer, D'Mall para puestos de comida y compras de recuerdos, o Bulabog Beach en la otra costa si viajas en temporada de kiteboarding (aproximadamente de noviembre a abril, cuando sopla constante el viento amihan).
 
 ## Cuándo ir
 

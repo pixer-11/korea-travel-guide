@@ -1,6 +1,6 @@
 ---
 title: "Gergeti Tower: Stepantsminda Travel Guide (4.7★)"
-description: Gergeti Tower is a medieval stone defensive tower in Gergeti village, across the Tergi (Terek) river from Stepantsminda in Georgia's Kazbegi area. 4.7★ (292 reviews). What visitors say, hours, and tips.
+description: Gergeti Tower is a stone defensive tower from the 17th or 18th century in Gergeti village, across the Tergi (Terek) river from Stepantsminda in Georgia's Kazbegi area. 4.7★ (292 reviews). What visitors say, hours, and tips.
 country: "Georgia"
 region: "Stepantsminda"
 category: "attraction"
@@ -28,7 +28,7 @@ place:
 tags:
   - "stepantsminda"
   - "top attraction"
-quickAnswer: "Gergeti Tower is a medieval stone defensive tower in Gergeti village, across the Tergi (Terek) river from Stepantsminda in Georgia's Kazbegi area. Walk over the river bridge from Stepantsminda's centre and climb into the village lanes. It fits easily into the morning hike towards Gergeti Trinity Church. Give it 30–60 minutes on its own, and check access locally before you go, because no official hours are published."
+quickAnswer: Gergeti Tower is a stone defensive tower from the 17th or 18th century in Gergeti village, across the Tergi (Terek) river from Stepantsminda in Georgia's Kazbegi area. Walk over the river bridge from Stepantsminda's centre and climb into the village lanes. It fits easily into the morning hike towards Gergeti Trinity Church. Give it 30–60 minutes on its own, and check access locally before you go, because no official hours are published.
 faq:
   - q: "Where exactly is Gergeti Tower?"
     a: "It stands in Gergeti village, on the opposite bank of the Tergi (Terek) river from central Stepantsminda. Its plus code is MJ6G+7HC, which works in Google Maps."
@@ -42,6 +42,7 @@ faq:
     a: "No official hours are published. Ask your guesthouse in Stepantsminda whether the tower is open to visitors before you go."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## A tower in a working village
@@ -56,7 +57,7 @@ Stepantsminda sits on the Georgian Military Road, about three hours north of Tbi
 
 - **From Tbilisi:** marshrutkas (minibuses) leave from Didube bus station. Shared taxis wait in the same lot.
 - **The route:** it crosses the Jvari Pass, so expect snow closures in winter.
-- **On foot from town:** cross the bridge over the Tergi at the east side of Stepantsminda. Then take the lanes uphill into Gergeti. The ground is steep but short.
+- **On foot from town:** cross the bridge over the Tergi at the west side of Stepantsminda. Then take the lanes uphill into Gergeti. The ground is steep but short.
 - **Plus code:** MJ6G+7HC puts you on the right spot in any map app. That helps, because the village lanes are unsigned.
 
 ## Pairing it with the Trinity Church climb

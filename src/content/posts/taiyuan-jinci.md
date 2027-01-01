@@ -1,9 +1,6 @@
 ---
 title: 'Jinci: Taiyuan Travel Guide'
-description: >-
-  Jinci (晋祠) is a sprawling Northern Song-era temple complex on the southwestern
-  edge of Taiyuan, built around a sacred spring and a 3,000-year-old cypress
-  tree.
+description: Jinci (晋祠) is a sprawling temple complex with a Northern Song main hall on the southwestern edge of Taiyuan, built around a sacred spring and a 3,000-year-old cypress tree.
 country: China
 region: Taiyuan
 category: attraction
@@ -30,13 +27,7 @@ place:
 tags:
   - taiyuan
   - top attraction
-quickAnswer: >-
-  Jinci (晋祠) is a sprawling Northern Song-era temple complex on the southwestern
-  edge of Taiyuan, built around a sacred spring and a 3,000-year-old cypress
-  tree. Give it two to three hours to wander the halls, gardens, and courtyards
-  at an unhurried pace. It's still refreshingly uncrowded compared to China's
-  marquee temple sites, so a weekday morning is all you need to have many
-  corners nearly to yourself.
+quickAnswer: Jinci (晋祠) is a sprawling temple complex with a Northern Song main hall on the southwestern edge of Taiyuan, built around a sacred spring and a 3,000-year-old cypress tree. Give it two to three hours to wander the halls, gardens, and courtyards at an unhurried pace. It's still refreshingly uncrowded compared to China's marquee temple sites, so a weekday morning is all you need to have many corners nearly to yourself.
 faq:
   - q: How do I get to Jinci from central Taiyuan?
     a: It's about 25 km southwest of downtown Taiyuan, roughly a 45-minute to hour-long taxi or rideshare ride, or you can take a local bus toward Jinci Park (confirm the current route with your hotel, as numbers change).
@@ -45,12 +36,12 @@ faq:
   - q: When is the best time to visit?
     a: Spring and autumn offer the most comfortable weather. Since Jinci draws lighter crowds than China's major temple sites, a weekday morning shortly after opening is usually quiet.
   - q: What's the most famous thing to see there?
-    a: The Song-dynasty Shengmu Hall with its 43 painted clay statues, and the roughly 3,000-year-old leaning cypress tree standing just in front of it.
+    a: The Song-dynasty Shengmu Hall with its 43 painted clay statues, and the roughly 3,000-year-old leaning cypress tree beside it.
   - q: Do I need to book tickets in advance?
     a: No, Jinci isn't a timed-entry site. Buy your ticket at the gate. Just confirm current opening hours and admission price before you go, as these can change seasonally.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-19'
+updatedDate: '2027-01-02'
 ---
 You come to Jinci for a tree and a spring, and you leave having walked through three thousand years of Chinese architectural history without really noticing the transition. That's the strange trick of this place: it doesn't announce its age with velvet ropes and placards every ten steps. Instead you find it in the lean of a cypress trunk, the worn stone of a bridge, the way light falls through carved lattice windows onto painted beams that have not been touched up in decades.
 
@@ -60,7 +51,7 @@ The complex sits at the foot of Xuanweng Mountain in Jinyuan District, a fair di
 
 The headline attraction is the Shengmu Hall (Hall of the Holy Mother), a Northern Song structure from 1023 CE, one of the oldest wooden buildings still standing in China. Its roof curves upward with a lightness that later, heavier Ming and Qing halls lost, and inside are Song-dynasty painted clay statues of court attendants, startlingly expressive faces and postures that art historians still study for their realism.
 
-In front of the hall stands the reason many people first heard of Jinci at all: a cypress tree estimated at roughly 3,000 years old, growing at a dramatic slant, propped in places, and still very much alive. Nearby, the Never-Aging Spring has fed the site for centuries and gives the complex its watery, garden-like character, ponds, a crisscrossing "Fish Pond Flying Bridge" (a cruciform bridge design unique in Chinese architecture), and channels that once irrigated the surrounding farmland.
+Beside the hall stands the reason many people first heard of Jinci at all: a cypress tree estimated at roughly 3,000 years old, growing at a dramatic slant, propped in places, and still very much alive. Nearby, the Never-Aging Spring has fed the site for centuries and gives the complex its watery, garden-like character, ponds, a crisscrossing "Fish Pond Flying Bridge" (a cruciform bridge design unique in Chinese architecture), and channels that once irrigated the surrounding farmland.
 
 ## Getting there
 

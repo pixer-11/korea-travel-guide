@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: sai-kung-sai-kung-town
-srcHash: '573cbaf8ab3b'
+srcHash: '2070adfc9cd7'
 title: 'Sai Kung Town: guía de viaje (4.4★)'
 description: 'Antiguo pueblo pesquero de la costa este de Hong Kong, Sai Kung Town es hoy un paseo marítimo con restaurantes de marisco y embarcaderos de sampanes, además de la puerta de entrada a los senderos del Parque Rural de Sai Kung. 4.4★ (120 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'En la costa este de Hong Kong, el antiguo pueblo pesquero de Sai Kung Town se ha convertido en un paseo marítimo de restaurantes de marisco y embarcaderos de sampanes desde el que parten los senderos hacia el Parque Rural de Sai Kung (Sai Kung Country Park). Lo ideal es llegar a última hora de la tarde de un día laborable, antes de que se llenen los restaurantes para la cena: así podrá ver los barcos de pesca y los puestos flotantes de marisco. Después, recorra la orilla hasta el muelle público de Sai Kung (Sai Kung Public Pier). Si piensa combinar la visita con una caminata o una excursión a las playas de la península, resérvele medio día.'
 faq:
   - q: ¿Cómo se llega a Sai Kung Town sin coche?
-    a: Desde las estaciones de MTR de Diamond Hill o Choi Hung salen los minibuses verdes 1A y 1. El trayecto dura unos 20-25 minutos y termina cerca del centro del pueblo y del muelle.
+    a: Tome el minibús verde 1A en el intercambiador de transporte público de Diamond Hill (Choi Hung Road), o el minibús verde 1 a la salida de la estación de MTR de Choi Hung. El trayecto dura unos 20-25 minutos y termina cerca del centro del pueblo y del muelle.
   - q: ¿Cuál es el momento más tranquilo para ir?
-    a: Entre semana, las previsiones no señalan ninguna franja especialmente tranquila, así que conviene llegar antes de las 5pm, que es cuando empieza la afluencia de la tarde. Los fines de semana hay mucha gente de 9am a 2pm y de nuevo a partir de las 5pm, porque muchos excursionistas se dirigen a las playas.
+    a: Entre semana no hay ninguna hora que destaque por tranquila, así que conviene llegar antes de las 5pm, que es cuando empieza la afluencia de la tarde. Los fines de semana hay mucha gente de 9am a 2pm y de nuevo a partir de las 5pm, porque muchos excursionistas se dirigen a las playas.
   - q: ¿Cuánto tiempo hay que dedicar a Sai Kung Town?
     a: Para el paseo marítimo, el mercado y una comida de marisco bastan 2-3 horas. Si además quiere dar un paseo en sampán o hacer una ruta por el Parque Rural de Sai Kung, calcule medio día.
   - q: ¿Es Sai Kung Town una buena excursión de un día con niños?
@@ -36,7 +36,7 @@ El punto de referencia es el muelle público de Sai Kung (Sai Kung Public Pier),
 
 Sai Kung no tiene estación de MTR propia, y en parte por eso todavía parece un lugar aparte del resto de la ciudad.
 
-- Desde las estaciones de MTR de Diamond Hill o Choi Hung, tome el minibús 1A o el 1
+- Tome el minibús 1A en el intercambiador de transporte público de Diamond Hill (Choi Hung Road), o el minibús 1 a la salida de la estación de MTR de Choi Hung
 - Desde Choi Hung salen minibuses verdes con frecuencia; el trayecto dura unos 20–25 minutos
 - En taxi desde Kowloon, cuente con unos 20–30 minutos según el tráfico
 - Los autobuses 299X y 92 también llegan desde Sha Tin y Diamond Hill
@@ -56,7 +56,7 @@ Para los senderistas, Sai Kung Town es el punto de partida más práctico hacia 
 
 ## Cuándo ir
 
-Entre semana, las previsiones no señalan ninguna franja especialmente tranquila, pero la última hora de la tarde, antes de las 5pm, es preferible a la afluencia vespertina: la gente del almuerzo ya se ha ido y el servicio de cenas aún no ha arrancado. Los fines de semana llega un flujo constante de excursionistas hongkoneses camino de las playas, de modo que el paseo y las colas del minibús se llenan notablemente de 9am a 2pm y de nuevo a partir de las 5pm.
+Entre semana no hay ninguna hora que destaque por tranquila, pero la última hora de la tarde, antes de las 5pm, es preferible a la afluencia vespertina: la gente del almuerzo ya se ha ido y el servicio de cenas aún no ha arrancado. Los fines de semana llega un flujo constante de excursionistas hongkoneses camino de las playas, de modo que el paseo y las colas del minibús se llenan notablemente de 9am a 2pm y de nuevo a partir de las 5pm.
 
 Es por la noche cuando los restaurantes de marisco cobran vida de verdad, con los acuarios iluminados y las mesas ocupándose a lo largo de la orilla. Si quiere fotografiar los barcos sin gente en el encuadre, las mañanas de fin de semana hacia las 7–8am también son tranquilas, aunque a esa hora todavía abren pocos puestos.
 

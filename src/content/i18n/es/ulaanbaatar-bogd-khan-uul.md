@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ulaanbaatar-bogd-khan-uul
-srcHash: 'b374e360478c'
+srcHash: '214a8a439524'
 title: 'Bogd Khan Uul: guía de viaje de Ulán Bator (4.7★)'
 description: En el límite sur de Ulán Bator se alza Bogd Khan Uul, una cordillera cubierta de bosque. Con 4.7★ (922 reseñas), reunimos las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En el límite sur de Ulán Bator (Ulaanbaatar) se alza Bogd Khan Uul, una cordillera boscosa que figura entre los espacios protegidos más antiguos del mundo. Puede adentrarse en ella a pie desde la zona de Zaisan o bien empezar por la vertiente opuesta, en el monasterio de Manzushir, cerca de Zuunmod. Entre semana, las horas más tranquilas van de 7am a 10am. Los fines de semana conviene no ir a partir de la 1pm, que es cuando se concentra la gente.
@@ -30,7 +30,7 @@ No se trata de un parque urbano cualquiera. A finales del siglo XVIII, en tiempo
 
 Mucho antes de que existieran leyes de conservación, la caza y la tala ya estaban prohibidas aquí por motivos religiosos. Hoy la cordillera es Área Estrictamente Protegida y Reserva de la Biosfera de la UNESCO. Gracias a ello sigue en pie un bosque auténtico a las puertas de una capital que supera con creces el millón de habitantes.
 
-En la vertiente sur se conservan las ruinas del monasterio de Manzushir. Fundado en la década de 1730, quedó destruido en gran parte durante las purgas de 1937. En la ladera, entre cimientos dispersos y pinturas budistas sobre la roca, se levantan el templo principal reconstruido y un pequeño museo. Es un lugar sereno y sobrecogedor para empezar a caminar.
+En la vertiente sur se conservan las ruinas del monasterio de Manzushir. Fundado en la década de 1730, quedó destruido en gran parte durante las purgas de 1937. En la ladera, entre cimientos dispersos y pinturas budistas sobre la roca, se levanta el edificio principal reconstruido, hoy convertido en un pequeño museo. Es un lugar sereno y sobrecogedor para empezar a caminar.
 
 ## Elegir el punto de partida
 

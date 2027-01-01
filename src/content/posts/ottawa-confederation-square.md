@@ -50,6 +50,7 @@ faq:
     a: "On 11 November the square hosts the national Remembrance Day ceremony. When the ceremony ends, people line up to place their poppies on the Tomb of the Unknown Soldier. Arrive early, because the surrounding streets close and the crowds get big."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## A triangle at the end of Elgin Street
@@ -69,10 +70,10 @@ In the warmer months, from spring until Remembrance Day, Ceremonial Sentries sta
 Turn in a slow circle and the square explains how Ottawa is laid out. Planner Jacques Gréber designed it in the late 1930s to tie the government district to the canal and the east side of downtown.
 
 - **Château Laurier**: the copper-roofed railway hotel to the northeast, beside the canal
-- **Former Central Post Office**: the stone building on the north side, facing the memorial
+- **Former Central Post Office**: the stone building on the western edge of the square
 - **National Arts Centre**: the concrete-and-glass complex along the southeast edge, on Elgin
 - **Rideau Canal**: the stretch running beneath the square, with the Ottawa Locks dropping down to the Ottawa River just north
-- **Sparks Street**: the pedestrian street starting a block west
+- **Sparks Street**: the pedestrian street that begins beside the old post office
 - **Parliament Hill**: a few minutes west along Wellington Street
 
 Take the stairs down toward the canal and you'll find the Valiants Memorial. It's a ring of busts and statues of Canadian military figures from across the country's history, and plenty of people who cross the square never see it.

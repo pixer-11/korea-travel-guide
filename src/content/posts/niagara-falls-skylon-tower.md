@@ -28,23 +28,14 @@ gallery:
 place:
   id: ChIJR1vN2hFD04kRQ2144c4ZY1A
   name: Skylon Tower
-  address: '5200 Robinson St, Niagara Falls, ON L2G 2A2, Canada'
+  address: 5200 Robinson St, Niagara Falls, ON L2G 2A2, Canada
   rating: 4.4
   userRatingsTotal: 14766
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=5792501922065313091&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=5792501922065313091&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 43.0853603
   lng: -79.0796438
   phone: +1 905-356-2651
-  openingHours:
-    - 'Monday: 9:00 AM – 11:00 PM'
-    - 'Tuesday: 9:00 AM – 11:00 PM'
-    - 'Wednesday: 9:00 AM – 11:00 PM'
-    - 'Thursday: 9:00 AM – 11:00 PM'
-    - 'Friday: 9:00 AM – 11:00 PM'
-    - 'Saturday: 9:00 AM – 12:00 AM'
-    - 'Sunday: 9:00 AM – 11:00 PM'
   busyness:
     updated: 2026-11-14T00:00:00.000Z
     weekdayQuiet:
@@ -68,19 +59,14 @@ place:
       - 20
       - 21
     venueId: ven_4131595a34633434313251526b3430444668324e7631524a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - niagara falls
   - viewpoint
-quickAnswer: >-
-  Skylon Tower, at 5200 Robinson St in Niagara Falls, Ontario, is the
-  observation tower above the Fallsview district, with an indoor-outdoor deck
-  that looks straight down the gorge at the Horseshoe and American Falls. It's
-  usually calmest from 9am to 11am on any day, and late evening: 9pm–11pm on
-  weekdays and 10pm–11pm on weekends. Avoid weekends between 12pm and 10pm, when
-  the lines for the lifts are longest.
+quickAnswer: 'Skylon Tower, at 5200 Robinson St in Niagara Falls, Ontario, is the observation tower above the Fallsview district, with an indoor-outdoor deck that looks straight down the gorge at the Horseshoe and American Falls. Outside winter, it''s usually calmest from 9am to 11am on any day, and late evening: 9pm–11pm on weekdays and 10pm–11pm on weekends. Winter hours are shorter, so check the closing time before planning a late visit. Avoid weekends between 12pm and 10pm, when the lines for the lifts are longest.'
 faq:
   - q: When is the quietest time to visit Skylon Tower?
-    a: It's usually quietest from 9am to 11am every day. In the evening, the calm stretch is 9pm–11pm on weekdays and 10pm–11pm on weekends. Avoid weekends between 12pm and 10pm, when the elevator lines are busiest.
+    a: Outside winter, when hours are longer, it's usually quietest from 9am to 11am every day. In the evening, the calm stretch is 9pm–11pm on weekdays and 10pm–11pm on weekends. Avoid weekends between 12pm and 10pm, when the elevator lines are busiest.
   - q: How long should I spend at Skylon Tower?
     a: Allow 45 minutes to an hour for the observation deck. If you're eating at the Revolving Dining Room or the Summit Suite buffet (seasonal, reopening in mid May in 2027), allow about two hours.
   - q: Can I see the falls illumination or fireworks from the tower?
@@ -91,7 +77,7 @@ faq:
     a: Usually not. A dining reservation includes the elevator ride up. Confirm when you book, and book ahead for sunset tables on summer weekends.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## The view from 520 feet
@@ -113,12 +99,12 @@ For the deck alone, allow 45 minutes to an hour. If you're eating upstairs, allo
 
 ## Timing the queue for the lifts
 
-The lifts carry a limited number of people, so the line at the base is the real bottleneck. The quietest windows:
+The lifts carry a limited number of people, so the line at the base is the real bottleneck. The quietest windows outside the winter timetable:
 
 - **Weekdays:** 9am–11am and 9pm–11pm
 - **Weekends:** 9am–11am and 10pm–11pm
 
-Try not to arrive on a weekend between 12pm and 10pm, because that's when the lines build. The tower opens at 9am and closes at 11pm, staying open to midnight on Saturdays. Observation decks change their hours with the seasons, so check this month's times on the official site.
+Try not to arrive on a weekend between 12pm and 10pm, because that's when the lines build. The winter timetable, which starts in early January, runs 10am to 10pm Monday to Friday, 9am to 11pm on Saturdays and 9am to 10pm on Sundays. The longer hours posted over the holidays are 9am to 11pm, to midnight on Saturdays. Observation decks change their hours with the seasons, so check this month's times on the official site.
 
 The late slot pays off. The falls are lit with coloured lights every night after dark, and in summer there are scheduled fireworks over the gorge. Both look best from directly above.
 

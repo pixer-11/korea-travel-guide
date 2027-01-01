@@ -1,6 +1,6 @@
 ---
 title: "Taikhar Rock: Tsetserleg Travel Guide (4.3★)"
-description: Taikhar Rock (Taikhar Chuluu) is a lone granite outcrop beside the Khoid Tamir River, a short drive west of Tsetserleg in Arkhangai's Ikh Tamir district. 4.3★ (233 reviews). What visitors say, hours, and tips.
+description: Taikhar Rock (Taikhar Chuluu) is a lone granite outcrop beside the Khoid Tamir River, a short drive northwest of Tsetserleg in Arkhangai's Ikh Tamir district. 4.3★ (233 reviews). What visitors say, hours, and tips.
 country: "Mongolia"
 region: "Tsetserleg"
 category: "attraction"
@@ -27,27 +27,28 @@ place:
 tags:
   - "tsetserleg"
   - "top attraction"
-quickAnswer: "Taikhar Rock (Taikhar Chuluu) is a lone granite outcrop beside the Khoid Tamir River, a short drive west of Tsetserleg in Arkhangai's Ikh Tamir district. Plan 45–90 minutes. It works best as a stop on the road between Tsetserleg and Terkhiin Tsagaan Lake, and summer (June to September) is the easiest time to go."
+quickAnswer: Taikhar Rock (Taikhar Chuluu) is a lone granite outcrop beside the Khoid Tamir River, a short drive northwest of Tsetserleg in Arkhangai's Ikh Tamir district. Plan 45–90 minutes. It works best as a stop on the road between Tsetserleg and Terkhiin Tsagaan Lake, and summer (June to September) is the easiest time to go.
 faq:
-  - q: "How far is Taikhar Rock from Tsetserleg?"
-    a: "It's a short drive west of Tsetserleg in Ikh Tamir district, on the main route toward Tariat and Terkhiin Tsagaan Lake. Most visitors stop here while driving between the two."
-  - q: "How long should I spend at Taikhar Rock?"
-    a: "About 45 minutes is enough to walk around the rock and the ovoo. Allow up to 90 minutes if you want to walk along the Khoid Tamir River or eat a picnic."
-  - q: "What is the legend of Taikhar Rock?"
-    a: "Local tradition says a strong man killed a giant serpent that was terrorising the valley by throwing this boulder on it. The snake is said to lie underneath the rock still."
-  - q: "What is the best time of year to visit?"
-    a: "June to September. The valley is green and the roads are easiest to drive in those months. Winter visits are possible, but it gets bitterly cold out on the open steppe."
-  - q: "Is there etiquette I should follow at the site?"
-    a: "Yes. Walk clockwise around the ovoo, and add a stone if you like. Don't take anything from it, and don't write on the rock."
+  - q: How far is Taikhar Rock from Tsetserleg?
+    a: It's about 22 km northwest of Tsetserleg in Ikh Tamir district, on the main route toward Tariat and Terkhiin Tsagaan Lake. Most visitors stop here while driving between the two.
+  - q: How long should I spend at Taikhar Rock?
+    a: About 45 minutes is enough to walk around the rock and the ovoo. Allow up to 90 minutes if you want to walk along the Khoid Tamir River or eat a picnic.
+  - q: What is the legend of Taikhar Rock?
+    a: Local tradition says a strong man killed a giant serpent that was terrorising the valley by throwing this boulder on it. The snake is said to lie underneath the rock still.
+  - q: What is the best time of year to visit?
+    a: June to September. The valley is green and the roads are easiest to drive in those months. Winter visits are possible, but it gets bitterly cold out on the open steppe.
+  - q: Is there etiquette I should follow at the site?
+    a: Yes. Walk clockwise around the ovoo, and add a stone if you like. Don't take anything from it, and don't write on the rock.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## A boulder with nothing else around it
 
 A single grey granite block, a few storeys high, sits on a flat green valley floor with no other rock near it. The Khoid Tamir River runs past one side. On the other side, grassland reaches all the way to the forested ridges of the Khangai foothills. Because the land around it is so flat, the rock looks like it was dropped there. Local legend says it was.
 
-Mongolians call it **Taikhar Chuluu** (Тайхар чулуу). It's on the map at Zaankhushuu in Ikh Tamir district, west of the Arkhangai capital, Tsetserleg. Few international visitors come compared with the big Mongolian circuits, so you may find nobody here except herders' horses grazing at the riverbank.
+Mongolians call it **Taikhar Chuluu** (Тайхар чулуу). It's on the map at Zaankhushuu in Ikh Tamir district, northwest of the Arkhangai capital, Tsetserleg. Few international visitors come compared with the big Mongolian circuits, so you may find nobody here except herders' horses grazing at the riverbank.
 
 ## The legend and the writing on the stone
 
@@ -57,7 +58,7 @@ Look closely at the lower faces. You'll see inscriptions in several scripts, and
 
 ## Getting out from Tsetserleg
 
-Taikhar Rock is a short drive west of Tsetserleg, on the main route toward Tariat and Terkhiin Tsagaan Lake. That makes it an easy break on a longer driving day. Most people get here one of these ways:
+Taikhar Rock is a short drive northwest of Tsetserleg, on the main route toward Tariat and Terkhiin Tsagaan Lake. That makes it an easy break on a longer driving day. Most people get here one of these ways:
 
 - **With a driver or tour.** This is the usual way to travel in central Mongolia, and almost every western Arkhangai itinerary stops here.
 - **By taxi from Tsetserleg.** Agree on the round trip and the waiting time before you set off.

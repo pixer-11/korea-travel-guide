@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: khiva-kuhna-ark
-srcHash: 'ec1f5a57b82b'
+srcHash: '20cbd004d3e5'
 title: 'Kuhna Ark: guía de viaje de Jiva (4,6★)'
 description: 'Kuhna Ark se encuentra en el extremo occidental de la Ichan Qala de Jiva, justo junto a la Puerta Oeste, y abre todos los días de 9:00 a 17:00. 4,6★ (364 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Kuhna Ark se encuentra en el extremo occidental de la Ichan Qala de Jiva, justo junto a la Puerta Oeste, y abre todos los días de 9:00 a 17:00. Conviene reservar entre 45 y 60 minutos para recorrer la sala del trono, la casa de la moneda, el patio del harén y la mezquita de verano con su muro de azulejos azules. Sigue siendo un lugar poco conocido en comparación con los monumentos más famosos de Jiva, así que las mañanas justo después de la apertura son tranquilas y cómodas para visitar.
@@ -33,7 +33,7 @@ El complejo se despliega en varios espacios bien diferenciados, cada uno de ello
 - **La mezquita de verano**, revestida del suelo al remate en mayólica azul y blanca
 - **Las dependencias del harén**, sencillas por fuera pero ricamente decoradas por dentro
 - **La casa de la moneda (zarbjona)**, hoy convertida en un pequeño museo de monedas y objetos cotidianos
-- **La torre de vigilancia**, a la que se sube por una escalera empinada y desde la que se obtiene una vista de las cúpulas y minaretes de la Ichan Qala
+- **La torre de vigilancia**, con tarifa aparte, a la que se sube por una escalera empinada y desde la que se obtiene una vista de las cúpulas y minaretes de la Ichan Qala
 
 Esa última subida es la gran recompensa. Desde lo alto se consigue la mejor orientación de toda la ciudad: la franja turquesa de Kalta Minor a un lado, el tejado plano y las columnas de madera de la Mezquita Juma en algún punto del laberinto de abajo, y las murallas de adobe que dibujan el rectángulo de la ciudad vieja.
 

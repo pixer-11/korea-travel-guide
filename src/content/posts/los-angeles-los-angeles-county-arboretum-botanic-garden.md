@@ -1,6 +1,6 @@
 ---
 title: 'Los Angeles County Arboretum & Botanic Garden: Travel Guide'
-description: The LA County Arboretum in Arcadia is a 127-acre botanic garden with peacocks roaming free, a historic Queen Anne cottage, and a lagoon that doubled as the "Fantasy Island" lagoon. 4.8★ (5,710 reviews). What visitors say, hours, and tips.
+description: The LA County Arboretum in Arcadia is a 127-acre botanic garden with peacocks roaming free and a historic Queen Anne cottage. 4.8★ (5,710 reviews). What visitors say, hours, and tips.
 country: United States
 region: Los Angeles
 category: attraction
@@ -56,12 +56,12 @@ place:
 tags:
   - los angeles
   - park
-quickAnswer: The LA County Arboretum in Arcadia is a 127-acre botanic garden with peacocks roaming free, a historic Queen Anne cottage, and a lagoon that doubled as the "Fantasy Island" lagoon. It's open daily from 9am to 5pm except on Christmas Day, with last admission at 4:30pm. Weekends get packed from 10am to 5pm, so arrive at 9am on weekends or at 4pm on a weekday for a short, quieter visit. Budget two to three hours to walk the grounds properly.
+quickAnswer: The LA County Arboretum in Arcadia is a 127-acre botanic garden with peacocks roaming free, a historic Queen Anne cottage, and the "Fantasy Island" lagoon, which is fenced off for dredging until about fall 2027. It's open daily from 9am to 5pm except on Christmas Day, with last admission at 4:30pm. Weekends get packed from 10am to 5pm, so arrive at 9am on weekends or at 4pm on a weekday for a short, quieter visit. Budget two to three hours to walk the grounds properly.
 faq:
   - q: How do I get to the Arboretum without a car?
     a: Take Metro's A Line to Arcadia Station, then the Arcadia Transit Green Line bus or Foothill Transit 187. The station is about 1.5 miles from the entrance.
   - q: How long should I plan to spend inside?
-    a: Two to three hours is realistic if you want to see the Queen Anne Cottage, the lagoon, the tropical greenhouse, and the bird sanctuary without rushing.
+    a: Two to three hours is realistic if you want to see the Queen Anne Cottage, the tropical greenhouse and the other garden areas without rushing.
   - q: When is it least crowded?
     a: For a quieter visit, arrive at 4pm on a weekday. On weekends, arrive at 9am before the crowds build. Last admission is at 4:30pm and the garden closes at 5pm. Try to avoid 10am to 5pm on Saturdays and Sundays, when it's busiest.
   - q: What are the peacocks like — can I feed them?
@@ -70,7 +70,7 @@ faq:
     a: Santa Anita Park racetrack is right next door, and downtown Arcadia's restaurants are a short drive away for a meal after.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -89,20 +89,19 @@ The Santa Anita Park racetrack is right next door, so expect extra congestion on
 
 ## What to see and do
 
-Start at the historic core: the Queen Anne Cottage and the adjacent Hugo Reid Adobe, both remnants of the property's ranching past and instantly recognizable if you've ever watched old episodes of "Fantasy Island," which filmed its lagoon scenes right here. The tropical greenhouse and the aquatic garden lagoon nearby are thick with water lilies and turtles sunning on logs.
+Start at the historic core: the Queen Anne Cottage and the adjacent Hugo Reid Adobe, both remnants of the property's ranching past and instantly recognizable if you've ever watched old episodes of "Fantasy Island," which filmed its lagoon scenes right here. The lagoon itself, Baldwin Lake, is fenced off for dredging, with work expected to finish in fall 2027. Most of the garden stays open during the work.
 
 Beyond that, the grounds break into themed sections worth building a loop around:
 
 - **Tallac Knoll** – shaded, hilly, good for a breather under old oaks
 - **Australian section** – eucalyptus groves with a genuinely different scent in the air
 - **Meyberg Waterfall & Lagoon** – the most photographed corner, especially with peacocks nearby
-- **Baldwin Bird Sanctuary** – reliably the noisiest section, full of waterfowl
 
 Bring good shoes. Paths are mostly flat but stretch out further than they look on the map, and shade comes and goes depending on the section.
 
 ## When to go
 
-Crowds build steadily on weekends, peaking between 10am and 5pm. That's the window to avoid if you want breathing room around the lagoon or cottage. Weekday afternoons, especially from 4pm, are noticeably calmer. On weekends, arrive at 9am before the crowds build.
+Crowds build steadily on weekends, peaking between 10am and 5pm. That's the window to avoid if you want breathing room around the cottage. Weekday afternoons, especially from 4pm, are noticeably calmer. On weekends, arrive at 9am before the crowds build.
 
 Spring brings blooming jacarandas and camellias, while fall light through the oaks is softer and better for photos. Midsummer afternoons run hot with little breeze, so morning visits work better if you're set on a weekend trip.
 
@@ -115,8 +114,8 @@ Because this is a heavily visited garden rather than a quiet secret, the smart m
 - Entry is ticketed at the gate; card payment is standard, though it's worth carrying a little cash as backup.
 - There's no need to book ahead for general admission. Queues move quickly outside holiday weekends.
 - Peacocks are wild and protected here; don't chase or feed them, no matter how photogenic they get.
-- Skip the weekend crush between 10am and 5pm on Saturdays and Sundays, when tour groups and families cluster around the cottage and lagoon.
+- Skip the weekend crush between 10am and 5pm on Saturdays and Sundays, when tour groups and families cluster around the cottage.
 - Pack water and a hat. Shade is inconsistent, and the walk between sections adds up faster than expected.
 
-The mistake most first-timers make is treating this as a quick 45-minute stop. The grounds reward a slower pace. Budget two to three hours if you want to actually see the tropical greenhouse, the bird sanctuary, and the historic buildings without rushing between them.
+The mistake most first-timers make is treating this as a quick 45-minute stop. The grounds reward a slower pace. Budget two to three hours if you want to actually see the tropical greenhouse and the historic buildings without rushing between them.
 

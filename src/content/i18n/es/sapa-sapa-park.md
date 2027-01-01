@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sapa-sapa-park
-srcHash: '75c1859c911c'
+srcHash: 'e594de72a89b'
 title: 'Parque de Sapa: guía de viaje (4.2★)'
 description: En pleno centro de Sapa, este pequeño parque abre las 24 horas y permite descansar con calma unos 20-30 minutos entre una caminata y una visita al mercado. Tiene 4.2★ (957 reseñas); aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: En pleno centro de Sapa, el Parque de Sapa (Sapa Park) es una pequeña plaza arbolada que abre las 24 horas y se presta a un descanso tranquilo de 20-30 minutos entre una caminata y una visita al mercado. Si quiere tener los bancos para usted solo, vaya entre semana de 7am-8am. Las tardes y noches del fin de semana, de 5pm-11pm, son las de mayor afluencia. La entrada es gratuita y se llega a pie desde la mayoría de los hoteles. Conviene verlo como un lugar de paso para reponer fuerzas, no como una atracción principal.
@@ -45,7 +45,7 @@ No tendrá que preocuparse por líneas de metro ni de autobús. Sapa es un puebl
 
 ## Cuándo ir
 
-Se trata de un lugar poco conocido, no de un gran reclamo, así que no encontrará las aglomeraciones de los miradores de Sapa o de la estación del teleférico. Aun así, el momento elegido influye en la experiencia.
+No es un gran reclamo, así que no encontrará las aglomeraciones de los miradores de Sapa o de la estación del teleférico. Aun así, el momento elegido influye en la experiencia.
 
 Las mañanas entre semana suelen ser las más tranquilas, por lo que conviene elegirlas si quiere los bancos para usted solo. Las tardes y noches del fin de semana atraen a más gente, ya que vecinos y turistas se reúnen allí después de cenar.
 

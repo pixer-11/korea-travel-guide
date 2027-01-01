@@ -70,12 +70,12 @@ place:
 tags:
   - "london"
   - "viewpoint"
-quickAnswer: The View from The Shard is the observation deck on floors 68–72 of the Shard, beside London Bridge station in Southwark, with views of up to 40 miles on a clear day. Book a timed ticket and aim for 11am–2pm from Wednesday to Friday or before noon at the weekend, when it's quietest. It is closed Monday and Tuesday and stays open until 10pm on Saturdays.
+quickAnswer: The View from The Shard is the observation deck on floors 68–72 of the Shard, beside London Bridge station in Southwark, with views of up to 40 miles on a clear day. Book a timed ticket and aim for 11am–2pm from Wednesday to Friday or before noon at the weekend, when it's quietest. In winter it is usually closed Monday and Tuesday, except in school holidays, and it stays open until 10pm on Saturdays.
 faq:
   - q: When is the quietest time to visit The View from The Shard?
     a: It's usually quietest from 11am to 2pm, Wednesday to Friday, and before noon at the weekend. Doors open at 10am on Saturday and 11am on Sunday. From noon until closing on either day it's at its busiest.
   - q: What is the nearest station to The Shard?
-    a: London Bridge, directly underneath it. It's served by the Northern and Jubilee lines plus National Rail, including Thameslink and Southern trains.
+    a: London Bridge, right beside it. It's served by the Northern and Jubilee lines plus National Rail, including Thameslink and Southern trains.
   - q: What happens if it's cloudy?
     a: 'The View offers a good visibility guarantee: if the view is poor, you can visit again for free. Check the official site for how to claim it.'
   - q: How long should I spend at The View from The Shard?
@@ -84,7 +84,7 @@ faq:
     a: Not always. In winter it's usually closed on Monday and Tuesday, except in school holidays, and open 11am–7pm Wednesday to Friday and Sunday, and 10am–10pm on Saturday. Last entry is an hour before closing. Hours change with the season and for events, so check the calendar on the official site.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Sixty-eight floors above Southwark
@@ -97,13 +97,13 @@ It's consistently well rated and very popular, so plan around the crowds rather 
 
 ## Getting to the doors at London Bridge
 
-The Shard's address is 32 London Bridge St, SE1 9SG, and the building sits directly over **London Bridge station**. That makes it one of the easiest major attractions in London to reach.
+The Shard's address is 32 London Bridge St, SE1 9SG, and the building stands right beside **London Bridge station**. That makes it one of the easiest major attractions in London to reach.
 
 - **Underground:** Northern line or Jubilee line to London Bridge.
 - **National Rail:** Thameslink and Southern trains stop at London Bridge, handy from Gatwick or Brighton.
 - **On foot:** about 10 minutes across London Bridge from the City, or along the river from Tower Bridge.
 
-Inside the station, follow the signs for The View. The ticket entrance is at street level, separate from the hotel and office lobbies.
+As you leave the Underground, follow the signs for The Shard or Joiner Street, where the entrance is. It is at street level, separate from the hotel and office lobbies.
 
 ## The weather gamble and the visibility guarantee
 
@@ -121,13 +121,13 @@ Walk the full loop, because each side tells a different story:
 
 - **North:** the City's towers, St Paul's Cathedral, and the Thames bridges.
 - **East:** Tower Bridge, the Tower of London, and Canary Wharf further out.
-- **South and west:** rooftops rolling towards the hills, plus the London Eye and Westminster downriver.
+- **South and west:** rooftops rolling towards the hills, plus the London Eye and Westminster upriver.
 
 Then climb to **floor 72**, the highest public level. It is partly open to the air, with the glass shards of the spire rising above you. Wind and city noise come through, which makes it feel genuinely high. Bring a layer.
 
 ## Timing your slot
 
-Hours shift through the year and on holidays, so check the official site for this month. It's **closed Monday and Tuesday**. Wednesday to Friday and Sunday it runs 11am–7pm, and Saturday stretches from 10am to 10pm. Last entry is an hour before closing.
+Hours shift through the year and on holidays, so check the official site for this month. In winter it's usually **closed Monday and Tuesday**, except in school holidays. Wednesday to Friday and Sunday it runs 11am–7pm, and Saturday stretches from 10am to 10pm. Last entry is an hour before closing.
 
 From Wednesday to Friday it's usually calmest between **11am and 2pm**. At weekends the quiet window is **10am to 12pm**, which in practice means Saturday morning, since Sunday doors open at 11am.
 
@@ -139,7 +139,7 @@ Treat this like a short flight. There's airport-style security screening before 
 
 - **Book online** for a timed entry slot, especially weekends. Prices are on the official site; walk-up availability isn't guaranteed.
 - **Arrive a little early** for your slot so security doesn't eat into it.
-- **Travel light.** Big luggage slows screening; leave it at your hotel.
+- **Travel light.** Bags and backpacks over 55 x 38 x 20 cm aren't allowed in and can't be stored, so leave them at your hotel.
 - **Pay by card or phone.** Contactless is the norm in London, and the ticket desk follows suit.
 
 Once you're up there's no strict time limit on the galleries, so don't rush the first lap. Most people spend about an hour. Photographers at dusk tend to linger longer, and on a crowded Saturday evening patience at the glass gets you a front spot eventually.
