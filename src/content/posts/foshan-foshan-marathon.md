@@ -10,6 +10,14 @@ eventEndDate: '2027-02-28'
 eventVerifiedOn: '2026-12-30'
 eventRecurring: true
 eventFactsAsked: true
+heroImage:
+  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E4%BD%9B%E5%B1%B1_Foshan_%E9%A0%86%E5%BE%B7_Shunde_%E9%A0%86%E5%B3%B0%E5%B1%B1%E5%85%AC%E5%9C%92_Shunfeng_Mountain_Park_%E6%B9%96_lake_January_2024_R12S.jpg/3840px-GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E4%BD%9B%E5%B1%B1_Foshan_%E9%A0%86%E5%BE%B7_Shunde_%E9%A0%86%E5%B3%B0%E5%B1%B1%E5%85%AC%E5%9C%92_Shunfeng_Mountain_Park_%E6%B9%96_lake_January_2024_R12S.jpg'
+  credit: 'Photo: Lau Hau Yatyue Tiger / Wikimedia Commons (CC0)'
+  license: wikimedia
+  source: 'https://commons.wikimedia.org/wiki/File:GD_%E5%BB%A3%E6%9D%B1_Guangdong_%E4%BD%9B%E5%B1%B1_Foshan_%E9%A0%86%E5%BE%B7_Shunde_%E9%A0%86%E5%B3%B0%E5%B1%B1%E5%85%AC%E5%9C%92_Shunfeng_Mountain_Park_%E6%B9%96_lake_January_2024_R12S.jpg'
+  focus:
+    x: 35
+    y: 35
 gallery: []
 tags:
   - foshan

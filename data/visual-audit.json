@@ -15557,8 +15557,8 @@
  "hangzhou-zhejiang-art-museum\u0001https://live.staticflickr.com/91/282085595_42fc21b782_k.jpg": {
   "slug": "hangzhou-zhejiang-art-museum",
   "verdict": "MISMATCH",
-  "reason": "patrol reject: Lion statue, not Zhejiang Art Museum building",
-  "at": "2026-12-02T21:38:06.475Z"
+  "reason": "patrol reject: Shows a lion statue, not the art museum",
+  "at": "2027-01-01T19:36:27.776Z"
  },
  "hangzhou-zhejiang-art-museum\u0001https://upload.wikimedia.org/wikipedia/commons/1/1d/Bowl%2C_Guan_ware%2C_Hangzhou%2C_Zhejiang_province%2C_China%2C_Southern_Song_dynasty%2C_12th-13th_century_AD%2C_stoneware_with_Guan_glaze_-_Freer_Gallery_of_Art_-_DSC05570.JPG": {
   "slug": "hangzhou-zhejiang-art-museum",

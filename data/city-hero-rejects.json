@@ -442,5 +442,17 @@
  "Kolkata @ Salt Lake\u0001https://upload.wikimedia.org/wikipedia/commons/1/1e/Salt_Lake_City_-_July_16%2C_2011.jpg": {
   "reason": "This is Salt Lake City, Utah, not Kolkata",
   "at": "2026-12-31T19:39:25.044Z"
+ },
+ "Foshan\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Cultural_Zone_of_Foshan_University_%28Marx_and_Copernicus%29.jpg/3840px-Cultural_Zone_of_Foshan_University_%28Marx_and_Copernicus%29.jpg": {
+  "reason": "Marx/Engels statue, not representative Foshan landmark view",
+  "at": "2027-01-01T19:39:13.474Z"
+ },
+ "Foshan\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cultural_Zone_in_Foshan_University_%28Einstein_and_Curie%29.jpg/3840px-Cultural_Zone_in_Foshan_University_%28Einstein_and_Curie%29.jpg": {
+  "reason": "Relief sculpture of people, not a city view",
+  "at": "2027-01-01T19:39:14.953Z"
+ },
+ "Foshan\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Cultural_Zone_in_Foshan_University_%28Zu_Chongzhi_and_Confucius%29.jpg/3840px-Cultural_Zone_in_Foshan_University_%28Zu_Chongzhi_and_Confucius%29.jpg": {
+  "reason": "Main subject is carved statue portraits, not a city view",
+  "at": "2027-01-01T19:39:16.312Z"
  }
 }
