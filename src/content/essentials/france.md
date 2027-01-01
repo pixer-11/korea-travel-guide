@@ -2,31 +2,31 @@
 country: "France"
 title: "France Travel Essentials: Visa, Transport & More"
 description: "Know before you go to France — current visa & entry, getting around, money, best time to visit, and emergency numbers, with official sources."
-lastReviewed: 2026-12-02
+lastReviewed: 2027-01-01
 draft: false
 ---
 
-**Quick answer:** Most visitors from the US, UK, Canada, Australia and similar countries can still enter France visa-free for up to 90 days in any 180-day period, and should carry a valid passport, proof of onward travel and travel insurance; the EU's ETIAS travel authorisation has not launched and no start date is confirmed, so recheck the official France-Visas and ETIAS sites before you fly.
+**Quick answer:** Most visitors from the US, UK, Canada, Australia and similar countries can still enter France visa-free for up to 90 days in any 180-day period, and should carry a valid passport, proof of onward travel and travel insurance; the EU's ETIAS travel authorisation has still not launched, though the European Commission now has a working target of April to June 2027, so recheck the official France-Visas and ETIAS sites before you fly.
 
 ## Visa & entry
 
-For most short-term visitors from the USA, Canada, Australia, UK, Japan and many other countries, no visa is needed for stays of up to 90 days within any rolling 180-day period, counted across the whole Schengen Area rather than just France. The EES replaces the current system of manually stamping passports and enables electronic monitoring of each entry and exit and length of stay for non-EU and non-Schengen nationals, up to a maximum 90 days within 180. It was gradually implemented from 12 October 2025 and became fully operational from 10 April 2026. At the border, this means fingerprints and a facial photo are taken instead of a passport stamp, and you should allow extra time at busier crossings while the system beds in.
+For most short-term visitors from the USA, Canada, Australia, UK, Japan and many other countries, no visa is needed for stays of up to 90 days within any rolling 180-day period, counted across the whole Schengen Area rather than just France. The EES replaced the old system of manually stamping passports with electronic monitoring of each entry, exit and length of stay for non-EU and non-Schengen nationals, up to the same 90-in-180-day maximum. The EU's Entry/Exit System started operations on 12 October 2025 with a progressive roll-out in 29 European countries, and as of 10 April 2026 it became fully operational. At the border this means fingerprints and a facial photo are taken instead of a passport stamp; some crossings still had teething problems after the April 2026 deadline, so allow extra time, especially in summer.
 
-If your nationality is not on the visa-waiver list, you will need a Schengen short-stay Type C visa. The Schengen visa fee is €90 for adults and €45 for children aged 6 to 11, children under 6 pay nothing, and national (type D) visa fees are set separately by each country. Standard processing takes around 15 calendar days but can extend to 45 days or more in peak periods, so apply well ahead of travel.
+If your nationality is not on the visa-waiver list, you will need a Schengen short-stay Type C visa. The Schengen visa fee is €90 for adults and €45 for children aged 6 to 11, and children under 6 pay nothing, with national (type D) visa fees set separately by each country. Standard processing takes around 15 calendar days but can extend to 45 days or more in peak periods, so apply well ahead of travel. Note that the European Commission is examining whether to add an EU-level charge on top of the €90 Schengen visa fee as part of a planned rewrite of the Visa Code, with a legislative proposal expected in the first quarter of 2027, so the fee could change later in the year.
 
-The big change that has not happened yet is ETIAS, the EU's new travel authorisation for currently visa-exempt travellers. The European Union has pushed back the previous late-2026 launch and will announce the new date several months before ETIAS becomes operational. The year 2027 remains the most likely possibility, though this is not guaranteed. When ETIAS does go live, expect a modest fee and multi-year validity, but treat any specific launch date you see online with scepticism until the European Commission confirms it.
+The big change that has not happened yet is ETIAS, the EU's travel authorisation for currently visa-exempt travellers. After missing its previous late-2026 target, a European Commission communication dated 1 December 2026 states that entry into operations for ETIAS is "currently planned for the second quarter of 2027", meaning a window of April to June 2027. This appeared quietly in a footnote to a European Commission communication concerning Cyprus's preparations to join the Schengen area, not as a formal announcement, and the official ETIAS site confirms it "is currently not in operation and no applications for travel authorisations are collected at this point," adding that the EU will announce the start date several months prior to its launch. Treat Q2 2027 as a planning target, not a confirmed date; when ETIAS does go live, expect a €20 fee and multi-year validity for most travellers.
 
 **Because these rules can shift with little notice, confirm your personal entry requirements on the official France-Visas and EU Travel-Europe/ETIAS websites shortly before you book and again before you fly.** Bring a passport valid well beyond your stay, proof of onward or return travel, evidence of sufficient funds and valid travel insurance, as these can be checked at the border.
 
 ## Getting around
 
-Paris and the Île-de-France region now run on a simplified, zone-free ticketing system. Since 1 January 2026, the Metro-Train-RER ticket costs €2.55, while the bus and tram ticket costs €2.05, both valid anywhere in the region regardless of distance. The Navigo Mois (monthly pass) costs €90.80 since 1 January 2026, up from €88.80 in 2025, and the Navigo Semaine (weekly pass) costs €32.40. A day pass (Navigo Jour) runs about €12.30, and a flat €14 fare covers travel between the Paris region and the airports via RER B to Roissy or line 14/Orlyval to Orly.
+Paris and the Île-de-France region run on a simplified, zone-free ticketing system, with fares rising each January. Tarifs Navigo 2027 entered into force on Friday 1 January: the all-zones monthly pass rose from €90.80 to €93.40, and the metro-train-RER ticket rose from €2.55 to €2.60. Bus and tram tickets rose alongside this, and the Navigo Semaine (weekly pass) is now €33.40. A Navigo Jour (day pass) is now around €12.60, and the Paris Région to Airports ticket rose to €14.90, covering travel between the Paris region and the airports via RER B to Roissy or line 14/Orlyval to Orly.
 
-Cardboard paper tickets are effectively gone: single rides must now be loaded onto a reloadable **Navigo Easy** card available from ticket machines for €2, or held on a smartphone via the Île-de-France Mobilités app, Bonjour RATP app, SNCF Connect, Apple Wallet or Samsung/Google Wallet.
+Cardboard paper tickets are effectively gone: single rides must be loaded onto a reloadable Navigo Easy card available from ticket machines, or held on a smartphone via the Île-de-France Mobilités app, Bonjour RATP app, SNCF Connect, Apple Wallet or Samsung/Google Wallet.
 
-A major practical change for airport transfers: the Roissybus was permanently discontinued on 1 March 2026, and no direct replacement exists. It has been replaced by express line 9517, which leaves from Saint-Denis-Pleyel (just north of Paris) and reaches the airport via the motorway. From central Paris, take metro line 13 or 14 to Saint-Denis-Pleyel and transfer to bus 9517, or simply take the RER B directly from Gare du Nord, Châtelet or Denfert-Rochereau.
+A major practical change for airport transfers: the RoissyBus line, exploited by the RATP, stopped running from Saturday 28 February 2026, replaced by a new line, 9517, running between Argenteuil, Saint-Denis and Roissy-Charles de Gaulle airport. It connects with metro line 14 at Saint-Denis Pleyel, so from central Paris you can take metro line 13 or 14 to Saint-Denis-Pleyel and transfer to bus 9517, or simply take the RER B directly from Gare du Nord, Châtelet or Denfert-Rochereau; regular buses 350 and 351, and night buses Noctilien N140/N143, are slower backups.
 
-Outside Paris, France's high-speed TGV network and regional TER trains connect major cities efficiently; book via SNCF Connect. Renting a car is worthwhile for rural regions like the Dordogne, Provence or the Loire Valley, but city driving and parking can be difficult, so most travellers combine trains for intercity travel with local transit or walking in town centres.
+Outside Paris, France's high-speed TGV network and regional TER trains connect major cities efficiently; book via SNCF Connect, and note TGV fares also rose modestly (around 1.5%) from January 2027. Renting a car is worthwhile for rural regions like the Dordogne, Provence or the Loire Valley, but city driving and parking can be difficult, so most travellers combine trains for intercity travel with local transit or walking in town centres.
 
 ## Money & costs
 
@@ -38,9 +38,9 @@ Tipping is modest and not mandatory, since service is included in the bill by la
 
 ## Best time to visit
 
-There is no single "best" season, but shoulder seasons generally offer the best balance for most travellers. Spring and autumn, roughly April to June and September to October, bring fewer tourists, milder weather and more breathing room, making them ideal for exploring châteaux in the Loire, hiking in the Alps or touring wine regions.
+There is no single "best" season, but shoulder seasons generally offer the best balance for most travellers. Spring and autumn, roughly April to June and September to October, bring fewer tourists, milder weather (typically around 15 to 22°C, or 59 to 72°F) and more breathing room, making them ideal for exploring châteaux in the Loire, hiking in the Alps or touring wine regions.
 
-Summer, June to August, is the busiest and priciest period, with full trains, packed beaches, and cities like Paris and Lyon running hot and crowded, while the south buzzes with festivals and seaside life. September is a particular favourite for travellers who want summer-like conditions without peak crowds. For winter travel, the French Alps offer skiing, while Provence, the Riviera and Paris are much quieter and cheaper outside summer, aside from the Christmas and New Year period.
+Summer, June to August, is the busiest and priciest period, with full trains, packed beaches, and cities like Paris and Lyon running hot and crowded at 25 to 32°C (77 to 90°F), while the south buzzes with festivals and seaside life. September is a particular favourite for travellers who want summer-like conditions without peak crowds. For winter travel, roughly 2 to 8°C (36 to 46°F) in most of the country, the French Alps offer skiing, while Provence, the Riviera and Paris are much quieter and cheaper outside summer, aside from the Christmas and New Year period.
 
 ## Emergencies & safety
 
@@ -54,6 +54,7 @@ General safety in France is good for most tourists, though petty theft such as p
 - [France-Visas: Short-stay visa details](https://france-visas.gouv.fr/en/short-stay-visa)
 - [EU Travel-Europe: What is ETIAS (official EU site)](https://travel-europe.europa.eu/etias/what-etias_en)
 - [European Commission: Entry/Exit System (EES)](https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/entry-exit-system_en)
+- [French Ministry for Europe and Foreign Affairs: EES explainer](https://www.diplomatie.gouv.fr/en/services-to-foreigners/visiting-france/ees-the-new-european-border-entryexit-system-goes-live-on-10-april-2026)
 - [Île-de-France Mobilités: Paris & regional public transport](https://www.iledefrance-mobilites.fr/)
 - [RATP: Paris metro, RER and bus operator](https://www.ratp.fr/en)
 - [SNCF Connect: French national rail bookings](https://www.sncf-connect.com/)

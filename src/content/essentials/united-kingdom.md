@@ -2,19 +2,21 @@
 country: "United Kingdom"
 title: "United Kingdom Travel Essentials: Visa, Transport & More"
 description: "Know before you go to the United Kingdom — current visa & entry, getting around, money, best time to visit, and emergency numbers, with official sources."
-lastReviewed: 2026-12-02
+lastReviewed: 2027-01-01
 draft: false
 ---
 
-**Quick answer:** Most visitors now need a paid UK Electronic Travel Authorisation (ETA) or a Standard Visitor visa before flying to the UK, London transport works best with a contactless bank card or phone, and 999 (or 112) is the number to know in any emergency.
+**Quick answer:** Most visitors now need a paid UK Electronic Travel Authorisation (ETA) or a Standard Visitor visa before flying to the UK, and since 5 January 2027 this also applies when crossing the land border from Ireland; London transport works best with a contactless bank card or phone, and 999 (or 112) is the number to know in any emergency.
 
 ## Visa & entry
 
-Nationals of more than 85 visa-exempt countries, including the United States, Canada, Australia and all EU, EEA and Swiss citizens, now need an ETA to visit the UK. As of February 25, 2026, the ETA is now definitively required for visa-exempt travelers planning a short stay in the United Kingdom, and without a valid ETA, boarding will be denied.
+The UK's ETA scheme, which requires most visa-exempt nationalities (including the United States, Canada, Australia and all EU, EEA and Swiss citizens) to get approval before travelling, has been fully enforced since 25 February 2026, as a pre-entry requirement for everyone who doesn't require a visa to enter the UK and who doesn't have any existing UK immigration permission or exemption from immigration control. Airlines and other carriers check for a valid ETA before boarding, and without one you will not be allowed to travel.
 
-The ETA costs £20 per person: the UK raised the fee for its Electronic Travel Authorisation to £20 from £16 on April 8, 2026, imposing a 25% increase on visa-exempt travelers who must secure approval before heading to Britain. Once approved, it allows unlimited trips to the UK for its validity period (typically two years, or until your passport expires), with each stay lasting up to six months. An ETA is permission to travel, not a guarantee of entry; Border Force still decides admission on arrival. Apply only through the official GOV.UK site or the official UK ETA app, using the passport you intend to travel on.
+What's new for 2027: the old loophole of entering via Ireland has closed. From 5 January 2027, visitors who need a UK ETA lose their automatic permission to stay if they arrive from Ireland without one, including over the land border into Northern Ireland; British and Irish citizens are not affected. This removes the "deemed leave" that Common Travel Area journeys normally give, so an American or German tourist who lands in Dublin and then travels on to Belfast or across to Britain will need an ETA from that date. If any part of your trip touches the UK from Ireland, apply before you travel.
 
-If your nationality is on the UK's visa-required list (this includes India, Pakistan, China, Nigeria and many countries across Asia, Africa and the Middle East), an ETA will not work for you and you must apply for a Standard Visitor visa instead. You can apply as early as 3 months before you travel, and the fee is £135, raised from £127 on 8 April 2026, for stays of up to six months.
+The ETA costs £20 per person, including children, since 8 April 2026, and the fee is not refundable. It is valid two years, whichever is sooner if your passport expires first, and covers unlimited trips while valid, with stays of up to six months each time. An ETA is permission to travel, not a guarantee of entry; Border Force still decides admission on arrival. Apply only through the official GOV.UK site or the official UK ETA app, using the passport you intend to travel on, and beware of lookalike sites that charge more than the government fee.
+
+If your nationality is on the UK's visa-required list (this includes India, Pakistan, China, Nigeria and many countries across Asia, Africa and the Middle East), an ETA will not work for you and you must apply for a Standard Visitor visa instead. A Standard Visitor visa, the visa most people call a UK tourist visa, covers stays of up to six months and is applied for online on GOV.UK, at a cost of £135, up from £127 before 8 April 2026. Processing usually takes up to 3 weeks, so apply well ahead of travel.
 
 British and Irish citizens, and eligible Common Travel Area residents, do not need an ETA. Almost everyone else does, including infants and children.
 
@@ -22,9 +24,11 @@ British and Irish citizens, and eligible Common Travel Area residents, do not ne
 
 ## Getting around
 
-London's public transport runs on tap-and-go payment: use an Oyster card, a Visitor Oyster card, or simply a contactless bank card or phone wallet, touching in (and out, except on buses and trams) on the yellow readers across the Tube, DLR, Elizabeth line, Overground and most National Rail services. For most visitors a foreign contactless card or phone is simpler than buying a physical card, since fares and daily caps are identical and the system automatically applies the cheapest combination. Each traveller needs their own card or device, as each is capped separately. If your card charges fees on every tap abroad, check with your bank first, since a physical Oyster card can still make sense in that case.
+London's public transport runs on tap-and-go payment: use an Oyster card, a Visitor Oyster card, or simply a contactless bank card or phone wallet, touching in (and out, except on buses and trams) on the yellow readers across the Tube, DLR, Elizabeth line, Overground and most National Rail services. For most visitors a foreign contactless card or phone is simpler than buying a physical card, since fares and daily caps are identical and the system automatically applies the cheapest combination. Each traveller needs their own card or device, as each is capped separately.
 
-Current fares (effective March 2026, with caps frozen through at least early 2027): within Zone 1 only, journeys cost £3.10 peak and £3.00 off-peak, with peak fares applying Monday to Friday, 06:30 to 09:30 and 16:00 to 19:00. Bus and tram fares rose on 1 November 2026, with the adult single becoming £1.85 and the daily cap becoming £5.55. The Zones 1–2 daily cap is £8.90, the same at peak and off-peak times.
+Current fares as of January 2027: within Zone 1 only, journeys cost £3.10 peak and £3.00 off-peak, with peak fares applying Monday to Friday, 06:30 to 09:30 and 16:00 to 19:00 on Underground, Overground, Elizabeth line and DLR journeys touching Zone 1. Journeys starting outside Zone 1 between 16:00 and 18:59 and ending in Zone 1 are charged an off-peak fare, and Tube and Elizabeth line journeys to or from Heathrow that start, end or pass through Zone 1 are charged peak fares. The Zones 1-2 daily cap is £8.90, the same at peak and off-peak times, and Tube and rail caps are frozen until March 2027, when a fare rise is expected.
+
+Bus and tram fares rose on 1 November 2026: a single adult bus or tram journey increased from £1.75 to £1.85, and the daily cap on bus and tram travel rose from £5.25 to £5.55. The Hopper fare still gives unlimited bus/tram transfers within an hour of your first tap.
 
 Outside London, intercity travel is mainly by National Rail trains, long-distance coaches (National Express, Megabus) and domestic flights for Scotland, Northern Ireland and longer hops. Booking rail tickets ahead and travelling off-peak brings the biggest savings. Driving is on the left; city-centre driving is often discouraged by congestion charges and low-emission zones, so trains, buses and rideshare or taxi apps are generally easiest for visitors.
 
@@ -36,7 +40,7 @@ Costs vary hugely by city and season. Accommodation, food and entertainment are 
 
 ## Best time to visit
 
-Late spring (May) and early autumn (September) are generally the best times to visit, when mild weather, long daylight hours and lighter crowds suit city wandering, countryside rambles and coastal exploring. Summer (June to August) brings warmth, festivals and long evenings, from Glastonbury and Wimbledon to the Edinburgh Fringe and Notting Hill Carnival, but also peak prices and crowded attractions. Winter (December to February) is colder and darker, but good for cosy pubs, Christmas markets and quieter sightseeing. Whatever the season, pack for rain and layers, since British weather is famously changeable year-round.
+Late spring (May) and early autumn (September) are generally the best times to visit, when mild, changeable weather (typically around 12-20°C / 54-68°F), long daylight hours and lighter crowds suit city wandering, countryside rambles (8-16km / 5-10 miles a day is comfortable) and coastal exploring. Summer (June to August) brings warmth (often 18-25°C / 64-77°F), festivals and long evenings, from Glastonbury and Wimbledon to the Edinburgh Fringe and Notting Hill Carnival, but also peak prices and crowded attractions. Winter (December to February) is colder and darker, with daytime temperatures often 2-8°C (36-46°F), but good for cosy pubs, Christmas markets and quieter sightseeing. Whatever the season, pack for rain and layers, since British weather is famously changeable year-round.
 
 ## Emergencies & safety
 

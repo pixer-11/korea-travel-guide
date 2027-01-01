@@ -2,7 +2,7 @@
 country: "United States"
 title: "United States Travel Essentials: Visa, Transport & More"
 description: "Know before you go to the United States — current visa & entry, getting around, money, best time to visit, and emergency numbers, with official sources."
-lastReviewed: 2026-12-02
+lastReviewed: 2027-01-01
 draft: false
 ---
 
@@ -12,15 +12,15 @@ draft: false
 
 The Visa Waiver Program (VWP), run by the Department of Homeland Security together with the State Department, still lets citizens of participating countries visit the US for business or tourism without a consular visa, using an online ESTA (Electronic System for Travel Authorization) instead.
 
-Key 2026 details:
+Key details current for early 2027:
 
-- The official ESTA site lists Andorra, Australia, Austria, Belgium, Brunei, Chile, Croatia, Czech Republic, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Israel, Italy, Japan, Latvia, Liechtenstein, Lithuania, Luxembourg, Republic of Malta, Monaco, Netherlands, New Zealand, Norway, Poland, Portugal, Qatar, San Marino, Singapore, Slovakia, Slovenia, South Korea, Spain, Sweden, Switzerland, Taiwan, and the United Kingdom as Visa Waiver Program countries, 42 in total. Romania is still not on that official list, so ignore third-party claims it rejoined and check the live CBP page yourself.
-- Citizens or nationals of participating countries can generally travel to the United States for tourism or business for up to 90 days without obtaining a traditional visa, and an approved ESTA is generally valid for 2 years (or until your passport expires), with multiple visits of up to 90 days each.
-- The ESTA fee has risen in stages through 2026: the official fee is $40.27 from 1 January to 15 October 2026, then $40.62 from 16 October 2026, made up of a $10.62 processing fee charged for every ESTA application, and, if approved, an additional $30.00 authorization fee, consisting of a $17.00 travel-promotion fee and a $13.00 Treasury General Fund fee.
-- CBP still recommends applying as soon as you book, and in any case at least 72 hours (3 days) in advance.
-- Travelers who have recently visited certain high-risk countries, or who hold dual nationality with a small list of restricted countries, lose ESTA eligibility and must instead apply for a traditional B-1/B-2 visitor visa; the exact country list and dates are posted on the ESTA site itself, so check there if this might apply to you.
-- Land-border travelers pay separately: the new fee to apply for a CBP Form I-94 at a land border port of entry is $30.00, consisting of the $6 land border fee and the HR-1 $24 fee, and this stays at $30 for fiscal year 2027; air and sea arrivals have an electronic I-94 created automatically, with no I-94 application and no I-94 fee.
-- Non-VWP citizens need a traditional B-1/B-2 visitor visa, with a standard application fee and a separately legislated $250 "Visa Integrity Fee" per visa issuance that Congress created in 2025; no implementation notice had been published in the Federal Register as of 16 November 2026, and the State Department's schedule of fees has no line item for it, though some reports claim a few posts began collecting it informally earlier in 2026, so confirm current status directly with your consulate.
+- The official ESTA site lists around 40 participating countries and territories, including most of the EU, the UK, Japan, South Korea, Singapore, Australia and New Zealand; Romania is still not confirmed on the live list, so check the current CBP page yourself rather than relying on any cached list, since countries are occasionally added or suspended.
+- Citizens or nationals of participating countries can generally travel to the United States for tourism or business for up to 90 days without obtaining a traditional visa, and an approved ESTA is typically valid for two years or until your passport expires, covering multiple visits of up to 90 days each.
+- The ESTA fee rose again partway through the last fiscal year: the inflation-adjusted FY 2027 ESTA fee is $40.62 ($17 + $10.62 + $13) per travel authorization, and CBP began assessing the FY 2027 amounts for the HR-1 I-94, ESTA, and EVUS fees on October 16, 2026. If your application is denied, the fee is $10.62 for FY 2027. Expect a further small inflation adjustment around October 2027, since these fees reset annually.
+- CBP still recommends applying as soon as you book, and in any case at least 72 hours before departure.
+- Travelers who have recently visited certain high-risk countries, or who hold dual nationality with a small list of restricted countries, lose ESTA eligibility and must instead apply for a traditional B-1/B-2 visitor visa; the exact country list is posted on the ESTA site itself, so check there if this might apply to you.
+- Land-border travelers pay separately: the fee to apply for a CBP Form I-94 at a land border port of entry for FY 2027 continues at $30, consisting of the $6 land border fee and the $24 HR-1 fee; air and sea arrivals get an electronic I-94 created automatically, with no separate application or fee.
+- Non-VWP citizens need a traditional B-1/B-2 visitor visa (standard application fee $185). A separately legislated $250 "Visa Integrity Fee" per visa issuance, created by Congress in 2025, is still not being charged: as of the most recent checks in December 2026, it does not appear on the State Department's current fee schedule, pending implementation guidance from DHS, though reports suggest a handful of posts may have started collecting it informally. Confirm current status directly with your consulate before paying anything beyond the standard fee.
 
 **Bottom line:** confirm your country's eligibility, passport requirements and the exact fee on the official ESTA portal and CBP site before booking, since these details are revised through the year.
 
@@ -28,8 +28,8 @@ Key 2026 details:
 
 The US is huge and car-centric outside big cities, but visitors relying on public transport have solid options:
 
-- **Cities:** New York, Washington DC, Chicago, Boston and San Francisco have subway/metro systems plus buses. New York's paper MetroCard is gone: as of January 1, 2026, the Metropolitan Transportation Authority (MTA) stopped selling and refilling MetroCards. Instead, tap a contactless bank card, phone, or an OMNY card at the turnstile; OMNY caps subway and local bus fares at $35 in any rolling seven days, as long as you keep using the same card or device. Other cities use their own contactless or local transit cards, and some buses still want exact change.
-- **Intercity trains:** Amtrak is the national rail operator. The headline multi-city product is the USA Rail Pass: 10 segments of travel within a 30-day window, priced at $499, with no blackout dates, though it's valid for 120 days from the day you buy it, and once you've ridden the first segment you have 30 days to finish the rest. Amtrak periodically runs flash sales that cut the price; a $250 sale ran from 14 to 20 January 2026. On the Northeast Corridor, premium Acela service is pricier than regular Northeast Regional trains and is not covered by the pass, so compare fares before booking.
+- **Cities:** New York, Washington DC, Chicago, Boston and San Francisco have subway/metro systems plus buses. New York's paper MetroCard is effectively gone for new users: as of January 1, 2026, you can no longer buy or refill a MetroCard. Existing cards have continued to work at turnstiles during a transition period, but the MTA has not announced the final acceptance date, so do not plan a trip around buying or using one; tap a contactless bank card, phone, or an OMNY card at the turnstile instead. OMNY caps subway and local bus fares within any rolling seven days (roughly $35 on standard local trips), as long as you keep using the same card or device; the base fare is $3 per ride. Other cities use their own contactless or local transit cards, and some buses still want exact change.
+- **Intercity trains:** Amtrak is the national rail operator. The headline multi-city product is the USA Rail Pass: 10 segments of travel within a 30-day window, with no blackout dates, valid for a set window from the day you buy it, and once you've ridden the first segment you have 30 days to finish the rest. Amtrak periodically runs flash sales that cut the price. On the Northeast Corridor, premium Acela service is pricier than regular Northeast Regional trains and is not covered by the pass, so compare fares before booking, and confirm current pass pricing on Amtrak's site since it changes.
 - **Long-distance buses** (Greyhound and similar) remain a budget alternative to trains on many routes.
 - **Rideshare apps** (Uber, Lyft) are widely available in cities and suburbs; taxis remain common in a few dense metros like New York.
 - **Rental cars** are practical, often essential, for national parks, small towns and road trips; an International Driving Permit alongside your home license is recommended.
@@ -47,7 +47,7 @@ Sales tax is added at checkout and varies by state and city, from 0% in some sta
 
 There's no single "best" month for a country this large and climatically diverse, but shoulder seasons, roughly late March to late May and mid-September to late October, generally offer the best balance of mild weather, lower prices and fewer crowds than peak summer, along with spring blooms or autumn colour depending on the region.
 
-Summer (June-August) is peak tourist season, with warm-to-hot weather nearly everywhere, ideal conditions for beaches, national parks and city sightseeing, but also the highest prices and biggest crowds at major attractions. Winter can be a bargain outside the north: northern regions suit skiing and holiday markets, while southern destinations like Florida, Arizona and California offer mild, sunny weather even as northern states turn cold. If visiting the Southeast or Gulf Coast, note that Atlantic hurricane season runs from June through November.
+Summer (June-August) is peak tourist season, with warm-to-hot weather nearly everywhere (often 25-35°C, or 77-95°F, in much of the country), ideal conditions for beaches, national parks and city sightseeing, but also the highest prices and biggest crowds at major attractions. Winter can be a bargain outside the north: northern regions suit skiing and holiday markets, with daytime temperatures often well below 0°C (32°F), while southern destinations like Florida, Arizona and California offer mild, sunny weather around 20°C (68°F) even as northern states turn cold. If visiting the Southeast or Gulf Coast, note that Atlantic hurricane season runs from June through November.
 
 ## Emergencies & safety
 
@@ -66,6 +66,6 @@ Dial **911** from any phone for police, fire or medical emergencies; it is the s
 - [USAGov: Visa Waiver Program and ESTA Application](https://www.usa.gov/visa-waiver-esta)
 - [U.S. Department of State – Bureau of Consular Affairs: Visas](https://travel.state.gov/content/travel/en/us-visas.html)
 - [Amtrak: Official Train Travel and Fares](https://www.amtrak.com/)
-- [MTA: OMNY and Subway/Bus Fares](https://www.mta.info/fares-tolls/subway-bus/metrocard)
+- [MTA: MetroCard and OMNY Fares](https://www.mta.info/fares-tolls/subway-bus/metrocard)
 - [Transportation Security Administration (TSA)](https://www.tsa.gov/)
 - [Visit The USA (official U.S. national tourism board)](https://www.visittheusa.com/)
