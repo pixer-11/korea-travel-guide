@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: fujairah-steki
-srcHash: '99932917bdf2'
+srcHash: 'd5d873541d98'
 title: Steki:富查伊拉(Fujairah)美食指南
 description: Steki是一家位于富查伊拉(Fujairah)阳伞海滩(Umbrella Beach)附近、阿尔法塞尔路(Al Faseel Road，E99）上的希腊餐厅，近600条点评给出4.8分的高评价，慕萨卡、串烤肉和烤海鲜都是招牌，价格适中，值得一试。
 quickAnswer: Steki是一家位于富查伊拉(Fujairah)阳伞海滩(Umbrella Beach)附近、阿尔法塞尔路(Al Faseel Road，E99）上的希腊餐厅，近600条点评给出4.8分的高评价，慕萨卡、串烤肉和烤海鲜都是招牌，价格适中，值得一试。由于座位有限，建议提前订位，选在日落前后早一点去吃晚餐，饭后再沿阳伞海滩散散步消消食。
@@ -15,7 +15,7 @@ faq:
   - q: 一年中什么时候去最合适？
     a: 10月到次年4月天气最舒适，很适合在海边露天用餐;6月到9月是夏季，又热又潮湿，不太适合。
   - q: 附近还能做些什么？
-    a: 吃完饭可以顺路去阳伞海滩(Umbrella Beach)走走，也可以考虑去富查伊拉城堡(Fujairah Fort)、比迪亚清真寺(Al Bidyah Mosque)或富查伊拉博物馆(Fujairah Museum)看看，这几处都开车不远。
+    a: 吃完饭可以顺路去阳伞海滩(Umbrella Beach)走走，也可以考虑去富查伊拉城堡(Fujairah Fort)或富查伊拉博物馆(Fujairah Museum)看看，两处都开车不远；比迪亚清真寺(Al Bidyah Mosque)则在沿海岸往北约40公里处。
 ---
 
 ## 为什么值得一去
@@ -42,7 +42,7 @@ Steki位于阿尔法塞尔路(Al Faseel Road，E99)上，就在富查伊拉阿�
 
 ## 周边景点
 
-阳伞海滩(Umbrella Beach)本身就是最顺理成章的搭配——饭前饭后沿海岸走一走，既不花钱，又能帮着消化一顿丰盛的希腊大餐。富查伊拉的海滨大道(corniche)有步道，还能眺望阿曼湾(Gulf of Oman),开车不远就到；如果想把晚餐和半天观光结合起来，富查伊拉城堡(Fujairah Fort)和阿联酋最古老的清真寺之一比迪亚清真寺(Al Bidyah Mosque)也都在附近。饭前饭后，富查伊拉博物馆(Fujairah Museum)同样值得一去，能多了解一些这个酋长国的历史。
+阳伞海滩(Umbrella Beach)本身就是最顺理成章的搭配——饭前饭后沿海岸走一走，既不花钱，又能帮着消化一顿丰盛的希腊大餐。富查伊拉的海滨大道(corniche)有步道，还能眺望阿曼湾(Gulf of Oman),开车不远就到；如果想把晚餐和半天观光结合起来，附近有富查伊拉城堡(Fujairah Fort)，沿海岸往北约40公里还有阿联酋最古老的清真寺之一比迪亚清真寺(Al Bidyah Mosque)。饭前饭后，富查伊拉博物馆(Fujairah Museum)同样值得一去，能多了解一些这个酋长国的历史。
 
 ## 像当地人一样打卡
 

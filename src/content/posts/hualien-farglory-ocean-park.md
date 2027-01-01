@@ -1,6 +1,6 @@
 ---
 title: 'Farglory Ocean Park: Hualien Travel Guide (4.4★)'
-description: Farglory Ocean Park, in Shoufeng Township just north of Hualien City, is a combined aquarium, animal-show theme park and gondola ride built around a mock 19th-century British pier. 4.4★ (28,483 reviews). What visitors say, hours, and tips.
+description: Farglory Ocean Park, in Shoufeng Township south of Hualien City, is a combined aquarium, animal-show theme park and gondola ride built around a mock 19th-century British pier. 4.4★ (28,483 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Hualien
 category: attraction
@@ -49,10 +49,10 @@ place:
 tags:
   - hualien
   - park
-quickAnswer: Farglory Ocean Park, in Shoufeng Township just north of Hualien City, is a combined aquarium, animal-show theme park and gondola ride built around a mock 19th-century British pier. Standard hours are from 9:30am to 5pm, with different weekday and weekend hours in summer, and in 2027 the park closes on some Wednesdays outside the holidays, so plan on a full day rather than a half-day stop. Crowds are heaviest on weekends, so a weekday visit gives you more room to move between the aquarium halls and rides.
+quickAnswer: Farglory Ocean Park, in Shoufeng Township south of Hualien City, is a combined aquarium, animal-show theme park and gondola ride built around a mock 19th-century British pier. Standard hours are from 9:30am to 5pm, with different weekday and weekend hours in summer, and in 2027 the park closes on some Wednesdays outside the holidays, so plan on a full day rather than a half-day stop. Crowds are heaviest on weekends, so a weekday visit gives you more room to move between the aquarium halls and rides.
 faq:
   - q: How do I get to Farglory Ocean Park from Hualien City?
-    a: It's about a 20-minute drive north along the coast road to Shoufeng Township. There's no direct train station nearby, so most visitors use a rental car, scooter, or a pre-booked shuttle or tour bus.
+    a: It's about a 20-minute drive south along the coast road to Shoufeng Township. There's no direct train station nearby, so most visitors use a rental car, scooter, or a pre-booked shuttle or tour bus.
   - q: What are the opening hours?
     a: Standard hours are from 9:30am to 5pm, but in 2027 the park closes on some Wednesdays outside the holidays, and summer hours differ between weekdays and weekends, so check the official calendar for your date. Ticket sales and admission end two hours before closing, at 3pm on standard days.
   - q: When is the quietest time to visit?
@@ -66,11 +66,11 @@ draft: false
 updatedDate: '2027-01-01'
 ---
 
-Farglory Ocean Park sits on the coast road between Hualien City and Hualien Airport, close enough to the sea that the theme park's Victorian-pier design reads as a deliberate joke on English seaside resorts, transplanted to a stretch of Taiwan's east coast backed by the Coastal Mountain Range. It's a full day out, not a quick stop: the park combines an aquarium, a gondola ride up the hillside, animal shows and a handful of rides, and 28,000-plus reviews put it among the most visited attractions on this coast.
+Farglory Ocean Park sits on the coast road south of Hualien City, close enough to the sea that the theme park's Victorian-pier design reads as a deliberate joke on English seaside resorts, transplanted to a stretch of Taiwan's east coast backed by the Coastal Mountain Range. It's a full day out, not a quick stop: the park combines an aquarium, a gondola ride up the hillside, animal shows and a handful of rides, and 28,000-plus reviews put it among the most visited attractions on this coast.
 
 ## Getting there and getting in
 
-The park sits in Yanliao Village, Shoufeng Township, about a 20-minute drive north of central Hualien City. Most visitors arrive by rental car, scooter or a pre-booked shuttle/tour bus, since there's no train station within walking distance.
+The park sits in Yanliao Village, Shoufeng Township, about a 20-minute drive south of central Hualien City. Most visitors arrive by rental car, scooter or a pre-booked shuttle/tour bus, since there's no train station within walking distance.
 
 - Address: No. 189, Fude, Shoufeng Township, Hualien County
 - Standard hours are from 9:30am to 5pm, with different weekday and weekend hours in summer
@@ -120,6 +120,6 @@ Because this is a well-established, heavily reviewed park rather than an under-t
 
 ## Planning the rest of your day
 
-Farglory Ocean Park's coastal location means it pairs naturally with a broader loop along Hualien's eastern coast road, particularly if you're already driving north toward the airport or south back into Hualien City. Given the standard 9:30am to 5pm window, most visitors treat it as a standalone full-day trip rather than one stop among several, simply because the gondola, aquarium and show schedule together take up most of the available hours.
+Farglory Ocean Park's coastal location means it pairs naturally with a broader loop along Hualien's eastern coast road, particularly if you're already driving south toward Taitung or north back into Hualien City. Given the standard 9:30am to 5pm window, most visitors treat it as a standalone full-day trip rather than one stop among several, simply because the gondola, aquarium and show schedule together take up most of the available hours.
 
 If you're staying in Hualien City, factor in the roughly 20-minute drive each way on top of your park time, and check the park's official calendar before you go, since summer hours differ between weekdays and weekends.

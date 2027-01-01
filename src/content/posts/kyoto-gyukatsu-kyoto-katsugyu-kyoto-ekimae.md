@@ -68,14 +68,14 @@ faq:
   - q: What's nearby if I have extra time?
     a: Kyoto Tower, Higashi Hongan-ji temple, and Isetan's basement food hall are all within a 10–15 minute walk, making it easy to combine the meal with light sightseeing near the station.
 aiGenerated: true
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
 
 Gyukatsu, a thick-cut beef loin coated in panko and flash-fried so the inside stays rare, is one of the more recent additions to Japan's fried-food canon, distinct from the pork-based tonkatsu most travelers already know. Katsugyu (also styled GYUKATSU Kyoto Katsugyu) has built its reputation on this dish specifically, and the Kyoto Ekimae branch has racked up an unusually high volume of reviews (over 17,000) with a 4.7 rating, a strong signal in a city saturated with tourist-trap dining near the station.
 
-The address puts it in Shimogyo Ward's Maoyachō, the dense block of restaurants and izakaya just north/west of Kyoto Station's central exits, convenient for a meal bookended by sightseeing or before catching a Shinkansen.
+The address puts it in Shimogyo Ward's Maoyachō, the dense block of restaurants and izakaya just northeast of Kyoto Station's central exits, convenient for a meal bookended by sightseeing or before catching a Shinkansen.
 
 ## What to eat
 

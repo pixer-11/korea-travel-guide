@@ -77,9 +77,9 @@ faq:
   - q: What's the best time of year to visit?
     a: October through April offers the most comfortable weather for enjoying the beachfront setting; summer months (June-September) are very hot and humid.
   - q: What else can I do nearby?
-    a: Combine your meal with a walk on Umbrella Beach, and consider visiting Fujairah Fort, Al Bidyah Mosque, or Fujairah Museum, all a short drive away.
+    a: Combine your meal with a walk on Umbrella Beach, and consider visiting Fujairah Fort or Fujairah Museum, both a short drive away, or Al Bidyah Mosque, about 40km up the coast.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 ## Why go
 
@@ -105,7 +105,7 @@ Fujairah's climate makes outdoor and beachfront dining most pleasant from Octobe
 
 ## What's nearby
 
-Umbrella Beach itself is the obvious pairing. A walk along the shore costs nothing and is a good way to walk off a heavy Greek meal. Fujairah's corniche, with its walking paths and views of the Gulf of Oman, is a short drive away, as are Fujairah Fort and Al Bidyah Mosque (one of the UAE's oldest mosques) if you're combining dinner with a half-day of sightseeing. Fujairah Museum is another nearby stop for context on the emirate's history before or after eating.
+Umbrella Beach itself is the obvious pairing. A walk along the shore costs nothing and is a good way to walk off a heavy Greek meal. Fujairah's corniche, with its walking paths and views of the Gulf of Oman, is a short drive away, as is Fujairah Fort. Al Bidyah Mosque, one of the UAE's oldest mosques, is about 40km up the coast if you're combining dinner with a half-day of sightseeing. Fujairah Museum is another nearby stop for context on the emirate's history before or after eating.
 
 ## How to visit like a local
 

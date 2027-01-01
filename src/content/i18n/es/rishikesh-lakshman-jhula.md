@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: rishikesh-lakshman-jhula
-srcHash: 'd346db228c6f'
+srcHash: 'bae0a46d0ea3'
 title: 'Lakshman Jhula: guía de viaje de Rishikesh (4.5★)'
 description: A unos 5 km río arriba del centro de Rishikesh, entre Tapovan y Jonk, el puente colgante de hierro de Lakshman Jhula cruza el Ganges. Con una valoración de 4.5★ (6,677 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: Lakshman Jhula es un puente colgante de hierro que cruza el Ganges entre Tapovan y Jonk, a unos 5 km río arriba del centro de Rishikesh. El puente antiguo está cerrado y no se puede cruzar a pie, pero sí fotografiarlo desde cualquiera de las dos orillas. Para pasar al otro lado se usa el nuevo Bajrang Setu, justo al lado. En la orilla oriental se alza Tera Manzil, un templo de 13 plantas. Si quiere disfrutar de las orillas sin las multitudes de excursionistas, llegue a primera hora de la mañana.
@@ -30,7 +30,7 @@ Lakshman Jhula no se puede cruzar a pie. En julio de 2019 se cerró a los vehíc
 
 Para cruzar se usa Bajrang Setu, el puente nuevo construido a pocos metros. Los peatones pasan por el carril central de hormigón, que es gratuito. Las pasarelas de cristal de ambos lados estaban terminadas, pero a mediados de diciembre de 2026 seguían a la espera de la inauguración oficial.
 
-Ram Jhula, el siguiente puente peatonal río abajo, tampoco sirve de alternativa por ahora. Está cerrado por obras desde el 25 de julio de 2026 y en diciembre aún no se había anunciado la fecha de reapertura. En esa zona se cruza por Janki Setu, unos minutos a pie más abajo.
+Ram Jhula, el siguiente puente peatonal río abajo, tampoco sirve de alternativa por ahora. Está cerrado por obras desde el 25 de julio de 2026 y en diciembre aún no se había anunciado la fecha de reapertura. En esa zona se cruza por Janki Setu, a unos 15 minutos a pie río abajo.
 
 ## Cómo llegar a Tapovan y Jonk
 

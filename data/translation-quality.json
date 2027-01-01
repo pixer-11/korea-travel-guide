@@ -2275,7 +2275,7 @@
   "at": "2026-09-02T10:56:49.690Z"
  },
  "es/fujairah-al-meshwar-restaurant": {
-  "hash": "fe596af87da2",
+  "hash": "6b57722169e9",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -2289,7 +2289,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "es/fujairah-steki": {
-  "hash": "4d29db3fff71",
+  "hash": "8fa6ce8dfe6e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -4788,7 +4788,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/new-delhi-india-gate": {
-  "hash": "dc1c56695bfc",
+  "hash": "c3aa8cce94f2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -6608,7 +6608,7 @@
   "at": "2026-08-15T03:36:52.690Z"
  },
  "es/suncheon-suncheon-bay-national-garden": {
-  "hash": "d741332b875c",
+  "hash": "3c846cc34471",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -9541,7 +9541,7 @@
   "at": "2026-12-27T05:01:38.088Z"
  },
  "ja/fujairah-al-meshwar-restaurant": {
-  "hash": "160453a8831c",
+  "hash": "673c8a999538",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -9555,7 +9555,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ja/fujairah-steki": {
-  "hash": "a6a6bbaefb16",
+  "hash": "7872bf70d3e2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -11942,7 +11942,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/new-delhi-india-gate": {
-  "hash": "c4852e6adab5",
+  "hash": "346db9ed8806",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -13678,7 +13678,7 @@
   "at": "2026-08-15T03:09:35.702Z"
  },
  "ja/suncheon-suncheon-bay-national-garden": {
-  "hash": "ff4b9ae95d3f",
+  "hash": "45609299f8c0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -14336,7 +14336,7 @@
   "at": "2026-08-15T03:13:02.560Z"
  },
  "ja/yokohama-manchinro": {
-  "hash": "10124b64b3ae",
+  "hash": "3faf6f05e054",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -16891,7 +16891,7 @@
   "at": "2026-12-27T05:01:38.088Z"
  },
  "ko/fujairah-al-meshwar-restaurant": {
-  "hash": "75416ba28f50",
+  "hash": "28c9f7a63882",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -19075,7 +19075,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/new-delhi-india-gate": {
-  "hash": "dba1821654aa",
+  "hash": "f90c1abde7ab",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -20790,7 +20790,7 @@
   "at": "2026-08-15T02:38:18.792Z"
  },
  "ko/suncheon-suncheon-bay-national-garden": {
-  "hash": "b01c5e26126a",
+  "hash": "f6fa21e961ae",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -21476,7 +21476,7 @@
   "at": "2026-08-15T02:42:52.449Z"
  },
  "ko/yokohama-manchinro": {
-  "hash": "90f05baa733c",
+  "hash": "b2b6af87b7e8",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -23513,7 +23513,7 @@
   "at": "2026-12-27T05:01:38.088Z"
  },
  "zh/fujairah-al-meshwar-restaurant": {
-  "hash": "2112e41bc494",
+  "hash": "63734733dc88",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -23527,7 +23527,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/fujairah-steki": {
-  "hash": "da6dc1b4fc3c",
+  "hash": "a9ab492d44ea",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25865,7 +25865,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/new-delhi-india-gate": {
-  "hash": "8ddc5bb12d12",
+  "hash": "5851ae329b67",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -27524,7 +27524,7 @@
   "at": "2026-08-15T04:15:20.623Z"
  },
  "zh/suncheon-suncheon-bay-national-garden": {
-  "hash": "4548fbb3bdd9",
+  "hash": "af04613c2095",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -28182,7 +28182,7 @@
   "at": "2026-08-15T04:19:59.342Z"
  },
  "zh/yokohama-manchinro": {
-  "hash": "207a1c5a1bde",
+  "hash": "099f3dc326c4",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -32256,7 +32256,7 @@
   "at": "2026-10-12T03:40:31.771Z"
  },
  "ko/fujairah-steki": {
-  "hash": "17953dc81d60",
+  "hash": "71744be1540a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -33530,7 +33530,7 @@
   "at": "2026-10-12T09:17:55.846Z"
  },
  "ko/hualien-farglory-ocean-park": {
-  "hash": "1a3f1a611bb9",
+  "hash": "964f70b5bba8",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -51443,28 +51443,28 @@
   "at": "2026-12-27T09:57:11.674Z"
  },
  "ko/semey-abai-museum": {
-  "hash": "c406ecd5eda2",
+  "hash": "97a919c05b71",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T09:57:11.674Z"
  },
  "ja/semey-abai-museum": {
-  "hash": "bb9d05267027",
+  "hash": "503a6cba005f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T09:57:11.674Z"
  },
  "es/semey-abai-museum": {
-  "hash": "62cd9841d740",
+  "hash": "37c8a048d059",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T09:57:11.674Z"
  },
  "zh/semey-abai-museum": {
-  "hash": "e2ab44023f3c",
+  "hash": "fa55538a1623",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -53319,21 +53319,21 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/hualien-farglory-ocean-park": {
-  "hash": "28e1f10a3b95",
+  "hash": "bec65d0d06da",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:37:53.144Z"
  },
  "es/hualien-farglory-ocean-park": {
-  "hash": "d7cb9456c3b8",
+  "hash": "f323a19bf8ed",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:37:53.144Z"
  },
  "zh/hualien-farglory-ocean-park": {
-  "hash": "9538fb84c911",
+  "hash": "ad4503179901",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -54817,7 +54817,7 @@
   "at": "2026-12-27T17:55:10.193Z"
  },
  "es/yokohama-manchinro": {
-  "hash": "1122cc255186",
+  "hash": "1ff38ce8bec3",
   "score": 1,
   "registerBreak": false,
   "worst": "",

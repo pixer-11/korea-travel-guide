@@ -26,7 +26,7 @@ faq:
 
 ## 如何前往
 
-水族天堂位于J.C. Nagar的Jayamahal Main Road上，处在Sadashivanagar和Cantonment之间那片绿树成荫的地带，正对着电视塔(TV Tower)。这是个很好用的地标，因为塔身在远处就能看到，大多数人力三轮车司机也都认路。如果乘地铁前来，最方便的是绿线(Green Line)上的Mantri Square Sampige Road站，距这里约3公里，最后一段路从那里换乘机动三轮车最方便；附近没有可步行到达的地铁站。工作日自驾前往路况尚可，不过到了店铺最繁忙的傍晚时段，电视塔附近的路边停车位可能会比较紧张。
+水族天堂位于J.C. Nagar的Jayamahal Main Road上，处在Sadashivanagar和Cantonment之间那片绿树成荫的地带，正对着电视塔(TV Tower)。这是个很好用的地标，因为塔身在远处就能看到，大多数机动三轮车司机也都认路。如果乘地铁前来，最方便的是绿线(Green Line)上的Mantri Square Sampige Road站，距这里约3公里，最后一段路从那里换乘机动三轮车最方便；附近没有可步行到达的地铁站。工作日自驾前往路况尚可，不过到了店铺最繁忙的傍晚时段，电视塔附近的路边停车位可能会比较紧张。
 
 ## 看点(顺便也许能带点东西回家)
 

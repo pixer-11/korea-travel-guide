@@ -54,33 +54,18 @@ quickAnswer: >-
   Royal Villa since both sit on the same mountain road.
 faq:
   - q: How do I get to Mae Fah Luang Garden from Chiang Rai city?
-    a: >-
-      It's about an hour's drive north on the mountain road toward Mae Sai and
-      Doi Tung. Rented car, motorbike, or a Doi Tung day tour are the usual
-      options; there's no direct public bus to the garden gate.
+    a: It's about an hour's drive north on the mountain road toward Mae Sai and Doi Tung. Rented car, motorbike, or a Doi Tung day tour are the usual options; there's no direct public bus to the garden gate.
   - q: How long should I spend at the garden?
-    a: >-
-      45 minutes to an hour is enough for most visitors to walk the terraces
-      down to the pond and back up. Add extra time if you're also visiting the
-      neighboring Doi Tung Royal Villa.
+    a: 45 minutes to an hour is enough for most visitors to walk the terraces down to the pond and back up. Add extra time if you're also visiting the neighboring Doi Tung Royal Villa.
   - q: What's the best time of year to visit?
-    a: >-
-      November through February, when cool-season temperatures at this
-      1,200-meter elevation let the flowerbeds hit peak bloom. Visiting in the
-      hot or rainy season means fewer flowers on display.
+    a: November through February, when cool-season temperatures at this 1,200-meter elevation let the flowerbeds hit peak bloom. Visiting in the hot or rainy season means fewer flowers on display.
   - q: Is it crowded?
-    a: >-
-      It's still under-the-radar relative to Chiang Rai's temples, so even
-      weekends tend to feel unhurried. Arriving in the morning also avoids the
-      midday heat on the open terraces.
+    a: It's still under-the-radar relative to Chiang Rai's temples, so even weekends tend to feel unhurried. Arriving in the morning also avoids the midday heat on the open terraces.
   - q: Can I combine it with other Doi Tung sights?
-    a: >-
-      Yes. The garden sits within the same Doi Tung Royal Villa complex, and
-      many visitors also add the nearby Hall of Opium museum to make a full
-      half-day out of the mountain.
+    a: Yes. The garden sits within the same Doi Tung Royal Villa complex, and the Hall of Inspiration is another of Doi Tung's main sights, so you can make a full half-day out of the mountain.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-20'
+updatedDate: '2027-01-01'
 ---
 
 Most travelers heading up Doi Tung go for the royal villa or the market at Mae Sai, and drive straight past a terraced hillside that the Mae Fah Luang Foundation has been replanting for decades. That's Mae Fah Luang Garden, a sloped botanical garden built into a bowl of the mountain at around 1,200 meters elevation, cool enough that temperate flowers thrive here in a way they can't in lowland Chiang Rai.
@@ -99,7 +84,7 @@ Visit outside that window, say in April or May, and you'll still find greenery a
 
 ## Getting there and timing your visit
 
-The garden sits within the Doi Tung Royal Villa complex, roughly an hour's drive north of Chiang Rai city on the mountain road toward Mae Sai. Most visitors arrive by rented car, motorbike, or as part of a Doi Tung day tour that also covers the villa and the Hall of Opium museum.
+The garden sits within the Doi Tung Royal Villa complex, roughly an hour's drive north of Chiang Rai city on the mountain road toward Mae Sai. Most visitors arrive by rented car, motorbike, or as part of a Doi Tung day tour that also covers the villa.
 
 - Opening hours are 8am to 5pm every day of the week
 - Plan for 45 minutes to an hour inside the garden itself
@@ -116,7 +101,7 @@ There's no obvious food service inside the garden itself, so treat it as a stand
 
 ## Etiquette and practical notes
 
-Entry tickets are typically bought at a booth near the villa complex rather than at the garden gate directly, and staff can point you to the correct combined ticket if you're also doing the villa or the Hall of Opium. Prices and exact ticketing arrangements shift occasionally, so confirm current rates locally rather than relying on older posts online.
+Entry tickets are typically bought at a booth near the villa complex rather than at the garden gate directly, and staff can point you to the correct combined ticket if you're also doing the villa or the Hall of Inspiration. Prices and exact ticketing arrangements shift occasionally, so confirm current rates locally rather than relying on older posts online.
 
 As with most Thai royal-project sites, modest dress is appreciated, and this is a foundation-run conservation project rather than a municipal park, so paths and flowerbeds are maintained daily; stepping into planted beds for photos is discouraged. Photography is otherwise unrestricted and encouraged, especially from the upper terrace looking down over the pond.
 

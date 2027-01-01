@@ -7,13 +7,13 @@ description: 胡马雍陵（Humayun's Tomb）是德里最伟大的莫卧儿建�
 quickAnswer: 胡马雍陵是德里最伟大的莫卧儿建筑之一——泰姬陵的红砂岩“前身”，坐落在马图拉路（Mathura Road）旁一座围墙环绕的波斯式花园中，位于尼扎穆丁（Nizamuddin）。这里非常受欢迎，建议选在工作日开门时段前往，以避开旅游大巴和正午的酷热。安排1.5到2小时游览时间，还可以顺路参观附近的尼扎穆丁圣陵（Nizamuddin Dargah）或神达苗圃（Sunder Nursery），凑成充实的半日行程。2026年12月4日至2027年3月21日，入场须持印度双年展通票。
 faq:
   - q: 如何乘地铁前往胡马雍陵？
-    a: 乘坐紫线（Violet Line）到贾瓦哈拉尔·尼赫鲁体育场站（Jawaharlal Nehru Stadium），下车后步行15-20分钟，或搭乘短程人力三轮车（auto-rickshaw）即可到达马图拉路上的入口。
+    a: 乘坐紫线（Violet Line）到贾瓦哈拉尔·尼赫鲁体育场站（Jawaharlal Nehru Stadium），下车后步行15-20分钟，或搭乘短程机动三轮车（auto-rickshaw）即可到达马图拉路上的入口。
   - q: 应该预留多长时间参观？
     a: 建议安排1.5到2小时，才能好好看完主陵墓、花园以及像伊萨汗陵（Isa Khan's Tomb）这样的附属建筑。
   - q: 什么时候去可以避开人群？
     a: 最好在开门时立刻进去，最好选在10月到次年3月之间的工作日。这段时间早晨凉爽、人也较少，旅行团还没到。
   - q: 附近还有什么值得一去的地方？
-    a: 步行不远就是神达苗圃（Sunder Nursery），而尼扎穆丁圣陵（Nizamuddin Dargah）乘人力三轮车只需几分钟，尤其是周四晚上的卡瓦利（qawwali）演唱不容错过。
+    a: 步行不远就是神达苗圃（Sunder Nursery），而尼扎穆丁圣陵（Nizamuddin Dargah）乘机动三轮车只需几分钟，尤其是周四晚上的卡瓦利（qawwali）演唱不容错过。
   - q: 需要提前订票吗？
     a: 不一定要提前订票，不过这里游客很多，提前在线订票能节省在售票窗口排队的时间。2026年12月4日至2027年3月21日，普通门票暂停发售，入场须持印度双年展通票，可在网上或各会场的售票窗口购买。
 ---
@@ -24,7 +24,7 @@ faq:
 
 ## 交通方式
 
-陵墓坐落在尼扎穆丁东区（Nizamuddin East）的马图拉路（Mathura Road）上，与中世纪的哈兹拉特·尼扎穆丁圣陵建筑群（Hazrat Nizamuddin Dargah）隔路相望。乘地铁的话，紫线（Violet Line）上的贾瓦哈拉尔·尼赫鲁体育场站（Jawaharlal Nehru Stadium）是一个选择，步行约15-20分钟；也可以从JLN体育场/尼扎穆丁一带乘坐人力三轮车（auto-rickshaw），花小钱几分钟即可到达。粉线（Pink Line）的Sarai Kale Khan-Nizamuddin站直线距离更近。如果乘火车前来，尼扎穆丁火车站（Nizamuddin Railway Station，市郊铁路线上）则更近。大多数游客会用打车软件叫车或乘三轮车前往，从尼扎穆丁圣陵对面的马图拉路一侧进入。
+陵墓坐落在尼扎穆丁东区（Nizamuddin East）的马图拉路（Mathura Road）上，与中世纪的哈兹拉特·尼扎穆丁圣陵建筑群（Hazrat Nizamuddin Dargah）隔路相望。乘地铁的话，紫线（Violet Line）上的贾瓦哈拉尔·尼赫鲁体育场站（Jawaharlal Nehru Stadium）是一个选择，步行约15-20分钟；也可以从JLN体育场/尼扎穆丁一带乘坐机动三轮车（auto-rickshaw），花小钱几分钟即可到达。粉线（Pink Line）的Sarai Kale Khan-Nizamuddin站直线距离更近。如果乘火车前来，尼扎穆丁火车站（Nizamuddin Railway Station，市郊铁路线上）则更近。大多数游客会用打车软件叫车或乘三轮车前往，从尼扎穆丁圣陵对面的马图拉路一侧进入。
 
 ## 内部景观
 

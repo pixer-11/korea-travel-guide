@@ -219,7 +219,8 @@ RULES
 - Preserve markdown structure exactly: the same "##" headings (translated text), lists, bold, and links with unchanged URLs.
 - Keep the same number of FAQ items, in the same order.
 - "Open daily", "every day" and "seven days a week" speak of the week, not of the year. Never turn them into 연중무휴, 年中無休, 全年无休 or "todos los días del año": many of these places close at Christmas, New Year or Lunar New Year. Those words need an English that says year-round, 365 days or 24/7.
-- Do not add, remove, or embellish facts. Do not add a translator's note.
+${/Chinese/.test(langName) ? `- An auto-rickshaw ("auto", "tuk-tuk") has a motor: write 机动三轮车 or 嘟嘟车. 人力三轮车 and 人力车 are only for the pedalled or pulled kind (cycle-rickshaw, cyclo, trishaw, becak).
+` : ''}- Do not add, remove, or embellish facts. Do not add a translator's note.
 ${cityName ? `- This site calls ${data.region} "${cityName}" in ${langName}: use exactly that name for the place, in the title too. A station, company or festival that has the name in it keeps its own official form.
 ` : ''}${data.oddLetters?.length ? `- A previous attempt wrote ${data.oddLetters.map((o) => `"${o.letter}" (in "${o.around}")`).join(', ')}, which ${langName} does not normally use. Where it is a slip for another letter, or a letter of the other script, write the right one; keep it only where it really is part of a name.
 ` : ''}${data.talkFeedback?.length ? `- A previous attempt argued with itself on the page (${data.talkFeedback.map((q) => `"${q}"`).join(', ')}). Settle it first and write only the final wording: no correction, no "the original says", no note.

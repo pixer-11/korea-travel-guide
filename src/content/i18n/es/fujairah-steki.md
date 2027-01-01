@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fujairah-steki
-srcHash: '99932917bdf2'
+srcHash: 'd5d873541d98'
 title: 'Steki: dónde comer en Fujairah'
 description: 'Steki es un restaurante griego en Al Faseel Road (E99), cerca de Umbrella Beach, en Fujairah, con una calificación de 4.8 sobre unas 600 reseñas: una gran opción para probar musaka, souvlaki y mariscos a la parrilla a precios moderados.'
 quickAnswer: 'Steki es un restaurante griego en Al Faseel Road (E99), cerca de Umbrella Beach, en Fujairah, con una calificación de 4.8 sobre unas 600 reseñas: una gran opción para probar musaka, souvlaki y mariscos a la parrilla a precios moderados. Como los asientos son limitados, conviene reservar con anticipación para cenar temprano, alrededor de la puesta de sol, y después dar un paseo por Umbrella Beach para bajar la comida.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuál es la mejor época del año para visitar?
     a: De octubre a abril el clima resulta más agradable para disfrutar del entorno frente a la playa; los meses de verano (de junio a septiembre) son muy calurosos y húmedos.
   - q: ¿Qué más se puede hacer cerca?
-    a: Se puede combinar la comida con un paseo por Umbrella Beach y considerar una visita al Fuerte de Fujairah, la Mezquita Al Bidyah o el Museo de Fujairah, todos a poca distancia en auto.
+    a: Se puede combinar la comida con un paseo por Umbrella Beach y considerar una visita al Fuerte de Fujairah o al Museo de Fujairah, ambos a poca distancia en auto, o a la Mezquita Al Bidyah, a unos 40 km al norte por la costa.
 ---
 
 ## Por qué ir
@@ -48,7 +48,7 @@ El almuerzo es una alternativa más tranquila para quienes prefieran evitar cual
 
 ## Qué hay cerca
 
-Umbrella Beach es el complemento obvio: caminar por la orilla antes o después de comer no cuesta nada y ayuda a asentar una comida griega abundante. La corniche de Fujairah, con sus senderos peatonales y vistas al golfo de Omán, queda a poca distancia en auto, al igual que el Fuerte de Fujairah y la Mezquita Al Bidyah (una de las más antiguas de los Emiratos Árabes Unidos), ideales para combinar la cena con medio día de turismo.
+Umbrella Beach es el complemento obvio: caminar por la orilla antes o después de comer no cuesta nada y ayuda a asentar una comida griega abundante. La corniche de Fujairah, con sus senderos peatonales y vistas al golfo de Omán, queda a poca distancia en auto, al igual que el Fuerte de Fujairah. La Mezquita Al Bidyah, una de las más antiguas de los Emiratos Árabes Unidos, está a unos 40 km al norte por la costa, por si se quiere combinar la cena con medio día de turismo.
 
 El Museo de Fujairah es otra parada cercana para conocer más sobre la historia del emirato antes o después de comer.
 

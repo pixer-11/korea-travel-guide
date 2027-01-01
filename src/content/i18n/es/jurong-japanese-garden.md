@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jurong-japanese-garden
-srcHash: '8c3596820c9e'
+srcHash: 'b61270c60666'
 title: 'Jardín Japonés de Jurong: guía de viaje (4,5★)'
 description: 'El Jardín Japonés de Jurong es un tranquilo parque insular de trazado tradicional, con estanques, faroles de piedra y puentes arqueados, abierto todos los días de 5:30 a 24:00. 4,5★ (927 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Jardín Japonés de Jurong es un tranquilo parque insular de trazado tradicional, con estanques, faroles de piedra y puentes arqueados, abierto todos los días de 5:30 a 24:00. Sigue siendo un lugar poco conocido, así que las mañanas entre semana o las tardes después de las 18:00 se sienten casi vacías. Calcule entre 45 y 90 minutos, y combínelo con el vecino Jardín Chino para completar el recorrido.
@@ -34,7 +34,7 @@ El jardín reconstruido alberga la mayor colección de nenúfares de Singapur, c
 
 ## Cómo llegar
 
-El jardín se encuentra en 60 Yuan Ching Rd, en el extremo occidental de Jurong Lake Gardens. La estación de metro Chinese Garden, en la East–West Line, deja a solo 10-15 minutos a pie, cruzando el Jardín Chino y después un puente para llegar al Jardín Japonés.
+En coche, el aparcamiento más cercano es el South Carpark, en Japanese Garden Road. La estación de metro Chinese Garden, en la East–West Line, deja a solo 10-15 minutos a pie, cruzando el Jardín Chino y después un puente para llegar al Jardín Japonés.
 
 Llegar en coche también es sencillo: utilice el aparcamiento sur (South Carpark), en Japanese Garden Road. Conviene reservar tiempo extra si se planea visitar ambos jardines, ya que son contiguos pero independientes.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: yokohama-manchinro
-srcHash: '4f34ebb7f85d'
+srcHash: '70ac2c45bb7a'
 title: 'Manchinro: dónde comer en Yokohama'
 description: Manchinro es el restaurante insignia del barrio chino de Yokohama (Chinatown), donde se sirve una refinada cocina cantonesa en un comedor decorado con esmero, sobre la calle principal de Yamashita-cho.
 quickAnswer: Manchinro es el restaurante insignia del barrio chino de Yokohama (Chinatown), donde se sirve una refinada cocina cantonesa en un comedor decorado con esmero, sobre la calle principal de Yamashita-cho. Los precios son de rango medio-alto, así que conviene ir dispuesto a disfrutar de una comida completa de varios tiempos —un almuerzo de dim sum o una cena estilo banquete— y no de un bocado rápido; además, es mejor reservar con antelación o llegar justo a la apertura para evitar esperas. La estación más cercana es Ishikawacho (línea JR Negishi), a unos 7-8 minutos a pie del corazón de Chinatown.
@@ -40,7 +40,7 @@ Si se va en pareja, igualmente se percibe la escala del salón; conviene llegar 
 
 ## Cómo llegar
 
-Manchinro se encuentra en 153 Yamashitacho, en pleno corazón activo de Chinatown, a pocos minutos a pie de las puertas Zenrinmon y Chojumon. La estación de tren más cercana es Ishikawacho, en la línea JR Negishi: hay que tomar la salida de Chinatown y caminar unos 7-8 minutos hacia el norte para adentrarse en el barrio. Si se llega desde Minato Mirai o desde el paseo marítimo, el trayecto a pie es sencillo, unos 15-20 minutos pasando por el parque Yamashita, un recorrido que combina bien con la comida en Chinatown como paseo previo o posterior junto a la bahía.
+Manchinro se encuentra en 153 Yamashitacho, en pleno corazón activo de Chinatown, a pocos minutos a pie de las puertas Zenrinmon y Chojumon. La estación de tren más cercana es Ishikawacho, en la línea JR Negishi: hay que tomar la salida de Chinatown y caminar unos 7-8 minutos hacia el norte para adentrarse en el barrio. Por el paseo marítimo son unos 15-20 minutos a pie desde los Almacenes de Ladrillo Rojo, o unos 30 desde Minato Mirai, pasando por el parque Yamashita, un recorrido que combina bien con la comida en Chinatown como paseo previo o posterior junto a la bahía.
 
 ## Cuándo ir
 

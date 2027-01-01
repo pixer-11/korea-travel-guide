@@ -13,7 +13,7 @@ faq:
   - q: 什么时候去人最少？
     a: 无论工作日还是周末，9点到10点之间都是最清静的时段。要避开周六、周日11点到16点，那段时间人确实会很多。
   - q: 怎么去班加罗尔堡？
-    a: 它位于新塔拉古佩特（New Tharagupet）的克里希纳·拉金德拉路（Krishna Rajendra Road）上，就在班加罗尔市场（Bengaluru City Market，又称KR Market）旁边。最近的地铁站是绿线（Green Line）上的Krishna Rajendra Market站；人力三轮车司机通常是靠市场的名字认路，而不是城门的名字。
+    a: 它位于新塔拉古佩特（New Tharagupet）的克里希纳·拉金德拉路（Krishna Rajendra Road）上，就在班加罗尔市场（Bengaluru City Market，又称KR Market）旁边。最近的地铁站是绿线（Green Line）上的Krishna Rajendra Market站；机动三轮车司机通常是靠市场的名字认路，而不是城门的名字。
   - q: 需要门票吗？
     a: 没有售票窗口，也不收门票——直接走到城门前即可。不过具体信息可能会随时间有细微变动，建议到当地再确认一下最新情况。
 ---
@@ -32,9 +32,9 @@ faq:
 
 ## 如何前往
 
-地址是XH7G+49C, Krishna Rajendra Road, New Tharagupet, Bengaluru 560002，藏身于班加罗尔市场（Bengaluru City Market，又称KR Market）周边密集的街巷之中。人力三轮车（Autorickshaw）司机大多是靠附近的市场来认路，而不是靠城门的名字，所以最好告诉司机"KR Market，old fort gate附近"。
+地址是XH7G+49C, Krishna Rajendra Road, New Tharagupet, Bengaluru 560002，藏身于班加罗尔市场（Bengaluru City Market，又称KR Market）周边密集的街巷之中。机动三轮车（Autorickshaw）司机大多是靠附近的市场来认路，而不是靠城门的名字，所以最好告诉司机"KR Market，old fort gate附近"。
 
-如果搭乘地铁，最近的车站是绿线（Green Line）上的Krishna Rajendra Market站，下车后步行或打个人力三轮车很快就能到。这一带市场街区停车位紧张，所以无论把车停在哪里，都要留出一段步行的时间。
+如果搭乘地铁，最近的车站是绿线（Green Line）上的Krishna Rajendra Market站，下车后步行或打个机动三轮车很快就能到。这一带市场街区停车位紧张，所以无论把车停在哪里，都要留出一段步行的时间。
 
 ## 什么时候去
 

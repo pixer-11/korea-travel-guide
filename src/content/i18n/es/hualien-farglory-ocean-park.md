@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: hualien-farglory-ocean-park
-srcHash: '53ba05e89515'
+srcHash: '8e5fa1423de0'
 title: 'Farglory Ocean Park: guía de viaje de Hualien (4,4★)'
-description: 'Farglory Ocean Park, en el municipio de Shoufeng, justo al norte de la ciudad de Hualien, combina un acuario, un parque temático con espectáculos de animales y un teleférico construido alrededor de un muelle de estilo británico del siglo XIX. 4,4★ (28.483 opiniones): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Farglory Ocean Park, en el municipio de Shoufeng, justo al norte de la ciudad de Hualien, combina un acuario, un parque temático con espectáculos de animales y un teleférico, todo ello construido alrededor de un muelle que imita los del Reino Unido del siglo XIX. El horario habitual es de 9:30 a 17:00 y en verano varía entre semana y los fines de semana; además, en 2027 el parque cierra algunos miércoles fuera de las vacaciones, así que conviene reservar un día entero en lugar de medio día. La afluencia es mayor los fines de semana, por lo que visitarlo en día de semana deja más espacio para moverse entre los pabellones del acuario y las atracciones.
+description: 'Farglory Ocean Park, en el municipio de Shoufeng, al sur de la ciudad de Hualien, combina un acuario, un parque temático con espectáculos de animales y un teleférico construido alrededor de un muelle de estilo británico del siglo XIX. 4,4★ (28.483 opiniones): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Farglory Ocean Park, en el municipio de Shoufeng, al sur de la ciudad de Hualien, combina un acuario, un parque temático con espectáculos de animales y un teleférico, todo ello construido alrededor de un muelle que imita los del Reino Unido del siglo XIX. El horario habitual es de 9:30 a 17:00 y en verano varía entre semana y los fines de semana; además, en 2027 el parque cierra algunos miércoles fuera de las vacaciones, así que conviene reservar un día entero en lugar de medio día. La afluencia es mayor los fines de semana, por lo que visitarlo en día de semana deja más espacio para moverse entre los pabellones del acuario y las atracciones.
 faq:
   - q: ¿Cómo se llega a Farglory Ocean Park desde la ciudad de Hualien?
-    a: Son unos 20 minutos en coche hacia el norte por la carretera costera hasta el municipio de Shoufeng. No hay ninguna estación de tren cerca, así que la mayoría de los visitantes utiliza un coche de alquiler, un escúter o una lanzadera o autobús turístico reservado con antelación.
+    a: Son unos 20 minutos en coche hacia el sur por la carretera costera hasta el municipio de Shoufeng. No hay ninguna estación de tren cerca, así que la mayoría de los visitantes utiliza un coche de alquiler, un escúter o una lanzadera o autobús turístico reservado con antelación.
   - q: ¿Cuál es el horario de apertura?
     a: El horario habitual es de 9:30 a 17:00, pero en 2027 el parque cierra algunos miércoles fuera de las vacaciones y en verano el horario varía entre semana y los fines de semana, así que conviene consultar el calendario oficial para la fecha de la visita. La venta de entradas y el acceso al parque terminan dos horas antes del cierre, a las 15:00 los días de horario habitual.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
@@ -18,11 +18,11 @@ faq:
     a: El teleférico que sube a los visitantes por la colina desde la entrada, junto al muelle, es la atracción más conocida del parque, con amplias vistas sobre la costa y los edificios de estilo victoriano que se ven abajo.
 ---
 
-Farglory Ocean Park se encuentra en la carretera costera entre la ciudad de Hualien y el aeropuerto de Hualien, tan cerca del mar que el diseño victoriano de su muelle parece una broma deliberada sobre los balnearios ingleses, trasplantada a un tramo de la costa oriental de Taiwán respaldado por la Cordillera Costera. Es una excursión para el día entero, no una parada rápida: el parque combina un acuario, un teleférico que sube por la colina, espectáculos de animales y algunas atracciones, y sus más de 28.000 opiniones lo sitúan entre los lugares más visitados de esta costa.
+Farglory Ocean Park se encuentra en la carretera costera al sur de la ciudad de Hualien, tan cerca del mar que el diseño victoriano de su muelle parece una broma deliberada sobre los balnearios ingleses, trasplantada a un tramo de la costa oriental de Taiwán respaldado por la Cordillera Costera. Es una excursión para el día entero, no una parada rápida: el parque combina un acuario, un teleférico que sube por la colina, espectáculos de animales y algunas atracciones, y sus más de 28.000 opiniones lo sitúan entre los lugares más visitados de esta costa.
 
 ## Cómo llegar y entrar
 
-El parque está en la aldea de Yanliao, en el municipio de Shoufeng, a unos 20 minutos en coche al norte del centro de la ciudad de Hualien. La mayoría de los visitantes llega en coche de alquiler, en escúter o en un transporte reservado con antelación (lanzadera o autobús turístico), ya que no hay ninguna estación de tren a poca distancia.
+El parque está en la aldea de Yanliao, en el municipio de Shoufeng, a unos 20 minutos en coche al sur del centro de la ciudad de Hualien. La mayoría de los visitantes llega en coche de alquiler, en escúter o en un transporte reservado con antelación (lanzadera o autobús turístico), ya que no hay ninguna estación de tren a poca distancia.
 
 - Dirección: Fude 189, municipio de Shoufeng, condado de Hualien
 - El horario habitual es de 9:30 a 17:00 y en verano varía entre semana y los fines de semana
@@ -72,6 +72,6 @@ Al tratarse de un parque consolidado y muy valorado, y no de un rincón poco con
 
 ## Cómo organizar el resto del día
 
-La ubicación costera de Farglory Ocean Park hace que combine bien con una ruta más amplia por la carretera costera del este de Hualien, sobre todo si ya se va conduciendo hacia el norte, camino del aeropuerto, o hacia el sur, de vuelta a la ciudad de Hualien. Dado el horario habitual de 9:30 a 17:00, la mayoría de los visitantes dedica un día entero al parque en lugar de incluirlo como una parada más del itinerario, ya que entre el teleférico, el acuario y los espectáculos se ocupan casi todas las horas disponibles.
+La ubicación costera de Farglory Ocean Park hace que combine bien con una ruta más amplia por la carretera costera del este de Hualien, sobre todo si ya se va conduciendo hacia el sur, camino de Taitung, o hacia el norte, de vuelta a la ciudad de Hualien. Dado el horario habitual de 9:30 a 17:00, la mayoría de los visitantes dedica un día entero al parque en lugar de incluirlo como una parada más del itinerario, ya que entre el teleférico, el acuario y los espectáculos se ocupan casi todas las horas disponibles.
 
 Para quien se aloje en la ciudad de Hualien, hay que sumar unos 20 minutos en coche por trayecto al tiempo dedicado al parque. Conviene consultar el calendario oficial del parque antes de ir, ya que en verano el horario varía entre semana y los fines de semana.

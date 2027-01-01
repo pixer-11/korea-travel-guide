@@ -85,7 +85,7 @@ faq:
     a: No, the route to the summit involves steep, uneven stone steps and narrow passages with no elevator or paved path.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-30'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -109,7 +109,7 @@ Give yourself 45 minutes minimum, closer to an hour if you want to linger at the
 
 ## Getting there
 
-Uçhisar sits about 7km from Göreme and 3km from Nevşehir, easily reached by dolmuş (local minibus), taxi, or rental car.
+Uçhisar sits about 4km from Göreme and 7km from Nevşehir, easily reached by dolmuş (local minibus), taxi, or rental car.
 
 Most Cappadocia balloon tours drift directly over the castle at sunrise, so you may see it from the air before you ever stand on it. If you're staying in Göreme, a dolmuş or short taxi ride gets you to Uçhisar's main square in under 15 minutes, and the castle entrance is a short walk uphill from there.
 

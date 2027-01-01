@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fujairah-al-meshwar-restaurant
-srcHash: '0e556d60d4e3'
+srcHash: 'f00272e0fe8e'
 title: 'Restaurante Al Meshwar: dónde comer en Fujairah'
 description: Al Meshwar es un concurrido restaurante libanés de parrilla, sin lujos, ubicado en Hamad Bin Abdulla Road en Fujairah City, cerca del centro comercial Fujairah City Centre. Es una opción segura para probar parrilladas mixtas, shawarma y mezze a precios moderados (calificación de 4.1 con más de 3,600 reseñas).
 quickAnswer: Al Meshwar es un concurrido restaurante libanés de parrilla, sin lujos, ubicado en Hamad Bin Abdulla Road en Fujairah City, cerca del centro comercial Fujairah City Centre. Es una opción segura para probar parrilladas mixtas, shawarma y mezze a precios moderados (calificación de 4.1 con más de 3,600 reseñas). Conviene ir a almorzar o cenar temprano para evitar la hora pico de la noche, y lo mejor es concentrarse en las carnes a la parrilla y el mezze fresco, que es justamente lo que mantiene a este lugar siempre lleno.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo debería planear pasar aquí?
     a: Una comida típica con mezze y una parrillada suele tomar entre 45 minutos y una hora, aunque puede ser más rápido si se pide shawarma para llevar.
   - q: ¿Qué más se puede ver cerca del restaurante?
-    a: El centro comercial Fujairah City Centre está muy cerca, y el Fuerte de Fujairah, el Museo de Fujairah, la Mezquita Al Bidyah y el Corniche de Fujairah son todos fáciles de combinar con una comida aquí.
+    a: El centro comercial Fujairah City Centre está muy cerca, y el Fuerte de Fujairah, el Museo de Fujairah y el Corniche de Fujairah son todos fáciles de combinar con una comida aquí. La Mezquita Al Bidyah queda más lejos, a unos 40 km al norte por la costa.
 ---
 
 ## Por qué ir
@@ -54,4 +54,4 @@ Para quienes prefieran llevar la comida, los shawarmas envueltos viajan bien y s
 
 ## Qué ver cerca para combinar con la visita
 
-El centro comercial Fujairah City Centre queda a poca distancia a pie o en auto, ideal para hacer compras o refrescarse con aire acondicionado después de comer. Los amantes de la historia y la cultura pueden combinar la visita con el Museo de Fujairah o el Fuerte de Fujairah, ambos dentro de la ciudad, o ir un poco más lejos hasta la Mezquita Al Bidyah, considerada una de las mezquitas más antiguas de los Emiratos. El Corniche de Fujairah también es un complemento natural para dar un paseo nocturno después de la cena.
+El centro comercial Fujairah City Centre queda a poca distancia a pie o en auto, ideal para hacer compras o refrescarse con aire acondicionado después de comer. Los amantes de la historia y la cultura pueden combinar la visita con el Museo de Fujairah o el Fuerte de Fujairah, ambos dentro de la ciudad, o conducir unos 40 km al norte por la costa hasta la Mezquita Al Bidyah, considerada una de las mezquitas más antiguas de los Emiratos. El Corniche de Fujairah también es un complemento natural para dar un paseo nocturno después de la cena.

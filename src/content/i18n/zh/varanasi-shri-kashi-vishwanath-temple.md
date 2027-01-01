@@ -9,7 +9,7 @@ faq:
   - q: 参观迦尸·维斯瓦纳特庙(Kashi Vishwanath Temple)最清静的时间是什么时候?
     a: 凌晨3点开始的晨间阿尔蒂(Mangala Aarti)在4点结束后不久，或是午后的小空档，都比上午中段和晚间高峰时段更清静；非节庆日的平日总比周末更轻松。
   - q: 从瓦拉纳西枢纽站(Varanasi Junction)怎么去寺庙?
-    a: 乘坐人力三轮车(auto-rickshaw)或出租车到迈达吉恩(Maidagin)或吉安瓦皮路口(Gyan Vapi crossing,约15-20分钟),再步行走完最后一段维斯瓦纳特小巷(Vishwanath Gali);或者继续前往河坛，经迦尸·维斯瓦纳特圣道(Kashi Vishwanath Dham corridor)步行进入。
+    a: 乘坐机动三轮车(auto-rickshaw)或出租车到迈达吉恩(Maidagin)或吉安瓦皮路口(Gyan Vapi crossing,约15-20分钟),再步行走完最后一段维斯瓦纳特小巷(Vishwanath Gali);或者继续前往河坛，经迦尸·维斯瓦纳特圣道(Kashi Vishwanath Dham corridor)步行进入。
   - q: 哪些东西不能带进去?
     a: 手机、相机、包和皮制品都不允许带入圣殿区域。请在排队前，先到入口附近的寄存处或储物柜存放物品。
   - q: 应该预留多长时间参观?
@@ -26,7 +26,7 @@ faq:
 
 ## 如何前往及入内
 
-寺庙位于老城拉霍里托拉(Lahori Tola)区，坐落在恒河边拉利塔河坛(Lalita Ghat)附近错综复杂的巷弄中——车辆无法直接到达，最后一段路需步行前往。瓦拉纳西枢纽站(Varanasi Junction,即Varanasi Cantt火车站)和拉尔·巴哈杜尔·沙斯特里国际机场(Lal Bahadur Shastri International Airport)都可以搭乘人力三轮车或出租车方便抵达维斯瓦纳特小巷一带，车会将你放在迈达吉恩(Maidagin)或吉安瓦皮路口(Gyan Vapi crossing),从那里步行10-15分钟，穿过狭窄的、两侧布满商铺的巷道即可到达。
+寺庙位于老城拉霍里托拉(Lahori Tola)区，坐落在恒河边拉利塔河坛(Lalita Ghat)附近错综复杂的巷弄中——车辆无法直接到达，最后一段路需步行前往。瓦拉纳西枢纽站(Varanasi Junction,即Varanasi Cantt火车站)和拉尔·巴哈杜尔·沙斯特里国际机场(Lal Bahadur Shastri International Airport)都可以搭乘机动三轮车或出租车方便抵达维斯瓦纳特小巷一带，车会将你放在迈达吉恩(Maidagin)或吉安瓦皮路口(Gyan Vapi crossing),从那里步行10-15分钟，穿过狭窄的、两侧布满商铺的巷道即可到达。
 
 自2021年起，迦尸·维斯瓦纳特圣道(Kashi Vishwanath Dham corridor)开通了一条宽阔的铺石通道，可直接从河坛通往寺庙，因此现在许多游客改为乘船或沿河步行抵达，经由圣道的石门进入，而不再走老集市的巷弄。
 

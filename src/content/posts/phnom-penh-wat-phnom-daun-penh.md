@@ -66,27 +66,18 @@ quickAnswer: >-
   minutes to an hour, plus a small entry fee for foreign visitors.
 faq:
   - q: What are the opening hours for Wat Phnom Daun Penh?
-    a: 'It''s open every day from 7:00 AM to 7:00 PM, with no weekly closing day.'
+    a: It's open every day from 7:00 AM to 7:00 PM, with no weekly closing day.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 7am and 8am are calmest; on weekends the quiet window
-      stretches slightly to 7am–9am. Avoid weekend evenings from 5pm to 7pm, the
-      busiest stretch.
+    a: Weekdays between 7am and 8am are calmest; on weekends the quiet window stretches slightly to 7am–9am. Avoid weekend evenings from 5pm to 7pm, the busiest stretch.
   - q: How do I get to Wat Phnom from the riverside?
-    a: >-
-      It's a 15–20 minute walk from the Royal Palace or Sisowath Quay, or a
-      short, cheap tuk-tuk ride — drivers know it simply as 'Wat Phnom'.
+    a: It's about a 25-minute walk from the Royal Palace and less from the northern end of Sisowath Quay, or a short, cheap tuk-tuk ride. Drivers know it simply as 'Wat Phnom'.
   - q: How long should I plan for the visit?
-    a: >-
-      Most visitors spend 45 minutes to an hour, enough time to climb the steps,
-      tour the main vihara, see the royal stupa, and take in the view.
+    a: Most visitors spend 45 minutes to an hour, enough time to climb the steps, tour the main vihara, see the royal stupa, and take in the view.
   - q: Is there an entrance fee?
-    a: >-
-      Foreign visitors typically pay a small entry fee in cash at the base of
-      the steps; bring small bills since card payment isn't accepted.
+    a: Foreign visitors typically pay a small entry fee in cash at the base of the steps; bring small bills since card payment isn't accepted.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 Wat Phnom Daun Penh sits on the only real hill in a city that's otherwise flat as a rice paddy, and that alone explains why it matters. Legend says a woman named Penh found four Buddha statues washed up on the Mekong and built a shrine here in the 14th century, giving the capital its name, "Penh's Hill." What stands today is newer, but the site's gravity as the spiritual anchor of Phnom Penh hasn't changed in six centuries.
 
@@ -106,7 +97,7 @@ The views alone make the hill worth climbing, even before you factor in the shri
 
 ## Getting there
 
-Wat Phnom sits at the top of Norodom Boulevard, an easy 15–20 minute walk from the Royal Palace or the riverside promenade along Sisowath Quay. Just say "Wat Phnom" to your tuk-tuk or motodop driver. The ride from most central guesthouses is short and cheap. It's also a natural stop if you're walking the river from the Night Market up toward the French Quarter, since it sits roughly midway between the two.
+Wat Phnom sits at the top of Norodom Boulevard, about a 25-minute walk from the Royal Palace and less from the riverside promenade along Sisowath Quay. Just say "Wat Phnom" to your tuk-tuk or motodop driver. The ride from most central guesthouses is short and cheap. It's also a natural stop if you're walking the river from the Night Market up toward the French Quarter, since it sits roughly midway between the two.
 
 ## When to go
 

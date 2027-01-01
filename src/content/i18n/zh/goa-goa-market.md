@@ -7,7 +7,7 @@ description: 果阿市场（Goa Market），本地人更常叫它"市政市场"�
 quickAnswer: 果阿市场，本地人更常叫它"市政市场"，是帕纳吉市中心Rua Heliodoro Salgado街边上的一处日常果蔬、香料和海鲜市场。市场每天9:00-21:00营业，工作日9点到11点这段时间人最少，比起下午5点到8点的晚高峰要清静得多。逛一逛大概花45分钟到1小时就够了，建议步行前往——周边巷子窄，停车也不方便。
 faq:
   - q: 如何前往帕纳吉的果阿市场（Goa Market）？
-    a: 它位于Rua Heliodoro Salgado街上，紧邻帕纳吉市中心的旧市政市场（Municipal Market）建筑。从曼多维河滨（Mandovi riverfront）或教堂广场（Church Square）步行即可到达，任何出租车或人力车司机都会认得“Municipal Market”这个名字。
+    a: 它位于Rua Heliodoro Salgado街上，紧邻帕纳吉市中心的旧市政市场（Municipal Market）建筑。从曼多维河滨（Mandovi riverfront）或教堂广场（Church Square）步行即可到达，任何出租车或机动三轮车司机都会认得“Municipal Market”这个名字。
   - q: 营业时间是几点到几点？
     a: 每天上午9点到晚上9点营业，全年无休，不用担心闭市日的问题。
   - q: 什么时候去人最少？
@@ -28,7 +28,7 @@ faq:
 
 市场位于Rua Heliodoro Salgado街上，紧挨着老市政市场大楼，就在帕纳吉市中心。
 
-如果你住在曼多维河滨或教堂广场附近，步行10到15分钟就能到。人力三轮车和出租车司机都管这里叫"市政市场"——问路时最好用这个名字，而不是"果阿市场"。
+如果你住在曼多维河滨或教堂广场附近，步行10到15分钟就能到。机动三轮车和出租车司机都管这里叫"市政市场"——问路时最好用这个名字，而不是"果阿市场"。
 
 - 附近地标：圣母无原罪始胎堂（Our Lady of the Immaculate Conception Church），步行约10分钟
 - 停车：附近车位非常有限，步行或让车在路边放你下车会更省心

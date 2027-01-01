@@ -62,7 +62,7 @@ tags:
 quickAnswer: Suncheon Bay National Garden is a sprawling, themed-garden complex in Suncheon, in South Korea's south-west, best paired with a walk or shuttle-cart ride out to the neighboring Suncheon Bay Wetland Reserve. It's open from 9am to 8pm except on the last Monday of each month, with last entry at 7pm. Weekends get busy from 11am to 6pm, but if you're already inside, the last hour from 7pm to 8pm is noticeably calmer. Budget two to three hours for the garden alone, or half a day or more if you're combining it with the wetland's reed fields and observatory hill.
 faq:
   - q: How do I get to Suncheon Bay National Garden without a car?
-    a: Take a KTX or regional train to Suncheon Station, then a local city bus or taxi (roughly 20–30 minutes) directly to the garden's main entrance.
+    a: Take a KTX or regional train to Suncheon Station, then a local city bus or taxi directly to the garden, about 2 km south of the station.
   - q: How long should I plan for a visit?
     a: Two to three hours covers the garden's main zones; allow a half day or more if you're also walking or shuttling over to the adjoining Suncheon Bay Wetland Reserve.
   - q: When is the quietest time to visit?
@@ -86,7 +86,7 @@ In spring the tulip and rapeseed fields dominate; by summer it's roses and dense
 
 ## Getting there
 
-The garden sits at 47 Gukgajeongwon1ho-gil, on the western edge of Suncheon, about a 20–30 minute bus or taxi ride from Suncheon Station (KTX and regional trains connect here from Seoul, Yeosu, and Gwangju). Local city buses run directly to the garden's main gate from the station area; a taxi is the easier option if you're short on time or traveling with kids.
+The garden sits at 47 Gukgajeongwon1ho-gil, on the southern edge of the city centre, about 2 km south of Suncheon Station and a short bus or taxi ride away (KTX and regional trains connect here from Seoul, Yeosu, and Gwangju). Local city buses run directly to the garden's main gate from the station area; a taxi is the easier option if you're short on time or traveling with kids.
 
 Once you're at the entrance plaza, the complex is walkable, though it's genuinely big. Allow real time just for crossing between zones, or use the internal shuttle/tram that loops through the grounds.
 

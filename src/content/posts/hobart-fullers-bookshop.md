@@ -63,7 +63,7 @@ faq:
   - q: What are Fullers Bookshop's opening hours?
     a: It opens 8:30am–5:30pm Monday to Friday, 9am–5pm Saturday and 10am–4pm Sunday. It opens 10am–4pm on public holidays but closes on Good Friday, Anzac Day, Christmas Day and New Year's Day. Hours can change, so check before you go.
   - q: How do I get to Fullers Bookshop?
-    a: It's at 131 Collins St in Hobart's CBD, one block north of Franklin Square and a few minutes from the Elizabeth Street Mall. Metro Tasmania buses stop along Elizabeth Street, and Salamanca Place is about a 10–15 minute walk away.
+    a: It's at 131 Collins St in Hobart's CBD, about five minutes' walk west of Franklin Square and a few minutes from the Elizabeth Street Mall. Metro Tasmania buses stop along Elizabeth Street, and Salamanca Place is about a 10–15 minute walk away.
   - q: How long should I spend there?
     a: Allow 30 minutes for a quick browse and up to an hour if you want recommendations from staff or a proper look through the shelves.
   - q: What is nearby?
@@ -83,7 +83,7 @@ That is the appeal of Fullers Bookshop at number 131. You step off an ordinary c
 
 Hobart's centre is small enough to cover on foot, and Fullers sits right in the middle of it.
 
-- **From Franklin Square:** walk one block north from Macquarie Street to Collins Street.
+- **From Franklin Square:** about five minutes on foot. Walk one block up from Macquarie Street to Collins Street, then follow Collins Street southwest.
 - **From the Elizabeth Street Mall:** a few minutes' walk; Collins Street crosses the mall's southern end.
 - **From Salamanca Place or Constitution Dock:** allow roughly 10–15 minutes uphill through the CBD.
 - **By bus:** Metro Tasmania services stop along Elizabeth Street, a short walk away.
@@ -119,7 +119,7 @@ A weekday morning works well. Arrive close to 9am, have the shelves mostly to yo
 
 The streets around Fullers hold a lot of Hobart's older city within a few blocks.
 
-- **Franklin Square:** a block south, with lawns and big old trees, and a good place to open your new book.
+- **Franklin Square:** about five minutes' walk east, with lawns and big old trees, and a good place to open your new book.
 - **Tasmanian Museum and Art Gallery:** down toward the waterfront, for the island's natural and Aboriginal history.
 - **Salamanca Place:** a row of Georgian sandstone warehouses, now shops, galleries and cafés.
 - **Constitution Dock:** fishing boats and the harbour, a short walk on from the museum.

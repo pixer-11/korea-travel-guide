@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-merdeka-square
-srcHash: 'fc218182cc5a'
+srcHash: 'ac04c3d2bf53'
 title: 'Merdeka Square: guía de viaje de Kuala Lumpur'
 description: La Plaza Merdeka es una amplia explanada tan verde como un campo de críquet, situada en el corazón colonial de Kuala Lumpur y presidida por un mástil de 95 metros. En esta plaza se arrió la bandera británica y se izó la de Malaya en 1957.
 quickAnswer: En el corazón colonial de Kuala Lumpur se extiende la Plaza Merdeka, una amplia explanada tan verde como un campo de críquet, presidida por un mástil de 95 metros. En esta plaza se arrió la bandera británica y se izó la de Malaya en 1957. Se puede recorrer libremente las 24 horas del día y la entrada es gratuita. Conviene ir entre las 7 y las 9 de la mañana para disfrutar casi en soledad del césped y del telón de fondo del Royal Selangor Club, de estilo Tudor, ya que por la tarde y noche —sobre todo entre las 16:00 y las 23:00 los fines de semana— se llena de gente. Se puede combinar la visita con el Edificio Sultan Abdul Samad y la Mezquita Jamek (Masjid Jamek), ambos a poca distancia caminando.
@@ -36,7 +36,7 @@ Justo al norte de la plaza, la Mezquita Jamek (Masjid Jamek), la más antigua de
 
 ## Cómo llegar
 
-La forma más sencilla es bajar en la estación de LRT Masjid Jamek (líneas Kelana Jaya y Ampang/Sri Petaling): hay que tomar la salida señalizada hacia Dataran Merdeka, y en un par de minutos ya se está en el borde de la plaza. También paran cerca la estación de LRT Pasar Seni y el autobús turístico KL Hop-On Hop-Off. Desde las Torres Petronas o Bukit Bintang, se puede llegar caminando sin problema en 20-25 minutos por Jalan Tun Perak, pasando junto a antiguas casas-tienda y puestos de comida callejera.
+La forma más sencilla es bajar en la estación de LRT Masjid Jamek (líneas Kelana Jaya y Ampang/Sri Petaling): hay que tomar la salida señalizada hacia Dataran Merdeka, y en un par de minutos ya se está en el borde de la plaza. También paran cerca la estación de LRT Pasar Seni y el autobús turístico KL Hop-On Hop-Off. Desde las Torres Petronas o Bukit Bintang, se puede llegar caminando en 30-40 minutos, con el último tramo por Jalan Tun Perak, pasando junto a antiguas casas-tienda y puestos de comida callejera.
 
 ## Cuándo ir
 

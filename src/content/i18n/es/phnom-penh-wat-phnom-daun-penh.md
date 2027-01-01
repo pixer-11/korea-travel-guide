@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phnom-penh-wat-phnom-daun-penh
-srcHash: 'd54d22dd7f59'
+srcHash: '40a635bd5bcb'
 title: 'Wat Phnom Daun Penh: Guía de viaje de Phnom Penh (4,4★)'
 description: 'Wat Phnom Daun Penh es el templo sobre la colina que da nombre a Phnom Penh, ubicado en un pequeño montículo en el extremo norte de la cuadrícula urbana junto al río. 4,4★ (9.667 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Wat Phnom Daun Penh es el templo sobre la colina que da nombre a Phnom Penh, ubicado en un pequeño montículo en el extremo norte de la cuadrícula urbana junto al río. Abre todos los días de 7:00 a 19:00, y el momento más tranquilo es entre las 7:00 y las 9:00, antes de que lleguen los grupos turísticos y los monos; conviene evitar el horario de 17:00 a 19:00 los fines de semana, cuando hay más afluencia. Conviene reservar entre 45 minutos y una hora, además de una pequeña tarifa de entrada para visitantes extranjeros.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Entre semana, el tramo más tranquilo va de 7:00 a 8:00; los fines de semana esa ventana se amplía un poco, hasta las 9:00. Conviene evitar las tardes de fin de semana entre las 17:00 y las 19:00, que es cuando hay más gente.
   - q: ¿Cómo se llega a Wat Phnom desde la ribera del río?
-    a: 'Se puede caminar entre 15 y 20 minutos desde el Palacio Real o desde Sisowath Quay, o tomar un tuk-tuk corto y económico: los conductores lo conocen simplemente como ''Wat Phnom''.'
+    a: 'Son unos 25 minutos a pie desde el Palacio Real y menos desde el extremo norte de Sisowath Quay, o un trayecto corto y económico en tuk-tuk: los conductores lo conocen simplemente como ''Wat Phnom''.'
   - q: ¿Cuánto tiempo hay que planear para la visita?
     a: La mayoría de los visitantes dedica entre 45 minutos y una hora, tiempo suficiente para subir las escaleras, recorrer el vihara principal, ver la estupa real y disfrutar de las vistas.
   - q: ¿Hay tarifa de entrada?
@@ -38,7 +38,7 @@ Solo por las vistas ya merece la pena subir a la colina, incluso sin contar los 
 
 ## Cómo llegar
 
-Wat Phnom se encuentra en lo alto del bulevar Norodom, a un cómodo paseo de 15 a 20 minutos desde el Palacio Real o desde el paseo ribereño de Sisowath Quay. Basta con decirle "Wat Phnom" al conductor del tuk-tuk o de la moto-taxi. El trayecto desde la mayoría de los alojamientos del centro es corto y económico.
+Wat Phnom se encuentra en lo alto del bulevar Norodom, a unos 25 minutos a pie del Palacio Real y más cerca aún del paseo ribereño de Sisowath Quay. Basta con decirle "Wat Phnom" al conductor del tuk-tuk o de la moto-taxi. El trayecto desde la mayoría de los alojamientos del centro es corto y económico.
 
 También es una parada natural si se recorre a pie la orilla del río desde el Mercado Nocturno hacia el Barrio Francés, ya que queda casi a medio camino entre ambos.
 

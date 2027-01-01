@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: fujairah-al-meshwar-restaurant
-srcHash: '0e556d60d4e3'
+srcHash: 'f00272e0fe8e'
 title: Al Meshwar餐厅：在富查伊拉吃什么、去哪吃
 description: Al Meshwar是一家生意兴隆、朴实无华的黎巴嫩烤肉餐厅，位于富查伊拉市（Fujairah City）Hamad Bin Abdulla Road上，紧邻富查伊拉城市中心购物中心（Fujairah City Centre mall）——是品尝混合烤肉、沙威玛和开胃小菜的实惠之选。
 quickAnswer: Al Meshwar是一家生意兴隆、朴实无华的黎巴嫩烤肉餐厅，位于富查伊拉市（Fujairah City）Hamad Bin Abdulla Road上，紧邻富查伊拉城市中心购物中心（Fujairah City Centre mall）——无论是混合烤肉、沙威玛还是开胃小菜（mezze），价格都很实惠（评分4.1，评论数超过3600条）。建议选在午餐或晚餐早段前往，以避开晚间高峰人潮，点烤肉和新鲜的开胃小菜。这正是这家店人气长盛不衰的原因。
@@ -15,7 +15,7 @@ faq:
   - q: 在这里用餐大概需要多长时间？
     a: 一顿包含开胃小菜和烤肉拼盘的正常用餐，大约需要45分钟到1小时，如果只是买份沙威玛带走，会更快。
   - q: 餐厅附近还有什么景点？
-    a: 富查伊拉城市中心购物中心（Fujairah City Centre mall）就在附近，此外富查伊拉城堡（Fujairah Fort）、富查伊拉博物馆（Fujairah Museum）、比迪亚清真寺（Al Bidyah Mosque）和富查伊拉海滨长廊（Fujairah Corniche）都很容易与这顿饭安排在一起。
+    a: 富查伊拉城市中心购物中心（Fujairah City Centre mall）就在附近，此外富查伊拉城堡（Fujairah Fort）、富查伊拉博物馆（Fujairah Museum）和富查伊拉海滨长廊（Fujairah Corniche）都很容易与这顿饭安排在一起。比迪亚清真寺（Al Bidyah Mosque）稍远，要沿海岸往北约40公里。
 ---
 
 ## 为什么值得一去
@@ -44,4 +44,4 @@ Al Meshwar在富查伊拉家喻户晓，并非什么隐秘发现，所以聪明�
 
 ## 顺路可去的周边景点
 
-富查伊拉城市中心购物中心（Fujairah City Centre mall）步行或开车都很近，饭后可以去购物或吹吹空调、休息片刻。喜欢历史文化的游客可以把行程和富查伊拉博物馆（Fujairah Museum）或富查伊拉城堡（Fujairah Fort）结合起来，两者都在市区内；也可以稍微远一点，前往被认为是阿联酋最古老的清真寺之一的比迪亚清真寺（Al Bidyah Mosque）。晚饭后，富查伊拉海滨长廊（Fujairah Corniche）也是散步的自然延伸之选。
+富查伊拉城市中心购物中心（Fujairah City Centre mall）步行或开车都很近，饭后可以去购物或吹吹空调、休息片刻。喜欢历史文化的游客可以把行程和富查伊拉博物馆（Fujairah Museum）或富查伊拉城堡（Fujairah Fort）结合起来，两者都在市区内；也可以沿海岸往北开约40公里，前往被认为是阿联酋最古老的清真寺之一的比迪亚清真寺（Al Bidyah Mosque）。晚饭后，富查伊拉海滨长廊（Fujairah Corniche）也是散步的自然延伸之选。

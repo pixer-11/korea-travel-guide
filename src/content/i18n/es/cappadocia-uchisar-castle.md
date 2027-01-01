@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cappadocia-uchisar-castle
-srcHash: '52f6bef6c257'
+srcHash: '94a0cd005d57'
 title: 'Castillo de Uchisar: guía de viaje de Capadocia (4,6★)'
 description: 'El castillo de Uchisar es el punto natural más alto de Capadocia, una ciudadela rocosa horadada como un panal en el pueblo de Uçhisar, abierta todos los días de 7:00 a 21:00, con vistas panorámicas sobre el Valle de las Palomas y Göreme. 4,6★ (33.333 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El castillo de Uchisar es el punto natural más alto de Capadocia: una ciudadela rocosa horadada como un panal en el pueblo de Uçhisar, abierta todos los días de 7:00 a 21:00, con vistas panorámicas sobre el Valle de las Palomas y Göreme. Conviene reservar entre 45 y 60 minutos para la subida y la plataforma de observación. Los fines de semana se llena de gente entre las 10:00 y las 19:00, así que lo mejor es ir a primera hora de la mañana o en la última hora antes del cierre.'
@@ -39,7 +39,7 @@ Reserve un mínimo de 45 minutos, o cerca de una hora si quiere detenerse en la 
 
 ## Cómo llegar
 
-Uçhisar se encuentra a unos 7 km de Göreme y a 3 km de Nevşehir, y se llega fácilmente en dolmuş (minibús local), en taxi o en coche de alquiler.
+Uçhisar se encuentra a unos 4 km de Göreme y a 7 km de Nevşehir, y se llega fácilmente en dolmuş (minibús local), en taxi o en coche de alquiler.
 
 La mayoría de los tours en globo aerostático de Capadocia sobrevuelan el castillo al amanecer, por lo que es posible verlo desde el aire antes incluso de pisarlo. Si se aloja en Göreme, un dolmuş o un breve trayecto en taxi lo llevará a la plaza principal de Uçhisar en menos de 15 minutos, y desde allí la entrada del castillo queda a un corto paseo cuesta arriba.
 

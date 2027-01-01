@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kuala-lumpur-merdeka-square
-srcHash: 'fc218182cc5a'
+srcHash: 'ac04c3d2bf53'
 title: 默迪卡广场：吉隆坡旅行指南
 description: 默迪卡广场位于吉隆坡殖民时代的核心区，广场宽阔，草坪如板球场般翠绿，一根95米高的旗杆格外醒目。1957年，英国国旗在这座广场降下，马来亚国旗在这里升起。
 quickAnswer: 默迪卡广场（Merdeka Square）位于吉隆坡殖民时代的核心区，广场宽阔，草坪如板球场般翠绿，一根95米高的旗杆格外醒目。1957年，英国国旗（Union Jack）在这座广场降下，马来亚国旗在这里升起。广场全天24小时开放，免费进入；建议在早上7点到9点前往，此时草坪和背后仿都铎风格的雪兰莪皇家俱乐部（Royal Selangor Club）几乎无人打扰，因为下午和傍晚（尤其是周末的下午4点到晚上11点）人潮汹涌。不妨将行程与近在咫尺的苏丹阿都沙末大厦（Sultan Abdul Samad Building）和加米清真寺（Masjid Jamek）安排在一起。
@@ -34,7 +34,7 @@ faq:
 
 ## 如何抵达
 
-最便捷的方式是乘坐轻快铁（LRT）到加米清真寺站（Masjid Jamek，格拉那再也线Kelana Jaya和安邦/斯里白灵Ampang/Sri Petaling线）——从标有"默迪卡广场"（Dataran Merdeka）指示牌的出口出站，几分钟内便可抵达广场边缘。巴刹艺术轻快铁站（Pasar Seni LRT）和吉隆坡观光巴士（KL Hop-On Hop-Off）也在附近设有站点。如果你是从双子塔（Petronas Towers）或武吉免登（Bukit Bintang）出发，沿着敦拉萨路（Jalan Tun Perak）步行20到25分钟即可到达，途中会经过古老的店屋和街头小吃摊。
+最便捷的方式是乘坐轻快铁（LRT）到加米清真寺站（Masjid Jamek，格拉那再也线Kelana Jaya和安邦/斯里白灵Ampang/Sri Petaling线）——从标有"默迪卡广场"（Dataran Merdeka）指示牌的出口出站，几分钟内便可抵达广场边缘。巴刹艺术轻快铁站（Pasar Seni LRT）和吉隆坡观光巴士（KL Hop-On Hop-Off）也在附近设有站点。如果你是从双子塔（Petronas Towers）或武吉免登（Bukit Bintang）出发，步行约30到40分钟可到，最后一段走敦霹雳路（Jalan Tun Perak），途中会经过古老的店屋和街头小吃摊。
 
 ## 何时前往
 

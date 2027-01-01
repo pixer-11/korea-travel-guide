@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chiang-rai-mae-fah-luang-garden
-srcHash: 'ecc21c363646'
+srcHash: '3113760381aa'
 title: 'Jardín Mae Fah Luang: guía de viaje de Chiang Rai (4,7★)'
 description: 'El Jardín Mae Fah Luang, en la zona de Doi Tung de Chiang Rai, es un jardín botánico escalonado en la ladera de la montaña que conviene visitar en la estación fresca (de noviembre a febrero), cuando los parterres alcanzan su máximo esplendor. 4,7★ (1.057 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Jardín Mae Fah Luang, en la zona de Doi Tung de Chiang Rai, es un jardín botánico escalonado en la ladera de la montaña que conviene visitar en la estación fresca (de noviembre a febrero), cuando los parterres están en plena floración. Abre todos los días de 8:00 a 17:00 y, como todavía pasa bastante desapercibido para la mayoría de los turistas, incluso las mañanas de fin de semana rara vez se sienten concurridas. Calcule entre 45 minutos y una hora, y combine la visita con la cercana Villa Real de Doi Tung, ya que ambas se encuentran en la misma carretera de montaña.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Hay mucha gente?
     a: Todavía pasa bastante desapercibido en comparación con los templos de Chiang Rai, así que incluso los fines de semana suelen sentirse tranquilos. Llegar por la mañana también permite evitar el calor del mediodía en las terrazas al aire libre.
   - q: ¿Se puede combinar con otros lugares de interés en Doi Tung?
-    a: Sí. El jardín se encuentra dentro del mismo complejo de la Villa Real de Doi Tung, y muchos visitantes añaden también el cercano Museo del Opio (Hall of Opium) para completar una media jornada en la montaña.
+    a: Sí. El jardín se encuentra dentro del mismo complejo de la Villa Real de Doi Tung, y con el Hall of Inspiration, otro de los principales atractivos de Doi Tung, se completa una media jornada en la montaña.
 ---
 
 La mayoría de los viajeros que suben a Doi Tung van directamente a la villa real o al mercado de Mae Sai, y pasan de largo junto a una ladera escalonada que la Fundación Mae Fah Luang lleva décadas replantando. Se trata del Jardín Mae Fah Luang, un jardín botánico en pendiente construido en una hondonada de la montaña a unos 1.200 metros de altitud, con la frescura suficiente para que prosperen aquí flores de clima templado que no podrían crecer en las tierras bajas de Chiang Rai.
@@ -34,7 +34,7 @@ Si se visita fuera de ese periodo, por ejemplo en abril o mayo, todavía se encu
 
 ## Cómo llegar y cómo organizar la visita
 
-El jardín se encuentra dentro del complejo de la Villa Real de Doi Tung, a aproximadamente una hora en coche al norte de la ciudad de Chiang Rai, por la carretera de montaña hacia Mae Sai. La mayoría de los visitantes llega en coche de alquiler, en moto o como parte de una excursión de un día a Doi Tung que también incluye la villa y el Museo del Opio (Hall of Opium).
+El jardín se encuentra dentro del complejo de la Villa Real de Doi Tung, a aproximadamente una hora en coche al norte de la ciudad de Chiang Rai, por la carretera de montaña hacia Mae Sai. La mayoría de los visitantes llega en coche de alquiler, en moto o como parte de una excursión de un día a Doi Tung que también incluye la villa.
 
 - El horario de apertura es de 8:00 a 17:00 todos los días de la semana.
 - Calcule entre 45 minutos y una hora para recorrer el jardín en sí.
@@ -51,7 +51,7 @@ Dentro del jardín no hay un servicio de comida evidente, así que conviene trat
 
 ## Etiqueta y notas prácticas
 
-Las entradas suelen comprarse en una taquilla cercana al complejo de la villa, y no directamente en la puerta del jardín; el personal puede indicar la entrada combinada correcta si también se visita la villa o el Museo del Opio. Los precios y las condiciones exactas de venta de entradas cambian de vez en cuando, así que conviene confirmar las tarifas vigentes in situ en lugar de fiarse de publicaciones antiguas en internet.
+Las entradas suelen comprarse en una taquilla cercana al complejo de la villa, y no directamente en la puerta del jardín; el personal puede indicar la entrada combinada correcta si también se visita la villa o el Hall of Inspiration. Los precios y las condiciones exactas de venta de entradas cambian de vez en cuando, así que conviene confirmar las tarifas vigentes in situ en lugar de fiarse de publicaciones antiguas en internet.
 
 Como en la mayoría de los sitios de proyectos reales tailandeses, se agradece vestir con recato, y conviene recordar que se trata de un proyecto de conservación gestionado por una fundación y no de un parque municipal: los senderos y los parterres se mantienen a diario, por lo que se desaconseja pisar las zonas plantadas para hacer fotos. Por lo demás, la fotografía no tiene restricciones y de hecho se anima a practicarla, especialmente desde la terraza superior mirando hacia el estanque.
 

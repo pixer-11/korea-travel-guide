@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: new-delhi-india-gate
-srcHash: 'ed4556a3373c'
+srcHash: '909df1a8cd08'
 title: 'India Gate: Guía de viaje de Nueva Delhi'
 description: India Gate es el monumento de guerra de arenisca de 42 metros de Nueva Delhi en Kartavya Path, que se ve mejor al atardecer o después del anochecer, cuando se encienden las fuentes y los reflectores y baja el calor.
 quickAnswer: India Gate es el monumento de guerra de arenisca de 42 metros de Nueva Delhi en Kartavya Path, que se ve mejor al atardecer o después del anochecer, cuando se encienden las fuentes y los reflectores y baja el calor. Está abierto las 24 horas todos los días, aunque algunas zonas quedan cerradas al público al anochecer. Las noches de fin de semana son las más concurridas, así que, para tener más espacio, ve a primera hora de la mañana, o entre semana después de las 20:00. Calcula entre 45 minutos y una hora, más si te quedas un rato en el césped.
 faq:
   - q: ¿Cómo llego a India Gate en metro?
-    a: Toma la Línea Amarilla o la Línea Violeta hasta la estación Central Secretariat y camina unos 15-20 minutos, o toma un breve viaje en auto-rickshaw. Khan Market, en la Línea Violeta, y Supreme Court, en la Línea Azul, son alternativas a unos 2 km de distancia.
+    a: Toma la Línea Amarilla o la Línea Violeta hasta la estación Central Secretariat y camina unos 20-25 minutos, o toma un breve viaje en auto-rickshaw. Khan Market, en la Línea Violeta, y Supreme Court, en la Línea Azul, son alternativas a unos 2 km de distancia.
   - q: ¿Se paga entrada para visitar India Gate?
     a: No, es un monumento público abierto las 24 horas todos los días, aunque algunas zonas quedan cerradas al público al anochecer. Ten cuidado con cualquiera que te ofrezca vender entradas.
   - q: ¿Cuánto tiempo debería dedicarle?
@@ -26,7 +26,7 @@ El 21 de enero de 2022, la llama Amar Jawan Jyoti que ardía bajo el arco se uni
 
 ## Cómo llegar
 
-La estación de metro más cercana es Central Secretariat, en las Líneas Amarilla y Violeta, a unos 15-20 minutos a pie, o puedes tomar un auto-rickshaw para recorrer el resto del trayecto por unas pocas rupias. Otras opciones son Khan Market, en la Línea Violeta, y Supreme Court, en la Línea Azul, ambas a unos 2 km. Desde cualquiera de ellas, solo queda un breve trayecto en auto-rickshaw o e-rickshaw.
+La estación de metro más cercana es Central Secretariat, en las Líneas Amarilla y Violeta, a unos 20-25 minutos a pie, o puedes tomar un auto-rickshaw para recorrer el resto del trayecto por unas pocas rupias. Otras opciones son Khan Market, en la Línea Violeta, y Supreme Court, en la Línea Azul, ambas a unos 2 km. Desde cualquiera de ellas, solo queda un breve trayecto en auto-rickshaw o e-rickshaw.
 
 Dado el tráfico de Delhi y la enorme extensión del césped circundante, la mayoría de los visitantes considera que un taxi o auto-rickshaw que los deje justo en la rotonda es la opción menos complicada, especialmente por la noche, cuando la zona se cierra a los vehículos privados para permitir el acceso peatonal.
 

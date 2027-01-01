@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: kuala-lumpur-merdeka-square
-srcHash: 'fc218182cc5a'
+srcHash: 'ac04c3d2bf53'
 title: '메르데카 광장: 쿠알라룸푸르 여행 가이드'
 description: 메르데카 광장(Merdeka Square)은 식민지 시대 쿠알라룸푸르 중심부에 자리한 크리켓 구장처럼 넓고 푸른 잔디 광장으로, 높이 95미터의 국기 게양대가 눈길을 끕니다. 1957년 이 광장에서 유니언잭이 내려가고 말라야의 국기가 게양되었습니다.
 quickAnswer: 메르데카 광장(Merdeka Square)은 식민지 시대 쿠알라룸푸르 중심부에 자리한 크리켓 구장처럼 넓고 푸른 잔디 광장으로, 높이 95미터의 국기 게양대가 눈길을 끕니다. 1957년 이 광장에서 유니언잭이 내려가고 말라야의 국기가 게양되었습니다. 24시간 개방되며 무료로 걸어 다닐 수 있고, 오전 7시에서 9시 사이에 방문하면 잔디밭과 모크 튜더 양식의 로열 슬랑오르 클럽(Royal Selangor Club)을 배경으로 거의 혼자만의 시간을 즐길 수 있습니다. 오후와 저녁(특히 주말 오후 4시~밤 11시)에는 인파가 몰리니 참고하세요. 술탄 압둘 사마드 빌딩(Sultan Abdul Samad Building)과 마스지드 자멕(Masjid Jamek)이 모두 도보로 가까운 거리에 있으니 함께 둘러보기 좋습니다.
@@ -32,7 +32,7 @@ LRT 계단을 올라와 길을 건너면 갑자기 도시가 활짝 열립니다
 
 ## 가는 방법
 
-가장 쉬운 방법은 마스지드 자멕(Masjid Jamek) LRT역(Kelana Jaya 노선 및 Ampang/Sri Petaling 노선)을 이용하는 것입니다. 다타란 메르데카(Dataran Merdeka) 표지판이 있는 출구로 나오면 몇 분 안에 광장 가장자리에 도착합니다. 파사르 세니(Pasar Seni) LRT역과 쿠알라룸푸르 홉온홉오프(KL Hop-On Hop-Off) 버스도 인근에 정차합니다. 페트로나스 트윈타워(Petronas Towers)나 부킷 빈탕(Bukit Bintang)에서 온다면 잘란 툰 페락(Jalan Tun Perak)을 따라 20\~25분 정도 걸으면 되는데, 길을 따라 오래된 상점가와 길거리 음식 노점들을 지나게 됩니다.
+가장 쉬운 방법은 마스지드 자멕(Masjid Jamek) LRT역(Kelana Jaya 노선 및 Ampang/Sri Petaling 노선)을 이용하는 것입니다. 다타란 메르데카(Dataran Merdeka) 표지판이 있는 출구로 나오면 몇 분 안에 광장 가장자리에 도착합니다. 파사르 세니(Pasar Seni) LRT역과 쿠알라룸푸르 홉온홉오프(KL Hop-On Hop-Off) 버스도 인근에 정차합니다. 페트로나스 트윈타워(Petronas Towers)나 부킷 빈탕(Bukit Bintang)에서 온다면 걸어서 30\~40분쯤 걸리고 마지막 구간은 잘란 툰 페락(Jalan Tun Perak)인데, 길을 따라 오래된 상점가와 길거리 음식 노점들을 지나게 됩니다.
 
 ## 언제 가야 할까
 

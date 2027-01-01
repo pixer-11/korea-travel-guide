@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: semey-abai-museum
-srcHash: 'd8dafb259ed7'
+srcHash: '4495e182b1a7'
 title: 'Museo de Abái en Semey: guía de viaje (4.7★)'
 description: En el número 29 de la calle Qaiym Mukhamedkhanov (29 Qaiym Mukhamedkhanov St), en la ciudad kazaja de Semey, el Museo de Abái recorre la vida de Abái Kunanbáyev, poeta y pensador del siglo XIX que dio forma al kazajo escrito. Con una valoración de 4.7★ (544 reseñas), aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: En el número 29 de la calle Qaiym Mukhamedkhanov (29 Qaiym Mukhamedkhanov St), en la ciudad kazaja de Semey, el Museo de Abái recorre la vida de Abái Kunanbáyev, poeta y pensador del siglo XIX que dio forma al kazajo escrito. Abre de martes a domingo, de 10am a 1pm y de 2pm a 6pm, y cierra los lunes. Los fines de semana, la mayor afluencia se concentra de 11am a 1pm y de 2pm a 6pm, así que conviene ir de martes a viernes o llegar a la apertura de las 10am.
@@ -78,6 +78,6 @@ El Museo de Abái es solo una parada de una ruta más amplia, que se completa co
 
 - **Museo Literario-Memorial de Dostoievski:** Dostoievski cumplió aquí su destierro en la década de 1850, y el museo repasa sus años en Semipalátinsk.
 - **Casa-museo de Shakarim:** dedicada a Shakarim Kudaiberdiev, sobrino y discípulo de Abái, y también él poeta y filósofo.
-- **Monumento «Más fuerte que la muerte»:** recuerda a las víctimas de los ensayos nucleares soviéticos realizados en el cercano polígono de Semipalátinsk. Ofrece un sobrecogedor contrapunto a los lugares literarios.
+- **Monumento «Más fuerte que la muerte»:** recuerda a las víctimas de los ensayos nucleares soviéticos realizados en el polígono de Semipalátinsk, a unos 150 km al oeste de la ciudad. Ofrece un sobrecogedor contrapunto a los lugares literarios.
 
 Para tener la visión completa, dedique un día entero a una excursión hacia el sur, a **Zhidebai** y **Borili**, en las colinas de Chingistau. En Zhidebai, cerca de donde se crio Abái, se alza el complejo de mausoleos de Abái y Shakarim. Contemplar los paisajes abiertos sobre los que escribió da pleno sentido a lo que se ve en las salas de Semey.

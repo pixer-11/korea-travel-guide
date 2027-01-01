@@ -49,7 +49,7 @@ faq:
     a: They can be. Rhesus monkeys grab food, bags and sunglasses, so keep everything zipped away and don't feed them.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-01'
 ---
 
 ## Steel cables over green water
@@ -64,7 +64,7 @@ You can't walk across Lakshman Jhula. It was closed to vehicles in July 2019, af
 
 The way across is Bajrang Setu, the new bridge a few metres away. Walkers use its concrete middle lane, which is free. The glass walkways along both sides were finished but still waiting for their official opening in mid-December 2026.
 
-Ram Jhula, the next footbridge downstream, is no alternative for now. It has been shut for repairs since 25 July 2026, and by December no reopening date had been announced. People there cross on Janki Setu, a few minutes' walk further down the river.
+Ram Jhula, the next footbridge downstream, is no alternative for now. It has been shut for repairs since 25 July 2026, and by December no reopening date had been announced. People there cross on Janki Setu, about a 15-minute walk further down the river.
 
 ## Reaching Tapovan and Jonk
 

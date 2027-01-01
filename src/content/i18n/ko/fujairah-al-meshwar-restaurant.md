@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: fujairah-al-meshwar-restaurant
-srcHash: '0e556d60d4e3'
+srcHash: 'f00272e0fe8e'
 title: '알 메쉬와르 레스토랑: 푸자이라 맛집 가이드'
 description: 알 메쉬와르(Al Meshwar)는 푸자이라 시티(Fujairah City)의 하마드 빈 압둘라 로드(Hamad Bin Abdulla Road)에 위치한, 푸자이라 시티 센터(Fujairah City Centre) 몰 근처의 격식 없이 편안한 레바논식 그릴 레스토랑입니다.
 quickAnswer: 알 메쉬와르(Al Meshwar)는 푸자이라 시티(Fujairah City)의 하마드 빈 압둘라 로드(Hamad Bin Abdulla Road)에 위치한, 푸자이라 시티 센터(Fujairah City Centre) 몰 근처의 격식 없이 편안한 레바논식 그릴 레스토랑입니다. 믹스 그릴, 샤와르마, 메제를 합리적인 가격에 즐기기 좋은 곳으로(3,600건 이상의 리뷰에서 평점 4.1), 저녁 피크 시간대 혼잡을 피하려면 점심이나 이른 저녁 시간에 방문하는 것이 좋습니다. 이곳이 늘 붐비는 이유이기도 한 그릴 육류와 신선한 메제를 놓치지 마세요.
@@ -15,7 +15,7 @@ faq:
   - q: 이곳에서 얼마나 시간을 보내야 하나요?
     a: 메제와 그릴 플래터를 곁들인 일반적인 식사는 약 45분에서 1시간 정도 걸리지만, 샤와르마를 포장해 갈 경우 더 빨리 끝날 수 있습니다.
   - q: 레스토랑 근처에 또 무엇을 볼 수 있나요?
-    a: 바로 근처에 푸자이라 시티 센터(Fujairah City Centre) 몰이 있으며, 푸자이라 요새(Fujairah Fort), 푸자이라 박물관(Fujairah Museum), 알 비디야 모스크(Al Bidyah Mosque), 푸자이라 코르니쉬(Fujairah Corniche) 모두 이곳에서의 식사와 함께 손쉽게 둘러볼 수 있습니다.
+    a: 바로 근처에 푸자이라 시티 센터(Fujairah City Centre) 몰이 있으며, 푸자이라 요새(Fujairah Fort), 푸자이라 박물관(Fujairah Museum), 푸자이라 코르니쉬(Fujairah Corniche) 모두 이곳에서의 식사와 함께 손쉽게 둘러볼 수 있습니다. 알 비디야 모스크(Al Bidyah Mosque)는 해안을 따라 북쪽으로 약 40km 떨어져 있습니다.
 ---
 
 ## 방문해야 하는 이유
@@ -44,4 +44,4 @@ faq:
 
 ## 함께 둘러보기 좋은 근처 명소
 
-푸자이라 시티 센터(Fujairah City Centre) 몰은 걷거나 차로 잠깐이면 갈 수 있어, 식사 후 쇼핑을 하거나 에어컨이 나오는 실내에서 쉬어가기 좋습니다. 역사와 문화를 좋아한다면 도시 내에 있는 푸자이라 박물관(Fujairah Museum)이나 푸자이라 요새(Fujairah Fort)를 함께 둘러볼 수 있고, 조금 더 멀리 나가면 UAE에서 가장 오래된 모스크 중 하나로 여겨지는 알 비디야 모스크(Al Bidyah Mosque)도 있습니다. 저녁 식사 후 산책하기에는 푸자이라 코르니쉬(Fujairah Corniche)도 자연스럽게 곁들이기 좋은 장소입니다.
+푸자이라 시티 센터(Fujairah City Centre) 몰은 걷거나 차로 잠깐이면 갈 수 있어, 식사 후 쇼핑을 하거나 에어컨이 나오는 실내에서 쉬어가기 좋습니다. 역사와 문화를 좋아한다면 도시 내에 있는 푸자이라 박물관(Fujairah Museum)이나 푸자이라 요새(Fujairah Fort)를 함께 둘러볼 수 있고, 해안을 따라 북쪽으로 약 40km를 달리면 UAE에서 가장 오래된 모스크 중 하나로 여겨지는 알 비디야 모스크(Al Bidyah Mosque)도 있습니다. 저녁 식사 후 산책하기에는 푸자이라 코르니쉬(Fujairah Corniche)도 자연스럽게 곁들이기 좋은 장소입니다.

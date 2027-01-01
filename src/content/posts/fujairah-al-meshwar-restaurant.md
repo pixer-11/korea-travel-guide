@@ -82,9 +82,9 @@ faq:
   - q: How long should I plan to spend here?
     a: A typical meal with mezze and a grill platter takes about 45 minutes to an hour, though it can run faster if you're getting shawarma to go.
   - q: What else can I see near the restaurant?
-    a: Fujairah City Centre mall is right nearby, and Fujairah Fort, Fujairah Museum, Al Bidyah Mosque, and the Fujairah Corniche are all easy to combine with a meal here.
+    a: Fujairah City Centre mall is right nearby, and Fujairah Fort, Fujairah Museum, and the Fujairah Corniche are all easy to combine with a meal here. Al Bidyah Mosque is farther out, about 40km up the coast.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -119,5 +119,5 @@ If you want food to go, shawarma wraps travel well and are a popular takeaway op
 
 ## Nearby to pair with your visit
 
-Fujairah City Centre mall is a short walk or drive away for shopping or air-conditioned downtime after a meal. History and culture fans can combine the visit with the Fujairah Museum or Fujairah Fort, both within the city, or head slightly further to Al Bidyah Mosque, believed to be one of the oldest mosques in the UAE. The Fujairah Corniche is also a natural add-on for an evening walk after dinner.
+Fujairah City Centre mall is a short walk or drive away for shopping or air-conditioned downtime after a meal. History and culture fans can combine the visit with the Fujairah Museum or Fujairah Fort, both within the city, or drive about 40km up the coast to Al Bidyah Mosque, believed to be one of the oldest mosques in the UAE. The Fujairah Corniche is also a natural add-on for an evening walk after dinner.
 

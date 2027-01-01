@@ -66,7 +66,7 @@ faq:
     a: Pair it with the Dostoevsky Literary-Memorial Museum, the Shakarim house-museum and the Stronger Than Death nuclear-test memorial. For a long day trip, the Abai-Shakarim mausoleum complex at Zhidebai lies south in the Chingistau hills.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 
 ## A poet's town on the Irtysh
@@ -129,6 +129,6 @@ The Abai Museum is one stop on a longer trail. Pair it with these:
 
 - **Dostoevsky Literary-Memorial Museum:** Dostoevsky served out his exile here in the 1850s, and the museum covers his Semipalatinsk years.
 - **Shakarim house-museum:** dedicated to Shakarim Kudaiberdiev, Abai's nephew and student, a poet and philosopher in his own right.
-- **"Stronger Than Death" monument:** a memorial to the victims of the Soviet nuclear tests at the nearby Semipalatinsk Test Site. It's a sobering counterweight to the literary sites.
+- **"Stronger Than Death" monument:** a memorial to the victims of the Soviet nuclear tests at the Semipalatinsk Test Site, about 150 km west of the city. It's a sobering counterweight to the literary sites.
 
 For the full picture, take a long day trip south into the Chingistau hills to **Zhidebai** and **Borili**. The Abai-Shakarim mausoleum complex stands at Zhidebai, near where Abai grew up. Seeing the open country he wrote about makes the Semey galleries make sense.

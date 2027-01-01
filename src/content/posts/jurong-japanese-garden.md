@@ -86,7 +86,7 @@ The rebuilt garden has Singapore's largest water lily collection, with cascading
 
 ## Getting there
 
-The garden sits at 60 Yuan Ching Rd, on the western edge of Jurong Lake Gardens. Chinese Garden MRT station on the East–West Line puts you within a 10–15 minute walk, crossing the Chinese Garden and then a bridge to reach the Japanese Garden.
+By car, the nearest car park is the South Carpark on Japanese Garden Road. Chinese Garden MRT station on the East–West Line puts you within a 10–15 minute walk, crossing the Chinese Garden and then a bridge to reach the Japanese Garden.
 
 Driving is straightforward too: use the South Carpark on Japanese Garden Road. Give yourself extra time if you're combining both gardens, since they're separate but adjacent.
 

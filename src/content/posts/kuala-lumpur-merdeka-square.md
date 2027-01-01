@@ -67,7 +67,7 @@ faq:
     a: The Sultan Abdul Samad Building and Royal Selangor Club border the square directly, Masjid Jamek and the Klang-Gombak river confluence are a few minutes north, and central shophouse streets with food stalls lie just to the east.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 heroImage:
   url: >-
     https://fastly.4sqi.net/img/general/original/4670882_3a9xJbDDfBEOp44v_ek6hvZOgneeE5BvTGXSNSOwn4U.jpg
@@ -95,7 +95,7 @@ Just north of the square, Masjid Jamek, the city's oldest mosque, sits right at 
 
 ## Getting there
 
-The easiest approach is Masjid Jamek LRT station (Kelana Jaya and Ampang/Sri Petaling lines). Take the exit signposted for Dataran Merdeka and you'll be at the square's edge within a couple of minutes. Pasar Seni LRT and the KL Hop-On Hop-Off bus also stop nearby. If you're coming from the Petronas Towers or Bukit Bintang, it's an easy 20–25 minute walk down Jalan Tun Perak, passing old shophouses and street-food stalls along the way.
+The easiest approach is Masjid Jamek LRT station (Kelana Jaya and Ampang/Sri Petaling lines). Take the exit signposted for Dataran Merdeka and you'll be at the square's edge within a couple of minutes. Pasar Seni LRT and the KL Hop-On Hop-Off bus also stop nearby. If you're coming from the Petronas Towers or Bukit Bintang, it's a 30–40 minute walk, the last part along Jalan Tun Perak, passing old shophouses and street-food stalls along the way.
 
 ## When to go
 

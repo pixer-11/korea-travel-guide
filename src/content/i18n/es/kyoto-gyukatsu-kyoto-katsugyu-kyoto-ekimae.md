@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kyoto-gyukatsu-kyoto-katsugyu-kyoto-ekimae
-srcHash: '0dc1c828ee76'
+srcHash: '1e66873f180e'
 title: 'GYUKATSU Kyoto Katsugyu Kyoto Ekimae: dónde comer'
 description: GYUKATSU Kyoto Katsugyu Kyoto Ekimae es un especialista en gyukatsu (chuleta de ternera empanada y frita) a pocos pasos de la estación de Kioto; conviene ir a comer al mediodía, cuando las colas son más cortas.
 quickAnswer: GYUKATSU Kyoto Katsugyu Kyoto Ekimae es un especialista en gyukatsu (chuleta de ternera empanada y frita) a pocos pasos de la estación de Kioto; conviene ir a comer al mediodía, cuando las colas son más cortas. Lo mejor es pedir el menú fijo (set) y cocinar las lonchas de carne uno mismo sobre la piedra caliente de la mesa, al punto que se prefiera; el precio es medio para la ciudad. En las horas punta de comida o cena, hay que contar con entre 15 y 30 minutos de cola.
@@ -22,7 +22,7 @@ faq:
 
 El gyukatsu —un corte grueso de lomo de ternera rebozado en panko y frito muy rápido, de modo que el interior queda poco hecho— es una de las incorporaciones más recientes al repertorio de fritos japoneses, y se distingue del tonkatsu de cerdo que ya conocen la mayoría de los viajeros. Katsugyu (también escrito GYUKATSU Kyoto Katsugyu) ha construido su reputación precisamente en torno a este plato, y la sucursal de Kyoto Ekimae acumula un número inusualmente alto de reseñas (más de 17.000) con una puntuación de 4,7, una señal sólida en una ciudad saturada de restaurantes para turistas cerca de la estación.
 
-La dirección se encuentra en Maoyachō, en el distrito de Shimogyo, en el bloque denso de restaurantes e izakayas justo al norte/oeste de las salidas centrales de la estación de Kioto, un lugar cómodo para comer antes o después de hacer turismo, o justo antes de tomar el Shinkansen.
+La dirección se encuentra en Maoyachō, en el distrito de Shimogyo, en el bloque denso de restaurantes e izakayas justo al noreste de las salidas centrales de la estación de Kioto, un lugar cómodo para comer antes o después de hacer turismo, o justo antes de tomar el Shinkansen.
 
 ## Qué comer
 

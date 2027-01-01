@@ -11,7 +11,7 @@ faq:
   - q: 什么时候去人最少？
     a: 工作日上午10点到11点这段时间人流最少。要避开周末中午到下午6点，这是人最多的时段。
   - q: 怎么去城市宫殿？
-    a: 城市宫殿位于粉红之城城墙内的甘戈里市集路（Gangori Bazaar Road）上，从风之宫殿（Hawa Mahal）和简塔曼塔天文台（Jantar Mantar）步行即可到达，也可以坐人力三轮车或出租车到维伦德拉门（Virendra Pol）。
+    a: 城市宫殿位于粉红之城城墙内的甘戈里市集路（Gangori Bazaar Road）上，从风之宫殿（Hawa Mahal）和简塔曼塔天文台（Jantar Mantar）步行即可到达，也可以坐机动三轮车或出租车到维伦德拉门（Virendra Pol）。
   - q: 城市宫殿现在还是王室居所吗？
     a: 是的，其中一部分至今仍是斋浦尔王室的私人住所，其余部分则作为公共博物馆对外开放。
   - q: 附近还有什么景点可以一起游览？
@@ -26,7 +26,7 @@ faq:
 
 ## 交通与门票
 
-宫殿位于粉红之城城墙内的甘戈里市集路（Gangori Bazaar Road）上，从风之宫殿（Hawa Mahal）或简塔曼塔天文台（Jantar Mantar）步行五分钟即可到达，十分方便。乘坐人力三轮车或出租车的游客，通常会在阿提什门（Atish Pol）或维伦德拉门（Virendra Pol）下车。
+宫殿位于粉红之城城墙内的甘戈里市集路（Gangori Bazaar Road）上，从风之宫殿（Hawa Mahal）或简塔曼塔天文台（Jantar Mantar）步行五分钟即可到达，十分方便。乘坐机动三轮车或出租车的游客，通常会在阿提什门（Atish Pol）或维伦德拉门（Virendra Pol）下车。
 
 博物馆的开放时间为上午9:30到下午6:30，洒红节第二天杜兰迪节（Dhulandi）当天闭馆。下午6点停止售票。单独开设的“博物馆之夜”（Museum at Night）活动目前暂停举办。
 

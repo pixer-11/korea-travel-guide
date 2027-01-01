@@ -45,7 +45,7 @@ tags:
 quickAnswer: India Gate is New Delhi's 42-metre sandstone war memorial on Kartavya Path, best seen at sunset or after dark when the fountains and floodlights come on and the heat breaks. It's open 24 hours daily, though some areas are inaccessible after dark. Weekend evenings are busiest, so come early in the morning, or after 8pm on a weekday, for breathing room. Give it 45 minutes to an hour, longer if you linger on the lawns.
 faq:
   - q: How do I get to India Gate by metro?
-    a: Take the Yellow or Violet Line to Central Secretariat station, then walk about 15–20 minutes or grab a short auto-rickshaw ride. Khan Market on the Violet Line and Supreme Court on the Blue Line are alternatives about 2 km away.
+    a: Take the Yellow or Violet Line to Central Secretariat station, then walk about 20–25 minutes or grab a short auto-rickshaw ride. Khan Market on the Violet Line and Supreme Court on the Blue Line are alternatives about 2 km away.
   - q: Is there an entry fee for India Gate?
     a: No, it's a public monument open 24 hours daily, though some areas are inaccessible after dark. Be cautious of anyone offering to sell you tickets.
   - q: How long should I spend there?
@@ -56,7 +56,7 @@ faq:
     a: October to March offers cooler, more comfortable weather for standing outdoors; if visiting April to June, aim for early morning or after sunset to avoid the midday heat.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -67,7 +67,7 @@ The Amar Jawan Jyoti flame that burned beneath the arch was merged with the eter
 
 ## Getting there
 
-The nearest metro station is Central Secretariat on the Yellow and Violet Lines, about a 15–20 minute walk, or you can take an auto-rickshaw the rest of the way for a few rupees. Other options are Khan Market on the Violet Line and Supreme Court on the Blue Line, each roughly 2 km away, followed by a short auto or e-rickshaw ride. Given Delhi traffic and the sheer size of the surrounding lawns, most visitors find it easiest to get dropped off at the roundabout by cab or auto-rickshaw, especially in the evening when the area is closed to private cars for pedestrian access.
+The nearest metro station is Central Secretariat on the Yellow and Violet Lines, about a 20–25 minute walk, or you can take an auto-rickshaw the rest of the way for a few rupees. Other options are Khan Market on the Violet Line and Supreme Court on the Blue Line, each roughly 2 km away, followed by a short auto or e-rickshaw ride. Given Delhi traffic and the sheer size of the surrounding lawns, most visitors find it easiest to get dropped off at the roundabout by cab or auto-rickshaw, especially in the evening when the area is closed to private cars for pedestrian access.
 
 ## What to see and do
 

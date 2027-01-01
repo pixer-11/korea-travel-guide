@@ -70,7 +70,7 @@ faq:
     a: Yamashita Park and the waterfront are a 15-20 minute walk away, and Chinatown's main gates, shops, and steamed-bun stalls are all within a few minutes on foot for an after-dinner stroll.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Manchinro matters in Chinatown
@@ -93,7 +93,7 @@ If you're a party of two, you'll still feel the room's scale; it's worth coming 
 
 ## Getting there
 
-Manchinro sits at 153 Yamashitacho, right in the working core of Chinatown, a few minutes' walk from the Zenrinmon and Chojumon gates. The nearest train station is Ishikawacho on the JR Negishi Line. Take the Chinatown exit and it's roughly a 7-8 minute walk north into the district. If you're coming from Minato Mirai or the waterfront, it's an easy 15-20 minute walk past Yamashita Park, which pairs naturally with a Chinatown meal as a pre- or post-dinner stroll along the bay.
+Manchinro sits at 153 Yamashitacho, right in the working core of Chinatown, a few minutes' walk from the Zenrinmon and Chojumon gates. The nearest train station is Ishikawacho on the JR Negishi Line. Take the Chinatown exit and it's roughly a 7-8 minute walk north into the district. Along the waterfront it's about 15-20 minutes on foot from the Red Brick Warehouse, or 30 minutes from Minato Mirai, past Yamashita Park, which pairs naturally with a Chinatown meal as a pre- or post-dinner stroll along the bay.
 
 ## When to go
 

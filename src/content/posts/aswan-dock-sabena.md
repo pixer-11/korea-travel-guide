@@ -1,6 +1,6 @@
 ---
 title: "Dock Sabena: Aswan Travel Guide (4.4★)"
-description: Dock Sabena is a small Nile marina in Abu al-Rish Qibli, on the east bank just south of central Aswan, and it's open 24 hours. 4.4★ (159 reviews). What visitors say, hours, and tips.
+description: Dock Sabena is a small Nile marina in Abu al-Rish Qibli, on the east bank just north of central Aswan, and it's open 24 hours. 4.4★ (159 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Aswan"
 category: "attraction"
@@ -58,33 +58,33 @@ place:
 tags:
   - "aswan"
   - "waterfront"
-quickAnswer: Dock Sabena is a small Nile marina in Abu al-Rish Qibli, on the east bank just south of central Aswan, and it's open 24 hours. It's quietest between 7am and 10am on both weekdays and weekends. Avoid weekend evenings from 9pm to 11pm, when it's usually at its busiest.
+quickAnswer: Dock Sabena is a small Nile marina in Abu al-Rish Qibli, on the east bank just north of central Aswan, and it's open 24 hours. It's quietest between 7am and 10am on both weekdays and weekends. Avoid weekend evenings from 9pm to 11pm, when it's usually at its busiest.
 faq:
   - q: When is the quietest time to visit Dock Sabena?
     a: It's usually quietest between 7am and 10am, on weekdays and weekends alike. The busiest stretch is weekend evenings from 9pm to 11pm, so avoid those hours if you can.
   - q: How do I get to Dock Sabena from central Aswan?
-    a: Take a taxi south from the Corniche to Abu al-Rish Qibli. Show the driver the address or the plus code 4V4X+9VQ, and agree the fare before you set off.
+    a: Take a taxi north from the Corniche to Abu al-Rish Qibli. The dock is less than a kilometre north of Aswan railway station. Show the driver the address or the plus code 4V4X+9VQ, and agree the fare before you set off.
   - q: Is Dock Sabena open at night?
     a: It's open day and night. In practice, access depends on the gate staff and on boat schedules, so carry your passport and know which boat you're going to.
   - q: What can I see near Dock Sabena?
-    a: Philae Temple, the Old Aswan Dam and the Unfinished Obelisk are all a short drive away. The Nubian Museum and the Corniche are back toward the city centre.
+    a: The Corniche is just to the south. The Nubian Museum and the Unfinished Obelisk are on the far side of the city centre, about 3 km away, and the Old Aswan Dam and Philae Temple are about 10 km south.
   - q: How long should I plan to spend there?
     a: Allow 30 to 60 minutes if you're just watching the river or boarding a boat. Combine it with Philae or the Old Dam to fill a morning.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-01'
 ---
 ## A working edge of the Nile
 
 Dock Sabena isn't a sight in the usual sense. It's a marina, a stretch of riverbank where boats tie up and passengers step on and off. You come here to board something, meet someone, or watch the river do its daily work.
 
-It sits in Abu al-Rish Qibli, a district on the east bank south of Aswan's Corniche. Downtown has the hotel terraces and souvenir stalls, and this stretch has neither. Moorings along this part of the river typically handle cruise boats, motor launches and the occasional felucca, and the water carries the slow traffic of the upper Nile.
+It sits in Abu al-Rish Qibli, a district on the east bank north of Aswan's city centre. Downtown has the hotel terraces and souvenir stalls, and this stretch has neither. Moorings along this part of the river typically handle cruise boats, motor launches and the occasional felucca, and the water carries the slow traffic of the upper Nile.
 
 It's still under the radar. Few travellers have heard of it, and fewer have reviewed it, although the people who do review it rate it consistently well.
 
-## Getting down to Abu al-Rish
+## Getting to Abu al-Rish
 
-Plan on a taxi. The dock is a few kilometres south of the Corniche, too far for a comfortable walk in Aswan's heat. Give the driver the address or the plus code **4V4X+9VQ**, and keep a map pin open on your phone. Many drivers know areas by neighbourhood rather than by dock name.
+A taxi is the easiest way. The dock is less than a kilometre north of Aswan railway station, a short ride from most central hotels. Give the driver the address or the plus code **4V4X+9VQ**, and keep a map pin open on your phone. Many drivers know areas by neighbourhood rather than by dock name.
 
 Things to have ready before you set off:
 
@@ -116,15 +116,15 @@ A few habits make a dock visit go smoothly here.
 
 Dress modestly. Cover your shoulders and knees, as you would anywhere in Upper Egypt away from the hotel pools. A simple *salaam aleikum* to the guard or boatmen gets a warmer reception than walking straight past.
 
-Ask before photographing crew or local families. The area south of here toward the Old Aswan Dam has long had military and security sensitivities. Keep your camera away from checkpoints and uniformed staff, and put it down at once if someone asks you to.
+Ask before photographing crew or local families. The area around the Old Aswan Dam, south of the city, has long had military and security sensitivities. Keep your camera away from checkpoints and uniformed staff, and put it down at once if someone asks you to.
 
 ## Further up and down the river
 
-Being this far south puts you closer to several of Aswan's major sites than downtown is.
+Aswan's major sites lie to the south, beyond the city centre.
 
-- **Philae Temple**, the island temple of Isis, is reached by motorboat from the landing near the Old Aswan Dam, a short drive further south.
-- **The Old Aswan Dam**, built by the British around the turn of the 20th century, crosses the river just upstream.
-- **The Unfinished Obelisk**, a giant granite shaft still lying in its ancient quarry, sits between here and the city.
-- **The Nubian Museum** and the **Corniche** are back toward the centre, where you can finish the day with a felucca drifting around Elephantine Island.
+- **Philae Temple**, the island temple of Isis, is reached by motorboat from the landing near the Old Aswan Dam, about 10 km south.
+- **The Old Aswan Dam**, built by the British around the turn of the 20th century, crosses the river upstream, on the way to Philae.
+- **The Unfinished Obelisk**, a giant granite shaft still lying in its ancient quarry, is on the south side of the city.
+- **The Corniche** begins just south of here, with the **Nubian Museum** at its far end. You can finish the day with a felucca drifting around Elephantine Island.
 
 Mornings work well for combining stops. Start at the dock in the quiet hours, go on to Philae, and you'll be back in town before the worst of the midday heat.

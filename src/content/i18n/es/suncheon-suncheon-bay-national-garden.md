@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: suncheon-suncheon-bay-national-garden
-srcHash: '2228ea2dc360'
+srcHash: '1e1c0d51dab7'
 title: 'Jardín Nacional de la Bahía de Suncheon: Guía de viaje'
 description: El Jardín Nacional de la Bahía de Suncheon es un extenso complejo de jardines temáticos en Suncheon, en el suroeste de Corea del Sur, ideal para combinar con una caminata o un paseo en carrito lanzadera hasta la vecina Reserva de Humedales de la Bahía de Suncheon.
 quickAnswer: El Jardín Nacional de la Bahía de Suncheon es un extenso complejo de jardines temáticos en Suncheon, en el suroeste de Corea del Sur, ideal para combinar con una caminata o un paseo en carrito lanzadera hasta la vecina Reserva de Humedales de la Bahía de Suncheon. Abre de 9am a 8pm, excepto el último lunes de cada mes, y la última entrada es a las 7pm. Los fines de semana se llena entre las 11am y las 6pm, pero si ya estás dentro, la última hora, de 7pm a 8pm, es notablemente más tranquila. Reserva entre dos y tres horas para visitar solo el jardín, o medio día o más si lo combinas con los juncales del humedal y el cerro del observatorio.
 faq:
   - q: ¿Cómo llego al Jardín Nacional de la Bahía de Suncheon sin auto?
-    a: Toma un tren KTX o regional hasta la Estación de Suncheon (Suncheon Station), y luego un autobús urbano local o un taxi (unos 20–30 minutos) directamente hasta la entrada principal del jardín.
+    a: Toma un tren KTX o regional hasta la Estación de Suncheon (Suncheon Station), y luego un autobús urbano local o un taxi directamente hasta el jardín, a unos 2 km al sur de la estación.
   - q: ¿Cuánto tiempo debo planear para la visita?
     a: Dos a tres horas alcanzan para las zonas principales del jardín; calcula medio día o más si también vas a caminar o tomar el carrito lanzadera hasta la Reserva de Humedales de la Bahía de Suncheon, que está justo al lado.
   - q: ¿Cuál es el momento menos concurrido para visitar?
@@ -30,7 +30,7 @@ En primavera dominan los campos de tulipanes y colza; en verano son las rosas y 
 
 ## Cómo llegar
 
-El jardín se ubica en 47 Gukgajeongwon1ho-gil, en el extremo occidental de Suncheon, a unos 20–30 minutos en autobús o taxi desde la Estación de Suncheon (Suncheon Station), a la que llegan trenes KTX y regionales desde Seúl, Yeosu y Gwangju. Autobuses urbanos locales van directamente a la puerta principal del jardín desde la zona de la estación; el taxi es la opción más cómoda si vas corto de tiempo o viajas con niños.
+El jardín se ubica en 47 Gukgajeongwon1ho-gil, en el extremo sur del centro de Suncheon, a unos 2 km en autobús o taxi de la Estación de Suncheon (Suncheon Station), a la que llegan trenes KTX y regionales desde Seúl, Yeosu y Gwangju. Autobuses urbanos locales van directamente a la puerta principal del jardín desde la zona de la estación; el taxi es la opción más cómoda si vas corto de tiempo o viajas con niños.
 
 Una vez en la plaza de entrada, el complejo se recorre a pie, aunque es realmente grande: reserva tiempo real solo para cruzar entre zonas, o usa la lanzadera/tranvía interno que recorre todo el predio.
 
