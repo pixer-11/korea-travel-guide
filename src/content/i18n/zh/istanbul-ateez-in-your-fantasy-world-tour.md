@@ -3,8 +3,8 @@ lang: zh
 slug: istanbul-ateez-in-your-fantasy-world-tour
 srcHash: '8e05a0d228a7'
 title: ATEEZ「IN YOUR FANTASY」世界巡演须知（伊斯坦布尔站）
-description: ATEEZ「IN YOUR FANTASY」世界巡演原定于2026年8月16日在伊斯坦布尔举行，这是该组合官方公布的首个土耳其场次。
-quickAnswer: ATEEZ「IN YOUR FANTASY」世界巡演原定于2026年8月16日在伊斯坦布尔停留一站，这将是该组合在这座城市的首场演出。公告中并未随日期一同公布场馆、开场时间或票价档次，这些细节要靠ATEEZ官方社交媒体和KQ Entertainment的公告来发布。
+description: ATEEZ「IN YOUR FANTASY」世界巡演于2026年8月16日在伊斯坦布尔举行，这是该组合官方公布的首个土耳其场次。
+quickAnswer: ATEEZ「IN YOUR FANTASY」世界巡演于2026年8月16日在伊斯坦布尔停留一站，这是该组合在这座城市的首场演出。公告中并未随日期一同公布场馆、开场时间或票价档次，这些细节要靠ATEEZ官方社交媒体和KQ Entertainment的公告来发布。
 faq:
   - q: 伊斯坦布尔场次的场馆确定了吗？
     a: 公告中并未将场馆信息与日期一同公布，当时确定的只有2026年8月16日这个日期。场馆名称、开场时间和开售安排原定要通过ATEEZ官方社交媒体和KQ Entertainment来发布。

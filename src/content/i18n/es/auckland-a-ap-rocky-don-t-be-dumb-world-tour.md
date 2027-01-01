@@ -3,11 +3,11 @@ lang: es
 slug: auckland-a-ap-rocky-don-t-be-dumb-world-tour
 srcHash: '5bfc2074c060'
 title: 'A$AP Rocky en Auckland con el Don''t Be Dumb World Tour: fecha, entradas y recinto'
-description: El 12 de diciembre de 2026, A$AP Rocky llevará el Don't Be Dumb World Tour al Spark Arena de Auckland. Será su primer concierto en Nueva Zelanda en ocho años.
-quickAnswer: El 12 de diciembre de 2026, A$AP Rocky llevará el Don't Be Dumb World Tour al Spark Arena de Auckland. Será su primer concierto en Nueva Zelanda en ocho años. El recinto se encuentra en Mahuhu Crescent, en el extremo oriental del centro, y se llega cómodamente a pie desde la estación de Waitematā (Britomart).
+description: El 12 de diciembre de 2026, A$AP Rocky llevará el Don't Be Dumb World Tour al Spark Arena de Auckland. Es su primer concierto en Nueva Zelanda en ocho años.
+quickAnswer: El 12 de diciembre de 2026, A$AP Rocky llevará el Don't Be Dumb World Tour al Spark Arena de Auckland. Es su primer concierto en Nueva Zelanda en ocho años. El recinto se encuentra en Mahuhu Crescent, en el extremo oriental del centro, y se llega cómodamente a pie desde la estación de Waitematā (Britomart).
 faq:
   - q: ¿Cuándo y dónde actúa A$AP Rocky en Auckland?
-    a: El Don't Be Dumb World Tour llegará al Spark Arena (Mahuhu Crescent, Auckland) el sábado 12 de diciembre de 2026.
+    a: El Don't Be Dumb World Tour llega al Spark Arena (Mahuhu Crescent, Auckland) el sábado 12 de diciembre de 2026.
   - q: ¿Cuál es la estación de tren más cercana al Spark Arena?
     a: La estación de Waitematā (Britomart), situada en el centro de la ciudad. Desde allí se tarda unos 10–15 minutos en llegar al recinto caminando hacia el este por Quay Street.
   - q: ¿Dónde se pueden consultar las entradas y los horarios?
@@ -20,7 +20,7 @@ faq:
 
 ## Una noche en Mahuhu Crescent
 
-La cita es el sábado 12 de diciembre de 2026. Ese día, A$AP Rocky presentará el Don't Be Dumb World Tour en el Spark Arena, el mayor recinto cubierto de Auckland. Con este concierto, el rapero de Harlem vuelve a actuar en Nueva Zelanda tras ocho años de ausencia.
+La cita es el sábado 12 de diciembre de 2026. Ese día, A$AP Rocky presenta el Don't Be Dumb World Tour en el Spark Arena, el mayor recinto cubierto de Auckland. Con este concierto, el rapero de Harlem vuelve a actuar en Nueva Zelanda tras ocho años de ausencia.
 
 En ese tiempo su discografía ha dado mucho de sí. Long.Live.A$AP, At.Long.Last.A$AP y Testing ya habían salido antes de su última visita. La gira toma su nombre de Don't Be Dumb, un álbum que sus seguidores esperaron durante años. Parte del público ya lo vio en 2018, pero muchos asistentes lo verán en directo por primera vez.
 

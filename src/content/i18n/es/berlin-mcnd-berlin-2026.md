@@ -3,11 +3,11 @@ lang: es
 slug: berlin-mcnd-berlin-2026
 srcHash: '7667f8c8cd8a'
 title: 'MCND en Berlín 2026: fecha, entradas y recinto'
-description: El grupo masculino de K-pop MCND actuará el domingo 6 de diciembre de 2026 en Hole 44, una sala de conciertos situada en la Hermannstraße, en el barrio berlinés de Neukölln.
-quickAnswer: El grupo masculino de K-pop MCND actuará el domingo 6 de diciembre de 2026 en Hole 44, una sala de conciertos situada en la Hermannstraße, en el barrio berlinés de Neukölln. Los enlaces de venta y el horario de apertura de puertas los publica el organizador. Desde la estación Leinestraße de la U8 se llega a Hole 44 en un breve paseo.
+description: El grupo masculino de K-pop MCND actúa el domingo 6 de diciembre de 2026 en Hole 44, una sala de conciertos situada en la Hermannstraße, en el barrio berlinés de Neukölln.
+quickAnswer: El grupo masculino de K-pop MCND actúa el domingo 6 de diciembre de 2026 en Hole 44, una sala de conciertos situada en la Hermannstraße, en el barrio berlinés de Neukölln. Los enlaces de venta y el horario de apertura de puertas los publica el organizador. Desde la estación Leinestraße de la U8 se llega a Hole 44 en un breve paseo.
 faq:
   - q: ¿Cuándo y dónde se celebra el concierto de MCND en Berlín en 2026?
-    a: MCND actuará el domingo 6 de diciembre de 2026 en Hole 44, en la Hermannstraße del barrio berlinés de Neukölln. El organizador publica en sus propios canales los enlaces de venta y el horario de apertura de puertas.
+    a: MCND actúa el domingo 6 de diciembre de 2026 en Hole 44, en la Hermannstraße del barrio berlinés de Neukölln. El organizador publica en sus propios canales los enlaces de venta y el horario de apertura de puertas.
   - q: ¿Cómo se llega a Hole 44 en transporte público?
     a: La parada más cercana es Leinestraße, en la línea U8. También sirve Boddinstraße, una parada más al norte. Algo más al sur queda S+U Hermannstraße, en la línea circular S41/S42, que es el transbordo más cómodo para quien venga en S-Bahn. Desde Alexanderplatz, la U8 llega sin necesidad de cambiar de línea.
   - q: ¿Es posible volver tarde a casa después de un concierto en domingo?
@@ -20,7 +20,7 @@ faq:
 
 ## Un concierto de domingo en la Hermannstraße
 
-La cita es el domingo 6 de diciembre de 2026. Tendrá lugar en Hole 44, una sala de música de tamaño club en Neukölln que se asoma directamente al tráfico de la Hermannstraße. Sobre el escenario estará MCND, el grupo masculino de TOP Media que debutó en 2020 con «Ice Age».
+La cita es el domingo 6 de diciembre de 2026. Tiene lugar en Hole 44, una sala de música de tamaño club en Neukölln que se asoma directamente al tráfico de la Hermannstraße. Sobre el escenario estará MCND, el grupo masculino de TOP Media que debutó en 2020 con «Ice Age».
 
 En una sala de estas dimensiones no se ve el espectáculo en una pantalla gigante desde el fondo de un estadio, sino a pocos metros del escenario. Precisamente esa cercanía es lo que lleva a los fans a viajar para conciertos como este. La coreografía se disfruta a la altura de los ojos, las voces se distinguen una a una y el público, en su mayoría, se sabe todos los cánticos de memoria.
 

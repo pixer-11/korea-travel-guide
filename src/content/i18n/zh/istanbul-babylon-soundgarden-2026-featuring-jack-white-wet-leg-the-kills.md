@@ -3,8 +3,8 @@ lang: zh
 slug: istanbul-babylon-soundgarden-2026-featuring-jack-white-wet-leg-the-kills
 srcHash: '809e7c8a1c81'
 title: 2026年Babylon Soundgarden音乐节：Jack White、Wet Leg与The Kills领衔（伊斯坦布尔）
-description: 2026年Babylon Soundgarden音乐节原定于2026年8月22日至23日在伊斯坦布尔的帕克奥曼自然公园（Parkorman Nature Park）举行，Jack White、Wet Leg与The Kills担任压轴演出嘉宾。
-quickAnswer: 2026年Babylon Soundgarden音乐节原定于2026年8月22日至23日，在伊斯坦布尔马斯拉克（Maslak）／萨勒耶尔（Sarıyer）地区的帕克奥曼自然公园（Parkorman Nature Park）举行，公布的压轴阵容包括Jack White、Wet Leg和The Kills等。主办方将这场为期两天的户外音乐节安排在欧洲区一处林木环绕的公园场地举行。从莱文特（Levent）和马斯拉克出发，乘坐出租车或网约车即可轻松抵达帕克奥曼。
+description: 2026年Babylon Soundgarden音乐节于2026年8月22日至23日在伊斯坦布尔的帕克奥曼自然公园（Parkorman Nature Park）举行，Jack White、Wet Leg与The Kills担任压轴演出嘉宾。
+quickAnswer: 2026年Babylon Soundgarden音乐节于2026年8月22日至23日在伊斯坦布尔马斯拉克（Maslak）／萨勒耶尔（Sarıyer）地区的帕克奥曼自然公园（Parkorman Nature Park）举行，公布的压轴阵容包括Jack White、Wet Leg和The Kills等。主办方将这场为期两天的户外音乐节安排在欧洲区一处林木环绕的公园场地举行。从莱文特（Levent）和马斯拉克出发，乘坐出租车或网约车即可轻松抵达帕克奥曼。
 faq:
   - q: Babylon Soundgarden 2026音乐节的具体日期是哪几天？
     a: 这场音乐节公布的举办日期为2026年8月22日至23日，连续两天在伊斯坦布尔举行。

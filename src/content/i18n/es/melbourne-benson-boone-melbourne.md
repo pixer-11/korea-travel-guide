@@ -3,11 +3,11 @@ lang: es
 slug: melbourne-benson-boone-melbourne
 srcHash: '742a60ef9f4d'
 title: 'Benson Boone en Melbourne: fechas, entradas y recinto'
-description: Benson Boone actuará en el Rod Laver Arena de Melbourne Park, en Melbourne, el 12 November 2026, y ofrecerá un segundo concierto el 14 November 2026.
-quickAnswer: Benson Boone actuará en el Rod Laver Arena de Melbourne Park, en Melbourne, el 12 November 2026, y repetirá con un segundo concierto el 14 November 2026. Desde la estación de Flinders Street se llega al recinto con un breve paseo. Muy cerca de los accesos también paran el tranvía de la línea 70 y los trenes con destino a las estaciones de Richmond y Jolimont.
+description: Benson Boone actúa en el Rod Laver Arena de Melbourne Park, en Melbourne, el 12 de noviembre de 2026, y ofrece un segundo concierto el 14 de noviembre de 2026.
+quickAnswer: Benson Boone actúa en el Rod Laver Arena de Melbourne Park, en Melbourne, el 12 de noviembre de 2026, y repite con un segundo concierto el 14 de noviembre de 2026. Desde la estación de Flinders Street se llega al recinto con un breve paseo. Muy cerca de los accesos también paran el tranvía de la línea 70 y los trenes con destino a las estaciones de Richmond y Jolimont.
 faq:
   - q: ¿Cuándo actúa Benson Boone en Melbourne?
-    a: Su primer concierto en el Rod Laver Arena será el 12 November 2026, y el 14 November 2026 volverá al mismo recinto para una segunda actuación.
+    a: Su primer concierto en el Rod Laver Arena es el 12 de noviembre de 2026, y el 14 de noviembre de 2026 vuelve al mismo recinto para una segunda actuación.
   - q: ¿Dónde está el Rod Laver Arena y cómo se llega?
     a: Se encuentra en Melbourne Park, a orillas del Yarra y justo al este del centro financiero (CBD). A pie, desde la estación de Flinders Street, basta con seguir el río a través de Birrarung Marr durante unos 15–20 minutos. El tranvía de la línea 70 tiene parada junto al recinto, y las estaciones de tren de Richmond y Jolimont quedan a poca distancia caminando.
   - q: ¿Dónde se venden las entradas?
@@ -20,7 +20,7 @@ faq:
 
 ## Dos noches bajo la cubierta del Rod Laver
 
-Serán dos noches separadas por apenas dos días. Benson Boone subirá al escenario del Rod Laver Arena el 12 November 2026 y regresará al mismo lugar el 14 November 2026. Gracias a la jornada libre entre ambas fechas, Melbourne lo tendrá en la ciudad durante casi una semana.
+Son dos noches separadas por apenas dos días. Benson Boone sube al escenario del Rod Laver Arena el 12 de noviembre de 2026 y regresa al mismo lugar el 14 de noviembre de 2026. Gracias a la jornada libre entre ambas fechas, Melbourne lo tiene en la ciudad durante casi una semana.
 
 El recinto es la pista central del Open de Australia: un gran anfiteatro de acero y hormigón situado en Melbourne Park, en la orilla del Yarra que da a la ciudad. Su techo retráctil ya era célebre mucho antes de que empezara a acoger conciertos. En las actuaciones musicales, la pista se convierte en platea; el escenario suele montarse en uno de los extremos, mientras las gradas escalonadas rodean los otros tres lados.
 
@@ -71,7 +71,7 @@ No hace falta cenar dentro del recinto. A pocos minutos a pie del extremo orient
 
 El lado del centro queda igual de cerca. Federation Square y los callejones que salen de Flinders Lane están a unos 15 minutos caminando, lo que convierte en un plan sencillo cenar en uno de esos callejones y luego bajar hasta el recinto paseando junto al río. Por eso muchos visitantes de otros estados se alojan en el CBD.
 
-Quienes viajan en avión desde Sídney, Adelaida o Nueva Zelanda suelen optar por el concierto del 14 November. Así aprovechan el día anterior para recorrer el Queen Victoria Market, pasear por el paseo marítimo de St Kilda o visitar las salas de la NGV en St Kilda Road.
+Quienes viajan en avión desde Sídney, Adelaida o Nueva Zelanda suelen optar por el concierto del 14 de noviembre. Así aprovechan el día anterior para recorrer el Queen Victoria Market, pasear por el paseo marítimo de St Kilda o visitar las salas de la NGV en St Kilda Road.
 
 ## Noviembre y sus cuatro estaciones en un día
 

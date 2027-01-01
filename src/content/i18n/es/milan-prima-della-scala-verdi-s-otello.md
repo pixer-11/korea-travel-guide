@@ -20,7 +20,7 @@ faq:
 
 ## La noche de San Ambrosio, con una ópera de Verdi
 
-Milán inaugura su año operístico en la festividad de su patrón. La temporada 2026/2027 del Teatro alla Scala arranca el 7 de diciembre de 2026 con el *Otello* de Verdi. Ninguna otra salida nocturna de la ciudad es tan formal como esta velada. Será también la primera noche inaugural de Myung-Whun Chung como director musical.
+Milán inaugura su año operístico en la festividad de su patrón. La temporada 2026/2027 del Teatro alla Scala arranca el 7 de diciembre de 2026 con el *Otello* de Verdi. Ninguna otra salida nocturna de la ciudad es tan formal como esta velada. Es también la primera noche inaugural de Myung-Whun Chung como director musical.
 
 La elección del título no es casual. Fue en este mismo teatro donde *Otello* se estrenó mundialmente en 1887. En su libreto, Arrigo Boito condensa a Shakespeare en cuatro actos de gran tensión: una tempestad, unos celos y un asesinato. La obra vuelve ahora a sonar bajo la misma herradura de palcos rojos y dorados que la acogió por primera vez.
 

@@ -20,7 +20,7 @@ faq:
 
 Basta con alzar la vista en el Patio Pequeño del Palacio (Kleiner Schlosshof) para descubrir que, donde antes estaba el cielo, hoy hay una retícula de acero y cojines translúcidos. Esa cubierta abovedada es la que todo el mundo fotografía. Además, funciona como eje de todo el edificio: en torno a ella se reparten las taquillas, el guardarropa y las puertas de una docena de colecciones.
 
-Tras el bombardeo del 13 February 1945, del palacio no quedó más que un armazón calcinado. Su reconstrucción se prolongó durante décadas. Lo que hoy recorre el visitante combina la reedificación fiel con un diseño museístico moderno, y en sus salas se custodian las colecciones de arte estatales de los príncipes electores de Sajonia.
+Tras el bombardeo del 13 de febrero de 1945, del palacio no quedó más que un armazón calcinado. Su reconstrucción se prolongó durante décadas. Lo que hoy recorre el visitante combina la reedificación fiel con un diseño museístico moderno, y en sus salas se custodian las colecciones de arte estatales de los príncipes electores de Sajonia.
 
 ## Un palacio que aún guarda su tesoro
 

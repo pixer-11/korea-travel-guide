@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-kodaline-farewell-tour
-srcHash: '6b2dfe3fd9c4'
+srcHash: '73902c1253c1'
 title: 'Gira de despedida de Kodaline: lo que había que saber (Bangkok)'
 description: La gira de despedida de Kodaline contemplaba dos noches en Bangkok, el 28 y 29 de agosto de 2026, en UOB Live, dentro de EmSphere, sobre Sukhumvit.
 quickAnswer: 'La banda irlandesa Kodaline tenía previstas dos noches en Bangkok como parte de su gira de despedida: el 28 y 29 de agosto de 2026, en UOB Live, dentro de EmSphere, en Sukhumvit Road. Esta serie de conciertos se anunció como la última visita de la banda al sudeste asiático, con la que cerraban más de una década de canciones como All I Want y High Hopes. UOB Live es un recinto construido específicamente para conciertos, al que se llega directamente por pasarela peatonal desde la estación Phrom Phong del BTS.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cómo se llega a UOB Live / EmSphere?
     a: Tomando la línea Sukhumvit del BTS hasta la estación Phrom Phong. EmSphere conecta directamente por pasarela con EmQuartier y con la estación, lo que lo convertía en la opción más segura las noches de concierto.
   - q: ¿Cuánto costaban las entradas y dónde se compraban?
-    a: La fecha de Bangkok de la gira de despedida de Kodaline estaba prevista para el 29 de agosto de 2026 en UOB Live. El anuncio no incluía precios ni categorías de entrada. Las entradas para los grandes conciertos en gira por Tailandia suelen venderse a través de plataformas oficiales en línea y no en taquilla el mismo día.
+    a: Las fechas de Bangkok de la gira de despedida de Kodaline eran el 28 y el 29 de agosto de 2026, en UOB Live. El anuncio no incluía precios ni categorías de entrada. Las entradas para los grandes conciertos en gira por Tailandia suelen venderse a través de plataformas oficiales en línea y no en taquilla el mismo día.
   - q: ¿Era realmente la última gira de Kodaline?
     a: Se anunció como la gira de despedida oficial de la banda, con la que cerraban más de una década de éxitos, y con un repertorio que recorría toda su carrera a lo largo de las dos noches en Bangkok.
   - q: ¿Dónde convenía alojarse para las dos noches de conciertos?

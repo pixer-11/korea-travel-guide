@@ -28,11 +28,11 @@ En sus orígenes, el museo estaba dedicado a la artillería, y el material béli
 
 ## La Defence of Darwin Experience por dentro
 
-Es el motivo por el que la mayoría de la gente se acerca hasta aquí. La Defence of Darwin Experience es una galería multimedia dedicada a los bombardeos que comenzaron el 19 February 1942. Combina películas, sonido, pantallas táctiles y testimonios directos. Más que leer un panel explicativo, uno tiene la sensación de atravesar los propios acontecimientos.
+Es el motivo por el que la mayoría de la gente se acerca hasta aquí. La Defence of Darwin Experience es una galería multimedia dedicada a los bombardeos que comenzaron el 19 de febrero de 1942. Combina películas, sonido, pantallas táctiles y testimonios directos. Más que leer un panel explicativo, uno tiene la sensación de atravesar los propios acontecimientos.
 
 Antes de entrar, conviene conocer algo de contexto:
 
-- El primer ataque, el 19 February 1942, lo llevaron a cabo aviones de la misma fuerza de portaaviones japonesa que diez semanas antes había atacado Pearl Harbor.
+- El primer ataque, el 19 de febrero de 1942, lo llevaron a cabo aviones de la misma fuerza de portaaviones japonesa que diez semanas antes había atacado Pearl Harbor.
 - Ese día hubo dos incursiones, y se hundieron varios buques en el puerto, entre ellos el destructor estadounidense USS Peary.
 - Fue el mayor ataque que haya sufrido nunca Australia. Los bombardeos sobre Darwin se prolongaron hasta finales de 1943 y sumaron más de 60 incursiones.
 

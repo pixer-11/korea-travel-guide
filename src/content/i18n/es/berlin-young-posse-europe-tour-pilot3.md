@@ -3,8 +3,8 @@ lang: es
 slug: berlin-young-posse-europe-tour-pilot3
 srcHash: '361172d099a3'
 title: 'Young Posse Europe Tour (PILOT3) en Berlín: fechas, entradas y sala'
-description: 'El 1 de noviembre de 2026, la Young Posse Europe Tour (PILOT3) llega a Berlín: el emergente grupo femenino de K-pop actuará en la sala SO36, situada en la Oranienstraße, en pleno Kreuzberg.'
-quickAnswer: 'El 1 de noviembre de 2026, la Young Posse Europe Tour (PILOT3) llega a Berlín: el emergente grupo femenino de K-pop actuará en la sala SO36, situada en la Oranienstraße, en pleno Kreuzberg. La gira pasará antes por Londres, París y Barcelona. Las estaciones de metro (U-Bahn) más próximas son Kottbusser Tor y Görlitzer Bahnhof.'
+description: 'El 1 de noviembre de 2026, la Young Posse Europe Tour (PILOT3) llega a Berlín: el emergente grupo femenino de K-pop actúa en la sala SO36, situada en la Oranienstraße, en pleno Kreuzberg.'
+quickAnswer: 'El 1 de noviembre de 2026, la Young Posse Europe Tour (PILOT3) llega a Berlín: el emergente grupo femenino de K-pop actúa en la sala SO36, situada en la Oranienstraße, en pleno Kreuzberg. La gira pasará antes por Londres, París y Barcelona. Las estaciones de metro (U-Bahn) más próximas son Kottbusser Tor y Görlitzer Bahnhof.'
 faq:
   - q: ¿Cuándo y dónde se celebra en Berlín la Young Posse Europe Tour (PILOT3)?
     a: El 1 de noviembre de 2026, en la sala SO36, Oranienstraße 190, en Kreuzberg.
@@ -20,7 +20,7 @@ faq:
 
 ## Una gira de debut del K-pop en un templo punk de Kreuzberg
 
-Young Posse actuarán en Berlín el 1 de noviembre de 2026. La cita forma parte de su primera gira europea, que recorrerá Londres, París y Barcelona antes de llegar a Alemania. Bajo el nombre de PILOT3, la gira presenta al público europeo un nuevo grupo femenino en un formato de gran cercanía.
+Young Posse actúan en Berlín el 1 de noviembre de 2026. La cita forma parte de su primera gira europea, que recorrerá Londres, París y Barcelona antes de llegar a Alemania. Bajo el nombre de PILOT3, la gira presenta al público europeo un nuevo grupo femenino en un formato de gran cercanía.
 
 El escenario resulta insólito para el K-pop. La SO36 lleva abierta en Kreuzberg desde 1978 y debe su nombre al antiguo código postal del distrito. Por su escenario han pasado los Dead Kennedys, Einstürzende Neubauten y varias generaciones de grupos punk. En el concierto de Young Posse, los bastones luminosos se alzarán en una sala oscura de paredes negras, concebida para el sudor y el acople de las guitarras.
 

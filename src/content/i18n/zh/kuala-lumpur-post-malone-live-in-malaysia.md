@@ -3,8 +3,8 @@ lang: zh
 slug: kuala-lumpur-post-malone-live-in-malaysia
 srcHash: '7517eaaf4afc'
 title: 波兹·马龙（Post Malone）马来西亚演唱会：吉隆坡站须知
-description: 作为世界巡演的一站，波兹·马龙的马来西亚首演原定于2026年9月27日在吉隆坡武吉加里尔国家体育场举行。
-quickAnswer: 作为世界巡演的一部分，波兹·马龙（Post Malone）的马来西亚首场演唱会原定于2026年9月27日在吉隆坡的武吉加里尔国家体育场（TM National Stadium / Stadium Nasional Bukit Jalil）举行。公告中并未公布票价、入场时间和暖场嘉宾。体育场位于吉隆坡南部，搭乘轻快铁大城堡线（LRT Sri Petaling Line）可达武吉加里尔站（Bukit Jalil），步行至场馆约需10–15分钟。酒店主要集中在体育场馆群周边，以及市中心的沿线一带。
+description: 作为世界巡演的一站，波兹·马龙的马来西亚首演于2026年9月27日在吉隆坡武吉加里尔国家体育场举行。
+quickAnswer: 作为世界巡演的一部分，波兹·马龙（Post Malone）的马来西亚首场演唱会于2026年9月27日在吉隆坡的武吉加里尔国家体育场（TM National Stadium / Stadium Nasional Bukit Jalil）举行。公告中并未公布票价、入场时间和暖场嘉宾。体育场位于吉隆坡南部，搭乘轻快铁大城堡线（LRT Sri Petaling Line）可达武吉加里尔站（Bukit Jalil），步行至场馆约需10–15分钟。酒店主要集中在体育场馆群周边，以及市中心的沿线一带。
 faq:
   - q: 演唱会的具体地点在哪里？
     a: 在吉隆坡南部武吉加里尔国家体育中心内的武吉加里尔国家体育场（TM National Stadium / Stadium Nasional Bukit Jalil）。

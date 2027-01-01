@@ -3,8 +3,8 @@ lang: es
 slug: barcelona-eluveitie-concert
 srcHash: '1241a80a5947'
 title: 'Concierto de Eluveitie en Barcelona: fechas, entradas y sala'
-description: Eluveitie actuará en Barcelona el 2 de diciembre de 2026 en Razzmatazz, el club de varias salas del barrio de Poblenou, con PAIN y Wolfheart como teloneros.
-quickAnswer: Eluveitie actuará en Barcelona el 2 de diciembre de 2026 en Razzmatazz, el club de varias salas del barrio de Poblenou, con PAIN y Wolfheart como teloneros. Las entradas para los conciertos de Razzmatazz se venden en la web de la propia sala, y las paradas de metro más cercanas son Marina (L1) y Bogatell (L4).
+description: Eluveitie actúa en Barcelona el 2 de diciembre de 2026 en Razzmatazz, el club de varias salas del barrio de Poblenou, con PAIN y Wolfheart como teloneros.
+quickAnswer: Eluveitie actúa en Barcelona el 2 de diciembre de 2026 en Razzmatazz, el club de varias salas del barrio de Poblenou, con PAIN y Wolfheart como teloneros. Las entradas para los conciertos de Razzmatazz se venden en la web de la propia sala, y las paradas de metro más cercanas son Marina (L1) y Bogatell (L4).
 faq:
   - q: ¿Cuándo y dónde es el concierto de Eluveitie en Barcelona?
     a: Eluveitie actúa en Razzmatazz, en el barrio barcelonés de Poblenou, el miércoles 2 de diciembre de 2026. Los teloneros son PAIN y Wolfheart.

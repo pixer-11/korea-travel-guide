@@ -22,7 +22,7 @@ faq:
 
 El escenario se encuentra dentro de un edificio con forma de barco. Los arquitectos del Dubai Opera se inspiraron en el dhow, la embarcación de madera con la que tradicionalmente se comerciaba en el Golfo. Su «proa» de cristal mira hacia el Burj Khalifa, al otro lado del Distrito de la Ópera (Opera District), y desde los niveles superiores la torre aparece justo enfrente.
 
-Trevor Noah actuará en esta sala durante varias noches seguidas, del 25 al 29 de noviembre de 2026. El aforo ronda las 2.000 localidades. Es mucho público para un espectáculo de monólogos, pero resulta casi íntimo para un humorista acostumbrado a llenar estadios. Incluso desde el anfiteatro más alto se distinguen sus gestos sin necesidad de mirar una pantalla.
+Trevor Noah actúa en esta sala durante varias noches seguidas, del 25 al 29 de noviembre de 2026. El aforo ronda las 2.000 localidades. Es mucho público para un espectáculo de monólogos, pero resulta casi íntimo para un humorista acostumbrado a llenar estadios. Incluso desde el anfiteatro más alto se distinguen sus gestos sin necesidad de mirar una pantalla.
 
 ## A quién va a ver
 

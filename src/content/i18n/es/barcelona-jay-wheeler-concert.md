@@ -3,11 +3,11 @@ lang: es
 slug: barcelona-jay-wheeler-concert
 srcHash: 'b8a99c7766fa'
 title: 'Concierto de Jay Wheeler en Barcelona: fecha, entradas y recinto'
-description: Jay Wheeler actuará en Barcelona el sábado 19 de diciembre de 2026 en el Palau Sant Jordi, el pabellón olímpico de la montaña de Montjuïc.
-quickAnswer: Jay Wheeler actuará en Barcelona el sábado 19 de diciembre de 2026 en el Palau Sant Jordi, el pabellón olímpico de la montaña de Montjuïc. La mayoría del público llega en metro hasta Espanya (L1/L3) y, desde allí, sube a la Anella Olímpica por las escaleras mecánicas al aire libre o en un breve trayecto de autobús.
+description: Jay Wheeler actúa en Barcelona el sábado 19 de diciembre de 2026 en el Palau Sant Jordi, el pabellón olímpico de la montaña de Montjuïc.
+quickAnswer: Jay Wheeler actúa en Barcelona el sábado 19 de diciembre de 2026 en el Palau Sant Jordi, el pabellón olímpico de la montaña de Montjuïc. La mayoría del público llega en metro hasta Espanya (L1/L3) y, desde allí, sube a la Anella Olímpica por las escaleras mecánicas al aire libre o en un breve trayecto de autobús.
 faq:
   - q: ¿Cuándo y dónde es el concierto de Jay Wheeler en Barcelona?
-    a: El concierto será el sábado 19 de diciembre de 2026 en el Palau Sant Jordi, situado en la Anella Olímpica de la montaña de Montjuïc.
+    a: El concierto es el sábado 19 de diciembre de 2026 en el Palau Sant Jordi, situado en la Anella Olímpica de la montaña de Montjuïc.
   - q: ¿Cuál es la estación de metro más cercana al Palau Sant Jordi?
     a: La de Espanya, con servicio de las líneas L1 y L3. Desde allí hay unos 20–25 minutos de subida a pie, aunque las escaleras mecánicas al aire libre facilitan mucho el camino. El autobús 150 sale de la Plaça d'Espanya y para cerca del pabellón. También puede tomarse el Funicular de Montjuïc desde Paral·lel (L2/L3).
   - q: ¿Cómo se vuelve a casa después del concierto?
@@ -22,7 +22,7 @@ faq:
 
 El sábado 19 de diciembre de 2026, Jay Wheeler sube al escenario del Palau Sant Jordi. El cantante puertorriqueño se ha ganado a su público con un reguetón romántico y unas baladas de aire R&B. Temas como «La Curiosidad» o «Viendo el Techo» son de los que un pabellón entero corea de principio a fin.
 
-Sus seguidores lo llaman «La Voz Favorita», un apodo que deja claro qué clase de velada espera. Aquí importa menos el ritmo del dembow que ese estribillo que todo el mundo se sabe. En las canciones lentas se alzarán las linternas de los móviles, y el público cantará las letras en español de memoria.
+Sus seguidores lo llaman «La Voz Favorita», un apodo que deja claro qué clase de velada espera. Aquí importa menos el ritmo del dembow que ese estribillo que todo el mundo se sabe. En las canciones lentas se alzan las linternas de los móviles, y el público canta las letras en español de memoria.
 
 ## El pabellón de la Anella Olímpica
 

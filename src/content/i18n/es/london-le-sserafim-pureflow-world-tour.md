@@ -3,11 +3,11 @@ lang: es
 slug: london-le-sserafim-pureflow-world-tour
 srcHash: 'c479f0bbc2cd'
 title: 'Gira mundial PUREFLOW de LE SSERAFIM en Londres: fechas, entradas y recinto'
-description: El 16 de octubre de 2026, la gira mundial PUREFLOW de LE SSERAFIM llega a The O2, en la península de Greenwich. Será el primer concierto del grupo como cabeza de cartel en la capital británica.
-quickAnswer: El 16 de octubre de 2026, la gira mundial PUREFLOW de LE SSERAFIM llega a Londres. El escenario será The O2, en la península de Greenwich, y se tratará del primer concierto del grupo como cabeza de cartel en la capital británica. Las entradas y las fechas de la gira figuran en la web oficial del organizador. Justo al lado del pabellón se encuentra la estación de North Greenwich, en la línea Jubilee.
+description: El 16 de octubre de 2026, la gira mundial PUREFLOW de LE SSERAFIM llega a The O2, en la península de Greenwich. Es el primer concierto del grupo como cabeza de cartel en la capital británica.
+quickAnswer: El 16 de octubre de 2026, la gira mundial PUREFLOW de LE SSERAFIM llega a Londres. El escenario es The O2, en la península de Greenwich, y se trata del primer concierto del grupo como cabeza de cartel en la capital británica. Las entradas y las fechas de la gira figuran en la web oficial del organizador. Justo al lado del pabellón se encuentra la estación de North Greenwich, en la línea Jubilee.
 faq:
   - q: ¿Cuándo y dónde actúa LE SSERAFIM en Londres con la gira mundial PUREFLOW?
-    a: El viernes 16 de octubre de 2026, en The O2, situado en la península de Greenwich, al sureste de Londres. Será el primer concierto del grupo como cabeza de cartel en la ciudad.
+    a: El viernes 16 de octubre de 2026, en The O2, situado en la península de Greenwich, al sureste de Londres. Es el primer concierto del grupo como cabeza de cartel en la ciudad.
   - q: ¿Cuál es la estación más cercana a The O2?
     a: 'La de North Greenwich, en la línea Jubilee. Su salida da a la explanada, a un par de minutos a pie del pabellón. También hay otras dos opciones: el barco Uber Boat by Thames Clippers, que para en el muelle de North Greenwich (North Greenwich Pier), y el teleférico London Cable Car, que cruza el río desde Royal Victoria.'
   - q: ¿Dónde se venden las entradas?
@@ -20,7 +20,7 @@ faq:
 
 ## Una noche bajo la carpa
 
-La cita es el viernes 16 de octubre de 2026. Ese día LE SSERAFIM lleva su gira mundial PUREFLOW a The O2, y será el primer concierto del quinteto como cabeza de cartel en Londres. Chaewon, Sakura, Yunjin, Kazuha y Eunchae ya han actuado en el extranjero, tanto en festivales como en actuaciones promocionales. Lo que nunca habían hecho en la capital británica es llenar un pabellón con un concierto propio.
+La cita es el viernes 16 de octubre de 2026. Ese día LE SSERAFIM lleva su gira mundial PUREFLOW a The O2, y es el primer concierto del quinteto como cabeza de cartel en Londres. Chaewon, Sakura, Yunjin, Kazuha y Eunchae ya han actuado en el extranjero, tanto en festivales como en actuaciones promocionales. Lo que nunca habían hecho en la capital británica es llenar un pabellón con un concierto propio.
 
 The O2 es esa cúpula de tela blanca que se alza en la península de Greenwich, sostenida por doce mástiles amarillos. En su interior, el pabellón tiene capacidad para unos 20.000 espectadores. Lo rodea una calle cubierta llena de restaurantes y bares, así que las horas previas al concierto transcurren bajo techo, haga el tiempo que haga en octubre.
 

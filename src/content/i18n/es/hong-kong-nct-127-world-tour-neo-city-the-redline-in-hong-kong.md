@@ -3,8 +3,8 @@ lang: es
 slug: hong-kong-nct-127-world-tour-neo-city-the-redline-in-hong-kong
 srcHash: 'e4da6091d116'
 title: 'NCT 127 World Tour Neo City: The Redline en Hong Kong: fechas, entradas y recinto (Hong Kong)'
-description: 'Con NCT 127 World Tour Neo City: The Redline, su 5.ª gira mundial, el grupo ofrecerá en Hong Kong dos conciertos seguidos: el sábado 10 y el domingo 11 de octubre de 2026.'
-quickAnswer: 'Con NCT 127 World Tour Neo City: The Redline, su 5.ª gira mundial, el grupo dará en Hong Kong dos conciertos en noches consecutivas: el sábado 10 y el domingo 11 de octubre de 2026. Para conocer el recinto y los detalles de la venta de entradas, lo indicado es acudir a los canales oficiales de NCT de SM Entertainment, que es donde se publica esa información, y no a los anuncios de reventa.'
+description: 'Con NCT 127 World Tour Neo City: The Redline, su 5.ª gira mundial, el grupo ofrece en Hong Kong dos conciertos seguidos: el sábado 10 y el domingo 11 de octubre de 2026.'
+quickAnswer: 'Con NCT 127 World Tour Neo City: The Redline, su 5.ª gira mundial, el grupo da en Hong Kong dos conciertos en noches consecutivas: el sábado 10 y el domingo 11 de octubre de 2026. Para conocer el recinto y los detalles de la venta de entradas, lo indicado es acudir a los canales oficiales de NCT de SM Entertainment, que es donde se publica esa información, y no a los anuncios de reventa.'
 faq:
   - q: '¿Cuándo se celebra Neo City: The Redline de NCT 127 en Hong Kong?'
     a: Los días 10 y 11 de octubre de 2026. Caen en sábado y domingo, con un concierto cada noche.
@@ -20,7 +20,7 @@ faq:
 
 ## Dos noches de Redline
 
-NCT 127 actuará en Hong Kong el 10 y el 11 de octubre de 2026. Al tratarse de un sábado y un domingo, entre el público habrá fans de Macao, Shenzhen y Cantón que se acercan a pasar el fin de semana. Neo City: The Redline es la 5.ª gira mundial del grupo y da continuidad a la serie Neo City, que ya pasó por The Origin, The Link y The Unity.
+NCT 127 actúa en Hong Kong el 10 y el 11 de octubre de 2026. Al tratarse de un sábado y un domingo, entre el público hay fans de Macao, Shenzhen y Cantón que se acercan a pasar el fin de semana. Neo City: The Redline es la 5.ª gira mundial del grupo y da continuidad a la serie Neo City, que ya pasó por The Origin, The Link y The Unity.
 
 El sonido es el propio de 127: bajos contundentes, estructuras de hip-hop y esos temas principales ruidosos y desbordantes con los que la subunidad se ganó su fama. Su fandom, NCTzen, no deja de hacerse oír en las gradas en toda la noche.
 

@@ -20,7 +20,7 @@ faq:
 
 ## Dos noches y dos integrantes que juegan en casa
 
-BABYMONSTER actuará en Bangkok durante dos noches, el 7 y el 8 de noviembre de 2026. Es la parada tailandesa de la gira CHOOM, y pocos mercados pesan tanto para el grupo como este: Pharita y Chiquita, dos de sus ocho integrantes, son tailandesas. Los fans locales, que al igual que el resto del fandom se hacen llamar MONSTIEZ, suelen esperar con especial ilusión los momentos en que ambas hablan en tailandés.
+BABYMONSTER actúa en Bangkok durante dos noches, el 7 y el 8 de noviembre de 2026. Es la parada tailandesa de la gira CHOOM, y pocos mercados pesan tanto para el grupo como este: Pharita y Chiquita, dos de sus ocho integrantes, son tailandesas. Los fans locales, que al igual que el resto del fandom se hacen llamar MONSTIEZ, suelen esperar con especial ilusión los momentos en que ambas hablan en tailandés.
 
 YG Entertainment concibió el grupo como un proyecto centrado en la actuación en directo. Cabe esperar, por tanto, una puesta en escena volcada en la coreografía y pensada para un recinto de estas dimensiones, no para un estadio. Las fechas, los planos de asientos y los enlaces de venta se publican en los canales oficiales del organizador.
 

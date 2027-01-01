@@ -7,7 +7,7 @@ description: La gira Everyone's A Star! World Tour de 5 Seconds of Summer llega 
 quickAnswer: La gira Everyone's A Star! World Tour de 5 Seconds of Summer llega a The Star Theatre, en el barrio singapurense de Buona Vista, el 16 de noviembre y el 3 de diciembre de 2026. Con estos conciertos, la banda australiana vuelve a Singapur por primera vez en ocho años. El teatro se encuentra sobre el centro comercial The Star Vista, a pocos minutos a pie de la estación de MRT de Buona Vista, donde paran las líneas East-West y Circle.
 faq:
   - q: ¿Cuándo y dónde actúa 5 Seconds of Summer en Singapur?
-    a: La gira Everyone's A Star! World Tour pasará por The Star Theatre, situado en The Star Vista, en Buona Vista, el 16 de noviembre y el 3 de diciembre de 2026. Serán los primeros conciertos de la banda en Singapur en ocho años.
+    a: La gira Everyone's A Star! World Tour pasará por The Star Theatre, situado en The Star Vista, en Buona Vista, el 16 de noviembre y el 3 de diciembre de 2026. Son los primeros conciertos de la banda en Singapur en ocho años.
   - q: ¿Cuál es la estación de MRT más cercana a The Star Theatre?
     a: La de Buona Vista, que da correspondencia entre la línea East-West (EW21) y la línea Circle (CC22). Desde allí, una pasarela cubierta lleva hasta The Star Vista. Otra opción cercana es la estación de one-north (CC23), que suele estar menos concurrida al terminar el espectáculo.
   - q: ¿The Star Theatre es un recinto cubierto?
@@ -22,7 +22,7 @@ faq:
 
 Han pasado ocho años desde la última visita de 5 Seconds of Summer a Singapur, y esa ausencia se nota. Muchos de quienes cantaban "She Looks So Perfect" en la adolescencia son hoy adultos que pagan sus propias entradas, y en esta gira se reencontrarán con las nuevas generaciones de seguidores.
 
-La Everyone's A Star! World Tour llegará a The Star Theatre el 16 de noviembre y el 3 de diciembre de 2026. Las dos noches se celebran en el mismo recinto, con diecisiete días de diferencia. Singapur, por tanto, no será una simple parada más dentro de la gira regional.
+La Everyone's A Star! World Tour llega a The Star Theatre el 16 de noviembre y el 3 de diciembre de 2026. Las dos noches se celebran en el mismo recinto, con diecisiete días de diferencia. Singapur, por tanto, no es una simple parada más dentro de la gira regional.
 
 ## La banda que sube al escenario
 

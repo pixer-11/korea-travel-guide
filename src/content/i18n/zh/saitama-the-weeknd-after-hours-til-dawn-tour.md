@@ -3,8 +3,8 @@ lang: zh
 slug: saitama-the-weeknd-after-hours-til-dawn-tour
 srcHash: '300e7a409151'
 title: The Weeknd：After Hours Til Dawn 巡演：日期、门票与场馆（埼玉）
-description: The Weeknd 的 After Hours Til Dawn 巡演原定于2026年9月19日至20日在埼玉 Belluna Dome 举行，两晚均由 Creepy Nuts 担任开场嘉宾。
-quickAnswer: The Weeknd 的 After Hours Til Dawn 巡演原定于2026年9月19日和20日在埼玉 Belluna Dome 举行，被列为本次巡演亚洲站的收官场次，日本嘻哈组合 Creepy Nuts 两晚均担任开场嘉宾。门票通过与主办方及场馆合作的官方售票渠道发售。前往 Belluna Dome 最便捷的车站是紧邻场馆的西武球场前站。
+description: The Weeknd 的 After Hours Til Dawn 巡演于2026年9月19日至20日在埼玉 Belluna Dome 举行，两晚均由 Creepy Nuts 担任开场嘉宾。
+quickAnswer: The Weeknd 的 After Hours Til Dawn 巡演于2026年9月19日和20日在埼玉 Belluna Dome 举行，被列为本次巡演亚洲站的收官场次，日本嘻哈组合 Creepy Nuts 两晚均担任开场嘉宾。门票通过与主办方及场馆合作的官方售票渠道发售。前往 Belluna Dome 最便捷的车站是紧邻场馆的西武球场前站。
 faq:
   - q: 演出的确切日期和场馆是什么？
     a: 演出日期为2026年9月19日和20日，地点是埼玉县所泽市的 Belluna Dome。这两晚被列为 After Hours Til Dawn 巡演亚洲站的收官场次。
@@ -33,7 +33,7 @@ Belluna Dome 位于埼玉县所泽市，最常见的前往方式是搭乘西武�
 
 ## 何时前往
 
-两场演出原定于2026年9月19日和20日举行。以这种规模的巨蛋场馆而言，开门前一两个小时，周边街道和车站大厅通常是最拥挤的时段。日本的巨蛋级演出入场往往会按照闸口或区块号码组织有序排队。
+两场演出于2026年9月19日和20日举行。以这种规模的巨蛋场馆而言，开门前一两个小时，周边街道和车站大厅通常是最拥挤的时段。日本的巨蛋级演出入场往往会按照闸口或区块号码组织有序排队。
 
 ## 门票与购票方式
 

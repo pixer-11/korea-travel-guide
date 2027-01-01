@@ -3,8 +3,8 @@ lang: es
 slug: auckland-iron-maiden-with-megadeth
 srcHash: '3db21b3db97a'
 title: 'Iron Maiden y Megadeth en Auckland: fechas, entradas y recinto'
-description: Iron Maiden y Megadeth actuarán dos noches, el 7 y el 8 de noviembre de 2026, en el Spark Arena, situado en Quay Park, al borde del centro de Auckland y muy cerca de Britomart.
-quickAnswer: Iron Maiden y Megadeth actuarán dos noches, el 7 y el 8 de noviembre de 2026, en el Spark Arena, situado en Quay Park, al borde del centro de Auckland y muy cerca de Britomart. Las entradas para ambos conciertos de 2026 se venden a través del promotor del evento y de la cartelera oficial del propio Spark Arena. Desde la estación de Waitematā (Britomart) se llega al recinto en unos 10–15 minutos a pie, y la mayoría del público acude en tren o caminando.
+description: Iron Maiden y Megadeth actúan dos noches, el 7 y el 8 de noviembre de 2026, en el Spark Arena, situado en Quay Park, al borde del centro de Auckland y muy cerca de Britomart.
+quickAnswer: Iron Maiden y Megadeth actúan dos noches, el 7 y el 8 de noviembre de 2026, en el Spark Arena, situado en Quay Park, al borde del centro de Auckland y muy cerca de Britomart. Las entradas para ambos conciertos de 2026 se venden a través del promotor del evento y de la cartelera oficial del propio Spark Arena. Desde la estación de Waitematā (Britomart) se llega al recinto en unos 10–15 minutos a pie, y la mayoría del público acude en tren o caminando.
 faq:
   - q: ¿Cuándo y dónde actúan Iron Maiden y Megadeth en Auckland?
     a: Actúan dos noches, el 7 y el 8 de noviembre de 2026, en el Spark Arena, situado en Mahuhu Crescent, en Quay Park, en el extremo oriental del centro de Auckland.
@@ -20,7 +20,7 @@ faq:
 
 ## Dos noches en Mahuhu Crescent
 
-Al final de Mahuhu Crescent, a los pies de Parnell, se alza el Spark Arena, con las vías del tren y el puerto a sus espaldas. Allí tocará Iron Maiden el 7 y el 8 de noviembre de 2026, y Megadeth compartirá cartel con ellos. Las dos noches se celebran en Auckland y en el mismo recinto.
+Al final de Mahuhu Crescent, a los pies de Parnell, se alza el Spark Arena, con las vías del tren y el puerto a sus espaldas. Allí toca Iron Maiden el 7 y el 8 de noviembre de 2026, y Megadeth comparte cartel con ellos. Las dos noches se celebran en Auckland y en el mismo recinto.
 
 No es una combinación casual. Iron Maiden nació en 1975 en Leyton, en el este de Londres, de la mano del bajista Steve Harris, de modo que estos conciertos llegan justo después de que la banda cumpla medio siglo. Megadeth, por su parte, surgió en Los Ángeles en 1983, tras la expulsión de Dave Mustaine de Metallica. Según ha declarado el propio Mustaine, el último álbum del grupo será también el definitivo, y ha presentado la gira posterior como una despedida.
 

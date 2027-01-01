@@ -3,8 +3,8 @@ lang: es
 slug: berlin-artms-berlin-2026
 srcHash: '1de9f2b52c87'
 title: 'ARTMS en Berlín 2026: fecha, entradas y recinto'
-description: ARTMS actuará en Berlín el miércoles 25 de noviembre de 2026 en la Kesselhaus & Maschinenhaus de la Kulturbrauerei, en el barrio de Prenzlauer Berg, a pocos minutos a pie de la estación de U-Bahn Eberswalder Straße (U2).
-quickAnswer: El concierto de ARTMS en Berlín será el miércoles 25 de noviembre de 2026 en la Kesselhaus & Maschinenhaus de la Kulturbrauerei, en Prenzlauer Berg. El recinto queda a pocos minutos a pie de la estación de U-Bahn Eberswalder Straße (U2). Las entradas y el horario de apertura de puertas se publican en la web oficial del promotor.
+description: ARTMS actúa en Berlín el miércoles 25 de noviembre de 2026 en la Kesselhaus & Maschinenhaus de la Kulturbrauerei, en el barrio de Prenzlauer Berg, a pocos minutos a pie de la estación de U-Bahn Eberswalder Straße (U2).
+quickAnswer: El concierto de ARTMS en Berlín es el miércoles 25 de noviembre de 2026 en la Kesselhaus & Maschinenhaus de la Kulturbrauerei, en Prenzlauer Berg. El recinto queda a pocos minutos a pie de la estación de U-Bahn Eberswalder Straße (U2). Las entradas y el horario de apertura de puertas se publican en la web oficial del promotor.
 faq:
   - q: ¿Cuándo y dónde actúa ARTMS en Berlín en 2026?
     a: El miércoles 25 de noviembre de 2026, en la Kesselhaus & Maschinenhaus de la Kulturbrauerei. El recinto ocupa el antiguo complejo cervecero Schultheiss, en el barrio berlinés de Prenzlauer Berg.

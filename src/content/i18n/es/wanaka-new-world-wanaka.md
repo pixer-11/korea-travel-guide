@@ -45,7 +45,7 @@ Por eso las primeras horas tras la apertura tienen una doble ventaja: son de las
 - Agua embotellada, si el agua del grifo de su alojamiento no le convence para rellenar la botella
 - Protector solar, imprescindible en senderos tan expuestos como el de Roys Peak
 
-Un aviso sobre las fechas: Roys Peak cierra cada año del 1 October al 10 November por la temporada de parición de corderos. Consulte la web del Departamento de Conservación antes de organizar la mañana en torno a esta ruta.
+Un aviso sobre las fechas: Roys Peak cierra cada año del 1 de octubre al 10 de noviembre por la temporada de parición de corderos. Consulte la web del Departamento de Conservación antes de organizar la mañana en torno a esta ruta.
 
 ## Pago, bolsas y la norma de identificación
 

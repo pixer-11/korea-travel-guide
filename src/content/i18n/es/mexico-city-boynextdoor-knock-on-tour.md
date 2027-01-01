@@ -4,7 +4,7 @@ slug: mexico-city-boynextdoor-knock-on-tour
 srcHash: '5502fe339c5e'
 title: 'Gira KNOCK ON de BOYNEXTDOOR en Ciudad de México: fecha, boletos y recinto'
 description: El 24 de noviembre de 2026, la gira KNOCK ON de BOYNEXTDOOR llega a Ciudad de México dentro de 'KNOCK ON Vol. 2', su recorrido por Norteamérica.
-quickAnswer: El 24 de noviembre de 2026, la gira KNOCK ON de BOYNEXTDOOR llega a Ciudad de México dentro de 'KNOCK ON Vol. 2', su recorrido por Norteamérica. Será el primer concierto del grupo en México. El recinto, las fechas y los enlaces de venta aparecen en la página oficial de la gira, que publica el organizador. Como el concierto cae en martes por la noche, el público suele moverse en Metro o en aplicaciones de transporte.
+quickAnswer: El 24 de noviembre de 2026, la gira KNOCK ON de BOYNEXTDOOR llega a Ciudad de México dentro de 'KNOCK ON Vol. 2', su recorrido por Norteamérica. Es el primer concierto del grupo en México. El recinto, las fechas y los enlaces de venta aparecen en la página oficial de la gira, que publica el organizador. Como el concierto cae en martes por la noche, el público suele moverse en Metro o en aplicaciones de transporte.
 faq:
   - q: ¿Cuándo es el concierto de BOYNEXTDOOR en Ciudad de México?
     a: La parada de la gira KNOCK ON en Ciudad de México se anunció para el martes 24 de noviembre de 2026.
@@ -20,7 +20,7 @@ faq:
 
 ## Un martes de estreno
 
-La espera ha sido larga. BOYNEXTDOOR, el sexteto de KOZ Entertainment que debutó en 2023, se presenta en Ciudad de México el 24 de noviembre de 2026. Será su primer concierto en el país.
+La espera ha sido larga. BOYNEXTDOOR, el sexteto de KOZ Entertainment que debutó en 2023, se presenta en Ciudad de México el 24 de noviembre de 2026. Es su primer concierto en el país.
 
 La fecha cae en martes, y eso lo cambia todo en una ciudad donde el trayecto de regreso a casa puede llevar dos horas. Muchos asistentes saldrán de la escuela o del trabajo, se pondrán la ropa oficial de la gira en algún baño y cruzarán la ciudad con el bastón luminoso guardado en una bolsa de tela.
 
@@ -28,7 +28,7 @@ El concierto forma parte de 'KNOCK ON Vol. 2', la etapa norteamericana de la gir
 
 ## Fecha y dónde consultar los detalles
 
-Lo esencial es sencillo: según el anuncio, la parada en Ciudad de México será el 24 de noviembre de 2026.
+Lo esencial es sencillo: según el anuncio, la parada en Ciudad de México es el 24 de noviembre de 2026.
 
 En la página oficial de la gira, el organizador publica el recinto, el horario de apertura de puertas y los enlaces de venta.
 

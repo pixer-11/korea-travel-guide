@@ -1,17 +1,17 @@
 ---
 lang: zh
 slug: bangkok-kodaline-farewell-tour
-srcHash: '6b2dfe3fd9c4'
+srcHash: '73902c1253c1'
 title: 科达莱恩告别巡演科达莱恩(Kodaline)告别巡演曼谷站须知
-description: 爱尔兰乐队科达莱恩（Kodaline）的告别巡演原定于2026年8月28日至29日在曼谷连开两场，地点是位于素坤逸（Sukhumvit）EmSphere商场内的UOB Live。
-quickAnswer: 爱尔兰乐队科达莱恩（Kodaline）的告别巡演原定于2026年8月28日至29日在曼谷连开两场，地点是素坤逸路（Sukhumvit Road）EmSphere商场内的UOB Live。这两场演出被宣传为该乐队在东南亚的最后巡演，为《All I Want》和《High Hopes》等陪伴歌迷十余年的歌曲画上句号。UOB Live是一座专业演出场馆，从BTS膨蓬站（Phrom Phong）可通过空中连廊直达。
+description: 爱尔兰乐队科达莱恩（Kodaline）的告别巡演于2026年8月28日至29日在曼谷连开两场，地点是位于素坤逸（Sukhumvit）EmSphere商场内的UOB Live。
+quickAnswer: 爱尔兰乐队科达莱恩（Kodaline）的告别巡演于2026年8月28日至29日在曼谷连开两场，地点是素坤逸路（Sukhumvit Road）EmSphere商场内的UOB Live。这两场演出被宣传为该乐队在东南亚的最后巡演，为《All I Want》和《High Hopes》等陪伴歌迷十余年的歌曲画上句号。UOB Live是一座专业演出场馆，从BTS膨蓬站（Phrom Phong）可通过空中连廊直达。
 faq:
   - q: 科达莱恩曼谷站确定的演出日期和场地是什么？
-    a: 演出原定于2026年8月28日至29日，在素坤逸EmSphere商场内的UOB Live举行——作为告别巡演的一站，连开两晚而非一晚。
+    a: 演出于2026年8月28日至29日在素坤逸EmSphere商场内的UOB Live举行——作为告别巡演的一站，连开两晚而非一晚。
   - q: 如何前往UOB Live／EmSphere？
     a: 搭乘BTS素坤逸线到膨蓬站（Phrom Phong）——EmSphere通过空中连廊直接连通EmQuartier和车站，是演出当晚最可靠的选择。
   - q: 门票价格是多少？在哪里购买？
-    a: 科达莱恩告别巡演曼谷站原定于2026年8月29日在UOB Live举行。官方公告中并未包含票价与票档信息。泰国大型巡演的门票通常通过官方网络平台销售，而非现场售票。
+    a: 科达莱恩告别巡演曼谷站的日期为2026年8月28日至29日，地点为UOB Live。官方公告中并未包含票价与票档信息。泰国大型巡演的门票通常通过官方网络平台销售，而非现场售票。
   - q: 这真的是科达莱恩的最后一次巡演吗？
     a: 这次巡演被宣传为乐队官方的告别巡演，为超过十年的经典曲目画上句号，曼谷两晚的曲目单横跨乐队整个生涯。
   - q: 两晚演出期间应该住在哪里？
@@ -26,7 +26,7 @@ faq:
 
 ## 时间与地点
 
-演出原定于**2026年8月28日至29日**在**UOB Live**举行，这是位于**EmSphere**内的现场音乐场馆。EmSphere是素坤逸路（Sukhumvit Road）上EmQuartier/Emporium商圈新增的商业娱乐综合体。UOB Live是曼谷规模较大的室内演唱会场馆之一，专为国际巡演乐队打造，设有阶梯座席和站席区，通常用于这类规模的演出。入场与开场时间、门票等级，以及两晚曲目单是否完全相同，官方公告中均未提及。
+演出于**2026年8月28日至29日**在**UOB Live**举行，这是位于**EmSphere**内的现场音乐场馆。EmSphere是素坤逸路（Sukhumvit Road）上EmQuartier/Emporium商圈新增的商业娱乐综合体。UOB Live是曼谷规模较大的室内演唱会场馆之一，专为国际巡演乐队打造，设有阶梯座席和站席区，通常用于这类规模的演出。入场与开场时间、门票等级，以及两晚曲目单是否完全相同，官方公告中均未提及。
 
 ## 如何前往EmSphere／UOB Live
 

@@ -22,7 +22,7 @@ faq:
 
 Yves llega a Buenos Aires en solitario. Ha Soo-young fue una de las voces de LOONA, el grupo de doce integrantes que se fue presentando a través de lanzamientos individuales, uno tras otro. En ese despliegue, su capítulo propio fue el sencillo "new". En 2026 sale de gira como solista, y Buenos Aires figura entre sus paradas.
 
-El concierto es en C Art Media, una sala de la avenida Corrientes situada en Chacarita, al noroeste de Palermo. Argentina reúne a uno de los públicos de K-pop más numerosos de Sudamérica, y en la sala habrá seguidores que se saben de memoria cada momento del espectáculo.
+El concierto es en C Art Media, una sala de la avenida Corrientes situada en Chacarita, al noroeste de Palermo. Argentina reúne a uno de los públicos de K-pop más numerosos de Sudamérica, y en la sala hay seguidores que se saben de memoria cada momento del espectáculo.
 
 ## Fechas, entradas y sala
 

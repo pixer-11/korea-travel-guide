@@ -20,7 +20,7 @@ faq:
 
 ## El partido en resumen
 
-Nueva Zelanda contra India, bajo techo. Los All Whites recibirán a la selección india, apodada los Blue Tigers, en un amistoso internacional el 15 de noviembre de 2026 en el One New Zealand Stadium, en el centro de Christchurch.
+Nueva Zelanda contra India, bajo techo. Los All Whites reciben a la selección india, apodada los Blue Tigers, en un amistoso internacional el 15 de noviembre de 2026 en el One New Zealand Stadium, en el centro de Christchurch.
 
 El momento le daba cierta relevancia al encuentro, que llegaba pocos meses después de la participación de Nueva Zelanda en la Copa Mundial de la FIFA 2026. Para la afición local suponía una de las primeras ocasiones de ver de cerca al equipo tras el Mundial, y además en una ciudad que llevaba más de una década esperando un verdadero estadio céntrico.
 

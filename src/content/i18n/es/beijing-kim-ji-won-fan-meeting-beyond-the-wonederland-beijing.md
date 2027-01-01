@@ -20,7 +20,7 @@ faq:
 
 ## La protagonista de *La reina de las lágrimas*, en Pekín
 
-En Pekín habrá una sola noche. La fecha pekinesa de «BEYOND THE WONEDERLAND», el encuentro con fans de Kim Ji-won, es el sábado 16 de enero de 2027. Esta cita, organizada por HighZium Studio, llega después de la gira asiática homónima de la actriz por 7 ciudades.
+En Pekín hay una sola noche. La fecha pekinesa de «BEYOND THE WONEDERLAND», el encuentro con fans de Kim Ji-won, es el sábado 16 de enero de 2027. Esta cita, organizada por HighZium Studio, llega después de la gira asiática homónima de la actriz por 7 ciudades.
 
 Buena parte del público la conoce como Hong Hae-in, la heredera de unos grandes almacenes a la que dio vida junto a Kim Soo-hyun en *La reina de las lágrimas* (2024). Sus seguidores más veteranos la recuerdan de series anteriores como *Descendientes del sol*, *Lucha por mi camino* y *Mi liberación*. En la sala suelen mezclarse todos ellos.
 

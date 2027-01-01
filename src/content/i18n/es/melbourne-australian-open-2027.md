@@ -3,8 +3,8 @@ lang: es
 slug: melbourne-australian-open-2027
 srcHash: 'b23c3a89684f'
 title: 'Abierto de Australia 2027: fechas, entradas y sede (Melbourne)'
-description: El Abierto de Australia 2027 se disputará del 10 al 31 de enero de 2027 en Melbourne Park, en Melbourne, con el cuadro principal a partir del 17 de enero. Ticketmaster es el punto de venta oficial de entradas.
-quickAnswer: El Abierto de Australia 2027 se disputará del 10 al 31 de enero de 2027 en Melbourne Park, en Melbourne. Ticketmaster es el punto de venta oficial de entradas. El torneo arranca con la semana inaugural, con el Kids Tennis Day el 10 de enero y la fase previa del 11 al 14 de enero. El cuadro principal empieza el 17 de enero y las finales individuales se jugarán los días 30 y 31 de enero. La mayoría del público llega a pie desde la estación de Flinders Street o en el tranvía que recorre Batman Avenue.
+description: El Abierto de Australia 2027 se disputa del 10 al 31 de enero de 2027 en Melbourne Park, en Melbourne, con el cuadro principal a partir del 17 de enero. Ticketmaster es el punto de venta oficial de entradas.
+quickAnswer: El Abierto de Australia 2027 se disputa del 10 al 31 de enero de 2027 en Melbourne Park, en Melbourne. Ticketmaster es el punto de venta oficial de entradas. El torneo arranca con la semana inaugural, con el Kids Tennis Day el 10 de enero y la fase previa del 11 al 14 de enero. El cuadro principal empieza el 17 de enero y las finales individuales se jugarán los días 30 y 31 de enero. La mayoría del público llega a pie desde la estación de Flinders Street o en el tranvía que recorre Batman Avenue.
 faq:
   - q: ¿Cuándo se celebra el Abierto de Australia 2027?
     a: Del 10 al 31 de enero de 2027, en Melbourne Park. El torneo arranca el domingo 10 de enero con el Kids Tennis Day y la fase previa se juega del 11 al 14 de enero. El cuadro principal empieza el domingo 17 de enero y las finales individuales se disputan el 30 y el 31 de enero.
@@ -18,7 +18,7 @@ faq:
     a: La Política de Calor Extremo del torneo permite suspender los partidos en las pistas exteriores y cerrar las cubiertas retráctiles de las tres pistas principales. Lo habitual es llevar sombrero y protector solar, y rellenar la botella en las fuentes de agua potable repartidas por el recinto.
 ---
 
-Pistas azules, la cubierta blanca del Rod Laver Arena y, tras los árboles de Birrarung Marr, el perfil urbano de Melbourne: esa es la estampa del primer Grand Slam de la temporada. El Abierto de Australia 2027 se disputará del 10 al 31 de enero en Melbourne Park. Comenzará con la semana inaugural, el 17 de enero dará paso al cuadro principal y terminará con las finales individuales del 30 y el 31 de enero.
+Pistas azules, la cubierta blanca del Rod Laver Arena y, tras los árboles de Birrarung Marr, el perfil urbano de Melbourne: esa es la estampa del primer Grand Slam de la temporada. El Abierto de Australia 2027 se disputa del 10 al 31 de enero en Melbourne Park. Comienza con la semana inaugural, el 17 de enero da paso al cuadro principal y termina con las finales individuales del 30 y el 31 de enero.
 
 El recinto se encuentra en el límite del centro de la ciudad y se puede llegar caminando desde el distrito financiero. Esa cercanía explica en buena parte por qué resulta tan fácil acercarse al torneo sin demasiada planificación. Muchos visitantes acuden a una sola sesión de tarde y acaban repitiendo al día siguiente.
 

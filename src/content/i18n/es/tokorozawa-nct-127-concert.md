@@ -3,11 +3,11 @@ lang: es
 slug: tokorozawa-nct-127-concert
 srcHash: '64f23682e10a'
 title: 'Concierto de NCT 127 en Tokorozawa: fechas, entradas y recinto'
-description: NCT 127 dará dos conciertos en el Belluna Dome de Tokorozawa el sábado 24 y el domingo 25 de octubre de 2026. Como es habitual en este tipo de fechas en Japón, las entradas se venden sobre todo mediante sorteos del club de fans y de las plataformas de venta.
-quickAnswer: NCT 127 dará dos conciertos en el Belluna Dome de Tokorozawa el sábado 24 y el domingo 25 de octubre de 2026. Como es habitual en este tipo de fechas en Japón, las entradas se venden sobre todo mediante sorteos del club de fans y de las plataformas de venta. El estadio está junto a la estación de Seibu-Kyujo-mae, final de la línea Seibu Sayama. Desde Ikebukuro se tarda alrededor de una hora en tren.
+description: NCT 127 da dos conciertos en el Belluna Dome de Tokorozawa el sábado 24 y el domingo 25 de octubre de 2026. Como es habitual en este tipo de fechas en Japón, las entradas se venden sobre todo mediante sorteos del club de fans y de las plataformas de venta.
+quickAnswer: NCT 127 da dos conciertos en el Belluna Dome de Tokorozawa el sábado 24 y el domingo 25 de octubre de 2026. Como es habitual en este tipo de fechas en Japón, las entradas se venden sobre todo mediante sorteos del club de fans y de las plataformas de venta. El estadio está junto a la estación de Seibu-Kyujo-mae, final de la línea Seibu Sayama. Desde Ikebukuro se tarda alrededor de una hora en tren.
 faq:
   - q: ¿Cuándo y dónde es el concierto de NCT 127 en Tokorozawa?
-    a: NCT 127 dará dos conciertos en el Belluna Dome de Tokorozawa (Saitama) el sábado 24 y el domingo 25 de octubre de 2026.
+    a: NCT 127 da dos conciertos en el Belluna Dome de Tokorozawa (Saitama) el sábado 24 y el domingo 25 de octubre de 2026.
   - q: ¿Cuál es la estación más cercana al Belluna Dome?
     a: La estación de Seibu-Kyujo-mae, terminal de las líneas Seibu Sayama y Seibu Yamaguchi, está justo al lado del estadio. Desde Ikebukuro hay que tomar la línea Seibu Ikebukuro y hacer transbordo en Nishi-Tokorozawa. El trayecto dura aproximadamente una hora.
   - q: ¿Cómo suelen venderse las entradas para los conciertos de NCT 127 en estadios de Japón?
@@ -22,7 +22,7 @@ faq:
 
 El Belluna Dome no se ajusta a lo que uno espera de un estadio cubierto. Su techo se levantó sobre un campo de béisbol al aire libre que ya existía, y los laterales quedaron abiertos entre las gradas y la cubierta. El aire circula por todo el recinto, así que dentro hace la misma temperatura que fuera.
 
-En un fin de semana de octubre, este detalle importa. NCT 127 actuará aquí el sábado 24 y el domingo 25 de octubre de 2026. A finales de ese mes, las noches del oeste de Saitama refrescan en cuanto oscurece, y quien acude con una sola prenda suele arrepentirse antes de los bises.
+En un fin de semana de octubre, este detalle importa. NCT 127 actúa aquí el sábado 24 y el domingo 25 de octubre de 2026. A finales de ese mes, las noches del oeste de Saitama refrescan en cuanto oscurece, y quien acude con una sola prenda suele arrepentirse antes de los bises.
 
 El recinto es el estadio local del equipo de béisbol Saitama Seibu Lions. Los aficionados veteranos y algunos mapas todavía lo llaman Seibu Dome o MetLife Dome. En los conciertos, el escenario suele montarse en uno de los extremos del campo. Hay asientos sobre el propio terreno de juego y en las gradas que lo rodean en curva.
 

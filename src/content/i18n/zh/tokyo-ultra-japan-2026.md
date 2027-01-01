@@ -3,11 +3,11 @@ lang: zh
 slug: tokyo-ultra-japan-2026
 srcHash: '3e12f7be01f8'
 title: Ultra Japan 2026：日期、门票与场地指南（东京）
-description: Ultra Japan 2026原定于9月19日至20日在东京台场Ultra Park举行，Phase 3阵容以泽德（Zedd）、阿莱索（Alesso）、佩吉·古（Peggy Gou）和Knock2领衔。
-quickAnswer: Ultra Japan 2026原定于9月19日至20日在东京台场Ultra Park（台场公园）举行，Phase 3阵容涵盖泽德（Zedd）、阿莱索（Alesso）、佩吉·古（Peggy Gou）和Knock2等众多艺人，分布在多个舞台演出。门票通过Ultra Japan官方售票渠道发售，具体演出时间和入场信息也由该渠道统一公布。台场地处海滨，前往会场实际可行的方式是搭乘百合海鸥线（Yurikamome）或临海线（Rinkai Line），而非自驾。
+description: Ultra Japan 2026于9月19日至20日在东京台场Ultra Park举行，Phase 3阵容以泽德（Zedd）、阿莱索（Alesso）、佩吉·古（Peggy Gou）和Knock2领衔。
+quickAnswer: Ultra Japan 2026于9月19日至20日在东京台场Ultra Park（台场公园）举行，Phase 3阵容涵盖泽德（Zedd）、阿莱索（Alesso）、佩吉·古（Peggy Gou）和Knock2等众多艺人，分布在多个舞台演出。门票通过Ultra Japan官方售票渠道发售，具体演出时间和入场信息也由该渠道统一公布。台场地处海滨，前往会场实际可行的方式是搭乘百合海鸥线（Yurikamome）或临海线（Rinkai Line），而非自驾。
 faq:
   - q: Ultra Japan 2026是什么时候举行的？
-    a: Ultra Japan 2026原定于9月19日至20日两天在东京台场Ultra Park举行。和Ultra其他分站音乐节一样，详细的演出时间表要到开场前不久才会公布。
+    a: Ultra Japan 2026于9月19日至20日两天在东京台场Ultra Park举行。和Ultra其他分站音乐节一样，详细的演出时间表要到开场前不久才会公布。
   - q: 怎么去台场Ultra Park？
     a: 百合海鸥线在台场海浜公园站（Odaiba-Kaihinkoen）设站，临海线则停靠东京テレポート站（Tokyo Teleport），两站距离会场都只需步行片刻。自驾并不现实，停车位有限，桥面交通也十分拥堵。
   - q: Ultra Japan 2026有哪些演出阵容？

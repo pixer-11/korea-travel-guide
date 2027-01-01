@@ -3,11 +3,11 @@ lang: es
 slug: auckland-joji-live
 srcHash: '44c1e280a05d'
 title: 'Joji en directo: fechas, entradas y recinto (Auckland)'
-description: El 19 de noviembre de 2026, Joji actuará en el Spark Arena de Auckland con Tommy Richman como telonero.
-quickAnswer: El 19 de noviembre de 2026, Joji actuará en el Spark Arena de Auckland con Tommy Richman como telonero. El recinto se encuentra en Mahuhu Crescent, en el límite oriental del centro de la ciudad, a unos diez minutos a pie de Britomart. Por eso la mayoría del público prefiere llegar en tren, ferri o autobús antes que en coche.
+description: El 19 de noviembre de 2026, Joji actúa en el Spark Arena de Auckland con Tommy Richman como telonero.
+quickAnswer: El 19 de noviembre de 2026, Joji actúa en el Spark Arena de Auckland con Tommy Richman como telonero. El recinto se encuentra en Mahuhu Crescent, en el límite oriental del centro de la ciudad, a unos diez minutos a pie de Britomart. Por eso la mayoría del público prefiere llegar en tren, ferri o autobús antes que en coche.
 faq:
   - q: ¿Cuándo y dónde actúa Joji en Auckland?
-    a: Joji actuará el 19 de noviembre de 2026 en el Spark Arena, situado en Mahuhu Crescent (Auckland). Tommy Richman se encargará de abrir la noche.
+    a: Joji actúa el 19 de noviembre de 2026 en el Spark Arena, situado en Mahuhu Crescent (Auckland). Tommy Richman se encargará de abrir la noche.
   - q: ¿Cuál es la forma más sencilla de llegar al Spark Arena?
     a: Lo más cómodo es llegar a Britomart en tren o en ferri. Tanto la estación Waitematā como la terminal de ferris del centro (Downtown Ferry Terminal) quedan a unos diez minutos a pie del recinto. Como en los alrededores apenas hay aparcamiento, la mayoría del público prescinde del coche.
   - q: ¿Dónde puedo informarme sobre las entradas y las normas de acceso?
@@ -20,7 +20,7 @@ faq:
 
 ## Una noche en Mahuhu Crescent
 
-El jueves 19 de noviembre de 2026, Joji subirá al escenario del Spark Arena, y Tommy Richman será el encargado de abrir la velada. Se trata de una de las paradas de la gira en Auckland. La fecha llevará al mayor recinto cubierto de la ciudad una de las trayectorias más insólitas que ha dado internet.
+El jueves 19 de noviembre de 2026, Joji sube al escenario del Spark Arena, y Tommy Richman es el encargado de abrir la velada. Se trata de una de las paradas de la gira en Auckland. La fecha llevará al mayor recinto cubierto de la ciudad una de las trayectorias más insólitas que ha dado internet.
 
 El Spark Arena se inauguró en 2007 con el nombre de Vector Arena. En su configuración máxima admite unas 12.000 personas, y es el lugar donde recalan casi todas las giras de grandes recintos que pasan por Auckland. El edificio se levanta sobre terrenos ganados al mar en Quay Park, entre las vías del tren del centro y las laderas de Parnell.
 

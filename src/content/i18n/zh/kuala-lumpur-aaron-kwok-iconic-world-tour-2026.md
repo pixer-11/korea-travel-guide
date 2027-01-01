@@ -3,8 +3,8 @@ lang: zh
 slug: kuala-lumpur-aaron-kwok-iconic-world-tour-2026
 srcHash: 'caeb239e09e2'
 title: 郭富城ICONIC世界巡回演唱会2026：吉隆坡站须知
-description: 郭富城ICONIC世界巡回演唱会2026吉隆坡站原定于2026年9月12日在武吉加里尔的Unifi Arena举行，随行制作团队多达200人。
-quickAnswer: 郭富城ICONIC世界巡回演唱会2026吉隆坡站原定于2026年9月12日在武吉加里尔（Bukit Jalil）的Unifi Arena举行，随行制作团队多达200人。吉隆坡站只安排了一场演出。官方公布的内容只涉及日期、场地和城市，演出时间和票价级别当时都还没有公布。
+description: 郭富城ICONIC世界巡回演唱会2026吉隆坡站于2026年9月12日在武吉加里尔的Unifi Arena举行，随行制作团队多达200人。
+quickAnswer: 郭富城ICONIC世界巡回演唱会2026吉隆坡站于2026年9月12日在武吉加里尔（Bukit Jalil）的Unifi Arena举行，随行制作团队多达200人。吉隆坡站只安排了一场演出。官方公布的内容只涉及日期、场地和城市，演出时间和票价级别当时都还没有公布。
 faq:
   - q: 演唱会具体在哪里举行？
     a: 演出场地是位于吉隆坡南部武吉加里尔国家体育中心（Bukit Jalil National Sports Complex）内的Unifi Arena，也就是长期以来大家熟知的Axiata Arena／Stadium Putra。最近的交通站点是大城堡线（Sri Petaling Line）的武吉加里尔（Bukit Jalil）轻快铁站。

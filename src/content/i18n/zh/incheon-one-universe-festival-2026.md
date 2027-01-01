@@ -3,11 +3,11 @@ lang: zh
 slug: incheon-one-universe-festival-2026
 srcHash: 'fec30120b4ac'
 title: One Universe Festival 2026观演指南（仁川）
-description: One Universe Festival 2026原定于2026年7月25日至26日在韩国仁川的Paradise City举行，本文整理了公布的阵容、场地及交通信息。
-quickAnswer: One Universe Festival 2026原定于2026年7月25日至26日在仁川Paradise City举行，公布的阵容包括The xx、Pendulum、My Bloody Valentine和Turnstile。Paradise City距离仁川国际机场只有几分钟车程，节日期间整个度假区人潮涌动、一房难求。门票通过官方票务合作方发售。
+description: One Universe Festival 2026于2026年7月25日至26日在韩国仁川的Paradise City举行，本文整理了公布的阵容、场地及交通信息。
+quickAnswer: One Universe Festival 2026于2026年7月25日至26日在仁川Paradise City举行，公布的阵容包括The xx、Pendulum、My Bloody Valentine和Turnstile。Paradise City距离仁川国际机场只有几分钟车程，节日期间整个度假区人潮涌动、一房难求。门票通过官方票务合作方发售。
 faq:
   - q: One Universe Festival 2026具体是哪几天举行？
-    a: 这场音乐节原定于2026年7月25日至26日在仁川Paradise City举行。
+    a: 这场音乐节于2026年7月25日至26日在仁川Paradise City举行。
   - q: 从仁川国际机场怎么去音乐节现场？
     a: 从机场航站楼搭乘出租车或接驳车，只需几分钟就能到达Paradise City，这使它成为亚洲主要音乐节场地中少有的、能从国际航班直接抵达的便利之选。
   - q: 目前确定演出的阵容有哪些？
@@ -26,7 +26,7 @@ One Universe Festival 2026公布的阵容相当罕见地把风格迥异的几组
 
 ## 时间与地点
 
-音乐节原定于2026年7月25日至26日在仁川Paradise City举行。Paradise City坐落在仁川国际机场附近的仁川永宗岛（Yeongjongdo）云西洞（Unseo-dong）一带，以赌场、酒店塔楼、水疗中心和布满艺术装置的公共空间闻名——这与典型的户外音乐节场地风格大相径庭。
+音乐节于2026年7月25日至26日在仁川Paradise City举行。Paradise City坐落在仁川国际机场附近的仁川永宗岛（Yeongjongdo）云西洞（Unseo-dong）一带，以赌场、酒店塔楼、水疗中心和布满艺术装置的公共空间闻名——这与典型的户外音乐节场地风格大相径庭。
 
 ## 交通方式
 

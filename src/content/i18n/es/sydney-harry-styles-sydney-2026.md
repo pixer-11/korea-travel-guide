@@ -20,11 +20,11 @@ faq:
 
 ## Dos noches en Homebush
 
-Sídney tendrá un fin de semana entero de Harry. Como parte de su gira mundial, Harry Styles actúa en el Accor Stadium el sábado 12 y el domingo 13 de diciembre de 2026. No hay más fechas en Sídney.
+Sídney tiene un fin de semana entero de Harry. Como parte de su gira mundial, Harry Styles actúa en el Accor Stadium el sábado 12 y el domingo 13 de diciembre de 2026. No hay más fechas en Sídney.
 
 El estadio se encuentra en Sydney Olympic Park, en el barrio de Homebush, a unos 16 kilómetros al oeste del centro. Se construyó para los Juegos Olímpicos de 2000 con el nombre de Stadium Australia y sigue siendo el mayor escenario de la ciudad. En él se disputan el State of Origin y las grandes finales de la NRL, y por él pasan las giras de conciertos más multitudinarias.
 
-La última vez que el artista recorrió los estadios australianos fue en 2023, con la etapa de Love On Tour. Entre el público habrá muchos que repiten.
+La última vez que el artista recorrió los estadios australianos fue en 2023, con la etapa de Love On Tour. Entre el público hay muchos que repiten.
 
 ## Entradas para los conciertos del Accor Stadium
 

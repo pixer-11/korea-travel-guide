@@ -20,7 +20,7 @@ faq:
 
 ## Dos noches de febrero en Bay Street
 
-Toronto no tendrá un concierto, sino dos. La cantautora estadounidense Gracie Abrams ofrece dos actuaciones consecutivas dentro de The Look at My Life Tour, con fechas el 18 y el 19 de febrero de 2027. Ambas son a las 20:00 en el Scotiabank Arena.
+Toronto no tiene un concierto, sino dos. La cantautora estadounidense Gracie Abrams ofrece dos actuaciones consecutivas dentro de The Look at My Life Tour, con fechas el 18 y el 19 de febrero de 2027. Ambas son a las 20:00 en el Scotiabank Arena.
 
 Abrams compone canciones íntimas, casi como páginas de un diario. En el disco suenan a veces como un susurro, y ella misma ha contado que nacen de su propia vida. En un pabellón, esa intimidad se convierte en miles de voces que devuelven al escenario cada verso de «I Love You, I'm Sorry» o «That's So True». Su trayectoria, desde los primeros temas de *bedroom pop* hasta abrir los conciertos del Eras Tour de Taylor Swift, explica en buena medida que hoy encabece carteles en recintos de este tamaño.
 

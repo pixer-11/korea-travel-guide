@@ -4,10 +4,10 @@ slug: shanghai-kings-of-convenience-asia-tour-shanghai
 srcHash: '4f0e69e717f5'
 title: 'Kings of Convenience Asia Tour - Shanghai: fechas, entradas y recinto (Shanghái)'
 description: El dúo noruego de indie folk Kings of Convenience llega a Shanghái el martes 24 de noviembre de 2026 con su Kings of Convenience Asia Tour - Shanghai.
-quickAnswer: El martes 24 de noviembre de 2026, el dúo noruego de indie folk Kings of Convenience actuará en Shanghái dentro de su Kings of Convenience Asia Tour - Shanghai. Este concierto forma parte de una gira asiática por varias ciudades que incluye también Seúl, Shenzhen, Pekín y Bangkok.
+quickAnswer: El martes 24 de noviembre de 2026, el dúo noruego de indie folk Kings of Convenience actúa en Shanghái dentro de su Kings of Convenience Asia Tour - Shanghai. Este concierto forma parte de una gira asiática por varias ciudades que incluye también Seúl, Shenzhen, Pekín y Bangkok.
 faq:
   - q: ¿Cuándo actúan Kings of Convenience en Shanghái?
-    a: El concierto de Shanghái será el martes 24 de noviembre de 2026. Forma parte de una gira asiática por varias ciudades que incluye también Seúl, Shenzhen, Pekín y Bangkok.
+    a: El concierto de Shanghái es el martes 24 de noviembre de 2026. Forma parte de una gira asiática por varias ciudades que incluye también Seúl, Shenzhen, Pekín y Bangkok.
   - q: ¿Dónde se celebra el concierto?
     a: El recinto figura en el anuncio de la gira correspondiente a Shanghái. Las fechas de la gira y los enlaces de venta de entradas de cada ciudad se publican en la web oficial y en las redes sociales del grupo.
   - q: ¿Necesitan pasaporte los extranjeros para asistir a un concierto en Shanghái?

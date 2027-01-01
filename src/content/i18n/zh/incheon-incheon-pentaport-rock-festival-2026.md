@@ -3,8 +3,8 @@ lang: zh
 slug: incheon-incheon-pentaport-rock-festival-2026
 srcHash: 'ce7d5f496c1b'
 title: 2026仁川宝川摇滚音乐节（Incheon Pentaport Rock Festival）须知（仁川）
-description: 2026仁川宝川摇滚音乐节原定于2026年7月31日至8月2日在松岛月光节公园（Songdo Moonlight Festival Park）举行，公布的阵容包括Pixies、hyukoh和李承润（LEE SEUNG YOON）。
-quickAnswer: 2026仁川宝川摇滚音乐节原定于2026年7月31日至8月2日在仁川松岛月光节公园（Songdo Moonlight Festival Park）举行，公布的压轴阵容为Pixies，同台还有韩国乐队hyukoh和歌手李承润（LEE SEUNG YOON）。音乐节的票务信息当时公布在宝川官方网站上。
+description: 2026仁川宝川摇滚音乐节于2026年7月31日至8月2日在松岛月光节公园（Songdo Moonlight Festival Park）举行，公布的阵容包括Pixies、hyukoh和李承润（LEE SEUNG YOON）。
+quickAnswer: 2026仁川宝川摇滚音乐节于2026年7月31日至8月2日在仁川松岛月光节公园（Songdo Moonlight Festival Park）举行，公布的压轴阵容为Pixies，同台还有韩国乐队hyukoh和歌手李承润（LEE SEUNG YOON）。音乐节的票务信息当时公布在宝川官方网站上。
 faq:
   - q: 2026年音乐节的举办日期是什么时候？
     a: 主办方公布的日期为2026年7月31日至8月2日，为期三天。
@@ -20,7 +20,7 @@ faq:
 
 ## 为何前往
 
-宝川是韩国历史最悠久的大型摇滚音乐节，自2000年代中期起每年在仁川举办，也是少数能持续邀请到国际知名摇滚乐队、同时兼顾大量本土独立摇滚人才阵容的韩国音乐节之一。2026年的音乐节原定于7月31日至8月2日在松岛月光节公园举行，公布的压轴嘉宾是另类摇滚界最具影响力的乐队之一Pixies。同台阵容还包括韩国乐队hyukoh（韩国独立音乐圈的常青树，以融合梦幻流行与摇滚风格著称）以及歌手李承润（LEE SEUNG YOON）。
+宝川是韩国历史最悠久的大型摇滚音乐节，自2000年代中期起每年在仁川举办，也是少数能持续邀请到国际知名摇滚乐队、同时兼顾大量本土独立摇滚人才阵容的韩国音乐节之一。2026年的音乐节于7月31日至8月2日在松岛月光节公园举行，公布的压轴嘉宾是另类摇滚界最具影响力的乐队之一Pixies。同台阵容还包括韩国乐队hyukoh（韩国独立音乐圈的常青树，以融合梦幻流行与摇滚风格著称）以及歌手李承润（LEE SEUNG YOON）。
 
 与韩国以K-pop为主的音乐节路线不同，宝川吸引的观众群体更为多元，既有本地摇滚乐迷，也有旅居韩国的外国人，还有专程为吉他摇滚乐而来的国际音乐节爱好者。对于想体验非K-pop取向的韩国音乐节的游客来说，这是一个不错的入门选择。
 

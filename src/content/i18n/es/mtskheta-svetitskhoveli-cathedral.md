@@ -58,7 +58,7 @@ Compruebe el día antes de ir. La catedral abre a las 8am de martes a domingo y 
 
 Ese cierre temprano del sábado sorprende a muchos excursionistas que llegan tarde después de visitar Jvari o de comer en el pueblo. Además, el horario puede variar con motivo de festividades y oficios, por lo que conviene confirmarlo ese mismo día si piensa llegar tarde.
 
-Los grupos organizados procedentes de Tiflis suelen llegar a media mañana. Si se presenta en la puerta cerca de la hora de apertura, encontrará por lo general una nave más tranquila; a primera hora, además, podrá ver a la gente que entra a rezar antes de ir al trabajo. El **14 October** se celebra Svetitskhovloba, la principal fiesta religiosa de la localidad. Ese día cabe esperar grandes multitudes y procesiones, no una visita sosegada.
+Los grupos organizados procedentes de Tiflis suelen llegar a media mañana. Si se presenta en la puerta cerca de la hora de apertura, encontrará por lo general una nave más tranquila; a primera hora, además, podrá ver a la gente que entra a rezar antes de ir al trabajo. El **14 de octubre** se celebra Svetitskhovloba, la principal fiesta religiosa de la localidad. Ese día cabe esperar grandes multitudes y procesiones, no una visita sosegada.
 
 ## De Tiflis a la puerta de la catedral
 

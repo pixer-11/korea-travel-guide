@@ -20,7 +20,7 @@ faq:
 
 ## Tres noches junto a la bahía de Kallang
 
-Singapur tendrá tres noches. Las fechas son el 16, el 17 y el 18 de enero de 2027, y las tres noches tienen como escenario el Singapore Indoor Stadium, en Kallang. Los conciertos del sábado y del domingo coinciden con el fin de semana, mientras que el del lunes es el tercero, añadido a los dos que se anunciaron en un principio.
+Singapur tiene tres noches. Las fechas son el 16, el 17 y el 18 de enero de 2027, y las tres noches tienen como escenario el Singapore Indoor Stadium, en Kallang. Los conciertos del sábado y del domingo coinciden con el fin de semana, mientras que el del lunes es el tercero, añadido a los dos que se anunciaron en un principio.
 
 Esta parada forma parte de la gira Westlife 25, con la que el grupo irlandés conmemora el cuarto de siglo transcurrido desde su primer sencillo. En su web oficial, el organizador publica las fechas, los horarios y los enlaces de venta de entradas.
 

@@ -20,7 +20,7 @@ faq:
 
 ## Dos noches de K-pop en Hanói
 
-Ninguna otra gala de premios musicales de Corea tiene tanta trayectoria como los Golden Disc Awards. Los fundó Ilgan Sports en 1986 y conceden grandes premios (daesang) distintos para las canciones digitales y para los álbumes físicos. La 41.ª edición ocupará dos noches seguidas, el 9 y el 10 de enero de 2027, y será la primera vez que la gala se celebre en Vietnam.
+Ninguna otra gala de premios musicales de Corea tiene tanta trayectoria como los Golden Disc Awards. Los fundó Ilgan Sports en 1986 y conceden grandes premios (daesang) distintos para las canciones digitales y para los álbumes físicos. La 41.ª edición ocupa dos noches seguidas, el 9 y el 10 de enero de 2027, y es la primera vez que la gala se celebra en Vietnam.
 
 Que la ceremonia salga de Corea ya no sorprende a nadie: las ediciones más recientes se celebraron en Yakarta y Fukuoka. Cada gala es una larga velada de actuaciones intercaladas con la entrega de premios, y sobre el escenario predominan los grupos de K-pop, los ídolos y los solistas.
 

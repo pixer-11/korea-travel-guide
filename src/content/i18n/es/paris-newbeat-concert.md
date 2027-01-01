@@ -3,8 +3,8 @@ lang: es
 slug: paris-newbeat-concert
 srcHash: '1817a3143832'
 title: 'Concierto de NEWBEAT en París: fecha, entradas y sala'
-description: NEWBEAT actuará en París el martes 15 de diciembre de 2026 en el Café de la Danse. Se trata de una pequeña sala de conciertos situada en el Passage Louis-Philippe, junto a la Bastilla, en el distrito 11.
-quickAnswer: NEWBEAT actuará en París el martes 15 de diciembre de 2026 en el Café de la Danse. Esta pequeña sala de conciertos se encuentra en el Passage Louis-Philippe, junto a la Bastilla, en el distrito 11. Las estaciones de Bastille (líneas 1, 5 y 8 del metro) y Ledru-Rollin (línea 8) quedan a pocos minutos a pie. En la página de venta del organizador figuran los enlaces de compra, la hora de apertura de puertas y las condiciones de acceso.
+description: NEWBEAT actúa en París el martes 15 de diciembre de 2026 en el Café de la Danse. Se trata de una pequeña sala de conciertos situada en el Passage Louis-Philippe, junto a la Bastilla, en el distrito 11.
+quickAnswer: NEWBEAT actúa en París el martes 15 de diciembre de 2026 en el Café de la Danse. Esta pequeña sala de conciertos se encuentra en el Passage Louis-Philippe, junto a la Bastilla, en el distrito 11. Las estaciones de Bastille (líneas 1, 5 y 8 del metro) y Ledru-Rollin (línea 8) quedan a pocos minutos a pie. En la página de venta del organizador figuran los enlaces de compra, la hora de apertura de puertas y las condiciones de acceso.
 faq:
   - q: ¿Cuándo y dónde actúa NEWBEAT en París?
     a: El concierto de NEWBEAT es el martes 15 de diciembre de 2026 en el Café de la Danse, en el 5 Passage Louis-Philippe. La sala está en el distrito 11, junto a la Bastilla.
@@ -20,7 +20,7 @@ faq:
 
 ## K-pop en un pasaje escondido de la Bastilla
 
-Lo que justifica la visita es precisamente el tamaño reducido de la sala. El martes 15 de diciembre de 2026, el grupo masculino de K-pop NEWBEAT, que debutó en 2025, actuará en el Café de la Danse de París. La mayoría de las giras europeas de K-pop llenan grandes recintos a las afueras de la ciudad. En cambio, este concierto se celebra en un callejón estrecho, a pocos minutos a pie de la plaza de la Bastilla.
+Lo que justifica la visita es precisamente el tamaño reducido de la sala. El martes 15 de diciembre de 2026, el grupo masculino de K-pop NEWBEAT, que debutó en 2025, actúa en el Café de la Danse de París. La mayoría de las giras europeas de K-pop llenan grandes recintos a las afueras de la ciudad. En cambio, este concierto se celebra en un callejón estrecho, a pocos minutos a pie de la plaza de la Bastilla.
 
 Para los fans, esto supone ver el escenario como pocas veces se consigue con una entrada de estadio. No hay una pantalla gigante que sustituya al escenario. Los miembros del grupo están ahí mismo, delante del público, y hasta desde el fondo de la sala se les siente cerca.
 

@@ -3,8 +3,8 @@ lang: zh
 slug: singapore-mamamoo-concert
 srcHash: 'cb19151ded43'
 title: MAMAMOO演唱会须知（新加坡）
-description: MAMAMOO原定于2026年7月31日在新加坡室内体育馆（Singapore Indoor Stadium）演出，场馆位于加冷体育中心（Kallang Sports Hub）园区内。
-quickAnswer: MAMAMOO的新加坡场演出原定于2026年7月31日在新加坡室内体育馆举行。该场馆位于加冷（Kallang），乘坐地铁在体育场站（Stadium）或加冷站（Kallang）下车即可到达，是一个经常吸引东南亚各地K-pop观众前来的场馆。
+description: MAMAMOO于2026年7月31日在新加坡室内体育馆（Singapore Indoor Stadium）演出，场馆位于加冷体育中心（Kallang Sports Hub）园区内。
+quickAnswer: MAMAMOO的新加坡场演出于2026年7月31日在新加坡室内体育馆举行。该场馆位于加冷（Kallang），乘坐地铁在体育场站（Stadium）或加冷站（Kallang）下车即可到达，是一个经常吸引东南亚各地K-pop观众前来的场馆。
 faq:
   - q: 演唱会具体在哪里举行？
     a: 演出地点是新加坡室内体育馆，地址为2 Stadium Walk，属于The Kallang园区（原新加坡体育城）的一部分。最近的地铁站是体育场站（Stadium，环线）和加冷站（Kallang，东西线）。

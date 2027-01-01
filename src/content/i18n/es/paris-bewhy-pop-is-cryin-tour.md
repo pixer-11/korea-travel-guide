@@ -20,7 +20,7 @@ faq:
 
 ## Un rapero coreano bajo un tejado de pagoda
 
-Lo primero que llama la atención es la fachada. En pleno bulevar Voltaire, entre los edificios de viviendas de estilo Haussmann, el frontal pintado del Bataclan recuerda a un pabellón chino. Lo corona una cornisa curva al estilo de las pagodas, adornada con molduras de colores vivos, y sobre las puertas cuelga un rótulo vertical. El 22 de octubre de 2026, ese rótulo anunciará la fecha parisina de la gira POP IS CRYIN' de BewhY.
+Lo primero que llama la atención es la fachada. En pleno bulevar Voltaire, entre los edificios de viviendas de estilo Haussmann, el frontal pintado del Bataclan recuerda a un pabellón chino. Lo corona una cornisa curva al estilo de las pagodas, adornada con molduras de colores vivos, y sobre las puertas cuelga un rótulo vertical. El 22 de octubre de 2026, ese rótulo anuncia la fecha parisina de la gira POP IS CRYIN' de BewhY.
 
 BewhY (Lee Byung-yoon) se dio a conocer en todo su país en 2016, cuando ganó la quinta temporada de *Show Me the Money*, el concurso televisivo de rap de Corea. De aquella etapa salió «Forever», que sigue siendo el tema por el que lo conoce la mayoría de sus seguidores internacionales. Su estilo, denso y técnico, tiene además un abierto trasfondo religioso, y luce mucho más en una sala de estas dimensiones que en un gran recinto.
 

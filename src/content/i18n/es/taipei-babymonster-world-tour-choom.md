@@ -7,7 +7,7 @@ description: El 21 y el 22 de noviembre de 2026, BABYMONSTER llevará su World T
 quickAnswer: El 21 y el 22 de noviembre de 2026, BABYMONSTER llevará su World Tour CHOOM al Taipei Arena, en el distrito de Songshan de Taipéi. Las dos fechas forman parte del calendario de conciertos 'LOVE MONSTERS' que el grupo tiene previsto para 2026. Justo debajo del recinto se encuentra la estación Taipei Arena, de la línea verde Songshan–Xindian del metro, así que la mayoría del público llega en metro.
 faq:
   - q: ¿Cuándo y dónde actúa BABYMONSTER con su World Tour CHOOM en Taipéi?
-    a: BABYMONSTER actuará en el Taipei Arena el 21 y el 22 de noviembre de 2026. Los conciertos pertenecen al World Tour CHOOM y al calendario 'LOVE MONSTERS' que el grupo tiene previsto para 2026.
+    a: BABYMONSTER actúa en el Taipei Arena el 21 y el 22 de noviembre de 2026. Los conciertos pertenecen al World Tour CHOOM y al calendario 'LOVE MONSTERS' que el grupo tiene previsto para 2026.
   - q: ¿Qué estación de metro queda más cerca del Taipei Arena?
     a: La más cercana es la estación Taipei Arena (G17), en la línea verde Songshan–Xindian. Su salida 2 desemboca junto a la explanada del recinto. También se puede ir andando a Nanjing Fuxing (G16) y a Nanjing Sanmin (G18), dos estaciones a las que muchos asistentes se dirigen al terminar el concierto.
   - q: ¿Cómo se accede con una entrada de pista?
@@ -20,7 +20,7 @@ faq:
 
 ## Dos noches en el Taipei Arena
 
-La parada de Taipéi se reparte entre dos noches. BABYMONSTER actuará en el Taipei Arena el 21 y el 22 de noviembre de 2026. El grupo, de la agencia YG Entertainment, tiene siete integrantes: Ruka, Pharita, Asa, Ahyeon, Rami, Rora y Chiquita. Los conciertos pertenecen al World Tour CHOOM, dentro de la gira 'LOVE MONSTERS' de 2026.
+La parada de Taipéi se reparte entre dos noches. BABYMONSTER actúa en el Taipei Arena el 21 y el 22 de noviembre de 2026. El grupo, de la agencia YG Entertainment, tiene siete integrantes: Ruka, Pharita, Asa, Ahyeon, Rami, Rora y Chiquita. Los conciertos pertenecen al World Tour CHOOM, dentro de la gira 'LOVE MONSTERS' de 2026.
 
 Cuando una gira de K-pop pasa por Taipéi, lo habitual es que recale en el Taipei Arena, el gran recinto cubierto de la ciudad. Se trata de un pabellón ovalado con cubierta de acero, situado en la avenida Nanjing Este (Nanjing East Road). Una pista plana ocupa el centro y las gradas se elevan por todos sus lados. En la entrada figuran la letra y el color de cada sector. Como los anillos superiores tienen mucha pendiente, la visión del escenario es bastante directa incluso desde arriba.
 

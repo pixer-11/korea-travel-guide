@@ -18,7 +18,7 @@ faq:
     a: El mirador de arena roja de Playa Roja, la caleta de pescadores de Lagunillas y sus restaurantes de pescados y mariscos, la resguardada Playa La Mina y el centro de visitantes, situado cerca de la entrada de la reserva.
 ---
 
-A la catedral de La Catedral ya no le queda techo. Durante décadas, frente a la península de Paracas se alzó esta formación de arenisca en forma de gran arco abovedado. El mar y el viento la habían ido vaciando hasta darle un aspecto que muchos comparaban con la nave de un templo. El terremoto de Pisco, de magnitud 8.0, la derribó el 15 August 2007.
+A la catedral de La Catedral ya no le queda techo. Durante décadas, frente a la península de Paracas se alzó esta formación de arenisca en forma de gran arco abovedado. El mar y el viento la habían ido vaciando hasta darle un aspecto que muchos comparaban con la nave de un templo. El terremoto de Pisco, de magnitud 8.0, la derribó el 15 de agosto de 2007.
 
 Aun así, lo que queda justifica el viaje. Bajo una extensa muralla de acantilados desérticos estratificados, un peñón alto y quebrado emerge del Pacífico. La mayoría de los visitantes se acerca a la baranda para imaginar lo que antes había allí.
 

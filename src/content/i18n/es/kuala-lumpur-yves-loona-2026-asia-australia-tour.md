@@ -20,7 +20,7 @@ faq:
 
 ## Una noche, una ciudad, un solo Orbit
 
-Esta gira reserva a Kuala Lumpur una única fecha: el 7 de noviembre de 2026, cuando Yves presenta en Vox Live KL su gira por Asia y Australia 2026. Para el público malasio, y también para quienes viajen desde Singapur, Yakarta o Bangkok, esa noche es todo lo que habrá en KL.
+Esta gira reserva a Kuala Lumpur una única fecha: el 7 de noviembre de 2026, cuando Yves presenta en Vox Live KL su gira por Asia y Australia 2026. Para el público malasio, y también para quienes viajen desde Singapur, Yakarta o Bangkok, esa noche es todo lo que hay en KL.
 
 Se trata de un concierto en solitario. Yves, cuyo nombre real es Ha Soo-young, fue la novena integrante que LOONA dio a conocer durante su larga campaña previa al debut, y cantó en la subunidad yyxy. En 2024 inició su carrera en solitario. Entre el público abundan los Orbits de toda la vida, como se lleva años llamando al fandom de LOONA, y no faltan quienes combinan artículos de la etapa del grupo con el merchandising más reciente de su trayectoria individual.
 

@@ -3,8 +3,8 @@ lang: es
 slug: phuket-edc-thailand-electric-daisy-carnival
 srcHash: '4322a61d9473'
 title: 'EDC Thailand (Electric Daisy Carnival): fechas, entradas y recinto (Phuket)'
-description: Las fechas de EDC Thailand (Electric Daisy Carnival) en 2026 son del 18 al 20 de diciembre, en el Rhythm Park de Phuket. Habrá seis escenarios, con Martin Garrix, Tiesto y Charlotte de Witte como cabezas de cartel.
-quickAnswer: Las fechas de la edición de 2026 de EDC Thailand (Electric Daisy Carnival) son del 18 al 20 de diciembre, en el Rhythm Park de Phuket. Habrá seis escenarios, con Martin Garrix, Tiesto y Charlotte de Witte al frente del cartel. En la web oficial de EDC Thailand, el organizador publica las entradas, la información del recinto y el cartel completo. La mayoría de los visitantes se aloja cerca de las playas y cada noche va y vuelve del recinto con aplicaciones de transporte.
+description: Las fechas de EDC Thailand (Electric Daisy Carnival) en 2026 son del 18 al 20 de diciembre, en el Rhythm Park de Phuket. Hay seis escenarios, con Martin Garrix, Tiesto y Charlotte de Witte como cabezas de cartel.
+quickAnswer: Las fechas de la edición de 2026 de EDC Thailand (Electric Daisy Carnival) son del 18 al 20 de diciembre, en el Rhythm Park de Phuket. Hay seis escenarios, con Martin Garrix, Tiesto y Charlotte de Witte al frente del cartel. En la web oficial de EDC Thailand, el organizador publica las entradas, la información del recinto y el cartel completo. La mayoría de los visitantes se aloja cerca de las playas y cada noche va y vuelve del recinto con aplicaciones de transporte.
 faq:
   - q: ¿Cuándo y dónde es EDC Thailand 2026?
     a: Las fechas de EDC Thailand son del 18 al 20 de diciembre de 2026, en el Rhythm Park de Phuket. El festival dura tres noches y cuenta con seis escenarios.

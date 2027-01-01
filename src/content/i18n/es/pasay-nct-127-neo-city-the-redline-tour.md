@@ -3,8 +3,8 @@ lang: es
 slug: pasay-nct-127-neo-city-the-redline-tour
 srcHash: 'e7afb389ca68'
 title: 'NCT 127 Neo City: The Redline Tour en Pasay: fechas, entradas y recinto'
-description: 'El 12 de diciembre de 2026, NCT 127 presentará Neo City: The Redline Tour en el SM Mall of Asia Arena de Pasay. Será la cita de Manila de su 5.ª gira mundial.'
-quickAnswer: 'El 12 de diciembre de 2026, NCT 127 llevará Neo City: The Redline Tour al SM Mall of Asia Arena de Pasay. Será la fecha de Manila de la 5.ª gira mundial del grupo, que llega después de su álbum BLINGY. El recinto forma parte del Mall of Asia Complex, a orillas de la bahía de Manila, y se encuentra a pocos minutos en coche del aeropuerto NAIA.'
+description: 'El 12 de diciembre de 2026, NCT 127 presenta Neo City: The Redline Tour en el SM Mall of Asia Arena de Pasay. Es la cita de Manila de su 5.ª gira mundial.'
+quickAnswer: 'El 12 de diciembre de 2026, NCT 127 llevará Neo City: The Redline Tour al SM Mall of Asia Arena de Pasay. Es la fecha de Manila de la 5.ª gira mundial del grupo, que llega después de su álbum BLINGY. El recinto forma parte del Mall of Asia Complex, a orillas de la bahía de Manila, y se encuentra a pocos minutos en coche del aeropuerto NAIA.'
 faq:
   - q: '¿Cuándo y dónde se celebra NCT 127 Neo City: The Redline Tour en Filipinas?'
     a: El 12 de diciembre de 2026, en el SM Mall of Asia Arena, situado en el Mall of Asia Complex de la ciudad de Pasay.
@@ -20,7 +20,7 @@ faq:
 
 ## Una noche junto a la bahía
 
-Manila tendrá una única fecha. El 12 de diciembre de 2026, NCT 127 presentará en el SM Mall of Asia Arena Neo City: The Redline, su 5.ª gira mundial. Es la primera desde la publicación del álbum BLINGY, de modo que el repertorio gira en torno a ese disco y al material anterior del grupo.
+Manila tiene una única fecha. El 12 de diciembre de 2026, NCT 127 presenta en el SM Mall of Asia Arena Neo City: The Redline, su 5.ª gira mundial. Es la primera desde la publicación del álbum BLINGY, de modo que el repertorio gira en torno a ese disco y al material anterior del grupo.
 
 Todas las giras mundiales del grupo han llevado el nombre Neo City, y Manila ya acogió algunas de las anteriores. Al caer en diciembre, el concierto coincide para los NCTzens filipinos con plena temporada navideña. Los pasillos que conducen a las puertas del recinto se llenan de la decoración de Navidad del centro comercial.
 

@@ -24,7 +24,7 @@ La fecha se remonta a 1924. Aquel 26 de noviembre, el primer Gran Jural del Esta
 
 La república nacida en 1924 era un Estado socialista estrechamente ligado a la Unión Soviética. Así siguió hasta la revolución democrática de 1990 y la constitución de 1992. La Mongolia actual considera el 26 de noviembre como el nacimiento de su condición de república, y en 2016 volvió a declararlo día festivo.
 
-El 26 de noviembre de 2026, el país celebrará la fecha con ceremonias de Estado y actos públicos en la capital. Se trata de una fiesta cívica, no de un festival popular. Aquí no hay luchas ni carreras de caballos como en el Naadam: es el día en que el Gobierno y la nación rinden homenaje a su fecha fundacional.
+El 26 de noviembre de 2026, el país celebra la fecha con ceremonias de Estado y actos públicos en la capital. Se trata de una fiesta cívica, no de un festival popular. Aquí no hay luchas ni carreras de caballos como en el Naadam: es el día en que el Gobierno y la nación rinden homenaje a su fecha fundacional.
 
 ## La plaza Sükhbaatar y el Palacio de Gobierno
 

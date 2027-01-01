@@ -3,8 +3,8 @@ lang: es
 slug: berlin-taemin-berlin-2026
 srcHash: '11e497d93edf'
 title: 'TAEMIN en Berlín 2026: fecha, entradas y recinto'
-description: El 18 de noviembre de 2026, el integrante de SHINee TAEMIN ofrecerá un concierto en solitario en el Uber Eats Music Hall, situado en el barrio berlinés de Friedrichshain.
-quickAnswer: El 18 de noviembre de 2026, el integrante de SHINee TAEMIN ofrecerá un concierto en solitario en el Uber Eats Music Hall, situado en el barrio berlinés de Friedrichshain. La sala se encuentra en la Uber Platz, a poca distancia a pie de la estación de Warschauer Straße, con servicio de S-Bahn y de la línea U1. La información sobre entradas y localidades corre a cargo del promotor y de la web oficial del recinto.
+description: El 18 de noviembre de 2026, el integrante de SHINee TAEMIN ofrece un concierto en solitario en el Uber Eats Music Hall, situado en el barrio berlinés de Friedrichshain.
+quickAnswer: El 18 de noviembre de 2026, el integrante de SHINee TAEMIN ofrece un concierto en solitario en el Uber Eats Music Hall, situado en el barrio berlinés de Friedrichshain. La sala se encuentra en la Uber Platz, a poca distancia a pie de la estación de Warschauer Straße, con servicio de S-Bahn y de la línea U1. La información sobre entradas y localidades corre a cargo del promotor y de la web oficial del recinto.
 faq:
   - q: ¿Cuándo y dónde se celebra el concierto de TAEMIN en Berlín en 2026?
     a: El 18 de noviembre de 2026 en el Uber Eats Music Hall, situado en la Uber Platz, en el barrio berlinés de Friedrichshain. La sala se llamaba antes Verti Music Hall.

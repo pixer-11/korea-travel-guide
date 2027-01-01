@@ -26,7 +26,7 @@ faq:
   - q: How do I get to UOB Live / EmSphere?
     a: Take the BTS Sukhumvit Line to Phrom Phong Station — EmSphere connects directly via skywalk to EmQuartier and the station, making it the most reliable option on show nights.
   - q: How much are tickets and where do I buy them?
-    a: The Bangkok stop of the Kodaline Farewell Tour was set for UOB Live on 2026-08-29. Prices and tiers were not part of the announcement. Tickets for major touring shows in Thailand are sold through official online platforms rather than at the door.
+    a: The Bangkok stop of the Kodaline Farewell Tour was set for UOB Live on August 28 and 29, 2026. Prices and tiers were not part of the announcement. Tickets for major touring shows in Thailand are sold through official online platforms rather than at the door.
   - q: Is this really Kodaline's last tour?
     a: It was billed as the band's official farewell tour, closing out over a decade of hits, with a career-spanning setlist across both Bangkok nights.
   - q: Where should I stay for two nights of shows?
@@ -43,6 +43,7 @@ eventPerformer:
   name: Kodaline
   kind: group
 eventFactsAsked: true
+updatedDate: '2027-01-02'
 ---
 ## Why this show matters
 

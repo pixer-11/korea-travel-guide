@@ -3,11 +3,11 @@ lang: zh
 slug: singapore-the-weeknd-after-hours-til-dawn-hurry-up-tomorrow-tour
 srcHash: 'c3cffb8e1b53'
 title: The Weeknd「After Hours Til Dawn/Hurry Up Tomorrow」巡演：新加坡站看点全解析
-description: The Weeknd的「After Hours Til Dawn/Hurry Up Tomorrow」巡演新加坡站原定于2026年9月25日在国家体育场举行，由Creepy Nuts担任开场嘉宾。
-quickAnswer: The Weeknd「After Hours Til Dawn/Hurry Up Tomorrow」巡演新加坡站原定于2026年9月25日在国家体育场（National Stadium）举行，日本嘻哈组合Creepy Nuts担任开场表演。这场演出被打造成一次纵览其整个音乐生涯的演出，曲目涵盖《Starboy》《After Hours》《Dawn FM》和《Hurry Up Tomorrow》四张专辑，舞台设在东南亚地区规模数一数二的体育场馆内。门票通过Ticketmaster新加坡及主办方页面发售，国家体育场恰好位于地铁环线（Circle Line）体育场站（Stadium MRT station）正上方。
+description: The Weeknd的「After Hours Til Dawn/Hurry Up Tomorrow」巡演新加坡站于2026年9月25日在国家体育场举行，由Creepy Nuts担任开场嘉宾。
+quickAnswer: The Weeknd「After Hours Til Dawn/Hurry Up Tomorrow」巡演新加坡站于2026年9月25日在国家体育场（National Stadium）举行，日本嘻哈组合Creepy Nuts担任开场表演。这场演出被打造成一次纵览其整个音乐生涯的演出，曲目涵盖《Starboy》《After Hours》《Dawn FM》和《Hurry Up Tomorrow》四张专辑，舞台设在东南亚地区规模数一数二的体育场馆内。门票通过Ticketmaster新加坡及主办方页面发售，国家体育场恰好位于地铁环线（Circle Line）体育场站（Stadium MRT station）正上方。
 faq:
   - q: The Weeknd在新加坡的演出是哪一天？
-    a: 新加坡站原定于2026年9月25日，在加冷（Kallang）的国家体育场举行。
+    a: 新加坡站于2026年9月25日在加冷（Kallang）的国家体育场举行。
   - q: 开场嘉宾是谁？
     a: 日本嘻哈组合Creepy Nuts确认担任此次新加坡站的开场嘉宾。
   - q: 该如何前往国家体育场？
@@ -22,7 +22,7 @@ faq:
 
 The Weeknd很少在东南亚巡演，因此国家体育场的这一场，对整个地区的演出日历而言，称得上是一次真正的盛事，而不只是巡演途中普通的一站。本站演出围绕他近四张专辑的脉络展开：《After Hours》中霓虹诡谲的氛围、《Dawn FM》里电台静电噪音般的概念设定、让他一跃成为体育场级别巨星的Starboy时代金曲，以及较新的《Hurry Up Tomorrow》曲目。
 
-整体制作原计划紧扣这种氛围：大量红色与琥珀色灯光、剪影效果，舞台设计也是为一位穿梭于不同音乐篇章的独唱歌手量身打造，而非简单的精选金曲串烧。开场嘉宾是日本嘻哈组合Creepy Nuts，他们融合说唱与刷碟技艺的演出风格，近几年早已走红日本本土之外的更广阔市场。
+整体制作紧扣这种氛围：大量红色与琥珀色灯光、剪影效果，舞台设计也是为一位穿梭于不同音乐篇章的独唱歌手量身打造，而非简单的精选金曲串烧。开场嘉宾是日本嘻哈组合Creepy Nuts，他们融合说唱与刷碟技艺的演出风格，近几年早已走红日本本土之外的更广阔市场。
 
 ## 如何前往
 

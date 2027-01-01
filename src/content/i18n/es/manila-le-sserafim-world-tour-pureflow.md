@@ -7,7 +7,7 @@ description: La gira mundial PUREFLOW de LE SSERAFIM llega a Manila el 5 y 6 de 
 quickAnswer: La gira mundial PUREFLOW de LE SSERAFIM llega a Manila el 5 y 6 de diciembre de 2026 con dos noches en el SM Mall of Asia Arena, situado en la ciudad de Pasay, a orillas de la bahía de Manila. De las entradas y la distribución de asientos se encargan el organizador de la gira y su plataforma de venta asociada. Como ningún tren para junto al recinto, la mayoría del público llega en Grab, en taxi o en el autobús EDSA Carousel.
 faq:
   - q: ¿Cuándo y dónde se celebra el concierto PUREFLOW de LE SSERAFIM en Manila?
-    a: Dentro de su gira mundial PUREFLOW, LE SSERAFIM actuará dos noches, el 5 y el 6 de diciembre de 2026. Ambos conciertos tendrán lugar en el SM Mall of Asia Arena, en la ciudad de Pasay (Metro Manila). El 5 de diciembre cae en sábado y el 6, en domingo.
+    a: Dentro de su gira mundial PUREFLOW, LE SSERAFIM actúa dos noches, el 5 y el 6 de diciembre de 2026. Ambos conciertos tienen lugar en el SM Mall of Asia Arena, en la ciudad de Pasay (Metro Manila). El 5 de diciembre cae en sábado y el 6, en domingo.
   - q: ¿Dónde se venden las entradas?
     a: El organizador de la gira y su plataforma de venta asociada gestionan las entradas, los planos de asientos y la información sobre cada categoría. En la página de venta figuran todas las zonas, así que allí podrá consultar los precios vigentes.
   - q: ¿Cómo se llega al SM Mall of Asia Arena en transporte público?
@@ -20,7 +20,7 @@ faq:
 
 ## Dos noches junto a la bahía de Manila
 
-Las fechas coinciden con un fin de semana: LE SSERAFIM presentará su gira mundial PUREFLOW en Manila el sábado 5 y el domingo 6 de diciembre de 2026. Los dos conciertos se celebrarán en el SM Mall of Asia Arena, el principal recinto cubierto de la ciudad para los grandes espectáculos de K-pop.
+Las fechas coinciden con un fin de semana: LE SSERAFIM presenta su gira mundial PUREFLOW en Manila el sábado 5 y el domingo 6 de diciembre de 2026. Los dos conciertos se celebran en el SM Mall of Asia Arena, el principal recinto cubierto de la ciudad para los grandes espectáculos de K-pop.
 
 Este quinteto debutó en 2022 de la mano de Source Music y HYBE, y lo integran Kim Chaewon, Sakura, Huh Yunjin, Kazuha y Hong Eunchae. Que el grupo ofrezca dos noches en una misma ciudad da una idea del tamaño de su base de seguidores filipinos, los FEARNOT. Muchos asisten a ambas funciones: a una desde la grada alta y a otra más cerca del escenario.
 

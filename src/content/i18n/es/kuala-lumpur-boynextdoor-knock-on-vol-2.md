@@ -20,7 +20,7 @@ faq:
 
 ## Una llamada a la puerta justo después de Navidad
 
-La fecha cae en sábado: el 26 de diciembre de 2026. Ese día BOYNEXTDOOR presentan en Kuala Lumpur el segundo capítulo de su serie de conciertos KNOCK ON. Al llegar en el tramo final del calendario anual del K-pop, será una de las últimas grandes noches de K-pop de 2026 en Malasia.
+La fecha cae en sábado: el 26 de diciembre de 2026. Ese día BOYNEXTDOOR presentan en Kuala Lumpur el segundo capítulo de su serie de conciertos KNOCK ON. Al llegar en el tramo final del calendario anual del K-pop, es una de las últimas grandes noches de K-pop de 2026 en Malasia.
 
 BOYNEXTDOOR es un grupo de seis integrantes de KOZ Entertainment, sello perteneciente a HYBE. Lo forman Sungho, Riwoo, Jaehyun, Taesan, Leehan y Woonhak, y debutó en 2023. Sus seguidores se hacen llamar ONEDOOR. El nombre de la gira juega con la idea de la puerta que define al grupo, y este Vol.2 da continuidad a la primera tanda de KNOCK ON.
 

@@ -3,11 +3,11 @@ lang: es
 slug: kuala-lumpur-bts-world-tour-arirang
 srcHash: '1a634409938c'
 title: 'BTS World Tour ARIRANG en Kuala Lumpur: fechas, entradas y recinto'
-description: La gira BTS World Tour ARIRANG llega a Kuala Lumpur los días 12 y 13 de diciembre de 2026. Ofrecerá dos conciertos en el Estadio Nacional Bukit Jalil (Stadium Nasional Bukit Jalil), dentro del complejo deportivo de Bukit Jalil, al sur del centro de la ciudad.
-quickAnswer: La gira BTS World Tour ARIRANG llega a Kuala Lumpur los días 12 y 13 de diciembre de 2026. Ofrecerá dos conciertos en el Estadio Nacional Bukit Jalil (Stadium Nasional Bukit Jalil), dentro del complejo deportivo de Bukit Jalil, al sur del centro de la ciudad. Las puertas del estadio quedan a pocos minutos a pie de la estación Bukit Jalil, en la línea Sri Petaling del LRT. Como las carreteras y los aparcamientos se colapsan las noches de concierto, la mayoría de los fans opta por el tren.
+description: La gira BTS World Tour ARIRANG llega a Kuala Lumpur los días 12 y 13 de diciembre de 2026. Ofrece dos conciertos en el Estadio Nacional Bukit Jalil (Stadium Nasional Bukit Jalil), dentro del complejo deportivo de Bukit Jalil, al sur del centro de la ciudad.
+quickAnswer: La gira BTS World Tour ARIRANG llega a Kuala Lumpur los días 12 y 13 de diciembre de 2026. Ofrece dos conciertos en el Estadio Nacional Bukit Jalil (Stadium Nasional Bukit Jalil), dentro del complejo deportivo de Bukit Jalil, al sur del centro de la ciudad. Las puertas del estadio quedan a pocos minutos a pie de la estación Bukit Jalil, en la línea Sri Petaling del LRT. Como las carreteras y los aparcamientos se colapsan las noches de concierto, la mayoría de los fans opta por el tren.
 faq:
   - q: ¿Cuándo y dónde se celebra el BTS World Tour ARIRANG en Kuala Lumpur?
-    a: La gira ofrecerá dos conciertos, los días 12 y 13 de diciembre de 2026, en el Estadio Nacional Bukit Jalil (Stadium Nasional Bukit Jalil), el estadio nacional de Malasia, situado en el complejo deportivo de Bukit Jalil.
+    a: La gira ofrece dos conciertos, los días 12 y 13 de diciembre de 2026, en el Estadio Nacional Bukit Jalil (Stadium Nasional Bukit Jalil), el estadio nacional de Malasia, situado en el complejo deportivo de Bukit Jalil.
   - q: ¿Cuál es la estación de tren más cercana al Estadio Nacional Bukit Jalil?
     a: La estación Bukit Jalil, en la línea Sri Petaling del LRT. Una pasarela cubierta la une con el recinto del estadio. Para llegar desde KL Sentral hay que hacer transbordo en Masjid Jamek o en Chan Sow Lin.
   - q: ¿Cuánto se tarda en salir del estadio al terminar el concierto?
@@ -20,7 +20,7 @@ faq:
 
 ## Dos noches en Bukit Jalil
 
-BTS presentará su gira mundial ARIRANG en Kuala Lumpur los días 12 y 13 de diciembre de 2026. El nombre de la gira procede de Arirang, la canción popular más célebre de Corea. Los dos conciertos se celebrarán en el Estadio Nacional Bukit Jalil (Stadium Nasional Bukit Jalil), que es el estadio nacional de Malasia y el mayor recinto del país.
+BTS presenta su gira mundial ARIRANG en Kuala Lumpur los días 12 y 13 de diciembre de 2026. El nombre de la gira procede de Arirang, la canción popular más célebre de Corea. Los dos conciertos se celebran en el Estadio Nacional Bukit Jalil (Stadium Nasional Bukit Jalil), que es el estadio nacional de Malasia y el mayor recinto del país.
 
 Inaugurado en 1998 con motivo de los Juegos de la Mancomunidad, el estadio tiene capacidad para unas 87.000 personas. Las gradas están protegidas por una cubierta, pero el terreno de juego, donde suelen ubicarse las zonas de pista en los conciertos, queda al aire libre. Al tratarse de un graderío ovalado y muy empinado, desde las localidades del anfiteatro superior el escenario se ve desde lo alto y a gran distancia.
 

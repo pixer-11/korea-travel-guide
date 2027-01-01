@@ -3,8 +3,8 @@ lang: es
 slug: funabashi-illit-live-tour-press-start
 srcHash: 'b6e655784244'
 title: 'Gira de ILLIT «PRESS START♥︎»: fechas, entradas y recinto en Funabashi'
-description: Del 23 al 27 de diciembre de 2026, ILLIT llevará su gira «PRESS START♥︎» al LaLa arena TOKYO-BAY de Funabashi (Chiba), donde ofrecerá varias funciones.
-quickAnswer: Del 23 al 27 de diciembre de 2026, ILLIT ofrecerá varias funciones de su gira «PRESS START♥︎» en el LaLa arena TOKYO-BAY de Funabashi (Chiba). El recinto queda a unos 10 minutos a pie de la estación JR de Minami-Funabashi, en la línea Keiyo, y a aproximadamente 25 minutos de la estación de Tokio.
+description: Del 23 al 27 de diciembre de 2026, ILLIT llevará su gira «PRESS START♥︎» al LaLa arena TOKYO-BAY de Funabashi (Chiba), donde ofrece varias funciones.
+quickAnswer: Del 23 al 27 de diciembre de 2026, ILLIT ofrece varias funciones de su gira «PRESS START♥︎» en el LaLa arena TOKYO-BAY de Funabashi (Chiba). El recinto queda a unos 10 minutos a pie de la estación JR de Minami-Funabashi, en la línea Keiyo, y a aproximadamente 25 minutos de la estación de Tokio.
 faq:
   - q: ¿Cuándo y dónde actúa ILLIT con la gira «PRESS START♥︎» en Funabashi?
     a: Hay varias funciones entre el 23 y el 27 de diciembre de 2026 en el LaLa arena TOKYO-BAY, un pabellón de unas 10.000 localidades situado en Funabashi, en la prefectura de Chiba.

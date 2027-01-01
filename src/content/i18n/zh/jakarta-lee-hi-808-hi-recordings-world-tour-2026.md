@@ -4,7 +4,7 @@ slug: jakarta-lee-hi-808-hi-recordings-world-tour-2026
 srcHash: '5c64e1aba158'
 title: Lee Hi《808 HI Recordings》世界巡演2026：雅加达站须知
 description: Lee Hi《808 HI Recordings》世界巡演2026雅加达站：原定2026年8月9日在SCBD的Bengkel Hall举行，特邀嘉宾DOK2。
-quickAnswer: Lee Hi“808 HI Recordings”世界巡演的雅加达站原定于2026年8月9日在南雅加达SCBD的Bengkel Hall举行，官方宣传中称这是她在印尼的首场个人演唱会，特邀嘉宾是说唱歌手DOK2。门票通过官方主办方及经过认证的售票平台发售，演出相关公告则发布在Lee Hi本人及场馆的官方认证社交媒体账号上。Bengkel Hall是一座中型室内场馆，位于雅加达主要商业与娱乐区之一。
+quickAnswer: Lee Hi“808 HI Recordings”世界巡演的雅加达站于2026年8月9日在南雅加达SCBD的Bengkel Hall举行，官方宣传中称这是她在印尼的首场个人演唱会，特邀嘉宾是说唱歌手DOK2。门票通过官方主办方及经过认证的售票平台发售，演出相关公告则发布在Lee Hi本人及场馆的官方认证社交媒体账号上。Bengkel Hall是一座中型室内场馆，位于雅加达主要商业与娱乐区之一。
 faq:
   - q: Lee Hi雅加达演唱会的具体地点在哪里？
     a: 演出地点是南雅加达SCBD（Sudirman Central Business District，苏迪曼中央商务区）内的Bengkel Hall，该区域是坐落在Jalan Jenderal Sudirman沿线、颇具知名度的商业与娱乐中心。
@@ -26,7 +26,7 @@ Lee Hi是韩国女歌手，以《1, 2, 3, 4》《Breathe》《Rose》等歌曲�
 
 ## 时间与地点
 
-演唱会原定于2026年8月9日，在南雅加达SCBD（苏迪曼中央商务区）内的Bengkel Hall举行。SCBD是雅加达顶级商业与娱乐区之一，购物中心、写字楼与活动场馆云集，也因此成为国际演唱会与品牌活动常选的举办地点。Bengkel Hall本身是一座知名的中型室内场馆，适合举办演唱会、发布会及企业活动，其站席与座席混合的设置也是这类场馆的典型配置。
+演唱会于2026年8月9日在南雅加达SCBD（苏迪曼中央商务区）内的Bengkel Hall举行。SCBD是雅加达顶级商业与娱乐区之一，购物中心、写字楼与活动场馆云集，也因此成为国际演唱会与品牌活动常选的举办地点。Bengkel Hall本身是一座知名的中型室内场馆，适合举办演唱会、发布会及企业活动，其站席与座席混合的设置也是这类场馆的典型配置。
 
 ## 前往SCBD的Bengkel Hall
 

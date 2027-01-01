@@ -18,7 +18,7 @@ faq:
     a: Junto al estadio se encuentra el centro comercial Kallang Wave Mall, con patio de comidas y restaurantes informales. Un poco más al este, a un corto trayecto en taxi, está Old Airport Road Food Centre, uno de los mercados de comida callejera más conocidos de Singapur.
 ---
 
-Un sábado de concierto, Kallang se tiñe de dos colores: el verde y gris del hormigón del complejo deportivo y el resplandor de unos cuantos miles de barras de luz a la espera de encenderse. Con su gira 'Knock On Vol.2', BoyNextDoor llega al **Singapore Indoor Stadium el 23 de enero de 2027**. Será una sola noche bajo el tejado en forma de pagoda del pabellón, a orillas de la bahía de Kallang (Kallang Basin).
+Un sábado de concierto, Kallang se tiñe de dos colores: el verde y gris del hormigón del complejo deportivo y el resplandor de unos cuantos miles de barras de luz a la espera de encenderse. Con su gira 'Knock On Vol.2', BoyNextDoor llega al **Singapore Indoor Stadium el 23 de enero de 2027**. Es una sola noche bajo el tejado en forma de pagoda del pabellón, a orillas de la bahía de Kallang (Kallang Basin).
 
 ## Un sábado en Kallang
 

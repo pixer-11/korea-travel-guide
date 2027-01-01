@@ -22,7 +22,7 @@ faq:
 
 El primer concierto de KATSEYE en Hong Kong cae en lunes. El concierto es el 1 de febrero de 2027 a las 20:00 en el AsiaWorld-Arena, el pabellón principal del complejo AsiaWorld-Expo.
 
-El grupo nació del proyecto de audiciones internacionales de HYBE y Geffen Records, que Netflix emitió como la serie *Pop Star Academy*. Gracias a temas como «Touch», «Gnarly» y «Gabriela», sus integrantes pasaron de la final de un programa de telerrealidad a recorrer grandes pabellones. En Hong Kong habrá una sola noche.
+El grupo nació del proyecto de audiciones internacionales de HYBE y Geffen Records, que Netflix emitió como la serie *Pop Star Academy*. Gracias a temas como «Touch», «Gnarly» y «Gabriela», sus integrantes pasaron de la final de un programa de telerrealidad a recorrer grandes pabellones. En Hong Kong hay una sola noche.
 
 ## Entradas a través de Cityline
 

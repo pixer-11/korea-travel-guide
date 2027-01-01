@@ -3,11 +3,11 @@ lang: es
 slug: berlin-le-sserafim-pureflow-world-tour
 srcHash: '57487ba39e1e'
 title: 'Gira mundial PUREFLOW de LE SSERAFIM: fechas, entradas y recinto (Berlín)'
-description: El 26 de octubre de 2026, la gira mundial PUREFLOW de LE SSERAFIM llega al Uber Arena de Friedrichshain, en Berlín. Será el primer concierto del grupo en Europa.
-quickAnswer: El 26 de octubre de 2026, la gira mundial PUREFLOW de LE SSERAFIM hará parada en el Uber Arena de Friedrichshain, en Berlín, y será el primer concierto del grupo en Europa. El recinto está junto a la estación de Warschauer Straße (S-Bahn y U1). Las entradas para la fecha berlinesa de 2026 se venden a través del organizador de la gira y del calendario de eventos del propio pabellón.
+description: El 26 de octubre de 2026, la gira mundial PUREFLOW de LE SSERAFIM llega al Uber Arena de Friedrichshain, en Berlín. Es el primer concierto del grupo en Europa.
+quickAnswer: El 26 de octubre de 2026, la gira mundial PUREFLOW de LE SSERAFIM hace parada en el Uber Arena de Friedrichshain, en Berlín, y es el primer concierto del grupo en Europa. El recinto está junto a la estación de Warschauer Straße (S-Bahn y U1). Las entradas para la fecha berlinesa de 2026 se venden a través del organizador de la gira y del calendario de eventos del propio pabellón.
 faq:
   - q: ¿Cuándo y dónde actúa LE SSERAFIM en Berlín?
-    a: El grupo actuará el lunes 26 de octubre de 2026 en el Uber Arena de Friedrichshain, dentro de la gira mundial PUREFLOW. Será su primer concierto en Europa.
+    a: El grupo actúa el lunes 26 de octubre de 2026 en el Uber Arena de Friedrichshain, dentro de la gira mundial PUREFLOW. Es su primer concierto en Europa.
   - q: ¿Cuál es la estación más cercana al Uber Arena?
     a: La de Warschauer Straße (S3, S5, S7, S9 y U1), que queda a unos cinco minutos a pie. Al oeste, a unos diez minutos andando, está Ostbahnhof, que suele estar menos concurrida al terminar el concierto.
   - q: ¿Dónde se venden las entradas?
@@ -20,7 +20,7 @@ faq:
 
 ## Un estreno europeo
 
-Esta será la noche en que LE SSERAFIM actúe por primera vez en Europa. El lunes 26 de octubre de 2026, el quinteto subirá al escenario del Uber Arena como parte de la gira mundial PUREFLOW. Chaewon, Sakura, Yunjin, Kazuha y Eunchae han elegido Berlín para el primer concierto europeo del grupo, que pertenece a HYBE/Source Music.
+Esta es la noche en que LE SSERAFIM actúa por primera vez en Europa. El lunes 26 de octubre de 2026, el quinteto sube al escenario del Uber Arena como parte de la gira mundial PUREFLOW. Chaewon, Sakura, Yunjin, Kazuha y Eunchae han elegido Berlín para el primer concierto europeo del grupo, que pertenece a HYBE/Source Music.
 
 El recinto abrió sus puertas en 2008 con el nombre de O2 World. En 2015 pasó a llamarse Mercedes-Benz Arena, y desde 2024 es el Uber Arena. En formato de concierto tiene capacidad para unas 17.000 personas. Delante del escenario hay una pista de pie, y en tres de sus lados se curvan unas gradas de fuerte pendiente.
 
@@ -49,4 +49,4 @@ Los pabellones alemanes se rigen por normas muy claras, y el Uber Arena no es un
 - **Fanchants**: antes de cada fecha de la gira, los fans comparten por internet los cánticos de cada canción. Buena parte del público berlinés los corea en coreano.
 - **Salida**: el flujo de gente se concentra hacia Warschauer Straße, cuyos andenes se abarrotan después del bis. Por eso muchos asistentes prefieren caminar hacia el oeste hasta Ostbahnhof, donde suele haber más calma.
 
-Como el concierto cae en lunes, buena parte del público tendrá que trabajar a la mañana siguiente. Los fans que vienen de fuera suelen alojarse en Friedrichshain o en los alrededores de Ostbahnhof, a poca distancia a pie del pabellón.
+Como el concierto cae en lunes, buena parte del público tiene que trabajar a la mañana siguiente. Los fans que vienen de fuera suelen alojarse en Friedrichshain o en los alrededores de Ostbahnhof, a poca distancia a pie del pabellón.

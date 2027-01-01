@@ -7,7 +7,7 @@ description: La gira mundial Odyssey · Stars de Eric Chou llega a Kuala Lumpur 
 quickAnswer: La gira mundial Odyssey · Stars de Eric Chou llega a Kuala Lumpur con dos conciertos, el 24 y el 25 de octubre de 2026, en el Unifi Arena del Complejo Deportivo Nacional de Bukit Jalil (Bukit Jalil National Sports Complex). El escenario es circular y tiene cuatro frentes, de modo que todas las secciones del graderío quedan orientadas hacia alguno de ellos. La mayoría del público viaja en LRT hasta la estación Bukit Jalil, en la línea Sri Petaling, y desde allí llega a pie al recinto.
 faq:
   - q: ¿Cuándo y dónde actúa Eric Chou con Odyssey · Stars en Kuala Lumpur?
-    a: Eric Chou ofrecerá dos conciertos, el 24 y el 25 de octubre de 2026, en el Unifi Arena. El recinto se encuentra dentro del Complejo Deportivo Nacional de Bukit Jalil, en el sur de Kuala Lumpur.
+    a: Eric Chou ofrece dos conciertos, el 24 y el 25 de octubre de 2026, en el Unifi Arena. El recinto se encuentra dentro del Complejo Deportivo Nacional de Bukit Jalil, en el sur de Kuala Lumpur.
   - q: ¿Cómo se llega al Unifi Arena en transporte público?
     a: Lo más práctico es tomar la línea Sri Petaling del LRT hasta la estación Bukit Jalil, situada frente al complejo deportivo. Desde allí hay un breve paseo hasta el recinto. Si sale de Bukit Bintang, suba al monorraíl hasta Hang Tuah y haga allí transbordo a la línea Sri Petaling.
   - q: ¿Qué supone para mi localidad un escenario circular de cuatro frentes?
@@ -20,7 +20,7 @@ faq:
 
 ## Dos noches en Bukit Jalil
 
-Eric Chou trae su gira mundial a Kuala Lumpur durante un fin de semana. Los conciertos de *Odyssey · Stars* tendrán lugar el **24 y el 25 de octubre de 2026** en el **Unifi Arena**, uno de los grandes recintos cubiertos de la ciudad. Se encuentra dentro del Complejo Deportivo Nacional de Bukit Jalil (Bukit Jalil National Sports Complex), en el sur de KL.
+Eric Chou trae su gira mundial a Kuala Lumpur durante un fin de semana. Los conciertos de *Odyssey · Stars* tienen lugar el **24 y el 25 de octubre de 2026** en el **Unifi Arena**, uno de los grandes recintos cubiertos de la ciudad. Se encuentra dentro del Complejo Deportivo Nacional de Bukit Jalil (Bukit Jalil National Sports Complex), en el sur de KL.
 
 Este cantautor taiwanés es conocido por sus baladas de mandopop guiadas por el piano, como "How Have You Been?" o "The Chaos After You". En Malasia hay un público mandarinohablante muy numeroso, así que aquí no sorprende que todo el pabellón cante cada estribillo. Los planos de asientos y los enlaces de venta de entradas los facilita el organizador de la gira.
 

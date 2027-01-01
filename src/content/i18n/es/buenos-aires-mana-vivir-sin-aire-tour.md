@@ -3,7 +3,7 @@ lang: es
 slug: buenos-aires-mana-vivir-sin-aire-tour
 srcHash: '4ba2b89c82ab'
 title: 'Maná, gira Vivir Sin Aire: fecha, entradas y estadio (Buenos Aires)'
-description: La gira Vivir Sin Aire de Maná llega a Buenos Aires el 10 de diciembre de 2026, con un concierto en el Estadio Más Monumental de Núñez. Será la primera vez que la banda mexicana actúe en el estadio de River Plate.
+description: La gira Vivir Sin Aire de Maná llega a Buenos Aires el 10 de diciembre de 2026, con un concierto en el Estadio Más Monumental de Núñez. Es la primera vez que la banda mexicana actúa en el estadio de River Plate.
 quickAnswer: La gira Vivir Sin Aire de Maná pasa por Buenos Aires el 10 de diciembre de 2026, con un concierto en el Estadio Más Monumental de Núñez. Es la primera vez que la banda mexicana actúa en el estadio de River Plate. Las entradas y la información sobre los accesos figuran en la página oficial de venta de la productora. La mayoría del público llega en el tren Mitre hasta la estación Núñez o en la línea D del Subte hasta Congreso de Tucumán.
 faq:
   - q: ¿Cuándo y dónde es el concierto de Maná de la gira Vivir Sin Aire en Buenos Aires?

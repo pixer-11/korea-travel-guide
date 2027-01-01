@@ -3,7 +3,7 @@ lang: es
 slug: macau-enhypen-world-tour-blood-saga-macau
 srcHash: 'cd919284fad9'
 title: 'ENHYPEN World Tour BLOOD SAGA en Macao: fechas, entradas y recinto (Macao)'
-description: 'Del 16 al 18 de octubre de 2026, ENHYPEN presentará su World Tour BLOOD SAGA en el Galaxy Arena de Cotai, en Macao: tres noches dentro del complejo Galaxy Macau.'
+description: 'Del 16 al 18 de octubre de 2026, ENHYPEN presenta su World Tour BLOOD SAGA en el Galaxy Arena de Cotai, en Macao: tres noches dentro del complejo Galaxy Macau.'
 quickAnswer: Del 16 al 18 de octubre de 2026, ENHYPEN llevará su World Tour BLOOD SAGA al Galaxy Arena de Cotai, en Macao, con tres noches dentro del complejo Galaxy Macau. Las entradas del Galaxy Arena se venden por los canales propios del complejo. Para llegar al recinto, la mayoría de los fans utiliza los autobuses lanzadera gratuitos de los casinos, que salen de las terminales de ferris y de los pasos fronterizos.
 faq:
   - q: ¿Cuándo y dónde se celebra el World Tour BLOOD SAGA de ENHYPEN en Macao?
@@ -20,7 +20,7 @@ faq:
 
 ## Tres noches en el Galaxy Arena
 
-Serán tres noches seguidas: el 16, el 17 y el 18 de octubre de 2026. ENHYPEN, el grupo de siete integrantes de BELIFT LAB nacido en el programa de supervivencia I-LAND, llega al Galaxy Arena con su World Tour BLOOD SAGA. El nombre de la gira prolonga la historia de vampiros que recorre sus discos, de modo que la puesta en escena gira en torno a esa temática.
+Son tres noches seguidas: el 16, el 17 y el 18 de octubre de 2026. ENHYPEN, el grupo de siete integrantes de BELIFT LAB nacido en el programa de supervivencia I-LAND, llega al Galaxy Arena con su World Tour BLOOD SAGA. El nombre de la gira prolonga la historia de vampiros que recorre sus discos, de modo que la puesta en escena gira en torno a esa temática.
 
 Inaugurado en 2023, el Galaxy Arena es el mayor recinto cubierto de Macao. Se trata de un pabellón en forma de cuenco, con todas las localidades sentadas y un aforo aproximado de 16.000 personas, integrado por completo en el complejo Galaxy Macau. No tiene una entrada independiente desde la calle: se accede a través del propio complejo, atravesando galerías comerciales y salas de casino.
 

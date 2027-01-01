@@ -22,7 +22,7 @@ faq:
 
 La fecha es el 10 de enero de 2027. El recinto es Mr. Fox Livehouse, en Bangkok, y se trata de una única función. El acceso general es a partir de las 18:20 y el horario del concierto es de 19:00 a 21:00. Quienes lleguen tarde no podrán participar en las actividades para fans.
 
-Para 1VERSE, la cita tiene un doble significado. Este emergente grupo masculino de K-pop debuta con ella en el Sudeste Asiático, y Bangkok es además la primera parada de su segunda gira mundial. Será, por tanto, la primera ciudad de este recorrido en descubrir el repertorio, la puesta en escena y los cánticos de los fans de la gira.
+Para 1VERSE, la cita tiene un doble significado. Este emergente grupo masculino de K-pop debuta con ella en el Sudeste Asiático, y Bangkok es además la primera parada de su segunda gira mundial. Es, por tanto, la primera ciudad de este recorrido en descubrir el repertorio, la puesta en escena y los cánticos de los fans de la gira.
 
 ## Por qué una livehouse encaja con este momento de su carrera
 

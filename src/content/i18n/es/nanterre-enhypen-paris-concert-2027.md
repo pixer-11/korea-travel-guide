@@ -20,7 +20,7 @@ faq:
 
 ## Una sola noche en Nanterre
 
-La fecha de París es el 27 de febrero de 2027. El recinto elegido es el Plenitude Arena de Nanterre, el gran estadio cubierto que se alza justo detrás del Grande Arche, en el extremo occidental de La Défense. Será la única noche en la ciudad para Enhypen, el grupo de K-pop surgido en 2020 del programa de supervivencia *I-LAND* y gestionado por Belift Lab.
+La fecha de París es el 27 de febrero de 2027. El recinto elegido es el Plenitude Arena de Nanterre, el gran estadio cubierto que se alza justo detrás del Grande Arche, en el extremo occidental de La Défense. Es la única noche en la ciudad para Enhypen, el grupo de K-pop surgido en 2020 del programa de supervivencia *I-LAND* y gestionado por Belift Lab.
 
 No se trata de una sala de conciertos cualquiera. Es un estadio de rugby completo bajo techo, construido por el club Racing 92. Cuando acoge conciertos, el escenario ocupa uno de los fondos y las gradas, altas y muy inclinadas, rodean en curva los otros tres lados. El terreno de juego se convierte en una pista, con localidades de pie o sentadas.
 

@@ -26,7 +26,7 @@ IU es el nombre artístico de Lee Ji-eun, cantautora que debutó en 2008. Suyos 
 
 ## Rajamangala, la gran olla de hormigón
 
-El estadio se construyó para los Juegos Asiáticos de 1998. Es un gran óvalo de gradas de hormigón que rodea el terreno de juego, y parte de las gradas superiores está cubierta. En estos conciertos habrá asientos en todas las zonas, incluida la pista, a cuyo alrededor se elevan las gradas con gran pendiente.
+El estadio se construyó para los Juegos Asiáticos de 1998. Es un gran óvalo de gradas de hormigón que rodea el terreno de juego, y parte de las gradas superiores está cubierta. En estos conciertos hay asientos en todas las zonas, incluida la pista, a cuyo alrededor se elevan las gradas con gran pendiente.
 
 Entre los fans tailandeses es habitual llamarlo simplemente "Raja". La visibilidad cambia mucho según la sección:
 

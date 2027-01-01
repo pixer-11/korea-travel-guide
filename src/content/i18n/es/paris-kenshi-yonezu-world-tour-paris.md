@@ -20,7 +20,7 @@ faq:
 
 ## Una sola noche, un solo pabellón
 
-París tendrá un único concierto. En el calendario de la gira KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST figura una sola fecha parisina: el viernes 26 de febrero de 2027 a las 20:00, en el Accor Arena. Al no haber segunda noche, todos los seguidores franceses y buena parte del público europeo coinciden en el mismo recinto.
+París tiene un único concierto. En el calendario de la gira KENSHI YONEZU 2026-2027 WORLD TOUR / GHOST figura una sola fecha parisina: el viernes 26 de febrero de 2027 a las 20:00, en el Accor Arena. Al no haber segunda noche, todos los seguidores franceses y buena parte del público europeo coinciden en el mismo recinto.
 
 Basta repasar su trayectoria para entender semejante atracción. Yonezu empezó como productor de Vocaloid con el nombre de Hachi, firmando temas como «Matryoshka» y «Sand Planet». Después llegó «Lemon», uno de los sencillos japoneses de mayor éxito de su década. Los aficionados al anime lo conocen por «Kick Back», la canción de apertura de *Chainsaw Man*, y el público de cine por «Spinning Globe», de *El chico y la garza*. El promotor es Live Nation y las entradas se venden en Ticketmaster y Fnac Spectacles. A los menores de 16 años que acudan sin un adulto y no lleven autorización de sus padres se les puede denegar el acceso.
 

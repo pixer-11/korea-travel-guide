@@ -3,8 +3,8 @@ lang: zh
 slug: misano-adriatico-motogp-grand-prix-of-san-marino-and-the-rimini-riviera
 srcHash: '6a28234ca632'
 title: 圣马力诺MotoGP大奖赛与里米尼海岸攻略（米萨诺阿德里亚蒂科）
-description: 圣马力诺MotoGP大奖赛原定于2026年9月11日至13日在意大利里米尼海岸的马尔科·西蒙切利米萨诺世界赛道举行。
-quickAnswer: MotoGP圣马力诺大奖赛原定于2026年9月11日至13日在马尔科·西蒙切利米萨诺世界赛道举行，周五进行练习赛，周六举行排位赛和冲刺赛，周日下午则是正赛。赛道紧邻米萨诺阿德里亚蒂科（Misano Adriatico）内陆一侧，里乔内（Riccione）和卡托利卡（Cattolica）沿海岸也相距不远。这是整个里米尼海岸一年中最繁忙的周末之一，赛道附近的房间向来订得很快。
+description: 圣马力诺MotoGP大奖赛于2026年9月11日至13日在意大利里米尼海岸的马尔科·西蒙切利米萨诺世界赛道举行。
+quickAnswer: MotoGP圣马力诺大奖赛于2026年9月11日至13日在马尔科·西蒙切利米萨诺世界赛道举行，周五进行练习赛，周六举行排位赛和冲刺赛，周日下午则是正赛。赛道紧邻米萨诺阿德里亚蒂科（Misano Adriatico）内陆一侧，里乔内（Riccione）和卡托利卡（Cattolica）沿海岸也相距不远。这是整个里米尼海岸一年中最繁忙的周末之一，赛道附近的房间向来订得很快。
 faq:
   - q: 2026年圣马力诺MotoGP的具体日期是哪几天？
     a: 原定为2026年9月11日至13日，地点在马尔科·西蒙切利米萨诺世界赛道。

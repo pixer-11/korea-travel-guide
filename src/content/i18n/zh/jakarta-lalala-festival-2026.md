@@ -3,11 +3,11 @@ lang: zh
 slug: jakarta-lalala-festival-2026
 srcHash: 'ac4c784a5035'
 title: 2026年LaLaLa音乐节全攻略（雅加达）
-description: 2026年LaLaLa音乐节原定于2026年8月22日至23日在雅加达中心区肯芒安（Kemayoran）的雅加达国际博览中心举行，Steve Lacy位列压轴阵容之中。
-quickAnswer: 2026年LaLaLa音乐节原定于2026年8月22日至23日在雅加达中心区肯芒安（Kemayoran）的雅加达国际博览中心（JIExpo）举行。官方公布的压轴阵容包括Steve Lacy、Two Door Cinema Club、Kodaline、The Flaming Lips、Rex Orange County、Honne和Flo。由于JIExpo没有地铁（MRT）或轻轨（LRT）站可直达，网约车（Grab/Gojek）是比公共交通更常用的进场方式。
+description: 2026年LaLaLa音乐节于2026年8月22日至23日在雅加达中心区肯芒安（Kemayoran）的雅加达国际博览中心举行，Steve Lacy位列压轴阵容之中。
+quickAnswer: 2026年LaLaLa音乐节于2026年8月22日至23日在雅加达中心区肯芒安（Kemayoran）的雅加达国际博览中心（JIExpo）举行。官方公布的压轴阵容包括Steve Lacy、Two Door Cinema Club、Kodaline、The Flaming Lips、Rex Orange County、Honne和Flo。由于JIExpo没有地铁（MRT）或轻轨（LRT）站可直达，网约车（Grab/Gojek）是比公共交通更常用的进场方式。
 faq:
   - q: 2026年LaLaLa音乐节具体在什么时间、什么地点举行？
-    a: 2026年LaLaLa音乐节原定于2026年8月22日至23日在雅加达中心区肯芒安（Kemayoran）的雅加达国际博览中心（JIExpo）举行。
+    a: 2026年LaLaLa音乐节于2026年8月22日至23日在雅加达中心区肯芒安（Kemayoran）的雅加达国际博览中心（JIExpo）举行。
   - q: 2026年的压轴阵容是谁？
     a: 官方公布的压轴阵容包括Steve Lacy、Two Door Cinema Club、Kodaline、The Flaming Lips、Rex Orange County、Honne和Flo。
   - q: 门票价格大概是多少？
@@ -20,7 +20,7 @@ faq:
 
 ## 为什么值得关注
 
-LaLaLa音乐节已成为雅加达最具分量的国际音乐盛事之一，吸引的观众既有东南亚本地的音乐节常客，也有专程为阵容飞来的乐迷。2026年这一届原定于2026年8月22日至23日在雅加达国际博览中心（JIExpo）举行，官方公布的压轴阵容包括Steve Lacy、Two Door Cinema Club、Kodaline、The Flaming Lips、Rex Orange County、Honne和Flo。这份阵容横跨独立摇滚、另类流行、迷幻摇滚以及偏R&B风格的音乐人，因此吸引力比单一风格的音乐节更广泛。
+LaLaLa音乐节已成为雅加达最具分量的国际音乐盛事之一，吸引的观众既有东南亚本地的音乐节常客，也有专程为阵容飞来的乐迷。2026年这一届于2026年8月22日至23日在雅加达国际博览中心（JIExpo）举行，官方公布的压轴阵容包括Steve Lacy、Two Door Cinema Club、Kodaline、The Flaming Lips、Rex Orange County、Honne和Flo。这份阵容横跨独立摇滚、另类流行、迷幻摇滚以及偏R&B风格的音乐人，因此吸引力比单一风格的音乐节更广泛。
 
 对于想围绕现场音乐规划东南亚行程的人来说，这是该地区较大型的标志性音乐活动之一，在国际号召力上大致可与马尼拉、新加坡或吉隆坡的多日音乐节相提并论。
 

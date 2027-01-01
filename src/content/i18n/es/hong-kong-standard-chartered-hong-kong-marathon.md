@@ -26,7 +26,7 @@ Ahí está lo curioso del Maratón Standard Chartered de Hong Kong. Se corre por
 
 ## La fecha de 2027 y las tres pruebas
 
-La edición de 2027 se disputará el **domingo 17 de enero de 2027**. Es la gran carrera popular en ruta del año en Hong Kong, y esta vez ofrece un récord de 78.000 plazas repartidas en tres distancias:
+La edición de 2027 se disputa el **domingo 17 de enero de 2027**. Es la gran carrera popular en ruta del año en Hong Kong, y esta vez ofrece un récord de 78.000 plazas repartidas en tres distancias:
 
 - **Maratón** (18.000 plazas): el recorrido más largo y el único que cruza los grandes puentes. Sale de Nathan Road a las 6:00, las 6:25 y las 6:50, y el límite es de 6 horas.
 - **Medio maratón** (29.000 plazas): sale también de Nathan Road, con una tanda de competición a las 5:30 y las demás entre las 7:45 y las 9:00. Da la vuelta cerca de Mei Foo y pasa bajo la bahía por un túnel de carretera.

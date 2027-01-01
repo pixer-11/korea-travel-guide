@@ -3,11 +3,11 @@ lang: es
 slug: sydney-babymonster-world-tour-choom
 srcHash: 'd856c2b95b37'
 title: 'BABYMONSTER World Tour: CHOOM en Sídney: fechas, entradas y recinto'
-description: 'La gira BABYMONSTER World Tour: CHOOM llega al Afterpay Arena de Sídney el domingo 13 de diciembre de 2026. Será dos noches después de su debut australiano, el viernes 11 de diciembre en el Rod Laver Arena de Melbourne.'
+description: 'La gira BABYMONSTER World Tour: CHOOM llega al Afterpay Arena de Sídney el domingo 13 de diciembre de 2026. Es dos noches después de su debut australiano, el viernes 11 de diciembre en el Rod Laver Arena de Melbourne.'
 quickAnswer: 'La gira BABYMONSTER World Tour: CHOOM pasará por el Afterpay Arena de Sídney el domingo 13 de diciembre de 2026, dos noches después de estrenarse en Australia con el concierto del viernes 11 de diciembre en el Rod Laver Arena de Melbourne. Los planos de asientos, los enlaces de venta y las normas de acceso se publican en los canales oficiales de la gira y en la web de su ticketera asociada. En esta guía encontrará información sobre el recinto y el viaje entre ambas ciudades, además de una idea de cómo suelen vivirse en Australia las noches de K-pop en grandes pabellones.'
 faq:
   - q: ¿Cuándo y dónde actúa BABYMONSTER en Sídney con la gira CHOOM World Tour?
-    a: BABYMONSTER actuará en el Afterpay Arena de Sídney el domingo 13 de diciembre de 2026. Será el segundo de sus dos conciertos en Australia.
+    a: BABYMONSTER actúa en el Afterpay Arena de Sídney el domingo 13 de diciembre de 2026. Es el segundo de sus dos conciertos en Australia.
   - q: ¿Hay alguna otra fecha en Australia?
     a: Sí. Dos días antes del concierto de Sídney, el viernes 11 de diciembre de 2026, la gira pasará por el Rod Laver Arena de Melbourne.
   - q: ¿Dónde se publican las entradas y los planos de asientos?
@@ -20,7 +20,7 @@ faq:
 
 ## Dos pabellones en tres días
 
-El paso por Australia será breve. BABYMONSTER, el grupo femenino de siete integrantes de YG Entertainment, ofrecerá solo dos conciertos de la gira CHOOM World Tour en el país.
+El paso por Australia es breve. BABYMONSTER, el grupo femenino de siete integrantes de YG Entertainment, ofrece solo dos conciertos de la gira CHOOM World Tour en el país.
 
 - **Melbourne:** Rod Laver Arena, viernes 11 de diciembre de 2026
 - **Sídney:** Afterpay Arena, domingo 13 de diciembre de 2026

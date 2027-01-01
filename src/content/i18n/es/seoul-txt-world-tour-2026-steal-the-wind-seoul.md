@@ -7,7 +7,7 @@ description: La gira mundial de TXT STEAL THE WIND (Seúl) incluye tres conciert
 quickAnswer: La gira mundial de TXT STEAL THE WIND (Seúl) incluye tres conciertos en el KSPO Dome, dentro del Parque Olímpico (Olympic Park) de Songpa-gu, del 13 al 15 de noviembre de 2026. La parada más cercana es la estación Olympic Park, en la línea 5 del metro de Seúl. Los avisos sobre la gira y la venta de entradas los publica BIGHIT MUSIC, la agencia de TXT, en el canal del grupo en Weverse.
 faq:
   - q: ¿Cuándo y dónde se celebra en Seúl la gira STEAL THE WIND de TXT?
-    a: TXT ofrecerá tres conciertos los días 13, 14 y 15 de noviembre de 2026 en el KSPO Dome, situado en el Parque Olímpico de Songpa-gu, en Seúl. Tras su paso por la capital, la gira continuará en Macao a finales de noviembre.
+    a: TXT ofrece tres conciertos los días 13, 14 y 15 de noviembre de 2026 en el KSPO Dome, situado en el Parque Olímpico de Songpa-gu, en Seúl. Tras su paso por la capital, la gira continuará en Macao a finales de noviembre.
   - q: ¿Qué estación de metro queda más cerca del KSPO Dome?
     a: La estación Olympic Park, de la línea 5, saliendo por la salida 3. En el lado oeste del parque se encuentran las estaciones Mongchontoseong (línea 8) y Hanseong Baekje (línea 9), que suelen estar menos concurridas al terminar el concierto.
   - q: ¿Dónde se publican las entradas y la información de la gira?

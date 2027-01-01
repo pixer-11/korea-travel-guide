@@ -28,7 +28,7 @@ La página de eventos de Studio City, en studiocity-macau.com, reúne las entrad
 
 Taemin es el miembro más joven de SHINee, uno de los grupos masculinos de más larga trayectoria del K-pop, y lleva subido a un escenario desde la adolescencia. En 2014 inició su carrera en solitario con «Danger». Desde entonces se ha ganado un prestigio que descansa sobre todo en el movimiento. Su coreografía es precisa y sensual, y los aficionados al baile analizan fotograma a fotograma su presencia escénica.
 
-Por temas como «Move», «Criminal» o «Guilty», mucha gente prefiere comprar una entrada para verlo en directo antes que limitarse a escucharlo en streaming. Será él quien desvele esa noche el repertorio. Lo que sí deja claro su discografía es que un concierto de Taemin gira en torno a la actuación, y no consiste solo en cantar sobre una base grabada.
+Por temas como «Move», «Criminal» o «Guilty», mucha gente prefiere comprar una entrada para verlo en directo antes que limitarse a escucharlo en streaming. Es él quien desvela esa noche el repertorio. Lo que sí deja claro su discografía es que un concierto de Taemin gira en torno a la actuación, y no consiste solo en cantar sobre una base grabada.
 
 ## El Studio City Event Center por dentro
 

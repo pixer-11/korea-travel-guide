@@ -22,7 +22,7 @@ faq:
 
 Sídney pone el broche final a la etapa australiana. La gira de conciertos para fans «Stay Closer» de STAYC pasa primero por Perth el miércoles 14 de octubre, sigue en Melbourne el viernes 16 de octubre y termina en Sídney el domingo 18 de octubre de 2026. Son tres ciudades en cinco días, y a Sídney le toca la última noche.
 
-Cuando llegan a la última parada de una etapa, las integrantes ya han actuado ante dos públicos australianos. El de Sídney será el último de este lado del viaje. Además, al caer en domingo, los fans de la costa este no tendrán que salir corriendo del trabajo para llegar a tiempo.
+Cuando llegan a la última parada de una etapa, las integrantes ya han actuado ante dos públicos australianos. El de Sídney es el último de este lado del viaje. Además, al caer en domingo, los fans de la costa este no tienen que salir corriendo del trabajo para llegar a tiempo.
 
 ## Qué es realmente un concierto para fans
 

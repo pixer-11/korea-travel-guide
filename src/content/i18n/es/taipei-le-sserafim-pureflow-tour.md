@@ -20,7 +20,7 @@ faq:
 
 ## Dos noches en un mismo fin de semana
 
-La gira Pureflow de LE SSERAFIM recala en el Taipei Arena el 14 y el 15 de noviembre de 2026. Caen en sábado y domingo, así que serán dos conciertos completos seguidos. Que coincidan en fin de semana lo condiciona todo: ambas noches atraen a fans de todo Taiwán, y eso se nota tanto en el metro como en los hoteles cercanos al recinto.
+La gira Pureflow de LE SSERAFIM recala en el Taipei Arena el 14 y el 15 de noviembre de 2026. Caen en sábado y domingo, así que son dos conciertos completos seguidos. Que coincidan en fin de semana lo condiciona todo: ambas noches atraen a fans de todo Taiwán, y eso se nota tanto en el metro como en los hoteles cercanos al recinto.
 
 El grupo lo forman Kim Chaewon, Sakura, Huh Yunjin, Kazuha y Hong Eunchae, que debutaron en 2022 con Source Music, sello perteneciente a HYBE. Sus seguidores se hacen llamar FEARNOT, y en Taipéi ese nombre aparece por toda la avenida Nanjing Este (Nanjing East Road): en pancartas, en fundas de móvil y en tarjetas rotuladas a mano.
 

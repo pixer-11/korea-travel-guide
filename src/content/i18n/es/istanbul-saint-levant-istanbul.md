@@ -3,11 +3,11 @@ lang: es
 slug: istanbul-saint-levant-istanbul
 srcHash: '617263e268c5'
 title: 'Saint Levant en Estambul: fecha, entradas y recinto'
-description: Saint Levant actuará en Estambul el jueves 10 de diciembre de 2026 en el Volkswagen Arena, situado en Maslak, en la parte europea de la ciudad. Las entradas y el horario de apertura de puertas se publican en la web oficial del organizador.
-quickAnswer: Saint Levant actuará en Estambul el jueves 10 de diciembre de 2026 en el Volkswagen Arena, situado en Maslak, en la parte europea de la ciudad. Las entradas y el horario de apertura de puertas se publican en la web oficial del organizador. El recinto forma parte del complejo Uniq Istanbul, en Ayazağa, a pocos minutos a pie de la estación İTÜ–Ayazağa de la línea M2 de metro.
+description: Saint Levant actúa en Estambul el jueves 10 de diciembre de 2026 en el Volkswagen Arena, situado en Maslak, en la parte europea de la ciudad. Las entradas y el horario de apertura de puertas se publican en la web oficial del organizador.
+quickAnswer: Saint Levant actúa en Estambul el jueves 10 de diciembre de 2026 en el Volkswagen Arena, situado en Maslak, en la parte europea de la ciudad. Las entradas y el horario de apertura de puertas se publican en la web oficial del organizador. El recinto forma parte del complejo Uniq Istanbul, en Ayazağa, a pocos minutos a pie de la estación İTÜ–Ayazağa de la línea M2 de metro.
 faq:
   - q: ¿Cuándo y dónde actúa Saint Levant en Estambul?
-    a: El concierto será el jueves 10 de diciembre de 2026 en el Volkswagen Arena. El recinto se encuentra dentro del complejo Uniq Istanbul, en Maslak/Ayazağa, en el distrito de Sarıyer, en la parte europea de la ciudad.
+    a: El concierto es el jueves 10 de diciembre de 2026 en el Volkswagen Arena. El recinto se encuentra dentro del complejo Uniq Istanbul, en Maslak/Ayazağa, en el distrito de Sarıyer, en la parte europea de la ciudad.
   - q: ¿Cómo se llega al Volkswagen Arena en transporte público?
     a: Hay que tomar la línea M2 de metro (la verde) en dirección a Hacıosman y bajarse en İTÜ–Ayazağa. Desde allí, Uniq Istanbul queda a un breve paseo. Desde Taksim el trayecto es directo, sin transbordos. Para pagar se utiliza la Istanbulkart, una tarjeta recargable.
   - q: ¿Dónde suele alojarse el público del concierto?
@@ -20,7 +20,7 @@ faq:
 
 ## Una voz criada en Gaza llega a un pabellón de Maslak
 
-El 10 de diciembre de 2026 Saint Levant subirá al escenario del Volkswagen Arena. Será un jueves por la noche, a comienzos del invierno, en un distrito de negocios de torres acristaladas situado al norte del casco antiguo.
+El 10 de diciembre de 2026 Saint Levant sube al escenario del Volkswagen Arena. Es un jueves por la noche, a comienzos del invierno, en un distrito de negocios de torres acristaladas situado al norte del casco antiguo.
 
 Marwan Abdelhamid, verdadero nombre de este rapero palestino-francés, creció entre Jerusalén, Gaza y Ammán. En sus canciones alterna el árabe, el inglés y el francés, a veces dentro de una misma estrofa. Se dio a conocer en 2022 con «Very Few Friends», y «From Gaza, With Love» lo convirtió en la voz de toda una generación de la diáspora.
 

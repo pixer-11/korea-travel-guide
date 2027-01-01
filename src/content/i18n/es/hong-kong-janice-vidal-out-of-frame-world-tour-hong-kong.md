@@ -3,8 +3,8 @@ lang: es
 slug: hong-kong-janice-vidal-out-of-frame-world-tour-hong-kong
 srcHash: '68a9d807aa0b'
 title: 'Janice Vidal en Hong Kong con la gira mundial «Out of Frame»: fechas, entradas y recinto'
-description: Para celebrar 20 años de carrera musical, Janice Vidal ofrecerá tres conciertos de su gira mundial «Out of Frame» los días 14, 15 y 17 de noviembre de 2026 en el Hong Kong Coliseum, situado en Hung Hom (Kowloon).
-quickAnswer: Para celebrar 20 años de carrera musical, Janice Vidal ofrecerá tres conciertos de su gira mundial «Out of Frame» los días 14, 15 y 17 de noviembre de 2026 en el Hong Kong Coliseum, situado en Hung Hom (Kowloon). El recinto está pegado a la estación de Hung Hom del MTR, por donde pasan las líneas East Rail y Tuen Ma. El tren es, por tanto, la forma más cómoda de llegar y de volver.
+description: Para celebrar 20 años de carrera musical, Janice Vidal ofrece tres conciertos de su gira mundial «Out of Frame» los días 14, 15 y 17 de noviembre de 2026 en el Hong Kong Coliseum, situado en Hung Hom (Kowloon).
+quickAnswer: Para celebrar 20 años de carrera musical, Janice Vidal ofrece tres conciertos de su gira mundial «Out of Frame» los días 14, 15 y 17 de noviembre de 2026 en el Hong Kong Coliseum, situado en Hung Hom (Kowloon). El recinto está pegado a la estación de Hung Hom del MTR, por donde pasan las líneas East Rail y Tuen Ma. El tren es, por tanto, la forma más cómoda de llegar y de volver.
 faq:
   - q: ¿Cuándo y dónde actúa Janice Vidal con «Out of Frame» en Hong Kong?
     a: Los días 14, 15 y 17 de noviembre de 2026 en el Hong Kong Coliseum, en Hung Hom (Kowloon). No hay concierto el 16 de noviembre.
@@ -20,7 +20,7 @@ faq:
 
 ## Tres noches en una sala redonda
 
-Janice Vidal vuelve a casa con «Out of Frame» y actuará tres noches en el Hong Kong Coliseum: el sábado 14, el domingo 15 y el martes 17 de noviembre de 2026. El lunes 16 será jornada de descanso.
+Janice Vidal vuelve a casa con «Out of Frame» y actúa tres noches en el Hong Kong Coliseum: el sábado 14, el domingo 15 y el martes 17 de noviembre de 2026. El lunes 16 es jornada de descanso.
 
 Con esta gira, la artista celebra los veinte años transcurridos desde su debut a mediados de la década de 2000. En ese tiempo se ha convertido en una de las voces más reconocibles del cantopop gracias a baladas como «就算世界無童話», cuya letra el público hongkonés suele saberse de memoria.
 

@@ -20,7 +20,7 @@ faq:
 
 ## Tres días con la costa como escenario
 
-El Festival del Mar es la gran fiesta costera de Camboya. Con el fin de promover el turismo de playa, cada año se celebra en una provincia marítima diferente, y del 18 al 20 de diciembre de 2026 la anfitriona será Sihanoukville. La mayor ciudad portuaria del país se llenará así de conciertos, gastronomía y actividades de playa.
+El Festival del Mar es la gran fiesta costera de Camboya. Con el fin de promover el turismo de playa, cada año se celebra en una provincia marítima diferente, y del 18 al 20 de diciembre de 2026 la anfitriona es Sihanoukville. La mayor ciudad portuaria del país se llenará así de conciertos, gastronomía y actividades de playa.
 
 La ciudad ocupa una península cuyos bordes sur y oeste están salpicados de bahías de arena. Mar adentro faenan las barcas de pesca, y desde el propio casco urbano zarpan los ferris hacia Koh Rong y Koh Rong Samloem. Durante tres días, el paseo marítimo se convierte a la vez en escenario, en zona de restauración y en lugar de encuentro para las familias que bajan en coche desde Phnom Penh.
 

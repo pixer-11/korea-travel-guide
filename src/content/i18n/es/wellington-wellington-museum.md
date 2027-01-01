@@ -38,7 +38,7 @@ La mayoría de los visitantes necesita entre 1–2 horas. Si piensa leer todos l
 
 ## La sala del Wahine
 
-De todas las salas, esta es la que más huella deja en los visitantes. El 10 April 1968, en medio de uno de los peores temporales jamás registrados en Nueva Zelanda, el transbordador TEV Wahine, que unía las dos islas, chocó contra el arrecife Barrett (Barrett Reef) a la entrada del puerto. Acabó volcando cerca de Steeple Rock y murieron 51 personas, a las que se sumaron más víctimas posteriormente. Sigue siendo la catástrofe marítima contemporánea más conocida del país.
+De todas las salas, esta es la que más huella deja en los visitantes. El 10 de abril de 1968, en medio de uno de los peores temporales jamás registrados en Nueva Zelanda, el transbordador TEV Wahine, que unía las dos islas, chocó contra el arrecife Barrett (Barrett Reef) a la entrada del puerto. Acabó volcando cerca de Steeple Rock y murieron 51 personas, a las que se sumaron más víctimas posteriormente. Sigue siendo la catástrofe marítima contemporánea más conocida del país.
 
 El museo dedica al naufragio un espacio propio, con objetos rescatados, testimonios personales y una película montada a partir de imágenes grabadas aquel día. El lugar añade dramatismo, pues el visitante se encuentra en el mismo puerto, a poca distancia del escenario de la tragedia.
 

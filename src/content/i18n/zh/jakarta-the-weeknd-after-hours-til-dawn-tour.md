@@ -3,11 +3,11 @@ lang: zh
 slug: jakarta-the-weeknd-after-hours-til-dawn-tour
 srcHash: '120a31552372'
 title: 威肯（The Weeknd）“After Hours Til Dawn”巡演雅加达站观演须知
-description: 威肯“After Hours Til Dawn”巡演原定于2026年9月26日至27日登陆雅加达国际体育场，这也是该巡演在东南亚的首站。
-quickAnswer: 威肯（The Weeknd）的AFTER HOURS TIL DAWN世界巡演原定于2026年9月26日至27日在雅加达国际体育场（Jakarta International Stadium，简称JIS）连演两晚，这是该巡演在东南亚的第一站。两场演出都集中在北雅加达，从外地赶来的乐迷需要在当地住上好几晚。雅加达站由Live Nation Indonesia与威肯的巡演团队共同操办。
+description: 威肯“After Hours Til Dawn”巡演于2026年9月26日至27日登陆雅加达国际体育场，这也是该巡演在东南亚的首站。
+quickAnswer: 威肯（The Weeknd）的AFTER HOURS TIL DAWN世界巡演于2026年9月26日至27日在雅加达国际体育场（Jakarta International Stadium，简称JIS）连演两晚，这是该巡演在东南亚的第一站。两场演出都集中在北雅加达，从外地赶来的乐迷需要在当地住上好几晚。雅加达站由Live Nation Indonesia与威肯的巡演团队共同操办。
 faq:
   - q: 官方公布的演出日期和场馆是什么？
-    a: 原定于2026年9月26日和27日在北雅加达丹戎不碌（Tanjung Priok）的雅加达国际体育场（JIS）举行，这是该巡演在东南亚的首站。
+    a: 日期为2026年9月26日和27日，地点在北雅加达丹戎不碌（Tanjung Priok）的雅加达国际体育场（JIS），这是该巡演在东南亚的首站。
   - q: 怎么去雅加达国际体育场？
     a: 最实用的方式是用网约车软件（Gojek、Grab）叫车，或乘坐开往丹戎不碌方向的雅加达快速公交（TransJakarta）。这一带对游客来说交通不算便利，从雅加达市中心过去要45分钟到一个多小时，演出当晚还会更久。
   - q: 门票和票价在哪里公布？

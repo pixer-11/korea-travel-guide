@@ -20,13 +20,13 @@ faq:
 
 ## Una noche bajo la cubierta del Taipei Dome
 
-El 12 de diciembre de 2026, Stray Kids traerá RUN IT a Taipéi. El concierto tendrá lugar en el Taipei Dome, el mayor escenario cubierto de la ciudad. Se inauguró a finales de 2023 y se concibió como estadio de béisbol, de modo que un espectáculo de K-pop a escala de estadio cabe en él sin problemas.
+El 12 de diciembre de 2026, Stray Kids trae RUN IT a Taipéi. El concierto tiene lugar en el Taipei Dome, el mayor escenario cubierto de la ciudad. Se inauguró a finales de 2023 y se concibió como estadio de béisbol, de modo que un espectáculo de K-pop a escala de estadio cabe en él sin problemas.
 
 Imagine las gradas repletas de STAY, como se llama el fandom del grupo, con un lightstick Nachimbong en cada asiento. En diciembre, el techo cerrado no es un detalle menor: el invierno de Taipéi trae llovizna y noches frescas, pero nada de eso llega a la pista.
 
 ## Fecha, entradas y dónde consultar los detalles
 
-La fecha ya está confirmada: sábado 12 de diciembre de 2026. Será la única parada en Taipéi de la gira mundial RUN IT, y el recinto elegido es el Taipei Dome.
+La fecha ya está confirmada: sábado 12 de diciembre de 2026. Es la única parada en Taipéi de la gira mundial RUN IT, y el recinto elegido es el Taipei Dome.
 
 En su web oficial y en sus redes sociales, el organizador de la gira publica los planos de asientos, los canales de venta y las normas de acceso, además de los precios de cada localidad.
 

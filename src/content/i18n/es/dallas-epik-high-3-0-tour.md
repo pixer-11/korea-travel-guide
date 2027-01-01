@@ -3,11 +3,11 @@ lang: es
 slug: dallas-epik-high-3-0-tour
 srcHash: '815b3c71fb36'
 title: 'Epik High 3.0 Tour en Dallas: fecha, entradas y recinto'
-description: Tras pasar por Boston y Chicago a principios de octubre, el Epik High 3.0 Tour llegará a Dallas (Texas) el martes 13 de octubre de 2026.
-quickAnswer: Tras pasar por Boston y Chicago a principios de octubre, el Epik High 3.0 Tour llegará a Dallas (Texas) el martes 13 de octubre de 2026. Tanto las entradas como el nombre del recinto figuran en la venta oficial de la gira para la fecha de Dallas. Los seguidores de la ciudad suelen acompañar el concierto con una comida coreana en Royal Lane o en la Koreatown de Carrollton.
+description: Tras pasar por Boston y Chicago a principios de octubre, el Epik High 3.0 Tour llega a Dallas (Texas) el martes 13 de octubre de 2026.
+quickAnswer: Tras pasar por Boston y Chicago a principios de octubre, el Epik High 3.0 Tour llega a Dallas (Texas) el martes 13 de octubre de 2026. Tanto las entradas como el nombre del recinto figuran en la venta oficial de la gira para la fecha de Dallas. Los seguidores de la ciudad suelen acompañar el concierto con una comida coreana en Royal Lane o en la Koreatown de Carrollton.
 faq:
   - q: ¿Cuándo actúa el Epik High 3.0 Tour en Dallas?
-    a: El concierto de Dallas será el martes 13 de octubre de 2026, después de las paradas de la gira en Boston y Chicago a principios de octubre de 2026.
+    a: El concierto de Dallas es el martes 13 de octubre de 2026, después de las paradas de la gira en Boston y Chicago a principios de octubre de 2026.
   - q: ¿Dónde se celebra el concierto de Dallas?
     a: En la venta de entradas para el 13 de octubre aparecen el nombre del recinto, la hora de apertura de puertas y las normas de acceso.
   - q: ¿Qué aeropuerto conviene más para el concierto de Dallas?
@@ -20,7 +20,7 @@ faq:
 
 ## Tres décadas de versos y un martes en Texas
 
-Epik High actuará en Dallas el 13 de octubre de 2026. Ese día cae en martes, y el concierto llega después de que el Epik High 3.0 Tour haya pasado por Boston y Chicago a principios de octubre de 2026.
+Epik High actúa en Dallas el 13 de octubre de 2026. Ese día cae en martes, y el concierto llega después de que el Epik High 3.0 Tour haya pasado por Boston y Chicago a principios de octubre de 2026.
 
 Tablo, Mithra Jin y DJ Tukutz forman el trío, que sigue unido desde 2003. Se trata, por tanto, de uno de los grupos más longevos del hip-hop coreano. Sus actuaciones suelen recorrer toda esa trayectoria: desde los melancólicos temas de los inicios hasta los sencillos ruidosos y coreables de los últimos años.
 

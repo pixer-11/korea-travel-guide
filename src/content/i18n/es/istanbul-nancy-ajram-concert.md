@@ -20,7 +20,7 @@ faq:
 
 ## Una voz de Beirut en la víspera de la Nochevieja
 
-La fecha no es casual. Nancy Ajram actuará en el Ora Arena de Estambul el 30 de diciembre de 2026, justo la noche antes de que la ciudad abarrote Taksim y la orilla del Bósforo para despedir el año. Buena parte del público pasa allí toda la semana de fiestas, y el concierto se convierte en su primera gran noche de salida.
+La fecha no es casual. Nancy Ajram actúa en el Ora Arena de Estambul el 30 de diciembre de 2026, justo la noche antes de que la ciudad abarrote Taksim y la orilla del Bósforo para despedir el año. Buena parte del público pasa allí toda la semana de fiestas, y el concierto se convierte en su primera gran noche de salida.
 
 Cuente con un público que se sabe las letras. Durante las vacaciones de invierno llegan a Estambul numerosos visitantes de habla árabe procedentes del Golfo, el Líbano y Egipto. A ellos se suman los aficionados turcos al pop árabe, y a menudo los cánticos de la pista se oyen hasta en el escenario.
 

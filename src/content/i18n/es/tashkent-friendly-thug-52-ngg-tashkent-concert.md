@@ -3,11 +3,11 @@ lang: es
 slug: tashkent-friendly-thug-52-ngg-tashkent-concert
 srcHash: 'c00d7f6586f3'
 title: 'Concierto de Friendly Thug 52 NGG en Taskent: fechas, entradas y recinto (Taskent)'
-description: El 5 de diciembre de 2026, Friendly Thug 52 NGG ofrecerá un concierto en el distrito de Yunusabad, en Taskent (Uzbekistán).
-quickAnswer: El 5 de diciembre de 2026, Friendly Thug 52 NGG ofrecerá un concierto en el distrito de Yunusabad, en Taskent (Uzbekistán). Este barrio ocupa el norte de la ciudad. Para llegar se puede tomar la línea Yunusobod del metro, y los taxis de Yandex Go cubren el resto del trayecto. El recinto y los precios figuran en la página de venta de entradas del organizador. Esta guía se centra en la fecha, el distrito y el clima, y explica cómo suele transcurrir una noche de concierto en Taskent.
+description: El 5 de diciembre de 2026, Friendly Thug 52 NGG ofrece un concierto en el distrito de Yunusabad, en Taskent (Uzbekistán).
+quickAnswer: El 5 de diciembre de 2026, Friendly Thug 52 NGG ofrece un concierto en el distrito de Yunusabad, en Taskent (Uzbekistán). Este barrio ocupa el norte de la ciudad. Para llegar se puede tomar la línea Yunusobod del metro, y los taxis de Yandex Go cubren el resto del trayecto. El recinto y los precios figuran en la página de venta de entradas del organizador. Esta guía se centra en la fecha, el distrito y el clima, y explica cómo suele transcurrir una noche de concierto en Taskent.
 faq:
   - q: ¿Cuándo es el concierto de Friendly Thug 52 NGG en Taskent?
-    a: El concierto será el 5 de diciembre de 2026 en el distrito de Yunusabad, en Taskent. La hora de apertura de puertas, el recinto y los teloneros se indican en la página de venta de entradas del organizador.
+    a: El concierto es el 5 de diciembre de 2026 en el distrito de Yunusabad, en Taskent. La hora de apertura de puertas, el recinto y los teloneros se indican en la página de venta de entradas del organizador.
   - q: ¿Cómo se llega a Yunusabad para el concierto?
     a: La línea Yunusobod del metro sale del centro de la ciudad hacia el norte y pasa por Minor, Abdulla Qodiriy, Bodomzor, Shahriston y Turkiston antes de terminar en Yunusobod. La mayoría de los asistentes recorre el último tramo en un coche de Yandex Go, cuya aplicación muestra la tarifa.
   - q: ¿Qué tiempo hace en Taskent a principios de diciembre?
@@ -20,7 +20,7 @@ faq:
 
 ## Un sábado en el norte de Taskent
 
-La cita es el 5 de diciembre de 2026. Esa noche, el grupo de rap Friendly Thug 52 NGG actuará en Taskent, concretamente en Yunusabad, el gran distrito residencial que se extiende al norte del centro de la ciudad.
+La cita es el 5 de diciembre de 2026. Esa noche, el grupo de rap Friendly Thug 52 NGG actúa en Taskent, concretamente en Yunusabad, el gran distrito residencial que se extiende al norte del centro de la ciudad.
 
 ## El 52 del nombre
 

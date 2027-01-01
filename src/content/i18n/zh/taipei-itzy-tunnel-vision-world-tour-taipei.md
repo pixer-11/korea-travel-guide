@@ -3,8 +3,8 @@ lang: zh
 slug: taipei-itzy-tunnel-vision-world-tour-taipei
 srcHash: '934038426b2c'
 title: ITZY“TUNNEL VISION”世界巡演台北站须知
-description: ITZY“TUNNEL VISION”世界巡演台北站原定于2026年9月5日在台北小巨蛋举行，演出曲目涵盖2026年EP专辑《Motto》及过往热门单曲。
-quickAnswer: ITZY“TUNNEL VISION”世界巡演台北站原定于2026年9月5日在台北小巨蛋举行。演出内容围绕组合2026年发行的EP专辑《Motto》曲目展开，同时也会加入过往热门歌曲。台北小巨蛋举办的大型K-pop演出场次向来一票难求，周边捷运站也常常人潮涌动。
+description: ITZY“TUNNEL VISION”世界巡演台北站于2026年9月5日在台北小巨蛋举行，演出曲目涵盖2026年EP专辑《Motto》及过往热门单曲。
+quickAnswer: ITZY“TUNNEL VISION”世界巡演台北站于2026年9月5日在台北小巨蛋举行。演出内容围绕组合2026年发行的EP专辑《Motto》曲目展开，同时也会加入过往热门歌曲。台北小巨蛋举办的大型K-pop演出场次向来一票难求，周边捷运站也常常人潮涌动。
 faq:
   - q: ITZY台北演唱会的确切日期是什么时候？
     a: 公告中宣布的日期是2026年9月5日，地点在台北小巨蛋，是“TUNNEL VISION”世界巡演中单场的台北站演出。

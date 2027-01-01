@@ -3,11 +3,11 @@ lang: es
 slug: paris-mcnd-paris-lyon-concerts
 srcHash: 'cf84e19bdac7'
 title: 'Conciertos de MCND en París y Lyon: fechas, entradas y recinto (París)'
-description: 'MCND actuará el 8 de diciembre de 2026 en París y el 9 de diciembre de 2026 en Lyon: dos noches consecutivas dentro de la gira europea del grupo de K-pop.'
-quickAnswer: 'MCND actuará el 8 de diciembre de 2026 en París y el 9 de diciembre de 2026 en Lyon: dos noches consecutivas dentro de la gira europea del grupo de K-pop. En su página oficial de la gira, el organizador publica las entradas para 2026, el recinto y la hora de apertura de puertas. Quienes asisten a ambos conciertos suelen tomar el TGV entre París Gare de Lyon y Lyon Part-Dieu, un trayecto de unas dos horas.'
+description: 'MCND actúa el 8 de diciembre de 2026 en París y el 9 de diciembre de 2026 en Lyon: dos noches consecutivas dentro de la gira europea del grupo de K-pop.'
+quickAnswer: 'MCND actúa el 8 de diciembre de 2026 en París y el 9 de diciembre de 2026 en Lyon: dos noches consecutivas dentro de la gira europea del grupo de K-pop. En su página oficial de la gira, el organizador publica las entradas para 2026, el recinto y la hora de apertura de puertas. Quienes asisten a ambos conciertos suelen tomar el TGV entre París Gare de Lyon y Lyon Part-Dieu, un trayecto de unas dos horas.'
 faq:
   - q: ¿Cuándo son los conciertos de MCND en París y Lyon?
-    a: MCND actuará en París el martes 8 de diciembre de 2026 y en Lyon el miércoles 9 de diciembre de 2026. Ambas fechas forman parte de la gira europea del grupo.
+    a: MCND actúa en París el martes 8 de diciembre de 2026 y en Lyon el miércoles 9 de diciembre de 2026. Ambas fechas forman parte de la gira europea del grupo.
   - q: ¿Dónde está el recinto de París y cómo funcionan las entradas?
     a: El organizador da a conocer el recinto, la hora de apertura de puertas y los enlaces de venta en su página oficial de la gira. Por lo general, las entradas son electrónicas y se escanean desde el móvil. En las páginas de venta francesas, «fosse» designa la pista de pie, mientras que «gradins» o «balcon» corresponden a los asientos.
   - q: ¿Cómo se desplazan los fans del concierto de París al de Lyon?
@@ -18,7 +18,7 @@ faq:
     a: Lo habitual es llevar el lightstick oficial cargado, un bolso pequeño para pasar más rápido el control de seguridad y un abrigo para soportar la cola de diciembre. Muchas salas de París disponen de guardarropa para dejar el abrigo antes del concierto.
 ---
 
-Dos ciudades y dos noches, unidas por una misma línea de tren. MCND tocará en París el martes 8 de diciembre de 2026 y al día siguiente, miércoles 9 de diciembre, en Lyon. Ambas fechas forman parte de la gira europea del grupo. Para el público francés, esto supone un concierto en la capital y otro en el valle del Ródano, con una cómoda conexión ferroviaria entre ambos.
+Dos ciudades y dos noches, unidas por una misma línea de tren. MCND toca en París el martes 8 de diciembre de 2026 y al día siguiente, miércoles 9 de diciembre, en Lyon. Ambas fechas forman parte de la gira europea del grupo. Para el público francés, esto supone un concierto en la capital y otro en el valle del Ródano, con una cómoda conexión ferroviaria entre ambos.
 
 En esta guía reunimos lo que se sabe hasta ahora: las fechas, las dos ciudades, el grupo y cómo suele transcurrir una noche de concierto en París en pleno diciembre.
 

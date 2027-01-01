@@ -7,7 +7,7 @@ description: Del 1 al 6 de diciembre de 2026, Guwahati (Assam) acoge el Guwahati
 quickAnswer: Del 1 al 6 de diciembre de 2026, Guwahati (Assam) acoge el Guwahati Masters Super 100, torneo de bádminton que ocupa el escalón más bajo del BWF World Tour. Junto con otra cita, completa la doble jornada de bádminton que la India celebra en diciembre, y a él acuden jugadores de toda Asia. Las primeras jornadas se dedican a la fase previa y a las rondas iniciales. El domingo de clausura se disputan las finales de las cinco modalidades.
 faq:
   - q: ¿Cuándo se celebra el Guwahati Masters Super 100 en 2026?
-    a: Se disputa desde el martes 1 hasta el domingo 6 de diciembre de 2026. Las finales de las cinco modalidades tendrán lugar el domingo 6 de diciembre.
+    a: Se disputa desde el martes 1 hasta el domingo 6 de diciembre de 2026. Las finales de las cinco modalidades tienen lugar el domingo 6 de diciembre.
   - q: ¿Qué categoría tiene el torneo?
     a: Pertenece a la categoría Super 100, el nivel de acceso al BWF World Tour. En él compiten jóvenes promesas en busca de puntos para la clasificación mundial. Los participantes proceden sobre todo de distintos países de Asia, y entre ellos figuran numerosos juveniles indios.
   - q: ¿Qué día conviene asistir?

@@ -3,7 +3,7 @@ lang: es
 slug: madrid-la-oreja-de-van-gogh-concert-madrid
 srcHash: '479bfa459374'
 title: 'Concierto de La Oreja de Van Gogh en Madrid: fechas, entradas y recinto'
-description: El concierto de La Oreja de Van Gogh en Madrid es el 30 de diciembre de 2026 en el Movistar Arena, el pabellón cubierto de la avenida de Felipe II, en el distrito de Salamanca. Será la sexta vez que el grupo actúa en este recinto.
+description: El concierto de La Oreja de Van Gogh en Madrid es el 30 de diciembre de 2026 en el Movistar Arena, el pabellón cubierto de la avenida de Felipe II, en el distrito de Salamanca. Es la sexta vez que el grupo actúa en este recinto.
 quickAnswer: El concierto de La Oreja de Van Gogh en Madrid es el 30 de diciembre de 2026 en el Movistar Arena, el pabellón cubierto de la avenida de Felipe II, en el distrito de Salamanca. Es la sexta actuación del grupo en este recinto y forma parte del «Tantas cosas que contar Tour 2026». Las entradas y la información del evento se publican en movistararena.es. Justo al lado del pabellón está la estación de metro de Goya (líneas 2 y 4).
 faq:
   - q: ¿Cuándo y dónde es el concierto de La Oreja de Van Gogh en Madrid?

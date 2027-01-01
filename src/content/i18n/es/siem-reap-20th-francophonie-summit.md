@@ -3,8 +3,8 @@ lang: es
 slug: siem-reap-20th-francophonie-summit
 srcHash: '8e924bbe700b'
 title: 'XX Cumbre de la Francofonía: fechas, entradas y sede (Siem Reap)'
-description: Siem Reap (Camboya) acogerá la XX Cumbre de la Francofonía, una reunión de jefes de Estado anunciada para el 14 de noviembre de 2026 y sin entradas a la venta para el público.
-quickAnswer: Siem Reap (Camboya) acogerá la XX Cumbre de la Francofonía, una reunión de jefes de Estado anunciada para el 14 de noviembre de 2026 y sin entradas a la venta para el público. A sus sesiones solo acceden las delegaciones acreditadas, los observadores y la prensa. Quien no tenga acreditación puede disfrutar igualmente de la ciudad, sus templos y sus mercados, cuya vida cotidiana sigue su curso en paralelo al ir y venir diplomático.
+description: Siem Reap (Camboya) acoge la XX Cumbre de la Francofonía, una reunión de jefes de Estado anunciada para el 14 de noviembre de 2026 y sin entradas a la venta para el público.
+quickAnswer: Siem Reap (Camboya) acoge la XX Cumbre de la Francofonía, una reunión de jefes de Estado anunciada para el 14 de noviembre de 2026 y sin entradas a la venta para el público. A sus sesiones solo acceden las delegaciones acreditadas, los observadores y la prensa. Quien no tenga acreditación puede disfrutar igualmente de la ciudad, sus templos y sus mercados, cuya vida cotidiana sigue su curso en paralelo al ir y venir diplomático.
 faq:
   - q: ¿Cuándo se celebra la XX Cumbre de la Francofonía?
     a: La fecha anunciada es el 14 de noviembre de 2026, en Siem Reap (Camboya). La OIF publica la información sobre la cumbre en francophonie.org.

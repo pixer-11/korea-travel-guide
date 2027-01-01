@@ -9,7 +9,7 @@ faq:
   - q: '¿Cuándo es el concierto NEO CITY: THE REDLINE de NCT 127 en Macao?'
     a: El concierto de Macao de la quinta gira mundial de NCT 127 es el sábado 16 de enero de 2027 a las 19:00. La venta de entradas empieza el 4 de diciembre.
   - q: ¿Dónde suelen hacerse los grandes conciertos de K-pop en Macao?
-    a: Casi todos los conciertos multitudinarios de K-pop en Macao se hacen en los pabellones cubiertos de los complejos turísticos de Cotai, como el Galaxy Arena de Galaxy Macau o The Venetian Arena de The Venetian Macao, donde actuará NCT 127.
+    a: Casi todos los conciertos multitudinarios de K-pop en Macao se hacen en los pabellones cubiertos de los complejos turísticos de Cotai, como el Galaxy Arena de Galaxy Macau o The Venetian Arena de The Venetian Macao, donde actúa NCT 127.
   - q: ¿Cómo llegan los fans a Macao desde Hong Kong?
     a: 'Lo más habitual es cruzar el puente Hong Kong-Zhuhai-Macao en autobús lanzadera o tomar un ferri: TurboJet sale desde Sheung Wan, y Cotai Water Jet llega a la Terminal de Ferris de Taipa (Taipa Ferry Terminal), muy cerca de Cotai. Desde las terminales de ferri y los puestos fronterizos, los complejos turísticos ofrecen autobuses lanzadera gratuitos hasta Cotai.'
   - q: ¿Qué moneda necesito en el concierto y en el resto de Macao?

@@ -20,7 +20,7 @@ faq:
 
 ## Dos funciones en un mismo sábado
 
-Birmingham contará con una matiné y una función de noche. La KPop Demon Hunters Golden World Tour incluye en su calendario el Utilita Arena Birmingham el sábado 16 de octubre de 2027. La matiné figura a las 12:00/1:30pm y la función de noche, a las 6:00/7:30pm.
+Birmingham cuenta con una matiné y una función de noche. La KPop Demon Hunters Golden World Tour incluye en su calendario el Utilita Arena Birmingham el sábado 16 de octubre de 2027. La matiné figura a las 12:00/1:30pm y la función de noche, a las 6:00/7:30pm.
 
 En el Reino Unido, los pabellones suelen anunciar dos horas de este modo: primero la apertura de puertas y después el comienzo del espectáculo. En esta gira, la sesión de tarde tiene especial importancia, ya que buena parte del público de la película todavía va a la escuela primaria.
 

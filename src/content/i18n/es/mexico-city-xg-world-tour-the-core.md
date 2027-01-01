@@ -7,7 +7,7 @@ description: 'El domingo 22 de noviembre de 2026, XG World Tour: The Core llega 
 quickAnswer: 'El domingo 22 de noviembre de 2026, XG World Tour: The Core llega a la Arena CDMX, en la alcaldía Azcapotzalco de Ciudad de México, con el concierto que cierra la etapa norteamericana de la gira. Junto al recinto se encuentra la estación Ferrería/Arena Ciudad de México, de la Línea 6 del Metro. Los enlaces para comprar boletos aparecen en el sitio oficial del organizador.'
 faq:
   - q: '¿Cuándo y dónde se presenta XG World Tour: The Core en Ciudad de México?'
-    a: El concierto será el domingo 22 de noviembre de 2026 en la Arena CDMX, situada en la alcaldía Azcapotzalco, al norte de Ciudad de México. Con esta fecha termina la etapa norteamericana de la gira.
+    a: El concierto es el domingo 22 de noviembre de 2026 en la Arena CDMX, situada en la alcaldía Azcapotzalco, al norte de Ciudad de México. Con esta fecha termina la etapa norteamericana de la gira.
   - q: ¿Cómo se llega a la Arena CDMX en transporte público?
     a: Hay que tomar la Línea 6 del Metro hasta la estación Ferrería/Arena Ciudad de México, que queda a pocos pasos de la arena. Desde las zonas céntricas, lo habitual es viajar hacia el norte por la Línea 3 hasta Deportivo 18 de Marzo y transbordar allí a la Línea 6.
   - q: ¿La Arena CDMX y la Arena México son el mismo lugar?
@@ -26,7 +26,7 @@ XG está formado por siete integrantes: Jurin, Chisa, Hinata, Juria, Maya, Harve
 
 ## Fecha, boletos y lo que se sabe
 
-Los datos son sencillos: habrá una sola función, en un único recinto, el 22 de noviembre de 2026, y con ella concluirá la etapa norteamericana de la gira The Core.
+Los datos son sencillos: hay una sola función, en un único recinto, el 22 de noviembre de 2026, y con ella concluirá la etapa norteamericana de la gira The Core.
 
 - **Fecha:** domingo 22 de noviembre de 2026
 - **Recinto:** Arena CDMX, Azcapotzalco, Ciudad de México

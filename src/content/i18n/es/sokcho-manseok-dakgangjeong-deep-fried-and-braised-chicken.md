@@ -42,7 +42,7 @@ Si lo acompaña con un cuenco de arroz, tendrá una comida completa. También pu
 
 ## Cuándo ir
 
-Las franjas con más gente son la comida (aproximadamente de 11:30 a.m.–1:30 p.m.) y la cena (de 6–8 p.m.). Sobre todo se llena los fines de semana y en las temporadas altas de Sokcho, que son el verano de playa (July–August) y la avalancha de visitantes que llega con el follaje otoñal al cercano Parque Nacional de Seoraksan (October). Si tiene un horario flexible, intente comer temprano o tarde un día laborable para evitar las esperas más largas.
+Las franjas con más gente son la comida (aproximadamente de 11:30 a.m.–1:30 p.m.) y la cena (de 6–8 p.m.). Sobre todo se llena los fines de semana y en las temporadas altas de Sokcho, que son el verano de playa (julio y agosto) y la avalancha de visitantes que llega con el follaje otoñal al cercano Parque Nacional de Seoraksan (octubre). Si tiene un horario flexible, intente comer temprano o tarde un día laborable para evitar las esperas más largas.
 
 El invierno y el principio de la primavera suelen ser más tranquilos en los restaurantes de Sokcho en general. Es buen momento para probar locales populares como este sin hacer una cola larga.
 

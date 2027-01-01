@@ -7,7 +7,7 @@ description: 'La gira SYNK: COMPLÆXITY World Tour de aespa llega a Milán el 29
 quickAnswer: 'La gira SYNK: COMPLÆXITY World Tour de aespa llega a Milán el viernes 29 de enero de 2027 a las 20:00, en el Unipol Dome de Santa Giulia. Es el primer concierto del grupo en Italia y los puntos de venta oficiales son Ticketmaster y TicketOne. Tome la línea amarilla M3 del metro o el tren hasta Milano Rogoredo y, desde allí, el autobús lanzadera del concierto o camine unos 25 minutos hasta el pabellón. Conviene ir preparado, porque a finales de enero las noches milanesas son frías.'
 faq:
   - q: ¿Cuándo y dónde actúa aespa en Milán?
-    a: El viernes 29 de enero de 2027 a las 20:00, en el Unipol Dome. El recinto se encuentra en el barrio de Santa Giulia, en el sureste de Milán, junto a Rogoredo. Será el primer concierto del grupo en Italia.
+    a: El viernes 29 de enero de 2027 a las 20:00, en el Unipol Dome. El recinto se encuentra en el barrio de Santa Giulia, en el sureste de Milán, junto a Rogoredo. Es el primer concierto del grupo en Italia.
   - q: ¿Cómo se llega al Unipol Dome en transporte público?
     a: La línea amarilla M3 del metro lleva directamente desde Milano Centrale y desde Duomo hasta la parada Rogoredo FS. Milano Rogoredo es también una estación de ferrocarril donde paran los Frecciarossa, los Italo y los trenes de cercanías de las líneas S. Desde allí hay unos 25 minutos a pie hasta el pabellón.
   - q: ¿Cómo es el Unipol Dome?
@@ -20,7 +20,7 @@ faq:
 
 ## La primera noche de aespa en Italia
 
-El 29 de enero de 2027 a las 20:00, aespa actuará por primera vez en Italia. Con la gira SYNK: COMPLÆXITY, las cuatro integrantes del grupo de SM Entertainment (Karina, Giselle, Winter y Ningning) llegan al Unipol Dome de Milán para ofrecer una única fecha. Cuando un grupo se estrena en un país, su fandom, MY, suele acudir desde lugares muy alejados de Lombardía. Es de esperar que haya fans llegados de Turín, Bolonia y Roma, y también de la vecina Suiza.
+El 29 de enero de 2027 a las 20:00, aespa actúa por primera vez en Italia. Con la gira SYNK: COMPLÆXITY, las cuatro integrantes del grupo de SM Entertainment (Karina, Giselle, Winter y Ningning) llegan al Unipol Dome de Milán para ofrecer una única fecha. Cuando un grupo se estrena en un país, su fandom, MY, suele acudir desde lugares muy alejados de Lombardía. Es de esperar que haya fans llegados de Turín, Bolonia y Roma, y también de la vecina Suiza.
 
 ## El pabellón de Santa Giulia
 

@@ -3,8 +3,8 @@ lang: zh
 slug: bangkok-david-byrne-live-in-bangkok
 srcHash: '618ddb6bdc15'
 title: 大卫·伯恩曼谷演出须知（曼谷）
-description: 前"传声头像"（Talking Heads）主唱大卫·伯恩（David Byrne）原定于2026年8月10日（星期一）在曼谷UOB Live举办演出。
-quickAnswer: 前"传声头像"主唱大卫·伯恩原定于2026年8月10日（星期一）在曼谷UOB Live登台演出。场馆位于素坤逸路（Sukhumvit Road）Emsphere商场顶部，有空中步道直通BTS澎蓬站（Phrom Phong）。
+description: 前"传声头像"（Talking Heads）主唱大卫·伯恩（David Byrne）于2026年8月10日（星期一）在曼谷UOB Live举办演出。
+quickAnswer: 前"传声头像"主唱大卫·伯恩于2026年8月10日（星期一）在曼谷UOB Live登台演出。场馆位于素坤逸路（Sukhumvit Road）Emsphere商场顶部，有空中步道直通BTS澎蓬站（Phrom Phong）。
 faq:
   - q: 2026年8月10日大卫·伯恩曼谷演出的日期确定吗？
     a: 2026年8月10日是UOB Live官方公布的曼谷演出日期，消息来源于场馆官方渠道以及大卫·伯恩官方巡演行程表。
@@ -26,7 +26,7 @@ faq:
 
 ## 核心信息：时间与场地
 
-演出原定于**2026年8月10日**（星期一）在**UOB Live**举行，是伯恩“Who Is the Sky?”巡演中的一站。UOB Live是专为演出打造的音乐厅，位于**Emsphere**商场顶部，这家商场于2023年12月在素坤逸路开业。全站立时最多可容纳6000人。
+演出于**2026年8月10日**（星期一）在**UOB Live**举行，是伯恩“Who Is the Sky?”巡演中的一站。UOB Live是专为演出打造的音乐厅，位于**Emsphere**商场顶部，这家商场于2023年12月在素坤逸路开业。全站立时最多可容纳6000人。
 
 ## 如何前往UOB Live
 

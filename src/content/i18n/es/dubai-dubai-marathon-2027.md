@@ -4,7 +4,7 @@ slug: dubai-dubai-marathon-2027
 srcHash: '3038a4d63eed'
 title: 'Maratón de Dubái 2027: fechas, inscripciones y lugar de salida (Dubái)'
 description: La fecha del Maratón de Dubái 2027 es el domingo 17 de enero de 2027, con salida en la avenida Umm Suqeim (Umm Suqeim Road) de Dubái.
-quickAnswer: El domingo 17 de enero de 2027 es la fecha del Maratón de Dubái 2027, cuya salida se sitúa en la avenida Umm Suqeim (Umm Suqeim Road). Será la 26.ª edición de una prueba que ostenta una etiqueta de World Athletics. El maratón sale a las 6:30, antes de que abra el metro a las 8:00 los domingos, así que ve en taxi o en coche. Los dorsales deben recogerse entre el 13 y el 16 de enero.
+quickAnswer: El domingo 17 de enero de 2027 es la fecha del Maratón de Dubái 2027, cuya salida se sitúa en la avenida Umm Suqeim (Umm Suqeim Road). Es la 26.ª edición de una prueba que ostenta una etiqueta de World Athletics. El maratón sale a las 6:30, antes de que abra el metro a las 8:00 los domingos, así que ve en taxi o en coche. Los dorsales deben recogerse entre el 13 y el 16 de enero.
 faq:
   - q: ¿Cuándo se celebra el Maratón de Dubái 2027?
     a: El domingo 17 de enero de 2027. Se trata de la 26.ª edición de la carrera. La salida del maratón de élite es a las 5:45, la del maratón popular a las 6:30, la de los 10 km a las 8:00 y la de la carrera recreativa de 4 km a las 10:00.

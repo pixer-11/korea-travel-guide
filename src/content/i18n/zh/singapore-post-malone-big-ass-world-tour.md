@@ -3,8 +3,8 @@ lang: zh
 slug: singapore-post-malone-big-ass-world-tour
 srcHash: '9755d68477c8'
 title: Post Malone“BIG ASS”世界巡演须知（新加坡站）
-description: Post Malone的“BIG ASS”世界巡演新加坡站原定于2026年9月25日在新加坡国家体育场举行，Don Toliver担任暖场嘉宾。
-quickAnswer: Post Malone的“BIG ASS”世界巡演新加坡站原定于2026年9月25日在新加坡国家体育场举行，由Don Toliver担任暖场嘉宾。继2023年新加坡一级方程式大奖赛（F1 Singapore Grand Prix）演唱会周末的嘉宾表演之后，这场演出被宣传为他在新加坡首次真正意义上的个人专场演出。加冷（Kallang）／体育场一带可通过环线（Circle Line）体育场站（Stadium MRT）抵达，门票当时通过新加坡Ticketmaster和新加坡体育城（Singapore Sports Hub）官网发售。
+description: Post Malone的“BIG ASS”世界巡演新加坡站于2026年9月25日在新加坡国家体育场举行，Don Toliver担任暖场嘉宾。
+quickAnswer: Post Malone的“BIG ASS”世界巡演新加坡站于2026年9月25日在新加坡国家体育场举行，由Don Toliver担任暖场嘉宾。继2023年新加坡一级方程式大奖赛（F1 Singapore Grand Prix）演唱会周末的嘉宾表演之后，这场演出被宣传为他在新加坡首次真正意义上的个人专场演出。加冷（Kallang）／体育场一带可通过环线（Circle Line）体育场站（Stadium MRT）抵达，门票当时通过新加坡Ticketmaster和新加坡体育城（Singapore Sports Hub）官网发售。
 faq:
   - q: 演唱会具体在哪里举行？
     a: 演出地点是位于The Kallang园区（原新加坡体育城）内的新加坡国家体育场，可从环线体育场站（Stadium MRT）直接步行抵达。

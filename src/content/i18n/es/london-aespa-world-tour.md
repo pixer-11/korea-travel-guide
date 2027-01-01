@@ -3,8 +3,8 @@ lang: es
 slug: london-aespa-world-tour
 srcHash: '114b040c21f3'
 title: 'Gira mundial de aespa: fechas, entradas y recinto (Londres)'
-description: La gira mundial de aespa llega a Londres el sábado 16 January 2027 con un concierto en el pabellón The O2, en la península de Greenwich. Las entradas se venden a través de los canales autorizados del recinto.
-quickAnswer: La gira mundial de aespa llega a Londres el sábado 16 January 2027 con un concierto en el pabellón The O2, en la península de Greenwich. Las entradas se venden a través de los canales autorizados del recinto. Para llegar al recinto, cruce la plaza desde la estación de North Greenwich, de la línea Jubilee, que utiliza la mayoría del público.
+description: La gira mundial de aespa llega a Londres el sábado 16 de enero de 2027 con un concierto en el pabellón The O2, en la península de Greenwich. Las entradas se venden a través de los canales autorizados del recinto.
+quickAnswer: La gira mundial de aespa llega a Londres el sábado 16 de enero de 2027 con un concierto en el pabellón The O2, en la península de Greenwich. Las entradas se venden a través de los canales autorizados del recinto. Para llegar al recinto, cruce la plaza desde la estación de North Greenwich, de la línea Jubilee, que utiliza la mayoría del público.
 faq:
   - q: ¿Cuándo y dónde actúa aespa en Londres dentro de su gira mundial?
     a: El concierto de aespa es el sábado 16 de enero de 2027 en el pabellón The O2, situado en la península de Greenwich, al sureste de Londres. La apertura de puertas es a las 18:30.
@@ -22,7 +22,7 @@ faq:
 
 Vista desde fuera, The O2 no parece un pabellón. Más bien recuerda a una enorme carpa blanca sujeta a orillas del Támesis por doce mástiles amarillos, en un meandro del río frente a Canary Wharf. Bajo esa carpa se esconden la sala de conciertos y toda una calle interior de restaurantes y bares.
 
-La cita de la gira mundial de aespa en esa sala es el sábado 16 de enero de 2027. La apertura de puertas es a las 18:30. Karina, Giselle, Winter y Ningning forman este grupo de SM Entertainment, que debutó en November 2020 con «Black Mamba» y fue definiendo su sonido con temas como «Next Level», «Savage», «Supernova» y «Whiplash». Sus seguidores se hacen llamar MY, y en noche de concierto invaden la península.
+La cita de la gira mundial de aespa en esa sala es el sábado 16 de enero de 2027. La apertura de puertas es a las 18:30. Karina, Giselle, Winter y Ningning forman este grupo de SM Entertainment, que debutó en noviembre de 2020 con «Black Mamba» y fue definiendo su sonido con temas como «Next Level», «Savage», «Supernova» y «Whiplash». Sus seguidores se hacen llamar MY, y en noche de concierto invaden la península.
 
 ## Cómo llegar a la península de Greenwich
 

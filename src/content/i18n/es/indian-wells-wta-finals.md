@@ -3,8 +3,8 @@ lang: es
 slug: indian-wells-wta-finals
 srcHash: 'b31abb626038'
 title: 'WTA Finals en Indian Wells: fechas, entradas y sede'
-description: Las WTA Finals 2026 se disputarán del 8 al 15 de noviembre de 2026 en el Indian Wells Tennis Garden, en el valle de Coachella (California). Las entradas se venden por sesión.
-quickAnswer: Del 8 al 15 de noviembre de 2026, el Indian Wells Tennis Garden, situado en el valle de Coachella (California), acogerá las WTA Finals 2026, cuyas entradas se venden por sesión. Este campeonato de final de temporada del circuito femenino reúne a las ocho mejores jugadoras individuales y a las ocho mejores parejas de dobles del año. El torneo debía celebrarse en Riad, pero se trasladó aquí por motivos de seguridad.
+description: Las WTA Finals 2026 se disputan del 8 al 15 de noviembre de 2026 en el Indian Wells Tennis Garden, en el valle de Coachella (California). Las entradas se venden por sesión.
+quickAnswer: Del 8 al 15 de noviembre de 2026, el Indian Wells Tennis Garden, situado en el valle de Coachella (California), acoge las WTA Finals 2026, cuyas entradas se venden por sesión. Este campeonato de final de temporada del circuito femenino reúne a las ocho mejores jugadoras individuales y a las ocho mejores parejas de dobles del año. El torneo debía celebrarse en Riad, pero se trasladó aquí por motivos de seguridad.
 faq:
   - q: ¿Cuándo y dónde se celebran las WTA Finals 2026?
     a: Del 8 al 15 de noviembre de 2026 en el Indian Wells Tennis Garden, situado en Indian Wells (California). El torneo se trasladó allí desde Riad por motivos de seguridad.
