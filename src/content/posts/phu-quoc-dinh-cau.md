@@ -25,11 +25,11 @@ gallery:
 place:
   id: ChIJn_OoioaMpzER6LmKuuTHasY
   name: Dinh Cậu
-  address: 'Khu phố 2, Kiên Giang 92500, Vietnam'
+  address: Khu phố 2, Phú Quốc, An Giang 92500, Vietnam
+  addressSource: https://phuquoc.angiang.gov.vn/
   rating: 4.5
   userRatingsTotal: 3814
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=14297459752237185512&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=14297459752237185512&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 10.217206599999999
   lng: 103.956442
@@ -60,7 +60,7 @@ place:
       - 18
       - 19
     venueId: ven_597361485475754b6d4c3652457a704d616f696f4f5f6e4a496843
-  phone: '+84 332 763 544'
+  phone: +84 332 763 544
 tags:
   - phu quoc
   - historic site

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: cologne-ntx-2027-europe-tour-x-connect-cologne
-srcHash: 'd3cef677ebc6'
+srcHash: '2dc1600c82b3'
 title: NTX 2027欧洲巡演X:CONNECT科隆站：日期、门票与场馆（科隆）
 description: NTX 2027欧洲巡演X:CONNECT科隆站的演出日期为2027年1月15日，场馆是位于科隆城北的演出场地Kantine。
 quickAnswer: NTX 2027欧洲巡演X:CONNECT科隆站的演出日期为2027年1月15日，场馆是位于科隆城北的演出场地Kantine。这支韩国流行男团的X:Connect欧洲巡演在德国设有两站，科隆是其中之一，另一站在慕尼黑。入场时间为晚上7点，开演时间为晚上7点30分。
@@ -34,7 +34,7 @@ Kantine位于Neusser Landstraße，在市中心以北，远离老城（Altstadt�
 
 ## 一月前往城北
 
-大多数游客从紧邻大教堂的科隆总火车站（Köln Hauptbahnhof）下车。从布鲁塞尔、阿姆斯特丹、法兰克福和柏林开来的ICE高速列车以及大力士（Thalys）/欧洲之星（Eurostar）列车都在此停靠。
+大多数游客从紧邻大教堂的科隆总火车站（Köln Hauptbahnhof）下车。从布鲁塞尔、阿姆斯特丹、法兰克福和柏林开来的ICE高速列车以及欧洲之星（Eurostar）列车都在此停靠。
 
 从市中心出发，有科隆交通公司（KVB）的有轨电车和公交车向北开往尼佩斯（Nippes）和尼尔（Niehl）方向。KVB行程规划工具和德铁的DB Navigator应用都能查到前往Neusser Landstraße的路线。几点实用信息：
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cologne-ntx-2027-europe-tour-x-connect-cologne
-srcHash: 'd3cef677ebc6'
+srcHash: '2dc1600c82b3'
 title: 'NTX 2027 Europe Tour X:CONNECT - Cologne: fechas, entradas y recinto (Colonia)'
 description: El concierto NTX 2027 Europe Tour X:CONNECT - Cologne es el 15 de enero de 2027 en Kantine, una sala de conciertos situada en el norte de Colonia.
 quickAnswer: El concierto NTX 2027 Europe Tour X:CONNECT - Cologne es el 15 de enero de 2027 en Kantine, una sala de conciertos situada en el norte de Colonia. Es una de las dos paradas alemanas de la gira europea X:Connect de este grupo masculino de K-pop; la otra ciudad alemana del recorrido es Múnich. La apertura de puertas es a las 19:00 y el inicio del concierto, a las 19:30.
@@ -34,7 +34,7 @@ Conviene tener presente que se trata de una sala de conciertos, no de un teatro.
 
 ## Cómo llegar a la zona norte en enero
 
-La mayoría de los visitantes llega a la estación central de Colonia (Köln Hauptbahnhof), situada justo al lado de la catedral. Allí paran los trenes ICE y Thalys/Eurostar procedentes de Bruselas, Ámsterdam, Fráncfort y Berlín.
+La mayoría de los visitantes llega a la estación central de Colonia (Köln Hauptbahnhof), situada justo al lado de la catedral. Allí paran los trenes ICE y Eurostar procedentes de Bruselas, Ámsterdam, Fráncfort y Berlín.
 
 Desde el centro, los tranvías y autobuses de la KVB circulan hacia el norte, en dirección a Nippes y Niehl. Tanto el planificador de rutas de la KVB como la aplicación DB Navigator muestran el trayecto hasta la Neusser Landstraße. Algunos datos prácticos:
 

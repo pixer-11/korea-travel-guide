@@ -43,7 +43,7 @@ draft: false
 eventOrganizer:
   name: Q:U Entertainment
   url: https://www.qu-entertainment.com
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## A club-sized night for NTX in Cologne
@@ -62,7 +62,7 @@ Expect a concert hall and not a theatre. VIP packages and fan-event add-ons requ
 
 ## Getting to the north side in January
 
-Most visitors arrive at Köln Hauptbahnhof, the main station right beside the cathedral. ICE and Thalys/Eurostar trains from Brussels, Amsterdam, Frankfurt and Berlin stop there.
+Most visitors arrive at Köln Hauptbahnhof, the main station right beside the cathedral. ICE and Eurostar trains from Brussels, Amsterdam, Frankfurt and Berlin stop there.
 
 From the centre, KVB trams and buses run north towards Nippes and Niehl. The KVB journey planner and the DB Navigator app both show the route to Neusser Landstraße. Some practical points:
 

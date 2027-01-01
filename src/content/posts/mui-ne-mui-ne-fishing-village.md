@@ -15,11 +15,11 @@ gallery: []
 place:
   id: ChIJCV30U8mPdjERU-pbq4g5q34
   name: Mui Ne Fishing Village
-  address: 'Huỳnh Thúc Kháng, Mũi Né, Bình Thuận, Vietnam'
+  address: Huỳnh Thúc Kháng, Mũi Né, Lâm Đồng, Vietnam
+  addressSource: https://muine.lamdong.gov.vn/
   rating: 4
   userRatingsTotal: 3620
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=9127452328949705299&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=9127452328949705299&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 10.9410098
   lng: 108.27912669999999

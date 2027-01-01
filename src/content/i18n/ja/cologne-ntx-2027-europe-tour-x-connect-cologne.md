@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: cologne-ntx-2027-europe-tour-x-connect-cologne
-srcHash: 'd3cef677ebc6'
+srcHash: '2dc1600c82b3'
 title: NTX 2027 Europe Tour X:CONNECT ケルン公演の日程・チケット・会場ガイド（ケルン）
 description: NTX 2027 Europe Tour X:CONNECT のケルン公演は2027年1月15日です。会場はケルン市北部のライブハウス、カンティーネ（Kantine）です。
 quickAnswer: NTX 2027 Europe Tour X:CONNECT のケルン公演は2027年1月15日です。会場はケルン市北部にあるライブハウス、カンティーネ（Kantine）です。K-POPボーイズグループNTXのヨーロッパツアー「X:Connect」では、ドイツ国内の公演地がケルンとミュンヘンの2都市です。開場は午後7時、開演は午後7時30分です。
@@ -34,7 +34,7 @@ NTXはK-POPのボーイズグループです。「2027 Europe Tour X:Connect」�
 
 ## 1月の北部エリアへのアクセス
 
-ほとんどの人は、大聖堂のすぐ隣にあるケルン中央駅（Köln Hauptbahnhof）に到着します。ブリュッセル、アムステルダム、フランクフルト、ベルリンからのICEやタリス／ユーロスターが停車する駅です。
+ほとんどの人は、大聖堂のすぐ隣にあるケルン中央駅（Köln Hauptbahnhof）に到着します。ブリュッセル、アムステルダム、フランクフルト、ベルリンからのICEやユーロスターが停車する駅です。
 
 中心部からは、ニッペスやニール方面へ北上するKVBの路面電車とバスが出ています。ノイサー・ラントシュトラーセまでの経路は、KVBの乗換案内でもDB Navigatorアプリでも調べられます。押さえておきたい点は次のとおりです。
 
