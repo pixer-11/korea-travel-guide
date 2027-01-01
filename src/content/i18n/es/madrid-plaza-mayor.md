@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: madrid-plaza-mayor
-srcHash: 'e13bb3baebe3'
+srcHash: 'beba7d03815d'
 title: 'Plaza Mayor: Guía de viaje de Madrid'
 description: 'La Plaza Mayor es la gran plaza porticada del siglo XVII de Madrid, en el distrito de Centro, a cinco minutos a pie al suroeste de la Puerta del Sol: merece la pena por su arquitectura y la estatua ecuestre de Felipe III, pero conviene comer en otro sitio, ya que los cafés de los soportales tienen precios pensados para turistas.'
-quickAnswer: 'La Plaza Mayor es la gran plaza porticada del siglo XVII de Madrid, en el distrito de Centro, a cinco minutos a pie al suroeste de la Puerta del Sol: merece la pena por su arquitectura y la estatua ecuestre de Felipe III, pero conviene comer en otro sitio, ya que los cafés de los soportales tienen precios pensados para turistas. Ve a primera hora de la mañana o después del anochecer para verla sin aglomeraciones; al mediodía está abarrotada.'
+quickAnswer: 'La Plaza Mayor es la gran plaza porticada del siglo XVII de Madrid, en el distrito de Centro, a cinco minutos a pie al suroeste de la Puerta del Sol: merece la pena por su arquitectura y la estatua ecuestre de Felipe III, pero conviene comer en otro sitio, ya que los cafés de los soportales tienen precios pensados para turistas. Ve a primera hora de la mañana para verla sin aglomeraciones; a primera hora de la tarde está abarrotada, y los fines de semana, hasta bien entrada la noche.'
 faq:
   - q: ¿Cómo se llega a la Plaza Mayor en metro?
     a: Toma la Línea 1, 2 o 3 hasta la estación de Sol y camina unos cinco minutos por la Calle Mayor. Ópera (Líneas 2 y 5) también queda a un paseo corto desde el lado oeste.
   - q: ¿Hay que pagar entrada?
     a: No, la Plaza Mayor es una plaza pública de acceso libre y gratuito en todo momento.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
-    a: Muy temprano por la mañana, hacia las 8-9h, antes de que lleguen los grupos turísticos, o por la noche después de cenar, cuando la plaza está iluminada y hay menos gente. Evita, más o menos, desde el mediodía hasta primera hora de la tarde en fin de semana.
+    a: Muy temprano por la mañana, hacia las 8-9h, antes de que lleguen los grupos turísticos. Entre semana también hay menos gente después de cenar, cuando la plaza está iluminada. Evita los fines de semana desde última hora de la mañana hasta las 23h, más o menos.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Con quince o veinte minutos basta para recorrer los soportales, ver la estatua de Felipe III y admirar la fachada pintada de la Casa de la Panadería.
   - q: ¿Conviene comer en los cafés de la plaza?
@@ -40,7 +40,7 @@ La plaza ha tenido muchas caras a lo largo de los siglos: acogió corridas de to
 
 Es una de las plazas más visitadas de España, y se nota desde media mañana hasta primera hora de la tarde, cuando los grupos turísticos y los artistas callejeros llenan el espacio central y no queda un banco libre. Ve a las 8 o las 9 de la mañana y tendrás casi para ti solo los soportales y la estatua, con una luz suave y rasante sobre las fachadas de ladrillo.
 
-La tarde-noche también funciona: después de cenar, cuando los excursionistas de un día ya se han marchado, la plaza se ilumina desde los balcones y los frescos de la Casa de la Panadería resplandecen bajo los focos. Diciembre trae un gran mercado navideño que llena la plaza de casetas de madera con adornos y castañas asadas, algo que merece la pena ver aunque haya que asumir las aglomeraciones que trae consigo.
+Entre semana, la noche también funciona: después de cenar, cuando los excursionistas de un día ya se han marchado, la plaza se ilumina desde los balcones y los frescos de la Casa de la Panadería resplandecen bajo los focos. Diciembre trae un gran mercado navideño que llena la plaza de casetas de madera con adornos y castañas asadas, algo que merece la pena ver aunque haya que asumir las aglomeraciones que trae consigo.
 
 ## Cómo visitarla como un local
 
@@ -48,4 +48,4 @@ Esta plaza está de lleno en el circuito turístico, así que el truco local est
 
 Haz lo mismo: trata la plaza como una parada de cinco o diez minutos para hacer fotos y ver la estatua, y luego sigue caminando para comer y beber donde los precios bajan y las raciones mejoran. Si te sientas a tomar un café bajo los arcos, hoy en día casi todos aceptan tarjeta, aunque no se espera propina como en Estados Unidos: basta con redondear la cuenta o dejar el cambio.
 
-El error más habitual de los visitantes es llegar a la 1 o las 2 de la tarde esperando contemplar la arquitectura con tranquilidad; esa es la hora punta de los autobuses turísticos. Ve mejor a primera hora de luz o después de cenar, y date entre quince y veinte minutos, no más, antes de seguir hacia las calles más antiguas y estrechas de alrededor de la Cava de San Miguel.
+El error más habitual de los visitantes es llegar a la 1 o las 2 de la tarde esperando contemplar la arquitectura con tranquilidad; esa es la hora punta de los autobuses turísticos. Ve mejor a primera hora de luz, o después de cenar si es entre semana, y date entre quince y veinte minutos, no más, antes de seguir hacia las calles más antiguas y estrechas de alrededor de la Cava de San Miguel.

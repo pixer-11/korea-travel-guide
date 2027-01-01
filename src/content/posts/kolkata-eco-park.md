@@ -47,10 +47,15 @@ place:
     - 'Friday: 11:00 AM – 7:30 PM'
     - 'Saturday: 11:00 AM – 7:30 PM'
     - 'Sunday: 11:00 AM – 7:30 PM'
+  busyness:
+    updated: '2027-01-01'
+    weekdayBusy: [17, 18]
+    weekendBusy: [14, 15, 16, 17, 18]
+    venueId: 'ven_49764b4c44707a7266655a526f6a4131526b34717331624a496843'
 tags:
   - kolkata
   - park
-quickAnswer: 'Eco Park (officially Prakriti Tirtha) in New Town is Kolkata''s biggest urban park: a 480-acre spread of lakes, gardens, boating and cycling trails, plus mini replicas of world landmarks. General admission runs from 11am to 7:30pm Tuesday to Sunday, with a separate morning walk for members every day. Go right at opening or after 6pm to dodge the thickest weekend crowds.'
+quickAnswer: 'Eco Park (officially Prakriti Tirtha) in New Town is Kolkata''s biggest urban park: a 480-acre spread of lakes, gardens, boating and cycling trails, plus mini replicas of world landmarks. General admission runs from 11am to 7:30pm Tuesday to Sunday, with a separate morning walk for members every day. Go right at opening to dodge the thickest weekend crowds.'
 faq:
   - q: Is Eco Park open on Mondays?
     a: It's closed to general visitors on Mondays and open from 11am to 7:30pm Tuesday to Sunday. The separate morning walk for members runs daily, including Mondays, from 6am to 8am in summer and from 6:30am to 8:30am in winter.
@@ -59,12 +64,12 @@ faq:
   - q: How long should I plan for a visit?
     a: Two to three hours covers the main lake and gardens; budget closer to four hours if you want boating, cycling, and the Seven Wonders replicas too.
   - q: When is it least crowded?
-    a: Weekdays shortly after the 11:00 AM opening are calmer than weekends, which get busy especially after 4pm.
+    a: Weekdays shortly after the 11:00 AM opening are calmer than weekends, which get busy from about 2pm.
   - q: Are boating and cycling included in the entry ticket?
     a: No, boating, cycling, and access to the Seven Wonders section usually carry separate charges on top of the base entry fee, so carry extra cash or a payment card.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## Why Eco Park is worth the trip
@@ -109,7 +114,7 @@ Winter (November to February) is peak season in Kolkata generally, and Eco Park 
 
 Eco Park pulls enormous weekend crowds, so if you want breathing room, come right at opening on a weekday.
 
-Weekends after 4pm get dense, especially near the main lake and Seven Wonders section. Try to finish those before the evening rush builds.
+Weekends get dense from about 2pm, especially near the main lake and Seven Wonders section. Try to finish those before the evening rush builds.
 
 A few practical notes:
 

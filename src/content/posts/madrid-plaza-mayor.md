@@ -29,32 +29,28 @@ place:
   businessStatus: OPERATIONAL
   lat: 40.415510999999995
   lng: -3.7074008999999997
+  busyness:
+    updated: '2027-01-01'
+    weekdayQuiet: [7, 8, 9]
+    weekdayBusy: [13, 14, 15, 18, 19]
+    weekendQuiet: [7, 8, 9]
+    weekendBusy: [11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+    venueId: 'ven_6b6b703851564152674248523067516f3433313635585a4a496843'
 tags:
   - madrid
   - top attraction
-quickAnswer: Plaza Mayor is Madrid's grand 17th-century arcaded square in the Centro district, a five-minute walk southwest of Puerta del Sol. Come for the architecture and the equestrian statue of Philip III, but eat elsewhere, since the arcade cafés are priced for tourists. Arrive early morning or after dark to see it without the crowds; midday is packed.
+quickAnswer: Plaza Mayor is Madrid's grand 17th-century arcaded square in the Centro district, a five-minute walk southwest of Puerta del Sol. Come for the architecture and the equestrian statue of Philip III, but eat elsewhere, since the arcade cafés are priced for tourists. Arrive in the early morning to see it without the crowds; it's packed in the early afternoon, and at weekends until late in the evening.
 faq:
   - q: How do I get to Plaza Mayor by metro?
-    a: >-
-      Take Line 1, 2, or 3 to Sol station, then walk about five minutes down
-      Calle Mayor. Ópera (Lines 2 and 5) is a similarly short walk from the west
-      side.
+    a: Take Line 1, 2, or 3 to Sol station, then walk about five minutes down Calle Mayor. Ópera (Lines 2 and 5) is a similarly short walk from the west side.
   - q: Is there an entry fee?
-    a: 'No, Plaza Mayor is a public square with free, open access at all times.'
+    a: No, Plaza Mayor is a public square with free, open access at all times.
   - q: When is the quietest time to visit?
-    a: >-
-      Early morning, around 8-9am, before tour groups arrive, or after dinner in
-      the evening when the plaza is lit up and less crowded. Avoid roughly
-      midday to early evening on weekends.
+    a: Early morning, around 8-9am, before tour groups arrive. On weekdays it also thins out after dinner, when the plaza is lit up. Avoid weekends from late morning until about 11pm.
   - q: How long should I spend there?
-    a: >-
-      Fifteen to twenty minutes is enough to walk the arcade, see the statue of
-      Philip III, and admire the Casa de la Panadería's painted façade.
+    a: Fifteen to twenty minutes is enough to walk the arcade, see the statue of Philip III, and admire the Casa de la Panadería's painted façade.
   - q: Should I eat at the cafés in the plaza?
-    a: >-
-      They're convenient for a coffee but priced for tourists. For better value
-      and food, walk two minutes to Cava Baja's tapas bars or Mercado de San
-      Miguel.
+    a: They're convenient for a coffee but priced for tourists. For better value and food, walk two minutes to Cava Baja's tapas bars or Mercado de San Miguel.
 aiGenerated: true
 draft: false
 updatedDate: '2027-01-01'
@@ -80,7 +76,7 @@ The plaza has worn many faces over the centuries: it hosted bullfights, public e
 
 ## When to go
 
-This is one of the most visited squares in Spain, and it feels it by mid-morning through early evening, when tour groups and street performers fill the open center and every bench is taken. Come at 8 or 9am and you'll largely have the arcade and the statue to yourself, with soft low light raking across the brick façades. Evening works too: after dinner, when the day-trippers have thinned out, the plaza is lit from the balconies and the frescoes on the Casa de la Panadería glow under floodlights.
+This is one of the most visited squares in Spain, and it feels it by mid-morning through early evening, when tour groups and street performers fill the open center and every bench is taken. Come at 8 or 9am and you'll largely have the arcade and the statue to yourself, with soft low light raking across the brick façades. A weekday evening works too: after dinner, when the day-trippers have thinned out, the plaza is lit from the balconies and the frescoes on the Casa de la Panadería glow under floodlights.
 
 December brings a large Christmas market that fills the square with wooden stalls selling ornaments and roasted chestnuts, worth seeing even if you have to accept the crowds that come with it.
 
@@ -90,4 +86,4 @@ This square is squarely on the tourist circuit, so the local move is really abou
 
 If you do sit down for a coffee under the arches, cards are accepted almost everywhere now. Tipping is not expected the way it is in the US, and rounding up or leaving small change is plenty. The single biggest mistake visitors make is arriving at 1 or 2pm expecting a quiet look at the architecture; that's peak tour-bus hour.
 
-Come early in the morning or after dinner instead, and give yourself fifteen to twenty minutes before moving on to the older, narrower streets around Cava de San Miguel.
+Come early in the morning instead, or after dinner on a weekday, and give yourself fifteen to twenty minutes before moving on to the older, narrower streets around Cava de San Miguel.

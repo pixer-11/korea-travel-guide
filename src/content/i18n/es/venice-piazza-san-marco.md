@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: venice-piazza-san-marco
-srcHash: '0a63d1c3b401'
+srcHash: '38e6b4e1b394'
 title: 'Plaza de San Marcos: guía de viaje de Venecia'
 description: La plaza de San Marcos es el gran centro neurálgico de Venecia, flanqueada por la Basílica de San Marcos, el campanario y el Palacio Ducal.
-quickAnswer: La plaza de San Marcos es el gran centro neurálgico de Venecia, flanqueada por la Basílica de San Marcos, el campanario y el Palacio Ducal. Conviene ir temprano (antes de las 9:00) o después de cenar para verla sin aglomeraciones, y reservar medio día para recorrer la plaza, visitar la basílica y subir al campanario. Es llana, de entrada gratuita y se puede llegar a pie desde cualquier punto del centro histórico o en vaporetto hasta las paradas de San Marco.
+quickAnswer: La plaza de San Marcos es el gran centro neurálgico de Venecia, flanqueada por la Basílica de San Marcos, el campanario y el Palacio Ducal. Conviene ir temprano (antes de las 9:00) para verla sin aglomeraciones, y reservar medio día para recorrer la plaza, visitar la basílica y subir al campanario. Es llana, de entrada gratuita y se puede llegar a pie desde cualquier punto del centro histórico o en vaporetto hasta las paradas de San Marco.
 faq:
   - q: ¿Cómo se llega a la plaza de San Marcos?
     a: Tome las líneas de vaporetto 1, 2 o 5.1 hasta San Marco-Vallaresso o San Zaccaria, o camine entre 30 y 40 minutos desde la estación de tren atravesando el centro histórico. No hay acceso en coche ni en autobús en ningún punto del centro de Venecia.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Es gratuita la visita a la plaza de San Marcos?
     a: Recorrer la plaza a pie es gratuito. Para visitar la Basílica de San Marcos, el campanario, el Palacio Ducal y la torre del reloj se necesita entrada. En determinados días entre la primavera y mediados de agosto, quienes visiten Venecia sin pernoctar también deben pagar la tasa municipal de acceso para entrar en el centro histórico entre las 8:30 y las 16:30, salvo que estén exentos.
   - q: ¿Cuál es el mejor momento del día para visitarla?
-    a: Antes de las 9:00 o después de las 19:00 para evitar aglomeraciones; al mediodía, entre las 10:00 y las 16:00, siempre está muy concurrida, especialmente cuando atracan cruceros.
+    a: Antes de las 9:00 para evitar aglomeraciones; desde las 10:00 hasta las 21:00, más o menos, siempre está muy concurrida, especialmente cuando atracan cruceros.
   - q: ¿Qué otros lugares cercanos merece la pena combinar con la visita?
     a: El Puente de los Suspiros, el Museo Correr, el paseo frente al agua del Bacino di San Marco con vistas a la laguna, y las conexiones en vaporetto hacia Murano y Burano están todos a pocos minutos a pie o a un corto trayecto en barco.
 ---
@@ -36,7 +36,7 @@ En el lado sur de la plaza se encuentra el **Palacio Ducal** (Palazzo Ducale), s
 
 ## Cuándo ir
 
-Conviene llegar antes de las 9:00 o después de las 19:00 para disfrutar de la plaza con espacio de sobra; entre las 10:00 y las 16:00, aproximadamente, se llena de excursionistas de un día, sobre todo cuando atracan cruceros. El acqua alta (la subida estacional de la marea que provoca inundaciones) es más frecuente entre el otoño y principios de la primavera, en particular en noviembre y diciembre. Cuando ocurre, se instalan pasarelas elevadas, por lo que rara vez impide la visita. Consulte la previsión antes de ir.
+Conviene llegar antes de las 9:00 para disfrutar de la plaza con espacio de sobra; hacia las 10:00 se llena de excursionistas de un día, sobre todo cuando atracan cruceros, y sigue concurrida hasta las 21:00, más o menos. El acqua alta (la subida estacional de la marea que provoca inundaciones) es más frecuente entre el otoño y principios de la primavera, en particular en noviembre y diciembre. Cuando ocurre, se instalan pasarelas elevadas, por lo que rara vez impide la visita. Consulte la previsión antes de ir.
 
 Finales de primavera (mayo) y principios de otoño (finales de septiembre y octubre) traen un clima más suave y menos aglomeraciones que el verano en plena temporada alta. Las mañanas de invierno, especialmente de diciembre a febrero, pueden estar casi vacías y resultan de una atmósfera preciosa, con la niebla flotando sobre la laguna.
 

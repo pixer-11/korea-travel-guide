@@ -34,6 +34,13 @@ place:
     - 'Friday: 8:30 AM – 7:00 PM'
     - 'Saturday: 8:30 AM – 7:00 PM'
     - 'Sunday: Closed'
+  busyness:
+    updated: '2027-01-01'
+    weekdayQuiet: [9]
+    weekdayBusy: [11, 12, 13, 14, 15, 16, 17]
+    weekendQuiet: [9]
+    weekendBusy: [11, 12, 13, 14, 15, 16, 17]
+    venueId: 'ven_5147796f746757426a357152516879354770595858774a4a496843'
 tags:
   - istanbul
   - hidden gem

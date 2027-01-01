@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kolkata-eco-park
-srcHash: '712ecaec388f'
+srcHash: '42eaa591be4c'
 title: 'Eco Park: Guía de Viaje de Calcuta (4.5★)'
 description: 'Eco Park (oficialmente Prakriti Tirtha), en New Town, es el parque urbano más grande de Calcuta: 190 hectáreas de lagos, jardines, senderos para paseos en bote y ciclismo, además de réplicas en miniatura de monumentos del mundo. 4.5★ (183,580 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'Eco Park (oficialmente Prakriti Tirtha), en New Town, es el parque urbano más grande de Calcuta: 190 hectáreas de lagos, jardines, senderos para paseos en bote y ciclismo, además de réplicas en miniatura de monumentos del mundo. El horario de acceso para el público general es de martes a domingo de 11:00 AM a 7:30 PM, con un horario aparte para el paseo matutino de los socios todos los días. Conviene llegar justo a la apertura o después de las 6pm para evitar las mayores aglomeraciones del fin de semana.'
+quickAnswer: 'Eco Park (oficialmente Prakriti Tirtha), en New Town, es el parque urbano más grande de Calcuta: 190 hectáreas de lagos, jardines, senderos para paseos en bote y ciclismo, además de réplicas en miniatura de monumentos del mundo. El horario de acceso para el público general es de martes a domingo de 11:00 AM a 7:30 PM, con un horario aparte para el paseo matutino de los socios todos los días. Conviene llegar justo a la apertura para evitar las mayores aglomeraciones del fin de semana.'
 faq:
   - q: ¿Eco Park abre los lunes?
     a: Los lunes permanece cerrado al público general y de martes a domingo abre de 11:00 AM a 7:30 PM. Los socios tienen un horario aparte para el paseo matutino todos los días, incluidos los lunes, de 6:00 AM a 8:00 AM en verano y de 6:30 AM a 8:30 AM en invierno.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Con dos o tres horas se recorren el lago principal y los jardines; conviene calcular cerca de cuatro horas si además se quiere pasear en bote, andar en bicicleta y visitar las réplicas de las Siete Maravillas.
   - q: ¿Cuándo hay menos aglomeración?
-    a: Los días laborables, poco después de la apertura de las 11:00 AM, son más tranquilas que los fines de semana, que se llenan especialmente a partir de las 4pm.
+    a: Los días laborables, poco después de la apertura de las 11:00 AM, son más tranquilos que los fines de semana, que se llenan a partir de las 2pm, más o menos.
   - q: ¿El paseo en bote y el ciclismo están incluidos en la entrada?
     a: No; el paseo en bote, el ciclismo y el acceso a la zona de las Siete Maravillas suelen tener un costo aparte, además de la tarifa de entrada básica, así que conviene llevar efectivo extra o una tarjeta de pago.
 ---
@@ -60,7 +60,7 @@ El invierno (de noviembre a febrero) es, en general, la temporada alta en Calcut
 
 Eco Park atrae multitudes enormes los fines de semana, así que quien busque algo de tranquilidad debería ir entre semana, justo a la hora de apertura.
 
-Los fines de semana, después de las 4pm, el parque se satura, especialmente cerca del lago principal y de la sección de las Siete Maravillas; conviene visitar esas zonas antes de que se acumule la multitud del atardecer.
+Los fines de semana, a partir de las 2pm, más o menos, el parque se satura, especialmente cerca del lago principal y de la sección de las Siete Maravillas; conviene visitar esas zonas antes de que se acumule la multitud del atardecer.
 
 Algunas notas prácticas:
 

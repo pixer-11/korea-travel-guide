@@ -32,16 +32,17 @@ place:
   businessStatus: OPERATIONAL
   lat: 45.4341668
   lng: 12.3384717
+  busyness:
+    updated: '2027-01-01'
+    weekdayQuiet: [7, 8]
+    weekdayBusy: [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+    weekendQuiet: [7, 8]
+    weekendBusy: [10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+    venueId: 'ven_49413037614a525f625f4752636b6678657462425259694a496843'
 tags:
   - venice
   - St Marks Square
-quickAnswer: >-
-  Piazza San Marco is Venice's grand central square, framed by St. Mark's
-  Basilica, the Campanile bell tower, and the Doge's Palace. Go early (before
-  9am) or after dinner to see it without crowds, and budget half a day to cover
-  the square, basilica, and a climb up the bell tower. It's flat, free to enter,
-  and reachable on foot from anywhere in the historic center or by vaporetto to
-  the San Marco stops.
+quickAnswer: Piazza San Marco is Venice's grand central square, framed by St. Mark's Basilica, the Campanile bell tower, and the Doge's Palace. Go early (before 9am) to see it without crowds, and budget half a day to cover the square, basilica, and a climb up the bell tower. It's flat, free to enter, and reachable on foot from anywhere in the historic center or by vaporetto to the San Marco stops.
 faq:
   - q: How do I get to Piazza San Marco?
     a: Take vaporetto line 1, 2, or 5.1 to San Marco-Vallaresso or San Zaccaria, or walk 30-40 minutes from the train station through the historic center. There's no car or bus access anywhere in central Venice.
@@ -50,12 +51,12 @@ faq:
   - q: Is Piazza San Marco free to visit?
     a: The square itself is free to walk through. St. Mark's Basilica, the Campanile, the Doge's Palace and the clock tower all need tickets. On certain days between spring and mid-August, day-trippers also have to pay the city's access contribution to enter the historic centre between 8:30am and 4:30pm, unless they are exempt.
   - q: What's the best time of day to visit?
-    a: Before 9am or after 7pm for the fewest crowds; midday (10am-4pm) is consistently packed, especially when cruise ships dock.
+    a: Before 9am for the fewest crowds. From about 10am until 9pm it's consistently busy, especially when cruise ships dock.
   - q: What's nearby worth combining with a visit?
     a: The Bridge of Sighs, Correr Museum, the waterfront Bacino di San Marco for lagoon views, and vaporetto connections to Murano and Burano are all within a few minutes' walk or short boat ride.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-01'
 ---
 
 ## Why go
@@ -76,7 +77,7 @@ On the piazza's south side, the **Doge's Palace** (Palazzo Ducale) was the seat 
 
 ## When to go
 
-Arrive before 9am or after 7pm to see the square with breathing room; midday between roughly 10am and 4pm fills with day-trippers, especially when cruise ships are in port. Acqua alta (seasonal high tide flooding) is most common between autumn and early spring, particularly in November and December. Raised walkways go up when it happens, so it's rarely a dealbreaker. Check the forecast before you go.
+Arrive before 9am to see the square with breathing room; from roughly 10am it fills with day-trippers, especially when cruise ships are in port, and it stays busy until about 9pm. Acqua alta (seasonal high tide flooding) is most common between autumn and early spring, particularly in November and December. Raised walkways go up when it happens, so it's rarely a dealbreaker. Check the forecast before you go.
 
 Late spring (May) and early autumn (late September–October) bring milder weather and thinner crowds than peak summer. Winter mornings, especially December through February, can be near-empty and beautifully atmospheric with mist over the lagoon.
 
