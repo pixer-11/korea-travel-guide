@@ -1071,7 +1071,10 @@
     "milan-galleria-vittorio-emanuele-ii": "1103100502535919908",
     "hamburg-miniatur-wunderland": "1103100502535919909",
     "barcelona-la-pedrera-casa-mila": "1103100502535919910",
-    "florence-piazzale-michelangelo": "1103100502535919912"
+    "florence-piazzale-michelangelo": "1103100502535919912",
+    "berlin-alexanderplatz": "1103100502535953116",
+    "madrid-plaza-mayor": "1103100502535953118",
+    "istanbul-grand-bazaar": "1103100502535953121"
   },
   "magnetPinned": {
     "magnet:itinerary:bangkok-3-days": "1103100502524165822",
@@ -1110,7 +1113,8 @@
     "magnet:itinerary:da-nang-3-days": "1103100502533843665",
     "magnet:itinerary:cairo-3-days": "1103100502534189166",
     "magnet:itinerary:taipei-3-days": "1103100502535381219",
-    "magnet:itinerary:ulaanbaatar-3-days": "1103100502535424756"
+    "magnet:itinerary:ulaanbaatar-3-days": "1103100502535424756",
+    "magnet:itinerary:okinawa-3-days": "1103100502535953112"
   },
   "pinnedAt": {
     "rome-trevi-fountain": "2026-12-28",
@@ -1144,6 +1148,9 @@
     "milan-galleria-vittorio-emanuele-ii": "2026-12-31",
     "hamburg-miniatur-wunderland": "2026-12-31",
     "barcelona-la-pedrera-casa-mila": "2026-12-31",
-    "florence-piazzale-michelangelo": "2026-12-31"
+    "florence-piazzale-michelangelo": "2026-12-31",
+    "berlin-alexanderplatz": "2027-01-01",
+    "madrid-plaza-mayor": "2027-01-01",
+    "istanbul-grand-bazaar": "2027-01-01"
   }
 }
