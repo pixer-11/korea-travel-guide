@@ -10,12 +10,12 @@ eventEndDate: '2026-08-02'
 tags:
   - nonthaburi
   - event
-quickAnswer: F✦FOREVER — the reunited Taiwanese trio of Jerry Yan, Van Ness Wu and Vic Chou (best known as F4 from "Meteor Garden"), with Mayday's Ashin billed as an honorary fourth member — was set for two nights at IMPACT Arena in Nonthaburi on August 1-2, 2026, as part of the group's 1st World Tour. The arena sits inside the IMPACT Muang Thong Thani complex north of central Bangkok, in the Muang Thong Thani/Chaeng Watthana hotel district, with no rail line running directly into it.
+quickAnswer: F✦FOREVER — the reunited Taiwanese trio of Jerry Yan, Van Ness Wu and Vic Chou (best known as F4 from "Meteor Garden"), with Mayday's Ashin billed as an honorary fourth member — was set for two nights at IMPACT Arena in Nonthaburi on August 1-2, 2026, as part of the group's 1st World Tour. The arena sits inside the IMPACT Muang Thong Thani complex north of central Bangkok, in the Muang Thong Thani/Chaeng Watthana hotel district, beside Impact Muang Thong Thani station on a branch of the MRT Pink Line.
 faq:
   - q: When exactly is the F✦FOREVER Bangkok show?
     a: The dates were August 1-2, 2026, two nights at IMPACT Arena in Nonthaburi.
   - q: How do I get to IMPACT Arena from central Bangkok?
-    a: There's no direct rail line into Nonthaburi's IMPACT Muang Thong Thani complex, so most visitors take a taxi or Grab for the whole trip, or for the final leg after riding BTS/MRT toward the city's edge. The journey runs 30-60+ minutes, and longer on concert nights because of traffic.
+    a: Take the MRT Pink Line to Muang Thong Thani and change to its branch line for Impact Muang Thong Thani, which a skybridge links to the complex. Many visitors take a taxi or Grab for the whole trip instead. By road the journey runs 30-60+ minutes, and longer on concert nights because of traffic.
   - q: Who is performing?
     a: The lineup announced F4 members Jerry Yan, Van Ness Wu and Vic Chou as F✦FOREVER, with Mayday's Ashin joining as an honorary fourth member for this leg of the tour. No setlist or special segments were detailed in the announcement.
   - q: How early should I arrive?
@@ -32,6 +32,7 @@ heroImage:
   focus:
     x: 50
     'y': 40
+updatedDate: '2027-01-02'
 ---
 ## Why this stop matters
 
@@ -47,7 +48,7 @@ IMPACT Arena is part of the wider IMPACT Muang Thong Thani complex in Nonthaburi
 
 The most reliable route from central Bangkok is a taxi or ride-hailing app (Grab is widely used in Thailand) directly to IMPACT Arena. The ride takes anywhere from 30 minutes to well over an hour depending on traffic and which part of the city you start from. On concert nights, traffic around Muang Thong Thani backs up significantly and journeys stretch accordingly.
 
-Some visitors combine a BTS or MRT ride toward the northern edge of the city with a taxi for the final stretch, since Nonthaburi itself isn't directly served by a rail line into the IMPACT complex. Either way, the last leg is the slow part of the journey.
+The train avoids that traffic. Ride the BTS Sukhumvit Line to Wat Phra Sri Mahathat or the MRT Purple Line to Nonthaburi Civic Center, change to the Pink Line, and change once more at Muang Thong Thani for the branch line to Impact Muang Thong Thani.
 
 ## What to expect inside
 

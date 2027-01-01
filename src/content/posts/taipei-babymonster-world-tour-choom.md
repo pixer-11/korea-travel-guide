@@ -28,7 +28,7 @@ faq:
   - q: How does entry work for standing tickets?
     a: Standing tickets carry a queue number. Staff call fans in by number blocks, so attendees usually gather on the plaza grouped by number before doors open.
   - q: Where can I eat near Taipei Arena before or after the concert?
-    a: Breeze Nan Jing, across Nanjing East Road, has a food court and cafés. Raohe Street Night Market is three MRT stops east at Songshan Station (G19).
+    a: Breeze Nan Jing, across Nanjing East Road, has a food court and cafés. Raohe Street Night Market is two MRT stops east at Songshan Station (G19).
   - q: Where do fans usually stay for the Taipei shows?
     a: Hotels along Nanjing East Road and around Zhongshan are popular because they sit on the green line, which runs direct to Taipei Arena Station.
 aiGenerated: true
@@ -43,6 +43,7 @@ heroImage:
     'y': 29
     top: 10
     bottom: 47
+updatedDate: '2027-01-02'
 ---
 
 ## Two nights at Taipei Arena
@@ -56,7 +57,7 @@ Taipei Arena is the city's standard indoor stop for K-pop tours. It is a steel-r
 The metro drops you at the venue door. Taipei Arena Station (G17) on the Songshan–Xindian Line sits under the Nanjing East Road and Dunhua North Road intersection, and Exit 2 surfaces beside the arena plaza.
 
 - **From Taipei Main Station:** take the Bannan (blue) Line to Ximen, then the green line east. Allow about 20 minutes.
-- **From Songshan Airport:** take the Wenhu (brown) Line one stop to Nanjing Fuxing, then the green line one stop east.
+- **From Songshan Airport:** take the Wenhu (brown) Line two stops to Nanjing Fuxing, then the green line one stop east.
 - **After the show:** Nanjing Fuxing (G16) and Nanjing Sanmin (G18) are each a short walk away. Many fans walk to one of them rather than queue at Exit 2.
 
 Taxis gather on Dunhua North Road. After a full-house show, though, the metro usually beats them out of the area.
@@ -76,4 +77,4 @@ Seated ticket holders generally show up close to their gate time. Floor crowds t
 
 The arena block has food and shelter without going far. Breeze Nan Jing, the mall directly across Nanjing East Road, has a basement food court and cafés, and it is where many fans wait out the hours before doors.
 
-Raohe Street Night Market is three stops east at Songshan Station (G19). Pepper buns are cooked at the gate by Ciyou Temple, and the market runs late enough for a post-show meal. Hotels along Nanjing East Road and around Zhongshan keep you on the green line for both nights.
+Raohe Street Night Market is two stops east at Songshan Station (G19). Pepper buns are cooked at the gate by Ciyou Temple, and the market runs late enough for a post-show meal. Hotels along Nanjing East Road and around Zhongshan keep you on the green line for both nights.

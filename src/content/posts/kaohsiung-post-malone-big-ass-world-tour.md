@@ -26,7 +26,7 @@ faq:
   - q: Where can I buy tickets?
     a: Tickets for Taiwan stadium shows are typically sold through official local ticketing partners rather than the artist's own site. For a high-demand show like this one, authorized sellers were the only dependable route, and unverified resale listings carried real risk.
   - q: How do I get to Kaohsiung National Stadium?
-    a: The Kaohsiung MRT Red Line runs to Zuoying/Kaohsiung Main Station, which is within walking distance of the stadium. Zuoying is also the city's High Speed Rail stop, so trains from Taipei arrive in the same place.
+    a: The Kaohsiung MRT Red Line stops at World Games Station (R17), a short walk from the stadium. Trains from Taipei arrive at Zuoying, the city's High Speed Rail station, which is one MRT stop to the south.
   - q: Is the venue indoors or outdoors?
     a: Kaohsiung National Stadium is open-air, with a partial solar-panel roof. September evenings in Kaohsiung are warm and humid, with a fair chance of late-summer rain.
   - q: How long should I plan for the night?
@@ -41,6 +41,7 @@ eventPerformer:
   name: Post Malone
   kind: person
 eventFactsAsked: true
+updatedDate: '2027-01-02'
 ---
 ## Why this show matters
 
@@ -61,10 +62,10 @@ It sits in Zuoying District, a short ride from Kaohsiung's high-speed rail hub. 
 Zuoying is Kaohsiung's transport hub, which makes this an easy venue to reach even for first-time visitors.
 
 - **High Speed Rail:** Zuoying HSR Station connects to Taipei in under two hours, and many fans day-trip or overnight from the capital.
-- **Kaohsiung MRT:** Zuoying/Kaohsiung Main Station on the Red Line puts you a walkable distance from the stadium.
-- **From Kaohsiung International Airport:** MRT Red Line direct to Zuoying, roughly 20-25 minutes.
+- **Kaohsiung MRT:** World Games Station (R17) on the Red Line is a short walk from the stadium, one stop north of Zuoying.
+- **From Kaohsiung International Airport:** MRT Red Line direct to World Games, with no change of train.
 
-Station crowding at Zuoying is normal right after doors close and again as a concert lets out, in both directions.
+Station crowding at World Games is normal right after doors close and again as a concert lets out, in both directions.
 
 ## Tickets and confirming details
 

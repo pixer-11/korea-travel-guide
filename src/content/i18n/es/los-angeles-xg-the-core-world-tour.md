@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-angeles-xg-the-core-world-tour
-srcHash: 'bc65d8ae2d6d'
+srcHash: '32c3e8e7275d'
 title: 'XG The Core World Tour en Los Ángeles: fechas, entradas y recinto'
 description: La fecha de Los Ángeles de The Core World Tour de XG es el jueves 5 de noviembre de 2026, en el Crypto.com Arena del centro de la ciudad.
 quickAnswer: La fecha de Los Ángeles de The Core World Tour de XG es el jueves 5 de noviembre de 2026, en el Crypto.com Arena del centro de la ciudad. El recinto está en el 1111 South Figueroa Street, en el barrio de South Park. La estación Pico, con servicio de las líneas A y E del Metro, queda a pocos minutos a pie. El organizador publica los enlaces de venta de entradas en el sitio oficial de XG, y el pabellón vende sus eventos a través de AXS.
@@ -68,7 +68,7 @@ La mercancía oficial suele ser la espera más larga de la noche. En los grandes
 
 Al terminar la noche, la mayor parte del público baja a pie por Figueroa hacia la estación Pico, y los trenes se llenan enseguida. Quienes antes se detienen a tomar algo en L.A. Live suelen encontrar un tren más vacío.
 
-## Una cena japonesa a tres paradas de Metro
+## Una cena japonesa a cuatro paradas de Metro
 
 Antes o después del concierto de un grupo japonés, Little Tokyo es el destino evidente. Desde Pico, basta con tomar la línea A o la E en dirección norte hasta la **estación Little Tokyo/Arts District**. Desde la apertura del Regional Connector, el trayecto es directo y sin transbordos.
 

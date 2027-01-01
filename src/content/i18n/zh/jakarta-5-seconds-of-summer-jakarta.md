@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: jakarta-5-seconds-of-summer-jakarta
-srcHash: 'c10ce2f2afac'
+srcHash: '656581222efe'
 title: 5 Seconds of Summer雅加达演唱会：日期、门票与场馆（雅加达）
 description: 作为这支澳大利亚乐队亚洲巡演的一站，5 Seconds of Summer雅加达演唱会的日程为2026年11月14日，地点为印尼体育馆（Indonesia Arena）。
 quickAnswer: 5 Seconds of Summer亚洲巡演雅加达站的日程为2026年11月14日，场地是印尼体育馆（Indonesia Arena）。场馆位于雅加达中区塞纳扬（Senayan）的朋加诺体育中心（Gelora Bung Karno，简称GBK）内。演出当晚GBK周边道路拥堵严重，乘MRT到Istora Mandiri站是最稳妥的交通方式。
@@ -9,7 +9,7 @@ faq:
   - q: 5 Seconds of Summer雅加达演唱会的时间和地点是？
     a: 作为亚洲巡演的一站，乐队雅加达站的演出日期为2026年11月14日，地点为印尼体育馆。场馆位于雅加达中区塞纳扬的朋加诺体育中心（GBK）内。
   - q: 离印尼体育馆最近的MRT站是哪一站？
-    a: 最近的是雅加达MRT南北线的Istora Mandiri站。往北一站的Senayan站同样可以步行抵达。TransJakarta 1号走廊的公交车也在Senayan Bank Jakarta站（原Gelora Bung Karno站）停靠。
+    a: 最近的是雅加达MRT南北线的Istora Mandiri站。往南一站的Senayan站同样可以步行抵达。TransJakarta 1号走廊的公交车也在Senayan Bank Jakarta站（原Gelora Bung Karno站）停靠。
   - q: 印尼体育馆有多大？
     a: 场馆可容纳约16,000人。它于2023年为国际篮联篮球世界杯而启用，是一座配有空调的室内场馆，看台呈陡峭的阶梯状环绕中央场地。
   - q: GBK附近哪里可以吃饭和住宿？
@@ -36,7 +36,7 @@ GBK是一片适合步行的大型园区，林荫小道、跑道和各类体育�
 
 在雅加达，最容易毁掉演出之夜的就是交通。每逢大型活动散场，GBK周边的道路，包括苏迪曼大道（Jalan Sudirman）和亚非大道（Jalan Asia Afrika），都会堵得寸步难行。所以大多数歌迷都选择搭地铁。
 
-- **雅加达MRT（南北线）**：离GBK园区最近的是Istora Mandiri站。往北一站的Senayan站也能步行到达。
+- **雅加达MRT（南北线）**：离GBK园区最近的是Istora Mandiri站。往南一站的Senayan站也能步行到达。
 - **TransJakarta**：1号走廊的公交车沿苏迪曼大道行驶，在Senayan Bank Jakarta站（原Gelora Bung Karno站）停靠。
 - **Gojek和Grab**：两者都能用，但演出结束后，GBK指定上车点会排起汽车和摩托车的长队。不少歌迷会先步行几个街区再叫车。
 

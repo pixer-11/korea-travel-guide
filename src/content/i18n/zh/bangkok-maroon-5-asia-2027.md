@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bangkok-maroon-5-asia-2027
-srcHash: '3ebf01543944'
+srcHash: '02026bea288e'
 title: 魔力红（Maroon 5）2027亚洲巡演曼谷站：日期、门票与场馆
 description: 魔力红2027亚洲巡演曼谷站只有一场，日期为2027年2月9日，场馆为IMPACT Arena。场馆位于曼谷城外暖武里府的蒙通他尼（Muang Thong Thani）。
 quickAnswer: 魔力红（Maroon 5）2027亚洲巡演曼谷站只有一场，日期为2027年2月9日，场馆为IMPACT Arena。场馆位于曼谷城外暖武里府的蒙通他尼（Muang Thong Thani）。本场演出由Live Nation Tero主办。门票只在ticketmaster.co.th以电子票形式发售，需要先注册账号。
@@ -11,7 +11,7 @@ faq:
   - q: 魔力红曼谷站的官方门票在哪里出售？
     a: 门票只在ticketmaster.co.th发售，需要先注册账号。发放的是电子票，没有纸质票，ThaiTicketMajor的售票点也不卖这场演出。主办方Live Nation Tero的网站livenationtero.co.th上有购票链接。
   - q: 怎样前往IMPACT Arena？
-    a: 大多数歌迷乘坐Grab、出租车或包车前往蒙通他尼的IMPACT会展中心。从公共交通出发的路线，IMPACT官网上有详细说明。
+    a: 大多数歌迷乘坐Grab、出租车或包车前往蒙通他尼的IMPACT会展中心。坐轨道交通的话，乘MRT粉线到蒙通他尼站，换乘支线到Impact Muang Thong Thani站，车站有天桥连接会展中心。
   - q: 去IMPACT Arena看演出，歌迷一般住在哪里？
     a: 不少外地歌迷会选择IMPACT会展中心周边的酒店，比如诺富特（Novotel）。这样散场后就不用深夜长途奔波回曼谷市中心了。
   - q: 曼谷2月的天气怎么样？

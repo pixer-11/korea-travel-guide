@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: japan
-srcHash: 16b841ee5abe
+srcHash: 58ca11f47b6f
 title: 日本旅行の基本情報:ビザ、交通機関など
 description: 日本への渡航前に知っておきたい情報——最新のビザ・入国情報、国内移動、お金、訪れるベストシーズン、緊急連絡先を公式情報源とともにご紹介します。
 ---
@@ -59,6 +59,7 @@ description: 日本への渡航前に知っておきたい情報——最新の�
 - [Visit Japan Web(公式渡航前登録ポータル)](https://www.vjw.digital.go.jp/)
 - [日本政府観光局(JNTO)、japan.travel、Japan Visitor Hotline](https://www.japan.travel/en/plan/hotline/)
 - [GO TOKYO、東京都公式旅行ガイド:ICカードと交通パス](https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html)
+- [ジャパン・レール・パス、公式サイト](https://japanrailpass.net/en/)
 - [セブン銀行、海外発行カード対応ATM](https://www.sevenbank.co.jp/intlcard/card2.html)
 
 *ビザ、JESTA、税金、運賃に関するルールは変更される可能性があります。渡航日が近づいたら、必ずこれらの公式情報源で最新情報をご確認ください。*

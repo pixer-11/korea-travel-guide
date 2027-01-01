@@ -45,6 +45,7 @@ faq:
     a: CHIJMES, Raffles City and Funan are all a short walk away for food and drinks. St Andrew's Cathedral, the National Gallery Singapore and the Esplanade waterfront are close by for an evening stroll.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## A Korean band in a Civic District picture palace
 
@@ -111,4 +112,4 @@ For a late bite after a show, many people walk toward Bras Basah or across to Ra
 
 The Civic District is close to the theatre and to the airport line. Visitors coming in for Capitol shows usually stay around City Hall, Bras Basah or Marina Bay, where walking back after the encore beats any taxi queue.
 
-Capitol Kempinski is in the same complex. Bugis, two stops up the East West Line, is popular with fans travelling on a tighter budget. Either way, the MRT network connects to Changi Airport for the trip home.
+Capitol Kempinski is in the same complex. Bugis, one stop up the East West Line, is popular with fans travelling on a tighter budget. Either way, the MRT network connects to Changi Airport for the trip home.

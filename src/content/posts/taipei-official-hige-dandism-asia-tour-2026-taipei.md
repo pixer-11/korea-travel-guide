@@ -15,7 +15,7 @@ faq:
   - q: What are the confirmed dates for Official HIGE DANDism in Taipei?
     a: August 29 and 30, 2026, at Taipei Dome, as announced for their 2026 Asia Tour.
   - q: Where exactly is the venue and how do I get there?
-    a: Taipei Dome is in Songshan District, next to Taipei Songshan Cultural and Creative Park. The Blue Line reaches Taipei City Hall Station and the Brown Line reaches Nanjing Sanmin and Songshan Airport stations, all a short walk away.
+    a: Taipei Dome is in Xinyi District, next to Songshan Cultural and Creative Park. The closest stop is Sun Yat-sen Memorial Hall Station on the Blue Line, whose Exit 5 links straight to the dome. Taipei City Hall Station is one stop further east.
   - q: Will new songs be performed?
     a: The tour was announced with new tracks "Stardust" and "Elderflower" as live debuts, alongside the band's established catalog. The setlist itself was never published.
   - q: How do I buy tickets safely?
@@ -42,6 +42,7 @@ eventPerformer:
   name: Official HIGE DANDism
   kind: group
 eventFactsAsked: true
+updatedDate: '2027-01-02'
 ---
 ## Why this show matters
 
@@ -51,9 +52,9 @@ A two-night stand at Taipei Dome signalled how big their regional pull had becom
 
 ## Getting to Taipei Dome
 
-Taipei Dome sits in the Songshan District, built on the site of the old Songshan Tobacco Factory complex, right next to Taipei Songshan Cultural and Creative Park. The area is served by Taipei Metro's Blue Line (Bannan Line) at Taipei City Hall Station, and by the Brown Line at Nanjing Sanmin or Songshan Airport stations, all within a walkable distance of the venue.
+Taipei Dome sits in Xinyi District, built on part of the old Songshan Tobacco Factory grounds, right next to Songshan Cultural and Creative Park. Sun Yat-sen Memorial Hall Station on Taipei Metro's Blue Line (Bannan Line) is the closest stop, and its Exit 5 links straight to the dome.
 
-For those flying in, Taipei Songshan Airport is only a couple of MRT stops away on the Brown Line, which makes this one of the more convenient dome venues in Asia for touring fans arriving from Japan, Korea, or Southeast Asia. Taoyuan International Airport, the main international gateway, connects to the city via the Airport MRT line into Taipei Main Station, with a transfer to reach Songshan.
+For those flying in, Taipei Songshan Airport is five MRT stops away, with a change from the Brown Line to the Blue Line at Zhongxiao Fuxing, which makes this one of the more convenient dome venues in Asia for touring fans arriving from Japan, Korea, or Southeast Asia. Taoyuan International Airport, the main international gateway, connects to the city via the Airport MRT line into Taipei Main Station, with a transfer to the Blue Line there.
 
 ## What to expect inside
 

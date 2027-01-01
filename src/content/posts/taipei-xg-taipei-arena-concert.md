@@ -32,7 +32,7 @@ faq:
   - q: When is the XG Taipei Arena concert?
     a: The show was dated October 17, 2026. Exact doors and set times were the promoter's call.
   - q: How do I get to Taipei Arena?
-    a: The MRT Brown Line (Wenhu Line) runs directly to Taipei Arena Station, which exits straight into the venue concourse. This is more reliable than driving, since on-site parking fills quickly on show nights.
+    a: The MRT Green Line (Songshan–Xindian Line) runs directly to Taipei Arena Station, which exits straight into the venue concourse. This is more reliable than driving, since on-site parking fills quickly on show nights.
   - q: Where should I buy tickets?
     a: Arena shows in Taipei typically sell through the official tour announcement or authorized Taiwan ticketing platforms such as KKTIX. Resale listings circulate for arena shows in Taipei and are not always legitimate.
   - q: How early should I arrive?
@@ -41,6 +41,7 @@ faq:
     a: The arena's ground floor has its own mall with restaurants, and the Nanjing/Dunhua intersection nearby has a denser cluster of casual dining options. Zhongxiao Dunhua, a few stops away on the same MRT line, has more hotel options.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 XG built its following through a self-produced sound out of Japan. The group's Taipei Arena show was set for October 17, 2026, as the Taipei stop on a world tour across Asia. Taipei Arena is a big-room venue, not a club, and the building itself shapes how a night here unfolds.
 
@@ -52,10 +53,10 @@ The building is circular, with concourses wrapping the seating bowl, so wayfindi
 
 ## Getting there and parking
 
-The arena connects directly to Taipei Arena Station on the Brown Line (Wenhu Line), one of the few venues in the city with a station named after it.
+The arena connects directly to Taipei Arena Station on the Green Line (Songshan–Xindian Line), one of the few venues in the city with a station named after it.
 
 - The station exits directly into the arena concourse; no street crossing needed
-- The Songshan Airport MRT stop on the same line is one stop away, handy for same-day arrivals by air
+- The Songshan Airport MRT stop is three stops away, with a change to the Brown Line at Nanjing Fuxing, handy for same-day arrivals by air
 - Taxis and rideshare drop-offs cluster at the Nanjing East Road side; this lane typically backs up in the thirty minutes before doors
 - On-site parking exists but fills fast on concert nights; the MRT is the more reliable option
 
@@ -75,7 +76,7 @@ Seating is assigned by ticket zone, and floor sections are usually standing-room
 
 Songshan District around the arena has convenience stores, bakery chains, and casual Taiwanese eateries within a few minutes' walk, good for a quick pre-show bite rather than a sit-down meal.
 
-For a fuller meal, the Nanjing/Dunhua intersection has a denser cluster of restaurants a short walk south, and the Zhongxiao Dunhua shopping strip is a few MRT stops away on the same Brown Line interchange at Zhongxiao Fuxing.
+For a fuller meal, the Nanjing/Dunhua intersection has a denser cluster of restaurants a short walk south, and the Zhongxiao Dunhua shopping strip is about 20 minutes south on foot along Dunhua Road.
 
 ## Timing your arrival like a regular
 

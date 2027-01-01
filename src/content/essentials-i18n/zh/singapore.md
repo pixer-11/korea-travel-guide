@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: singapore
-srcHash: e09db66564bc
+srcHash: e3becac9d7b5
 title: 新加坡旅行须知：签证、交通及其他信息
 description: 出发前必读：新加坡最新签证与入境规定、市内交通、货币与消费、最佳旅行时间，以及紧急求助电话，均附官方信息来源。
 ---
@@ -59,6 +59,7 @@ description: 出发前必读：新加坡最新签证与入境规定、市内交�
 - [ICA——新加坡入境卡（SGAC）电子服务](https://eservices.ica.gov.sg/sgarrivalcard/)
 - [ICA——拒绝登机指令新闻稿](https://www.ica.gov.sg/news-and-publications/newsroom/media-release/ica-to-issue-no-boarding-directives-from-30-january-2026)
 - [新加坡海关——免税额度及消费税减免](https://www.customs.gov.sg/)
+- [IRAS——旅客携带物品入境新加坡的消费税减免](https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/consumers/travellers-bringing-goods-into-singapore)
 - [SimplyGo / EZ-Link——新加坡旅游通票及交通卡](https://www.simplygo.com.sg/)
 - [陆路交通管理局（LTA）](https://www.lta.gov.sg/)
 - [新加坡旅游局——Visit Singapore](https://www.visitsingapore.com/)

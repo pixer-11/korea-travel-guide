@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-hangang-river-festival-fall
-srcHash: '07f5e32e740f'
+srcHash: '5623304d4919'
 title: 'Festival del Río Han - Otoño en Seúl: fechas, entradas y sedes'
 description: Las fechas anunciadas para el Festival del Río Han - Otoño, en Seúl, eran del 17 al 25 de octubre de 2026, en los parques ribereños del Hangang. La mayoría de sus actividades eran de acceso gratuito.
 quickAnswer: 'Las fechas anunciadas para el Festival del Río Han - Otoño (Hangang River Festival - Fall) eran del sábado 17 al domingo 25 de octubre de 2026, en los parques del río Han, en Seúl. La mayor parte de las actividades era de acceso gratuito. No hay puertas ni recinto cerrado: el festival se repartía por los parques de la ribera, y cada uno de ellos queda cerca de una estación de metro. Es el caso del parque Hangang de Yeouido, junto a la estación Yeouinaru (línea 5), o del de Ttukseom, junto a la estación Jayang (línea 7).'
@@ -73,4 +73,4 @@ El ferri Hangang Bus es otra forma de recorrer el río entre los parques princip
 
 Cada parque da a una zona distinta de Seúl. Desde Yeouido quedan cerca el edificio 63 (63 Building) y el Parque Ecológico Saetgang de Yeouido, y a un corto paseo hacia el interior están los grandes almacenes The Hyundai Seoul. Desde Banpo se puede cruzar a pie el tablero inferior del puente Jamsu en dirección a Yongsan.
 
-El parque Hangang de Mangwon linda con los cafés y el mercado de Mangwon-dong. Desde allí, un breve trayecto en metro lleva a Hapjeong y Hongdae, donde se puede pasar la noche. Ttukseom está a una sola parada del Bosque de Seúl (Seoul Forest) y de los antiguos almacenes reconvertidos de Seongsu-dong, que muchos visitantes combinan con una tarde junto al río.
+El parque Hangang de Mangwon linda con los cafés y el mercado de Mangwon-dong. Desde allí, un breve trayecto en metro lleva a Hapjeong y Hongdae, donde se puede pasar la noche. Desde Ttukseom, los antiguos almacenes reconvertidos de Seongsu-dong quedan a dos paradas de metro, con transbordo en Konkuk University, y muchos visitantes los combinan con una tarde junto al río.

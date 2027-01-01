@@ -59,7 +59,7 @@ tags:
 quickAnswer: Kushida Shrine sits in Fukuoka's Hakata Ward, tucked into the old merchant district a short walk from Canal City. The shrine grounds open daily from 4am to 10pm, and the quietest window to visit is from 9am to 10am on both weekdays and weekends. Weekend afternoons between 11am and 4pm get busy. Budget 20–30 minutes, longer if the towering Yamakasa float is on display.
 faq:
   - q: How do I get to Kushida Shrine from Hakata Station?
-    a: It's about a 15-minute walk, or one stop on the Fukuoka City Subway Kūkō Line to Nakasu-Kawabata Station, then a 5-minute walk from Exit 5.
+    a: It's about a 15-minute walk, or one stop on the Fukuoka City Subway Nanakuma Line to Kushida Shrine Station, a few minutes' walk from the shrine.
   - q: What is the quietest time to visit Kushida Shrine?
     a: Between 9am and 10am, on both weekdays and weekends, is the calmest window. Weekend afternoons from 11am to 4pm are the busiest, so avoid that period if you can.
   - q: Is there an entrance fee?
@@ -70,7 +70,7 @@ faq:
     a: Yes, a full-size decorated Yamakasa float is usually on permanent display near the entrance, so you get a sense of the festival even outside July.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 You smell the incense before you see the gate. Duck off the covered arcade of Kawabata Shopping Street and Kushida Shrine appears almost suddenly, a compact stone torii, a low tiled roof, and the low murmur of a city that's been praying here since 757 CE.
 
@@ -92,9 +92,9 @@ Pick up an omikuji fortune slip at the counter near the entrance. Many visitors 
 
 ## Getting there
 
-Kushida Shrine sits at 1-41 Kamikawabatamachi in Hakata Ward, right by Kawabata Shopping Street. The closest station is Nakasu-Kawabata on the Fukuoka City Subway Kūkō Line, about a five-minute walk from Exit 5.
+Kushida Shrine sits at 1-41 Kamikawabatamachi in Hakata Ward, right by Kawabata Shopping Street. The closest station is Kushida Shrine on the Fukuoka City Subway Nanakuma Line, a few minutes' walk away. Nakasu-Kawabata on the Kūkō Line is about a five-minute walk from Exit 5.
 
-If you're coming from Canal City Hakata, it's an easy 10-minute stroll north through the arcade. Hakata Station itself is about 15 minutes on foot, or one quick subway stop.
+If you're coming from Canal City Hakata, it's an easy 10-minute stroll north through the arcade. Hakata Station itself is about 15 minutes on foot, or one quick subway stop on the Nanakuma Line.
 
 There's no dedicated visitor parking, so taking the subway or walking is simplest if you're staying central.
 

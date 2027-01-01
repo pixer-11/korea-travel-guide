@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: jakarta-joyland-festival
-srcHash: 'b6cb859b8c2d'
+srcHash: 'd58985ab0bfb'
 title: 雅加达 Joyland Festival：日期、门票与场地
 description: 2026年 Joyland Festival 的日期为11月28日至29日，地点在雅加达塞纳扬（Senayan）的 GBK 体育中心。音乐、单口喜剧和电影都在同一片场地上演。
 quickAnswer: 2026年 Joyland Festival 的日期为11月28日至29日，地点在雅加达塞纳扬（Senayan）的 GBK 体育中心。按照公布的节目安排，音乐、喜剧和电影在同一处户外场地连演两天。日期、票档和演出阵容均由主办方公布。前往体育中心最方便的是搭乘 MRT 南北线，在 Istora Mandiri 站或 Senayan 站下车。
@@ -38,7 +38,7 @@ GBK 是一座占地庞大的政府体育园区，位于雅加达中南部的塞�
 
 塞纳扬地处苏迪曼大道（Jalan Sudirman）与加托特·苏布罗托大道（Jalan Gatot Subroto）交汇处，这两条都是雅加达最堵的路。一到节庆周末，GBK 周边的车流几乎寸步难行。老观众大多不开车，而是坐轨道交通。
 
-- **MRT 南北线：** Istora Mandiri 站位于 GBK 东侧的苏迪曼大道上；往北一站是 Senayan 站，离 FX Sudirman 和 Plaza Senayan 都很近。
+- **MRT 南北线：** Istora Mandiri 站位于 GBK 东侧的苏迪曼大道上；往南一站是 Senayan 站，离 FX Sudirman 和 Plaza Senayan 都很近。
 - **TransJakarta 1号走廊**（Blok M–Kota）沿苏迪曼大道行驶，在体育中心旁设有站点。
 - **KRL 通勤线：** Rangkasbitung 线上的 Palmerah 站紧挨 GBK 西侧，从丹格朗（Tangerang）或西南方向过来的人坐这条线很方便。
 

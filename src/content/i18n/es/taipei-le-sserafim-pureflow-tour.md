@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-le-sserafim-pureflow-tour
-srcHash: 'c4c82f39c7c3'
+srcHash: 'ace1816cf2e5'
 title: 'Gira Pureflow de LE SSERAFIM en Taipéi: fechas, entradas y recinto'
 description: 'La gira Pureflow de LE SSERAFIM llega al Taipei Arena, en el distrito de Songshan de Taipéi, el 14 y el 15 de noviembre de 2026, con dos conciertos en noches consecutivas: un sábado y un domingo.'
 quickAnswer: 'La gira Pureflow de LE SSERAFIM llega al Taipei Arena, en el distrito de Songshan de Taipéi, el 14 y el 15 de noviembre de 2026, con dos conciertos en noches consecutivas: un sábado y un domingo. Las entradas y los planos de asientos no dependen de la taquilla del recinto, sino de la página de venta del promotor. Lo más cómodo para llegar es el metro (MRT): basta con bajarse en la estación Taipei Arena, en la línea verde Songshan–Xindian.'

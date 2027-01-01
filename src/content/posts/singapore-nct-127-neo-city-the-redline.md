@@ -42,10 +42,10 @@ faq:
   - q: Can I bring a camera into the concert?
     a: Professional and detachable-lens cameras are normally refused at Singapore Indoor Stadium concerts. Most fans use their phones.
   - q: Where can fans eat and wait before the show?
-    a: Kallang Wave Mall, next to the arena, has a food court and air-conditioning. Old Airport Road Food Centre, near Dakota MRT one stop away, is a popular hawker option.
+    a: Kallang Wave Mall, next to the arena, has a food court and air-conditioning. Old Airport Road Food Centre, near Dakota MRT two stops away, is a popular hawker option.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## The Redline lands in Kallang
@@ -77,7 +77,7 @@ At SM tours, official merchandise is sold from booths outside the venue on show 
 
 Other things fans usually do:
 - **Fan freebies:** fans often hand out photocards, stickers and slogans along the walkway, and swapping them is part of the day.
-- **Food:** the mall's eateries fill up before doors. Many attendees eat earlier at Old Airport Road Food Centre, one MRT stop away at Dakota (CC8).
+- **Food:** the mall's eateries fill up before doors. Many attendees eat earlier at Old Airport Road Food Centre, two MRT stops away at Dakota (CC8).
 - **Bags:** small bags make security faster. Large bags and outside food tend to slow the line at the doors.
 
 Inside, people stay seated in their assigned rows during the songs, and standing pens apply only to floor tickets. Singaporean crowds are known for being orderly at exits. If you follow the stewards' staggered release from the upper tiers, you will usually reach the station faster than if you push for the nearest stairwell.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-guns-n-roses-world-tour-2026
-srcHash: 'a23d667c4845'
+srcHash: 'a821fea418b0'
 title: 'Guns N'' Roses World Tour 2026: fechas, entradas y recinto (Singapur)'
 description: 'El World Tour 2026 de Guns N'' Roses tenía prevista una única noche en Singapur: el 25 de noviembre de 2026, en el Estadio Nacional (National Stadium) de Kallang.'
 quickAnswer: 'El World Tour 2026 de Guns N'' Roses tenía prevista una única noche en Singapur: el 25 de noviembre de 2026, en el Estadio Nacional (National Stadium) de Kallang. La estación de MRT Stadium, de la Circle Line, desemboca directamente en el Sports Hub. Las entradas se vendieron a través del vendedor autorizado al que remitía la página oficial de la gira del grupo.'
@@ -47,7 +47,7 @@ Los torniquetes aceptan tanto tarjetas bancarias sin contacto como tarjetas EZ-L
 
 En Kallang no faltan opciones para comer. Unido al Sports Hub, el Kallang Wave Mall reúne bajo un mismo techo patios de comidas, restaurantes informales y un supermercado. Los aficionados suelen cenar allí antes de dirigirse a las puertas.
 
-Justo al lado se encuentra el Singapore Indoor Stadium, y un paseo ribereño bordea la bahía de Kallang, con el perfil urbano de la ciudad al otro lado del agua. Para probar la cocina local, el Old Airport Road Food Centre, uno de los *hawker centres* más conocidos de la ciudad, queda a una sola parada de MRT, en Dakota (CC8).
+Justo al lado se encuentra el Singapore Indoor Stadium, y un paseo ribereño bordea la bahía de Kallang, con el perfil urbano de la ciudad al otro lado del agua. Para probar la cocina local, el Old Airport Road Food Centre, uno de los *hawker centres* más conocidos de la ciudad, queda a dos paradas de MRT, en Dakota (CC8).
 
 ## Cómo sobrevivir a la desbandada tras los bises
 

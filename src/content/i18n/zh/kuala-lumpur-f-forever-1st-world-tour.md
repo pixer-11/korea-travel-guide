@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kuala-lumpur-f-forever-1st-world-tour
-srcHash: '103e6b9b52ad'
+srcHash: '6d85aaea90ba'
 title: F✦FOREVER首次世界巡演吉隆坡站：观演须知
 description: 由F4成员言承旭、吴建豪、周渝民与五月天主唱阿信联手组成的超级组合F✦FOREVER，其首次世界巡演吉隆坡站的日程为2026年8月7日，地点为吉隆坡武吉加里尔（Bukit Jalil）的Unifi体育馆（Unifi Arena，原亚通体育馆）。
 quickAnswer: F✦FOREVER是由F4成员言承旭、吴建豪、周渝民与五月天主唱阿信联手组成的超级组合。其首次世界巡演吉隆坡站的日程为2026年8月7日，地点为吉隆坡武吉加里尔（Bukit Jalil）的Unifi体育馆（Unifi Arena，原亚通体育馆）。门票通过官方主办方及其授权票务合作伙伴发售。
@@ -9,7 +9,7 @@ faq:
   - q: F✦FOREVER吉隆坡演唱会的具体日期是哪天？
     a: 演出日期为2026年8月7日，地点为吉隆坡武吉加里尔（Bukit Jalil）的Unifi体育馆（Unifi Arena，原亚通体育馆）。
   - q: 不开车怎么去Unifi体育馆？
-    a: 可搭乘格拉那再也线（Kelana Jaya Line）轻快铁至武吉加里尔站（Bukit Jalil），出站后经有顶棚的天桥步行约10–15分钟即到体育馆。
+    a: 可搭乘大城堡线（Sri Petaling Line）轻快铁至武吉加里尔站（Bukit Jalil），出站后经有顶棚的天桥步行约10–15分钟即到体育馆。
   - q: 在哪里买票比较安全？
     a: 门票通过官方主办方及其授权票务平台发售。重聚类巡演的转售票价格往往远高于票面价。
   - q: 演出当天需要提前多久到场？
@@ -26,7 +26,7 @@ faq:
 
 Unifi体育馆（Unifi Arena，原亚通体育馆）位于吉隆坡南部的武吉加里尔国家体育中心（Bukit Jalil National Sports Complex）内，与武吉加里尔国家体育场（Bukit Jalil National Stadium）和国家水上运动中心（National Aquatic Centre）比邻。每逢演唱会之夜，热闹的不只是体育馆入口，整个园区都会人潮涌动。
 
-- **搭乘轻快铁**：最便捷的方式是在格拉那再也线（Kelana Jaya Line）武吉加里尔站（Bukit Jalil）下车，经有顶棚的连接天桥步行约10–15分钟即可抵达体育馆。
+- **搭乘轻快铁**：最便捷的方式是在大城堡线（Sri Petaling Line）武吉加里尔站（Bukit Jalil）下车，经有顶棚的连接天桥步行约10–15分钟即可抵达体育馆。
 - **自驾或网约车**：场馆设有停车场，但大型演唱会时往往很快停满；园区周边通常会设置Grab上车点。
 - **从市中心出发**：非高峰时段从吉隆坡城中城（KLCC）或武吉免登（Bukit Bintang）驾车到武吉加里尔约需20–30分钟，演出当晚耗时更长。
 

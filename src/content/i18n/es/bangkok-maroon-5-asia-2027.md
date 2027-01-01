@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-maroon-5-asia-2027
-srcHash: '3ebf01543944'
+srcHash: '02026bea288e'
 title: 'Maroon 5 Asia 2027: fechas, entradas y recinto (Bangkok)'
 description: 'La gira Maroon 5 Asia 2027 tiene una sola fecha en Bangkok: el 9 de febrero de 2027, en el IMPACT Arena de Muang Thong Thani, a las afueras de la ciudad, en la provincia de Nonthaburi.'
 quickAnswer: 'La gira Maroon 5 Asia 2027 tiene una sola fecha en Bangkok: el 9 de febrero de 2027, en el IMPACT Arena de Muang Thong Thani, a las afueras de la ciudad, en la provincia de Nonthaburi. El organizador es Live Nation Tero. Las entradas se venden solo en ticketmaster.co.th, en formato electrónico, y hace falta una cuenta.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde se venden las entradas oficiales para Maroon 5 en Bangkok?
     a: Solo en ticketmaster.co.th, donde hace falta una cuenta. La entrada es electrónica; no hay entradas en papel, y los puntos de venta de ThaiTicketMajor no venden este concierto. El promotor, Live Nation Tero, enlaza con la venta desde livenationtero.co.th.
   - q: ¿Cómo se llega al IMPACT Arena?
-    a: La mayoría de los asistentes llega al complejo IMPACT de Muang Thong Thani en Grab, en taxi o en coche con conductor. La web de IMPACT explica cómo llegar en transporte público.
+    a: La mayoría de los asistentes llega al complejo IMPACT de Muang Thong Thani en Grab, en taxi o en coche con conductor. En tren, hay que tomar la línea rosa del MRT hasta Muang Thong Thani y cambiar a su ramal hasta Impact Muang Thong Thani, unida al complejo por una pasarela.
   - q: ¿Dónde se alojan los asistentes a un concierto en el IMPACT Arena?
     a: Muchos aficionados que vienen de fuera se hospedan en hoteles del entorno del complejo IMPACT, como el Novotel, para evitar el largo trayecto nocturno de vuelta al centro de Bangkok.
   - q: ¿Qué tiempo hace en Bangkok en febrero?

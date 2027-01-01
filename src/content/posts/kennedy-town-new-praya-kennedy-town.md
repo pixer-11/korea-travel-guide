@@ -53,7 +53,7 @@ faq:
     a: Belcher Bay Promenade is right next door, and the Sai Wan Swimming Shed pier is a walk along Victoria Road. The University of Hong Kong and Sai Ying Pun's food streets are a short MTR ride east.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A street that runs out of city
@@ -88,6 +88,6 @@ New Praya works best as the hinge of a longer walk through the Western District:
 - **Belcher Bay Promenade,** just east, is a quieter section of shoreline reached via the street pavements and crossings.
 - **Sai Wan Swimming Shed,** a walk south-west along Victoria Road: a wooden pier jutting into the sea, popular at sunset. Be careful on the boards.
 - **The University of Hong Kong,** uphill via the MTR: historic main campus buildings, a short ride or a stiff climb away.
-- **Sai Ying Pun,** one or two MTR stops back: dried-seafood shops and dense backstreet dining for dinner.
+- **Sai Ying Pun,** two MTR stops back: dried-seafood shops and dense backstreet dining for dinner.
 
 Give the waterfront itself an hour, or two if you're eating there. Then ride the tram back east once the harbour lights come on.

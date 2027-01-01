@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: buenos-aires-babymetal-buenos-aires
-srcHash: '276a332e9bfb'
+srcHash: 'bff67656c19a'
 title: BABYMETAL布宜诺斯艾利斯演唱会：日期、门票与场馆
 description: BABYMETAL布宜诺斯艾利斯演唱会的日程为2026年12月1日（星期二），地点是维拉克雷斯波（Villa Crespo）的Movistar Arena。
 quickAnswer: BABYMETAL布宜诺斯艾利斯演唱会的演出日期为2026年12月1日（星期二），地点是维拉克雷斯波（Villa Crespo）的Movistar Arena。这支日本金属偶像组合公布的是一场室内体育馆演唱会。场馆位于Humboldt街，从地铁（Subte）B线Dorrego站步行过去约10分钟。
@@ -52,4 +52,4 @@ BABYMETAL的演出现场，观众通常会竖起食指和小指，比出“狐�
 
 12月初的布宜诺斯艾利斯正值晚春入夏，傍晚通常比较暖和，走回地铁站时添一件薄外套就够了。地铁B线大约午夜停运，走得晚的观众一般会打出租车，或沿科连特斯大道搭乘夜间公交车。
 
-如果白天想出去逛逛，可以沿B线往东坐两站到Carlos Gardel站，那里就是阿巴斯托购物中心（Mercado de Abasto）。它所在的市场建筑建于1930年代，装饰艺术风格十分醒目。
+如果白天想出去逛逛，可以从Dorrego站沿B线往东坐四站到Carlos Gardel站，那里就是阿巴斯托购物中心（Mercado de Abasto）。它所在的市场建筑建于1930年代，装饰艺术风格十分醒目。

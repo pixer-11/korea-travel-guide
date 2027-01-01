@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: nonthaburi-f-forever-1st-world-tour-in-bangkok
-srcHash: 'b16bfce33cbb'
+srcHash: '8c0e0e84153b'
 title: F✦FOREVER首次世界巡演曼谷站须知（暖武里）
 description: F✦FOREVER首次世界巡演曼谷站的日程为2026年8月1日至2日，场馆是泰国暖武里的IMPACT Arena。本文整理了官方公布的日期、场馆和交通信息。
-quickAnswer: F✦FOREVER由言承旭（Jerry Yan）、吴建豪（Van Ness Wu）和周渝民（Vic Chou）重聚组成。三人最为人熟知的身份，是《流星花园》中的F4。五月天主唱阿信则以“荣誉第四位成员”的身份参与演出。作为首次世界巡演的一站，曼谷站的日程为2026年8月1日至2日，在暖武里（Nonthaburi）的IMPACT Arena连演两晚。场馆位于曼谷市中心以北的IMPACT蒙通他尼（IMPACT Muang Thong Thani）综合园区内，周边是蒙通他尼／庆瓦塔纳（Chaeng Watthana）一带的酒店区，没有轨道交通直达。
+quickAnswer: F✦FOREVER由言承旭（Jerry Yan）、吴建豪（Van Ness Wu）和周渝民（Vic Chou）重聚组成。三人最为人熟知的身份，是《流星花园》中的F4。五月天主唱阿信则以“荣誉第四位成员”的身份参与演出。作为首次世界巡演的一站，曼谷站的日程为2026年8月1日至2日，在暖武里（Nonthaburi）的IMPACT Arena连演两晚。场馆位于曼谷市中心以北的IMPACT蒙通他尼（IMPACT Muang Thong Thani）综合园区内，周边是蒙通他尼／庆瓦塔纳（Chaeng Watthana）一带的酒店区，旁边就是MRT粉线支线的Impact Muang Thong Thani站。
 faq:
   - q: F✦FOREVER曼谷场是哪两天？
     a: 演出日期为2026年8月1日和2日，在暖武里的IMPACT Arena连演两晚。
   - q: 从曼谷市中心怎么去IMPACT Arena？
-    a: 暖武里的IMPACT蒙通他尼综合园区没有轨道交通直达。多数观众全程乘坐出租车或Grab；也有人先搭BTS或MRT到城市边缘，最后一段再换乘出租车或Grab。路上一般需要30至60多分钟，演出当晚交通拥堵，用时还会更长。
+    a: 乘MRT粉线到蒙通他尼站，换乘支线到Impact Muang Thong Thani站，车站有天桥连接园区。也有不少观众全程乘坐出租车或Grab，车程一般需要30至60多分钟，演出当晚交通拥堵，用时还会更长。
   - q: 有哪些人参加演出？
     a: 官方阵容为F4成员言承旭、吴建豪和周渝民，以F✦FOREVER之名登台。五月天阿信作为荣誉第四位成员参加这一阶段的巡演。公告中没有透露歌单或特别环节。
   - q: 观众通常提前多久到场？
@@ -32,7 +32,7 @@ IMPACT Arena隶属于暖武里的IMPACT蒙通他尼（IMPACT Muang Thong Thani�
 
 从曼谷市中心出发，最稳妥的方式是乘坐出租车或使用网约车软件直达IMPACT Arena，泰国最常用的网约车平台是Grab。车程从30分钟到一个多小时不等，取决于路况和出发地点。演唱会当晚，蒙通他尼一带会严重堵车，路上的时间也会随之拉长。
 
-由于暖武里本身没有轨道交通直通IMPACT园区，有些观众会先乘BTS或MRT到城市北缘，最后一段再换乘出租车。无论选择哪种方式，最慢的都是最后这一段路。
+坐轨道交通可以避开拥堵。先乘BTS素坤逸线到玛哈泰寺站，或乘MRT紫线到暖武里市政中心站，换乘粉线，再在蒙通他尼站换乘前往Impact Muang Thong Thani站的支线。
 
 ## 场内看点
 

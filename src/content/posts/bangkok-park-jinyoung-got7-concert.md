@@ -30,7 +30,7 @@ faq:
   - q: When and where is the Park Jinyoung concert in Bangkok?
     a: Both shows start at 5pm on January 9 and 10, 2027, at IMPACT Arena in Muang Thong Thani, Nonthaburi, just north of Bangkok.
   - q: How do I get to IMPACT Arena from central Bangkok?
-    a: Most fans take a Grab or taxi from BTS Mo Chit or MRT Chatuchak Park. That usually takes 40 minutes or more in evening traffic. The Pink Line monorail along Chaeng Watthana Road is the rail option, with connections at Nonthaburi Civic Center (Purple Line) and Lak Si (SRT Red Line).
+    a: Most fans take a Grab or taxi from BTS Mo Chit or MRT Chatuchak Park. That usually takes 40 minutes or more in evening traffic. By rail, take the Pink Line monorail along Chaeng Watthana Road to Muang Thong Thani (PK10) and change to its branch line for Impact Muang Thong Thani (MT01), which a skybridge links to the complex. The Pink Line connects with the Purple Line at Nonthaburi Civic Center and the SRT Red Line at Lak Si.
   - q: Where are tickets sold?
     a: Ticket links, seating plans and prices are published on the tour organiser's official channels and Park Jinyoung's agency social accounts. Fans generally avoid unofficial resellers because fake tickets circulate at Bangkok K-pop shows.
   - q: What should I bring to the concert?
@@ -41,7 +41,7 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://www.allticket.com/event/PARK_JINYOUNG_CODE_NUMBER_IN_BANGKOK
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Two nights at IMPACT Arena
@@ -59,7 +59,7 @@ The arena sits in Muang Thong Thani, Pak Kret district, Nonthaburi province. Tha
 The usual routes:
 
 - **Grab or taxi** from BTS Mo Chit or MRT Chatuchak Park. On a weekday evening the ride often takes 40 minutes or more.
-- **Pink Line monorail**, which connects with the Purple Line at Nonthaburi Civic Center and the SRT Red Line at Lak Si.
+- **Pink Line monorail**, which connects with the Purple Line at Nonthaburi Civic Center and the SRT Red Line at Lak Si. Change at Muang Thong Thani (PK10) for the branch line to Impact Muang Thong Thani (MT01).
 - **Hotels in Muang Thong Thani**, including the Novotel attached to the complex. Out-of-town fans often stay here to avoid the return trip entirely.
 
 When both shows end, the ride-hailing pickup zones fill quickly. Many fans walk to the far side of the lakefront or eat at the complex, then order a car once the first rush has cleared.

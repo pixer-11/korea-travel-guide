@@ -45,6 +45,7 @@ faq:
     a: Pavilion Bukit Jalil, the large mall beside the sports complex, has a big food court and restaurants under one roof. Most concertgoers at the arena eat there.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## A Tuesday in Bukit Jalil
 
@@ -79,7 +80,7 @@ From central Kuala Lumpur, the usual routes are:
 
 - **From Masjid Jamek, Plaza Rakyat or Hang Tuah:** board the Sri Petaling Line heading south and ride straight through to Bukit Jalil.
 - **From KL Sentral:** take the Kelana Jaya Line to Masjid Jamek, then change to the Sri Petaling Line.
-- **From Bukit Bintang:** take the Monorail one stop to Hang Tuah and change there.
+- **From Bukit Bintang:** take the Monorail two stops to Hang Tuah and change there.
 
 Driving to a 5pm-onward event on a weekday means joining the city's evening jam on the Bukit Jalil Highway. That's why most concertgoers take the train and keep Grab for the ride home, or skip cars entirely.
 

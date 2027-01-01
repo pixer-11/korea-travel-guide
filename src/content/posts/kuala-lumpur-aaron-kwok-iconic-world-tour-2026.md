@@ -22,13 +22,13 @@ tags:
 quickAnswer: Aaron Kwok's ICONIC World Tour 2026 was set for Unifi Arena, Bukit Jalil, Kuala Lumpur on September 12, 2026, with a 200-member touring production crew. The Kuala Lumpur stop was a single date. The announcement covered the date, venue, and city; show time and ticket tiers were not detailed.
 faq:
   - q: Where exactly is the concert held?
-    a: Unifi Arena in the Bukit Jalil National Sports Complex, southern Kuala Lumpur — the arena long known as Axiata Arena/Stadium Putra. Nearest transit is Bukit Jalil LRT station on the Kelana Jaya Line.
+    a: Unifi Arena in the Bukit Jalil National Sports Complex, southern Kuala Lumpur — the arena long known as Axiata Arena/Stadium Putra. Nearest transit is Bukit Jalil LRT station on the Sri Petaling Line.
   - q: What is the confirmed date?
     a: September 12, 2026. The Kuala Lumpur stop was announced as a single date at Unifi Arena, with no second show on the schedule.
   - q: How much are tickets and where do I buy them?
     a: Ticket pricing was not part of the announcement, which covered the date, venue, and city. Tiers, on-sale dates, and the ticketing partner for Malaysia were not detailed.
   - q: How do I get to Bukit Jalil from central KL?
-    a: Take the LRT Kelana Jaya Line to Bukit Jalil station and walk into the sports complex, or use Grab; the trip from KLCC/Bukit Bintang takes about 30-40 minutes including transfer time.
+    a: Take the LRT Sri Petaling Line to Bukit Jalil station and walk into the sports complex, or use Grab; the trip from KLCC/Bukit Bintang takes about 30-40 minutes including transfer time.
   - q: Anything nearby for food or a pre-show stop?
     a: Pavilion Bukit Jalil mall sits right next to the sports complex with a wide range of dining options, and the Sri Petaling neighborhood nearby has a dense cluster of local restaurants.
 aiGenerated: true
@@ -43,6 +43,7 @@ eventPerformer:
   name: Aaron Kwok
   kind: person
 eventFactsAsked: true
+updatedDate: '2027-01-02'
 ---
 ## Why This Show Matters
 
@@ -54,7 +55,7 @@ For fans across Southeast Asia, a Kuala Lumpur date was one of the few chances i
 
 The concert was set for Unifi Arena in Bukit Jalil, Kuala Lumpur, the same sports-and-entertainment complex long known as Axiata Arena/Stadium Putra, in the Bukit Jalil National Sports Complex precinct in the south of the city. This is KL's established home for major arena concerts and sporting events, so the surrounding infrastructure is built for large crowds.
 
-- **LRT**: The LRT Kelana Jaya Line runs to Bukit Jalil station; the arena is a short walk from the station through the sports complex grounds.
+- **LRT**: The LRT Sri Petaling Line runs to Bukit Jalil station; the arena is a short walk from the station through the sports complex grounds.
 - **Driving**: Multiple parking zones serve the Bukit Jalil complex.
 - **Ride-hailing**: Grab is the standard option in KL; the arena side of the complex has its own pedestrian access points, separate from the stadium side.
 

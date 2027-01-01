@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: frankfurt-am-main-frankfurter-buchmesse
-srcHash: 'd609ba28390f'
+srcHash: 'f70040dbc32c'
 title: 'Feria del Libro de Fráncfort (Frankfurter Buchmesse): fechas, entradas y recinto en Fráncfort del Meno'
 description: Las fechas anunciadas de la Feria del Libro de Fráncfort (Frankfurter Buchmesse) eran del 7 al 11 de octubre de 2026, en el recinto ferial Messe Frankfurt de Fráncfort del Meno. El S-Bahn para en la estación Messe.
 quickAnswer: Las fechas anunciadas de la Feria del Libro de Fráncfort (Frankfurter Buchmesse) eran del 7 al 11 de octubre de 2026, en el recinto ferial Messe Frankfurt de Fráncfort del Meno. Al recinto se llega directamente en S-Bahn hasta Messe o con la línea U4 hasta Festhalle/Messe. Se trata sobre todo de una feria profesional, y el fin de semana del 10 y 11 de octubre era el reservado al público general. Las entradas profesionales y las de público daban acceso a días distintos.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Podía asistir el público general?
     a: Sí. Los días laborables estaban destinados sobre todo a los visitantes profesionales, mientras que el fin de semana, sábado 10 y domingo 11 de octubre, quedaba abierto al público general. Cada tipo de entrada daba acceso a sus propios días.
   - q: ¿Cómo se llegaba a la feria?
-    a: El S-Bahn (líneas S3, S4, S5 o S6) para en Frankfurt (Main) Messe, y el U4, en Festhalle/Messe. Desde la estación central, Frankfurt Hauptbahnhof, Messe queda a una sola parada de S-Bahn.
+    a: El S-Bahn (líneas S3, S4, S5 o S6) para en Frankfurt (Main) Messe, y el U4, en Festhalle/Messe. Desde la estación central, Frankfurt Hauptbahnhof, Messe queda a dos paradas de S-Bahn.
   - q: ¿Cuánto tiempo convenía dedicarle?
     a: Una jornada completa da para recorrer una o dos zonas concretas. Los profesionales con reuniones suelen quedarse entre dos y tres días. El recinto es demasiado grande para verlo bien en unas pocas horas.
   - q: ¿Dónde alojarse durante la feria?
@@ -32,7 +32,7 @@ La feria ocupa el recinto ferial **Messe Frankfurt**, situado entre el centro de
 
 - **S-Bahn:** líneas S3, S4, S5 y S6 hasta *Frankfurt (Main) Messe*.
 - **U-Bahn:** línea U4 hasta *Festhalle/Messe*, cerca de la entrada City, junto a la Festhalle.
-- **Desde el aeropuerto:** el S-Bahn llega hasta la ciudad, aunque algunos trayectos exigen transbordo. En S-Bahn, la estación central (Frankfurt Hauptbahnhof) está a una parada de Messe.
+- **Desde el aeropuerto:** el S-Bahn llega hasta la ciudad, aunque algunos trayectos exigen transbordo. En S-Bahn, la estación central (Frankfurt Hauptbahnhof) está a dos paradas de Messe.
 - **A pie:** cuando los trenes van abarrotados, desde la Hauptbahnhof se llega con un paseo sencillo.
 
 Durante la semana de la feria, los hoteles suelen llenarse y encarecerse no solo en todo Fráncfort, sino incluso en Maguncia, Darmstadt y Wiesbaden. Muchos visitantes se alojan en alguna ciudad vecina con tren directo.

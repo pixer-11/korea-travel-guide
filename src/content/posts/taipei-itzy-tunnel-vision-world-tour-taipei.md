@@ -24,7 +24,7 @@ faq:
   - q: What is the exact date of the ITZY Taipei concert?
     a: The announced date was September 5, 2026, at Taipei Arena, a single-night stop on the TUNNEL VISION World Tour.
   - q: How do I get to Taipei Arena by MRT?
-    a: Take the Brown Line or Green Line to Taipei Arena Station and use Exit 1, which leads directly to the arena plaza.
+    a: Take the Green Line (Songshan–Xindian Line) to Taipei Arena Station and use Exit 2, which comes up beside the arena.
   - q: Where can I buy tickets?
     a: Tickets for Taipei Arena shows are typically sold through official ticketing partners, such as KKTIX for local events. Only official or authorized channels guarantee valid tickets; resale sites carry the risk of invalid entry.
   - q: How early should I arrive on the day of the show?
@@ -43,6 +43,7 @@ eventPerformer:
   name: ITZY
   kind: group
 eventFactsAsked: true
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -50,7 +51,7 @@ ITZY is one of JYP Entertainment's flagship girl groups, known for high-energy p
 
 ## Getting there
 
-Taipei Arena (台北小巨蛋) sits directly above Taipei MRT's Nanjing Fuxing area. More precisely, it's served by Taipei Arena Station on the Brown Line (Wenhu Line), and the Green Line (Songshan-Xindian Line). Exit 1 leads almost directly into the arena's plaza, making it the most convenient exit for concertgoers. From the airport, the Taoyuan Airport MRT runs to Taipei Main Station, where the Green Line continues a handful of stops to Taipei Arena Station. The whole journey typically takes 45–60 minutes depending on which airport terminal you start from.
+Taipei Arena (台北小巨蛋) has its own MRT stop, Taipei Arena Station on the Green Line (Songshan-Xindian Line), one stop east of Nanjing Fuxing. Exit 2 comes up beside the arena, making it the most convenient exit for concertgoers. From the airport, the Taoyuan Airport MRT runs to Taipei Main Station. Beimen Station next door is on the Green Line, four stops from Taipei Arena Station. The whole journey typically takes 45–60 minutes depending on which airport terminal you start from.
 
 Taxis are also straightforward, and drop-off zones near the arena get busy on event nights, so car and ride-hailing journeys take longer than the map suggests.
 

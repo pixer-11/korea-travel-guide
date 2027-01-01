@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: singapore
-srcHash: e09db66564bc
+srcHash: e3becac9d7b5
 title: シンガポール旅行の基本情報:ビザ・交通機関など
 description: シンガポール渡航前に知っておきたい情報——最新のビザ・入国情報、市内交通、通貨、ベストシーズン、緊急連絡先を公式情報源とともにご紹介します。
 ---
@@ -59,6 +59,7 @@ description: シンガポール渡航前に知っておきたい情報——最�
 - [ICA – SGアライバルカード(SGAC)eサービス](https://eservices.ica.gov.sg/sgarrivalcard/)
 - [ICA – 搭乗拒否指令(No-Boarding Directive)プレスリリース](https://www.ica.gov.sg/news-and-publications/newsroom/media-release/ica-to-issue-no-boarding-directives-from-30-january-2026)
 - [シンガポール税関 – 免税枠およびGST免除](https://www.customs.gov.sg/)
+- [IRAS – 旅行者が持ち込む物品のGST免除](https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/consumers/travellers-bringing-goods-into-singapore)
 - [SimplyGo / EZ-Link – シンガポール・ツーリストパスおよび交通系カード](https://www.simplygo.com.sg/)
 - [陸上交通庁(LTA)](https://www.lta.gov.sg/)
 - [シンガポール政府観光局 – Visit Singapore](https://www.visitsingapore.com/)

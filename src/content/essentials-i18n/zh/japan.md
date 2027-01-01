@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: japan
-srcHash: 16b841ee5abe
+srcHash: 58ca11f47b6f
 title: 日本旅行须知：签证、交通及其他
 description: 赴日之前必读——最新签证与入境规定、市内交通、货币使用、最佳旅行时间及紧急电话，并附官方信息来源。
 ---
@@ -59,6 +59,7 @@ description: 赴日之前必读——最新签证与入境规定、市内交通�
 - [Visit Japan Web（官方入境前登记平台）](https://www.vjw.digital.go.jp/)
 - [日本政府观光局（JNTO），japan.travel，日本旅客热线](https://www.japan.travel/en/plan/hotline/)
 - [GO TOKYO，东京官方旅游指南：IC卡与交通票券](https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html)
+- [日本铁路通票（Japan Rail Pass）官方网站](https://japanrailpass.net/en/)
 - [Seven银行，国际银行卡专用ATM](https://www.sevenbank.co.jp/intlcard/card2.html)
 
 *有关签证、JESTA、税费及票价的规定仍可能变动；出发前请务必临近行程日期再次核实以上官方信息来源。*

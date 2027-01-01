@@ -42,9 +42,10 @@ faq:
   - q: What do 'pista' and 'grada' mean on the ticket?
     a: Pista is the standing floor in front of the stage. Grada is the tiered seating that rises around the arena bowl.
   - q: What is there to do near the arena before the show?
-    a: Calle de Goya has tapas bars and shops. Parque del Retiro starts a few minutes' walk southwest, and the Las Ventas bullring is one Metro stop northeast on Line 2.
+    a: Calle de Goya has tapas bars and shops. Parque del Retiro starts a few minutes' walk southwest, and the Las Ventas bullring is two Metro stops northeast on Line 2.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## One November night on Avenida Felipe II
@@ -82,7 +83,7 @@ Parking near the arena is limited, and the streets around it fill up fast on sho
 
 The arena sits in one of Madrid's smartest neighbourhoods, so there is plenty around it. Calle de Goya is a long shopping street with tapas bars and cafés in the blocks off it. Parque del Retiro begins a few minutes' walk to the southwest. In November it is a good place for a late-afternoon stroll among the turning chestnut trees.
 
-The Las Ventas bullring, a neo-Mudéjar landmark in red brick and tile, is one Metro stop northeast on Line 2. Visitors staying in the city centre usually take a hotel near Sol or Gran Vía. Line 2 runs from Sol to Goya directly, with no change.
+The Las Ventas bullring, a neo-Mudéjar landmark in red brick and tile, is two Metro stops northeast on Line 2. Visitors staying in the city centre usually take a hotel near Sol or Gran Vía. Line 2 runs from Sol to Goya directly, with no change.
 
 ## Doing a Madrid concert night the Madrid way
 

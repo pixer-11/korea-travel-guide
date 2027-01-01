@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: kuala-lumpur-yesung-10th-anniversary-tour-about-the-things-we-called-ordinary
-srcHash: '7fd0e95df3c9'
+srcHash: 'c15feef66954'
 title: '예성 10주년 투어 ''ABOUT THE THINGS WE CALLED ORDINARY'' 쿠알라룸푸르 공연: 일정, 티켓, 공연장 정리'
 description: 예성 10주년 투어 'ABOUT THE THINGS WE CALLED ORDINARY'의 쿠알라룸푸르 공연은 2026년 11월 7일 토요일, 젭 쿠알라룸푸르(Zepp Kuala Lumpur) 일정이었습니다.
 quickAnswer: 예성 10주년 투어 'ABOUT THE THINGS WE CALLED ORDINARY'의 쿠알라룸푸르 공연은 2026년 11월 7일 토요일, 젭 쿠알라룸푸르(Zepp Kuala Lumpur) 일정이었습니다. 공연장은 부킷 빈탕 시티 센터(Bukit Bintang City Centre, BBCC) 단지 안에 있으며, LRT와 KL 모노레일이 지나는 항투아(Hang Tuah)역과 바로 이어집니다. 티켓 판매와 입장 시간은 주최사 소관입니다. 이 글에서는 공연장과 교통편, 그리고 젭 공연 당일의 일반적인 흐름을 정리했습니다.
@@ -69,7 +69,7 @@ BBCC와 라라포트에서는 카드와 터치앤고(Touch 'n Go) e월렛 결제
 
 - 부킷 빈탕의 노점 거리 **잘란 알로르**(Jalan Alor)는 밤늦게까지 영업합니다. 사테, 가오리 구이, 국수를 먹으러 공연 후에 많이 들르는 곳입니다.
 - 차이나타운의 **페탈링 스트리트**(Petaling Street)까지는 차로 금방입니다. 지붕 덮인 시장과 주변 코피티암은 다음 날 아침 식사 장소로 좋습니다.
-- **파빌리온 쿠알라룸푸르**(Pavilion Kuala Lumpur)와 잘란 부킷 빈탕(Jalan Bukit Bintang)의 쇼핑 거리는 걸어서 가거나 모노레일로 한 정거장이면 닿습니다.
+- **파빌리온 쿠알라룸푸르**(Pavilion Kuala Lumpur)와 잘란 부킷 빈탕(Jalan Bukit Bintang)의 쇼핑 거리는 걸어서 가거나 모노레일로 두 정거장이면 닿습니다.
 
 ## 11월 날씨와 귀갓길
 

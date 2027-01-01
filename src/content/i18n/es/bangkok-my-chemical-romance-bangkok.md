@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-my-chemical-romance-bangkok
-srcHash: 'ec1294857181'
+srcHash: 'd22e357c9722'
 title: 'My Chemical Romance en Bangkok: fechas, entradas y recinto (Bangkok)'
 description: El martes 17 de noviembre de 2026 era la fecha anunciada para el concierto de My Chemical Romance en el Impact Challenger Hall de Muang Thong Thani, justo al norte del centro de Bangkok.
 quickAnswer: El concierto de My Chemical Romance en Bangkok estaba programado para el martes 17 de noviembre de 2026 en el Impact Challenger Hall de Muang Thong Thani, justo al norte del centro de la ciudad. Al recinto se llega sobre todo en taxi o con la línea rosa del MRT (Pink Line). Tras un gran espectáculo, salir suele llevar más tiempo que llegar, porque todo el público se marcha a la vez.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde actuaba My Chemical Romance en Bangkok?
     a: La fecha anunciada era el martes 17 de noviembre de 2026, en el Impact Challenger Hall. Este pabellón forma parte del complejo IMPACT Muang Thong Thani, situado en Pak Kret (Nonthaburi), justo al norte de Bangkok.
   - q: ¿Cómo se llega al Impact Challenger Hall en transporte público?
-    a: La línea rosa del MRT tiene parada en la estación de Muang Thong Thani. En Khae Rai enlaza con la línea morada del MRT, y en Wat Phra Sri Mahathat, con la línea Sukhumvit del BTS.
+    a: Hay que tomar la línea rosa del MRT hasta la estación de Muang Thong Thani y cambiar a su ramal, que para en Impact Muang Thong Thani, junto al complejo. En Nonthaburi Civic Center enlaza con la línea morada del MRT, y en Wat Phra Sri Mahathat, con la línea Sukhumvit del BTS.
   - q: ¿Dónde se vendían las entradas?
     a: La venta corría a cargo del promotor de la gira, que también fijó las zonas y los precios. En Tailandia, la mayoría de las estafas con entradas se producen en la reventa no oficial a través de las redes sociales.
   - q: ¿Cuánto se tarda en salir después del concierto?
@@ -34,8 +34,8 @@ El pabellón acoge con frecuencia grandes conciertos internacionales, giras de K
 
 IMPACT se encuentra en el distrito de Pak Kret, en la provincia de Nonthaburi, a unos 25 km al norte de Sukhumvit. Queda más cerca del aeropuerto de Don Mueang que del casco antiguo. Estas son las opciones principales:
 
-- **Línea rosa del MRT:** este monorraíl elevado recorre la avenida Chaeng Watthana, y la estación de Muang Thong Thani da servicio al complejo.
-- **Enlaces con la línea rosa:** se puede transbordar desde la línea morada del MRT en Khae Rai o desde la línea Sukhumvit del BTS en Wat Phra Sri Mahathat.
+- **Línea rosa del MRT:** este monorraíl elevado recorre la avenida Chaeng Watthana. En la estación de Muang Thong Thani se cambia al ramal hasta Impact Muang Thong Thani (MT01), unida al complejo por una pasarela.
+- **Enlaces con la línea rosa:** se puede transbordar desde la línea morada del MRT en Nonthaburi Civic Center o desde la línea Sukhumvit del BTS en Wat Phra Sri Mahathat.
 - **Taxi o Grab:** llevan de puerta a puerta, aunque la avenida Chaeng Watthana se colapsa por las tardes entre semana.
 
 Al ser martes, el viaje de ida coincidía con la hora punta de Bangkok. Cuando el concierto cae en día laborable, quienes salen del centro suelen ponerse en marcha a media tarde o hacer todo el trayecto en tren para esquivar los atascos.

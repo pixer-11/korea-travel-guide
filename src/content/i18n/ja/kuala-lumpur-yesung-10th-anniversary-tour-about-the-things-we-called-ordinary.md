@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: kuala-lumpur-yesung-10th-anniversary-tour-about-the-things-we-called-ordinary
-srcHash: '7fd0e95df3c9'
+srcHash: 'c15feef66954'
 title: 'YESUNG 10th Anniversary Tour: ABOUT THE THINGS WE CALLED ORDINARY クアラルンプール公演の日程・チケット・会場'
 description: 'YESUNG 10th Anniversary Tour: ABOUT THE THINGS WE CALLED ORDINARYのクアラルンプール公演は、2026年11月7日（土）にZeppクアラルンプールで行われる予定でした。'
 quickAnswer: 'YESUNG 10th Anniversary Tour: ABOUT THE THINGS WE CALLED ORDINARYのクアラルンプール公演は、2026年11月7日（土）にZeppクアラルンプールで行われる予定でした。会場があるのはブキッ・ビンタン・シティセンター（Bukit Bintang City Centre、BBCC）という複合開発エリアで、LRTとKLモノレールが乗り入れるハントゥア駅（Hang Tuah）と直結しています。チケット販売と開場時間は主催者の管轄でした。本ガイドでは、会場と交通手段、そしてZeppでの公演当日の一般的な流れをまとめています。'
@@ -69,7 +69,7 @@ BBCCとららぽーとでは、ほぼどこでもカード決済とTouch 'n Go e
 
 - ブキッ・ビンタンの屋台街**アロー通り**（Jalan Alor）は夜更けまでにぎわっています。サテやエイのグリル、麺料理を求めて、終演後に立ち寄る人の定番スポットです。
 - チャイナタウンの**プタリン・ストリート**（Petaling Street）へは車ですぐです。屋根付きのマーケットや周辺のコピティアム（伝統的な喫茶店）は、翌朝の朝食にぴったりです。
-- **パビリオン・クアラルンプール**（Pavilion Kuala Lumpur）とブキッ・ビンタン通り（Jalan Bukit Bintang）沿いのショッピング街へは、徒歩またはモノレールで1駅です。
+- **パビリオン・クアラルンプール**（Pavilion Kuala Lumpur）とブキッ・ビンタン通り（Jalan Bukit Bintang）沿いのショッピング街へは、徒歩またはモノレールで2駅です。
 
 ## 11月の天気と帰り道
 

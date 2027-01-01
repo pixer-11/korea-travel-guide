@@ -42,6 +42,7 @@ faq:
     a: Most visitors spend an afternoon and evening at one park, from the activities into the evening on the lawn. Some cycle between two parks on Ttareungyi rental bikes.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## Nine days on the riverbank
 
@@ -98,4 +99,4 @@ The Hangang Bus ferry is another way to travel along the water between the main 
 
 Each park opens onto a different part of Seoul. From Yeouido, the 63 Building and the Yeouido Saetgang Ecological Park are close by, and The Hyundai Seoul department store is a short walk inland. From Banpo, you can cross the lower deck of Jamsu Bridge on foot towards Yongsan.
 
-Mangwon Hangang Park sits next to Mangwon-dong's cafés and its market. From there it's a short subway ride to Hapjeong and Hongdae for the evening. Ttukseom is a single stop from Seoul Forest and the converted warehouses of Seongsu-dong, which many visitors combine with an afternoon at the river.
+Mangwon Hangang Park sits next to Mangwon-dong's cafés and its market. From there it's a short subway ride to Hapjeong and Hongdae for the evening. From Ttukseom, the converted warehouses of Seongsu-dong are two subway stops away with a change at Konkuk University Station, and many visitors combine them with an afternoon at the river.

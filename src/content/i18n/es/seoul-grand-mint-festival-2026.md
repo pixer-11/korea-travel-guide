@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-grand-mint-festival-2026
-srcHash: 'fa242a35baa1'
+srcHash: 'dcfc0b8efb95'
 title: 'Grand Mint Festival 2026: fechas, entradas y recinto (Seúl)'
 description: El Grand Mint Festival 2026 estaba previsto para el 17-18 de octubre de 2026 en el Parque Olímpico de Seúl (Corea del Sur), con un cartel de música indie, folk y alternativa.
 quickAnswer: El Grand Mint Festival 2026 tenía como fechas anunciadas el 17-18 de octubre de 2026. Su sede era el Parque Olímpico (Olympic Park) de Seúl, el mismo y extenso recinto ajardinado que este festival otoñal ocupa desde hace años. El programa anunciado reunía durante dos días, al aire libre, a artistas de indie, folk y música alternativa repartidos en varios escenarios sobre el césped del parque. Tradicionalmente, el festival ha vendido tanto entradas de un día como abonos de dos días.
@@ -58,4 +58,4 @@ Las puertas suelen abrirse con bastante antelación respecto al primer concierto
 
 El propio Parque Olímpico merece una visita más allá del festival. En el mismo recinto se encuentran el Museo Olímpico de Seúl, el parque de esculturas al aire libre SOMA y las murallas de tierra de la fortaleza de Mongchontoseong, que pueden recorrerse gratuitamente fuera del horario del festival.
 
-Además, el distrito de Songpa queda cerca de Lotte World y del río Han, dos complementos sencillos para un viaje más largo por Seúl. A una sola parada de metro de la estación Olympic Park está Jamsil, una base práctica con conexiones directas al parque.
+Además, el distrito de Songpa queda cerca de Lotte World y del río Han, dos complementos sencillos para un viaje más largo por Seúl. A una sola parada de metro de la estación Mongchontoseong (línea 8) está Jamsil, una base práctica con conexiones directas al parque.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: madrid-bryan-adams-tour
-srcHash: 'b82edafa5d8d'
+srcHash: 'c1397b849d61'
 title: 'Gira de Bryan Adams en Madrid: fecha, entradas y recinto'
 description: La gira de Bryan Adams llega al Movistar Arena de Madrid el 10 de noviembre de 2026. Las entradas se venden para esa única noche en el recinto de la avenida de Felipe II, en el barrio de Salamanca.
 quickAnswer: La gira de Bryan Adams llega al Movistar Arena de Madrid el 10 de noviembre de 2026, y las entradas se venden para esa única noche en el recinto de la avenida de Felipe II, en el barrio de Salamanca. La parada de metro más cercana es Goya (líneas 2 y 4). La otra fecha de la gira en España será el 16 de noviembre, en el Palau Sant Jordi de Barcelona.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué significan «pista» y «grada» en la entrada?
     a: La pista es la zona de pie situada frente al escenario. La grada corresponde a los asientos escalonados que se elevan alrededor del recinto.
   - q: ¿Qué se puede hacer cerca del recinto antes del concierto?
-    a: En la calle de Goya hay bares de tapas y tiendas. El parque del Retiro empieza a pocos minutos a pie hacia el suroeste, y la plaza de toros de Las Ventas queda a una parada de metro en dirección noreste, por la línea 2.
+    a: En la calle de Goya hay bares de tapas y tiendas. El parque del Retiro empieza a pocos minutos a pie hacia el suroeste, y la plaza de toros de Las Ventas queda a dos paradas de metro en dirección noreste, por la línea 2.
 ---
 
 ## Una noche de noviembre en la avenida de Felipe II
@@ -53,7 +53,7 @@ Las plazas de aparcamiento en los alrededores son escasas, y las calles cercanas
 
 El recinto se encuentra en uno de los barrios más elegantes de Madrid, así que no faltan planes en los alrededores. La calle de Goya es una larga vía comercial, y en las manzanas aledañas abundan los bares de tapas y las cafeterías. A pocos minutos a pie hacia el suroeste empieza el parque del Retiro, que en noviembre invita a pasear al caer la tarde entre castaños de hojas otoñales.
 
-A una sola parada de metro en dirección noreste, por la línea 2, se alza la plaza de toros de Las Ventas, un emblema neomudéjar de ladrillo rojo y azulejo. Quienes se alojan en el centro suelen elegir hoteles cerca de Sol o de la Gran Vía, ya que la línea 2 une Sol y Goya directamente, sin transbordos.
+A dos paradas de metro en dirección noreste, por la línea 2, se alza la plaza de toros de Las Ventas, un emblema neomudéjar de ladrillo rojo y azulejo. Quienes se alojan en el centro suelen elegir hoteles cerca de Sol o de la Gran Vía, ya que la línea 2 une Sol y Goya directamente, sin transbordos.
 
 ## Una noche de concierto a la madrileña
 

@@ -42,7 +42,7 @@ faq:
 
 ## 交通与方位
 
-商业城位于Serangoon Rd 48号，从小印度地铁站（Little India MRT，滨海市区线Downtown Line与东北线North East Line）步行即可到达。从朝实龙岗路方向的出口出站，几分钟内就能看到这排店屋。斯里维拉玛卡里雅曼庙（Sri Veeramakaliamman Temple）是该地区历史最悠久的印度教庙宇之一，离商业城很近，可以安排在同一条散步路线上一起游览。竹脚中心（Tekka Centre）是一座湿货市场兼小贩中心，就在实龙岗路对面，逛完之后想吃点东西的话可以过去看看。
+商业城位于Serangoon Rd 48号，从小印度地铁站（Little India MRT，滨海市区线Downtown Line与东北线North East Line）步行即可到达。从朝实龙岗路方向的出口出站，几分钟内就能看到这排店屋。斯里维拉玛卡里雅曼庙（Sri Veeramakaliamman Temple）是该地区历史最悠久的印度教庙宇之一，离商业城很近，可以安排在同一条散步路线上一起游览。竹脚中心（Tekka Centre）是一座生鲜市场兼小贩中心，就在实龙岗路对面，逛完之后想吃点东西的话可以过去看看。
 
 ## 什么时候去比较好
 

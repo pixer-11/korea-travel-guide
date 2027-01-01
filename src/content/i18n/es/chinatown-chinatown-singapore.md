@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: chinatown-chinatown-singapore
-srcHash: 'cff80bc78c58'
+srcHash: 'c5c2cc3bc19d'
 title: 'Chinatown de Singapur: Guía de Viaje (4,4★)'
-description: 'Chinatown de Singapur está en el número 75 de Pagoda St, en pleno corazón del barrio chino, a un corto paseo o una parada de MRT del perfil urbano de la bahía. 4,4★ (8.417 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Chinatown de Singapur está en el número 75 de Pagoda St, en pleno corazón del barrio chino, a un corto paseo o una parada de MRT del perfil urbano de la bahía. Se trata de un distrito comercial muy visitado, nada secreto, así que lo inteligente es organizar la visita en torno al horario de 10:00 a 22:00 en vez de esperar callejones vacíos. Vale la pena acercarse por los templos y los puestos callejeros de Pagoda, Trengganu y Smith Streets, y combinar la visita con un paseo nocturno de regreso a Marina Bay para disfrutar del perfil urbano.
+description: 'Chinatown de Singapur está en el número 75 de Pagoda St, en pleno corazón del barrio chino, a 20 minutos a pie o tres paradas de MRT de Marina Bay. 4,4★ (8.417 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Chinatown de Singapur está en el número 75 de Pagoda St, en pleno corazón del barrio chino, a 20 minutos a pie o tres paradas de MRT de Marina Bay. Se trata de un distrito comercial muy visitado, nada secreto, así que lo inteligente es organizar la visita en torno al horario de 10:00 a 22:00 en vez de esperar callejones vacíos. Vale la pena acercarse por los templos y los puestos callejeros de Pagoda, Trengganu y Smith Streets, y combinar la visita con un paseo nocturno de regreso a Marina Bay para disfrutar del perfil urbano.
 faq:
   - q: ¿Dónde está exactamente Chinatown de Singapur respecto a Marina Bay?
-    a: Se encuentra en el número 75 de Pagoda St, a unos 20 minutos a pie o un corto trayecto en taxi desde Marina Bay Sands y el paseo marítimo, y a solo una parada en MRT.
+    a: Se encuentra en el número 75 de Pagoda St, a unos 20 minutos a pie del paseo marítimo de Marina Bay, o a tres paradas de la línea Downtown de Bayfront, la estación de Marina Bay Sands.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
     a: Las mañanas entre semana, poco después de la apertura a las 10:00, son las más tranquilas; los fines de semana y las tardes-noches concentran el mayor tránsito de gente, sobre todo en Pagoda y Trengganu Streets.
   - q: ¿Cómo se llega en MRT?

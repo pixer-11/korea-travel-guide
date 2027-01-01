@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-wtt-finals
-srcHash: '176bf5860f21'
+srcHash: '8e57e9002e02'
 title: 'WTT Finals en Hong Kong: fechas, entradas y sede'
 description: Las fechas de las WTT Finals de 2026 en Hong Kong son del 9 al 13 de diciembre. Este campeonato cierra la temporada del circuito World Table Tennis y reúne a los jugadores mejor clasificados del año.
 quickAnswer: Las fechas de las WTT Finals de 2026 en Hong Kong son del 9 al 13 de diciembre. Este campeonato cierra la temporada del circuito World Table Tennis y reúne a los jugadores mejor clasificados del año. En su web oficial, World Table Tennis (WTT) publica la sede, el calendario de sesiones y los enlaces para comprar entradas.
@@ -71,6 +71,6 @@ Cerca del pabellón hay varias opciones sencillas:
 - **Avenida de las Estrellas (Avenue of Stars):** un tramo del paseo marítimo con huellas de manos y estatuas dedicadas al cine de Hong Kong.
 - **Mercado nocturno de Temple Street (Temple Street Night Market):** junto a las estaciones de Jordan y Yau Ma Tei, con puestos callejeros y tentempiés para después de las sesiones nocturnas.
 - **Star Ferry:** el trayecto entre Tsim Sha Tsui y Central es lento y barato, y permite contemplar la bahía entre sesión y sesión.
-- **Whampoa:** a una parada de MTR de Hung Hom, con su centro comercial en forma de barco y multitud de restaurantes locales.
+- **Whampoa:** a unos 15 minutos a pie de Hung Hom, con su centro comercial en forma de barco y multitud de restaurantes locales.
 
 Muchos de los que viajan expresamente para las Finals se quedan los cinco días y combinan las sesiones de las primeras rondas con tardes de paseo por Kowloon.

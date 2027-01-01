@@ -44,6 +44,7 @@ faq:
     a: Closest are the resort's own hotels. Other options are the airport hotels and the Unseo Station area on AREX, both handy for the late trip back after a show.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## Two nights on Yeongjong Island
 
@@ -65,7 +66,7 @@ The trip from central Seoul usually takes over an hour each way. That is why man
 
 ## Staying and eating nearby
 
-The resort's own hotels sit closest to the arena, and on concert nights rooms there tend to go to ticket holders first. Visitors who miss out usually stay at the airport hotels or near Unseo Station, one stop before the terminals on AREX.
+The resort's own hotels sit closest to the arena, and on concert nights rooms there tend to go to ticket holders first. Visitors who miss out usually stay at the airport hotels or near Unseo Station, two stops before Terminal 1 on the AREX all-stop train.
 
 Within the resort complex, restaurants and cafés line the indoor walkway, so a pre-show meal never means going outside. Paradise City, another integrated resort, is a short drive away. For a daytime break between two shows, Eulwangni Beach on the island's west side has seafood restaurants and wide tidal flats at low tide.
 

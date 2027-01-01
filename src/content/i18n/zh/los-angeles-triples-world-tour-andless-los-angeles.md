@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: los-angeles-triples-world-tour-andless-los-angeles
-srcHash: 'a18a7e735d37'
+srcHash: '58850cb3a662'
 title: tripleS世界巡演ANDLESS洛杉矶站：日期、票务与场馆（洛杉矶）
 description: tripleS世界巡演ANDLESS洛杉矶站的日程为2026年11月24日，地点是韩国城威尔希尔大道与西部大道交会处的装饰艺术风格剧院威尔特恩剧院（The Wiltern）。
 quickAnswer: tripleS世界巡演ANDLESS洛杉矶站的日程为2026年11月24日，场馆是洛杉矶韩国城的威尔特恩剧院（The Wiltern）。这座装饰艺术风格的剧院位于威尔希尔大道（Wilshire Boulevard）与西部大道（Western Avenue）交会处，地铁D线的Wilshire/Western站就在同一个路口，因此来这里看演出的观众通常不开车。门票通过场馆官网的活动页面发售。
@@ -9,7 +9,7 @@ faq:
   - q: tripleS世界巡演ANDLESS洛杉矶站的时间和地点是？
     a: 演出日期为2026年11月24日（星期二），地点是洛杉矶韩国城的威尔特恩剧院（The Wiltern），地址为3790 Wilshire Boulevard，紧邻西部大道（Western Avenue）。
   - q: 去威尔特恩剧院最方便的方式是什么？
-    a: 乘地铁D线在Wilshire/Western站下车，出站就是剧院所在的路口。从好莱坞出发，可乘B线到Wilshire/Vermont站，换乘D线向西坐一站即到。
+    a: 乘地铁D线在Wilshire/Western站下车，出站就是剧院所在的路口。从好莱坞出发，可乘B线到Wilshire/Vermont站，换乘D线向西坐两站即到。
   - q: 演唱会是坐席还是站席？
     a: 举办演唱会时，威尔特恩剧院一般是一层不对号站席，楼上则是阶梯式的固定座位楼座。场馆可容纳约1,850人，大多数位置离舞台都不远，视野不错。
   - q: 感恩节假期对行程有影响吗？
@@ -53,7 +53,7 @@ tripleS的组合结构相当特别。这个团体由首尔经纪公司Modhaus运
 公共交通是最省事的选择。威尔特恩剧院就在地铁D线Wilshire/Western站旁，乘客从站台上来，就站在剧院招牌所在的路口。
 
 - **从市中心和联合车站（Union Station）出发**：D线沿威尔希尔大道一路向西，无需换乘。
-- **从好莱坞或北好莱坞出发**：乘B线到Wilshire/Vermont站，换乘D线向西坐一站即到。
+- **从好莱坞或北好莱坞出发**：乘B线到Wilshire/Vermont站，换乘D线向西坐两站即到。
 - **从洛杉矶国际机场出发**：机场的公共交通接驳可连通地铁网络，但感恩节当周路况拥堵，所需时间难以预估。
 
 开车也可以，只是速度慢。工作日傍晚的威尔希尔大道是通勤车流密集的干道。韩国城这一带的停车场大多是收费露天停车场和停车楼，收费标准在各入口处都有公示。网约车一般在西部大道上下客，就在威尔希尔大道临街一侧的拐角处。

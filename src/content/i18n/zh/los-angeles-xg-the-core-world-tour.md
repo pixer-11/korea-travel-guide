@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: los-angeles-xg-the-core-world-tour
-srcHash: 'bc65d8ae2d6d'
+srcHash: '32c3e8e7275d'
 title: XG The Core世界巡演洛杉矶站：日期、门票与场馆
 description: XG The Core世界巡演洛杉矶站的演出日期为2026年11月5日（星期四），地点是洛杉矶市中心的Crypto.com体育馆（Crypto.com Arena）。
 quickAnswer: XG The Core世界巡演洛杉矶站的演出日期为2026年11月5日（星期四），地点是洛杉矶市中心的Crypto.com体育馆（Crypto.com Arena）。场馆位于南公园（South Park）的1111 South Figueroa Street，从地铁A线和E线的Pico站步行过去很近。主办方在XG官网公布购票链接，场馆的演出门票则通过AXS发售。
@@ -68,7 +68,7 @@ A线和E线都停靠**Pico站**，车站在体育馆以南，步行约五分钟�
 
 散场后，大部分观众会沿菲格罗亚街往南走到Pico站，列车很快就会挤满。先在L.A. Live吃点东西再走的人，通常能赶上空一些的车。
 
-## 三站地铁外的日式晚餐
+## 四站地铁外的日式晚餐
 
 既然是日本组合的演出，演出前后去小东京（Little Tokyo）是再自然不过的选择。从Pico站坐A线或E线往北，到**Little Tokyo/Arts District站**下车即可。区域连接线开通后，这段路程无需换乘，一趟直达。
 

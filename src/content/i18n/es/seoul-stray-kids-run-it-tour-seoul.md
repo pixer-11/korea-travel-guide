@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-stray-kids-run-it-tour-seoul
-srcHash: '871cd1b35e39'
+srcHash: 'b02df68f0aff'
 title: 'Stray Kids, gira ''RUN IT'' en Seúl: fechas, entradas y recinto (Seúl)'
 description: La gira 'RUN IT' de Stray Kids tenía prevista su parada en Seúl para finales de 2026 en el KSPO Dome, dentro del Parque Olímpico del distrito de Songpa-gu. Era la cita en casa de su gira mundial.
 quickAnswer: La parada de Seúl de la gira 'RUN IT' de Stray Kids estaba prevista para finales de 2026 en el KSPO Dome, situado en el Parque Olímpico (Olympic Park) de Songpa-gu, en Seúl. Dentro de la gira mundial de 2026 del grupo, era el concierto en su propia ciudad. Al recinto se llega en un breve paseo desde las estaciones de Olympic Park (línea 5) y Mongchontoseong (línea 8).
@@ -15,7 +15,7 @@ faq:
   - q: ¿Era necesario el lightstick oficial?
     a: No era obligatorio, aunque la mayoría de los STAY llevaban el Nachimbong. En los conciertos de pabellón en Corea es habitual sincronizar los lightsticks por Bluetooth, de modo que todo el recinto se ilumina con los mismos colores.
   - q: ¿Qué más había cerca del KSPO Dome?
-    a: En el propio Parque Olímpico se encuentran las murallas de la fortaleza de Mongchontoseong, de la época Baekje, y la Puerta de la Paz Mundial. A dos paradas hacia el oeste por la línea 8 queda Jamsil, con la Lotte World Tower y el lago Seokchon.
+    a: En el propio Parque Olímpico se encuentran las murallas de la fortaleza de Mongchontoseong, de la época Baekje, y la Puerta de la Paz Mundial. A una parada de Mongchontoseong hacia el oeste por la línea 8 queda Jamsil, con la Lotte World Tower y el lago Seokchon.
 ---
 
 ## La parada de RUN IT en el KSPO Dome
@@ -49,4 +49,4 @@ En la explanada, los fans intercambian además pequeños obsequios, como photoca
 
 El Parque Olímpico merece un paseo por sí mismo. Entre sus colinas de césped se esconde Mongchontoseong, una muralla de tierra del reino de Baekje. La Puerta de la Paz y la explanada de la Puerta de la Paz Mundial son los puntos donde los fans suelen reunirse y hacerse fotos.
 
-A dos paradas hacia el oeste por la línea 8 se encuentra Jamsil, donde están la Lotte World Tower, el lago Seokchon y el complejo de Lotte World. Justo al sur del parque, los restaurantes del callejón gastronómico de Bangi-dong se llenan de comensales hasta tarde las noches de concierto. Muchos de quienes acuden al recinto para un espectáculo escogen hotel en Jamsil y así se ahorran un largo trayecto pasada la medianoche.
+A una parada de Mongchontoseong hacia el oeste por la línea 8 se encuentra Jamsil, donde están la Lotte World Tower, el lago Seokchon y el complejo de Lotte World. Justo al sur del parque, los restaurantes del callejón gastronómico de Bangi-dong se llenan de comensales hasta tarde las noches de concierto. Muchos de quienes acuden al recinto para un espectáculo escogen hotel en Jamsil y así se ahorran un largo trayecto pasada la medianoche.

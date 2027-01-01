@@ -29,13 +29,14 @@ faq:
   - q: Can the general public attend?
     a: Yes. The weekdays were mainly for trade visitors. The weekend, Saturday 10 and Sunday 11 October, was open to the general public. Each ticket type covered its own set of days.
   - q: How do I get to the fair?
-    a: The S-Bahn (S3, S4, S5 or S6) stops at Frankfurt (Main) Messe, and the U4 stops at Festhalle/Messe. Messe is one S-Bahn stop from Frankfurt Hauptbahnhof.
+    a: The S-Bahn (S3, S4, S5 or S6) stops at Frankfurt (Main) Messe, and the U4 stops at Festhalle/Messe. Messe is two S-Bahn stops from Frankfurt Hauptbahnhof.
   - q: How long should I spend there?
     a: A full day covers one or two focused areas. Trade visitors with meetings usually spend two to three days. The grounds are too big to see properly in a few hours.
   - q: Where should I stay during the fair?
     a: Frankfurt hotels usually fill up and get more expensive during fair week. Mainz, Wiesbaden and Darmstadt all have direct trains and are common alternatives.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## Five days of rights deals and reading crowds
 
@@ -51,7 +52,7 @@ The fair occupies the **Messe Frankfurt** exhibition grounds, between the city c
 
 - **S-Bahn:** lines S3, S4, S5 and S6 to *Frankfurt (Main) Messe*.
 - **U-Bahn:** U4 to *Festhalle/Messe*, close to the City entrance by the Festhalle.
-- **From the airport:** the S-Bahn runs into the city, with a change on some routes. Frankfurt Hauptbahnhof is one stop from Messe on the S-Bahn.
+- **From the airport:** the S-Bahn runs into the city, with a change on some routes. Frankfurt Hauptbahnhof is two stops from Messe on the S-Bahn.
 - **On foot:** the Hauptbahnhof is a straightforward walk away when the trains are packed.
 
 Hotels across Frankfurt and as far out as Mainz, Darmstadt and Wiesbaden usually fill up during fair week, and prices go up. Many visitors stay in a neighbouring city on a direct train line.

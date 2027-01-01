@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fujiyoshida-mt-fuji-international-marathon
-srcHash: 'f8428e6aec68'
+srcHash: 'c39e29d1ff2d'
 title: 'Maratón Internacional del Monte Fuji: fechas, inscripciones y sede (Fujiyoshida)'
 description: El Maratón Internacional del Monte Fuji tenía como fecha anunciada el domingo 13 de diciembre de 2026, en la zona de los Cinco Lagos del Fuji, alrededor de Fujiyoshida (prefectura de Yamanashi).
 quickAnswer: El Maratón Internacional del Monte Fuji tenía como fecha anunciada el domingo 13 de diciembre de 2026. El escenario era la zona de los Cinco Lagos del Fuji, alrededor de Fujiyoshida, en la prefectura de Yamanashi. En su web oficial, la organización publicaba la ubicación exacta, el mapa del recorrido, el reglamento y los enlaces de inscripción. La mayoría de los corredores llegaba en el Ferrocarril Fujikyu o en autobús de autopista desde Shinjuku, y pasaba una o dos noches cerca de Fujiyoshida o del lago Kawaguchi.
@@ -37,7 +37,7 @@ Por cualquiera de las dos vías, el trayecto desde el centro de Tokio era de una
 
 ## Dónde solían alojarse los corredores
 
-El alojamiento se concentraba en dos núcleos. En Fujiyoshida había hoteles de negocios y casas de huéspedes cerca de la estación de Fujisan y de la de Shimoyoshida, muchos de ellos más económicos y menos turísticos que los establecimientos junto al lago. Fujikawaguchiko, una parada más allá y al final de la línea, reunía los ryokan, los hoteles a orillas del lago y los complejos de aguas termales (onsen).
+El alojamiento se concentraba en dos núcleos. En Fujiyoshida había hoteles de negocios y casas de huéspedes cerca de la estación de Fujisan y de la de Shimoyoshida, muchos de ellos más económicos y menos turísticos que los establecimientos junto al lago. Fujikawaguchiko, dos paradas más allá de Fujisan y al final de la línea, reunía los ryokan, los hoteles a orillas del lago y los complejos de aguas termales (onsen).
 
 Los visitantes solían alojarse a poca distancia a pie de alguna estación de la Fujikyu. En toda la zona de los Cinco Lagos del Fuji escaseaban los taxis, y por la tarde los autobuses pasaban con menos frecuencia. Estar cerca de la línea simplificaba la mañana de la carrera y, después, acortaba el regreso con las piernas cansadas.
 
@@ -70,6 +70,6 @@ Casi todas las vistas clásicas de la localidad obligan a subir escaleras, así 
 - **Pagoda Chureito (Parque Arakurayama Sengen):** La pagoda roja de cinco pisos con el Fuji al fondo es una de las imágenes más fotografiadas de Japón. Para llegar había que subir varios cientos de escalones desde la estación de Shimoyoshida, toda una prueba al día siguiente de correr 42 kilómetros.
 - **Santuario Kitaguchi Hongu Fuji Sengen (Kitaguchi Hongu Fuji Sengen Jinja):** Este santuario rodeado de bosque cuenta con un largo camino de acceso flanqueado por cedros. Antiguamente era el punto de partida de los peregrinos que ascendían al Fuji por la cara norte. El paseo es llano y tranquilo.
 - **Honcho-dori:** La principal calle comercial de Fujiyoshida avanza en línea recta hacia la montaña. Los días despejados, la estampa de la calle con el volcán al fondo atraía a un goteo constante de fotógrafos.
-- **Lago Kawaguchi:** Quedaba a una sola parada en el Ferrocarril Fujikyu. Desde la orilla norte se contemplaban amplias vistas del Fuji al otro lado del agua.
+- **Lago Kawaguchi:** Quedaba a dos paradas de la estación de Fujisan en el Ferrocarril Fujikyu. Desde la orilla norte se contemplaban amplias vistas del Fuji al otro lado del agua.
 
 Para quien aún tuviera piernas, también estaba cerca Fuji-Q Highland, el parque de montañas rusas situado junto a la estación de Fuji-Q Highland de la Fujikyu. A mediados de diciembre la luz se apagaba a media tarde, y los visitantes solían reservar las mañanas para las vistas de la montaña, cuando el Fuji aparecía despejado de nubes con más frecuencia.

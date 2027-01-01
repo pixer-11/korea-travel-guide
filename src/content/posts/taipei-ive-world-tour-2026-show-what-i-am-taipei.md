@@ -15,7 +15,7 @@ faq:
   - q: What are the exact dates and venue?
     a: IVE was scheduled to perform at Taipei Arena on September 11, 12, and 13, 2026, as part of the SHOW WHAT I AM World Tour.
   - q: How do I get to Taipei Arena?
-    a: Taipei Arena sits directly above Taipei Arena Station on the Taipei MRT Wenhu Line (Brown Line), so the walk from the platform into the venue happens without going outside first.
+    a: Taipei Arena is right beside Exit 2 of Taipei Arena Station on the Taipei MRT Songshan–Xindian Line (Green Line).
   - q: How do I buy tickets?
     a: Tickets were sold through official Taiwan ticketing platforms tied to IVE's tour announcements. Multi-night runs like this often have staggered on-sale dates and a fan-club presale ahead of the general sale, and resale sites sit outside that system.
   - q: Which night is least crowded to arrive early for?
@@ -43,6 +43,7 @@ eventPerformer:
   name: IVE
   kind: group
 eventFactsAsked: true
+updatedDate: '2027-01-02'
 ---
 An IVE arena night tends to announce itself before you see the building. Lightsticks bob in clusters near the entrance, fan-made banners get unfurled and photographed, and the low hum of pre-show excitement rolls across the plaza at Taipei Arena in waves. The Taipei stop was set for three nights: September 11, 12 and 13, 2026.
 
@@ -54,7 +55,7 @@ A three-night booking at an arena this size is not a small commitment for a tour
 
 ## Getting to Taipei Arena
 
-Taipei Arena sits directly above Taipei Arena Station on the Wenhu Line (Brown Line); you can walk straight from the platform into the venue's lower concourse without surfacing on the street, which matters a lot when tens of thousands of people are trying to leave a show at once. The surrounding Songshan District blends office towers, MRT-linked shopping malls, and a dense grid of night-market-adjacent streets, so there is plenty nearby to fill an hour or three. A walk toward the nearby Raohe Street Night Market is an easy way to eat before a show.
+Taipei Arena stands right beside Exit 2 of Taipei Arena Station on the Songshan–Xindian Line (Green Line), so there is hardly any walking between the train and the doors. The surrounding Songshan District blends office towers, MRT-linked shopping malls, and a dense grid of night-market-adjacent streets, so there is plenty nearby to fill an hour or three. Raohe Street Night Market, two stops east beside Songshan Station, is an easy place to eat before a show.
 
 ## What the venue experience feels like
 
@@ -70,7 +71,7 @@ With three consecutive nights, crowd patterns usually shift a little. The first 
 
 Taiwanese concertgoers overwhelmingly buy tickets through official local ticketing platforms rather than international resellers, and tickets for a run like this typically go on sale in tiered phases: a fan-club presale followed by a general public sale.
 
-Payment at the arena and surrounding vendors is almost entirely by contactless card or Taiwan's EasyCard/iPASS transit cards, though small night-market stalls nearby still favor cash. Lightsticks (the official IVE "Moment" bong) are common but not mandatory; plenty of attendees just bring phone lights. International fans often underestimate how quickly the Wenhu Line platform floods after a show ends, and regulars tend to linger 15–20 minutes on the concourse before heading down to the MRT to miss the worst of the crush.
+Payment at the arena and surrounding vendors is almost entirely by contactless card or Taiwan's EasyCard/iPASS transit cards, though small night-market stalls nearby still favor cash. Lightsticks (the official IVE "Moment" bong) are common but not mandatory; plenty of attendees just bring phone lights. International fans often underestimate how quickly the Green Line platform floods after a show ends, and regulars tend to linger 15–20 minutes on the concourse before heading down to the MRT to miss the worst of the crush.
 
 Queuing at Taipei Arena is orderly and lane-marked well before doors, and joining the line without merchandise or floor tickets is entirely normal.
 

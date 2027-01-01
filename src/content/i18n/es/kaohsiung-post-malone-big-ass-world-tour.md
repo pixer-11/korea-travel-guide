@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kaohsiung-post-malone-big-ass-world-tour
-srcHash: '12e83890c81c'
+srcHash: '4c0a9cc6b844'
 title: 'Post Malone – Big Ass World Tour: fechas, entradas y recinto (Kaohsiung)'
 description: Dentro de la etapa asiática de su Big Ass World Tour, Post Malone tenía previsto actuar en el Estadio Nacional de Kaohsiung el 19 de septiembre de 2026.
 quickAnswer: Dentro de la etapa asiática de su Big Ass World Tour, Post Malone tenía previsto actuar en el Estadio Nacional de Kaohsiung (Kaohsiung National Stadium) el 19 de septiembre de 2026. El recinto es el emblemático estadio de energía solar del distrito de Zuoying, y la cita consistía en una única gran noche, no en un fin de semana de festival.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde se podían comprar las entradas?
     a: En Taiwán, las entradas para los conciertos en estadios suelen venderse a través de las ticketeras locales oficiales y no en la web del propio artista. Tratándose de un concierto tan demandado, los vendedores autorizados eran la única vía fiable, mientras que la reventa no verificada entrañaba un riesgo real.
   - q: ¿Cómo se llega al Estadio Nacional de Kaohsiung?
-    a: La Línea Roja del metro de Kaohsiung llega a la estación Zuoying/Estación Principal de Kaohsiung (Zuoying/Kaohsiung Main Station), desde la que se puede ir a pie hasta el estadio. Zuoying es además la parada del tren de alta velocidad en la ciudad, de modo que los trenes procedentes de Taipéi llegan al mismo lugar.
+    a: La Línea Roja del metro de Kaohsiung para en la estación World Games (R17), a un corto paseo del estadio. Los trenes procedentes de Taipéi llegan a Zuoying, la estación de alta velocidad de la ciudad, una parada de metro más al sur.
   - q: ¿Es un recinto cubierto o al aire libre?
     a: El Estadio Nacional de Kaohsiung es al aire libre y cuenta con una cubierta parcial de paneles solares. En septiembre, las noches de Kaohsiung son cálidas y húmedas, y no es raro que caiga alguna lluvia de finales de verano.
   - q: ¿Cuánto tiempo había que reservar para la noche?
@@ -37,10 +37,10 @@ Se encuentra en el distrito de Zuoying, a poca distancia del nudo ferroviario de
 Zuoying es el gran nudo de transportes de Kaohsiung, por lo que llegar al recinto resulta sencillo incluso para quien visita la ciudad por primera vez.
 
 - **Tren de alta velocidad:** la estación de alta velocidad de Zuoying (Zuoying HSR Station) está a menos de dos horas de Taipéi, y muchos aficionados hacen el viaje de ida y vuelta en el día o pasan la noche fuera de la capital.
-- **Metro de Kaohsiung:** desde la estación Zuoying/Estación Principal de Kaohsiung (Zuoying/Kaohsiung Main Station), en la Línea Roja, se llega andando al estadio.
-- **Desde el Aeropuerto Internacional de Kaohsiung:** la Línea Roja del metro va directa a Zuoying en unos 20-25 minutos.
+- **Metro de Kaohsiung:** la estación World Games (R17), en la Línea Roja, queda a un corto paseo del estadio, una parada al norte de Zuoying.
+- **Desde el Aeropuerto Internacional de Kaohsiung:** la Línea Roja del metro va directa a World Games, sin transbordos.
 
-Es habitual que la estación de Zuoying se llene justo cuando cierran las puertas y de nuevo a la salida del concierto, en ambos sentidos.
+Es habitual que la estación World Games se llene justo cuando cierran las puertas y de nuevo a la salida del concierto, en ambos sentidos.
 
 ## Entradas y detalles oficiales
 

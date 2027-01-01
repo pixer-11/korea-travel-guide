@@ -61,6 +61,7 @@ For general visitor assistance in English (lost items, illness, disasters, gener
 - [Visit Japan Web (official pre-arrival registration portal)](https://www.vjw.digital.go.jp/)
 - [Japan National Tourism Organization (JNTO), japan.travel, Japan Visitor Hotline](https://www.japan.travel/en/plan/hotline/)
 - [GO TOKYO, official Tokyo travel guide: IC cards and transport passes](https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html)
+- [Japan Rail Pass, official site](https://japanrailpass.net/en/)
 - [Seven Bank, ATMs for international cards](https://www.sevenbank.co.jp/intlcard/card2.html)
 
 *Rules on visas, JESTA, taxes, and fares change; always verify against these official sources close to your travel dates.*

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-joyland-festival
-srcHash: 'b6cb859b8c2d'
+srcHash: 'd58985ab0bfb'
 title: 'Joyland Festival: fechas, entradas y recinto (Yakarta)'
 description: Joyland Festival tenía como fechas el 28 y 29 de noviembre de 2026 en el complejo GBK de Senayan, en Yakarta, donde música, monólogos de humor y cine compartían un mismo recinto.
 quickAnswer: Las fechas anunciadas para Joyland Festival eran el 28 y 29 de noviembre de 2026, en el complejo GBK de Senayan, en Yakarta. Durante dos días, el programa reunía música, humor y cine en un recinto al aire libre. La organización dio a conocer las fechas, las distintas categorías de entradas y el cartel. Para llegar al complejo, lo más sencillo era la línea Norte-Sur del MRT, con parada en las estaciones de Istora Mandiri o Senayan.
@@ -38,7 +38,7 @@ Un festival aquí no se monta en un descampado, sino dentro de ese gran complejo
 
 Senayan se encuentra en el cruce de Jalan Sudirman con Jalan Gatot Subroto, dos de las vías más congestionadas de Yakarta. Un fin de semana de festival, el tráfico en torno al GBK apenas avanza. Por eso la mayoría de los habituales deja el coche en casa y opta por el tren.
 
-- **Línea Norte-Sur del MRT:** la estación de Istora Mandiri está en Jalan Sudirman, junto al lado este del GBK. Una parada más al norte queda la de Senayan, cerca de FX Sudirman y Plaza Senayan.
+- **Línea Norte-Sur del MRT:** la estación de Istora Mandiri está en Jalan Sudirman, junto al lado este del GBK. Una parada más al sur queda la de Senayan, cerca de FX Sudirman y Plaza Senayan.
 - **Corredor 1 de TransJakarta** (Blok M–Kota): recorre Sudirman y para al lado del complejo.
 - **Cercanías KRL:** la estación de Palmerah, en la línea de Rangkasbitung, queda justo al oeste del GBK. Resulta muy práctica para quienes llegan desde Tangerang o desde el suroeste.
 

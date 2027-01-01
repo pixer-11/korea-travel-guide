@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: frankfurt-am-main-frankfurter-buchmesse
-srcHash: 'd609ba28390f'
+srcHash: 'f70040dbc32c'
 title: 法兰克福书展：日期、门票与场馆（美因河畔法兰克福）
 description: 2026年法兰克福书展（Frankfurter Buchmesse）的日程为10月7日至11日，地点在美因河畔法兰克福的法兰克福展览中心（Messe Frankfurt）。乘坐S-Bahn可在Messe站下车。
 quickAnswer: 2026年法兰克福书展（Frankfurter Buchmesse）的日程为10月7日至11日，地点在美因河畔法兰克福的法兰克福展览中心（Messe Frankfurt）。乘S-Bahn到Messe站，或乘U4到Festhalle/Messe站，都能直达展区。书展以业内交易为主，10月10日至11日的周末是公众开放日。专业观众票和公众票的有效日期并不相同。
@@ -11,7 +11,7 @@ faq:
   - q: 普通公众可以参观吗？
     a: 可以。工作日主要面向专业观众，10月10日周六和11日周日的周末向普通公众开放。不同类型的门票各自对应不同的入场日期。
   - q: 怎样前往书展？
-    a: S-Bahn的S3、S4、S5、S6线停靠Frankfurt (Main) Messe站，U4线停靠Festhalle/Messe站。从法兰克福中央火车站乘S-Bahn到Messe站只有一站。
+    a: S-Bahn的S3、S4、S5、S6线停靠Frankfurt (Main) Messe站，U4线停靠Festhalle/Messe站。从法兰克福中央火车站乘S-Bahn到Messe站只有两站。
   - q: 在展会上一般待多久？
     a: 一整天可以重点逛一两个区域。有会谈安排的专业观众通常会待两到三天。展区太大，几个小时根本看不过来。
   - q: 书展期间的住宿情况如何？
@@ -32,7 +32,7 @@ faq:
 
 - **S-Bahn**：乘S3、S4、S5或S6线到*Frankfurt (Main) Messe*站。
 - **U-Bahn**：乘U4线到*Festhalle/Messe*站，出站离节日大厅（Festhalle）旁的City入口很近。
-- **从机场出发**：乘S-Bahn进城，部分线路需要换乘。从法兰克福中央火车站（Frankfurt Hauptbahnhof）乘S-Bahn到Messe站只有一站。
+- **从机场出发**：乘S-Bahn进城，部分线路需要换乘。从法兰克福中央火车站（Frankfurt Hauptbahnhof）乘S-Bahn到Messe站只有两站。
 - **步行**：列车拥挤时，从中央火车站走过去也不费事。
 
 书展周期间，法兰克福全城乃至远至美因茨、达姆施塔特和威斯巴登的酒店通常都会满房，房价也随之上涨。不少访客选择住在有直达列车的周边城市。

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kuala-lumpur-5-seconds-of-summer-everyone-s-a-star-tour
-srcHash: '93d2c11f7d90'
+srcHash: '51987e175ed0'
 title: 5 Seconds of Summer「Everyone's a Star!」巡演吉隆坡站：日期、门票与场馆
 description: 5 Seconds of Summer「Everyone's a Star!」巡演吉隆坡站的日程为2026年11月17日（星期二），地点为吉隆坡武吉加里尔（Bukit Jalil）的Unifi Arena。
 quickAnswer: 5 Seconds of Summer「Everyone's a Star!」巡演吉隆坡站的日程为2026年11月17日（星期二），地点为吉隆坡武吉加里尔（Bukit Jalil）的Unifi Arena。这座场馆是武吉加里尔国家体育中心（Bukit Jalil National Sports Complex）的室内馆，从大城堡线（Sri Petaling Line）武吉加里尔轻轨站步行过去只需几分钟。这里的工作日晚场演出，大多数歌迷都选择坐轻轨前往，免得在晚高峰的车流里干耗。
@@ -51,7 +51,7 @@ faq:
 
 - **从占美清真寺（Masjid Jamek）、人民广场（Plaza Rakyat）或汉都亚（Hang Tuah）出发**：搭乘南行的大城堡线，直达武吉加里尔站。
 - **从吉隆坡中央车站（KL Sentral）出发**：先搭格拉那再也线（Kelana Jaya Line）到占美清真寺站，再换乘大城堡线。
-- **从武吉免登（Bukit Bintang）出发**：搭单轨列车坐一站到汉都亚站，在那里换乘。
+- **从武吉免登（Bukit Bintang）出发**：搭单轨列车坐两站到汉都亚站，在那里换乘。
 
 工作日下午5点以后开车去看演出，就得在武吉加里尔大道（Bukit Jalil Highway）上加入全城的晚高峰车阵。正因如此，大多数观众去程坐轻轨，回程再叫Grab，也有人干脆全程不碰汽车。
 

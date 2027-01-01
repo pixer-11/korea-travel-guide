@@ -10,18 +10,18 @@ eventEndDate: '2026-09-27'
 tags:
   - kuala lumpur
   - event
-quickAnswer: Post Malone's debut Malaysia show was set for September 27, 2026 at TM National Stadium (Stadium Nasional Bukit Jalil) in Kuala Lumpur, as part of his world tour. Ticket prices, gate times and support acts were not detailed in the announcement. The stadium sits in southern Kuala Lumpur, with the LRT Kelana Jaya Line reaching Bukit Jalil station a 10–15 minute walk away, and hotels cluster both around the complex and along the line in the city centre.
+quickAnswer: Post Malone's debut Malaysia show was set for September 27, 2026 at TM National Stadium (Stadium Nasional Bukit Jalil) in Kuala Lumpur, as part of his world tour. Ticket prices, gate times and support acts were not detailed in the announcement. The stadium sits in southern Kuala Lumpur, with the LRT Sri Petaling Line reaching Bukit Jalil station a 10–15 minute walk away, and hotels cluster both around the complex and along the line in the city centre.
 faq:
   - q: Where exactly is the concert?
     a: TM National Stadium (Stadium Nasional Bukit Jalil), inside the Bukit Jalil National Sports Complex in southern Kuala Lumpur.
   - q: What's the best way to get to the venue?
-    a: The LRT Kelana Jaya Line runs to Bukit Jalil station, about a 10–15 minute walk to the stadium. Rail is far more reliable than driving or ride-hailing given typical concert-night traffic around the complex.
+    a: The LRT Sri Petaling Line runs to Bukit Jalil station, about a 10–15 minute walk to the stadium. Rail is far more reliable than driving or ride-hailing given typical concert-night traffic around the complex.
   - q: How much are tickets and when do they go on sale?
     a: Pricing and on-sale dates were not part of the announcement. For high-demand stadium shows in KL, unofficial resale listings are a common scam target, and the promoter's ticketing partner is the only reliable source of face-value seats.
   - q: Is September 27, 2026 definitely the final date?
     a: September 27, 2026 was the announced date for the Kuala Lumpur show. Tour schedules can shift, and no changes to this one formed part of the announcement.
   - q: Should I book a hotel near the stadium or in central KL?
-    a: Either works, since the Kelana Jaya Line connects them. Bukit Jalil itself minimises post-show transit congestion, while central KL (Bukit Bintang, KLCC) offers far more to do around a concert night.
+    a: Either works, since rail links the two with one change. Bukit Jalil itself minimises post-show transit congestion, while central KL (Bukit Bintang, KLCC) offers far more to do around a concert night.
 aiGenerated: true
 draft: false
 eventRecurring: false
@@ -45,7 +45,7 @@ eventPerformer:
   name: Post Malone
   kind: person
 eventFactsAsked: true
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why this show mattered
 
@@ -59,9 +59,9 @@ The show was set for TM National Stadium (also known as Stadium Nasional Bukit J
 
 Bukit Jalil is well served by rail, which matters given how badly stadium-night traffic backs up around the complex:
 
-- **LRT Bukit Jalil station** (Kelana Jaya Line) is the closest stop, roughly a 10–15 minute walk to the stadium gates.
-- From KL Sentral, the Kelana Jaya Line connects directly, making it a straightforward one-line trip for anyone staying in the city center or near KLCC (via interchange).
-- From KLIA, the KLIA Ekspres or KLIA Transit into KL Sentral connects to the Kelana Jaya Line toward Bukit Jalil.
+- **LRT Bukit Jalil station** (Sri Petaling Line) is the closest stop, roughly a 10–15 minute walk to the stadium gates.
+- From KL Sentral or KLCC, take the Kelana Jaya Line to Masjid Jamek and change to the Sri Petaling Line. From Bukit Bintang, take the KL Monorail to Hang Tuah and change there.
+- From KLIA, the KLIA Ekspres or KLIA Transit runs into KL Sentral, and the same change at Masjid Jamek leads to Bukit Jalil.
 - Ride-hailing (Grab) is widely used in the area, though surge pricing and long pickup queues after shows are common; walking to the LRT station and letting crowds thin before requesting a car is a common workaround.
 
 ## What to expect on the day
@@ -80,7 +80,7 @@ Most fans treat concert day itself as a half-day-to-evening commitment: reaching
 
 ## Nearby & practical tips
 
-- Staying near LRT stations on the Kelana Jaya Line (KL Sentral, Bangsar, or even KLCC with an interchange) gives the easiest commute in and out.
+- Staying near LRT stations on the Sri Petaling Line (Masjid Jamek, Plaza Rakyat or Hang Tuah) gives the easiest commute in and out. KL Sentral, Bangsar and KLCC need one change.
 - Bukit Jalil itself has hotels and serviced apartments within walking distance of the stadium, useful for anyone who prefers to skip the post-concert transit rush entirely.
 - Pairing the trip with KL staples nearby (Petaling Street, Bukit Bintang, or the Batu Caves) makes sense, since a Bukit Jalil concert night alone doesn't fill a full Kuala Lumpur itinerary.
 - Resale tickets for high-demand stadium shows in KL are a common scam target, which makes the promoter's own ticketing channels the safer route.

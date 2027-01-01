@@ -32,17 +32,18 @@ tags:
 quickAnswer: Benson Boone's Wanted Man Tour was set for Seoul on October 26, 2026, at Kintex 2 Exhibition Hall 10 in Goyang, just north of the capital. Tickets were sold through the official tour site and Korean ticketing partners. Kintex sits outside central Seoul proper, so its transit links shape any trip to the hall.
 faq:
   - q: Where exactly is the Benson Boone Seoul concert?
-    a: Kintex 2 Exhibition Hall 10, in Goyang, Gyeonggi Province, just outside Seoul proper. The nearest station is Kintex on the Ilsan Line.
+    a: Kintex 2 Exhibition Hall 10, in Goyang, Gyeonggi Province, just outside Seoul proper. The nearest station is KINTEX on the GTX-A.
   - q: When is the show?
     a: The show was set for October 26, 2026. Exhibition-hall concerts sometimes shift their start times.
   - q: How do I get tickets?
     a: Tickets were sold through the official tour site and major Korean ticketing platforms such as Interpark or Yes24. Unofficial resale listings for this venue are often inflated.
   - q: How do I get to Kintex from central Seoul?
-    a: The subway goes to Kintex Station on the Ilsan Line, a short walk from Hall 10. A taxi takes roughly 40 minutes outside rush hour.
+    a: The GTX-A express railway runs from Seoul Station to KINTEX Station in about 17 minutes, and the halls are about 10 minutes away on foot. A taxi takes roughly 40 minutes outside rush hour.
   - q: What's nearby if I arrive early?
     a: Ilsan Lake Park is good for a walk. The restaurant strip around Juyeop Station has more dining options than the Kintex complex itself.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 Kintex 2 Exhibition Hall 10 is a cavernous, flat-floor convention space, not a purpose-built arena. Concerts here usually have general admission standing sections up front, numbered seating further back, and the exposed rigging and concrete floors typical of exhibition halls converted for concerts. That layout usually means long lines for floor entry and a merch table set up in the lobby concourse.
 
@@ -50,7 +51,7 @@ Kintex 2 Exhibition Hall 10 is a cavernous, flat-floor convention space, not a p
 
 Kintex is in Goyang, Gyeonggi Province, not inside Seoul's city limits, even though the tour listed "Seoul" as the city. It sits near Ilsan, roughly 40 minutes from central Seoul by car outside rush hour. The trip takes longer on show nights, when traffic backs up around the venue.
 
-The nearest subway access is Kintex Station on the Ilsan Line (formerly Line 3 extension), a short walk or shuttle ride from Hall 10. Many concertgoers combine the subway with a taxi for the last stretch. The exhibition complex is large, and signage between halls can be confusing after dark.
+The nearest station is KINTEX on the GTX-A, about 10 minutes from the halls on foot. Seoul Subway Line 3 runs to Daehwa, and many concertgoers take a taxi from there for the last stretch. The exhibition complex is large, and signage between halls can be confusing after dark.
 
 ## Tickets and pricing
 

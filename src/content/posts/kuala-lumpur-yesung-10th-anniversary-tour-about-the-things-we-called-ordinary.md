@@ -41,6 +41,7 @@ faq:
     a: LaLaport, right next door, has a food court and restaurant floors. Jalan Alor's hawker street in Bukit Bintang stays open late, and Petaling Street in Chinatown is a short ride away.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## Ten years of Yesung on his own
@@ -94,7 +95,7 @@ A little further out:
 
 - **Jalan Alor**, the hawker street in Bukit Bintang, runs well into the night. It's a common after-show stop for satay, grilled stingray and noodles.
 - **Petaling Street** in Chinatown is a short ride away. Its covered market and the kopitiams around it are good for breakfast the next morning.
-- **Pavilion Kuala Lumpur** and the shopping strip along Jalan Bukit Bintang are within walking distance or one Monorail stop.
+- **Pavilion Kuala Lumpur** and the shopping strip along Jalan Bukit Bintang are within walking distance or two Monorail stops.
 
 ## November weather and the walk home
 

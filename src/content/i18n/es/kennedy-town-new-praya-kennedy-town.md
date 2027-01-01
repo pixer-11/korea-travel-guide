@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kennedy-town-new-praya-kennedy-town
-srcHash: '0f25609045c3'
+srcHash: '8ab564a962b2'
 title: 'New Praya, Kennedy Town: guía de viaje (4.3★)'
 description: En el extremo occidental de la isla de Hong Kong, New Praya es la calle de Kennedy Town que bordea el puerto, a pocos minutos cuesta abajo de la estación de MTR Kennedy Town, terminal de la Island Line. Con 4.3★ (129 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: New Praya es la calle de Kennedy Town que bordea el puerto en el extremo occidental de la isla de Hong Kong. Desde la estación de MTR Kennedy Town, terminal de la Island Line, se llega con un breve paseo cuesta abajo. Lo ideal es venir a última hora de la tarde, ver desde Belcher Bay Promenade cómo el sol se oculta tras el puerto occidental y cenar después en alguno de los restaurantes con vistas al agua. Al tratarse de una vía pública, está abierta las 24 horas, y con una o dos horas hay tiempo de sobra.
@@ -50,6 +50,6 @@ New Praya funciona mejor como punto de articulación de un paseo más largo por 
 - **Belcher Bay Promenade,** justo al este, es un tramo de costa más tranquilo al que se llega por las aceras y los pasos de peatones de las calles cercanas.
 - **Sai Wan Swimming Shed,** a un paseo hacia el suroeste por Victoria Road: un embarcadero de madera que se adentra en el mar y que atrae a mucha gente a la hora del atardecer. Pise con cuidado sobre los tablones.
 - **Universidad de Hong Kong (The University of Hong Kong),** cuesta arriba, accesible en MTR: los históricos edificios del campus principal quedan a un corto trayecto o a una subida exigente.
-- **Sai Ying Pun,** a una o dos paradas de MTR en dirección contraria: tiendas de marisco seco y un denso entramado de callejuelas con restaurantes donde cenar.
+- **Sai Ying Pun,** a dos paradas de MTR en dirección contraria: tiendas de marisco seco y un denso entramado de callejuelas con restaurantes donde cenar.
 
 Dedique una hora al paseo marítimo, o dos si piensa cenar allí. Después, cuando se enciendan las luces del puerto, vuelva hacia el este en tranvía.

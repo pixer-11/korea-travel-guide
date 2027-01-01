@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-xg-taipei-arena-concert
-srcHash: '7506e351480c'
+srcHash: '7499587d66cd'
 title: 'Concierto de XG en el Taipei Arena: fecha, entradas y recinto (Taipéi)'
 description: El concierto de XG en el Taipei Arena tenía como fecha anunciada el 17 de octubre de 2026, en Taipéi (Taiwán). El recinto se levanta justo encima de la estación de metro Taipei Arena, en el distrito de Songshan.
 quickAnswer: El grupo femenino japonés XG tenía programado su concierto en el Taipei Arena para el 17 de octubre de 2026, como parada de su gira mundial en el distrito taipeiano de Songshan. El recinto tiene capacidad para unas 15.000 personas. Como se encuentra justo encima de la estación de metro Taipei Arena, llegar resulta sencillo. La apertura de puertas y los horarios del espectáculo correspondía anunciarlos al promotor.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo era el concierto de XG en el Taipei Arena?
     a: La fecha del espectáculo era el 17 de octubre de 2026. La hora exacta de apertura de puertas y los horarios corrían a cargo del promotor.
   - q: ¿Cómo se llega al Taipei Arena?
-    a: La línea marrón del metro (línea Wenhu) llega directamente a la estación Taipei Arena, cuyas salidas desembocan en el vestíbulo del recinto. Es una opción más fiable que el coche, porque en las noches de concierto el aparcamiento del recinto se llena enseguida.
+    a: La línea verde del metro (línea Songshan–Xindian) llega directamente a la estación Taipei Arena, cuyas salidas desembocan en el vestíbulo del recinto. Es una opción más fiable que el coche, porque en las noches de concierto el aparcamiento del recinto se llena enseguida.
   - q: ¿Dónde se vendían las entradas?
     a: Los conciertos en los grandes recintos de Taipéi suelen venderse a través del anuncio oficial de la gira o de plataformas de venta autorizadas en Taiwán, como KKTIX. Para este tipo de espectáculos circulan ofertas de reventa que no siempre son legítimas.
   - q: ¿Con cuánta antelación se suele llegar?
@@ -28,10 +28,10 @@ De planta circular, el edificio cuenta con vestíbulos que rodean el graderío. 
 
 ## Cómo llegar y dónde aparcar
 
-El pabellón está conectado directamente con la estación Taipei Arena de la línea marrón (línea Wenhu). Es uno de los pocos recintos de la ciudad que da nombre a una estación.
+El pabellón está conectado directamente con la estación Taipei Arena de la línea verde (línea Songshan–Xindian). Es uno de los pocos recintos de la ciudad que da nombre a una estación.
 
 - Las salidas de la estación desembocan en el vestíbulo del pabellón, de modo que no hay que cruzar ninguna calle
-- La parada Aeropuerto de Songshan, en la misma línea, queda a una sola estación, algo muy cómodo para quien llega en avión el mismo día
+- La parada Aeropuerto de Songshan queda a tres estaciones, con transbordo a la línea marrón en Nanjing Fuxing, algo muy cómodo para quien llega en avión el mismo día
 - Los taxis y los vehículos de transporte compartido dejan a los pasajeros en el lado de la avenida Nanjing Este, un carril que suele colapsarse en la media hora previa a la apertura de puertas
 - El recinto dispone de aparcamiento, pero en las noches de concierto se llena enseguida, así que el metro resulta la opción más fiable
 
@@ -51,7 +51,7 @@ Las localidades se asignan por zona según la entrada, y la pista suele ser de a
 
 Alrededor del pabellón, el distrito de Songshan ofrece tiendas de conveniencia, cadenas de panaderías y restaurantes taiwaneses informales a pocos minutos a pie. Son ideales para picar algo rápido antes del concierto, más que para una comida sentada.
 
-Para comer con más calma, el cruce de Nanjing y Dunhua, un poco más al sur, concentra una oferta más densa de restaurantes. La zona comercial de Zhongxiao Dunhua queda a pocas paradas de metro, enlazando desde la línea marrón en Zhongxiao Fuxing.
+Para comer con más calma, el cruce de Nanjing y Dunhua, un poco más al sur, concentra una oferta más densa de restaurantes. La zona comercial de Zhongxiao Dunhua queda a unos 20 minutos a pie hacia el sur por Dunhua Road.
 
 ## Cómo calculan la llegada los asiduos
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-janice-vidal-out-of-frame-world-tour-hong-kong
-srcHash: '706bc061cde1'
+srcHash: '68a9d807aa0b'
 title: 'Janice Vidal en Hong Kong con la gira mundial «Out of Frame»: fechas, entradas y recinto'
 description: Para celebrar 20 años de carrera musical, Janice Vidal ofrecerá tres conciertos de su gira mundial «Out of Frame» los días 14, 15 y 17 de noviembre de 2026 en el Hong Kong Coliseum, situado en Hung Hom (Kowloon).
 quickAnswer: Para celebrar 20 años de carrera musical, Janice Vidal ofrecerá tres conciertos de su gira mundial «Out of Frame» los días 14, 15 y 17 de noviembre de 2026 en el Hong Kong Coliseum, situado en Hung Hom (Kowloon). El recinto está pegado a la estación de Hung Hom del MTR, por donde pasan las líneas East Rail y Tuen Ma. El tren es, por tanto, la forma más cómoda de llegar y de volver.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué celebra la gira?
     a: Los 20 años de carrera de Janice Vidal como cantante de cantopop. Cabe esperar, por tanto, un repertorio con canciones de sus dos décadas de trayectoria.
   - q: ¿Dónde se puede comer cerca del recinto?
-    a: En las calles secundarias de Hung Hom abundan las cafeterías de barrio y los locales de fideos. Otra zona muy concurrida antes de los conciertos es Whampoa, a una parada en la línea Tuen Ma.
+    a: En las calles secundarias de Hung Hom abundan las cafeterías de barrio y los locales de fideos. Otra zona muy concurrida antes de los conciertos es Whampoa, a unos 15 minutos a pie.
 ---
 
 ## Tres noches en una sala redonda
@@ -40,9 +40,9 @@ Esa disposición central condiciona la velada de varias maneras:
 
 Por la estación de Hung Hom pasan las líneas East Rail y Tuen Ma del MTR. Desde el vestíbulo de la estación, una pasarela cubierta lleva directamente al nivel de entrada del Coliseum, así que se llega sin mojarse aunque caiga algún chaparrón de noviembre.
 
-Quien venga de la isla de Hong Kong puede tomar la línea East Rail en Admiralty: Hung Hom está a una sola parada. Desde las estaciones de Tsim Sha Tsui y East Tsim Sha Tsui, muchos prefieren ir caminando hacia el este junto al paseo marítimo. Para orientarse, conviene saber que la Universidad Politécnica de Hong Kong se encuentra justo enfrente, al otro lado de la calle.
+Quien venga de la isla de Hong Kong puede tomar la línea East Rail en Admiralty: Hung Hom está a dos paradas. Desde las estaciones de Tsim Sha Tsui y East Tsim Sha Tsui, muchos prefieren ir caminando hacia el este junto al paseo marítimo. Para orientarse, conviene saber que la Universidad Politécnica de Hong Kong se encuentra justo enfrente, al otro lado de la calle.
 
-Antes del concierto, buena parte del público cena en las calles secundarias de Hung Hom o en Whampoa, a una parada en la línea Tuen Ma, cuyas calles de restaurantes están repletas de cha chaan teng cantoneses y de locales de fideos.
+Antes del concierto, buena parte del público cena en las calles secundarias de Hung Hom o en Whampoa, a unos 15 minutos a pie, cuyas calles de restaurantes están repletas de cha chaan teng cantoneses y de locales de fideos.
 
 ## Cantar a coro al estilo del Coliseum
 

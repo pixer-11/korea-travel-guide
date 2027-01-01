@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-angeles-triples-world-tour-andless-los-angeles
-srcHash: 'a18a7e735d37'
+srcHash: '58850cb3a662'
 title: 'tripleS World Tour ANDLESS - Los Angeles: fechas, entradas y recinto (Los Ángeles)'
 description: La parada de tripleS World Tour ANDLESS en Los Ángeles tenía fecha el 24 de noviembre de 2026 en The Wiltern, el teatro art déco de la esquina de Wilshire y Western, en Koreatown.
 quickAnswer: tripleS World Tour ANDLESS - Los Angeles tenía fecha el 24 de noviembre de 2026 en The Wiltern, el teatro art déco situado en la esquina de Wilshire Boulevard con Western Avenue, en el barrio de Koreatown de Los Ángeles. En esa misma esquina se encuentra la estación Wilshire/Western de la línea D del Metro, por lo que el público de este recinto suele prescindir del coche. Las entradas se vendían en la página del evento del propio teatro.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo y dónde era tripleS World Tour ANDLESS - Los Angeles?
     a: El concierto tenía fecha el martes 24 de noviembre de 2026 en The Wiltern, en el 3790 de Wilshire Boulevard, esquina con Western Avenue, en el barrio de Koreatown de Los Ángeles.
   - q: ¿Cuál es la forma más sencilla de llegar a The Wiltern?
-    a: La línea D del Metro para en la estación Wilshire/Western, cuya salida da a la misma esquina del teatro. Desde Hollywood, la línea B llega hasta Wilshire/Vermont, donde basta con cambiar a la línea D y recorrer una sola parada hacia el oeste.
+    a: La línea D del Metro para en la estación Wilshire/Western, cuya salida da a la misma esquina del teatro. Desde Hollywood, la línea B llega hasta Wilshire/Vermont, donde basta con cambiar a la línea D y recorrer dos paradas hacia el oeste.
   - q: ¿El concierto es con asiento o de pie?
     a: En los conciertos, The Wiltern suele disponer de una pista de pie con entrada general y, por encima, de un anfiteatro en pendiente con butacas fijas. Con un aforo de unas 1850 personas, la visibilidad es cercana desde casi cualquier punto.
   - q: ¿Afecta el Día de Acción de Gracias al viaje?
@@ -53,7 +53,7 @@ La ventaja es la propia ciudad. A finales de noviembre, Los Ángeles suele tener
 El transporte público es la opción más sencilla. The Wiltern se encuentra justo en la estación Wilshire/Western de la línea D del Metro, de modo que al subir del andén se sale a la misma esquina de la marquesina.
 
 - **Desde el centro y Union Station:** la línea D circula hacia el oeste por Wilshire, sin necesidad de transbordo.
-- **Desde Hollywood o North Hollywood:** la línea B llega hasta Wilshire/Vermont; allí basta con cambiar a la línea D y recorrer una parada hacia el oeste.
+- **Desde Hollywood o North Hollywood:** la línea B llega hasta Wilshire/Vermont; allí basta con cambiar a la línea D y recorrer dos paradas hacia el oeste.
 - **Desde LAX:** las conexiones de transporte del aeropuerto enlazan con la red ferroviaria del Metro, aunque el tráfico de la semana festiva hace imprevisibles los tiempos.
 
 Ir en coche es posible, pero lento. Wilshire es una vía de mucho tráfico en las tardes de diario. En esta zona de Koreatown, el estacionamiento se concentra sobre todo en aparcamientos de pago, al aire libre o en edificios, con las tarifas indicadas en cada entrada. Los vehículos de plataformas de transporte suelen dejar a los pasajeros en Western Avenue, a pocos pasos de la fachada de Wilshire.

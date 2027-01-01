@@ -41,6 +41,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-02'
+updatedDate: '2027-01-02'
 ---
 
 ## Five days in December
@@ -96,6 +97,6 @@ Easy add-ons near the arena:
 - **Avenue of Stars:** the waterfront stretch with handprints and statues from Hong Kong cinema.
 - **Temple Street Night Market:** Jordan or Yau Ma Tei stations, for late snacks and street stalls after evening play.
 - **Star Ferry:** the slow, cheap crossing from Tsim Sha Tsui to Central, a good way to see the harbour between sessions.
-- **Whampoa:** the ship-shaped Whampoa mall and dense local restaurants, one MTR stop from Hung Hom.
+- **Whampoa:** the ship-shaped Whampoa mall and dense local restaurants, about 15 minutes' walk from Hung Hom.
 
 Many visitors who travel in for the Finals stay the full five days, mixing early-round sessions with afternoons out in Kowloon.

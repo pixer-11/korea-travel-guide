@@ -1,17 +1,17 @@
 ---
 lang: zh
 slug: bangkok-babymonster-world-tour-choom
-srcHash: '3ccaa0744361'
+srcHash: '103a11dbc86e'
 title: BABYMONSTER “CHOOM”世界巡演曼谷站：日期、门票与场馆
 description: BABYMONSTER “CHOOM”世界巡演曼谷站的场馆为暖武里府蒙通他尼（Muang Thong Thani）的IMPACT Arena，日程为2026年11月7日至8日。YG娱乐旗下这支七人女团在此连演两晚。
-quickAnswer: BABYMONSTER “CHOOM”世界巡演曼谷站的场馆为暖武里府蒙通他尼（Muang Thong Thani）的IMPACT Arena，日程为2026年11月7日至8日。YG娱乐旗下这支七人女团在此连演两晚。场馆位于曼谷市界以北不远处，多数粉丝先乘MRT粉色线，再打一小段车前往。门票链接由主办方在官方渠道发布。
+quickAnswer: BABYMONSTER “CHOOM”世界巡演曼谷站的场馆为暖武里府蒙通他尼（Muang Thong Thani）的IMPACT Arena，日程为2026年11月7日至8日。YG娱乐旗下这支七人女团在此连演两晚。场馆位于曼谷市界以北不远处，多数粉丝乘MRT粉色线前往，这条线有支线通到IMPACT园区。门票链接由主办方在官方渠道发布。
 faq:
   - q: BABYMONSTER“CHOOM”巡演曼谷站在哪里举办？
     a: 场馆为IMPACT Arena，属于暖武里府巴吉县蒙通他尼的IMPACT建筑群，就在曼谷市界以北不远处。
   - q: 曼谷站的演出日期是哪两天？
     a: 共两晚，日程为2026年11月7日至8日。
   - q: 乘公共交通怎么去IMPACT Arena？
-    a: 乘MRT粉色线到曾威他那路上的蒙通他尼站，再打出租车、叫Grab或坐摩的，很快即到。粉色线在玛哈泰寺站可换乘BTS素坤逸线，在凯莱站可换乘紫色线。
+    a: 乘MRT粉色线到曾威他那路上的蒙通他尼站（PK10），换乘支线到Impact Muang Thong Thani站（MT01），车站有天桥连接园区。粉色线在玛哈泰寺站可换乘BTS素坤逸线，在暖武里市政中心站可换乘紫色线。
   - q: 粉丝一般住在哪里？
     a: 曼谷IMPACT诺富特酒店就在园区之内，海外粉丝常常入住这里，免得深夜堵在返回曼谷市中心的路上。
   - q: BABYMONSTER有泰国成员吗？
@@ -34,8 +34,8 @@ YG娱乐打造这支团体时，就把舞台表演放在首位。此次演出以
 
 场馆位于暖武里府巴吉县（Pak Kret），距曼谷市中心约25 km，路况是最大的变数。
 
-- **轨道交通**：MRT粉色线沿曾威他那路（Chaeng Watthana Road）运行，设有蒙通他尼站。粉色线在玛哈泰寺站（Wat Phra Sri Mahathat）可换乘BTS素坤逸线，在凯莱站（Khae Rai）可换乘MRT紫色线。
-- **最后一段**：下了粉色线，打出租车、叫Grab或坐摩的，很快就能到体育馆。
+- **轨道交通**：MRT粉色线沿曾威他那路（Chaeng Watthana Road）运行，设有蒙通他尼站。粉色线在玛哈泰寺站（Wat Phra Sri Mahathat）可换乘BTS素坤逸线，在暖武里市政中心站（Nonthaburi Civic Center）可换乘MRT紫色线。
+- **最后一段**：在蒙通他尼站换乘支线，到Impact Muang Thong Thani站（MT01）下车，车站有天桥连接园区。
 - **从市中心打车或自驾**：走收费公路能快一些，但工作日傍晚的曾威他那路堵得厉害，遇上演唱会更是雪上加霜。
 
 安可结束后，数千人同时离场。园区周边网约车接驾缓慢，加价也很常见。不少粉丝会步行到主路上再叫车，或者留在馆内，等第一波人潮散去再走。

@@ -23,7 +23,7 @@ faq:
   - q: When exactly is the F✦FOREVER concert in Kuala Lumpur?
     a: The date was August 7, 2026, at Unifi Arena (formerly Axiata Arena), Bukit Jalil, Kuala Lumpur.
   - q: How do I get to Unifi Arena without a car?
-    a: The Kelana Jaya LRT Line runs to Bukit Jalil station, from which it is about a 10–15 minute walk to the arena via the covered bridge.
+    a: The LRT Sri Petaling Line runs to Bukit Jalil station, from which it is about a 10–15 minute walk to the arena via the covered bridge.
   - q: Where can I buy tickets safely?
     a: Tickets were sold through the official promoter and its authorised ticketing platform. Resale listings for reunion-style tours tend to run well above face value.
   - q: How early should I arrive on show day?
@@ -36,7 +36,7 @@ eventRecurring: false
 eventOrganizer:
   name: Live Nation and Star Planet
   url: https://starplanet.com.my/
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why this show matters
 
@@ -46,7 +46,7 @@ F✦FOREVER is a genuine "supergroup" event for Mandopop and Taiwanese idol-dram
 
 Unifi Arena (formerly Axiata Arena) sits inside the Bukit Jalil National Sports Complex in southern Kuala Lumpur, alongside Bukit Jalil National Stadium and the National Aquatic Centre, so on concert nights the whole precinct gets busy, not just the arena gates.
 
-- **By train:** Bukit Jalil LRT station (Kelana Jaya Line) is the most direct option, roughly a 10–15 minute walk to the arena via the covered link bridge.
+- **By train:** Bukit Jalil LRT station (Sri Petaling Line) is the most direct option, roughly a 10–15 minute walk to the arena via the covered link bridge.
 - **By car/ride-hailing:** There is on-site parking, though it tends to fill quickly for major concerts; Grab pickup zones are usually set up around the complex.
 - **From the city centre:** KLCC/Bukit Bintang to Bukit Jalil is roughly 20–30 minutes by car outside peak traffic, longer on event nights.
 

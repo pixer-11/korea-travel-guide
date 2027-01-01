@@ -39,7 +39,7 @@ faq:
   - q: When and where is tripleS World Tour ANDLESS - Los Angeles?
     a: The show was set for Tuesday, November 24, 2026 at The Wiltern, 3790 Wilshire Boulevard at Western Avenue, in Koreatown, Los Angeles.
   - q: What is the easiest way to get to The Wiltern?
-    a: The Metro D Line stops at Wilshire/Western station, which comes up on the same corner as the theatre. From Hollywood, the B Line runs to Wilshire/Vermont, where a change to the D Line covers the one stop west.
+    a: The Metro D Line stops at Wilshire/Western station, which comes up on the same corner as the theatre. From Hollywood, the B Line runs to Wilshire/Vermont, where a change to the D Line covers the last two stops west.
   - q: Is the concert seated or standing?
     a: For concerts, The Wiltern usually has a general-admission standing floor with a raked balcony of fixed seats above it. The venue holds roughly 1,850 people, so sightlines are close from most spots.
   - q: Does the Thanksgiving holiday affect the trip?
@@ -48,6 +48,7 @@ faq:
     a: Koreatown surrounds the venue. Wilshire, Western and 6th Street are full of Korean barbecue, tofu-stew and soup restaurants, plus karaoke rooms, and many of them stay open late.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## A Tuesday night on Wilshire
 
@@ -84,7 +85,7 @@ The upside is the city itself. Late November in Los Angeles is usually mild and 
 Public transport is the simplest way to get here. The Wiltern stands directly at Wilshire/Western station on the Metro D Line, so riders come up from the platform onto the same corner as the marquee.
 
 - **From Downtown and Union Station:** the D Line runs west along Wilshire and needs no transfer.
-- **From Hollywood or North Hollywood:** the B Line runs to Wilshire/Vermont, where a change to the D Line covers one stop west.
+- **From Hollywood or North Hollywood:** the B Line runs to Wilshire/Vermont, where a change to the D Line covers the last two stops west.
 - **From LAX:** the airport's transit connections link to the Metro rail network, but holiday-week road traffic makes the timing unpredictable.
 
 Driving is possible but slow. Wilshire is a heavy commuter corridor on a weekday evening. Parking in this part of Koreatown is mostly paid lots and structures, with rates posted at each entrance. Rideshare drop-offs usually happen along Western Avenue, just off the Wilshire frontage.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-lee-junho-cuckoo-topia-12th-anniversary-appreciation-concert
-srcHash: '78b7e51ca34f'
+srcHash: 'ee130a892777'
 title: '«CUCKOO TOPIA», el concierto de agradecimiento de Lee Junho por su 12.º aniversario: fechas, entradas y recinto en Kuala Lumpur'
 description: El concierto de agradecimiento «CUCKOO TOPIA» de Lee Junho por su 12.º aniversario estaba fijado para el sábado 24 de octubre de 2026 en el Estadio Merdeka (Stadium Merdeka) de Kuala Lumpur.
 quickAnswer: El sábado 24 de octubre de 2026 era la fecha fijada para «CUCKOO TOPIA», el concierto de agradecimiento con el que Lee Junho celebraba su 12.º aniversario, en el Estadio Merdeka (Stadium Merdeka) de Kuala Lumpur. La venta de entradas corrió a cargo del promotor. Este estadio al aire libre queda a pocos minutos a pie de la estación Merdeka, en la línea Kajang del MRT.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Está cubierto el Estadio Merdeka en caso de lluvia?
     a: No, se trata de un estadio al aire libre. En Kuala Lumpur, las noches de octubre suelen traer tormentas, por lo que los fans acostumbran a llevar un chubasquero ligero en lugar de un paraguas, que tapa la vista.
   - q: ¿Dónde solían alojarse los fans para el concierto?
-    a: El barrio chino está a una distancia del estadio que se puede recorrer a pie. La otra base habitual era Bukit Bintang, a dos paradas de la estación Merdeka por la línea Kajang del MRT.
+    a: El barrio chino está a una distancia del estadio que se puede recorrer a pie. La otra base habitual era Bukit Bintang, a una parada de la estación Merdeka por la línea Kajang del MRT.
   - q: ¿Qué había cerca del estadio para antes o después del concierto?
     a: Los puestos de comida callejera de Petaling Street quedaban a unos diez minutos a pie. También estaban cerca Kwai Chai Hong, el templo Sri Mahamariamman y el Mercado Central, y el Merdeka 118 se alza justo al lado del estadio.
 ---
@@ -65,4 +65,4 @@ Cerca, a una distancia que se puede recorrer a pie:
 - **Mercado Central (Central Market, Pasar Seni):** una nave art déco de los años treinta llena de puestos de artesanía.
 - **Plaza Merdeka (Merdeka Square):** la explanada verde de la época colonial que enmarca el edificio Sultan Abdul Samad, a una parada de MRT o a un paseo más largo hacia el norte.
 
-Los visitantes suelen alojarse en el barrio chino o en Bukit Bintang. Desde el barrio chino se puede volver caminando del estadio, mientras que Bukit Bintang queda a dos paradas de la estación Merdeka por la línea Kajang.
+Los visitantes suelen alojarse en el barrio chino o en Bukit Bintang. Desde el barrio chino se puede volver caminando del estadio, mientras que Bukit Bintang queda a una parada de la estación Merdeka por la línea Kajang.

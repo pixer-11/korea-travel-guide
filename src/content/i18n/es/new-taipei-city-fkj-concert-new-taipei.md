@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: new-taipei-city-fkj-concert-new-taipei
-srcHash: 'df1b13d69d40'
+srcHash: '5cf9f16c43d1'
 title: 'Concierto de FKJ en Nuevo Taipéi: fechas, entradas y recinto (Nuevo Taipéi)'
 description: El concierto de FKJ en Nuevo Taipéi es el 8 de diciembre de 2026 en ZEPP New Taipei, la sala de conciertos con pista de pie situada en Xinzhuang.
-quickAnswer: El concierto de FKJ en Nuevo Taipéi es el 8 de diciembre de 2026 en ZEPP New Taipei, la sala de conciertos con pista de pie situada en el distrito de Xinzhuang. La parada de metro más próxima es la estación Xinzhuang Fuduxin, en la línea Circular. Las entradas, la hora de apertura de puertas y las zonas de acceso figuran en la propia entrada y en la página de venta del concierto.
+quickAnswer: El concierto de FKJ en Nuevo Taipéi es el 8 de diciembre de 2026 en ZEPP New Taipei, la sala de conciertos con pista de pie situada en el distrito de Xinzhuang. La parada de metro más próxima es la estación Xinzhuang Fuduxin, en el metro del aeropuerto de Taoyuan. Las entradas, la hora de apertura de puertas y las zonas de acceso figuran en la propia entrada y en la página de venta del concierto.
 faq:
   - q: ¿Cuándo y dónde actúa FKJ en Nuevo Taipéi?
     a: FKJ toca el 8 de diciembre de 2026 en ZEPP New Taipei, en el distrito de Xinzhuang de Nuevo Taipéi.
   - q: ¿Cómo se llega a ZEPP New Taipei en transporte público?
-    a: La parada más cercana es la estación Xinzhuang Fuduxin, en la línea Circular. Al distrito también llegan las paradas de Xinzhuang de la línea Naranja y el metro del aeropuerto de Taoyuan. Con una tarjeta EasyCard se puede viajar en todas estas líneas.
+    a: La parada más cercana es la estación Xinzhuang Fuduxin (A4), en el metro del aeropuerto de Taoyuan, a tres paradas de Taipei Main Station en los trenes que paran en todas. Al distrito también llegan la línea Circular y las paradas de Xinzhuang de la línea Naranja. Con una tarjeta EasyCard se puede viajar en todas estas líneas.
   - q: ¿Cómo funciona el acceso a un concierto de pie en una sala Zepp de Taiwán?
     a: Cada entrada de pista lleva un número de acceso, y el personal deja pasar al público por tramos numéricos. Cuanto más bajo sea el número, antes se entra. Presentarse antes de que llamen a su tramo no le hace adelantar puestos.
   - q: ¿Cómo es un directo de FKJ?
@@ -41,7 +41,7 @@ Entre sus temas más conocidos están «Tadow», junto a Masego, e «Ylang Ylang
 
 ## Cómo llegar a Fuduxin en metro
 
-La mayoría del público va en metro. La parada más cercana es la **estación Xinzhuang Fuduxin, en la línea Circular**. Desde el centro de Taipéi, lo habitual es hacer transbordo a la línea Circular o tomar la línea Naranja (Zhonghe–Xinlu) hasta las paradas de Xinzhuang y, desde allí, caminar un poco o coger un taxi.
+La mayoría del público va en metro. La parada más cercana es la **estación Xinzhuang Fuduxin, en el metro del aeropuerto de Taoyuan**. Desde Taipei Main Station son tres paradas en los trenes que paran en todas; los exprés al aeropuerto no paran aquí. La otra opción es tomar la línea Naranja (Zhonghe–Xinlu) hasta las paradas de Xinzhuang y, desde allí, coger un taxi.
 
 La tarjeta EasyCard sirve para todos los tramos del trayecto y se puede recargar en las máquinas de cualquier estación. El metro del aeropuerto de Taoyuan también pasa por Xinzhuang, algo muy útil para quien aterriza ese mismo día o tiene un vuelo temprano a la mañana siguiente.
 

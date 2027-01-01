@@ -45,7 +45,7 @@ heroImage:
   focus:
     x: 55
     'y': 35
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -72,7 +72,7 @@ Line 2 runs straight between the two. If you want both in one day, start on Peop
 
 ## When to go
 
-- **Shanghai Museum East:** 10am to 6pm, last entry 5pm, closed Tuesdays. From 23 December 2026 to 3 January 2027 it stays open until 9pm, with last entry at 8pm.
+- **Shanghai Museum East:** 10am to 6pm, last entry 5pm, closed Tuesdays.
 - **People's Square:** 9am to 5pm, last entry 3pm, closed Mondays. On the evening-opening days the museum announces, it runs until 9pm, with last entry at 7pm.
 
 Both open on their usual closing day when it falls on a national holiday. Weekday mornings, especially right after opening, are the calmest time to move through the galleries without craning over tour groups. May Day, National Day week in October and the school holidays bring the heaviest crowds. Budget two to three hours for a proper visit.

@@ -380,3 +380,35 @@ test('생성 스크립트는 수리 결정을 lib 에 맡긴다', async () => {
   const refused = src.indexOf('unreadable extraction'), carried = src.indexOf('carrySummary(facts, have?.en, body)');
   assert.ok(refused > 0 && carried > refused);
 });
+
+test('번역: 같은 수를 그 언어의 단위로 적은 것은 같은 수다 (2027-01-01 월간 재생성에서 지워진 칸들)', () => {
+  const same = (en, tr) => assert.deepEqual(translationProblems({ s: en }, { s: tr }), [], `${en} → ${tr}`);
+  const differs = (en, tr) => assert.ok(translationProblems({ s: en }, { s: tr }).length > 0, `${en} → ${tr}`);
+  same('Declare cash above UZS 100 million (about USD 8,313).', '超过1亿苏姆（约8,313美元）须申报。');
+  same('Declare cash above UZS 100 million (about USD 8,313).', '1억 숨(약 8,313달러)을 넘으면 신고합니다.');
+  same('Declare cash above UZS 100 million (about USD 8,313).', '1億スム（約8,313ドル）を超えたら申告。');
+  same('Declare cash above UZS 100 million (about USD 8,313).', 'Declare más de 100 millones de UZS (unos 8.313 USD).');
+  same('ATMs give up to PHP 10,000; declare above PHP 50,000.', 'ATM每次最多取1万比索；超过5万比索须申报。');
+  same('Plan on 2 to 3 million rupiah a day', '하루 200만~300만 루피아');
+  same('Plan on 2 to 3 million rupiah a day', '하루 200~300만 루피아');
+  same('Plan on 2 to 3 million rupiah a day', 'Calcule de 2 a 3 millones de rupias al día');
+  same('A fee of 15,000 won', '수수료 1만 5,000원');
+  same('Declare above UZS 100 million (about USD 8,100)', '約1億UZS（約8,100米ドル）を超えたら申告');
+  same('Covers LRT-1, LRT-2 and MRT-3 only', 'LRT-1, LRT-2, MRT-3만 커버');
+  same('About 1.5 hours from 2027', 'Alrededor de 1,5 horas desde 2027');
+  differs('Declare cash above UZS 100 million', '超过10亿苏姆须申报');
+  differs('ATMs give up to PHP 10,000', 'ATM每次最多取10万比索');
+  differs('Plan on 2 to 3 million rupiah a day', '하루 20만~30만 루피아');
+  differs('About 1.5 hours', 'Alrededor de 15 horas');
+  differs('Fee THB 2,000', 'Tarifa 2,05 THB');
+  differs('Call 102 for the police', '警察は112');
+});
+
+test('번역: 분기와 24/7 은 그 언어의 말로 옮겨도 통과, 다른 분기와 덧붙인 365일은 탈락', () => {
+  const same = (en, tr) => assert.deepEqual(translationProblems({ s: en }, { s: tr }), [], `${en} → ${tr}`);
+  const differs = (en, tr) => assert.ok(translationProblems({ s: en }, { s: tr }).length > 0, `${en} → ${tr}`);
+  for (const tr of ['Prevista para el segundo trimestre de 2027', '预计2027年4月至6月启用', '2027年第二季度启用', '2027년 2분기 도입 예정', '2027年第2四半期に開始予定']) same('Expected in Q2 2027', tr);
+  for (const tr of ['Prevista para el tercer trimestre de 2027', '预计2027年7月至9月启用', '2027년 3분기 도입 예정', '2027년 도입 예정']) differs('Expected in Q2 2027', tr);
+  for (const tr of ['24時間365日対応', '24 horas, los 7 días', '365일 24시간 응답', '全天候接听', '全天24小时', '免费，全天候24小时']) same('Answered 24/7', tr);
+  differs('Open 24 hours', '24時間365日営業');
+});

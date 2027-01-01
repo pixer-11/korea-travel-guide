@@ -67,6 +67,46 @@ export function numberTokens(text) {
   return [...new Set((plain.match(/\d[\d,]*(?:\.\d+)?/g) || []).map((n) => n.replace(/,(?=\d{3}\b)/g, '').replace(/,$/, '')))];
 }
 
+const EN_UNIT = { thousand: 1e3, million: 1e6, billion: 1e9 };
+// Longest first: 백만 is not 만, "mil millones" is not "mil".
+const TR_UNIT = { 천만: 1e7, 千万: 1e7, 백만: 1e6, 百万: 1e6, 십만: 1e5, 억: 1e8, 億: 1e8, 亿: 1e8, 만: 1e4, 万: 1e4, 萬: 1e4, 'mil millones': 1e9, millones: 1e6, millón: 1e6, mil: 1e3 };
+const NUM = String.raw`\d[\d,]*(?:\.\d+)?`;
+const TO = String.raw`\s*(?:to|a|y|\\?~|[-–—～〜至到])\s*`;
+
+/**
+ * The same numbers written out: "100 million" and "1억" are both 100000000, "2 to 3
+ * million" and "200만~300만" both 2000000 and 3000000. Arithmetic only — a number that
+ * is off by one zero still differs. The monthly rebuild of 2027-01-01 blanked nine right
+ * cards in eight languages because the digits of "1亿" are not those of "100 million".
+ */
+export function inFull(text, translated = false) {
+  const units = translated ? TR_UNIT : EN_UNIT;
+  // A word of letters ends where the letters end; 億 may have anything behind it (1億UZS).
+  const names = Object.keys(units).map((u) => (/^[a-zá-ú ]+$/.test(u) ? `${u}(?![a-zá-ú])` : u)).join('|');
+  // MRT-3만 is "only the MRT-3", not thirty thousand.
+  const free = '(?<![A-Za-z][-‑])(?<![\\d.,])';
+  const val = (n, u) => String(Math.round(Number(n.replace(/,/g, '')) * units[u.toLowerCase()] * 1e3) / 1e3);
+  let s = String(text ?? '');
+  // 1,5 is 1.5 in Spanish; a thousands comma has three digits behind it.
+  if (translated) s = s.replace(/(\d),(?=\d{1,2}(?![\d,]))/g, '$1.');
+  return s
+    .replace(new RegExp(`${free}(${NUM})(${TO})(${NUM})\\s*(${names})`, 'gi'), (_, x, mid, y, u) => `${val(x, u)}${mid}${val(y, u)}`)
+    // 1만 5,000 / 1万5000 is one number, fifteen thousand.
+    .replace(new RegExp(`${free}(${NUM})\\s*(만|万|萬)\\s?(\\d,?\\d{3})(?![\\d,])`, 'g'), (m, x, u, y) => (translated ? String(Number(val(x, u)) + Number(y.replace(',', ''))) : m))
+    .replace(new RegExp(`${free}(${NUM})\\s*(${names})`, 'gi'), (_, x, u) => val(x, u));
+}
+
+// "Q2 2027" is "el segundo trimestre de 2027", 2027년 2분기 or 2027年4月至6月.
+const MONTHS_ES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+const saysQuarter = (q, text) => {
+  const [a, b] = [3 * q - 2, 3 * q];
+  return new RegExp([
+    String.raw`[QT]\s*${q}(?!\d)`, String.raw`(?<!\d)${q}\s*분기`, `第?\\s*(?:${q}|${'一二三四'[q - 1]})\\s*(?:四半期|季度)`,
+    `${['primer', 'segundo', 'tercer', 'cuarto'][q - 1]}\\s+trimestre`, String.raw`(?<!\d)${q}\.?º\s+trimestre`,
+    String.raw`(?<!\d)${a}\s*(?:월|月)?${TO}${b}\s*(?:월|月)`, String.raw`(?<!\d)${a}月から${b}月`, `${MONTHS_ES[a - 1]}.{1,8}${MONTHS_ES[b - 1]}`,
+  ].join('|'), 'i').test(text);
+};
+
 /** Numbers in `text` that are not a whole number token of `source`. */
 export function unsupportedNumberTokens(text, source) {
   const have = new Set(numberTokens(withDigits(source)));
@@ -390,9 +430,14 @@ export function translationProblems(en, tr) {
   const norm = (x, translated = false) => String(x).replace(translated ? /(\d)[.   ](?=\d{3}(?!\d))/g : /(\d)[   ](?=\d{3}(?!\d))/g, '$1').replace(/24\s*\/\s*7/g, '24').replace(/\b7[-‑]?(?:Eleven|11)\b|セブン-?イレブン|세븐일레븐|7-ELEVEN/gi, 'SEVENELEVEN');
   const walk = (a, b, path) => {
     if (typeof a === 'string') {
+      // Only where the English says 24/7: "24時間365日" for "open 24 hours" would add a claim.
+      if (typeof b === 'string' && /24\s*\/\s*7/.test(a)) b = b.replace(/24\s*(?:時間|小时|시간|horas)[\s,、·]*(?:365\s*(?:日|天|일|días)(?:\s*al año)?|(?:los\s+)?7\s*(?:días|일|天|日))|365\s*(?:日|일|天)\s*24\s*(?:時間|시간|小时)|(?:全天候|全天)(?:\s*24\s*小时)?/g, ' 24 ');
       a = norm(a);
       if (typeof b === 'string') b = norm(b, true);
       if (typeof b !== 'string' || (a && !b.trim())) { problems.push(`${path}: missing`); return; }
+      for (const [, q] of a.matchAll(/\bQ([1-4])\b/g)) if (!saysQuarter(Number(q), b)) { problems.push(`${path}: numbers Q${q} not in the translation`); return; }
+      a = inFull(a.replace(/\bQ[1-4]\b/g, 'quarter'));
+      b = inFull(b, true);
       // Whole-number tokens both ways (years included). Every English number
       // must survive, and the translation may ADD none — "up to 3 months" →
       // "최대 3개월 (연장 시 12개월)" passed the one-way check (review, 09-30).
@@ -430,9 +475,9 @@ export function translationProblems(en, tr) {
  * for withStructureFrom. Returns null when the problem is structural (a whole
  * section missing or a list of the wrong length): that language keeps no facts.
  *
- * Why (2026-09-30): "2 to 3 million rupiah" → "200만~300만 루피아" and
- * "68°F to 86°F" → "20~30°C" are correct translations the digit check cannot
- * follow, and one such tip threw away all four Turkish pages' cards.
+ * Why (2026-09-30): "68°F to 86°F" → "20~30°C" is a correct translation the
+ * digit check cannot follow, and one such tip threw away all four Turkish
+ * pages' cards. ("2 to 3 million" → "200만~300만" it does follow: inFull.)
  */
 export function pruneProblems(en, tr, problems) {
   const e = structuredClone(en);

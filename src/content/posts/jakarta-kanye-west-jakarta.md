@@ -39,7 +39,7 @@ faq:
     a: Plaza Senayan, Senayan City and FX Sudirman are walkable for food. Hotel Mulia Senayan, Fairmont Jakarta and The Sultan are right beside the complex, and Blok M is two MRT stops south.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## One night in Senayan
@@ -52,7 +52,7 @@ The bowl opened for the 1962 Asian Games and was rebuilt for the 2018 edition. I
 
 Jalan Sudirman jams on any evening, and a stadium crowd makes it worse. Rail is the reliable option.
 
-- **MRT Jakarta (North–South Line):** Istora Mandiri station puts you on the eastern edge of the complex. Senayan station is one stop north.
+- **MRT Jakarta (North–South Line):** Istora Mandiri station puts you on the eastern edge of the complex. Senayan station is one stop south.
 - **TransJakarta Corridor 1:** the Senayan Bank Jakarta stop, formerly Gelora Bung Karno, is on the Sudirman busway.
 - **KRL Commuter Line:** Palmerah station, on the Rangkasbitung line, sits on the complex's western side and is walkable.
 - **Gojek and Grab:** ride-hail pickups jam after big shows. Most people walk out to Senayan City or Plaza Senayan before ordering.

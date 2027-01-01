@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: incheon-monsta-x-world-tour-the-x-nexus-encore
-srcHash: '0ac59b4ecc2e'
+srcHash: 'd249b5f4f5da'
 title: 'MONSTA X, gira mundial ''THE X : NEXUS'' Encore: fechas, entradas y recinto (Incheon)'
 description: 'El Encore de la gira mundial ''THE X : NEXUS'' de MONSTA X tenía previstos dos conciertos de cierre en Corea, los días 21 y 22 de noviembre de 2026, en el Inspire Arena de Incheon.'
 quickAnswer: 'Las fechas anunciadas para el Encore de la gira mundial ''THE X : NEXUS'' de MONSTA X eran el 21 y el 22 de noviembre de 2026: dos conciertos de despedida en su país, en el Inspire Arena de Incheon. Este recinto forma parte del complejo Inspire Entertainment Resort, en la isla de Yeongjong, a poca distancia en autobús lanzadera del Aeropuerto Internacional de Incheon. Ambas noches se anunciaron como el broche final de la gira mundial de 2026 del grupo, después de su etapa norteamericana.'
@@ -38,7 +38,7 @@ Desde el centro de Seúl, cada trayecto suele superar la hora. Por eso muchos se
 
 ## Alojamiento y restaurantes en los alrededores
 
-Los hoteles del propio complejo son los más próximos al recinto, y en las noches de concierto sus habitaciones suelen acabar en manos de quienes tienen entrada. Quien se quedaba sin plaza solía alojarse en los hoteles del aeropuerto o cerca de la estación de Unseo, una parada antes de las terminales en la línea AREX.
+Los hoteles del propio complejo son los más próximos al recinto, y en las noches de concierto sus habitaciones suelen acabar en manos de quienes tienen entrada. Quien se quedaba sin plaza solía alojarse en los hoteles del aeropuerto o cerca de la estación de Unseo, dos paradas antes de la Terminal 1 en el tren AREX con todas las paradas.
 
 Dentro del complejo, el paseo cubierto está flanqueado por restaurantes y cafeterías, de modo que para cenar antes del concierto no hacía falta salir al exterior. A pocos minutos en coche se encuentra Paradise City, otro complejo turístico integrado. Para un respiro diurno entre los dos conciertos, la playa de Eulwangni, en la costa oeste de la isla, cuenta con restaurantes de marisco y, con la marea baja, con amplias llanuras intermareales.
 

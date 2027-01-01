@@ -36,7 +36,7 @@ faq:
     a: Yes. The grounds include the Seoul Olympic Museum, the SOMA sculpture park, and the Mongchontoseong fortress walls, all free to wander outside festival hours.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## What Grand Mint Festival actually is
 
@@ -78,4 +78,4 @@ Gates typically open well before the first act, and the walk from Olympic Park S
 
 Olympic Park itself is worth time beyond the festival. The Seoul Olympic Museum, the outdoor sculpture park (SOMA), and the Mongchontoseong earthen fortress walls are all inside the same grounds and free to wander outside festival hours.
 
-Songpa District also sits close to Lotte World and the Han River, both easy add-ons to a longer Seoul trip. Jamsil, one subway stop from Olympic Park Station, is a convenient base with simple transit to the park.
+Songpa District also sits close to Lotte World and the Han River, both easy add-ons to a longer Seoul trip. Jamsil, one subway stop from Mongchontoseong Station on Line 8, is a convenient base with simple transit to the park.

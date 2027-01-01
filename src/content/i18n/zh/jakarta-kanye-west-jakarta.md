@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: jakarta-kanye-west-jakarta
-srcHash: 'ea94d9498cb9'
+srcHash: '19544e8d0382'
 title: 坎耶·维斯特雅加达演唱会：日期、门票与场馆（雅加达）
 description: 坎耶·维斯特雅加达演唱会的日程为2026年10月24日，地点在雅加达中区塞纳扬（Senayan）的格罗拉·邦·卡诺主体育场。门票通过主办方官方渠道发售。
 quickAnswer: 坎耶·维斯特雅加达演唱会的日程为2026年10月24日，地点在雅加达中区塞纳扬（Senayan）的格罗拉·邦·卡诺主体育场（Gelora Bung Karno Main Stadium）。门票通过主办方官方渠道发售。前往场馆最省事的办法是乘雅加达地铁（MRT Jakarta）到Istora Mandiri站，再穿过GBK体育园区步行一小段即可。
@@ -28,7 +28,7 @@ faq:
 
 苏迪曼大道（Jalan Sudirman）每到傍晚就堵，再赶上体育场散场的人潮更是雪上加霜。轨道交通才是靠得住的选择。
 
-- **雅加达地铁（南北线）：** 出Istora Mandiri站就是园区东缘，往北一站是Senayan站。
+- **雅加达地铁（南北线）：** 出Istora Mandiri站就是园区东缘，往南一站是Senayan站。
 - **雅加达快速公交1号走廊：** Gelora Bung Karno站就设在苏迪曼大道的公交专用道上。
 - **KRL通勤列车：** Rangkasbitung线上的Palmerah站位于园区西侧，步行可达。
 - **Gojek和Grab：** 大型演出散场后，网约车上车点总是挤得水泄不通。多数人会先步行到Senayan City或Plaza Senayan再叫车。

@@ -29,20 +29,21 @@ gallery: []
 tags:
   - singapore
   - event
-quickAnswer: LE SSERAFIM 'PUREFLOW' Tour plays Singapore at APEX @ EXPO, part of the Singapore EXPO grounds in the city's east, on Saturday, November 28, 2026. The nearest station is Expo MRT, on both the Downtown Line and the East-West Line's Changi Airport branch, and Changi Airport is only two stops away for fans flying in.
+quickAnswer: LE SSERAFIM 'PUREFLOW' Tour plays Singapore at APEX @ EXPO, part of the Singapore EXPO grounds in the city's east, on Saturday, November 28, 2026. The nearest station is Expo MRT, on both the Downtown Line and the East-West Line's Changi Airport branch, and Changi Airport is only one stop away for fans flying in.
 faq:
   - q: When and where is LE SSERAFIM's PUREFLOW concert in Singapore?
     a: The Singapore date is Saturday, November 28, 2026, at APEX @ EXPO on the Singapore EXPO grounds in eastern Singapore.
   - q: What is the nearest MRT station to APEX @ EXPO?
     a: Expo MRT station, an interchange on the Downtown Line (DT35) and the East-West Line's Changi Airport branch (CG1). The exhibition halls are a short covered walk from the station, past Changi City Point mall.
   - q: How far is the venue from Changi Airport?
-    a: Very close. Changi Airport is two stops from Expo on the CG branch of the East-West Line, so many overseas fans stay near the airport or Changi Business Park.
+    a: Very close. Changi Airport is one stop from Expo on the CG branch of the East-West Line, so many overseas fans stay near the airport or Changi Business Park.
   - q: What is the weather like in Singapore in late November?
     a: It is northeast monsoon season, which brings frequent heavy afternoon and evening downpours and hot, humid air. Fans usually carry a poncho for outdoor queues and a light layer for the air-conditioned hall.
   - q: How do fans get home after the show?
     a: Expo MRT gets very crowded as the hall empties. Many fans wait out the first rush at Changi City Point, ride one stop to Tanah Merah, or walk a little way from the main drop-off and take a Grab or taxi from there.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## One Saturday in November
@@ -58,7 +59,7 @@ Singapore EXPO is a cluster of very large exhibition halls on Expo Drive, in the
 The rail link is the easy part. Expo MRT station is an interchange:
 
 - **Downtown Line (DT35):** runs straight in from Bugis, Chinatown and the city fringe without changes.
-- **East-West Line, Changi Airport branch (CG1):** connects to Tanah Merah for the main East-West Line, and to Changi Airport two stops the other way.
+- **East-West Line, Changi Airport branch (CG1):** connects to Tanah Merah for the main East-West Line, and to Changi Airport one stop the other way.
 
 The station's swooping, metal-clad roof is easy to spot. The EXPO halls are a short covered walk away, past Changi City Point mall. On the train, tap a contactless bank card or an EZ-Link card at the gates. Eating and drinking are banned on trains and inside paid station areas, and the rule is enforced.
 
@@ -107,7 +108,7 @@ Because the venue is so close to Changi, a lot of overseas fans base themselves 
 
 Within easy reach of Expo:
 
-- **Jewel Changi Airport:** the Rain Vortex indoor waterfall and the Canopy Park, two stops away by MRT plus a walk through the terminal link.
+- **Jewel Changi Airport:** the Rain Vortex indoor waterfall and the Canopy Park, one stop away by MRT plus a walk through the terminal link.
 - **Changi Village Hawker Centre:** known for nasi lemak, with Changi Point ferry terminal next door for boats to Pulau Ubin.
 - **East Coast Park:** a long seafront strip with cycle hire, plus East Coast Lagoon Food Village for satay and seafood.
 - **Downtown Line into town:** a single seat ride to Bugis and Chinatown for the rest of the city.

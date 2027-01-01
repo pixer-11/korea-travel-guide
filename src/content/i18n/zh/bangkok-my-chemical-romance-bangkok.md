@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bangkok-my-chemical-romance-bangkok
-srcHash: 'ec1294857181'
+srcHash: 'd22e357c9722'
 title: 我的化学浪漫曼谷演唱会：日期、门票与场馆（曼谷）
 description: 我的化学浪漫（My Chemical Romance）曼谷站的演出日期为2026年11月17日（星期二），场地是曼谷市中心以北蒙通他尼（Muang Thong Thani）的IMPACT挑战者馆（Impact Challenger Hall）。
 quickAnswer: 我的化学浪漫曼谷站的演出日期为2026年11月17日（星期二），场地是曼谷市中心以北蒙通他尼的IMPACT挑战者馆。去场馆主要靠地铁粉线和出租车。大型演出散场时全场观众同时离开，所以离场通常比入场更费时间。
@@ -9,7 +9,7 @@ faq:
   - q: 我的化学浪漫曼谷演唱会在什么时间、什么地点？
     a: 演出日期为2026年11月17日（星期二），地点是IMPACT挑战者馆。该馆隶属IMPACT蒙通他尼会展综合体，位于曼谷以北暖武里府的北格县（Pak Kret）。
   - q: 乘公共交通怎么去IMPACT挑战者馆？
-    a: 地铁粉线（MRT Pink Line）设有蒙通他尼站。粉线在Khae Rai站与地铁紫线（MRT Purple Line）换乘，在玛哈泰寺站（Wat Phra Sri Mahathat）与轻轨素坤逸线（BTS Sukhumvit Line）换乘。
+    a: 乘地铁粉线（MRT Pink Line）到蒙通他尼站，换乘支线即到综合体旁的Impact Muang Thong Thani站。粉线在暖武里市政中心站（Nonthaburi Civic Center）与地铁紫线（MRT Purple Line）换乘，在玛哈泰寺站（Wat Phra Sri Mahathat）与轻轨素坤逸线（BTS Sukhumvit Line）换乘。
   - q: 门票在哪里出售？
     a: 门票由巡演主办方发售，票区划分和票价也由主办方确定。在泰国，绝大多数票务骗局都出在社交媒体上的非官方转售渠道。
   - q: 散场后离开要多长时间？
@@ -34,8 +34,8 @@ faq:
 
 IMPACT位于暖武里府北格县，距素坤逸约25 km，离廊曼机场比离老城区还近。主要交通方式如下：
 
-- **地铁粉线**：这条高架单轨沿昌瓦塔纳路运行，蒙通他尼站就在综合体旁。
-- **换乘粉线**：可在Khae Rai站由地铁紫线换乘，也可在玛哈泰寺站由轻轨素坤逸线换乘。
+- **地铁粉线**：这条高架单轨沿昌瓦塔纳路运行。在蒙通他尼站换乘支线，可到有天桥连接综合体的Impact Muang Thong Thani站（MT01）。
+- **换乘粉线**：可在暖武里市政中心站由地铁紫线换乘，也可在玛哈泰寺站由轻轨素坤逸线换乘。
 - **出租车或Grab**：可以直达门口，但工作日傍晚昌瓦塔纳路经常堵车。
 
 周二的演出意味着去程正好赶上曼谷晚高峰。遇到工作日的演唱会，从市中心出发的歌迷一般下午三四点就动身，或者全程坐轨道交通，避开路上的拥堵。

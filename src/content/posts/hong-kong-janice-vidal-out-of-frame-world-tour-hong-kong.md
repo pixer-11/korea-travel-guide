@@ -27,7 +27,7 @@ faq:
   - q: What is the tour celebrating?
     a: Janice Vidal's 20-year music career as a Cantopop singer, so expect a set drawn from across two decades of her songs.
   - q: Where can I eat near the venue?
-    a: Hung Hom's side streets have plenty of local cafés and noodle shops. Whampoa, one stop away on the Tuen Ma Line, is another popular pre-show dining area.
+    a: Hung Hom's side streets have plenty of local cafés and noodle shops. Whampoa, about 15 minutes' walk away, is another popular pre-show dining area.
 aiGenerated: true
 draft: false
 heroImage:
@@ -38,6 +38,7 @@ heroImage:
   focus:
     x: 50
     'y': 45
+updatedDate: '2027-01-02'
 ---
 
 ## Three nights, one round room
@@ -62,9 +63,9 @@ That centre stage shapes your night in a few ways:
 
 Hung Hom Station is on the MTR East Rail Line and Tuen Ma Line. A covered footbridge from the station concourse leads straight to the Coliseum's entrance level, so the walk stays dry even in a November shower.
 
-From Hong Kong Island, the East Rail Line links Admiralty to Hung Hom in one stop. From Tsim Sha Tsui and East Tsim Sha Tsui stations, people often walk the promenade-side route east instead. Hong Kong Polytechnic University sits just across the road, which helps you get your bearings.
+From Hong Kong Island, the East Rail Line links Admiralty to Hung Hom in two stops. From Tsim Sha Tsui and East Tsim Sha Tsui stations, people often walk the promenade-side route east instead. Hong Kong Polytechnic University sits just across the road, which helps you get your bearings.
 
-Before the show, many attendees eat in Hung Hom's side streets or at Whampoa, one stop away on the Tuen Ma Line. Its dining streets are full of Cantonese cha chaan teng and noodle shops.
+Before the show, many attendees eat in Hung Hom's side streets or at Whampoa, about 15 minutes away on foot. Its dining streets are full of Cantonese cha chaan teng and noodle shops.
 
 ## Singing along, Coliseum style
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: frankfurt-am-main-frankfurt-marathon
-srcHash: 'b58789783005'
+srcHash: 'cb2c057c6f48'
 title: 'Maratón de Fráncfort: fechas, inscripciones y sede (Fráncfort del Meno)'
 description: El Maratón de Fráncfort 2026 tenía como fecha el 25 de octubre de 2026. La salida y la llegada estaban en el recinto ferial de la Messe, con su célebre meta bajo techo en el interior de la Festhalle.
 quickAnswer: La fecha anunciada para el Maratón de Fráncfort, en Fráncfort del Meno (Frankfurt am Main), era el 25 de octubre de 2026. La salida y la llegada se situaban en torno al recinto ferial de la Messe, y la famosa meta bajo techo estaba dentro de la Festhalle. Como la carrera discurría por vías públicas, seguirla desde el recorrido no costaba nada. Los corredores se inscribían a través del registro oficial de la prueba.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Necesitaban entrada los espectadores?
     a: No. El recorrido discurría por vías públicas y verlo desde fuera de las vallas era gratuito. Las inscripciones de los corredores se vendían a través del registro oficial de la prueba, con categorías y cuotas propias.
   - q: ¿Cómo se llegaba desde el aeropuerto de Fráncfort?
-    a: Las líneas S8 y S9 del S-Bahn unen el aeropuerto con la Frankfurt Hauptbahnhof. Desde allí, la zona de salida de la Messe queda a un corto paseo, o a una sola parada de S-Bahn, en Messe. Ir en coche el día de la carrera resultaba lento por los cortes de tráfico.
+    a: Las líneas S8 y S9 del S-Bahn unen el aeropuerto con la Frankfurt Hauptbahnhof. Desde allí, la zona de salida de la Messe queda a un corto paseo, o a dos paradas de S-Bahn, en Messe. Ir en coche el día de la carrera resultaba lento por los cortes de tráfico.
   - q: ¿Adónde ir después de la carrera?
     a: Al otro lado del Meno, Alt-Sachsenhausen es el lugar tradicional para tomar Apfelwein servido en jarra Bembel, acompañado de Grüne Soße o de Handkäs mit Musik. En Fráncfort, la mayoría de las tiendas cierran los domingos, y la carrera estaba fijada en domingo.
 ---

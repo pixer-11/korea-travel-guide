@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-nct-127-neo-city-the-redline
-srcHash: 'ad1f3b849d59'
+srcHash: '5a366dbae709'
 title: 'NCT 127 Neo City: The Redline en Singapur: fechas, entradas y recinto'
 description: 'La gira mundial NCT 127 Neo City: The Redline tenía anunciada su parada en Singapur para el 18 de octubre de 2026, en el Singapore Indoor Stadium de Kallang.'
 quickAnswer: 'La parada singapurense de la gira mundial NCT 127 Neo City: The Redline estaba programada para el 18 de octubre de 2026 en el Singapore Indoor Stadium, en el barrio de Kallang. Desde la estación de MRT Stadium, en la Circle Line, se llegaba al recinto en pocos minutos por un paseo cubierto. Para esquivar las aglomeraciones del final, los fans solían salir por Stadium o caminar hasta la estación de Kallang.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Se podía entrar con cámara al concierto?
     a: En los conciertos del Singapore Indoor Stadium se suelen rechazar las cámaras profesionales y las de objetivos intercambiables. La mayoría de los fans usaban el móvil.
   - q: ¿Dónde podían comer y esperar los fans antes del concierto?
-    a: En el Kallang Wave Mall, junto al recinto, con zona de restauración y aire acondicionado. Otra opción muy popular, con puestos de comida tradicional, era el Old Airport Road Food Centre, cerca de la estación de Dakota, a una sola parada de MRT.
+    a: En el Kallang Wave Mall, junto al recinto, con zona de restauración y aire acondicionado. Otra opción muy popular, con puestos de comida tradicional, era el Old Airport Road Food Centre, cerca de la estación de Dakota, a dos paradas de MRT.
 ---
 
 ## The Redline aterriza en Kallang
@@ -47,7 +47,7 @@ En las giras de SM, la mercancía oficial se vende el mismo día del concierto e
 
 Otras costumbres de los fans:
 - **Regalos entre fans:** a lo largo del paseo era frecuente que los fans repartieran tarjetas con fotos, pegatinas y pancartas con lemas, y el intercambio formaba parte de la jornada.
-- **Comida:** los restaurantes del centro comercial se llenaban antes de la apertura de puertas. Muchos asistentes comían antes en el Old Airport Road Food Centre, a una parada de MRT, en Dakota (CC8).
+- **Comida:** los restaurantes del centro comercial se llenaban antes de la apertura de puertas. Muchos asistentes comían antes en el Old Airport Road Food Centre, a dos paradas de MRT, en Dakota (CC8).
 - **Bolsos:** con bolsos pequeños, el control de seguridad era más ágil. Las bolsas grandes y la comida traída de fuera solían ralentizar la fila de entrada.
 
 Dentro, el público permanecía sentado en su fila asignada durante las canciones, y las zonas de pie se limitaban a las entradas de pista. El público singapurense tiene fama de salir con orden. Quien seguía la salida escalonada desde los anfiteatros superiores que marcaba el personal solía llegar antes a la estación que quien se abría paso hacia la escalera más próxima.

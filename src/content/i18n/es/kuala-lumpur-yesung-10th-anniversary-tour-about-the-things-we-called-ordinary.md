@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-yesung-10th-anniversary-tour-about-the-things-we-called-ordinary
-srcHash: '7fd0e95df3c9'
+srcHash: 'c15feef66954'
 title: 'YESUNG 10th Anniversary Tour: ABOUT THE THINGS WE CALLED ORDINARY en Kuala Lumpur: fecha, entradas y recinto'
 description: 'La gira YESUNG 10th Anniversary Tour: ABOUT THE THINGS WE CALLED ORDINARY tenía fecha anunciada en el Zepp Kuala Lumpur el sábado 7 de noviembre de 2026.'
 quickAnswer: 'La gira YESUNG 10th Anniversary Tour: ABOUT THE THINGS WE CALLED ORDINARY tenía anunciado su paso por el Zepp Kuala Lumpur el sábado 7 de noviembre de 2026. El recinto se encuentra dentro del complejo Bukit Bintang City Centre (BBCC), conectado con la estación de Hang Tuah, donde paran el LRT y el KL Monorail. La venta de entradas y el horario de apertura de puertas dependían del promotor. Esta guía repasa el recinto, el transporte y cómo suele transcurrir una noche en el Zepp.'
@@ -69,7 +69,7 @@ Un poco más lejos:
 
 - **Jalan Alor**, la calle de puestos de comida de Bukit Bintang, sigue animada hasta bien entrada la noche. Es una parada habitual después de los conciertos para tomar satay, raya a la parrilla o fideos.
 - **La calle Petaling**, en el barrio chino, queda a un breve trayecto. Su mercado cubierto y los kopitiam de los alrededores son un buen sitio para desayunar a la mañana siguiente.
-- **Pavilion Kuala Lumpur** y la franja comercial de Jalan Bukit Bintang se encuentran a poca distancia a pie o a una parada de Monorail.
+- **Pavilion Kuala Lumpur** y la franja comercial de Jalan Bukit Bintang se encuentran a poca distancia a pie o a dos paradas de Monorail.
 
 ## El tiempo en noviembre y la vuelta a casa
 

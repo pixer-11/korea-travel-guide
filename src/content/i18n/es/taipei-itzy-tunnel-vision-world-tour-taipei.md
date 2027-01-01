@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-itzy-tunnel-vision-world-tour-taipei
-srcHash: '9e988cc6060b'
+srcHash: '934038426b2c'
 title: 'ITZY TUNNEL VISION World Tour en Taipéi: lo que hay que saber (Taipéi)'
 description: La gira mundial TUNNEL VISION de ITZY tenía previsto pasar por Taipéi el 5 de septiembre de 2026, en el Taipei Arena (台北小巨蛋), con temas del EP Motto de 2026 y grandes éxitos anteriores.
 quickAnswer: La gira mundial TUNNEL VISION de ITZY tenía previsto pasar por Taipéi el 5 de septiembre de 2026, en el Taipei Arena (台北小巨蛋). El concierto se anunció en torno a temas del EP Motto de 2026 del grupo, junto con éxitos anteriores. Las fechas de grandes artistas de K-pop en el Taipei Arena suelen agotar entradas y atraer a grandes multitudes en torno a la estación de metro cercana.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es la fecha exacta del concierto de ITZY en Taipéi?
     a: La fecha anunciada fue el 5 de septiembre de 2026, en el Taipei Arena, una única noche dentro de la gira mundial TUNNEL VISION.
   - q: ¿Cómo se llega al Taipei Arena en metro (MRT)?
-    a: Hay que tomar la Línea Marrón o la Línea Verde hasta la estación Taipei Arena y salir por la Salida 1, que conduce directamente a la plaza del recinto.
+    a: Hay que tomar la Línea Verde (Songshan-Xindian) hasta la estación Taipei Arena y salir por la Salida 2, que da justo al lado del recinto.
   - q: ¿Dónde se pueden comprar las entradas?
     a: Las entradas para los espectáculos del Taipei Arena suelen venderse a través de socios de venta oficiales, como KKTIX para eventos locales. Solo los canales oficiales o autorizados garantizan entradas válidas; los sitios de reventa conllevan el riesgo de que el acceso no sea válido.
   - q: ¿Con cuánta antelación conviene llegar el día del espectáculo?
@@ -26,9 +26,9 @@ Taipéi se ha convertido en una parada habitual de las grandes giras de K-pop, y
 
 ## Cómo llegar
 
-El Taipei Arena (台北小巨蛋) se encuentra justo encima de la zona de Nanjing Fuxing del metro de Taipéi (Taipei MRT); más concretamente, lo sirve la estación Taipei Arena, en la Línea Marrón (Wenhu) y la Línea Verde (Songshan-Xindian). La Salida 1 conduce casi directamente a la plaza del recinto, por lo que es la más conveniente para quienes asisten al concierto.
+El Taipei Arena (台北小巨蛋) tiene su propia parada de metro: la estación Taipei Arena de la Línea Verde (Songshan-Xindian), una parada al este de Nanjing Fuxing. La Salida 2 da justo al lado del recinto, por lo que es la más conveniente para quienes asisten al concierto.
 
-Desde el aeropuerto, el metro del Aeropuerto de Taoyuan (Taoyuan Airport MRT) llega hasta la estación principal de Taipéi (Taipei Main Station), desde donde la Línea Verde continúa unas pocas paradas hasta la estación Taipei Arena; todo el trayecto suele tomar entre 45 y 60 minutos, según la terminal del aeropuerto de partida.
+Desde el aeropuerto, el metro del Aeropuerto de Taoyuan (Taoyuan Airport MRT) llega hasta la estación principal de Taipéi (Taipei Main Station). Al lado está la estación Beimen, de la Línea Verde, a cuatro paradas de la estación Taipei Arena; todo el trayecto suele tomar entre 45 y 60 minutos, según la terminal del aeropuerto de partida.
 
 Los taxis también son una opción sencilla, aunque las zonas de parada cercanas al recinto se saturan las noches de espectáculo, por lo que los trayectos en coche o con aplicaciones de transporte privado tardan más de lo que el mapa sugiere.
 

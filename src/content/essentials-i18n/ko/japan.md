@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: japan
-srcHash: 16b841ee5abe
+srcHash: 58ca11f47b6f
 title: '일본 여행 필수 정보: 비자, 교통 등'
 description: 일본 출국 전 알아두어야 할 최신 비자 및 입국 정보, 교통수단, 환전, 여행 적기, 긴급 연락처를 공식 출처와 함께 안내합니다.
 ---
@@ -59,6 +59,7 @@ description: 일본 출국 전 알아두어야 할 최신 비자 및 입국 정�
 - [Visit Japan Web (공식 사전 입국 등록 포털)](https://www.vjw.digital.go.jp/)
 - [일본정부관광국(JNTO), japan.travel, Japan Visitor Hotline](https://www.japan.travel/en/plan/hotline/)
 - [GO TOKYO, 공식 도쿄 여행 가이드: IC 카드 및 교통 패스](https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html)
+- [Japan Rail Pass 공식 사이트](https://japanrailpass.net/en/)
 - [세븐은행(Seven Bank), 해외 카드용 ATM](https://www.sevenbank.co.jp/intlcard/card2.html)
 
 *비자, JESTA, 세금, 요금에 관한 규정은 변경될 수 있으므로, 여행일이 가까워지면 반드시 위 공식 출처를 통해 다시 확인하시기 바랍니다.*

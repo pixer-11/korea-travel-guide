@@ -32,7 +32,7 @@ faq:
   - q: When and where was 5 Seconds of Summer's Jakarta concert?
     a: The band was scheduled to play Indonesia Arena on November 14, 2026, as part of their Asia tour. The arena is inside the Gelora Bung Karno (GBK) sports complex in Senayan, Central Jakarta.
   - q: What is the nearest MRT station to Indonesia Arena?
-    a: Istora Mandiri station on the MRT Jakarta North–South line is the closest. Senayan station, one stop north, is also within walking distance. TransJakarta Corridor 1 buses stop at Senayan Bank Jakarta (formerly Gelora Bung Karno) too.
+    a: Istora Mandiri station on the MRT Jakarta North–South line is the closest. Senayan station, one stop south, is also within walking distance. TransJakarta Corridor 1 buses stop at Senayan Bank Jakarta (formerly Gelora Bung Karno) too.
   - q: How big is Indonesia Arena?
     a: It holds roughly 16,000 people. It opened in 2023 for the FIBA Basketball World Cup and is an indoor, air-conditioned arena with steep tiered seating around a central floor.
   - q: Where do concertgoers eat and stay near GBK?
@@ -41,7 +41,7 @@ faq:
     a: November is rainy season. Heavy afternoon and evening showers are common, and the city stays hot and humid, so concertgoers usually carry a compact umbrella or poncho and wear light clothes.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## One arena, one night in Senayan
 
@@ -61,7 +61,7 @@ GBK is a large, walkable complex of tree-lined paths, jogging tracks and sports 
 
 Jakarta traffic is the one thing that ruins concert nights here. The roads around GBK, including Jalan Sudirman and Jalan Asia Afrika, slow to a crawl when a big event lets out. That's why most fans go underground.
 
-- **MRT Jakarta (North–South line):** Istora Mandiri station is the closest stop to the GBK complex. Senayan station is one stop north and also walkable.
+- **MRT Jakarta (North–South line):** Istora Mandiri station is the closest stop to the GBK complex. Senayan station is one stop south and also walkable.
 - **TransJakarta:** Corridor 1 buses run along Sudirman and stop at Senayan Bank Jakarta, formerly Gelora Bung Karno.
 - **Gojek and Grab:** both work, but cars and motorbikes queue at GBK's designated pickup points after a show. Many fans walk a few blocks away to order their ride.
 

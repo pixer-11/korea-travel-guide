@@ -39,7 +39,7 @@ faq:
     a: Kallang Wave Mall, attached to the Sports Hub, has food courts and restaurants. For hawker food, Old Airport Road Food Centre is one Circle Line stop away at Dakota station.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## One November night in Kallang
 
@@ -70,7 +70,7 @@ The gantries take both contactless bank cards and EZ-Link cards. Taxis and ride-
 
 Kallang is well served for food. Kallang Wave Mall is attached to the Sports Hub and has food courts, casual restaurants and a supermarket under one roof. Fans usually fill up there before heading to the gates.
 
-The Singapore Indoor Stadium is next door, and the waterfront promenade runs along the Kallang Basin, with the city skyline across the water. For local food, Old Airport Road Food Centre is one MRT stop away at Dakota (CC8). It's one of the city's best-known hawker centres.
+The Singapore Indoor Stadium is next door, and the waterfront promenade runs along the Kallang Basin, with the city skyline across the water. For local food, Old Airport Road Food Centre is two MRT stops away at Dakota (CC8). It's one of the city's best-known hawker centres.
 
 ## Surviving the encore exodus
 

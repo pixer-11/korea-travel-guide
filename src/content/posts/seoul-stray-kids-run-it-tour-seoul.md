@@ -41,9 +41,10 @@ faq:
   - q: Do fans need the official lightstick?
     a: It isn't required, but most STAY carry the Nachimbong. At Korean arena shows, lightsticks are commonly synced over Bluetooth so the whole arena lights up in the same colours.
   - q: What else is near KSPO Dome?
-    a: Olympic Park itself has the Baekje-era Mongchontoseong fortress walls and the World Peace Gate. Jamsil, with Lotte World Tower and Seokchon Lake, is two stops west on Line 8.
+    a: Olympic Park itself has the Baekje-era Mongchontoseong fortress walls and the World Peace Gate. Jamsil, with Lotte World Tower and Seokchon Lake, is one stop west of Mongchontoseong on Line 8.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## The RUN IT stop at KSPO Dome
 
@@ -76,4 +77,4 @@ Fans also trade freebies on the plaza: photocards, stickers and handmade keyring
 
 Olympic Park is worth a walk in its own right. Its grass hills hide Mongchontoseong, an earthen fortress wall from the Baekje kingdom. The Peace Gate and the World Peace Gate plaza are where fans usually gather and take photos.
 
-Two stops west on Line 8 is Jamsil, home to Lotte World Tower, Seokchon Lake and the Lotte World complex. Restaurants around Bangi-dong's food alley, just south of the park, stay busy with late diners on concert nights. Visitors coming to the dome for a show often pick hotels in Jamsil to avoid a long trip after midnight.
+One stop west of Mongchontoseong on Line 8 is Jamsil, home to Lotte World Tower, Seokchon Lake and the Lotte World complex. Restaurants around Bangi-dong's food alley, just south of the park, stay busy with late diners on concert nights. Visitors coming to the dome for a show often pick hotels in Jamsil to avoid a long trip after midnight.

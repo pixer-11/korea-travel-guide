@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kuala-lumpur-yesung-10th-anniversary-tour-about-the-things-we-called-ordinary
-srcHash: '7fd0e95df3c9'
+srcHash: 'c15feef66954'
 title: 艺声（YESUNG）SOLO十周年巡演“ABOUT THE THINGS WE CALLED ORDINARY”：日期、门票与场馆（吉隆坡站）
 description: 艺声（YESUNG）SOLO十周年巡演“ABOUT THE THINGS WE CALLED ORDINARY”吉隆坡站的日程为2026年11月7日（星期六），场馆为Zepp Kuala Lumpur。
 quickAnswer: 艺声（YESUNG）SOLO十周年巡演“ABOUT THE THINGS WE CALLED ORDINARY”吉隆坡站的日程为2026年11月7日（星期六），场馆为Zepp Kuala Lumpur。场馆位于武吉免登城中城（Bukit Bintang City Centre，简称BBCC）综合体内，与轻快铁（LRT）和吉隆坡单轨列车（KL Monorail）的汉都亚站（Hang Tuah）相连。票务和入场时间由主办方负责。本文介绍了场馆概况、交通方式，以及Zepp演出之夜通常的流程。
@@ -69,7 +69,7 @@ Zepp是日本的中型Live House连锁品牌。Zepp Kuala Lumpur于2022年在BBC
 
 - **亚罗街**（Jalan Alor）是武吉免登的小贩美食街，一直热闹到深夜，是散场后吃沙爹、烤魔鬼鱼和各式面食的热门去处。
 - 唐人街的**茨厂街**（Petaling Street）坐一小段车即到，那里的有顶市集和周边的咖啡店（kopitiam）很适合第二天吃早餐。
-- **柏威年购物中心**（Pavilion Kuala Lumpur）和武吉免登路（Jalan Bukit Bintang）沿线的购物街，步行即可到达，或乘单轨列车坐一站。
+- **柏威年购物中心**（Pavilion Kuala Lumpur）和武吉免登路（Jalan Bukit Bintang）沿线的购物街，步行即可到达，或乘单轨列车坐两站。
 
 ## 11月的天气与散场回程
 

@@ -74,6 +74,8 @@ function researchParams(country, baseline) {
     `- Start with a single line: **Quick answer:** followed by a 1–2 sentence summary.\n` +
     `- Give concrete, current facts (real emergency numbers, typical visa-free lengths, transport passes, currency).\n` +
     `- For visa/entry: summarize, but explicitly tell readers to CONFIRM on the official links because rules change.\n` +
+    // Eleven of thirty-three guides said nothing of areas a government told its citizens to stay out of (found 2027-01-02).
+    `- If a government travel advisory (the UK's at gov.uk/foreign-travel-advice, for example) now advises against travel to all or part of the country, name those areas and the reason in "Emergencies & safety" with the month of the advice, and list that page under "Official sources". Take out a warning that no longer stands.\n` +
     `- "## Official sources" must list REAL official government / tourism-board links as markdown links (immigration, e-visa/ETA portal, transport, tourism board).\n` +
     `- Do NOT invent specifics you couldn't verify. No preamble; output ONLY the markdown guide.\n` +
     HOUSE_STYLE;

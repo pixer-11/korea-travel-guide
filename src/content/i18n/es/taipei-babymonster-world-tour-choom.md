@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-babymonster-world-tour-choom
-srcHash: '3a05dd2c194c'
+srcHash: '5e2e0cfab119'
 title: 'BABYMONSTER World Tour CHOOM en Taipéi: fechas, entradas y recinto'
 description: El 21 y el 22 de noviembre de 2026, BABYMONSTER llevará su World Tour CHOOM al Taipei Arena, en el distrito de Songshan de Taipéi. Las dos fechas forman parte del calendario de conciertos 'LOVE MONSTERS' que el grupo tiene previsto para 2026.
 quickAnswer: El 21 y el 22 de noviembre de 2026, BABYMONSTER llevará su World Tour CHOOM al Taipei Arena, en el distrito de Songshan de Taipéi. Las dos fechas forman parte del calendario de conciertos 'LOVE MONSTERS' que el grupo tiene previsto para 2026. Justo debajo del recinto se encuentra la estación Taipei Arena, de la línea verde Songshan–Xindian del metro, así que la mayoría del público llega en metro.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se accede con una entrada de pista?
     a: Cada entrada de pista lleva un número de fila. El personal deja pasar al público por tramos de números, por lo que, antes de que se abran las puertas, los asistentes suelen reunirse en la explanada agrupados según su número.
   - q: ¿Dónde se puede comer cerca del Taipei Arena antes o después del concierto?
-    a: Al otro lado de la avenida Nanjing Este está el centro comercial Breeze Nan Jing, que cuenta con una zona de restauración y varias cafeterías. Otra opción es el mercado nocturno de la calle Raohe, a tres paradas de metro hacia el este, en la estación Songshan (G19).
+    a: Al otro lado de la avenida Nanjing Este está el centro comercial Breeze Nan Jing, que cuenta con una zona de restauración y varias cafeterías. Otra opción es el mercado nocturno de la calle Raohe, a dos paradas de metro hacia el este, en la estación Songshan (G19).
   - q: ¿Dónde suelen alojarse los seguidores que van a los conciertos de Taipéi?
     a: Tienen mucha demanda los hoteles de la avenida Nanjing Este y de la zona de Zhongshan, porque quedan sobre la línea verde, que llega sin transbordos a la estación Taipei Arena.
 ---
@@ -29,7 +29,7 @@ Cuando una gira de K-pop pasa por Taipéi, lo habitual es que recale en el Taipe
 El metro le deja en la misma puerta del recinto. La estación Taipei Arena (G17), de la línea Songshan–Xindian, está bajo el cruce de la avenida Nanjing Este con la avenida Dunhua Norte (Dunhua North Road). Su salida 2 sube a la superficie junto a la explanada del pabellón.
 
 - **Desde la estación central de Taipéi (Taipei Main Station):** tome la línea azul Bannan hasta Ximen y, desde allí, la línea verde en dirección este. Calcule unos 20 minutos de trayecto.
-- **Desde el aeropuerto de Songshan:** recorra una parada en la línea marrón Wenhu hasta Nanjing Fuxing y siga otra parada hacia el este en la línea verde.
+- **Desde el aeropuerto de Songshan:** recorra dos paradas en la línea marrón Wenhu hasta Nanjing Fuxing y siga otra parada hacia el este en la línea verde.
 - **Al terminar el concierto:** Nanjing Fuxing (G16) y Nanjing Sanmin (G18) quedan a un corto paseo. En vez de hacer cola en la salida 2, muchos asistentes prefieren ir andando a cualquiera de ellas.
 
 En la avenida Dunhua Norte hay una parada de taxis. Aun así, cuando se llena el aforo, salir de la zona suele ser más rápido en metro que en taxi.
@@ -49,4 +49,4 @@ Quienes tienen asiento numerado suelen llegar cerca de la hora fijada para su pu
 
 Sin alejarse de la manzana del pabellón encontrará dónde comer y resguardarse. Justo enfrente, al otro lado de la avenida Nanjing Este, se encuentra el centro comercial Breeze Nan Jing. En su sótano hay una zona de restauración, además de varias cafeterías. Muchos seguidores pasan allí las horas previas a la apertura de puertas.
 
-Tres paradas más al este, en la estación Songshan (G19), está el mercado nocturno de la calle Raohe. Junto a la entrada del templo Ciyou se hornean los bollos de pimienta, y el mercado cierra lo bastante tarde como para cenar después del concierto. Si se aloja en un hotel de la avenida Nanjing Este o de la zona de Zhongshan, tendrá la línea verde a mano las dos noches.
+Dos paradas más al este, en la estación Songshan (G19), está el mercado nocturno de la calle Raohe. Junto a la entrada del templo Ciyou se hornean los bollos de pimienta, y el mercado cierra lo bastante tarde como para cenar después del concierto. Si se aloja en un hotel de la avenida Nanjing Este o de la zona de Zhongshan, tendrá la línea verde a mano las dos noches.

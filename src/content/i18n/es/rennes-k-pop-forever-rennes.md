@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: rennes-k-pop-forever-rennes
-srcHash: '9da02f531e82'
+srcHash: 'f227ab5976d3'
 title: 'K-Pop Forever! (Rennes): fechas, entradas y recinto (Rennes)'
 description: La cita de K-Pop Forever! (Rennes) es en Le Liberté, la sala de conciertos de la Esplanade Charles de Gaulle, en pleno centro de Rennes, con dos funciones el sábado 12 de diciembre de 2026.
-quickAnswer: 'La cita de K-Pop Forever! (Rennes) es en Le Liberté, la sala de conciertos de la Esplanade Charles de Gaulle, en pleno centro de Rennes, con dos funciones el sábado 12 de diciembre de 2026. Se trata de un espectáculo de homenaje: no actúan los artistas originales, sino un elenco que interpreta en directo los éxitos de Blackpink, BTS, Twice y otros grupos. En la página de entradas 2026 del espectáculo figuran los precios y las ubicaciones, y la estación de metro Charles de Gaulle (línea b) queda justo al lado de la sala.'
+quickAnswer: 'La cita de K-Pop Forever! (Rennes) es en Le Liberté, la sala de conciertos de la Esplanade Charles de Gaulle, en pleno centro de Rennes, con dos funciones el sábado 12 de diciembre de 2026. Se trata de un espectáculo de homenaje: no actúan los artistas originales, sino un elenco que interpreta en directo los éxitos de Blackpink, BTS, Twice y otros grupos. En la página de entradas 2026 del espectáculo figuran los precios y las ubicaciones, y la estación de metro Charles de Gaulle (línea a) queda justo al lado de la sala.'
 faq:
   - q: ¿Cuándo y dónde es K-Pop Forever! en Rennes?
     a: En Le Liberté, en la Esplanade Charles de Gaulle del centro de Rennes. Hay dos funciones el sábado 12 de diciembre de 2026.
   - q: ¿Actúan en persona Blackpink, BTS o Twice?
     a: No. K-Pop Forever! es un espectáculo de homenaje en el que un elenco interpreta en directo los éxitos de Blackpink, BTS, Twice y otros grupos. Los artistas originales no participan.
   - q: ¿Cuál es la forma más sencilla de llegar a Le Liberté?
-    a: Con la línea b del metro de STAR hasta la estación Charles de Gaulle, cuya salida da a la explanada, junto a la sala. La Gare de Rennes está a unos 10 minutos a pie, o a una sola parada en la línea b.
+    a: Con la línea a del metro de STAR hasta la estación Charles de Gaulle, cuya salida da a la explanada, junto a la sala. La Gare de Rennes está a unos 10 minutos a pie, o a una sola parada en la línea a.
   - q: ¿Puedo llevar un bolso grande o una varita luminosa?
     a: En los recintos franceses se registran los bolsos en la entrada, por lo que el público suele llevar uno pequeño para pasar antes. Los fans acostumbran a llevar varitas luminosas a los espectáculos de homenaje al K-pop.
   - q: ¿Qué más se puede hacer por la zona ese día?
@@ -36,9 +36,9 @@ El edificio es una gran sala moderna donde se programan conciertos de gira, humo
 
 El metro, gestionado por la red STAR, es la forma más sencilla de llegar a Le Liberté:
 
-- **Línea b:** la estación Charles de Gaulle sale directamente a la explanada, a uno o dos minutos de la sala.
-- **Línea a:** desde las estaciones République o Gares hay unos 10 minutos a pie.
-- **Desde la Gare de Rennes:** la estación principal de tren queda a unos 10 minutos a pie hacia el norte. Además, la línea b la une con Charles de Gaulle en una sola parada.
+- **Línea a:** la estación Charles de Gaulle sale directamente a la explanada, a uno o dos minutos de la sala.
+- **Línea b:** desde las estaciones Colombier o Gares hay 10 minutos a pie como mucho.
+- **Desde la Gare de Rennes:** la estación principal de tren queda a unos 10 minutos a pie hacia el norte. Además, la línea a la une con Charles de Gaulle en una sola parada.
 
 Muchos fans de fuera llegan en el TGV desde París Montparnasse, que tarda alrededor de hora y media en llegar a Rennes; así, una escapada de un día resulta viable para la primera función. Un sábado de diciembre cuesta encontrar aparcamiento en el centro, por lo que la mayoría de los vecinos deja el coche en un aparcamiento disuasorio y termina el trayecto en metro.
 

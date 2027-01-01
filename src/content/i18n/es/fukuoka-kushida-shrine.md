@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: fukuoka-kushida-shrine
-srcHash: 'fa95c243efa5'
+srcHash: '7faa7f0ab6f6'
 title: 'Santuario Kushida: Guía de viaje de Fukuoka (4,3★)'
 description: 'El santuario Kushida se encuentra en el distrito de Hakata, en Fukuoka, escondido en el antiguo barrio comercial, a poca distancia a pie de Canal City. 4,3★ (14.352 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: El santuario Kushida se encuentra en el distrito de Hakata, en Fukuoka, escondido en el antiguo barrio comercial, a poca distancia a pie de Canal City. El recinto del santuario abre todos los días de 4:00 a 22:00, y el momento más tranquilo para visitarlo es entre las 9:00 y las 10:00, tanto entre semana como los fines de semana. Los fines de semana, el recinto se llena de gente entre las 11:00 y las 16:00. Calcule entre 20 y 30 minutos, más si la imponente carroza Yamakasa está expuesta.
 faq:
   - q: ¿Cómo se llega al santuario Kushida desde la estación de Hakata?
-    a: Se llega caminando en unos 15 minutos, o bien tomando una parada en la línea Kūkō del metro de Fukuoka hasta la estación Nakasu-Kawabata y caminando 5 minutos desde la salida 5.
+    a: Se llega caminando en unos 15 minutos, o bien tomando una parada en la línea Nanakuma del metro de Fukuoka hasta la estación Kushida Shrine, a pocos minutos a pie del santuario.
   - q: ¿Cuál es el momento más tranquilo para visitar el santuario Kushida?
     a: El intervalo más tranquilo es entre las 9:00 y las 10:00, tanto entre semana como los fines de semana. Las tardes de fin de semana, de 11:00 a 16:00, son las de mayor afluencia, así que conviene evitar ese horario si es posible.
   - q: ¿Hay que pagar entrada?
@@ -38,9 +38,9 @@ En el mostrador cercano a la entrada se puede tomar un papel de la fortuna, el o
 
 ## Cómo llegar
 
-El santuario Kushida se encuentra en 1-41 Kamikawabatamachi, en el distrito de Hakata, justo al lado de la calle comercial Kawabata. La estación más cercana es Nakasu-Kawabata, en la línea Kūkō del metro de Fukuoka, a unos cinco minutos a pie desde la salida 5.
+El santuario Kushida se encuentra en 1-41 Kamikawabatamachi, en el distrito de Hakata, justo al lado de la calle comercial Kawabata. La estación más cercana es Kushida Shrine, en la línea Nanakuma del metro de Fukuoka, a pocos minutos a pie. Desde la salida 5 de Nakasu-Kawabata, en la línea Kūkō, son unos cinco minutos a pie.
 
-Desde Canal City Hakata, se llega fácilmente caminando 10 minutos hacia el norte a través de la arcada. La propia estación de Hakata queda a unos 15 minutos a pie, o a una sola parada de metro.
+Desde Canal City Hakata, se llega fácilmente caminando 10 minutos hacia el norte a través de la arcada. La propia estación de Hakata queda a unos 15 minutos a pie, o a una sola parada de metro por la línea Nanakuma.
 
 No hay estacionamiento específico para visitantes, así que lo más sencillo, si se aloja en el centro, es ir en metro o caminando.
 

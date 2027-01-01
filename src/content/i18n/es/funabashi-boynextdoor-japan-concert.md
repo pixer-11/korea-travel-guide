@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: funabashi-boynextdoor-japan-concert
-srcHash: 'b9f084cea8ec'
+srcHash: '3d2a4bca6b42'
 title: 'Concierto de BOYNEXTDOOR en Japón: fechas, entradas y recinto (Funabashi)'
 description: El concierto de BOYNEXTDOOR en Japón estaba programado para el 11 de octubre de 2026 en el LaLa Arena Tokyo-Bay de Funabashi, en la prefectura de Chiba.
 quickAnswer: La fecha anunciada para el concierto de BOYNEXTDOOR en Japón era el 11 de octubre de 2026, en el LaLa Arena Tokyo-Bay de Funabashi (Chiba). En Japón, las entradas para los conciertos de K-pop en pabellones suelen adjudicarse primero mediante un sorteo del club de fans y después salen a la venta general. El acceso se hace con una entrada electrónica en el móvil. El pabellón queda a unos 10 minutos a pie de la estación JR de Minami-Funabashi, en la línea Keiyo, y a cerca de media hora del centro de Tokio.
@@ -63,6 +63,6 @@ A poca distancia a pie, junto a la bahía, se encuentra IKEA Tokyo-Bay, y el hip
 
 ## Dónde se aloja el público
 
-En el propio Funabashi hay un puñado de hoteles de negocios en torno a la estación JR de Funabashi, situada a una parada por otras líneas. Muchos visitantes se alojan cerca de la estación de Tokio o en paradas de la línea Keiyo como Shin-Kiba, Maihama o Kaihin-Makuhari, todas a un breve trayecto en tren de Minami-Funabashi.
+En el propio Funabashi hay un puñado de hoteles de negocios en torno a la estación JR de Funabashi, a dos paradas con transbordo en Nishi-Funabashi. Muchos visitantes se alojan cerca de la estación de Tokio o en paradas de la línea Keiyo como Shin-Kiba, Maihama o Kaihin-Makuhari, todas a un breve trayecto en tren de Minami-Funabashi.
 
 Alojarse en la línea Keiyo simplifica la vuelta tras el concierto, cuando la alternativa es hacer transbordo entre la multitud de última hora de la noche. Quienes vienen del extranjero suelen añadir unos días en Tokio. La distancia es tan corta que permite hacer turismo por el centro de la ciudad por la mañana y llegar al pabellón por la tarde.

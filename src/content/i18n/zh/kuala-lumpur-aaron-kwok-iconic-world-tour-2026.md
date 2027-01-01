@@ -1,19 +1,19 @@
 ---
 lang: zh
 slug: kuala-lumpur-aaron-kwok-iconic-world-tour-2026
-srcHash: '27b860eb2afc'
+srcHash: 'caeb239e09e2'
 title: 郭富城ICONIC世界巡回演唱会2026：吉隆坡站须知
 description: 郭富城ICONIC世界巡回演唱会2026吉隆坡站原定于2026年9月12日在武吉加里尔的Unifi Arena举行，随行制作团队多达200人。
 quickAnswer: 郭富城ICONIC世界巡回演唱会2026吉隆坡站原定于2026年9月12日在武吉加里尔（Bukit Jalil）的Unifi Arena举行，随行制作团队多达200人。吉隆坡站只安排了一场演出。官方公布的内容只涉及日期、场地和城市，演出时间和票价级别当时都还没有公布。
 faq:
   - q: 演唱会具体在哪里举行？
-    a: 演出场地是位于吉隆坡南部武吉加里尔国家体育中心（Bukit Jalil National Sports Complex）内的Unifi Arena，也就是长期以来大家熟知的Axiata Arena／Stadium Putra。最近的交通站点是格拉那再也线（Kelana Jaya Line）的武吉加里尔（Bukit Jalil）轻快铁站。
+    a: 演出场地是位于吉隆坡南部武吉加里尔国家体育中心（Bukit Jalil National Sports Complex）内的Unifi Arena，也就是长期以来大家熟知的Axiata Arena／Stadium Putra。最近的交通站点是大城堡线（Sri Petaling Line）的武吉加里尔（Bukit Jalil）轻快铁站。
   - q: 确定的演出日期是哪天？
     a: 是2026年9月12日。吉隆坡站官方公布时只安排了这一场演出，在Unifi Arena举行，日程上并没有第二场。
   - q: 票价是多少？在哪里购票？
     a: 官方公布的内容并未涉及票价，只提到了日期、场地和城市。具体票种分级、开售时间以及马来西亚地区的票务合作方，当时都还没有公布细节。
   - q: 从吉隆坡市中心怎么去武吉加里尔？
-    a: 可以搭乘轻快铁格拉那再也线到武吉加里尔站，下车后步行进入体育中心即可，也可以选择使用Grab叫车。从KLCC或武吉免登（Bukit Bintang）出发，算上换乘时间，全程大约需要30到40分钟。
+    a: 可以搭乘轻快铁大城堡线到武吉加里尔站，下车后步行进入体育中心即可，也可以选择使用Grab叫车。从KLCC或武吉免登（Bukit Bintang）出发，算上换乘时间，全程大约需要30到40分钟。
   - q: 演出场地附近有没有吃饭或演出前落脚的地方？
     a: 武吉加里尔百丽宫购物中心（Pavilion Bukit Jalil）就紧挨着体育中心，餐饮选择相当丰富。附近的大城堡（Sri Petaling）一带也聚集了不少当地餐馆，选择很密集。
 ---
@@ -28,7 +28,7 @@ faq:
 
 演唱会原定在吉隆坡武吉加里尔（Bukit Jalil）的Unifi Arena举行，这座场馆就是长期以来大家熟知的Axiata Arena／Stadium Putra，坐落在市区南部的武吉加里尔国家体育中心（Bukit Jalil National Sports Complex）范围内。这里一直是吉隆坡举办大型体育馆演唱会和体育赛事的固定场地，周边配套设施也是为容纳大量人流而建。
 
-- **轻快铁**：格拉那再也线（Kelana Jaya Line）直达武吉加里尔站，从车站穿过体育中心园区，步行不远即可到达场馆。
+- **轻快铁**：大城堡线（Sri Petaling Line）直达武吉加里尔站，从车站穿过体育中心园区，步行不远即可到达场馆。
 - **自驾**：武吉加里尔体育中心周边设有多个停车区。
 - **叫车服务**：Grab是吉隆坡通行的叫车方式；场馆一侧设有独立的行人出入口，与体育场那一侧是分开的。
 

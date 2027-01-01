@@ -41,6 +41,7 @@ faq:
     a: Crypto.com Arena posts its bag policy and its list of banned items on its official website. The same rules apply to every event in the building.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## A Thursday night on Figueroa
@@ -93,7 +94,7 @@ Merch is usually the longest wait of the night. Fans at big arena shows tend to 
 
 At the end of the night, most of the crowd walks south down Figueroa to Pico station. The trains fill up fast. The people who stop for a snack at L.A. Live first usually catch an emptier train.
 
-## A Japanese supper three Metro stops away
+## A Japanese supper four Metro stops away
 
 Little Tokyo is the obvious place to go before or after a show by a Japanese group. Take the A or E line north from Pico to **Little Tokyo/Arts District station**. Since the Regional Connector opened, it's a direct ride with no change.
 

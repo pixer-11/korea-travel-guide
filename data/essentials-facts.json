@@ -10870,7 +10870,7 @@
       }
     },
     "Japan": {
-      "srcHash": "e95994d8fca5",
+      "srcHash": "c97ba49a8898",
       "en": {
         "summary": [
           {
@@ -18567,7 +18567,7 @@
       }
     },
     "Singapore": {
-      "srcHash": "536babadca90",
+      "srcHash": "71a4ef8f9745",
       "en": {
         "summary": [
           {
@@ -24183,7 +24183,7 @@
       }
     },
     "United Kingdom": {
-      "srcHash": "2107809bc7e6",
+      "srcHash": "5f7b5881ea78",
       "en": {
         "summary": [
           {
@@ -24228,7 +24228,7 @@
           ],
           "warnings": [
             {
-              "title": "Ireland loophole closing 5 January",
+              "title": "ETA needed via Ireland too",
               "text": "From 5 January 2027, arriving via Ireland without an ETA loses automatic permission to stay."
             },
             {
@@ -24373,7 +24373,7 @@
           ],
           "warnings": [
             {
-              "title": "아일랜드 경유 허점 폐쇄",
+              "title": "아일랜드 경유도 ETA 필요",
               "text": "2027년 1월 5일부터 ETA 없이 아일랜드를 경유해 입국하면 자동 체류 허가가 적용되지 않습니다."
             },
             {
@@ -24518,7 +24518,7 @@
           ],
           "warnings": [
             {
-              "title": "アイルランド経由の抜け穴が閉鎖",
+              "title": "アイルランド経由でもETAが必要",
               "text": "2027年1月5日以降、ETAなしでアイルランド経由で入国した場合、自動的な滞在許可は適用されません。"
             },
             {
@@ -24663,7 +24663,7 @@
           ],
           "warnings": [
             {
-              "title": "Se cierra el resquicio de Irlanda",
+              "title": "También con ETA desde Irlanda",
               "text": "Desde el 5 de enero de 2027, llegar vía Irlanda sin ETA hará perder el permiso automático de estancia."
             },
             {
@@ -24808,7 +24808,7 @@
           ],
           "warnings": [
             {
-              "title": "爱尔兰漏洞将被关闭",
+              "title": "经爱尔兰入境也需ETA",
               "text": "自2027年1月5日起，经爱尔兰入境而未持有ETA者将不再自动获得停留许可。"
             },
             {

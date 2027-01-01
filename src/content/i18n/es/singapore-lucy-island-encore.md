@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-lucy-island-encore
-srcHash: 'c48ab3ecc8d6'
+srcHash: '46b8a54d0e60'
 title: 'LUCY ''ISLAND'' Encore en Singapur: fecha, entradas y recinto'
 description: La banda surcoreana LUCY tenía anunciada una fecha de reencuentro de su gira 'ISLAND' en el Capitol Theatre, en el Civic District de Singapur, para el sábado 14 de noviembre de 2026.
 quickAnswer: La gira 'ISLAND' de la banda surcoreana LUCY incluía una parada adicional en Singapur, bajo el nombre de LUCY 'ISLAND' Encore. La fecha anunciada era el sábado 14 de noviembre de 2026 y el escenario, el Capitol Theatre, en el Civic District. Este antiguo cine de los años treinta, ya restaurado, se encuentra en Stamford Road, a pocos minutos a pie de la estación de MRT City Hall. Las fechas, la distribución de asientos y los enlaces de venta de entradas corrían a cargo del organizador del concierto.
@@ -83,4 +83,4 @@ Para picar algo tarde después del concierto, mucha gente se acerca a Bras Basah
 
 El Civic District está a un paso del teatro y de la línea que lleva al aeropuerto. Quienes viajan para asistir a espectáculos en el Capitol suelen alojarse en los alrededores de City Hall, Bras Basah o Marina Bay, desde donde volver andando tras el bis resulta mejor que cualquier cola de taxis.
 
-El Capitol Kempinski se encuentra en el mismo complejo. Bugis, a dos paradas por la East West Line, es una opción muy popular entre los fans con un presupuesto más ajustado. En cualquier caso, la red de MRT conecta con el aeropuerto de Changi para el viaje de vuelta.
+El Capitol Kempinski se encuentra en el mismo complejo. Bugis, a una parada por la East West Line, es una opción muy popular entre los fans con un presupuesto más ajustado. En cualquier caso, la red de MRT conecta con el aeropuerto de Changi para el viaje de vuelta.

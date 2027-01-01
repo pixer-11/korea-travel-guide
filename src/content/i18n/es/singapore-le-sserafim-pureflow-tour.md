@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: singapore-le-sserafim-pureflow-tour
-srcHash: '3c177fc39473'
+srcHash: 'f74f630d9802'
 title: 'Gira ''PUREFLOW'' de LE SSERAFIM: fechas, entradas y recinto (Singapur)'
 description: La gira 'PUREFLOW' de LE SSERAFIM tenía anunciada su parada en Singapur el sábado 28 de noviembre de 2026, en APEX @ EXPO, dentro del recinto de Singapore EXPO, en el este de la ciudad.
-quickAnswer: La gira 'PUREFLOW' de LE SSERAFIM tenía anunciada su parada en Singapur el sábado 28 de noviembre de 2026, en APEX @ EXPO, que forma parte del recinto de Singapore EXPO, en el este de la ciudad. La estación más cercana es Expo MRT, con servicio tanto de la línea Downtown como del ramal del aeropuerto de Changi de la línea East-West. Para quienes llegaban en avión, el aeropuerto de Changi queda a solo dos paradas.
+quickAnswer: La gira 'PUREFLOW' de LE SSERAFIM tenía anunciada su parada en Singapur el sábado 28 de noviembre de 2026, en APEX @ EXPO, que forma parte del recinto de Singapore EXPO, en el este de la ciudad. La estación más cercana es Expo MRT, con servicio tanto de la línea Downtown como del ramal del aeropuerto de Changi de la línea East-West. Para quienes llegaban en avión, el aeropuerto de Changi queda a solo una parada.
 faq:
   - q: ¿Cuándo y dónde era el concierto PUREFLOW de LE SSERAFIM en Singapur?
     a: La fecha de Singapur era el sábado 28 de noviembre de 2026, en APEX @ EXPO, dentro del recinto de Singapore EXPO, en el este de Singapur.
   - q: ¿Cuál es la estación de MRT más cercana a APEX @ EXPO?
     a: La estación Expo MRT, que conecta la línea Downtown (DT35) con el ramal del aeropuerto de Changi de la línea East-West (CG1). Desde la estación, un breve paseo a cubierto junto al centro comercial Changi City Point lleva hasta los pabellones de exposiciones.
   - q: ¿A qué distancia está el recinto del aeropuerto de Changi?
-    a: Muy cerca. Entre Expo y el aeropuerto de Changi solo hay dos paradas del ramal CG de la línea East-West, de modo que muchos seguidores llegados del extranjero se alojaban cerca del aeropuerto o de Changi Business Park.
+    a: Muy cerca. Entre Expo y el aeropuerto de Changi solo hay una parada del ramal CG de la línea East-West, de modo que muchos seguidores llegados del extranjero se alojaban cerca del aeropuerto o de Changi Business Park.
   - q: ¿Qué tiempo hace en Singapur a finales de noviembre?
     a: Es temporada del monzón del nordeste, con un aire cálido y húmedo y fuertes aguaceros frecuentes por la tarde y al anochecer. Los seguidores solían llevar un chubasquero para las colas al aire libre y una prenda ligera de abrigo para el interior climatizado del pabellón.
   - q: ¿Cómo volvían los seguidores a casa después del concierto?
@@ -31,7 +31,7 @@ Singapore EXPO es un conjunto de enormes pabellones de exposiciones situado en E
 El tren es lo más sencillo. La estación Expo MRT es un punto de transbordo:
 
 - **Línea Downtown (DT35):** llega directamente desde Bugis, Chinatown y la periferia del centro, sin transbordos.
-- **Línea East-West, ramal del aeropuerto de Changi (CG1):** enlaza con Tanah Merah para tomar la línea East-West principal y, en sentido contrario, llega al aeropuerto de Changi en dos paradas.
+- **Línea East-West, ramal del aeropuerto de Changi (CG1):** enlaza con Tanah Merah para tomar la línea East-West principal y, en sentido contrario, llega al aeropuerto de Changi en una parada.
 
 La estación se reconoce fácilmente por su cubierta metálica de formas curvas. Desde allí, un breve paseo a cubierto junto al centro comercial Changi City Point conduce a los pabellones de EXPO. Para pasar los torniquetes basta con acercar una tarjeta bancaria sin contacto o una tarjeta EZ-Link. Está prohibido comer y beber en los trenes y dentro de las zonas de pago de las estaciones, y la norma se aplica con rigor.
 
@@ -80,7 +80,7 @@ Al estar el recinto tan cerca de Changi, muchos seguidores llegados del extranje
 
 A poca distancia de Expo se encuentran:
 
-- **Jewel Changi Airport:** con la cascada interior Rain Vortex y el Canopy Park, a dos paradas de MRT más un paseo por la pasarela de la terminal.
+- **Jewel Changi Airport:** con la cascada interior Rain Vortex y el Canopy Park, a una parada de MRT más un paseo por la pasarela de la terminal.
 - **Changi Village Hawker Centre:** famoso por su nasi lemak; justo al lado está la terminal de transbordadores de Changi Point, de donde salen las barcas hacia Pulau Ubin.
 - **East Coast Park:** una larga franja junto al mar con alquiler de bicicletas, además del East Coast Lagoon Food Village, conocido por su satay y su marisco.
 - **Línea Downtown hacia el centro:** un trayecto directo, sin transbordos, hasta Bugis y Chinatown para recorrer el resto de la ciudad.

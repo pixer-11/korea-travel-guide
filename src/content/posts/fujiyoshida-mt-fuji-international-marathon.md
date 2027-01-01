@@ -39,6 +39,7 @@ faq:
 aiGenerated: true
 draft: false
 eventCheckedOn: '2026-12-01'
+updatedDate: '2027-01-02'
 ---
 
 ## A December Sunday under the mountain
@@ -60,7 +61,7 @@ Either way, plan on about two to two and a half hours from central Tokyo. On a r
 
 ## Where runners usually stay
 
-Accommodation falls into two clusters. Fujiyoshida has business hotels and guesthouses near Fujisan Station and Shimoyoshida Station. Many of these are cheaper and less touristy than places on the lake. Fujikawaguchiko, one stop on at the end of the line, has the ryokan, lakeside hotels and onsen resorts.
+Accommodation falls into two clusters. Fujiyoshida has business hotels and guesthouses near Fujisan Station and Shimoyoshida Station. Many of these are cheaper and less touristy than places on the lake. Fujikawaguchiko, two stops past Fujisan Station at the end of the line, has the ryokan, lakeside hotels and onsen resorts.
 
 Visitors usually stay within walking distance of a Fujikyu station. Taxis are limited across the Fuji Five Lakes area, and buses thin out in the evening. Being close to the line keeps race morning simple. It also means a short shuffle home on tired legs afterwards.
 
@@ -93,6 +94,6 @@ Most of the town's classic views involve stairs, so time them according to how y
 - **Chureito Pagoda (Arakurayama Sengen Park):** The five-storey red pagoda with Fuji behind it is one of the most photographed views in Japan. Getting there means several hundred steps from Shimoyoshida Station, which is a test the day after 42 kilometres.
 - **Kitaguchi Hongu Fuji Sengen Jinja:** This is a forested shrine with a long cedar-lined approach. Historically it was the starting point for pilgrims climbing Fuji from the north. The walk is flat and gentle.
 - **Honcho-dori:** Fujiyoshida's main shopping street runs straight toward the mountain. On a clear day the street scene with the volcano at the end draws a steady line of photographers.
-- **Lake Kawaguchi:** It is one stop away by Fujikyu Railway. The northern shore gives broad views of Fuji across the water.
+- **Lake Kawaguchi:** It is two stops from Fujisan Station by Fujikyu Railway. The northern shore gives broad views of Fuji across the water.
 
 Fuji-Q Highland, the roller-coaster park next to Fujikyu's Fuji-Q Highland Station, is also nearby for anyone with legs to spare. Mid-December light fades by late afternoon. Visitors usually save mornings for mountain views, when Fuji is most often clear of cloud.

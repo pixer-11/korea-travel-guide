@@ -36,11 +36,12 @@ faq:
   - q: Is Stadium Merdeka covered if it rains?
     a: No, it is an open-air stadium. October evenings in Kuala Lumpur often bring thunderstorms, so fans usually carry a light poncho rather than an umbrella, which blocks views.
   - q: Where do fans usually stay for the concert?
-    a: Chinatown is within walking distance of the stadium. Bukit Bintang is the other popular base and sits two stops from Merdeka station on the MRT Kajang Line.
+    a: Chinatown is within walking distance of the stadium. Bukit Bintang is the other popular base and sits one stop from Merdeka station on the MRT Kajang Line.
   - q: What is there to do near the stadium before or after the show?
     a: Petaling Street's hawker stalls are about a ten-minute walk away. Kwai Chai Hong, Sri Mahamariamman Temple and Central Market are also close by, and Merdeka 118 towers right beside the stadium.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## An anniversary night under the KL sky
 
@@ -89,4 +90,4 @@ Nearby, within walking distance:
 - **Central Market (Pasar Seni):** a 1930s Art Deco hall of craft stalls.
 - **Merdeka Square:** the colonial-era green framed by the Sultan Abdul Samad Building, one MRT stop or a longer walk north.
 
-Visitors usually stay in Chinatown or Bukit Bintang. Chinatown is close enough to walk back from the stadium, while Bukit Bintang is two Kajang Line stops from Merdeka station.
+Visitors usually stay in Chinatown or Bukit Bintang. Chinatown is close enough to walk back from the stadium, while Bukit Bintang is one Kajang Line stop from Merdeka station.

@@ -44,7 +44,7 @@ faq:
     a: Raohe Street Night Market is two MRT stops east at Songshan Station (Exit 5), next to Ciyou Temple, and is known for its clay-oven black-pepper buns. The Minsheng Community's café streets, including Fujin Street, are a short taxi ride north.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Two nights, one weekend
@@ -89,7 +89,7 @@ A few habits make the night smoother:
 - **Lines.** Merch and entry queues are orderly and strictly first-come, and cutting in draws open disapproval.
 - **Trash.** Public bins are scarce in Taipei. Fans carry their wrappers out or use the convenience stores along Nanjing East Road.
 
-## After the encore: three stops to Raohe
+## After the encore: two stops to Raohe
 
 When the show ends, thousands of people head for Taipei Arena Station at once. Many fans skip that squeeze and walk one stop west to Nanjing Fuxing, or one stop east to Nanjing Sanmin. Both are a short walk along Nanjing East Road.
 

@@ -31,7 +31,7 @@ faq:
   - q: When and where is My Chemical Romance playing in Bangkok?
     a: The show was set for Tuesday, November 17, 2026, at Impact Challenger Hall, part of the IMPACT Muang Thong Thani complex in Pak Kret, Nonthaburi, just north of Bangkok.
   - q: How do I get to Impact Challenger Hall by public transport?
-    a: The MRT Pink Line stops at Muang Thong Thani station. The Pink Line connects with the MRT Purple Line at Khae Rai and with the BTS Sukhumvit Line at Wat Phra Sri Mahathat.
+    a: Take the MRT Pink Line to Muang Thong Thani station and change to its branch line, which stops at Impact Muang Thong Thani beside the complex. The Pink Line connects with the MRT Purple Line at Nonthaburi Civic Center and with the BTS Sukhumvit Line at Wat Phra Sri Mahathat.
   - q: Where are tickets sold?
     a: Tickets were sold through the tour organiser, which set the ticket zones and prices. Unofficial resale on social media is where most ticket scams in Thailand happen.
   - q: How long does it take to leave after the show?
@@ -39,6 +39,7 @@ faq:
   - q: Where should I stay for the concert?
     a: The Novotel Bangkok Impact is inside the complex, and there are other hotels along Chaeng Watthana Road. Fans who stay central usually pick a hotel near a BTS Sukhumvit Line station and connect to the Pink Line.
 aiGenerated: true
+updatedDate: '2027-01-02'
 ---
 ## A Tuesday night in black
 
@@ -56,8 +57,8 @@ The hall regularly hosts major international concerts, K-pop tours and trade fai
 
 IMPACT sits in Pak Kret district, Nonthaburi, about 25 km north of Sukhumvit. It is nearer to Don Mueang Airport than to the old city. The main options:
 
-- **MRT Pink Line:** the elevated monorail runs along Chaeng Watthana Road, and Muang Thong Thani station serves the complex.
-- **Connections to the Pink Line:** change from the MRT Purple Line at Khae Rai, or from the BTS Sukhumvit Line at Wat Phra Sri Mahathat.
+- **MRT Pink Line:** the elevated monorail runs along Chaeng Watthana Road. At Muang Thong Thani station, change to the branch line for Impact Muang Thong Thani (MT01), which a skybridge links to the complex.
+- **Connections to the Pink Line:** change from the MRT Purple Line at Nonthaburi Civic Center, or from the BTS Sukhumvit Line at Wat Phra Sri Mahathat.
 - **Taxi or Grab:** door to door, but Chaeng Watthana Road jams on weekday evenings.
 
 A Tuesday show meant the trip out overlapped with Bangkok's rush hour. For weekday concerts, fans coming from the centre typically leave in the mid-afternoon, or take the train the whole way to dodge the traffic.

@@ -51,6 +51,7 @@ eventOrganizer:
 eventOffers:
   url: https://www.livenationtero.co.th/en/event/westlife-25-the-anniversary-world-tour-bangkok-tickets-edp1686411
 eventVenue: Impact Arena, Muang Thong Thani
+updatedDate: '2027-01-02'
 ---
 
 ## A Monday night of key changes
@@ -78,7 +79,7 @@ Large international pop tours in Bangkok usually play indoor arenas or stadiums 
 A Thai concert crowd runs on its own rhythm. Fans typically arrive well before doors to queue at merchandise stalls, take photos at fan-made banners and buy food from the vendors. Those stalls set up around almost every big Bangkok venue.
 
 - **Bag checks:** security usually screens bags at the gate. Professional cameras and detachable lenses are commonly refused at Thai concerts.
-- **Getting there on a weeknight:** Monday evening rush hour clogs Bangkok's expressways. Concertgoers usually ride the BTS Skytrain or MRT as far as possible and finish by taxi or motorbike taxi.
+- **Getting there on a weeknight:** Monday evening rush hour clogs Bangkok's expressways. The train avoids it: take the MRT Pink Line to Muang Thong Thani and change to its branch line for Impact Muang Thong Thani, which a skybridge links to the complex.
 - **Getting home:** Grab and Bolt fares surge the moment an arena empties. Many attendees walk a few blocks and order a ride from there, or wait out the first rush at a nearby street-food stall.
 - **Singing along:** Thai audiences sing loudly and in English. Phone torches go up for the slow songs, and "Flying Without Wings" gets the full chorus treatment.
 - **Respect for the royal anthem:** before some events in Thailand the royal anthem plays, and everyone stands.

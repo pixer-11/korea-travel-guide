@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-jeong-eunji-solo-concert-asia-tour
-srcHash: '295c11809ef6'
+srcHash: '275f65b365b2'
 title: 'Gira asiática en solitario de Jeong Eunji: fechas, entradas y recinto (Kuala Lumpur)'
 description: La gira asiática en solitario de Jeong Eunji tenía fecha en Kuala Lumpur el 11 de octubre de 2026, en el Zepp Kuala Lumpur del complejo Bukit Bintang City Centre (BBCC). Era el primer concierto en solitario de la vocalista de Apink en la ciudad.
 quickAnswer: La gira asiática en solitario de Jeong Eunji (Jeong Eunji Solo Concert Asia Tour) tenía fecha en Kuala Lumpur el 11 de octubre de 2026, en el Zepp Kuala Lumpur, situado dentro del complejo Bukit Bintang City Centre (BBCC). Para la vocalista de Apink era su primer concierto en solitario en la ciudad. Todo lo relativo a entradas, fechas y ubicaciones se publicaba en los anuncios del propio organizador de la gira. El recinto queda a pocos minutos a pie de la estación Hang Tuah, con servicio de LRT y del monorraíl KL Monorail.
@@ -80,4 +80,4 @@ La puerta de la antigua prisión de Pudu se mantuvo en pie cerca de allí hasta 
 
 Octubre coincide con el periodo entre monzones, cuando son habituales las tormentas a última hora de la tarde, a menudo repentinas e intensas. Quienes esperan en una cola al aire libre suelen llevar un paraguas plegable o un chubasquero, y muchos guardan en la bolsa una prenda seca, ya que el aire acondicionado de la sala resulta frío después de la humedad del exterior.
 
-Las noches siguen siendo cálidas, y para una pista de pie abarrotada conviene ropa ligera y calzado cerrado. Quienes llegan en avión suelen alojarse en Bukit Bintang o en la zona de KL Sentral, ambas a una o dos paradas de tren de Hang Tuah.
+Las noches siguen siendo cálidas, y para una pista de pie abarrotada conviene ropa ligera y calzado cerrado. Quienes llegan en avión suelen alojarse en Bukit Bintang o en la zona de KL Sentral, ambas a dos o tres paradas de monorraíl de Hang Tuah.

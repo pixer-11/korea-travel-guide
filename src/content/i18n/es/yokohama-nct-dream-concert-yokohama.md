@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: yokohama-nct-dream-concert-yokohama
-srcHash: '412b3c9774f0'
+srcHash: 'b63755e9f602'
 title: 'Concierto de NCT DREAM en Yokohama: fecha, entradas y recinto (Yokohama)'
 description: El concierto de NCT DREAM en Yokohama tenía fecha el 22 de noviembre de 2026 en el K Arena Yokohama, un recinto dedicado solo a la música en Minato Mirai, el distrito del frente marítimo.
 quickAnswer: La fecha anunciada para el concierto de NCT DREAM en Yokohama era el 22 de noviembre de 2026. El escenario era el K Arena Yokohama, un recinto concebido exclusivamente para la música y situado en Minato Mirai, junto al puerto. La estación más próxima es Shin-Takashima, de la línea Minatomirai. La mayoría del público suele llegar desde la estación de Yokohama, que queda a unos 15 minutos a pie.
@@ -77,7 +77,7 @@ En los quioscos de las estaciones y en la mayoría de los comercios de la zona s
 El recinto está cerca de los lugares más conocidos de la ciudad, por lo que muchos fans añaden un día antes o después del concierto.
 
 - **Minato Mirai:** la Landmark Tower, la noria de Cosmo World y los almacenes de ladrillo rojo Akarenga Soko quedan a un paseo.
-- **Barrio chino de Yokohama (Yokohama Chinatown):** a dos paradas por la línea Minatomirai, en Motomachi-Chukagai, lleno de puestos de comida callejera y restaurantes.
+- **Barrio chino de Yokohama (Yokohama Chinatown):** a cuatro paradas de Shin-Takashima por la línea Minatomirai, en Motomachi-Chukagai, lleno de puestos de comida callejera y restaurantes.
 - **Parque Yamashita (Yamashita Park):** el paseo marítimo que se extiende más allá de Akarenga, un rincón tranquilo para caminar por la mañana después de una noche larga.
 
 A finales de noviembre es otoño en Yokohama. Los días suelen ser templados y las noches junto al agua, frescas, así que casi todo el mundo lleva una prenda de abrigo para el regreso a la estación. Los fans que pasan la noche en la ciudad suelen elegir hoteles cerca de la estación de Yokohama o en Minato Mirai. Desde el recinto se llega a ambas zonas a pie, sin las prisas por alcanzar el último tren.

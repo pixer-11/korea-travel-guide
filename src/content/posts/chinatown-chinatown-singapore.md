@@ -1,9 +1,6 @@
 ---
 title: 'Chinatown Singapore: Travel Guide (4.4★)'
-description: >-
-  Chinatown Singapore sits at 75 Pagoda St in the heart of Chinatown, a short
-  walk or one MRT stop from the bay's skyline. 4.4★ (8,417 reviews). What
-  visitors say, hours, and tips.
+description: Chinatown Singapore sits at 75 Pagoda St in the heart of Chinatown, a 20-minute walk or three MRT stops from Marina Bay. 4.4★ (8,417 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Chinatown
 category: hidden-gem
@@ -49,40 +46,21 @@ place:
 tags:
   - marina bay
   - local market
-quickAnswer: >-
-  Chinatown Singapore sits at 75 Pagoda St in the heart of Chinatown, a short
-  walk or one MRT stop from the bay's skyline. It's a well-visited market
-  district, not a secret, so the move is timing your visit around the 10am–10pm
-  hours rather than expecting empty lanes. Come for the temples and street
-  stalls on Pagoda, Trengganu and Smith Streets, and pair it with an evening
-  walk back to Marina Bay for the skyline.
+quickAnswer: Chinatown Singapore sits at 75 Pagoda St in the heart of Chinatown, a 20-minute walk or three MRT stops from Marina Bay. It's a well-visited market district, not a secret, so the move is timing your visit around the 10am–10pm hours rather than expecting empty lanes. Come for the temples and street stalls on Pagoda, Trengganu and Smith Streets, and pair it with an evening walk back to Marina Bay for the skyline.
 faq:
   - q: Where exactly is Chinatown Singapore in relation to Marina Bay?
-    a: >-
-      It's at 75 Pagoda St, about a 20-minute walk or short taxi ride from
-      Marina Bay Sands and the waterfront, and one stop on the MRT.
+    a: It's at 75 Pagoda St, about a 20-minute walk from the Marina Bay waterfront, or three stops on the Downtown Line to Bayfront for Marina Bay Sands.
   - q: What's the best time to avoid crowds?
-    a: >-
-      Weekday mornings shortly after the 10am opening are calmest; weekends and
-      evenings draw the heaviest foot traffic, especially on Pagoda and
-      Trengganu Streets.
+    a: Weekday mornings shortly after the 10am opening are calmest; weekends and evenings draw the heaviest foot traffic, especially on Pagoda and Trengganu Streets.
   - q: How do I get there by MRT?
-    a: >-
-      Take the Downtown or North East Line to Chinatown MRT station and use Exit
-      A for Pagoda Street, or Telok Ayer station on the Downtown Line for Thian
-      Hock Keng and Club Street.
+    a: Take the Downtown or North East Line to Chinatown MRT station and use Exit A for Pagoda Street, or Telok Ayer station on the Downtown Line for Thian Hock Keng and Club Street.
   - q: How much time should I plan for a visit?
-    a: >-
-      Budget two to three hours for the temples, market streets and a hawker
-      meal; half a day if you're adding Ann Siang Hill and Club Street.
+    a: Budget two to three hours for the temples, market streets and a hawker meal; half a day if you're adding Ann Siang Hill and Club Street.
   - q: What should I eat there?
-    a: >-
-      Head to Chinatown Complex Market and Food Centre on Smith Street, a hawker
-      hall with dozens of stalls, rather than the tourist restaurants on the
-      main street.
+    a: Head to Chinatown Complex Market and Food Centre on Smith Street, a hawker hall with dozens of stalls, rather than the tourist restaurants on the main street.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## What you're actually walking into

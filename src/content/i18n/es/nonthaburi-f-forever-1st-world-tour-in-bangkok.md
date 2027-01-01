@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: nonthaburi-f-forever-1st-world-tour-in-bangkok
-srcHash: 'b16bfce33cbb'
+srcHash: '8c0e0e84153b'
 title: 'F✦FOREVER 1st World Tour en Bangkok: lo que hay que saber (Nonthaburi)'
 description: F✦FOREVER 1st World Tour llega a Bangkok, en Nonthaburi, Tailandia, los días 1 y 2 de agosto de 2026. Qué es, cuándo y dónde se celebra, y cómo organizar el viaje.
-quickAnswer: F✦FOREVER —el trío taiwanés reunido formado por Jerry Yan, Van Ness Wu y Vic Chou, conocidos sobre todo como F4 por "Meteor Garden", junto a Ashin, de Mayday, que se suma como cuarto miembro honorario— actuará durante dos noches en el IMPACT Arena de Nonthaburi, los días 1 y 2 de agosto de 2026, dentro de su 1st World Tour. Se trata de un reencuentro a escala de estadio, así que conviene reservar vuelos y hotel en la zona de Muang Thong Thani/Chaeng Watthana con antelación, y confirmar las fechas exactas, la hora de apertura de puertas y las categorías de entradas en los canales oficiales de la gira y del IMPACT Arena antes de viajar.
+quickAnswer: F✦FOREVER —el trío taiwanés reunido formado por Jerry Yan, Van Ness Wu y Vic Chou, conocidos sobre todo como F4 por "Meteor Garden", junto a Ashin, de Mayday, que se suma como cuarto miembro honorario— actuará durante dos noches en el IMPACT Arena de Nonthaburi, los días 1 y 2 de agosto de 2026, dentro de su 1st World Tour. El recinto forma parte del complejo IMPACT Muang Thong Thani, al norte del centro de Bangkok, en la zona hotelera de Muang Thong Thani/Chaeng Watthana, junto a la estación Impact Muang Thong Thani de un ramal de la línea rosa del MRT.
 faq:
   - q: ¿Cuándo es exactamente el concierto de F✦FOREVER en Bangkok?
     a: Las fechas son el 1 y el 2 de agosto de 2026, dos noches en el IMPACT Arena de Nonthaburi.
   - q: ¿Cómo se llega al IMPACT Arena desde el centro de Bangkok?
-    a: No existe una línea de tren directa hasta el complejo IMPACT Muang Thong Thani, en Nonthaburi, así que la mayoría de los visitantes toma un taxi o Grab para todo el trayecto, o para el último tramo tras avanzar en BTS/MRT hacia las afueras de la ciudad. Conviene calcular entre 30 y 60 minutos o más, con margen adicional las noches de concierto por el tráfico.
+    a: Se puede tomar la línea rosa del MRT hasta Muang Thong Thani y cambiar a su ramal hasta Impact Muang Thong Thani, unida al complejo por una pasarela. Muchos visitantes prefieren un taxi o Grab para todo el trayecto. Por carretera son entre 30 y 60 minutos o más, y las noches de concierto se tarda más por el tráfico.
   - q: ¿Quiénes actúan?
     a: Los miembros de F4 Jerry Yan, Van Ness Wu y Vic Chou actúan como F✦FOREVER, con Ashin, de Mayday, como cuarto miembro honorario en esta etapa de la gira. El repertorio completo y los posibles segmentos especiales no se han detallado oficialmente, así que conviene consultar el anuncio oficial.
   - q: ¿Con cuánta antelación conviene llegar?
@@ -36,7 +36,7 @@ No queda a distancia caminable del centro de Bangkok: se trata de un distrito de
 
 La opción más fiable desde el centro de Bangkok es tomar un taxi o una aplicación de transporte con conductor (Grab es la más utilizada en Tailandia) directamente hasta el IMPACT Arena. El trayecto puede durar entre 30 minutos y más de una hora, según el tráfico y la zona de la ciudad desde la que se parta. Las noches de concierto, el tráfico alrededor de Muang Thong Thani se congestiona considerablemente, así que conviene calcular tiempo de sobra en lugar de apurar los plazos.
 
-Algunos visitantes combinan un tramo en BTS o MRT hacia el extremo norte de la ciudad con un taxi para el último trecho, ya que Nonthaburi no cuenta con una línea de tren que llegue directamente al complejo IMPACT. Sea cual sea la opción elegida, conviene asumir que ese último tramo será la parte más lenta del trayecto y ponerse en marcha bastante antes de la hora prevista de apertura de puertas.
+El tren evita ese tráfico. Se toma la línea Sukhumvit del BTS hasta Wat Phra Sri Mahathat o la línea morada del MRT hasta Nonthaburi Civic Center, se cambia a la línea rosa y, en Muang Thong Thani, se cambia otra vez al ramal hasta Impact Muang Thong Thani.
 
 ## Qué esperar dentro del recinto
 

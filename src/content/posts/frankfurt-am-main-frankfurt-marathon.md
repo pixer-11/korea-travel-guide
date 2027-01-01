@@ -35,11 +35,12 @@ faq:
   - q: Do spectators need tickets?
     a: No. The course runs on public streets, and watching from outside the barriers is free. Runner entries were sold through the official race registration, with separate entry fees and categories.
   - q: How do I get there from Frankfurt Airport?
-    a: S-Bahn lines S8 and S9 run from the airport to Frankfurt Hauptbahnhof. From there it is a short walk to the Messe start area, or one S-Bahn stop to Messe. Driving on race day is slow because of road closures.
+    a: S-Bahn lines S8 and S9 run from the airport to Frankfurt Hauptbahnhof. From there it is a short walk to the Messe start area, or two S-Bahn stops to Messe. Driving on race day is slow because of road closures.
   - q: Where should I go after the race?
     a: Alt-Sachsenhausen, across the Main, is the traditional place for Apfelwein served from a Bembel jug, with Grüne Soße or Handkäs mit Musik. Most shops in Frankfurt are closed on Sundays, and the race was set for a Sunday.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 Most big-city marathons end on an open road. Frankfurt ends indoors. The final metres run off the street and into the Festhalle, a domed exhibition hall from 1909 on the Messe grounds. Runners cross the line under lights, with spectators packed around them on every side.
 

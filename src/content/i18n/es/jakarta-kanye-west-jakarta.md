@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-kanye-west-jakarta
-srcHash: 'ea94d9498cb9'
+srcHash: '19544e8d0382'
 title: 'Kanye West en Yakarta: fechas, entradas y recinto (Yakarta)'
 description: El concierto de Kanye West en Yakarta estaba programado para el 24 de octubre de 2026 en el estadio principal Gelora Bung Karno, en Senayan (Yakarta Central). Las entradas se vendían en los canales oficiales del promotor.
 quickAnswer: El concierto de Kanye West en Yakarta estaba programado para el 24 de octubre de 2026 en el estadio principal Gelora Bung Karno, en Senayan (Yakarta Central). Las entradas se vendían en los canales oficiales del promotor. Para llegar, lo más sencillo era tomar el MRT Jakarta hasta la estación Istora Mandiri y recorrer después un breve tramo a pie por el complejo GBK.
@@ -28,7 +28,7 @@ El recinto se inauguró con motivo de los Juegos Asiáticos de 1962 y se reconst
 
 La avenida Jalan Sudirman se colapsa cualquier tarde, y la afluencia de público a un estadio empeora aún más la situación. El tren era la opción fiable.
 
-- **MRT Jakarta (línea Norte-Sur):** la estación Istora Mandiri da al extremo oriental del complejo. La de Senayan está una parada más al norte.
+- **MRT Jakarta (línea Norte-Sur):** la estación Istora Mandiri da al extremo oriental del complejo. La de Senayan está una parada más al sur.
 - **Corredor 1 de TransJakarta:** la parada Senayan Bank Jakarta (antes Gelora Bung Karno) se encuentra en el carril bus de Sudirman.
 - **KRL Commuter Line:** la estación de Palmerah, en la línea de Rangkasbitung, está en el lado oeste del complejo, a poca distancia a pie.
 - **Gojek y Grab:** tras los grandes conciertos, las recogidas de vehículos con conductor se saturan. La mayoría de la gente caminaba hasta Senayan City o Plaza Senayan antes de pedir un coche.

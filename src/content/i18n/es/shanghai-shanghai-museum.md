@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: shanghai-shanghai-museum
-srcHash: 'f0b34412e165'
+srcHash: 'b1c18567a722'
 title: 'Museo de Shanghái: Guía de viaje (4.3★)'
 description: El Museo de Shanghái (Shanghai Museum) ocupa ahora dos edificios. Las salas gratuitas de bronces, cerámica y jade están en Shanghai Museum East, en Pudong; el edificio emblemático de la Plaza del Pueblo solo muestra, hasta el 14 de noviembre de 2027, una exposición de pago sobre la América antigua. 4.3★ (1,344 reseñas). Opiniones de los visitantes, horarios y consejos.
 quickAnswer: 'El Museo de Shanghái (Shanghai Museum) ocupa ahora dos edificios. Las salas permanentes, gratuitas, con bronces, cerámica, jade y monedas, están en Shanghai Museum East, en el 1952 de Century Avenue, en Pudong. Si vas por tu cuenta no hace falta reservar: lleva el pasaporte y evita los martes, día de cierre. El edificio en forma de tambor de la Plaza del Pueblo (People''s Square) es de pago y, hasta el 14 de noviembre de 2027, solo muestra una exposición sobre la América antigua. Calcula de dos a tres horas para cualquiera de los dos.'
@@ -42,7 +42,7 @@ La Línea 2 une los dos sin transbordo. Si quieres ver ambos en un día, empieza
 
 ## Cuándo ir
 
-- **Shanghai Museum East:** de 10:00 a 18:00, última entrada a las 17:00; cierra los martes. Del 23 de diciembre de 2026 al 3 de enero de 2027 abre hasta las 21:00, con última entrada a las 20:00.
+- **Shanghai Museum East:** de 10:00 a 18:00, última entrada a las 17:00; cierra los martes.
 - **Plaza del Pueblo:** de 9:00 a 17:00, última entrada a las 15:00; cierra los lunes. Los días de apertura nocturna que anuncia el museo, abre hasta las 21:00, con última entrada a las 19:00.
 
 Ambos abren en su día de cierre si coincide con un festivo nacional. Las mañanas entre semana, sobre todo justo después de la apertura, son el momento más tranquilo para recorrer las salas sin abrirse paso entre grupos turísticos. El Día del Trabajo, la semana del Día Nacional en octubre y las vacaciones escolares traen las mayores multitudes. Calcula entre dos y tres horas para una visita adecuada.

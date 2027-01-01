@@ -41,6 +41,7 @@ faq:
     a: Minato Mirai's Landmark Tower, Cosmo World and the Akarenga Soko red brick warehouses are all within walking distance. Yokohama Chinatown and Yamashita Park are a short ride away on the Minatomirai Line.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## One night, one arena by the harbour
 
@@ -101,7 +102,7 @@ Card and IC transit cards such as Suica work at the station kiosks and most shop
 The arena is close to the city's best-known sights, so lots of fans add a day either side of a show.
 
 - **Minato Mirai:** Landmark Tower, the Cosmo World Ferris wheel and the Akarenga Soko red brick warehouses are all within walking distance.
-- **Yokohama Chinatown:** two stops down the Minatomirai Line at Motomachi-Chukagai, packed with street-food stands and restaurants.
+- **Yokohama Chinatown:** four stops down the Minatomirai Line from Shin-Takashima, at Motomachi-Chukagai, packed with street-food stands and restaurants.
 - **Yamashita Park:** the harbour promenade beyond Akarenga, a calm place for a morning walk after a late night.
 
 Late November is autumn in Yokohama. Days are usually mild and the evenings by the water are cool, so most people bring a layer for the walk back to the station. Fans who stay over usually choose hotels near Yokohama Station or in Minato Mirai. Both are walkable from the arena, so there's no last-train rush.

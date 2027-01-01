@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-ive-world-tour-2026-show-what-i-am-taipei
-srcHash: 'fa717e8e0978'
+srcHash: '52b937887964'
 title: 'Gira Mundial IVE 2026 "SHOW WHAT I AM" – Taipéi: lo que se anunció (Taipéi)'
 description: La gira mundial SHOW WHAT I AM de IVE tenía previstas tres noches en el Taipei Arena, del 11 al 13 de septiembre de 2026. Esto es lo que se anunció, además del recinto y la zona.
 quickAnswer: La gira mundial SHOW WHAT I AM de IVE tenía previstas tres noches en el Taipei Arena, del 11 al 13 de septiembre de 2026, en el distrito de Songshan. Entre los temas anunciados como pilares del repertorio en el recinto figuraban "After Like", "Love Dive" y canciones más recientes del EP. Más allá de las fechas, no se incluyeron en el anuncio detalles sobre la venta de entradas, la hora exacta de apertura de puertas ni el repertorio concreto.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuáles son las fechas exactas y el recinto?
     a: IVE tenía programado actuar en el Taipei Arena los días 11, 12 y 13 de septiembre de 2026, como parte de la gira mundial SHOW WHAT I AM.
   - q: ¿Cómo se llega al Taipei Arena?
-    a: El Taipei Arena se ubica justo encima de la estación de Taipei Arena, en la línea Wenhu del metro de Taipéi (línea marrón), de modo que el trayecto desde el andén hasta el recinto se hace sin necesidad de salir antes a la calle.
+    a: El Taipei Arena está justo al lado de la Salida 2 de la estación de Taipei Arena, en la línea Songshan–Xindian del metro de Taipéi (línea verde).
   - q: ¿Cómo se compraban las entradas?
     a: Las entradas se vendieron a través de plataformas oficiales de venta en Taiwán vinculadas a los anuncios de la gira de IVE. En ciclos de varias noches como este suele haber fechas de venta escalonadas y una preventa para el club de fans previa a la venta general, quedando los sitios de reventa fuera de ese sistema.
   - q: ¿Qué noche tenía menos aglomeración para llegar temprano?
@@ -28,9 +28,9 @@ Reservar tres noches en un recinto de este tamaño no es un compromiso menor par
 
 ## Cómo llegar al Taipei Arena
 
-El Taipei Arena se encuentra justo encima de la estación de Taipei Arena, en la línea Wenhu (línea marrón); desde el andén se puede caminar directamente hasta el vestíbulo inferior del recinto sin salir a la calle, algo que resulta muy útil cuando decenas de miles de personas intentan salir de un espectáculo al mismo tiempo. El distrito de Songshan, que rodea el recinto, combina torres de oficinas, centros comerciales conectados con el metro y una densa retícula de calles cercanas a mercados nocturnos, de modo que hay bastante que hacer cerca durante una hora o tres.
+El Taipei Arena está justo al lado de la Salida 2 de la estación de Taipei Arena, en la línea Songshan–Xindian (línea verde), así que apenas hay que caminar entre el tren y las puertas. El distrito de Songshan, que rodea el recinto, combina torres de oficinas, centros comerciales conectados con el metro y una densa retícula de calles cercanas a mercados nocturnos, de modo que hay bastante que hacer cerca durante una hora o tres.
 
-Un paseo hasta el cercano mercado nocturno de Raohe Street es una forma sencilla de comer antes de un espectáculo.
+El mercado nocturno de Raohe Street, dos paradas al este junto a la estación de Songshan, es un lugar cómodo para comer antes de un espectáculo.
 
 ## Cómo se vive el recinto por dentro
 
@@ -48,7 +48,7 @@ Los asistentes a conciertos en Taiwán compran sus entradas mayoritariamente a t
 
 En el recinto y en los puestos de los alrededores, el pago se realiza casi siempre con tarjeta sin contacto o con las tarjetas de transporte taiwanesas EasyCard/iPASS, aunque los pequeños puestos de los mercados nocturnos cercanos siguen preferiendo el efectivo. Los lightsticks (el bong oficial "Moment" de IVE) son comunes, aunque no obligatorios; muchos asistentes simplemente usan la luz del teléfono.
 
-Los fans internacionales suelen subestimar la rapidez con la que se llena el andén de la línea Wenhu al terminar el espectáculo, por lo que los asistentes habituales tienden a quedarse entre 15 y 20 minutos en el vestíbulo antes de bajar al metro, para evitar así el peor momento de la aglomeración.
+Los fans internacionales suelen subestimar la rapidez con la que se llena el andén de la línea verde al terminar el espectáculo, por lo que los asistentes habituales tienden a quedarse entre 15 y 20 minutos en el vestíbulo antes de bajar al metro, para evitar así el peor momento de la aglomeración.
 
 Las filas en el Taipei Arena están ordenadas y señalizadas con carriles bien antes de la apertura de puertas, y es totalmente normal hacer fila sin llevar merchandising ni entradas de pista.
 

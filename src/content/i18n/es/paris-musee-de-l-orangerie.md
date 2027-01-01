@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-musee-de-l-orangerie
-srcHash: 'caf72e5a18be'
+srcHash: '9aa332dc52ef'
 title: 'Museo de la Orangerie: Guía de Viaje de París (4,6★)'
 description: 'El Museo de la Orangerie se encuentra en el extremo occidental del Jardín de las Tullerías, en pleno centro de París, justo al lado de la Plaza de la Concordia. 4,6★ (25.243 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo de la Orangerie se encuentra en el extremo occidental del Jardín de las Tullerías, en pleno centro de París, justo al lado de la Plaza de la Concordia. Su eje central son los ocho murales de los Nenúfares de Monet, expuestos en dos salas ovaladas diseñadas según sus propias indicaciones. El museo cierra los martes y suele abrir de 9:00 a 18:00. Durante las exposiciones temporales, los viernes abre hasta las 21:00. Los fines de semana, entre las 11:00 y las 18:00, se llena rápidamente.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Es necesario reservar la entrada con antelación?
     a: Se recomienda encarecidamente reservar online con antelación. El primer domingo de cada mes, cuando la entrada es gratuita, es obligatorio reservar online. Las colas sin reserva pueden ser largas, sobre todo las tardes de fin de semana.
   - q: ¿Qué hay cerca para combinar visitas?
-    a: El museo se encuentra en el borde del jardín de las Tullerías, cerca de la Plaza de la Concordia; tanto el Louvre como el Museo de Orsay están a poca distancia a pie o a una sola parada de metro.
+    a: El museo se encuentra en el borde del jardín de las Tullerías, cerca de la Plaza de la Concordia; tanto el Louvre como el Museo de Orsay están a una distancia que se puede recorrer a pie.
 ---
 
 ## Qué hay realmente dentro

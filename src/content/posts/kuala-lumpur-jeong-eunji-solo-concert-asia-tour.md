@@ -41,6 +41,7 @@ heroImage:
     'y': 25
     top: 7
     bottom: 42
+updatedDate: '2027-01-02'
 ---
 
 ## One voice, one standing hall
@@ -105,4 +106,4 @@ The old Pudu Prison gate stood nearby until the site was redeveloped. Few traces
 
 October falls in the inter-monsoon period. Late-afternoon thunderstorms are common, and they can be sudden and heavy. Fans waiting in an outdoor queue usually carry a compact umbrella or a poncho. Many also keep a dry layer in a bag, because the hall's air-conditioning feels cold after the humid air outside.
 
-Evenings stay warm. Light clothing and closed shoes suit a packed standing floor. If you are flying in, Bukit Bintang and the KL Sentral area are where most out-of-town fans stay. Both are one or two rail stops from Hang Tuah.
+Evenings stay warm. Light clothing and closed shoes suit a packed standing floor. If you are flying in, Bukit Bintang and the KL Sentral area are where most out-of-town fans stay. Both are two or three Monorail stops from Hang Tuah.

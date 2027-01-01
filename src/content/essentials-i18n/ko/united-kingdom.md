@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: united-kingdom
-srcHash: 46d49d0d2101
+srcHash: 4d32dcb054fc
 title: '영국 여행 필수 정보: 비자, 교통수단 및 기타 안내'
 description: 영국 방문 전 꼭 알아야 할 정보 — 최신 비자 및 입국 규정, 현지 교통수단, 화폐, 여행하기 좋은 시기, 긴급 연락처를 공식 출처와 함께 안내합니다.
 ---

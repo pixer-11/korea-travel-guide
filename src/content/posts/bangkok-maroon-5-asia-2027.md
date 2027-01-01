@@ -42,14 +42,14 @@ faq:
   - q: Where are official Maroon 5 Bangkok tickets sold?
     a: Only on ticketmaster.co.th, where you need an account. You get an e-ticket; there are no paper tickets, and ThaiTicketMajor outlets don't sell this show. The promoter, Live Nation Tero, links to the sale on livenationtero.co.th.
   - q: How do people get to IMPACT Arena?
-    a: Most fans use Grab, a taxi or a hired car to reach the IMPACT complex in Muang Thong Thani. IMPACT's website explains the way from public transport.
+    a: Most fans use Grab, a taxi or a hired car to reach the IMPACT complex in Muang Thong Thani. By rail, take the MRT Pink Line to Muang Thong Thani and change to its branch line for Impact Muang Thong Thani, which a skybridge links to the complex.
   - q: Where do fans stay for an IMPACT Arena show?
     a: Many out-of-town fans book hotels around the IMPACT complex, such as the Novotel, so they skip the long late-night trip back to central Bangkok.
   - q: What is the weather like in Bangkok in February?
     a: It's dry season. Afternoons usually reach about 32°C (90°F), while the arena itself is strongly air-conditioned.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## One night at IMPACT Arena

@@ -65,10 +65,10 @@ faq:
   - q: Do I need to book tickets in advance?
     a: Booking online ahead is strongly recommended. On the first Sunday of each month, when entry is free, you must book online. Walk-up queues can be long, especially on weekend afternoons.
   - q: What's nearby if I want to combine visits?
-    a: It sits at the edge of the Tuileries garden near Place de la Concorde; the Louvre and Musée d'Orsay are both within a short walk or one metro stop.
+    a: It sits at the edge of the Tuileries garden near Place de la Concorde; the Louvre and Musée d'Orsay are both within walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## What's actually inside

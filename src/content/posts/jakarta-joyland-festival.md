@@ -35,6 +35,7 @@ heroImage:
   focus:
     x: 50
     'y': 70
+updatedDate: '2027-01-02'
 ---
 ## Two days of music, jokes and film
 
@@ -56,7 +57,7 @@ A festival here sits inside that campus, not on a blank field. In practice that 
 
 Senayan sits at the junction of Jalan Sudirman and Jalan Gatot Subroto, two of Jakarta's most jammed roads. On a festival weekend the cars around GBK barely move. Most regulars skip the car and take the train.
 
-- **MRT North-South Line:** Istora Mandiri station sits on Jalan Sudirman along GBK's eastern side. Senayan station is one stop north, close to FX Sudirman and Plaza Senayan.
+- **MRT North-South Line:** Istora Mandiri station sits on Jalan Sudirman along GBK's eastern side. Senayan station is one stop south, close to FX Sudirman and Plaza Senayan.
 - **TransJakarta Corridor 1** (Blok M–Kota) runs along Sudirman and stops beside the complex.
 - **KRL Commuter Line:** Palmerah station, on the Rangkasbitung line, is just off GBK's western edge. It's handy for anyone coming from Tangerang or the southwest.
 

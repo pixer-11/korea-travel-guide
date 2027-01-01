@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-stray-kids-world-tour-run-it
-srcHash: '15424913c7ce'
+srcHash: '69f04a0842d6'
 title: 'Stray Kids World Tour RUN IT en Taipéi: fecha, entradas y recinto'
 description: El 12 de diciembre de 2026, la gira mundial RUN IT de Stray Kids llega al Taipei Dome, situado en el distrito de Xinyi de Taipéi.
 quickAnswer: El 12 de diciembre de 2026, la gira mundial RUN IT de Stray Kids hará parada en el Taipei Dome, en el distrito de Xinyi de Taipéi. Junto al estadio se encuentra la estación de MRT Sun Yat-sen Memorial Hall, en la línea Bannan (azul). Los canales oficiales del organizador publican toda la información sobre entradas y condiciones de acceso.
@@ -37,7 +37,7 @@ En Taiwán, las entradas para los grandes conciertos de K-pop suelen venderse a 
 Casi todo el público llega en MRT. La estación más próxima es **Sun Yat-sen Memorial Hall (BL17)**, en la línea Bannan (azul). Desde la salida 5, la avenida Zhongxiao Este (Zhongxiao East Road) lleva casi en línea recta hasta el estadio.
 
 - **Zhongxiao Dunhua (BL16):** a una parada hacia el oeste y a entre 10–15 minutos a pie; muy práctica para escapar de la multitud al acabar el concierto
-- **Taipei City Hall (BL18):** a dos paradas hacia el este, cerca de Taipei 101 y de los hoteles de Xinyi
+- **Taipei City Hall (BL18):** a una parada hacia el este, cerca de Taipei 101 y de los hoteles de Xinyi
 - **YouBike:** hay estaciones de bicicletas repartidas por las manzanas cercanas
 
 La tarjeta EasyCard sirve para pagar el MRT, los autobuses y YouBike, y puede recargarse en cualquier tienda de conveniencia. Eso sí, al terminar un gran concierto los taxis colapsan la avenida Zhongxiao Este.

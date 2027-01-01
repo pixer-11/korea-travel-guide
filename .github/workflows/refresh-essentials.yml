@@ -66,6 +66,18 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: node scripts/build-essentials-facts.mjs
 
+      # A refused reply leaves nothing behind. On 1 January 2027 one Korean page (an English
+      # word left in it) and the cards of three countries in four languages (a reply in the
+      # wrong shape) stayed empty until that day's publish run asked again. Both writers pass
+      # over whatever is already there, so this costs nothing when everything came back.
+      - name: Ask once more for what was refused
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          node scripts/translate-essentials.mjs || echo "::notice::a country translation was refused twice — the daily publish run asks again"
+          node scripts/build-essentials-facts.mjs --retry-failed || echo "::notice::cards were refused twice — the daily publish run asks again"
+
       - name: Commit updates
         run: |
           git config user.name "content-bot"

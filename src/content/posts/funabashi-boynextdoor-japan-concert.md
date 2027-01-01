@@ -39,6 +39,7 @@ faq:
     a: LaLaport Tokyo-Bay, right next door, has food courts, restaurants and shops, and is where most concertgoers eat and wait. IKEA Tokyo-Bay is a short walk away, and Tokyo Disney Resort at Maihama is a few stops along the Keiyo Line.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## October 11 at LaLa Arena Tokyo-Bay
 
@@ -83,6 +84,6 @@ IKEA Tokyo-Bay is a short walk away along the bay, and Funabashi's horse racing 
 
 ## Where concertgoers sleep
 
-Funabashi itself has a handful of business hotels around JR Funabashi Station, one stop away on other lines. Many visitors stay near Tokyo Station or along the Keiyo Line at Shin-Kiba, Maihama or Kaihin-Makuhari. Each of those is a short ride from Minami-Funabashi.
+Funabashi itself has a handful of business hotels around JR Funabashi Station, two stops away with a change at Nishi-Funabashi. Many visitors stay near Tokyo Station or along the Keiyo Line at Shin-Kiba, Maihama or Kaihin-Makuhari. Each of those is a short ride from Minami-Funabashi.
 
 Staying on the Keiyo Line makes the trip home simple after a show, when the alternative is changing trains in a packed late-evening crowd. Fans coming from abroad often add a few days in Tokyo, which is close enough to sightsee in central Tokyo in the morning and still reach the arena by afternoon.

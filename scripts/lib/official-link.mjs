@@ -120,7 +120,9 @@ export async function dropDeadSources(md, { check = checkLink, heading = '## Off
   const next = md.indexOf('\n## ', at + heading.length);
   const end = next < 0 ? md.length : next;
   const lines = md.slice(at, end).split('\n');
-  const urlOf = (line) => line.match(/^\s*[-*]\s.*?\]\((https?:\/\/[^)\s]+)\)/)?.[1];
+  // An address may carry brackets of its own (…/goods-services-tax-(gst)/…). Cut at the first
+  // one it answers 404: Singapore's tax office lost its line that way on 2027-01-01.
+  const urlOf = (line) => line.match(/^\s*[-*]\s.*?\]\((https?:\/\/(?:[^()\s]|\([^()\s]*\))+)\)/)?.[1];
   const states = await checkLinks(lines.map(urlOf).filter(Boolean), { check });
   if (tooManyDead(states)) return { md, dropped: [] };
   const kept = lines.filter((line) => states.get(urlOf(line)) !== 'dead');

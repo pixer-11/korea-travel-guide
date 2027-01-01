@@ -1,17 +1,17 @@
 ---
 lang: zh
 slug: rennes-k-pop-forever-rennes
-srcHash: '9da02f531e82'
+srcHash: 'f227ab5976d3'
 title: K-Pop Forever!（雷恩站）：演出日期、门票与场馆
 description: K-Pop Forever!雷恩站的演出场地是雷恩市中心戴高乐广场上的音乐厅Le Liberté，日程为2026年12月12日（星期六），当天共演两场。
-quickAnswer: K-Pop Forever!雷恩站的演出场地是Le Liberté。这座音乐厅位于雷恩市中心的戴高乐广场（Esplanade Charles de Gaulle），日程为2026年12月12日（星期六），当天共演两场。这是一场致敬演出，台上由演员现场演绎BLACKPINK、防弹少年团、TWICE等组合的热门歌曲，原唱艺人并不登台。票价和座位信息可在该演出的2026年门票页面查到。地铁b线戴高乐站（Charles de Gaulle）紧挨着场馆。
+quickAnswer: K-Pop Forever!雷恩站的演出场地是Le Liberté。这座音乐厅位于雷恩市中心的戴高乐广场（Esplanade Charles de Gaulle），日程为2026年12月12日（星期六），当天共演两场。这是一场致敬演出，台上由演员现场演绎BLACKPINK、防弹少年团、TWICE等组合的热门歌曲，原唱艺人并不登台。票价和座位信息可在该演出的2026年门票页面查到。地铁a线戴高乐站（Charles de Gaulle）紧挨着场馆。
 faq:
   - q: K-Pop Forever!雷恩站的演出时间和地点是什么？
     a: 演出场地是Le Liberté，位于雷恩市中心的戴高乐广场（Esplanade Charles de Gaulle），日程为2026年12月12日（星期六），当天共演两场。
   - q: BLACKPINK、防弹少年团或TWICE会亲自登台吗？
     a: 不会。K-Pop Forever!是一场致敬演出，由演员现场演绎BLACKPINK、防弹少年团、TWICE等组合的热门歌曲，原唱艺人不会出现。
   - q: 去Le Liberté最方便的方式是什么？
-    a: 乘坐STAR地铁b线到戴高乐站（Charles de Gaulle），出站就是场馆旁边的广场。从雷恩火车站（Gare de Rennes）步行过来约10分钟，也可以乘b线坐一站。
+    a: 乘坐STAR地铁a线到戴高乐站（Charles de Gaulle），出站就是场馆旁边的广场。从雷恩火车站（Gare de Rennes）步行过来约10分钟，也可以乘a线坐一站。
   - q: 可以带大包或应援棒入场吗？
     a: 法国场馆门口都会查包，所以观众一般只背小包，过安检更快。在K-pop致敬演出上，歌迷带应援棒是常有的事。
   - q: 当天在附近还能做些什么？
@@ -36,9 +36,9 @@ Le Liberté是雷恩的主要音乐厅之一，位于老城南边宽阔的石板
 
 去Le Liberté最方便的是乘坐STAR交通网络运营的地铁：
 
-- **b线**：戴高乐站出站就是广场，步行一两分钟即到场馆。
-- **a线**：从共和国站（République）或火车站站（Gares）步行过去，都要10分钟左右。
-- **从雷恩火车站（Gare de Rennes）出发**：这座主火车站在场馆以北，步行约10分钟；也可以乘b线，只需一站即到戴高乐站。
+- **a线**：戴高乐站出站就是广场，步行一两分钟即到场馆。
+- **b线**：从Colombier站或火车站站（Gares）步行过去，都在10分钟以内。
+- **从雷恩火车站（Gare de Rennes）出发**：这座主火车站在场馆以北，步行约10分钟；也可以乘a线，只需一站即到戴高乐站。
 
 从外地赶来的歌迷常从巴黎蒙帕纳斯站（Paris Montparnasse）搭乘高铁TGV，大约一个半小时就能到雷恩，看早场的话当天往返完全可行。12月的周六，市中心停车位十分紧张，所以本地人大多把车停在换乘停车场，再搭地铁走完剩下的路。
 

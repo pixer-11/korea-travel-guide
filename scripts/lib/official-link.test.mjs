@@ -110,6 +110,16 @@ test('a country guide loses the source lines that are gone and nothing else', as
   assert.equal((await dropDeadSources('no such section', { check })).md, 'no such section');
 });
 
+test('an address with brackets of its own is asked whole', async () => {
+  const url = 'https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/consumers/travellers';
+  const md = `## Official sources\n- [IRAS (GST relief)](${url})\n- [ICA](https://www.ica.gov.sg/)\n- [Gone](https://gone.example/a-(b)/c)\n- [A](https://a.example/)\n- [B](https://b.example/)\n`;
+  const asked = [];
+  const { md: out, dropped } = await dropDeadSources(md, { check: async (u) => { asked.push(u); return u.startsWith('https://gone.') ? 'dead' : 'alive'; } });
+  assert.ok(asked.includes(url), asked.join(' '));
+  assert.deepEqual(dropped, ['https://gone.example/a-(b)/c']);
+  assert.ok(out.includes(url) && !out.includes('gone.example'));
+});
+
 test('every path that stores an official page asks first', () => {
   const src = (f) => readFileSync(new URL(`../${f}`, import.meta.url), 'utf8');
   const discover = src('discover-events.mjs');

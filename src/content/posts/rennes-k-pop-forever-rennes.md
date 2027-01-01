@@ -16,14 +16,14 @@ eventFactsAsked: true
 tags:
   - rennes
   - event
-quickAnswer: 'K-Pop Forever! (Rennes) plays Le Liberté, the concert hall on Esplanade Charles de Gaulle in central Rennes, with two performances on Saturday 12 December 2026. It''s a tribute show: a cast performs live versions of hits by Blackpink, BTS, Twice and other groups, not the original artists. The tickets 2026 page for the show lists prices and seating, and Charles de Gaulle metro station (Line b) stops right beside the hall.'
+quickAnswer: 'K-Pop Forever! (Rennes) plays Le Liberté, the concert hall on Esplanade Charles de Gaulle in central Rennes, with two performances on Saturday 12 December 2026. It''s a tribute show: a cast performs live versions of hits by Blackpink, BTS, Twice and other groups, not the original artists. The tickets 2026 page for the show lists prices and seating, and Charles de Gaulle metro station (Line a) is right beside the hall.'
 faq:
   - q: When and where does K-Pop Forever! play in Rennes?
     a: It plays Le Liberté, on Esplanade Charles de Gaulle in central Rennes, with two performances on Saturday 12 December 2026.
   - q: Do Blackpink, BTS or Twice perform in person?
     a: 'No. K-Pop Forever! is a tribute show: a cast performs live versions of hits by Blackpink, BTS, Twice and other groups. The original artists do not appear.'
   - q: What's the easiest way to get to Le Liberté?
-    a: Take STAR metro Line b to Charles de Gaulle station, which opens onto the esplanade beside the hall. Gare de Rennes is about a 10-minute walk away, or one stop on Line b.
+    a: Take STAR metro Line a to Charles de Gaulle station, which opens onto the esplanade beside the hall. Gare de Rennes is about a 10-minute walk away, or one stop on Line a.
   - q: Can I bring a big bag or a lightstick?
     a: French venues run bag checks at the door, so attendees usually carry a small bag to get through faster. Fans regularly bring lightsticks to K-pop tribute shows.
   - q: What else is there to do nearby on the day?
@@ -39,6 +39,7 @@ heroImage:
     x: 30
     'y': 25
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Borrowed choreography, real lightsticks
@@ -59,9 +60,9 @@ The building is a large modern hall used for touring concerts, comedy and stage 
 
 The easiest way to Le Liberté is the metro, run by the STAR network:
 
-- **Line b:** Charles de Gaulle station opens onto the esplanade, a minute or two from the hall.
-- **Line a:** République or Gares stations are each a walk of roughly 10 minutes.
-- **From Gare de Rennes:** the main train station is about a 10-minute walk north. Line b also links it to Charles de Gaulle in one stop.
+- **Line a:** Charles de Gaulle station opens onto the esplanade, a minute or two from the hall.
+- **Line b:** Colombier and Gares stations are each a walk of 10 minutes or less.
+- **From Gare de Rennes:** the main train station is about a 10-minute walk north. Line a also links it to Charles de Gaulle in one stop.
 
 Fans travelling in from elsewhere often take the TGV from Paris Montparnasse, which reaches Rennes in around an hour and a half. That makes a day trip workable for the earlier performance. Parking in the centre is tight on a Saturday in December, so most locals leave the car at a park-and-ride and finish the trip on the metro.
 

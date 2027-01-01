@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: osaka-treasure-osaka-concert-pulse-on
-srcHash: 'c466e993c6e7'
+srcHash: '6f68272b15ea'
 title: 'Concierto de TREASURE en Osaka (PULSE ON): fechas, entradas y recinto (Osaka)'
 description: El concierto de TREASURE en Osaka, dentro de la gira PULSE ON, estaba programado para finales de 2026 en el Kyocera Dome Osaka, situado en el distrito de Nishi-ku.
 quickAnswer: El concierto de TREASURE en Osaka, dentro de la gira PULSE ON, estaba programado para finales de 2026 en el Kyocera Dome Osaka, situado en el distrito de Nishi-ku. Las estaciones más cercanas son Dome-mae Chiyozaki, en la línea Nagahori Tsurumi-ryokuchi del metro de Osaka; Dome-mae, de la compañía Hanshin, y Taisho, en la línea circular de Osaka de JR (JR Osaka Loop Line).
@@ -76,7 +76,7 @@ A partir de ahí, cada una de las tres estaciones absorbe una parte del público
 
 El estadio queda entre las dos principales zonas hoteleras de Osaka, de modo que cualquiera de ellas es buena opción.
 
-- **Namba y Shinsaibashi:** a una parada de metro del estadio en dirección al centro. Aquí se encuentran los neones junto al canal de Dotonbori, los puestos de takoyaki y los locales de ramen abiertos hasta altas horas. Es la base más habitual de quienes van al concierto.
+- **Namba y Shinsaibashi:** tres paradas de metro de Dome-mae Chiyozaki a Shinsaibashi, o dos paradas de la línea Hanshin de Dome-mae a Osaka-Namba. Aquí se encuentran los neones junto al canal de Dotonbori, los puestos de takoyaki y los locales de ramen abiertos hasta altas horas. Es la base más habitual de quienes van al concierto.
 - **Umeda:** el gran nudo de JR, lo más práctico para quien también viaje en tren a Kioto o al aeropuerto de Kansai.
 - **Zona de Kobe:** la línea Hanshin Namba llega hasta allí sin transbordos, algo que conviene a los fans que reparten el viaje entre ambas ciudades.
 

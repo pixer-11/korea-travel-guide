@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: singapore
-srcHash: e09db66564bc
+srcHash: e3becac9d7b5
 title: '싱가포르 여행 필수 정보: 비자, 교통 등'
 description: 싱가포르 여행 전 꼭 알아야 할 정보 — 최신 비자 및 입국 규정, 시내 이동 방법, 화폐, 최적의 방문 시기, 긴급 연락처를 공식 출처와 함께 정리했습니다.
 ---
@@ -59,6 +59,7 @@ description: 싱가포르 여행 전 꼭 알아야 할 정보 — 최신 비자 
 - [ICA – SG 입국 카드(SGAC) 전자서비스](https://eservices.ica.gov.sg/sgarrivalcard/)
 - [ICA – 탑승 거부 지침(No-Boarding Directive) 보도자료](https://www.ica.gov.sg/news-and-publications/newsroom/media-release/ica-to-issue-no-boarding-directives-from-30-january-2026)
 - [싱가포르 세관 – 면세 한도 및 GST 면제](https://www.customs.gov.sg/)
+- [IRAS – 여행자 물품 반입 시 GST 면제 안내](https://www.iras.gov.sg/taxes/goods-services-tax-(gst)/consumers/travellers-bringing-goods-into-singapore)
 - [SimplyGo / EZ-Link – 싱가포르 투어리스트 패스 및 교통 카드](https://www.simplygo.com.sg/)
 - [육상교통청(Land Transport Authority, LTA)](https://www.lta.gov.sg/)
 - [싱가포르 관광청 – Visit Singapore](https://www.visitsingapore.com/)

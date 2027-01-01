@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: buenos-aires-babymetal-buenos-aires
-srcHash: '276a332e9bfb'
+srcHash: 'bff67656c19a'
 title: 'BABYMETAL en Buenos Aires: fecha, entradas y recinto (Buenos Aires)'
 description: El concierto de BABYMETAL en Buenos Aires estaba anunciado para el martes 1 de diciembre de 2026 en el Movistar Arena, en Villa Crespo.
 quickAnswer: El concierto de BABYMETAL en Buenos Aires estaba anunciado para el martes 1 de diciembre de 2026 en el Movistar Arena, en Villa Crespo. Se presentó como un concierto bajo techo de este grupo japonés de idols del metal. El estadio se encuentra en la calle Humboldt, a unos 10 minutos a pie de la estación Dorrego de la línea B del subte.
@@ -52,4 +52,4 @@ Villa Crespo es un barrio residencial con calles llenas de tiendas de ropa de ou
 
 A comienzos de diciembre, Buenos Aires está a finales de la primavera y a las puertas del verano. Las noches suelen ser cálidas y basta una prenda ligera para el regreso a pie hasta el subte. Como la línea B termina su servicio hacia la medianoche, quienes salen tarde suelen tomar un taxi o un colectivo nocturno por Corrientes.
 
-Para una salida de día, el centro comercial Mercado de Abasto queda dos estaciones al este por la línea B, en la estación Carlos Gardel. Ocupa un llamativo edificio art déco de los años treinta que en su origen fue un mercado.
+Para una salida de día, el centro comercial Mercado de Abasto queda cuatro estaciones al este de Dorrego por la línea B, en la estación Carlos Gardel. Ocupa un llamativo edificio art déco de los años treinta que en su origen fue un mercado.

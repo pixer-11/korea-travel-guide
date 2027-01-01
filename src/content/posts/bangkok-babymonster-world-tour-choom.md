@@ -30,20 +30,21 @@ gallery: []
 tags:
   - bangkok
   - event
-quickAnswer: 'BABYMONSTER World Tour CHOOM plays Bangkok''s Impact Arena in Muang Thong Thani, Nonthaburi, on November 7 and 8, 2026: two nights from YG Entertainment''s seven-member girl group. The arena is just north of the city limits. Most fans reach it by the MRT Pink Line plus a short taxi ride, and the organiser publishes ticket links on its official channels.'
+quickAnswer: 'BABYMONSTER World Tour CHOOM plays Bangkok''s Impact Arena in Muang Thong Thani, Nonthaburi, on November 7 and 8, 2026: two nights from YG Entertainment''s seven-member girl group. The arena is just north of the city limits. Most fans reach it by the MRT Pink Line, which has a branch to the IMPACT complex, and the organiser publishes ticket links on its official channels.'
 faq:
   - q: Where was BABYMONSTER's CHOOM tour held in Bangkok?
     a: At Impact Arena, part of the IMPACT complex in Muang Thong Thani, Pak Kret district, Nonthaburi, just north of Bangkok's city limits.
   - q: What dates did the Bangkok shows run?
     a: 'Two nights: November 7 and 8, 2026.'
   - q: How do you get to Impact Arena by public transport?
-    a: Take the MRT Pink Line to Muang Thong Thani on Chaeng Watthana Road, then a short taxi, Grab or motorbike-taxi ride. The Pink Line connects to the BTS Sukhumvit Line at Wat Phra Sri Mahathat and to the Purple Line at Khae Rai.
+    a: Take the MRT Pink Line to Muang Thong Thani (PK10) on Chaeng Watthana Road and change to the branch line for Impact Muang Thong Thani (MT01), which a skybridge links to the complex. The Pink Line connects to the BTS Sukhumvit Line at Wat Phra Sri Mahathat and to the Purple Line at Nonthaburi Civic Center.
   - q: Where do fans usually stay?
     a: The Novotel Bangkok Impact is inside the complex, so visitors from abroad often stay there to avoid the late-night traffic back into central Bangkok.
   - q: Are any BABYMONSTER members from Thailand?
     a: Yes. Pharita and Chiquita are both Thai, which makes the Bangkok stop something of a homecoming for the group.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## Two nights, two hometown members
 
@@ -61,8 +62,8 @@ The complex is huge. The Challenger halls, the exhibition halls and the arena sh
 
 The venue sits in Pak Kret district, Nonthaburi, about 25 km north of central Bangkok. Traffic is the biggest variable.
 
-- **Rail:** the MRT Pink Line runs along Chaeng Watthana Road with a stop at Muang Thong Thani. It connects to the BTS Sukhumvit Line at Wat Phra Sri Mahathat and to the MRT Purple Line at Khae Rai.
-- **Last leg:** from the Pink Line, a short taxi, Grab or motorbike-taxi ride covers the gap to the arena.
+- **Rail:** the MRT Pink Line runs along Chaeng Watthana Road with a stop at Muang Thong Thani. It connects to the BTS Sukhumvit Line at Wat Phra Sri Mahathat and to the MRT Purple Line at Nonthaburi Civic Center.
+- **Last leg:** change at Muang Thong Thani to the branch line for Impact Muang Thong Thani (MT01), which a skybridge links to the complex.
 - **Car or taxi from the centre:** the tollway helps, but Chaeng Watthana backs up badly on weekday evenings. Concert traffic makes it worse.
 
 After the encore, thousands of people try to leave at the same moment. Ride-hailing pickups around the complex are slow and surge prices are common. Many fans walk out to the main road or wait inside for the first wave to clear.

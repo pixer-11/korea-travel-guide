@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-5-seconds-of-summer-everyone-s-a-star-tour
-srcHash: '93d2c11f7d90'
+srcHash: '51987e175ed0'
 title: '5 Seconds of Summer en Kuala Lumpur: fechas, entradas y recinto de la gira Everyone''s a Star!'
 description: La gira Everyone's a Star! de 5 Seconds of Summer tenía fecha en el Unifi Arena de Bukit Jalil, en Kuala Lumpur, el martes 17 de noviembre de 2026.
 quickAnswer: El martes 17 de noviembre de 2026 era la fecha prevista para que 5 Seconds of Summer llevara su gira Everyone's a Star! al Unifi Arena de Bukit Jalil, en Kuala Lumpur. Este pabellón cubierto forma parte del Complejo Deportivo Nacional de Bukit Jalil (Bukit Jalil National Sports Complex) y queda a poca distancia a pie de la estación de LRT Bukit Jalil, en la línea Sri Petaling. Cuando los conciertos caen entre semana, la mayoría del público prefiere el tren a los atascos de la tarde.
@@ -51,7 +51,7 @@ Desde el centro de Kuala Lumpur, las rutas habituales son estas:
 
 - **Desde Masjid Jamek, Plaza Rakyat o Hang Tuah:** se sube a la línea Sri Petaling en dirección sur y se viaja sin transbordos hasta Bukit Jalil.
 - **Desde KL Sentral:** se toma la línea Kelana Jaya hasta Masjid Jamek y allí se cambia a la línea Sri Petaling.
-- **Desde Bukit Bintang:** el monorraíl lleva en una sola parada hasta Hang Tuah, donde se hace el transbordo.
+- **Desde Bukit Bintang:** el monorraíl lleva en dos paradas hasta Hang Tuah, donde se hace el transbordo.
 
 Ir en coche a un evento que empieza a partir de las 5pm en día laborable supone meterse en el atasco vespertino de la autopista de Bukit Jalil. Por eso la mayoría del público opta por el tren y reserva Grab para la vuelta, o directamente prescinde del coche.
 

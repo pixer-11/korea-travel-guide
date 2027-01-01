@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: japan
-srcHash: 16b841ee5abe
+srcHash: 58ca11f47b6f
 title: 'Lo esencial para viajar a Japón: visado, transporte y más'
 description: 'Lo que hay que saber antes de viajar a Japón: visado y entrada al país, cómo moverse, dinero, mejor época para viajar y números de emergencia, con fuentes oficiales.'
 ---
@@ -59,6 +59,7 @@ Para asistencia general al visitante en inglés (objetos perdidos, enfermedad, d
 - [Visit Japan Web (portal oficial de registro previo a la llegada)](https://www.vjw.digital.go.jp/)
 - [Organización Nacional de Turismo de Japón (JNTO), japan.travel, Japan Visitor Hotline](https://www.japan.travel/en/plan/hotline/)
 - [GO TOKYO, guía oficial de viaje de Tokio: tarjetas IC y pases de transporte](https://www.gotokyo.org/en/plan/getting-around/ic-card/index.html)
+- [Japan Rail Pass, sitio oficial](https://japanrailpass.net/en/)
 - [Seven Bank, cajeros automáticos para tarjetas internacionales](https://www.sevenbank.co.jp/intlcard/card2.html)
 
 *Las normas sobre visados, JESTA, impuestos y tarifas cambian; verifique siempre con estas fuentes oficiales cerca de sus fechas de viaje.*

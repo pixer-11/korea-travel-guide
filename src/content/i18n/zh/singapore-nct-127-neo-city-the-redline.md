@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: singapore-nct-127-neo-city-the-redline
-srcHash: 'ad1f3b849d59'
+srcHash: '5a366dbae709'
 title: 'NCT 127 Neo City: The Redline新加坡站：日期、门票与场馆'
 description: 'NCT 127世界巡演Neo City: The Redline新加坡站的日程为2026年10月18日，场馆是加冷的新加坡室内体育馆（Singapore Indoor Stadium）。'
 quickAnswer: 'NCT 127世界巡演Neo City: The Redline新加坡站的日程为2026年10月18日，场馆是加冷的新加坡室内体育馆（Singapore Indoor Stadium）。从环线体育场地铁站（Stadium）沿有顶棚的步道走过去，路程不远。散场人潮拥挤，歌迷通常从体育场站离开，也有不少人步行到加冷站（Kallang）乘车。'
@@ -15,7 +15,7 @@ faq:
   - q: 演唱会可以带相机入场吗？
     a: 新加坡室内体育馆的演唱会通常不允许携带专业相机和可换镜头相机入场，大多数歌迷都用手机拍摄。
   - q: 演出前歌迷可以在哪里吃饭和等候？
-    a: 场馆旁的加冷波浪购物中心设有美食广场，室内有空调。相隔一站、靠近达科达地铁站（Dakota）的旧机场路小贩中心（Old Airport Road Food Centre）也是人气很高的熟食中心。
+    a: 场馆旁的加冷波浪购物中心设有美食广场，室内有空调。相隔两站、靠近达科达地铁站（Dakota）的旧机场路小贩中心（Old Airport Road Food Centre）也是人气很高的熟食中心。
 ---
 
 ## The Redline巡演来到加冷
@@ -47,7 +47,7 @@ SM旗下艺人的巡演，官方周边通常在演出当天于场馆外的摊位
 
 歌迷们常做的其他事：
 - **应援物：** 歌迷常在步道沿途派发小卡、贴纸和手幅，互相交换也是当天的乐趣之一。
-- **吃饭：** 开门前，商场里的餐厅往往座无虚席。很多观众会提前到旧机场路小贩中心（Old Airport Road Food Centre）吃饭，从达科达站（Dakota，CC8）下车即到，与体育场站只隔一站。
+- **吃饭：** 开门前，商场里的餐厅往往座无虚席。很多观众会提前到旧机场路小贩中心（Old Airport Road Food Centre）吃饭，从达科达站（Dakota，CC8）下车即到，从体育场站坐两站。
 - **包袋：** 背小包过安检更快，大包和外带食物容易拖慢入口的队伍。
 
 馆内演出期间，观众都坐在自己对号的座位上，只有内场票才设站立区。新加坡观众散场时向来秩序井然。工作人员会让上层看台分批离场，跟着他们的安排走，通常比挤向最近的楼梯口更快到达车站。

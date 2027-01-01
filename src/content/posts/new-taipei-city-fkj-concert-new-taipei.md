@@ -25,12 +25,12 @@ gallery: []
 tags:
   - new taipei city
   - event
-quickAnswer: FKJ Concert - New Taipei takes place on December 8, 2026 at ZEPP New Taipei, the standing-room music hall in Xinzhuang, New Taipei City. The nearest metro stop is Xinzhuang Fuduxin Station on the Circular Line. Tickets, door time and entry sections are printed on the ticket and the show's ticketing page.
+quickAnswer: FKJ Concert - New Taipei takes place on December 8, 2026 at ZEPP New Taipei, the standing-room music hall in Xinzhuang, New Taipei City. The nearest metro stop is Xinzhuang Fuduxin Station on the Taoyuan Airport MRT. Tickets, door time and entry sections are printed on the ticket and the show's ticketing page.
 faq:
   - q: When and where is the FKJ concert in New Taipei?
     a: FKJ plays ZEPP New Taipei in Xinzhuang District, New Taipei City, on December 8, 2026.
   - q: How do I get to ZEPP New Taipei by public transport?
-    a: The closest stop is Xinzhuang Fuduxin Station on the Circular Line. The Orange Line's Xinzhuang stops and the Taoyuan Airport MRT also serve the district. An EasyCard covers all of them.
+    a: The closest stop is Xinzhuang Fuduxin Station (A4) on the Taoyuan Airport MRT, three stops from Taipei Main Station on the all-stop trains. The Circular Line and the Orange Line's Xinzhuang stops also serve the district. An EasyCard covers all of them.
   - q: How does entry work for a standing show at Zepp in Taiwan?
     a: Standing tickets carry an entry number, and staff let people in by blocks of numbers. A lower number means earlier entry. Turning up before your block is called doesn't move you ahead.
   - q: What does an FKJ live show involve?
@@ -40,6 +40,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-02'
+updatedDate: '2027-01-02'
 ---
 
 Picture a stage that looks more like a cluttered studio than a club set. There's a saxophone on a stand, a bass and a guitar within arm's reach, keyboards in a half-circle, and one man in the middle building songs out of loops. That's an FKJ show. On **December 8, 2026**, the French multi-instrumentalist brings it to **ZEPP New Taipei** in Xinzhuang.
@@ -65,7 +66,7 @@ His best-known tracks include "Tadow" with Masego and "Ylang Ylang". Many fans f
 
 ## Getting to Fuduxin by MRT
 
-Most concertgoers take the metro. **Xinzhuang Fuduxin Station on the Circular Line** is the closest stop. From central Taipei, the usual route is a transfer onto the Circular Line, or a ride on the Orange (Zhonghe–Xinlu) Line to the Xinzhuang stops with a short walk or taxi from there.
+Most concertgoers take the metro. **Xinzhuang Fuduxin Station (A4) on the Taoyuan Airport MRT** is the closest stop. From Taipei Main Station it is three stops on the all-stop trains, while the express trains to the airport pass it by. The Orange (Zhonghe–Xinlu) Line's Xinzhuang stops are the other option, with a taxi from there.
 
 An EasyCard covers every leg of the trip and can be topped up at any station machine. The Taoyuan Airport MRT also passes through Xinzhuang. That helps if you're flying in on the day or catching an early flight the next morning.
 

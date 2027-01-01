@@ -48,6 +48,7 @@ faq:
     a: Staff usually release the crowd one seating block at a time, so some fans wait 20 to 40 minutes before they can leave. Fans who spread out across Taisho, Dome-mae and Dome-mae Chiyozaki stations, or walk toward Namba, usually miss the worst of the platform crush.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## A YG group, a baseball dome
 
@@ -107,7 +108,7 @@ After that the three stations each take a share of the crowd. Platforms at Dome-
 
 The dome sits between Osaka's two main hotel districts, so either works.
 
-- **Namba and Shinsaibashi:** one Metro stop on from the dome toward the centre. Here you'll find Dotonbori's canal-side neon, takoyaki stands and late-night ramen. This is the most common base for concertgoers.
+- **Namba and Shinsaibashi:** three Metro stops from Dome-mae Chiyozaki to Shinsaibashi, or two Hanshin line stops from Dome-mae to Osaka-Namba. Here you'll find Dotonbori's canal-side neon, takoyaki stands and late-night ramen. This is the most common base for concertgoers.
 - **Umeda:** the JR hub, best for anyone also travelling to Kyoto or out to Kansai Airport by train.
 - **Kobe side:** the Hanshin Namba Line runs straight there, which suits fans splitting a trip between the two cities.
 

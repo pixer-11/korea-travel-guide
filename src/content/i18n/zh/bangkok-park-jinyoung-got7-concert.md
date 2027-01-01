@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bangkok-park-jinyoung-got7-concert
-srcHash: 'a8471f7edd29'
+srcHash: 'c0a38720a963'
 title: 朴珍荣（GOT7）曼谷演唱会：日期、门票与场馆
 description: 朴珍荣（GOT7）曼谷演唱会的开演时间为2027年1月9日和10日下午5点，场馆是位于市中心以北蒙通他尼（Muang Thong Thani）的IMPACT Arena。
 quickAnswer: 朴珍荣（GOT7）曼谷演唱会的开演时间为2027年1月9日和10日下午5点，场馆是位于市中心以北蒙通他尼（Muang Thong Thani）的IMPACT Arena。这是他的个人巡演首次来到曼谷。门票链接和演出时间都由巡演主办方的官方渠道发布，大多数粉丝打Grab或出租车前往场馆。
@@ -9,7 +9,7 @@ faq:
   - q: 朴珍荣曼谷演唱会的时间和地点是什么？
     a: 演出日期为2027年1月9日和10日，两场的开演时间均为下午5点，地点是曼谷北边不远处暖武里府蒙通他尼的IMPACT Arena。
   - q: 从曼谷市中心怎么去IMPACT Arena？
-    a: 大多数粉丝会在BTS莫奇站（Mo Chit）或MRT乍都节公园站（Chatuchak Park）打Grab或出租车过去。晚高峰时段，车程通常要40分钟甚至更久。想坐轨道交通的话，可以乘沿曾瓦塔纳路（Chaeng Watthana Road）运行的粉线单轨，它在暖武里市政中心站（Nonthaburi Civic Center）与紫线换乘，在叻西站（Lak Si）与泰国国铁红线换乘。
+    a: 大多数粉丝会在BTS莫奇站（Mo Chit）或MRT乍都节公园站（Chatuchak Park）打Grab或出租车过去。晚高峰时段，车程通常要40分钟甚至更久。想坐轨道交通的话，可以乘沿曾瓦塔纳路（Chaeng Watthana Road）运行的粉线单轨到蒙通他尼站（PK10），换乘支线到Impact Muang Thong Thani站（MT01），车站有天桥连接综合体。粉线在暖武里市政中心站（Nonthaburi Civic Center）与紫线换乘，在叻西站（Lak Si）与泰国国铁红线换乘。
   - q: 门票在哪里出售？
     a: 门票链接、座位图和票价都发布在巡演主办方的官方渠道以及朴珍荣经纪公司的社交媒体账号上。曼谷的K-pop演出常有假票流通，所以粉丝一般不会找非官方的倒票渠道。
   - q: 去看演唱会要带些什么？
@@ -33,7 +33,7 @@ IMPACT Arena是IMPACT会展综合体内一座独立的室内场馆，可容纳�
 常见的交通方式有以下几种：
 
 - **Grab或出租车**：从BTS莫奇站（Mo Chit）或MRT乍都节公园站（Chatuchak Park）出发。工作日晚上，车程往往要40分钟甚至更久。
-- **粉线单轨**：可在暖武里市政中心站（Nonthaburi Civic Center）换乘紫线，在叻西站（Lak Si）换乘泰国国铁红线。
+- **粉线单轨**：可在暖武里市政中心站（Nonthaburi Civic Center）换乘紫线，在叻西站（Lak Si）换乘泰国国铁红线。在蒙通他尼站（PK10）换乘支线，可到Impact Muang Thong Thani站（MT01）。
 - **住在蒙通他尼的酒店**：比如与综合体相连的诺富特酒店。外地粉丝常常选择住在这里，回程问题也就一并省掉了。
 
 两场演出散场时，网约车上车点很快就会挤满人。许多粉丝会先走到湖边另一头，或者在综合体里吃点东西，等第一波人潮散去再叫车。

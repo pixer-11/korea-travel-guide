@@ -45,6 +45,7 @@ faq:
     a: Palermo is the closest area. Microcentro and San Nicolás also work well, since Line B connects them directly to Dorrego station.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## A fox-god show on Humboldt street
 
@@ -80,4 +81,4 @@ Villa Crespo is a residential barrio whose streets are lined with outlet clothin
 
 Early December is late spring heading into summer in Buenos Aires. Evenings are usually warm, and a light layer covers the walk back to the Subte. Line B ends service around midnight, so late leavers usually take a taxi or a night colectivo along Corrientes.
 
-For a daytime outing, the Mercado de Abasto shopping centre is two stops east on Line B at Carlos Gardel station. It's housed in a striking 1930s Art Deco market building.
+For a daytime outing, the Mercado de Abasto shopping centre is four stops east of Dorrego on Line B, at Carlos Gardel station. It's housed in a striking 1930s Art Deco market building.

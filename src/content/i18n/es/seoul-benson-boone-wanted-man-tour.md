@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: seoul-benson-boone-wanted-man-tour
-srcHash: '41308f7f5805'
+srcHash: 'fe0f07498a6b'
 title: 'Benson Boone en Seúl con el Wanted Man Tour: fechas, entradas y recinto'
 description: El Wanted Man Tour de Benson Boone tenía fecha en Seúl el 26 de octubre de 2026. El concierto estaba anunciado en el pabellón 10 de Kintex 2, en Goyang, justo al norte de la capital.
 quickAnswer: El Wanted Man Tour de Benson Boone tenía fecha en Seúl el 26 de octubre de 2026. El escenario era el pabellón 10 de Kintex 2 (Kintex 2 Exhibition Hall 10), en Goyang, justo al norte de la capital. Las entradas se vendieron en la web oficial de la gira y a través de distribuidoras coreanas asociadas. Como Kintex queda fuera del Seúl propiamente dicho, los transportes condicionaban cualquier desplazamiento hasta el pabellón.
 faq:
   - q: ¿Dónde era exactamente el concierto de Benson Boone en Seúl?
-    a: En el pabellón 10 de Kintex 2 (Kintex 2 Exhibition Hall 10), en Goyang, provincia de Gyeonggi, justo a las afueras de Seúl. La estación más cercana es la de Kintex, en la línea Ilsan.
+    a: En el pabellón 10 de Kintex 2 (Kintex 2 Exhibition Hall 10), en Goyang, provincia de Gyeonggi, justo a las afueras de Seúl. La estación más cercana es la de KINTEX, en la línea GTX-A.
   - q: ¿Cuándo era el concierto?
     a: Estaba programado para el 26 de octubre de 2026. En los conciertos que se celebran en pabellones feriales, la hora de inicio a veces cambia.
   - q: ¿Cómo se conseguían las entradas?
     a: Se vendieron en la web oficial de la gira y en las principales plataformas coreanas de venta de entradas, como Interpark o Yes24. Los precios de la reventa no oficial para este recinto suelen estar inflados.
   - q: ¿Cómo se llegaba a Kintex desde el centro de Seúl?
-    a: En metro hasta la estación de Kintex, en la línea Ilsan, a un breve paseo del pabellón 10. En taxi, el trayecto dura unos 40 minutos fuera de las horas punta.
+    a: Desde la estación de Seúl, el tren exprés GTX-A llega a la estación de KINTEX en unos 17 minutos, y los pabellones quedan a unos 10 minutos a pie. En taxi, el trayecto dura unos 40 minutos fuera de las horas punta.
   - q: ¿Qué había cerca para quien llegara con tiempo?
     a: El parque del Lago de Ilsan era un buen lugar para pasear. Además, la zona de restaurantes en torno a la estación de Juyeop ofrecía más opciones para comer que el propio complejo de Kintex.
 ---
@@ -26,7 +26,7 @@ Con esta distribución, lo normal es que se formen largas colas para entrar a pi
 
 Aunque la gira anunciaba «Seúl» como ciudad, Kintex no se encuentra dentro del término municipal de la capital, sino en Goyang, en la provincia de Gyeonggi. Está cerca de Ilsan, a unos 40 minutos en coche del centro de Seúl si se evitan las horas punta. Las noches de concierto el trayecto se alarga, porque el tráfico se colapsa en los alrededores del recinto.
 
-La parada de metro más próxima es la estación de Kintex, en la línea Ilsan (antes prolongación de la línea 3). Desde allí, al pabellón 10 se llega con un breve paseo o en lanzadera. Muchos asistentes combinan el metro con un taxi para el último tramo, ya que el complejo ferial es muy extenso y, de noche, la señalización entre pabellones puede resultar confusa.
+La estación más próxima es la de KINTEX, en la línea GTX-A, a unos 10 minutos a pie de los pabellones. La línea 3 del metro llega hasta Daehwa, y muchos asistentes toman allí un taxi para el último tramo, ya que el complejo ferial es muy extenso y, de noche, la señalización entre pabellones puede resultar confusa.
 
 ## Entradas y precios
 
