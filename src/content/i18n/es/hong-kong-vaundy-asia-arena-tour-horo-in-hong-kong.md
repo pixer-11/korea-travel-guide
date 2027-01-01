@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-vaundy-asia-arena-tour-horo-in-hong-kong
-srcHash: '49af8f2105b7'
+srcHash: '8d5d78f416ab'
 title: 'Vaundy en Hong Kong con su Asia Arena Tour «HORO»: fecha, entradas y recinto (Hong Kong)'
 description: La fecha anunciada para el concierto de Vaundy en Hong Kong, dentro de su Asia Arena Tour «HORO», era el sábado 3 de octubre de 2026, en el AsiaWorld-Expo, junto al Aeropuerto Internacional de Hong Kong.
 quickAnswer: La fecha anunciada para la parada de Vaundy en Hong Kong dentro de su Asia Arena Tour «HORO» era el sábado 3 de octubre de 2026. El recinto era el AsiaWorld-Expo, situado junto al Aeropuerto Internacional de Hong Kong, en la isla de Lantau. Cuenta con estación propia, AsiaWorld-Expo, término de la línea Airport Express del MTR, y la mayoría del público la utiliza para ir y volver.
@@ -20,7 +20,7 @@ faq:
 
 ## Una noche, un pabellón
 
-El concierto de Vaundy en Hong Kong tenía fecha el sábado 3 de octubre de 2026. Formaba parte de su gira Asia Arena Tour «HORO», y el recinto elegido era el AsiaWorld-Expo, el mayor complejo de la ciudad construido expresamente para exposiciones y conciertos.
+El concierto de Vaundy en Hong Kong tenía fecha el sábado 3 de octubre de 2026. Formaba parte de su gira Asia Arena Tour «HORO», y el recinto elegido era el AsiaWorld-Expo, que alberga el AsiaWorld-Arena, el mayor pabellón cubierto de la ciudad construido expresamente para espectáculos.
 
 Vaundy es un cantautor japonés que compone, arregla y produce sus propias canciones y que, además, se ocupa de buena parte de su dirección visual. Desde su debut en internet en 2019 se ha convertido en uno de los artistas jóvenes con más reproducciones de Japón. En Hong Kong, el público lo conoce tanto por las listas de éxitos como por sus colaboraciones con series de anime:
 

@@ -33,17 +33,38 @@
 // Japanese descriptions still quoted their day-one figures, and every weekly
 // refresh left them un-restamped: 143 of the 156 translations the refresh
 // sent to full re-translation in 30 days were exactly this.
-const STAR = String.raw`(?:★|星(?:评分)?|つ星|점)`;
+const STAR = String.raw`(?:★|星(?:评分|评价|好评)?|つ星|점)`;
 const BADGE = new RegExp(
-  String.raw`(\d(?:[.,]\d)?)(\s*${STAR}\s*[（(][^）)]*?)([\d][\d.,，]*)([^）)]*?[）)])`,
+  String.raw`(\d(?:[.,]\d)?)(\s*${STAR}\s*(?:好评|评分|评价)?\s*[（(][^）)]*?)([\d][\d.,，]*)([^）)]*?[）)])`,
+  'd',
 );
+// The same figures written as a SENTENCE, no bracket after the star (2027-01-02):
+//   ko 리뷰 6,590건에 평점 4.7★를 받은 …      12,235건의 리뷰에서 4.7★를 받은 …
+//   es Tiene una valoración de 4.7★ con 10,618 reseñas.      (4,2★, 2.143 reseñas)
+//   zh 评分4.8★，共48,065条评价。      and the star left out: 평점 4.7(리뷰 158개), 評価4.7（158件）
+// 143 of 8,420 translated descriptions read like this, and because nothing here
+// recognised them they counted as "quotes no figures": every refresh re-stamped
+// them as current and left the day-one count standing, up to 3 % behind the
+// English. In Korean the count comes first, so each shape names its two figures.
+const SENTENCES = [
+  /(?<r>\d[.,]\d)\s*(?:★|星(?:评分)?|つ星)[\s,，、]*(?:con|en|sobre|y|共有?|来自)?\s*(?<n>\d[\d.,，]*)\s*(?:reseñas|opiniones|valoraciones|条(?:评价|点评|评论)|件(?:の(?:レビュー|口コミ|クチコミ)))/d,
+  /(?:리뷰|후기)\s*(?<n>\d[\d,]*)\s*(?:개|건)[^\d★(（]{0,14}(?<r>\d\.\d)\s*(?:★|점)/d,
+  /(?<n>\d[\d,]*)\s*(?:개|건)의?\s*(?:리뷰|후기)[^\d★(（]{0,14}(?<r>\d\.\d)\s*(?:★|점)/d,
+  /(?:평점|評価|评分)\s*(?<r>\d[.,]\d)\s*[（(][^）)\d]{0,8}(?<n>\d[\d.,，]*)\s*(?:개|건|件|条)[^）)]*[）)]/d,
+];
 // A worded star ("星", "점") is only a badge with a decimal rating in front of
 // it: "4.5점(리뷰 1,234건)" is a rating, "10점(만점)" is not.
+// → where the badge starts and ends, and the position of each figure inside it.
 function matchBadge(s) {
   const m = BADGE.exec(s);
-  if (!m) return null;
-  if (!/★/.test(m[2]) && !/[.,]/.test(m[1])) return null;
-  return m;
+  if (m && (/★/.test(m[2]) || /[.,]/.test(m[1]))) {
+    return { start: m.index, end: m.index + m[0].length, rating: m.indices[1], count: m.indices[3] };
+  }
+  for (const re of SENTENCES) {
+    const q = re.exec(s);
+    if (q) return { start: q.index, end: q.index + q[0].length, rating: q.indices.groups.r, count: q.indices.groups.n };
+  }
+  return null;
 }
 // Anything that LOOKS like a rating with a count — used to refuse a re-stamp
 // when a badge is there in a shape this file cannot rewrite. Re-stamping then
@@ -72,27 +93,45 @@ export function resyncBadge(text, rating, total) {
   // the rating, a Spanish group separator on the count. Deciding both from the
   // rating rewrote that count as "9,727", which a Spanish reader parses as nine
   // point seven two seven.
-  const newRating = Number(rating).toFixed(1).replace('.', m[1].includes(',') ? ',' : '.');
+  const oldRating = s.slice(...m.rating);
+  const oldCount = s.slice(...m.count);
+  const newRating = Number(rating).toFixed(1).replace('.', oldRating.includes(',') ? ',' : '.');
   // Match the digit grouping already in the text — but only when the old number
   // was big enough to HAVE grouping. "706" carries no evidence either way, and
   // reading it as "this text does not group" would drop the comma from every
   // venue that crossed a thousand reviews since it was written.
-  const oldTotal = Number(String(m[3]).replace(/[.,，]/g, ''));
-  const grouped = oldTotal >= 1000 ? /[.,，]/.test(m[3]) : true;
-  const groupsWithPeriod = /\.\d{3}(?:\D|$)/.test(m[3]);
+  const oldTotal = Number(oldCount.replace(/[.,，]/g, ''));
+  const grouped = oldTotal >= 1000 ? /[.,，]/.test(oldCount) : true;
+  const groupsWithPeriod = /\.\d{3}(?:\D|$)/.test(oldCount);
   const newTotal = grouped ? (groupsWithPeriod ? groupDigitsEs(total) : groupDigits(total)) : String(total);
 
-  const out = s.slice(0, m.index) + `${newRating}${m[2]}${newTotal}${m[4]}` + s.slice(m.index + m[0].length);
+  // Last figure first, so the earlier position still holds.
+  const edits = [[m.rating, newRating], [m.count, newTotal]].sort((a, b) => b[0][0] - a[0][0]);
+  const out = edits.reduce((x, [[from, to], v]) => x.slice(0, from) + v + x.slice(to), s);
   return out === s ? null : out;
+}
+
+/**
+ * The same rewrite inside a file's frontmatter TEXT, and only inside its
+ * description. The FAQ or the quick answer can quote a rating of its own; a
+ * match there would be refused by the caller's read-back and the file skipped.
+ */
+export function resyncDescription(front, rating, total) {
+  const s = String(front ?? '');
+  const m = /^description:[\s\S]*?(?=^[A-Za-z_][\w-]*:|(?![\s\S]))/m.exec(s);
+  if (!m) return null;
+  const next = resyncBadge(m[0], rating, total);
+  return next === null ? null : s.slice(0, m.index) + next + s.slice(m.index + m[0].length);
 }
 
 /** The figures a badge currently claims, or null when there is no badge. */
 export function readBadge(text) {
-  const m = matchBadge(String(text ?? ''));
+  const s = String(text ?? '');
+  const m = matchBadge(s);
   if (!m) return null;
   return {
-    rating: Number(String(m[1]).replace(',', '.')),
-    total: Number(String(m[3]).replace(/[.,，]/g, '')),
+    rating: Number(s.slice(...m.rating).replace(',', '.')),
+    total: Number(s.slice(...m.count).replace(/[.,，]/g, '')),
   };
 }
 
@@ -106,7 +145,7 @@ export function differsOnlyInBadge(before, after) {
   const strip = (s) => {
     const t = String(s ?? '');
     const m = matchBadge(t);
-    return m ? t.slice(0, m.index) + '★' + t.slice(m.index + m[0].length) : t;
+    return m ? t.slice(0, m.start) + '★' + t.slice(m.end) : t;
   };
   return before !== after && strip(before) === strip(after);
 }

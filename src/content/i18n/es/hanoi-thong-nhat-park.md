@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: hanoi-thong-nhat-park
-srcHash: '8f4c990ece5a'
+srcHash: '067e767c1202'
 title: 'Parque Thong Nhat: guía de viaje de Hanói (4,3★)'
-description: 'El parque Thong Nhat (también llamado parque Lenin) es el mayor espacio verde de Hanói, construido alrededor del lago Bay Mau, con senderos sombreados, botes a pedal y zonas de ejercicio. 4,3★ (16.435 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El parque Thong Nhat (también llamado parque Lenin) es el mayor espacio verde de Hanói, construido alrededor del lago Bay Mau, con senderos sombreados, botes a pedal y zonas de ejercicio. Está abierto día y noche, y lo mejor es visitarlo temprano, entre las 7:00 y las 8:00, antes de que lleguen las multitudes que llenan el parque por la tarde y la noche los fines de semana a partir de las 15:00. La entrada es gratuita y se llega fácilmente a pie o en un trayecto corto en taxi desde el Barrio Antiguo, hacia el sur.
+description: 'El parque Thong Nhat (también llamado parque Lenin) es uno de los mayores parques del centro de Hanói, construido alrededor del lago Bay Mau, con senderos sombreados, botes a pedal y zonas de ejercicio. 4,3★ (16.435 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El parque Thong Nhat (también llamado parque Lenin) es uno de los mayores parques del centro de Hanói, construido alrededor del lago Bay Mau, con senderos sombreados, botes a pedal y zonas de ejercicio. Está abierto día y noche, y lo mejor es visitarlo temprano, entre las 7:00 y las 8:00, antes de que lleguen las multitudes que llenan el parque por la tarde y la noche los fines de semana a partir de las 15:00. La entrada es gratuita y se llega fácilmente a pie o en un trayecto corto en taxi desde el Barrio Antiguo, hacia el sur.
 faq:
   - q: ¿Cuál es el horario del parque Thong Nhat?
     a: Está abierto las 24 horas todos los días.

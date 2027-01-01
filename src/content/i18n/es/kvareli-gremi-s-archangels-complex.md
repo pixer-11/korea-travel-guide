@@ -3,7 +3,7 @@ lang: es
 slug: kvareli-gremi-s-archangels-complex
 srcHash: 'af1b0772ff8f'
 title: 'Complejo de los Arcángeles de Gremi: guía de viaje de Kvareli (4.8★)'
-description: En lo alto de una colina junto a la carretera Telavi–Kvareli, en el municipio de Kvareli (Kajetia), se alza el Complejo de los Arcángeles de Gremi. Con 4.8★ y 1,510 reseñas, le contamos qué opinan los visitantes, el horario y algunos consejos.
+description: En lo alto de una colina junto a la carretera Telavi–Kvareli, en el municipio de Kvareli (Kajetia), se alza el Complejo de los Arcángeles de Gremi. Con 4.8★ y 1,511 reseñas, le contamos qué opinan los visitantes, el horario y algunos consejos.
 quickAnswer: En lo alto de una colina junto a la carretera Telavi–Kvareli, en el municipio de Kvareli (Kajetia), se alza el Complejo de los Arcángeles de Gremi. De la que fuera capital real en el siglo XVI solo se conservan la iglesia de ladrillo de los Arcángeles y una torre real, que alberga un pequeño museo. El museo de la torre abre de martes a domingo y cierra los lunes. Calcule entre 1 y 1,5 horas de visita y confirme el horario antes de ir.
 faq:
   - q: ¿Dónde se encuentra exactamente Gremi y cómo se llega?

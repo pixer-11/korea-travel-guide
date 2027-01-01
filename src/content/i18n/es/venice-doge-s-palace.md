@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: venice-doge-s-palace
-srcHash: '513faf6022ca'
+srcHash: '387a43a3a81f'
 title: 'Palacio Ducal: guía de viaje de Venecia (4.7★)'
 description: Llegue justo a la apertura, a las 9:00, o en las dos últimas horas antes del cierre. Los fines de semana se llena de 11:00 a 17:00. 4.7★ (40,931 reseñas).
 quickAnswer: Para esquivar las peores aglomeraciones, conviene llegar justo a la apertura (9:00) o en las dos últimas horas antes del cierre. Los fines de semana se llena entre las 11:00 y las 17:00, de modo que, si es posible, lo mejor es elegir una mañana entre semana. Compre con antelación por internet una entrada con hora asignada, reserve entre dos y tres horas para la visita y, si dispone de tiempo, complétela con el Puente de los Suspiros y el recorrido de los Itinerarios Secretos. El palacio se alza en la misma Plaza de San Marcos (Piazza San Marco), a dos minutos a pie de la parada de vaporetto que lleva su nombre.
@@ -32,7 +32,7 @@ Como en Venecia no hay metro, las únicas opciones son el transporte fluvial o i
 
 ## Qué ver en el interior
 
-Reserve como mínimo entre dos y tres horas. El itinerario sube por la Escalera de Oro hasta los aposentos privados del dux y continúa por las salas institucionales: la Sala del Collegio, la Sala del Senato y la inmensa Sala del Maggior Consiglio, en cuyo techo se encuentra el «Paraíso» de Tintoretto, considerado uno de los mayores óleos del mundo.
+Reserve como mínimo entre dos y tres horas. El itinerario sube por la Escalera de Oro hasta los aposentos privados del dux y continúa por las salas institucionales: la Sala del Collegio, la Sala del Senato y la inmensa Sala del Maggior Consiglio, donde el «Paraíso» de Tintoretto, considerado uno de los mayores óleos del mundo, ocupa la pared situada tras el trono del dux.
 
 Después, el recorrido atraviesa el Puente de los Suspiros, completamente cerrado, y desemboca en las Prigioni Nuove, las antiguas celdas de la prisión. Allí, entre ventanas enrejadas y estrechos pasillos de piedra, el lujo de las salas anteriores parece una escenografía montada a propósito.
 
@@ -48,7 +48,7 @@ Si solo puede ir en fin de semana, depende de la temporada. De abril a octubre e
 
 Compre la entrada por internet con antelación y elija una franja horaria. Solo con eso, una espera en la puerta que podría rondar la hora queda reducida a casi nada; así es como resuelven las grandes visitas quienes conocen bien Venecia. Conviene saber que la entrada al Palacio Ducal suele formar parte del pase de los «Museos de la Plaza de San Marcos», junto con el Museo Correr y otros museos de la plaza, de modo que vale la pena revisar qué incluye antes de comprar una entrada suelta.
 
-Dentro se puede pagar sin problema con tarjeta, pero lleve algo de efectivo para los quioscos y cafés de la propia plaza. El error más habitual es tomarse el palacio como una parada rápida para hacer fotos entre la Basílica y la comida. Este lugar premia la calma, sobre todo en la Sala del Maggior Consiglio: si dedica unos minutos más a contemplar el techo, descubrirá en la obra de Tintoretto detalles que una mirada apresurada pasa completamente por alto.
+Dentro se puede pagar sin problema con tarjeta, pero lleve algo de efectivo para los quioscos y cafés de la propia plaza. El error más habitual es tomarse el palacio como una parada rápida para hacer fotos entre la Basílica y la comida. Este lugar premia la calma, sobre todo en la Sala del Maggior Consiglio: si se queda unos minutos más ante la obra de Tintoretto, descubrirá detalles que una mirada apresurada pasa completamente por alto.
 
 No se exige una vestimenta especial, a diferencia de la Basílica contigua, donde es obligatorio llevar hombros y rodillas cubiertos. Eso sí, hable en voz baja en las salas de gobierno: siguen siendo un archivo histórico de primer orden y no un simple decorado para fotografías.
 

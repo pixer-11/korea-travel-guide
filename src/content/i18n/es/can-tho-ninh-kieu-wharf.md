@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: can-tho-ninh-kieu-wharf
-srcHash: 'a379443b11df'
+srcHash: 'c6f8252e8bb9'
 title: 'Muelle de Ninh Kieu: guía de viaje de Can Tho (4,4★)'
 description: 'El muelle de Ninh Kieu es el paseo fluvial de Can Tho a orillas del río Hau, abierto las 24 horas; la mejor hora para visitarlo es al amanecer o justo antes del atardecer, cuando el aire es más fresco y la luz sobre el río es más bonita. 4,4★ (15.960 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El muelle de Ninh Kieu es el paseo fluvial de Can Tho a orillas del río Hau, abierto las 24 horas. Conviene visitarlo al amanecer o justo antes del atardecer, cuando el aire es más fresco y la luz sobre el río resulta más bonita. Los fines de semana, entre las 17:00 y las 23:00, se llena de gente, así que si quieres espacio para contemplar el agua con calma, es mejor ir a media mañana o a primera hora de la tarde. Calcula una hora si solo vas a recorrer el paseo, o medio día si sumas un paseo en barca hasta los mercados flotantes.
@@ -22,7 +22,7 @@ faq:
 
 El muelle de Ninh Kieu es el punto donde Can Tho se encuentra con su río. Este paseo curvo a orillas del río Hau lleva más de un siglo siendo el porche cívico de la ciudad, y todavía cumple esa función: los vecinos salen a correr al amanecer, las familias pasean después de cenar y los barqueros ofrecen sus servicios a gritos desde el embarcadero.
 
-Aquí se viene por el agua, no por ningún monumento en particular. El afluente más grande del delta del Mekong se extiende ancho y de color pardo frente a ti, salpicado de barcazas de carga y de los cascos bajos de madera que se usan en los mercados flotantes río arriba.
+Aquí se viene por el agua, no por ningún monumento en particular. El río Hau, uno de los dos grandes brazos del Mekong en el delta, se extiende ancho y de color pardo frente a ti, salpicado de barcazas de carga y de los cascos bajos de madera que se usan en los mercados flotantes río arriba.
 
 ## Cómo llegar
 

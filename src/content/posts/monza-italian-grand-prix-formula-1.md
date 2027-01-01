@@ -39,11 +39,11 @@ heroImage:
 eventOffers:
   url: https://www.monzanet.it/en/tickets/
 eventFactsAsked: true
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
-Monza is Formula 1's cathedral of speed, the fastest circuit on the calendar and, alongside Silverstone, one of only two tracks that have hosted a round of the world championship every year since 1950 (bar 1980). The Autodromo Nazionale Monza sits inside the Parco di Monza, a former royal hunting ground, so the paddock, grandstands, and famous Curva Grande and Parabolica corners are wrapped in centuries-old parkland rather than a purpose-built industrial park.
+Monza is Formula 1's cathedral of speed, the fastest circuit on the calendar, and it has hosted a round of the world championship every year since 1950 except 1980. The Autodromo Nazionale Monza sits inside the Parco di Monza, a former royal hunting ground, so the paddock, grandstands, and famous Curva Grande and Parabolica corners are wrapped in centuries-old parkland rather than a purpose-built industrial park.
 
 The Tifosi turn this into a de facto Ferrari home race, and when a red car wins, the podium and the track invasion afterward are genuinely one of the loudest moments in world sport. The 2026 race was set for September 4-6, peak late-summer Lombardy, warm, long days, and the surrounding vineyards and lakes still in season.
 

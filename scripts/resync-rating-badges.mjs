@@ -21,7 +21,7 @@ import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import { join } from 'node:path';
 import matter from 'gray-matter';
-import { resyncBadge, readBadge, differsOnlyInBadge, translationBadgeCurrent } from './lib/rating-badge-sync.mjs';
+import { resyncBadge, resyncDescription, readBadge, differsOnlyInBadge, translationBadgeCurrent } from './lib/rating-badge-sync.mjs';
 import { srcHashOfPostFile, storedHashIn } from './lib/src-hash.mjs';
 
 const POSTS = 'src/content/posts';
@@ -94,7 +94,7 @@ for (const file of (await readdir(POSTS)).filter((f) => f.endsWith('.md'))) {
     updated++;
 
     // The English file first — the translations' hash is computed from it.
-    const enNext = enParts.head.replace(enParts.front, () => resyncBadge(enParts.front, rating, total) ?? enParts.front) + enParts.body;
+    const enNext = enParts.head.replace(enParts.front, () => resyncDescription(enParts.front, rating, total) ?? enParts.front) + enParts.body;
     if (!onlyDescriptionMoved(enRaw, enNext)) {
       console.error(`  ⚠ ${file}: frontmatter changed shape — skipped`);
       refused++;
@@ -126,8 +126,8 @@ for (const file of (await readdir(POSTS)).filter((f) => f.endsWith('.md'))) {
     // stale for another reason must stay stale, or the re-stamp would certify
     // prose nobody re-translated (5 such in the 30 days to 2026-09-28).
     const wasCurrent = storedHashIn(tRaw) === srcHashOfPostFile(enRaw);
-    const newHash = badgeOnly && wasCurrent ? srcHashOfPostFile(enParts.head.replace(enParts.front, () => resyncBadge(enParts.front, rating, total) ?? enParts.front) + enParts.body) : null;
-    let frontAfter = resyncBadge(tParts.front, rating, total);
+    const newHash = badgeOnly && wasCurrent ? srcHashOfPostFile(enParts.head.replace(enParts.front, () => resyncDescription(enParts.front, rating, total) ?? enParts.front) + enParts.body) : null;
+    let frontAfter = resyncDescription(tParts.front, rating, total);
     if (!frontAfter) {
       // Nothing to rewrite here — but the English badge moved, so without a
       // re-stamp this translation reads as stale and is re-translated in full.

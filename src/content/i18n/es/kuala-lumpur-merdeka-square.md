@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-merdeka-square
-srcHash: 'ac04c3d2bf53'
+srcHash: '1bf359071300'
 title: 'Merdeka Square: guía de viaje de Kuala Lumpur'
 description: La Plaza Merdeka es una amplia explanada tan verde como un campo de críquet, situada en el corazón colonial de Kuala Lumpur y presidida por un mástil de 95 metros. En esta plaza se arrió la bandera británica y se izó la de Malaya en 1957.
 quickAnswer: En el corazón colonial de Kuala Lumpur se extiende la Plaza Merdeka, una amplia explanada tan verde como un campo de críquet, presidida por un mástil de 95 metros. En esta plaza se arrió la bandera británica y se izó la de Malaya en 1957. Se puede recorrer libremente las 24 horas del día y la entrada es gratuita. Conviene ir entre las 7 y las 9 de la mañana para disfrutar casi en soledad del césped y del telón de fondo del Royal Selangor Club, de estilo Tudor, ya que por la tarde y noche —sobre todo entre las 16:00 y las 23:00 los fines de semana— se llena de gente. Se puede combinar la visita con el Edificio Sultan Abdul Samad y la Mezquita Jamek (Masjid Jamek), ambos a poca distancia caminando.
@@ -28,7 +28,7 @@ Vale la pena situarse al pie del mástil y mirar hacia arriba. En una tarde con 
 
 ## Qué se puede ver
 
-La plaza funciona, en realidad, como un escenario al aire libre para los edificios que la rodean. Del lado este, el Edificio Sultan Abdul Samad ocupa casi todo el largo del campo: una fantasía de ladrillo rojo con influencia morisca, cúpulas en forma de cebolla, arcos de herradura y una torre de reloj que en su día fue la estructura más alta de la ciudad. Allí funcionaron antiguamente las oficinas de la administración colonial británica. El edificio restaurado alberga la Kuala Lumpur City Gallery y la Royal Selangor Gallery.
+La plaza funciona, en realidad, como un escenario al aire libre para los edificios que la rodean. Del lado este, el Edificio Sultan Abdul Samad ocupa casi todo el largo del campo: una fantasía de ladrillo rojo con influencia morisca, cúpulas en forma de cebolla, arcos de herradura y una torre de reloj de 41 metros. Allí funcionaron antiguamente las oficinas de la administración colonial británica. El edificio restaurado alberga la Kuala Lumpur City Gallery y la Royal Selangor Gallery.
 
 Al otro lado del césped se encuentra el Royal Selangor Club, de estilo Tudor, con sus vigas de madera oscura y su veranda que lo rodea por completo. Es un club social y de críquet desde 1884, y el campo al que da justamente es el mismo césped que hoy se conoce como Plaza Merdeka. Caminando unos minutos hacia el norte se llega al punto donde confluyen los ríos Klang y Gombak, lugar del asentamiento original de Kuala Lumpur, que hoy se ilumina por las noches como parte de la instalación River of Life.
 

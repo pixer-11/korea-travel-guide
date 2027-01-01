@@ -63,12 +63,12 @@ faq:
     a: One to two hours covers a relaxed lake loop plus time to sit by a pavilion; add more if you plan to rent a paddle boat.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## What you'll find inside
 
-Yingze Park is Taiyuan's oldest and largest public park, built around a central lake with paved paths circling the water. Paddle boats operate on the lake in warmer months. Willow-lined walkways connect several smaller gardens, a rockery section, and open lawns where residents practice tai chi and fan dancing.
+Yingze Park is one of Taiyuan's largest city parks, built around a central lake with paved paths circling the water. Paddle boats operate on the lake in warmer months. Willow-lined walkways connect several smaller gardens, a rockery section, and open lawns where residents practice tai chi and fan dancing.
 
 The park covers a big enough footprint that a full loop takes 45 minutes to an hour at a walking pace. Pavilions and bridges break up the lake circuit, giving you spots to stop and watch the water. Mornings bring groups doing group exercise routines near the entrances; by midday the paths thin out to dog walkers and retirees.
 

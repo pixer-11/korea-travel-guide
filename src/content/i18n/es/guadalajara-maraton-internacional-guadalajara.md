@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guadalajara-maraton-internacional-guadalajara
-srcHash: '5e22e14e23c1'
+srcHash: '056a1a963f8d'
 title: 'Maratón Internacional Guadalajara: fechas, entradas y sede (Guadalajara)'
 description: La fecha anunciada para el Maratón Internacional Guadalajara era el domingo 29 de noviembre de 2026, en las calles de Guadalajara (Jalisco), a unos 1,500 metros de altitud.
 quickAnswer: La fecha anunciada para el Maratón Internacional Guadalajara era el domingo 29 de noviembre de 2026. El recorrido iba por las calles de Guadalajara (Jalisco) y reunía a fondistas internacionales con los clubes locales. La inscripción, el mapa del recorrido y la hora de salida corrían a cargo de la organización. La ciudad se encuentra a unos 1,500 metros de altitud y, a finales de noviembre, sus amaneceres suelen ser frescos y secos, algo que condiciona el ritmo de cualquier corredor.
@@ -22,7 +22,7 @@ faq:
 
 La carrera estaba fijada para el domingo 29 de noviembre de 2026, y durante esa mañana las calles de la ciudad quedaban reservadas para los corredores.
 
-Guadalajara es la segunda zona metropolitana más grande de México, y el maratón se concibió para reunir a fondistas internacionales con los clubes de atletismo de Jalisco. Aquí, una mañana de maratón suele significar grandes avenidas sin tráfico, carpas de los clubes junto a las vallas y familias apostadas en las esquinas con carteles hechos a mano. Ningún otro día reina en las calles un silencio semejante.
+Guadalajara es la tercera zona metropolitana más grande de México, y el maratón se concibió para reunir a fondistas internacionales con los clubes de atletismo de Jalisco. Aquí, una mañana de maratón suele significar grandes avenidas sin tráfico, carpas de los clubes junto a las vallas y familias apostadas en las esquinas con carteles hechos a mano. Ningún otro día reina en las calles un silencio semejante.
 
 La inscripción, el mapa oficial del recorrido, la hora de salida y la entrega de paquetes corrían a cargo de la organización.
 

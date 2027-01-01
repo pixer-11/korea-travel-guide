@@ -40,13 +40,14 @@ faq:
     a: Lions move from shop to shop to the sound of drums, cymbals and firecrackers. Shopkeepers hang lettuce, often with a red envelope tied to it, for the lion to 'pluck' as a blessing. Crowds pack in tight around each performance, and it's very loud up close.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## Little Bourke Street, red from end to end
 
 Red lanterns hang in rows across Little Bourke Street. They are strung above a narrow street between Swanston and Spring Streets, and ornate arched gates mark the entrances. On festival day the road fills from shopfront to shopfront, and the drums of the lion dance troupes carry up and down its length.
 
-This is Melbourne Chinatown, settled in the 1850s when Chinese miners arrived for the Victorian gold rush. It is billed as the oldest continuous Chinatown in the world. The Lunar New Year festival is its biggest day of the year: lion dances, a parade and a crowd of over 200,000 people in a few city blocks.
+This is Melbourne Chinatown, settled in the 1850s when Chinese miners arrived for the Victorian gold rush. It is the longest continuous Chinese settlement in the Western world. The Lunar New Year festival is its biggest day of the year: lion dances, a parade and a crowd of over 200,000 people in a few city blocks.
 
 ## Date, venue and tickets for 2027
 

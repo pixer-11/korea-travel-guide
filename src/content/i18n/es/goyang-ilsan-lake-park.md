@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: goyang-ilsan-lake-park
-srcHash: 'e52c3f243aad'
+srcHash: 'f8ea24a893a7'
 title: 'Parque del Lago de Ilsan: guía de viaje por Goyang'
-description: 'El Parque del Lago de Ilsan (일산호수공원), en el distrito de Ilsandong-gu de Goyang, es el mayor parque con lago artificial de Corea: cuenta con una senda circular de 8,5 km, jardines, esculturas, un pequeño zoológico y una fuente musical junto al agua.'
-quickAnswer: 'El Parque del Lago de Ilsan (일산호수공원), en el distrito de Ilsandong-gu de Goyang, es el mayor parque con lago artificial de Corea: cuenta con una senda circular de 8,5 km, jardines, esculturas, un pequeño zoológico y una fuente musical junto al agua. Conviene ir temprano por la mañana entre semana para evitar a los corredores y las multitudes de los festivales, y reservar medio día para recorrer el lago, disfrutar de las exhibiciones florales y, después, acercarse a las calles comerciales cercanas de Lafesta o Western Dom.'
+description: 'El Parque del Lago de Ilsan (일산호수공원), en el distrito de Ilsandong-gu de Goyang, es uno de los mayores parques con lago artificial de Corea: cuenta con 9,1 km de senderos, jardines, esculturas, un pequeño zoológico y una fuente musical junto al agua.'
+quickAnswer: 'El Parque del Lago de Ilsan (일산호수공원), en el distrito de Ilsandong-gu de Goyang, es uno de los mayores parques con lago artificial de Corea: cuenta con 9,1 km de senderos, jardines, esculturas, un pequeño zoológico y una fuente musical junto al agua. Conviene ir temprano por la mañana entre semana para evitar a los corredores y las multitudes de los festivales, y reservar medio día para recorrer el lago, disfrutar de las exhibiciones florales y, después, acercarse a las calles comerciales cercanas de Lafesta o Western Dom.'
 faq:
   - q: ¿Cómo llego al Parque del Lago de Ilsan en metro?
-    a: Toma la Línea 3 del metro de Seúl hasta la estación de Jeongbalsan (Jeongbalsan Station), a unos 10 minutos a pie de la orilla del lago. Para ir al extremo sureste del parque, también puedes bajarte en la estación de Madu (Madu Station), una parada más cerca de Seúl, y caminar unos 15 minutos.
+    a: Toma la Línea 3 del metro de Seúl hasta la estación de Jeongbalsan (Jeongbalsan Station). El parque queda a unos 10 minutos a pie de la salida 1. Para ir al extremo sureste del parque, también puedes bajarte en la estación de Madu (Madu Station), una parada más cerca de Seúl, y caminar unos 15 minutos.
   - q: ¿Cuánto tiempo debería dedicarle a la visita?
-    a: Conviene reservar al menos 2 horas para completar el sendero perimetral de 8,5 km a paso normal, o medio día si se quiere disfrutar con calma del jardín de esculturas, el zoológico y el paseo de madera entre los juncos.
+    a: Dar la vuelta al lago a pie lleva alrededor de una hora y cuarto. Conviene reservar medio día si se quiere disfrutar con calma del jardín de esculturas, el zoológico y el paseo de madera entre los juncos.
   - q: ¿Cuál es el mejor momento para visitarlo sin multitudes?
     a: El parque está abierto las 24 horas del día durante todo el año, y las mañanas entre semana son las más tranquilas. Los fines de semana y las épocas de festivales, especialmente las ferias florales de primavera y otoño, atraen multitudes mucho más numerosas a los senderos principales.
   - q: ¿Hay que pagar entrada?
-    a: No, el acceso al parque es gratuito; solo se paga si se alquila una bicicleta, un bote de pedales, o se visita alguna de las pequeñas atracciones, como el zoológico.
+    a: No, el acceso al parque es gratuito. Los aparcamientos cobran por tiempo.
   - q: ¿Qué hay cerca para extender la visita?
     a: Las calles comerciales y gastronómicas de Lafesta y Western Dom están justo al este del parque, a poca distancia a pie, ideales para comer o tomar un café después de la visita.
 ---
@@ -22,21 +22,21 @@ Al salir del metro y cruzar una amplia avenida flanqueada por torres de apartame
 
 ## Por qué ir
 
-Con casi 120 hectáreas de extensión, este es el mayor parque con lago artificial de Corea del Sur, construido a principios de los años noventa como el pulmón verde del entonces nuevo distrito de Ilsan. Más que una atracción puntual, se trata de todo un paisaje: un sendero perimetral de 8,5 kilómetros, un jardín de rosas y un paseo de madera entre juncos, extensos céspedes salpicados de esculturas modernas, un pequeño zoológico con nutrias y reptiles, y una gran fuente musical que ofrece espectáculos en los meses más cálidos.
+Con unas 103 hectáreas de extensión, este es uno de los mayores parques con lago artificial de Corea del Sur, construido entre 1992 y 1995 como el pulmón verde del entonces nuevo distrito de Ilsan. Más que una atracción puntual, se trata de todo un paisaje: un circuito para bicicletas de 4,7 kilómetros y 9,1 kilómetros de senderos, un jardín de rosas y un paseo de madera entre juncos, extensos céspedes salpicados de esculturas modernas, un pequeño zoológico y una gran fuente musical que ofrece espectáculos nocturnos de abril a octubre.
 
-Las familias acuden por los parques infantiles y los botes de pedales, los fotógrafos por los sauces que se inclinan sobre el agua, y en primavera y otoño todo el parque se convierte en escenario de festivales florales que atraen visitantes de toda la provincia de Gyeonggi-do.
+Las familias acuden por los parques infantiles, los fotógrafos por los sauces que se inclinan sobre el agua, y en primavera y otoño todo el parque se convierte en escenario de festivales florales que atraen visitantes de toda la provincia de Gyeonggi-do.
 
 ## Cómo llegar
 
-El parque se encuentra en Ilsandong-gu, en 595 Hosu-ro. La forma más sencilla de llegar es bajarse en la estación de Jeongbalsan (Jeongbalsan Station), en la Línea 3 del metro de Seúl: caminando hacia el lago, se llega al borde noreste del parque en unos diez minutos. La estación de Madu (Madu Station), una parada más cerca de Seúl en la misma línea, es otra opción para llegar al extremo sureste del parque. Desde el centro de Seúl, hay que calcular entre 45 minutos y una hora de trayecto puerta a puerta.
+El parque se encuentra en Ilsandong-gu, en 595 Hosu-ro. La forma más sencilla de llegar es bajarse en la estación de Jeongbalsan (Jeongbalsan Station), en la Línea 3 del metro de Seúl: desde la salida 1, caminando hacia el lago, se llega al borde noreste del parque en unos diez minutos. La estación de Madu (Madu Station), una parada más cerca de Seúl en la misma línea, es otra opción para llegar al extremo sureste del parque. Desde el centro de Seúl, hay que calcular entre 45 minutos y una hora de trayecto puerta a puerta.
 
-Una vez dentro, el parque es plano y fácil de recorrer a pie o en bicicleta alquilada; dar una vuelta completa al sendero perimetral toma alrededor de dos horas para la mayoría de quienes caminan, aunque los puentes internos permiten atajar si se busca un recorrido más corto.
+Una vez dentro, el parque es plano y fácil de recorrer a pie o en bicicleta; dar una vuelta completa lleva alrededor de una hora y cuarto a la mayoría de quienes caminan, aunque los puentes internos permiten atajar si se busca un recorrido más corto.
 
 ## Qué ver y hacer
 
 Conviene comenzar en el paseo junto al lago, cerca del lado de Jeongbalsan, y caminar en sentido horario pasando por el jardín de esculturas, donde grandes obras de arte moderno reposan directamente sobre el césped, sin ninguna barrera. El paseo de madera entre los juncos, en el lado oeste, es el tramo más silencioso: solo el susurro de los tallos y las aves acuáticas, un contraste marcado con los céspedes abiertos cerca de la fuente musical, que se convierte en el punto de encuentro del parque durante las tardes de verano, cuando los chorros de agua se sincronizan con luces y música grabada.
 
-El pequeño zoológico cerca de la entrada este resulta modesto para estándares internacionales, pero es popular entre las familias por sus nutrias y los recintos de pequeños mamíferos. Si la visita coincide con la feria de flores de primavera de Ilsan o con el festival de crisantemos de otoño, hay que esperar elaborados jardines florales temporales y un tránsito de visitantes notablemente mayor: vale la pena verlo al menos una vez, pero conviene llegar temprano.
+El pequeño zoológico resulta modesto para estándares internacionales, pero es popular entre las familias. Si la visita coincide con la Feria Internacional de Flores de Goyang, en primavera, o con el festival de flores de otoño, hay que esperar elaborados jardines florales temporales y un tránsito de visitantes notablemente mayor: vale la pena verlo al menos una vez, pero conviene llegar temprano.
 
 ## Cuándo ir
 
@@ -52,6 +52,6 @@ Este parque es una auténtica institución local, no un hallazgo poco conocido, 
 
 Los senderos son lo suficientemente anchos como para no necesitar ninguna reserva previa: basta con entrar por cualquiera de las puertas principales.
 
-Si se alquila una bicicleta o un bote de pedales, los pequeños puestos cerca de las entradas suelen aceptar tanto efectivo como tarjeta. La costumbre que más suele confundir a los visitantes es la lógica no escrita de los carriles en el sendero perimetral: los ciclistas y corredores más rápidos van por el borde exterior, así que quienes paseen o quieran tomar fotos deben mantenerse en el lado interior.
+El centro de información, abierto de 8:00 a 20:00, presta gratis cochecitos y sillas de ruedas a quien muestre un documento de identidad. Lo que más suele confundir a los visitantes es que las bicicletas tienen su propio circuito alrededor del parque, así que quienes paseen o quieran tomar fotos deben mantenerse fuera de él. No se permiten tiendas de campaña ni toldos, pescar, fumar ni circular en patinete eléctrico, y los perros deben ir con correa.
 
 Vale la pena combinar la visita con un paseo por las calles comerciales de Lafesta o Western Dom, justo al este del parque, una extensión sencilla si se busca comer o tomar un café después del recorrido.

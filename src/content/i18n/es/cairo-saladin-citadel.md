@@ -3,7 +3,7 @@ lang: es
 slug: cairo-saladin-citadel
 srcHash: '39c590e7387a'
 title: 'Ciudadela de Saladino: guía de viaje de El Cairo (4.6★)'
-description: En el distrito cairota de El Khalifa, sobre un espolón de las colinas de Mokattam (Muqattam), la Ciudadela de Saladino domina El Cairo islámico. Abre a las 8am (a las 9am en verano) y la última entrada es a las 4pm. Con 4.6★ y 37,076 reseñas, aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
+description: En el distrito cairota de El Khalifa, sobre un espolón de las colinas de Mokattam (Muqattam), la Ciudadela de Saladino domina El Cairo islámico. Abre a las 8am (a las 9am en verano) y la última entrada es a las 4pm. Con 4.6★ y 37,092 reseñas, aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: En el distrito cairota de El Khalifa, sobre un espolón de las colinas de Mokattam (Muqattam), la Ciudadela de Saladino domina El Cairo islámico. Abre a las 8am (a las 9am en verano) y la última entrada es a las 4pm. La primera hora tras la apertura suele ser la más tranquila. Conviene evitar los fines de semana entre las 10am y las 3pm. Para recorrer la Mezquita de Muhammad Ali, las mezquitas más antiguas y las murallas occidentales, calcule unas 2–3 horas.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Ciudadela de Saladino?

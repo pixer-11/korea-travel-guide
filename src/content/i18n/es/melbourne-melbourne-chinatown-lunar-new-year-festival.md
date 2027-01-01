@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: melbourne-melbourne-chinatown-lunar-new-year-festival
-srcHash: '59bcbe5a7423'
+srcHash: 'ef8b7f7233c6'
 title: 'Año Nuevo Lunar en el barrio chino de Melbourne: fechas, entradas y ubicación (Melbourne)'
 description: El festival del Año Nuevo Lunar del barrio chino de Melbourne es el domingo 7 de febrero de 2027 en Little Bourke Street, en pleno centro de la ciudad. Sus danzas del león y sus desfiles atraen a más de 200.000 visitantes.
 quickAnswer: El festival del Año Nuevo Lunar del barrio chino de Melbourne es el domingo 7 de febrero de 2027 en Little Bourke Street, dentro del barrio chino del centro de Melbourne (CBD). Sus danzas del león y sus desfiles atraen a más de 200.000 visitantes. Al tratarse de una fiesta callejera en una vía pública, el organizador publica en su web oficial el programa y la información sobre entradas, si las hubiera. Como la calle está cortada y abarrotada, la mayoría del público llega en tren a las estaciones de Parliament o Melbourne Central, o bien en tranvía dentro de la zona de tranvía gratuito (Free Tram Zone).
@@ -22,7 +22,7 @@ faq:
 
 Hileras de farolillos rojos cuelgan sobre Little Bourke Street, una calle estrecha que discurre entre Swanston Street y Spring Street y a cuyas entradas se alzan vistosos arcos ornamentales. El día del festival, la gente la llena de fachada a fachada y el redoble de las compañías de danza del león resuena de un extremo a otro.
 
-Este es el barrio chino de Melbourne, fundado en la década de 1850 por los mineros chinos que llegaron atraídos por la fiebre del oro de Victoria. Se presenta como el barrio chino con presencia ininterrumpida más antiguo del mundo. El Año Nuevo Lunar es su gran jornada: danzas del león, un desfile y más de 200.000 personas concentradas en unas pocas manzanas.
+Este es el barrio chino de Melbourne, fundado en la década de 1850 por los mineros chinos que llegaron atraídos por la fiebre del oro de Victoria. Es el asentamiento chino ininterrumpido más antiguo del mundo occidental. El Año Nuevo Lunar es su gran jornada: danzas del león, un desfile y más de 200.000 personas concentradas en unas pocas manzanas.
 
 ## Fecha, lugar y entradas para 2027
 

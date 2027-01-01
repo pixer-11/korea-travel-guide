@@ -54,12 +54,12 @@ faq:
   - q: What's the best time to visit to avoid crowds?
     a: Arrive when the grounds open at 8am, or after 4pm for a shorter visit once tour bus groups have thinned out. Through 31 March 2027, parts of the park close on Wednesdays or the next weekday if Wednesday is a holiday. Avoid Japanese school holiday periods, especially late July through August and Golden Week in early May.
   - q: How do I get to Ocean Expo Park from Naha?
-    a: It's about 90 minutes by car via the expressway, or roughly two hours by highway bus from Naha Bus Terminal. There's no train service on this part of Okinawa, so a rental car is the most flexible option.
+    a: It's about two hours by car from Naha Airport via the expressway, or about two and a half hours by highway bus. There's no train service on this part of Okinawa, so a rental car is the most flexible option.
   - q: Can I swim at Ocean Expo Park?
     a: Yes, Emerald Beach inside the park offers calm, shallow swimming and is open seasonally, typically through the warmer months. It's far less crowded than the aquarium queues.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## Why Ocean Expo Park anchors a trip to northern Okinawa
 
@@ -69,9 +69,9 @@ The whale sharks are the headline. But the real pleasure is how the whole place 
 
 ## Getting there
 
-Ocean Expo Park sits in Motobu, Kunigami District, about 90 minutes north of Naha by car. Most visitors rent a car. There's no train service on Okinawa's main island, and this stretch of coast is built for driving.
+Ocean Expo Park sits in Motobu, Kunigami District, about two hours north of Naha Airport by car on the expressway. Most visitors rent a car. Okinawa's only railway is the monorail in and around Naha, and this stretch of coast is built for driving.
 
-Highway buses run from Naha Bus Terminal and take roughly two hours depending on traffic. If you're staying near Nago or the Churaura resorts, it's a much shorter hop.
+Highway buses also run from Naha. From the airport the ride takes about two and a half hours, depending on traffic. If you're staying in Nago or along the Motobu coast, it's a much shorter hop.
 
 Parking is plentiful and free, spread across several numbered lots. Lot targets:
 

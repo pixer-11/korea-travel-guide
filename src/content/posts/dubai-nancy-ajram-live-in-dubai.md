@@ -43,6 +43,7 @@ faq:
     a: City Walk has open-air dining and shopping right around the arena. Downtown Dubai, with Burj Khalifa and Dubai Mall, is a few minutes away by taxi.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 Nancy Ajram has spent more than two decades as one of the biggest names in Arabic pop, and a Dubai arena date is the kind of show that tends to become a citywide singalong. A Dubai show like this is typically held at Coca-Cola Arena, the emirate's main indoor arena.
 
@@ -54,7 +55,7 @@ The show was a seated-and-standing arena date, with a single stage. Arabic pop c
 
 ## Coca-Cola Arena and how to reach it
 
-Coca-Cola Arena sits inside City Walk, on Za'abeel Road, in the same district as Wafi and a short hop from Downtown Dubai and Burj Khalifa. It's the UAE's largest indoor arena and regularly hosts touring pop, R&B and comedy acts.
+Coca-Cola Arena sits inside City Walk, on Za'abeel Road, in the same district as Wafi and a short hop from Downtown Dubai and Burj Khalifa. It's one of the UAE's largest indoor arenas and regularly hosts touring pop, R&B and comedy acts.
 
 - **By metro:** the closest station is Burj Khalifa/Dubai Mall on the Red Line; from there it's a taxi or a walk of roughly 15-20 minutes through City Walk.
 - **By taxi or ride-hail:** from Downtown Dubai, Business Bay or Jumeirah, it's usually a 10-15 minute ride outside peak traffic.

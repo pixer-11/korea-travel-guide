@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-mayot-tashkent-concert
-srcHash: 'f73bda33ffe5'
+srcHash: '6364d35a5e4f'
 title: 'Concierto de MAYOT en Taskent: fechas, entradas y recinto (Taskent)'
 description: El concierto de MAYOT en Taskent estaba previsto para el 12 de noviembre de 2026 en Yunusabad, un distrito del norte de la ciudad.
 quickAnswer: El concierto de MAYOT en Taskent estaba previsto para el 12 de noviembre de 2026 en Yunusabad, un distrito del norte de la ciudad. La mayoría de los visitantes llega a Yunusabad en la línea Yunusobod del metro o en un taxi pedido por aplicación. Las entradas se vendían a través de la plataforma elegida por el organizador. Esa misma plataforma se encargaba de las categorías de entrada, los precios y el horario de apertura de puertas.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Se puede pagar con tarjeta en los alrededores del recinto?
     a: Las tarjetas locales Humo y Uzcard se aceptan prácticamente en todas partes. Visa y Mastercard son habituales, aunque no se admiten en todos los establecimientos. En los puestos de comida y los quioscos vienen bien los billetes pequeños de som uzbeko.
   - q: ¿Qué más hay cerca de Yunusabad?
-    a: En el extremo sur del distrito se alza la Torre de Televisión de Taskent, que con sus 375 metros es la estructura más alta de Asia Central. Muy cerca de la estación de metro Minor, a orillas del canal Ankhor, se encuentra la mezquita Minor, de mármol blanco.
+    a: En el extremo sur del distrito se alza la Torre de Televisión de Taskent, que con sus 375 metros es la torre más alta de Asia Central. Muy cerca de la estación de metro Minor, a orillas del canal Ankhor, se encuentra la mezquita Minor, de mármol blanco.
 ---
 
 ## Una noche de noviembre en Yunusabad
@@ -58,7 +58,7 @@ El móvil hace a la vez de entrada, de mapa y de aplicación de taxi, así que l
 
 ## Un día completo en el norte de la ciudad
 
-Yunusabad no es solo un barrio dormitorio. En su extremo sur se alza la Torre de Televisión de Taskent, que con sus 375 metros es la estructura más alta de Asia Central. Desde su mirador se abarca de un vistazo toda la cuadrícula llana de la ciudad. Su horario de apertura cambia a lo largo del año.
+Yunusabad no es solo un barrio dormitorio. En su extremo sur se alza la Torre de Televisión de Taskent, que con sus 375 metros es la torre más alta de Asia Central. Desde su mirador se abarca de un vistazo toda la cuadrícula llana de la ciudad. Su horario de apertura cambia a lo largo del año.
 
 Cerca de la estación Minor, a orillas del canal Ankhor, se levanta la mezquita Minor. Es un edificio de mármol blanco con una cúpula de un azul pálido y se inauguró en 2014. Los visitantes visten con recato, las mujeres se cubren el cabello y nadie entra durante la oración.
 

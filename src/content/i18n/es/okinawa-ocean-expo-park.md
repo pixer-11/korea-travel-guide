@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: okinawa-ocean-expo-park
-srcHash: 'f77e68651dea'
+srcHash: 'd28824a80eef'
 title: 'Ocean Expo Park: Guía de viaje de Okinawa (4.5★)'
 description: 'Ocean Expo Park, en Motobu, al norte de Okinawa, abre todos los días de 8:00 a 18:00. Para una visita de medio día, conviene llegar justo a la apertura y, para una visita más breve, después de las 16:00, cuando hay menos autobuses turísticos. 4.5★ (19.231 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Ocean Expo Park, en Motobu, al norte de Okinawa, abre todos los días de 8:00 a 18:00. Para una visita de medio día, conviene llegar justo a la apertura y, para una visita más breve, después de las 16:00, cuando hay menos autobuses turísticos. Conviene reservar al menos medio día, ya que solo el Acuario Churaumi merece dos o tres horas, y hay que contar con aglomeraciones, pues se trata de uno de los sitios más visitados de Okinawa. La entrada al parque en sí es gratuita; solo el acuario y algunas atracciones adicionales tienen costo de entrada.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
     a: Conviene llegar cuando abre el recinto del parque, a las 8:00, o, para una visita más breve, después de las 16:00, cuando ya quedan menos grupos de turistas que llegan en autobús. Hasta el 31 de marzo de 2027, algunas zonas del parque cierran los miércoles o el siguiente día laborable si el miércoles es festivo. Es mejor evitar los periodos de vacaciones escolares japonesas, especialmente de finales de julio a agosto y la Golden Week de principios de mayo.
   - q: ¿Cómo se llega a Ocean Expo Park desde Naha?
-    a: El trayecto en coche por la autopista toma unos 90 minutos, o cerca de dos horas en autobús interurbano desde la Terminal de Autobuses de Naha. En esta zona de Okinawa no hay servicio de tren, por lo que un coche de alquiler es la opción más flexible.
+    a: Desde el aeropuerto de Naha, el trayecto dura unas dos horas en coche por la autopista o unas dos horas y media en autobús interurbano. En esta zona de Okinawa no hay servicio de tren, por lo que un coche de alquiler es la opción más flexible.
   - q: ¿Se puede nadar en Ocean Expo Park?
     a: Sí, la Playa Esmeralda, dentro del parque, ofrece aguas tranquilas y poco profundas para nadar, y abre de forma estacional, generalmente durante los meses más cálidos. Es mucho menos concurrida que las filas del acuario.
 ---
@@ -26,15 +26,14 @@ Los tiburones ballena son la gran atracción. Pero el verdadero placer está en 
 
 ## Cómo llegar
 
-Ocean Expo Park se encuentra en Motobu, en el distrito de Kunigami, a unos 90 minutos en coche al norte de Naha. La mayoría de los visitantes alquila un coche, ya que en la isla principal de Okinawa no hay servicio de tren y este tramo de costa está pensado para recorrerse en automóvil.
+Ocean Expo Park se encuentra en Motobu, en el distrito de Kunigami, a unas dos horas en coche por la autopista al norte del aeropuerto de Naha. La mayoría de los visitantes alquila un coche, ya que el único ferrocarril de Okinawa es el monorraíl de Naha y sus alrededores, y este tramo de costa está pensado para recorrerse en automóvil.
 
-Los autobuses interurbanos salen desde la Terminal de Autobuses de Naha y tardan aproximadamente dos horas, según el tráfico. Si se hospeda cerca de Nago o de los complejos de Churaura, el trayecto es mucho más corto.
+También hay autobuses interurbanos desde Naha; desde el aeropuerto tardan unas dos horas y media, según el tráfico. Si se hospeda en Nago o en la costa de Motobu, el trayecto es mucho más corto.
 
 Hay abundante estacionamiento gratuito, repartido en varios lotes numerados. Algunas recomendaciones:
 
 - El lote P7 o P8 para la entrada al Acuario Churaumi
 - El lote P2 para el Centro de Sueños Tropicales y los jardines
-- Conviene llegar antes de las 9:30 los fines de semana para evitar dar vueltas buscando lugar
 
 ## Qué ver además del acuario
 

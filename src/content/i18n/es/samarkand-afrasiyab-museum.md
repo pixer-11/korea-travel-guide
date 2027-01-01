@@ -59,7 +59,6 @@ Al tratarse de un lugar poco conocido en comparación con los grandes monumentos
 Conviene plantearlo como una parada de 45 minutos y no como una visita de medio día: la colección es pequeña y concreta, y quedarse más tiempo suele significar releer los mismos carteles.
 
 - Llegar justo a las 9:00 en día laborable para encontrar la sala del fresco vacía.
-- Pagar en efectivo (som uzbeko); los datáfonos son poco fiables tan lejos del circuito turístico principal.
 - Ir primero a la sala del fresco si el tiempo es limitado: el fresco es el motivo de la visita, y es fácil quedarse sin energía para apreciarlo después de recorrer las demás salas.
 - Preguntar en recepción por los carteles en inglés; las explicaciones varían en detalle, y una guía o una aplicación pueden completar la información sobre las vitrinas de monedas y cerámicas.
 - Caminar después por el propio montículo, aunque sea un rato breve. Es gratuito, apenas figura en los itinerarios habituales y permite hacerse una idea de la escala de la ciudad desaparecida que el museo solo esboza en su interior.

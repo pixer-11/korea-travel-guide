@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: koh-chang-mu-ko-chang-national-park
-srcHash: '434f065667da'
+srcHash: '1e7e321935b6'
 title: 'Parque Nacional Mu Ko Chang: guía de viaje de Koh Chang (4,5★)'
 description: 'El parque nacional Mu Ko Chang abarca la mayor parte de la isla de Koh Chang y el archipiélago que la rodea, en la provincia tailandesa de Trat, con senderos a cascadas en la selva, arrecifes para bucear y bahías bordeadas de manglares. 4,5★ (4.364 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: El parque nacional Mu Ko Chang abarca la mayor parte de la isla de Koh Chang y el archipiélago que la rodea, en la provincia tailandesa de Trat, con senderos a cascadas en la selva, arrecifes para bucear y bahías bordeadas de manglares. La oficina del parque y los principales accesos a los senderos abren todos los días de 8:30 a 16:30, y el momento más tranquilo para explorar es una mañana entre semana, antes de que los barcos turísticos llenen los muelles. Conviene reservar entre medio día y un día completo para las cascadas o el senderismo, y más tiempo si se va a recorrer las islas cercanas para bucear.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué merece la pena visitar Mu Ko Chang
 
-Buena parte de Koh Chang, la segunda isla más grande de Tailandia, se encuentra en realidad dentro de los límites de este parque nacional. Esto significa que la cordillera selvática que recorre su espina dorsal, las cascadas que caen desde ella y los arrecifes repartidos entre más de 40 islotes cercanos están protegidos bajo una misma denominación.
+Buena parte de Koh Chang, la tercera isla más grande de Tailandia, se encuentra en realidad dentro de los límites de este parque nacional. Esto significa que la cordillera selvática que recorre su espina dorsal, las cascadas que caen desde ella y los arrecifes repartidos entre más de 40 islotes cercanos están protegidos bajo una misma denominación.
 
 La magnitud del lugar se percibe en cuanto el ferri procedente del continente atraca en el muelle de Ao Sapparot o de Dan Kao. Colinas cubiertas de bosque se elevan casi verticalmente desde el golfo de Tailandia, con franjas de arena blanca escondidas en las calas de abajo.
 

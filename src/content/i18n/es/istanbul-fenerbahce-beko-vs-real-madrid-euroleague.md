@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-fenerbahce-beko-vs-real-madrid-euroleague
-srcHash: '72ee84f02669'
+srcHash: '4d7b1f463b97'
 title: 'Fenerbahçe Beko - Real Madrid (Euroliga): fechas, entradas y pabellón en Estambul'
 description: El Fenerbahçe Beko - Real Madrid de la Euroliga es un partido de fase regular con fecha del 29 de enero de 2027. Se disputa en el Ülker Sports and Event Hall, situado en Ataşehir, en la orilla asiática de Estambul.
 quickAnswer: El Fenerbahçe Beko - Real Madrid de la Euroliga es un partido de fase regular con fecha del 29 de enero de 2027. Se disputa en el Ülker Sports and Event Hall, situado en Ataşehir, en la orilla asiática de Estambul. Euroleague Basketball publica el calendario y los enlaces de venta de entradas en euroleaguebasketball.net.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo es el Fenerbahçe Beko - Real Madrid en Estambul?
     a: La fecha del partido, que forma parte de la fase regular de la Euroliga, es el 29 de enero de 2027. Euroleague Basketball publica la hora de inicio en euroleaguebasketball.net.
   - q: ¿Dónde está el Ülker Sports and Event Hall?
-    a: Se encuentra en Ataşehir, en la orilla asiática de Estambul, al este de Kadıköy. Tome el ferri hasta Kadıköy y después la línea M4 de metro hasta Kozyatağı, donde puede continuar en autobús o taxi hasta el pabellón.
+    a: Se encuentra en Ataşehir, en la orilla asiática de Estambul, al este de Kadıköy. Tome el ferri hasta Kadıköy y después la línea M4 de metro hasta Yenisahra. Allí cambie a la M12 y baje en la parada siguiente, Ataşehir, a unos cinco minutos a pie del pabellón.
   - q: ¿Dónde se venden las entradas?
     a: En la web de Euroleague Basketball, euroleaguebasketball.net, figuran el calendario y los enlaces de venta de entradas. Los precios vigentes de cada localidad aparecen en las páginas de venta enlazadas.
   - q: ¿Hace falta documentación para entrar?
@@ -37,7 +37,7 @@ El pabellón se encuentra en Ataşehir, un distrito de torres de oficinas y urba
 Desde la orilla europea, puede combinar el ferri y el metro o ir directamente en taxi:
 
 - **Ferri:** se cruza el Bósforo hasta Kadıköy en unos 20 minutos desde Eminönü o Karaköy.
-- **Metro:** desde Kadıköy, tome la línea M4 hasta Kozyatağı y continúe en autobús o taxi hasta el pabellón.
+- **Metro:** desde Kadıköy, tome la línea M4 hasta Yenisahra y cambie a la M12, inaugurada el 19 de diciembre de 2026. La parada siguiente, Ataşehir, queda a unos cinco minutos a pie del pabellón.
 - **Taxi:** un taxi directo desde la orilla europea tiene que cruzar el Bósforo, y el tráfico vespertino en los puentes puede alargar mucho el viaje.
 
 En Estambul, los partidos nocturnos coinciden con la hora punta. Por eso muchos aficionados combinan el ferri y el metro en lugar de quedarse atrapados en los atascos de los puentes.

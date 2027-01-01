@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: da-nang-son-tra-viewpoint
-srcHash: 'c55f84859d79'
+srcHash: 'b502b8b1f01c'
 title: 'Son Tra Viewpoint: guía de viaje de Da Nang (4.9★)'
 description: En la zona de Son Tra, en Da Nang, Son Tra Viewpoint es una pequeña cafetería de precios moderados que figura con el código plus 4835+97. Con 4.9★ (211 reseñas), aquí encontrará las opiniones de los visitantes, información sobre el horario y consejos prácticos.
 quickAnswer: En la zona de Son Tra, en Da Nang, se encuentra Son Tra Viewpoint, una pequeña cafetería de precios moderados que figura con el código plus 4835+97. Lo que atrae a la gente es la vista, y de momento pocos visitantes conocen el lugar. En vez de buscarlo por su nombre, pegue el código plus en Grab o en Google Maps. Como no hay horario publicado, confirme que está abierto antes de ponerse en camino.
@@ -40,7 +40,7 @@ Desde los hoteles de playa de My Khe, la zona de Son Tra empieza justo al norte.
 
 Lo ideal es que el café sea una parada más dentro de un recorrido de media jornada. A los principales atractivos de la península se accede por las mismas carreteras de montaña:
 
-- **Pagoda de Linh Ung (Bãi Bụt)**: su estatua de la Dama Buda mira hacia la bahía y es la más alta de Vietnam
+- **Pagoda de Linh Ung (Bãi Bụt)**: su estatua de la Dama Buda, de 67 m de altura, mira hacia la bahía y es una de las más altas de Vietnam
 - **Pico Ban Co (Đỉnh Bàn Cờ)**: desde esta cima, conocida como «el tablero de ajedrez», se domina una amplia panorámica de la ciudad
 - **Las carreteras forestales**: aquí vive el langur douc de patas rojas, un mono poco común que a veces se deja ver entre las copas de los árboles
 

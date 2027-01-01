@@ -40,12 +40,13 @@ faq:
     a: The Centro Histórico is walkable, with the Cathedral, Teatro Degollado and Hospicio Cabañas. Tlaquepaque is known for crafts and mariachi at El Parián, and Tequila's agave fields are a popular day trip. Local food includes torta ahogada, birria and cold tejuino.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## A Sunday in late November
 
 The race was set for Sunday, November 29, 2026, with the city's streets given over to runners for the morning.
 
-Guadalajara is Mexico's second-largest metropolitan area, and the marathon was planned with international distance runners alongside Jalisco's running clubs. Marathon mornings here typically mean wide avenues cleared of traffic, club tents along the barriers, and families at the corners with homemade signs. The streets are quiet in a way they are on no other day.
+Guadalajara is Mexico's third-largest metropolitan area, and the marathon was planned with international distance runners alongside Jalisco's running clubs. Marathon mornings here typically mean wide avenues cleared of traffic, club tents along the barriers, and families at the corners with homemade signs. The streets are quiet in a way they are on no other day.
 
 The organiser handled registration, the official course map, the start time and race-pack collection.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: monza-italian-grand-prix-formula-1
-srcHash: '15fb529e35d9'
+srcHash: '1ce2ee7a9649'
 title: 'Gran Premio de Italia de Fórmula 1 2026: lo que había que saber (Monza)'
 description: El Gran Premio de Italia 2026 estaba previsto para el 4-6 de septiembre en el Autódromo Nacional de Monza, justo al norte de Milán.
 quickAnswer: 'El Gran Premio de Italia 2026 estaba previsto para el 4-6 de septiembre en el Autódromo Nacional de Monza, justo al norte de Milán. Las entradas se vendían a través de Formula1.com y del canal oficial del circuito. La forma más sencilla de llegar al circuito es en tren: el autobús lanzadera del fin de semana de carrera sale de la estación de Monza, y Biassono–Lesmo Parco, en la línea S7, es la estación más cercana al circuito. Monza es una de las citas con más público de toda la temporada, y cada jornada suele convertirse en un día completo una vez se cuentan las colas de seguridad.'
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Monza es la catedral de la velocidad de la Fórmula 1: el circuito más rápido del calendario y, junto con Silverstone, uno de los dos únicos trazados que han albergado una prueba del campeonato del mundo todos los años desde 1950 (con la excepción de 1980). El Autódromo Nacional de Monza se encuentra dentro del Parco di Monza, un antiguo coto de caza real, de modo que el paddock, las tribunas y las célebres curvas de Curva Grande y Parabolica quedan envueltos por un parque centenario en lugar de por un polígono industrial construido para la ocasión.
+Monza es la catedral de la velocidad de la Fórmula 1: el circuito más rápido del calendario, que ha albergado una prueba del campeonato del mundo todos los años desde 1950, con la única excepción de 1980. El Autódromo Nacional de Monza se encuentra dentro del Parco di Monza, un antiguo coto de caza real, de modo que el paddock, las tribunas y las célebres curvas de Curva Grande y Parabolica quedan envueltos por un parque centenario en lugar de por un polígono industrial construido para la ocasión.
 
 Los Tifosi convierten esta cita en una auténtica carrera en casa para Ferrari, y cuando gana un coche rojo, el podio y la posterior invasión de la pista se cuentan entre los momentos más ruidosos de todo el deporte mundial. La carrera de 2026 estaba prevista para el 4-6 de septiembre, en pleno final de verano lombardo: días largos y cálidos, con los viñedos y lagos de los alrededores todavía en plena temporada.
 

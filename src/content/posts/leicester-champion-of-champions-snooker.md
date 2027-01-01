@@ -39,6 +39,7 @@ faq:
     a: Only between frames. Spectators stay still and silent while a player is on a shot, and ushers usually let people in and out at frame breaks.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## Sixteen winners, one table's worth of nerves
 
@@ -89,7 +90,7 @@ Leicester has more to do than most visitors expect, and much of it sits within w
 - **King Richard III Visitor Centre** tells the story of the king's remains, found under a city car park in 2012. The excavation site itself is on view.
 - **Leicester Cathedral**, just across the way, holds his reinterred tomb.
 - **National Space Centre**, north of the centre, is easy to spot by its tall rocket tower.
-- **Leicester Market** is one of the largest covered outdoor markets in the country, and close to the shops at Highcross.
+- **Leicester Market** goes back more than 700 years. Its outdoor stalls moved to Green Dragon Square, behind the Corn Exchange, in November 2023 so that the old site could be refurbished, and the shops at Highcross are close by.
 
 The 2026 dates added something extra. Diwali fell in early November that year, and Leicester's celebrations along Belgrave Road, known as the Golden Mile, are among the largest held outside India. The street is lined with Indian sweet shops and restaurants all year round, which makes it a natural place to eat before or after a session.
 

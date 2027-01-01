@@ -3,7 +3,7 @@ lang: es
 slug: nagoya-nagoya-castle
 srcHash: '147789ded286'
 title: 'Castillo de Nagoya: guía de viaje (4.2★)'
-description: El Castillo de Nagoya está en el distrito de Naka (Naka Ward), a pocos pasos de la estación Nagoya-jo de la línea Meijo. Tiene una valoración de 4.2★ en 45,554 reseñas. Aquí encontrará las opiniones de los visitantes, los horarios y consejos útiles.
+description: El Castillo de Nagoya está en el distrito de Naka (Naka Ward), a pocos pasos de la estación Nagoya-jo de la línea Meijo. Tiene una valoración de 4.2★ en 46,897 reseñas. Aquí encontrará las opiniones de los visitantes, los horarios y consejos útiles.
 quickAnswer: El Castillo de Nagoya está en el distrito de Naka (Naka Ward), en Nagoya, a pocos pasos de la estación Nagoya-jo de la línea Meijo. Abre de 9:00am a 4:30pm, con último acceso a las 4pm. El mejor momento para visitarlo es de 9am a 10am, la hora más tranquila tanto entre semana como en fin de semana. Si va en fin de semana, procure no llegar entre 11am y 4pm, que es cuando el recinto recibe más gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Castillo de Nagoya?

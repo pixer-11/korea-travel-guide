@@ -33,7 +33,7 @@ faq:
   - q: When is Fenerbahçe Beko vs Real Madrid in Istanbul?
     a: The game is dated January 29, 2027, as part of the EuroLeague regular season. Euroleague Basketball publishes the tip-off time on euroleaguebasketball.net.
   - q: Where is Ülker Sports and Event Hall?
-    a: It is in Ataşehir, on Istanbul's Asian side, east of Kadıköy. Take the ferry to Kadıköy and the M4 metro to Kozyatağı, then continue by bus or taxi to the arena.
+    a: It is in Ataşehir, on Istanbul's Asian side, east of Kadıköy. Take the ferry to Kadıköy and the M4 metro to Yenisahra, then change to the M12 for one stop to Ataşehir station, about five minutes' walk from the arena.
   - q: Where are tickets sold?
     a: Euroleague Basketball's site, euroleaguebasketball.net, lists the schedule and ticket links. Current seat prices appear on the linked ticketing pages.
   - q: Do I need ID to get in?
@@ -42,7 +42,7 @@ faq:
     a: No. Turkish sports venues do not sell alcohol, so fans usually eat and drink around Kadıköy or Ataşehir before the game.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Yellow and navy against white
@@ -64,7 +64,7 @@ The arena is in Ataşehir, a district of office towers and housing estates on th
 From the European side, you can combine the ferry and metro or take a taxi directly:
 
 - **Ferry:** cross the Bosphorus to Kadıköy, which takes about 20 minutes from Eminönü or Karaköy.
-- **Metro:** from Kadıköy, ride the M4 to Kozyatağı, then take a bus or taxi to the arena.
+- **Metro:** from Kadıköy, ride the M4 to Yenisahra and change to the M12, a line that opened on December 19, 2026. Ataşehir station, one stop on, is about five minutes' walk from the arena.
 - **Taxi:** a cab straight from the European side has to cross the Bosphorus, and evening bridge traffic can add a lot of time.
 
 Evening games in Istanbul overlap with the rush hour. This is why many fans combine the ferry and the metro instead of sitting in traffic on the bridges.

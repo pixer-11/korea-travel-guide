@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: christchurch-all-whites-v-india-international-friendly
-srcHash: 'eb254853d3a5'
+srcHash: '0a5cab6f3d3d'
 title: 'All Whites vs. India (amistoso internacional): fechas, entradas y estadio (Christchurch)'
 description: El amistoso entre los All Whites e India estaba fijado para el 15 de noviembre de 2026 en el One New Zealand Stadium (Te Kaha), el nuevo estadio techado del centro de Christchurch.
 quickAnswer: El amistoso internacional entre los All Whites e India estaba fijado para el domingo 15 de noviembre de 2026 en el One New Zealand Stadium (Te Kaha), el nuevo estadio cubierto del centro de Christchurch. La venta de entradas corría a cargo de la Federación de Fútbol de Nueva Zelanda (New Zealand Football) y de la empresa de venta oficial del estadio, que eran quienes fijaban la hora de inicio, la distribución de las localidades y los precios.
@@ -37,7 +37,7 @@ Te Kaha vino a sustituirlo. Se levantó sobre terrenos despejados en la zona est
 
 ## Te Kaha: un estadio con techo luminoso
 
-Su seña de identidad es el techo. Un techo translúcido cubre por completo las gradas y el terreno de juego, lo que convierte a Te Kaha en el mayor estadio cubierto de Nueva Zelanda. Deja pasar la luz del día y mantiene fuera el clima de Canterbury.
+Su seña de identidad es el techo. Un techo translúcido cubre por completo las gradas y el terreno de juego de Te Kaha, igual que en el Forsyth Barr Stadium de Dunedin. Deja pasar la luz del día y mantiene fuera el clima de Canterbury.
 
 A mediados de noviembre, eso no es un detalle menor. A finales de la primavera, en Christchurch puede soplar un día un viento del noroeste cálido y racheado y, al siguiente, entrar un frente frío del sur. Bajo el techo, el viento y la lluvia no alcanzan ni las gradas ni el césped, así que aquí un partido condicionado por el viento resulta mucho menos probable que en un campo descubierto. Solo el trayecto de ida y vuelta al estadio queda expuesto.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-mot-concert-tashkent
-srcHash: '93b222d59971'
+srcHash: '4dde60b85e8b'
 title: 'Concierto de MOT en Taskent: fecha, entradas y recinto (Taskent)'
 description: El concierto de MOT en Taskent estaba previsto para el 24 de octubre de 2026 en el Humo Arena, el gran pabellón cubierto de la ciudad, que acoge tanto hockey sobre hielo como conciertos.
 quickAnswer: El concierto de MOT en Taskent (Tashkent) estaba previsto para el 24 de octubre de 2026 en el Humo Arena, el gran pabellón cubierto de la ciudad, que acoge tanto hockey sobre hielo como conciertos. La producción corría a cargo de la promotora MSTAR CO, que publicaba los enlaces de venta de entradas y los horarios. La mayoría del público llegaba al recinto en taxi a través de Yandex Go, y muchos asistentes aprovechaban para pasar el día entero recorriendo la ciudad.
@@ -69,7 +69,7 @@ Con el concierto por la noche, el día queda libre para conocer la ciudad. Estas
 - **Bazar Chorsu**: el mercado cubierto por una cúpula en la ciudad vieja, con puestos de fruta deshidratada, especias, pan y productos frescos
 - **Complejo Hazrati Imam**: un conjunto religioso de madrasas y mezquitas, junto al Centro de Civilización Islámica, que expone un antiguo manuscrito del Corán
 - **Plaza Amir Timur**: el frondoso centro de la ciudad moderna, presidido por la estatua ecuestre de Tamerlán
-- **Torre de Televisión de Taskent**: la estructura más alta de Asia Central, muy cerca del centro del plov
+- **Torre de Televisión de Taskent**: la torre más alta de Asia Central, muy cerca del centro del plov
 
 El bazar y el complejo Hazrati Imam combinan bien por la mañana. Desde allí, un trayecto en coche cruza la ciudad hasta el plov, y aun así queda la tarde libre antes de la velada en el pabellón.
 

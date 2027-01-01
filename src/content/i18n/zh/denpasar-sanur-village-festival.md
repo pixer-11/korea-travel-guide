@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: denpasar-sanur-village-festival
-srcHash: 'ab96a2a3e158'
+srcHash: 'bb08f1205eb1'
 title: 沙努尔乡村节：日期、门票与场地（登巴萨）
 description: 2026年沙努尔乡村节（Sanfest）的日程为2026年11月，地点在巴厘岛登巴萨东南海岸沙努尔的梅尔塔萨里海滩（Mertasari Beach）。
 quickAnswer: 沙努尔乡村节（Sanfest）的日程为2026年11月，举办地是巴厘岛登巴萨东南海岸沙努尔的梅尔塔萨里海滩（Mertasari Beach）。这一届的活动以传统风筝、舷外浮杆船竞渡、巴厘岛民俗表演和沙滩美食市集为主。门票和每日节目安排都由主办方负责。
@@ -46,7 +46,7 @@ faq:
 活动前后可以顺路去看看：
 
 - **勒迈耶博物馆（Museum Le Mayeur）**：位于沙努尔海滩，原是比利时画家阿德里安-让·勒迈耶的故居。
-- **布兰姜石柱（Prasasti Blanjong）**：石柱上的铭文刻于公元914年，是巴厘岛有确切年代可考的最古老铭文。
+- **布兰姜石柱（Prasasti Blanjong）**：石柱上的铭文刻于公元914年，是巴厘岛有确切年代可考的最古老铭文之一。
 - **沙努尔港**：开往蓝梦岛（Nusa Lembongan）和佩尼达岛（Nusa Penida）的快船都从这里出发。
 
 ## 沙滩上的付款、吃喝与礼仪

@@ -44,6 +44,7 @@ faq:
     a: A classic day takes in Chorsu Bazaar and the Hazrati Imam complex in the morning. Lunch is plov at the Central Asian Plov Centre near the TV Tower, eaten before mid-afternoon, when the cauldrons usually run out. Humo Arena makes the evening's final stop.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## An arena built for ice, filled with Russian pop
 
@@ -96,7 +97,7 @@ A night concert leaves the day free for the city. These are the classic daytime 
 - **Chorsu Bazaar**: the domed market in the old town, with stalls of dried fruit, spices, bread and fresh produce
 - **Hazrati Imam complex**: a religious ensemble of madrasas and mosques, next to the Center for Islamic Civilization with its early Quran manuscript
 - **Amir Timur Square**: the leafy centre of the modern city, with the equestrian statue of Timur
-- **Tashkent TV Tower**: the tallest structure in Central Asia, close to the plov centre
+- **Tashkent TV Tower**: the tallest tower in Central Asia, close to the plov centre
 
 The bazaar and Hazrati Imam pair well in the morning. From there it is a ride across town for plov, which still leaves the afternoon free before an evening at the arena.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: genting-highlands-genting-skyworlds-theme-park
-srcHash: 'df0d51ec12d1'
+srcHash: '2f64d5555ca3'
 title: 'Genting SkyWorlds Theme Park: Guía de viaje a Genting Highlands'
 description: Genting SkyWorlds es un parque temático inspirado en Hollywood en lo alto de Genting Highlands, al que se llega en teleférico desde la estación Awana Skyway. 4.2★ (17,289 reseñas). Qué opinan los visitantes, horarios y consejos.
 quickAnswer: Genting SkyWorlds es un parque temático inspirado en Hollywood en lo alto de Genting Highlands, al que se llega en teleférico desde la estación Awana Skyway. Abre de 10am a 6pm y cierra los martes, salvo en los días festivos nacionales y durante las vacaciones escolares de Malasia. Los fines de semana se llena muchísimo de 11am a 6pm. Reserva la entrada de las 10am o visita el parque en un día de semana para hacer menos fila. Reserva un día completo, unas 6 a 7 horas, para recorrer bien sus nueve mundos temáticos.
@@ -22,7 +22,7 @@ Las nubes son lo primero que se nota. Genting Highlands se eleva a unos 1,800 me
 
 ## Cómo llegar
 
-La mayoría de los visitantes llega a Genting Highlands en el Awana SkyWay, también conocido como Genting Highlands Premium Outlets Cable Car. Es uno de los sistemas de góndolas más rápidos del mundo y conecta la estación Awana, cerca de la autopista, con el complejo turístico en unos 10 minutos. Está cerrado por mantenimiento del 18 al 22 de enero de 2027.
+La mayoría de los visitantes llega a Genting Highlands en el Awana SkyWay, una góndola que conecta la estación Awana (Sky Sentral), junto a Genting Highlands Premium Outlets, con el complejo turístico en unos 10 minutos. Está cerrado por mantenimiento del 18 al 22 de enero de 2027.
 
 Hay autobuses directos desde KL Sentral y Gombak, algunos con el boleto del teleférico incluido en la tarifa. También se puede ir en auto, aunque el estacionamiento cerca de la cima se llena rápido los fines de semana.
 

@@ -69,7 +69,7 @@ From the beach hotels along My Khe, Son Tra starts just to the north. Getting th
 
 Make the coffee one stop on a half-day loop. The peninsula's main sights are all reached by the same mountain roads:
 
-- **Linh Ung Pagoda (Bãi Bụt)**: its Lady Buddha statue faces the bay and is the tallest in Vietnam
+- **Linh Ung Pagoda (Bãi Bụt)**: its Lady Buddha statue, 67m high, faces the bay and is one of the tallest in Vietnam
 - **Ban Co Peak (Đỉnh Bàn Cờ)**: the "chessboard" summit, with a wide view back over the city
 - **The forest roads**: home to the red-shanked douc langur, a rare monkey sometimes seen in the treetops
 

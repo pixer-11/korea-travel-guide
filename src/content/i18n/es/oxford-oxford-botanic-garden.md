@@ -3,7 +3,7 @@ lang: es
 slug: oxford-oxford-botanic-garden
 srcHash: 'fb316c9bca70'
 title: 'Jardín Botánico de Oxford: guía de viaje (4.5★)'
-description: En Rose Lane, al final oriental de la High Street de Oxford y junto al puente de Magdalen, se encuentra el Jardín Botánico de Oxford (Oxford Botanic Garden). Con 4.5★ en 5,767 reseñas, aquí tiene las opiniones de los visitantes, el horario y varios consejos.
+description: En Rose Lane, al final oriental de la High Street de Oxford y junto al puente de Magdalen, se encuentra el Jardín Botánico de Oxford (Oxford Botanic Garden). Con 4.5★ en 5,774 reseñas, aquí tiene las opiniones de los visitantes, el horario y varios consejos.
 quickAnswer: El Jardín Botánico de Oxford (Oxford Botanic Garden) está en Rose Lane, al final oriental de la High Street y al lado del puente de Magdalen. Es el jardín botánico más antiguo de Gran Bretaña y normalmente abre todos los días a las 10am. Cierra a las 4pm de noviembre a febrero, a las 5pm en marzo, abril, septiembre y octubre, y a las 6pm de mayo a agosto. Llegue a la hora de apertura, ya que de 10am a 11am es la hora más tranquila y las tardes de fin de semana, a partir del mediodía, son las más concurridas.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Jardín Botánico de Oxford?

@@ -320,7 +320,7 @@
   "result": null
  },
  "seoul-seoul-forest-park": {
-  "bodyHash": "210877179168",
+  "bodyHash": "a926b9e4fbc3",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T19:16:13.174Z",
   "result": null
@@ -921,7 +921,7 @@
   "result": null
  },
  "okinawa-ocean-expo-park": {
-  "bodyHash": "9dd6b681c1f3",
+  "bodyHash": "70ef04cada52",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T17:00:47.783Z",
   "result": null
@@ -1210,7 +1210,7 @@
   }
  },
  "koh-chang-mu-ko-chang-national-park": {
-  "bodyHash": "b2244c3ecc89",
+  "bodyHash": "4005ed708d11",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-12T20:55:30.979Z",
   "result": null
@@ -1569,7 +1569,7 @@
   "result": null
  },
  "can-tho-ninh-kieu-wharf": {
-  "bodyHash": "e239142dc097",
+  "bodyHash": "6e52bf2ff354",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T08:59:22.967Z",
   "result": null
@@ -1948,7 +1948,7 @@
   "result": null
  },
  "genting-highlands-chin-swee-caves-temple": {
-  "bodyHash": "b9772e2e2aa1",
+  "bodyHash": "fa0b7aab81cd",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-17T20:56:03.687Z",
   "result": {
@@ -2305,7 +2305,7 @@
   "result": null
  },
  "kota-kinabalu-atkinson-clock-tower": {
-  "bodyHash": "f1215d7128b1",
+  "bodyHash": "7c1050633b39",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T08:59:22.967Z",
   "result": null
@@ -2933,7 +2933,7 @@
   "result": null
  },
  "toulouse-basilique-saint-sernin-de-toulouse": {
-  "bodyHash": "582f440c5117",
+  "bodyHash": "2e4e5cb04f2d",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T08:59:22.967Z",
   "result": null
@@ -2990,7 +2990,7 @@
   "result": null
  },
  "guangzhou-yuexiu-park": {
-  "bodyHash": "67154c461e53",
+  "bodyHash": "0dbf7d654312",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-19T20:59:20.735Z",
   "result": null
@@ -3470,7 +3470,7 @@
   "result": null
  },
  "milan-parco-sempione": {
-  "bodyHash": "f569e1a310b6",
+  "bodyHash": "125aa6b3f6cd",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T20:22:30.269Z",
   "result": null
@@ -4600,7 +4600,7 @@
   "result": null
  },
  "dubai-amr-diab-live-in-dubai": {
-  "bodyHash": "4ddd35f2ce17",
+  "bodyHash": "4153d8884a34",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-28T18:41:36.078Z",
   "result": null
@@ -5115,7 +5115,7 @@
   "result": null
  },
  "taiyuan-yingze-park": {
-  "bodyHash": "a797b50b488e",
+  "bodyHash": "e551855ad760",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T08:59:22.967Z",
   "result": null
@@ -5333,7 +5333,7 @@
   "result": null
  },
  "kochi-subhash-bose-park": {
-  "bodyHash": "ef5171436d78",
+  "bodyHash": "03d391e1c76c",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-14T18:40:34.519Z",
   "result": null
@@ -7640,7 +7640,7 @@
   }
  },
  "causeway-bay-tin-hau-temple-causeway-bay": {
-  "bodyHash": "bb44ef4c87cf",
+  "bodyHash": "e8b3128391d6",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-31T21:51:42.679Z",
   "result": null
@@ -7662,7 +7662,7 @@
   }
  },
  "genting-highlands-genting-skyworlds-theme-park": {
-  "bodyHash": "24a3804e4a94",
+  "bodyHash": "acf0fcc152ba",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-09-26T21:31:59.531Z",
   "result": null
@@ -7818,7 +7818,7 @@
   "result": null
  },
  "jurong-jurong-lake-gardens": {
-  "bodyHash": "356f60f65392",
+  "bodyHash": "c28c43526ac6",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T08:59:22.967Z",
   "result": null
@@ -11749,7 +11749,7 @@
   }
  },
  "hong-kong-vaundy-asia-arena-tour-horo-in-hong-kong": {
-  "bodyHash": "bf78c44e53df",
+  "bodyHash": "fcc78215c8a5",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-07T22:17:09.877Z",
   "result": {
@@ -15584,7 +15584,7 @@
   "result": null
  },
  "jakarta-kanye-west-jakarta": {
-  "bodyHash": "6d2d5f501b6d",
+  "bodyHash": "25553531caab",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-17T20:55:14.875Z",
   "result": {
@@ -15727,7 +15727,7 @@
   "result": null
  },
  "leicester-champion-of-champions-snooker": {
-  "bodyHash": "beb5ea4fd3cf",
+  "bodyHash": "268acd7bfced",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-21T18:42:38.758Z",
   "result": null
@@ -16102,7 +16102,7 @@
   }
  },
  "tashkent-e-techexpo-uzbekistan-2026": {
-  "bodyHash": "d38f2c54bb4f",
+  "bodyHash": "c8bf7a9dc5e9",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-10-17T20:55:23.428Z",
   "result": {
@@ -18015,7 +18015,7 @@
   "result": null
  },
  "denpasar-sanur-village-festival": {
-  "bodyHash": "8829f269874a",
+  "bodyHash": "191a9280a707",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-05T18:39:23.585Z",
   "result": null
@@ -22291,7 +22291,7 @@
   }
  },
  "siem-reap-tini-tinou-international-circus-festival": {
-  "bodyHash": "aa40904ad748",
+  "bodyHash": "3a6c84b2d270",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-05T18:39:24.030Z",
   "result": {
@@ -22408,7 +22408,7 @@
   }
  },
  "tashkent-mayot-tashkent-concert": {
-  "bodyHash": "06b17a1a8a96",
+  "bodyHash": "af106146f0db",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-05T18:39:24.258Z",
   "result": null
@@ -27870,7 +27870,7 @@
   "result": null
  },
  "pak-kret-stray-kids-world-tour-bangkok": {
-  "bodyHash": "70bf62b1bb58",
+  "bodyHash": "5ba2d5b15d8f",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-11-21T18:39:47.862Z",
   "result": null
@@ -28266,7 +28266,7 @@
   "result": null
  },
  "venice-doge-s-palace": {
-  "bodyHash": "664c4dcf58f4",
+  "bodyHash": "e189efbf2f49",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T03:14:35.601Z",
   "result": null
@@ -30053,7 +30053,7 @@
   "result": null
  },
  "shanghai-shanghai-tower": {
-  "bodyHash": "2b2fd915e110",
+  "bodyHash": "1a41a042ec37",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T17:00:47.783Z",
   "result": null
@@ -30857,7 +30857,7 @@
   }
  },
  "guadalajara-maraton-internacional-guadalajara": {
-  "bodyHash": "a12f46d73e14",
+  "bodyHash": "581021c571df",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-05T18:37:44.401Z",
   "result": null
@@ -33839,7 +33839,7 @@
   "result": null
  },
  "kuala-lumpur-merdeka-square": {
-  "bodyHash": "61d5f7aa87f3",
+  "bodyHash": "3c74f1f394da",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-12T18:40:35.179Z",
   "result": null
@@ -34429,7 +34429,7 @@
   }
  },
  "goyang-ilsan-lake-park": {
-  "bodyHash": "433513af4a2e",
+  "bodyHash": "96e60041384c",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T17:00:47.783Z",
   "result": null
@@ -35355,7 +35355,7 @@
   "result": null
  },
  "istanbul-fenerbahce-beko-vs-real-madrid-euroleague": {
-  "bodyHash": "9592ea4af174",
+  "bodyHash": "5debe8523f41",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-26T18:38:51.857Z",
   "result": null
@@ -35475,7 +35475,7 @@
   "result": null
  },
  "melbourne-melbourne-chinatown-lunar-new-year-festival": {
-  "bodyHash": "7dbb60a85dae",
+  "bodyHash": "deb22d177f3d",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-19T18:38:03.447Z",
   "result": {
@@ -37391,7 +37391,7 @@
   }
  },
  "bangkok-saladaeng": {
-  "bodyHash": "2131e752750e",
+  "bodyHash": "d186164b552c",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T20:22:30.269Z",
   "result": null
@@ -39772,7 +39772,7 @@
   }
  },
  "guadalajara-guadalayork-dance-festival": {
-  "bodyHash": "8cd7fe1c999e",
+  "bodyHash": "0d4baa8bc5f3",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-26T18:38:27.552Z",
   "result": null
@@ -40336,7 +40336,7 @@
   "result": null
  },
  "tokyo-tokyo-tower": {
-  "bodyHash": "5f0d42e79527",
+  "bodyHash": "9e33019e5317",
   "rules": "editor-v1-2026-08-17",
   "at": "2026-12-27T08:59:22.967Z",
   "result": null

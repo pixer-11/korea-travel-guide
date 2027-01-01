@@ -59,7 +59,7 @@ place:
 tags:
   - milan
   - park
-quickAnswer: Parco Sempione sits behind Sforza Castle in central Milan, open daily from 6am and free to enter. It closes at midnight from April to September and at 10pm from October to March. It's the city's largest and most-visited park, so weekends between 11am and 9pm get crowded fast; go before 11am or after 9pm for open lawn space. Budget 1-2 hours for a loop past the Arco della Pace and the Torre Branca.
+quickAnswer: Parco Sempione sits behind Sforza Castle in central Milan, open daily from 6am and free to enter. It closes at midnight from April to September and at 10pm from October to March. It's the largest park in central Milan and a very popular one, so weekends between 11am and 9pm get crowded fast; go before 11am or after 9pm for open lawn space. Budget 1-2 hours for a loop past the Arco della Pace and the Torre Branca.
 faq:
   - q: What are the opening hours for Parco Sempione?
     a: The park opens daily from 6am to midnight from April to September and from 6am to 10pm from October to March.
@@ -73,7 +73,7 @@ faq:
     a: A full walking loop takes about an hour; add 30-60 minutes if you want to stop at the aquarium, Triennale, or climb Torre Branca.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 Parco Sempione is 38.6 hectares of landscaped green wedged between Sforza Castle and the Arco della Pace, laid out by Emilio Alemagna between 1888 and 1894 on former ducal hunting grounds and parade fields. It's the biggest park in central Milan and one of the most reviewed attractions in the city.
@@ -86,7 +86,7 @@ Along the way sit the park's landmarks:
 
 - **Torre Branca**, a 108.6-metre steel observation tower by Gio Ponti (1933), open on set days for city views (in winter, Wednesday and Friday to Sunday)
 - **Palazzo dell'Arte**, home to the Triennale design museum
-- **Civic Aquarium**, Italy's oldest surviving aquarium building, from the 1906 World Fair
+- **Civic Aquarium**, one of Europe's oldest aquariums, built for the 1906 World Fair
 - **Arena Civica**, a neoclassical amphitheater used for public events
 - An artificial lake with rowboats near the castle end
 

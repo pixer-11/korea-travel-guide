@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: leicester-champion-of-champions-snooker
-srcHash: 'c9f260342768'
+srcHash: 'e1cf104afe54'
 title: 斯诺克冠中冠赛：赛期、门票与场馆（莱斯特）
 description: 2026年斯诺克冠中冠赛由Matchroom Sport主办，日程为2026年11月9日至15日，比赛地点为莱斯特的莱斯特体育馆（Leicester Arena）。
 quickAnswer: 2026年斯诺克冠中冠赛由Matchroom Sport主办，日程为2026年11月9日至15日，比赛地点为莱斯特的莱斯特体育馆（Leicester Arena）。参赛的16名球员均在过去一年中赢得过重要头衔，比赛共进行七天。小组赛日逐步淘汰，最终决出四强，因此分量最重的对决都集中在收官周末。
@@ -67,7 +67,7 @@ faq:
 - **理查三世国王游客中心**（King Richard III Visitor Centre）讲述了这位国王遗骸的故事。遗骸于2012年在市内一处停车场下被发现，发掘现场本身也对外展示。
 - **莱斯特大教堂**（Leicester Cathedral）就在游客中心对面，内有理查三世重新安葬后的陵墓。
 - **国家航天中心**（National Space Centre）位于市中心以北，高耸的火箭塔一眼就能认出。
-- **莱斯特市场**（Leicester Market）是英国规模最大的有顶露天市场之一，离海克罗斯（Highcross）的购物区也很近。
+- **莱斯特市场**（Leicester Market）有700多年历史。为了翻修旧址，露天摊位于2023年11月迁到谷物交易所（Corn Exchange）后面的绿龙广场（Green Dragon Square），离海克罗斯（Highcross）的购物区也很近。
 
 2026年的赛期还多了一份惊喜。那一年的排灯节恰逢十一月初，而莱斯特贝尔格雷夫路（Belgrave Road）一带的庆祝活动，是印度以外规模最大的之一。这条街人称"黄金一英里"（Golden Mile），全年都开满印度甜品店和餐馆，场次前后来这里吃饭再合适不过。
 

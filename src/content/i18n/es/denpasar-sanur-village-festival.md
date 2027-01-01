@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: denpasar-sanur-village-festival
-srcHash: 'ab96a2a3e158'
+srcHash: 'bb08f1205eb1'
 title: 'Sanur Village Festival: fechas, entradas y lugar (Denpasar)'
 description: El Sanur Village Festival (Sanfest) de 2026 estaba previsto para noviembre de 2026 en la playa de Mertasari, en Sanur, en la costa sudeste de Denpasar (Bali).
 quickAnswer: El Sanur Village Festival (Sanfest) de 2026 estaba previsto para noviembre de 2026 en la playa de Mertasari (Mertasari Beach), en Sanur, en la costa sudeste de Denpasar (Bali). El programa giraba en torno al vuelo de cometas tradicionales, las regatas de canoas con balancín, los espectáculos balineses y un bazar gastronómico instalado sobre la arena. De la venta de entradas y del programa diario se encargaba la organización del festival.
@@ -46,7 +46,7 @@ Muchos de los que se alojan en el centro de Sanur prescinden por completo de la 
 En los alrededores, para antes o después:
 
 - **Museum Le Mayeur**, en la playa de Sanur, que fue la casa del pintor belga Adrien-Jean Le Mayeur.
-- **Prasasti Blanjong**, un pilar de piedra grabado en el año 914 d. C.; es la inscripción fechada más antigua de Bali.
+- **Prasasti Blanjong**, un pilar de piedra grabado en el año 914 d. C.; es una de las inscripciones fechadas más antiguas de Bali.
 - **Puerto de Sanur (Sanur Harbour)**, de donde zarpan las lanchas rápidas hacia Nusa Lembongan y Nusa Penida.
 
 ## Pagos, comida y normas de conducta en la playa

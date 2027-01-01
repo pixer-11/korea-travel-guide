@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: milan-galleria-vittorio-emanuele-ii
-srcHash: '8b363641a2fb'
+srcHash: '0f2e3530569f'
 title: 'Galleria Vittorio Emanuele II: Guía de viaje de Milán (4,7★)'
 description: 'La Galleria Vittorio Emanuele II es la gran galería milanesa del siglo XIX con techo de cristal que une la Piazza del Duomo con la Piazza della Scala: entrada gratuita, abierta 24 horas, y mejor vista entre las 7 y las 9 de la mañana, antes de que lleguen los grupos turísticos y los compradores. 4,7★ (117.804 reseñas). Qué dicen los visitantes, horarios y consejos.'
 quickAnswer: 'La Galleria Vittorio Emanuele II es la gran galería milanesa del siglo XIX con techo de cristal que une la Piazza del Duomo con la Piazza della Scala: entrada gratuita, abierta 24 horas, y mejor vista entre las 7 y las 9 de la mañana, antes de que lleguen los grupos turísticos y los compradores. Vale la pena ir por los suelos de mosaico, el techo de hierro y cristal, y un café en Camparino, no para ir de compras a buen precio. Calcula entre 20 y 30 minutos para mirar hacia arriba y alrededor, más si lo combinas con el Duomo, justo al lado.'
@@ -22,7 +22,7 @@ faq:
 
 Sales del Duomo, con los ojos entrecerrados por la luz que rebota en el mármol blanco de la catedral, y a tu derecha hay una entrada abovedada que parece casi la puerta de una estación de tren de otro siglo. La atraviesas y todo el ambiente cambia: se alza sobre ti una imponente galería en forma de cruz, de hierro y cristal, con cuatro plantas de piedra ocre y ventanas arqueadas, y en el centro, justo bajo la cúpula de cristal, un octógono de suelo de mosaico con los escudos de armas de Turín, Florencia, Roma y Milán trazados en piedra.
 
-Esta es la Galleria Vittorio Emanuele II, construida entre las décadas de 1860 y 1870 y nombrada así en honor al primer rey de Italia. A menudo se la llama el centro comercial en funcionamiento más antiguo del mundo, aunque "centro comercial" no le hace justicia a lo que en realidad es una pieza arquitectónica que, de paso, alberga tiendas como Prada y Louis Vuitton.
+Esta es la Galleria Vittorio Emanuele II, construida entre las décadas de 1860 y 1870 y nombrada así en honor al primer rey de Italia. A menudo se la llama el centro comercial en funcionamiento más antiguo de Italia, aunque "centro comercial" no le hace justicia a lo que en realidad es una pieza arquitectónica que, de paso, alberga tiendas como Prada y Louis Vuitton.
 
 ## Qué verás en realidad
 

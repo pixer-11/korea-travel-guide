@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-nancy-ajram-live-in-dubai
-srcHash: 'a416ca76b42a'
+srcHash: 'd6640d8fad76'
 title: 'Nancy Ajram en concierto en Dubái: fechas, entradas y recinto (Dubái)'
 description: La estrella libanesa del pop Nancy Ajram encabezaba un concierto en Dubái anunciado para el 24 de octubre de 2026 en el Coca-Cola Arena, en City Walk (Dubái, Emiratos Árabes Unidos).
 quickAnswer: El concierto de Nancy Ajram en Dubái tenía fecha el 24 de octubre de 2026 en el Coca-Cola Arena. Según el cartel, la estrella libanesa del pop iba a dedicar una velada completa a su repertorio de pop árabe. El recinto se encuentra en Za'abeel Road, dentro de City Walk. Desde el centro de la ciudad (Downtown Dubai) se llega en poco tiempo en taxi o en el metro de Dubái.
@@ -28,7 +28,7 @@ Se trataba de un concierto en pabellón con un solo escenario y zonas tanto de a
 
 ## El Coca-Cola Arena y cómo llegar
 
-El Coca-Cola Arena se encuentra dentro de City Walk, sobre Za'abeel Road, en el mismo distrito que Wafi y a un paso de Downtown Dubai y del Burj Khalifa. Es el mayor pabellón cubierto de los Emiratos Árabes Unidos y acoge con frecuencia giras de pop, R&B y espectáculos de humor.
+El Coca-Cola Arena se encuentra dentro de City Walk, sobre Za'abeel Road, en el mismo distrito que Wafi y a un paso de Downtown Dubai y del Burj Khalifa. Es uno de los mayores pabellones cubiertos de los Emiratos Árabes Unidos y acoge con frecuencia giras de pop, R&B y espectáculos de humor.
 
 - **En metro:** la estación más cercana es Burj Khalifa/Dubai Mall, en la Línea Roja; desde allí se continúa en taxi o con un paseo de unos 15-20 minutos por City Walk.
 - **En taxi o vehículo con conductor:** desde Downtown Dubai, Business Bay o Jumeirah, el trayecto suele durar entre 10 y 15 minutos fuera de las horas punta.

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: toulouse-basilique-saint-sernin-de-toulouse
-srcHash: 'dc9490d66e15'
+srcHash: '84a2268dde6a'
 title: 'Basílica de Saint-Sernin de Toulouse: guía de viaje (4.7★)'
-description: 'Cerca del Capitolio de Toulouse, la Basílica de Saint-Sernin es la iglesia románica más grande de Europa que aún se conserva en pie y alberga reliquias de 128 santos. 4.7★ (16.023 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Cerca del Capitolio de Toulouse, la Basílica de Saint-Sernin es la iglesia románica más grande de Europa que aún se conserva en pie y alberga reliquias de 128 santos. Abre todos los días a las 8:30 y cierra a las 18:00 de octubre a mayo y a las 19:00 de junio a septiembre. Conviene ir de lunes a sábado entre las 9:00 y las 10:00, la franja más tranquila, ya que la afluencia aumenta enseguida y los fines de semana sigue siendo muy alta desde las 11:00 hasta el cierre.
+description: 'Cerca del Capitolio de Toulouse, la Basílica de Saint-Sernin es una de las iglesias románicas más grandes que se conservan en pie en Europa y alberga reliquias de 128 santos. 4.7★ (16.023 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: Cerca del Capitolio de Toulouse, la Basílica de Saint-Sernin es una de las iglesias románicas más grandes que se conservan en pie en Europa y alberga reliquias de 128 santos. Abre todos los días a las 8:30 y cierra a las 18:00 de octubre a mayo y a las 19:00 de junio a septiembre. Conviene ir de lunes a sábado entre las 9:00 y las 10:00, la franja más tranquila, ya que la afluencia aumenta enseguida y los fines de semana sigue siendo muy alta desde las 11:00 hasta el cierre.
 faq:
   - q: ¿Cuál es el horario de la Basílica de Saint-Sernin?
     a: La basílica abre todos los días a las 8:30 y cierra a las 18:00 de octubre a mayo y a las 19:00 de junio a septiembre. No se puede visitar durante los oficios religiosos. La cripta y el deambulatorio abren de 10:00 a 17:30, con horario ampliado hasta las 18:30 de junio a septiembre. Los domingos abren de 13:00 a 17:00.
@@ -22,7 +22,7 @@ faq:
 
 A Saint-Sernin se viene por su escala. Nada en Toulouse prepara al visitante para la longitud descomunal de la basílica, con sus 115 metros de ladrillo rosado y bóvedas de piedra. Se construyó para encauzar el paso de los peregrinos medievales rumbo a Santiago de Compostela.
 
-Es la iglesia románica más grande que sigue en pie en Europa, y se nota. El campanario octogonal, escalonado como un pastel de bodas hecho de ladrillo y piedra, se distingue desde calles enteras de distancia y se ha convertido en uno de los puntos de referencia del perfil urbano de la ciudad.
+Es una de las iglesias románicas más grandes que siguen en pie en Europa, y se nota. El campanario octogonal, escalonado como un pastel de bodas hecho de ladrillo y piedra, se distingue desde calles enteras de distancia y se ha convertido en uno de los puntos de referencia del perfil urbano de la ciudad.
 
 ## Qué se puede ver en el interior
 

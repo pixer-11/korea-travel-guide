@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué pescado puedo encontrar en la carta?
     a: En octubre de 2026, la edición de Oriente Medio de Condé Nast Traveller destacó el hammour asado con hinojo, salsa de ajo y lima makrut. La carta cambia con las estaciones.
   - q: ¿Cuánto tiempo conviene dejar para el postre?
-    a: Según la edición de Oriente Medio de Condé Nast Traveller, la magdalena grande de pistacho para compartir tarda unos 30 minutos en prepararse. Si tiene que salir a una hora determinada, pregunte cuánto tarda al pedirlo.
+    a: Según publicó en octubre de 2026 la edición de Oriente Medio de Condé Nast Traveller, la magdalena grande de pistacho para compartir tardaba unos 30 minutos en prepararse. Si tiene que salir a una hora determinada, pregunte cuánto tarda al pedirlo.
 ---
 
 En Isabel Mayfair hay dos formas de comer a mediodía. Seis días a la semana se ofrece el servicio habitual de comida y el domingo tiene su propio programa. El local de The Galleria, en Abu Dabi, es el primero que el restaurante londinense abre fuera del Reino Unido.

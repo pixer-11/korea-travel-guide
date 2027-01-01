@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: hsinchu-leofoo-village-theme-park
-srcHash: '1350b66352aa'
+srcHash: '71a5cb08910a'
 title: 'Leofoo Village Theme Park: Guía de viaje de Hsinchu (4,6★)'
-description: 'Leofoo Village Theme Park, en el municipio de Guanxi, condado de Hsinchu, es el parque temático más grande de Taiwán, dividido en seis zonas temáticas que van de Arabia al Viejo Oeste, con un safari africano como atracción estrella. 4,6★ (58.697 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: Leofoo Village Theme Park, en el municipio de Guanxi, condado de Hsinchu, es el parque temático más grande de Taiwán, dividido en seis zonas temáticas que van de Arabia al Viejo Oeste, con un safari africano como atracción estrella. El horario habitual es de 9:00 a 17:00 y puede ampliarse en verano, durante el Año Nuevo lunar y en festivos especiales. Es un lugar muy concurrido, así que conviene llegar a la apertura y subirse primero a las atracciones más populares.
+description: 'Leofoo Village Theme Park, en el municipio de Guanxi, condado de Hsinchu, es uno de los parques temáticos más grandes de Taiwán, dividido en seis zonas temáticas que van de Arabia al Viejo Oeste, con un safari africano como atracción estrella. 4,6★ (58.697 reseñas): qué dicen los visitantes, horarios y consejos.'
+quickAnswer: Leofoo Village Theme Park, en el municipio de Guanxi, condado de Hsinchu, es uno de los parques temáticos más grandes de Taiwán, dividido en seis zonas temáticas que van de Arabia al Viejo Oeste, con un safari africano como atracción estrella. El horario habitual es de 9:00 a 17:00 y puede ampliarse en verano, durante el Año Nuevo lunar y en festivos especiales. Es un lugar muy concurrido, así que conviene llegar a la apertura y subirse primero a las atracciones más populares.
 faq:
   - q: ¿Cómo se llega a Leofoo Village Theme Park desde Hsinchu?
     a: Se puede tomar un autobús lanzadera desde la estación de alta velocidad de Hsinchu (Hsinchu HSR Station) o ir en auto por la autopista nacional 3; no existe una línea de tren directa hasta el parque, y quienes conduzcan encontrarán estacionamiento en el propio recinto.

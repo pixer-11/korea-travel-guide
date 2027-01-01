@@ -89,7 +89,7 @@ faq:
     a: Yes, it sits just below Genting on the old hill road, so most visitors stop here in the morning before heading up to the resort's rides, casinos, and cable car.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -101,7 +101,7 @@ The setting does the heavy lifting. Mist rolls through the surrounding hills for
 
 The temple sits just off Exit 68 near Genting Sempah, on the old road up to Genting Highlands, in Bentong, Pahang. Most visitors stop here on the way up to or down from the resort, travelling by rental car, taxi or Grab.
 
-If you're already staying at Genting, some hotel tour desks and taxi drivers can add it as a short detour rather than a standalone trip. There's no dedicated public bus route directly to the temple gate, but you can take the Genting Highlands Premium Outlets Cable Car from the resort or Awana to Chin Swee Station. Escalators lead straight to the temple grounds. The cable car doesn't run on its maintenance days (January 18–22 in 2027).
+If you're already staying at Genting, some hotel tour desks and taxi drivers can add it as a short detour rather than a standalone trip. There's no dedicated public bus route directly to the temple gate, but you can take the Awana SkyWay cable car from the resort or Awana to Chin Swee Station. Escalators lead straight to the temple grounds. The cable car doesn't run on its maintenance days (January 18–22 in 2027).
 
 ## What to see
 

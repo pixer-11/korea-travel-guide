@@ -91,14 +91,14 @@ faq:
     a: The Duomo di Milano and its rooftop terraces are right at one end, and Teatro alla Scala opera house is a two-minute walk at the other end of the arcade.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
 You come out of the Duomo, blinking in the light off the cathedral's white marble, and there's this arched entrance to your right that looks almost like a train station gate from another century. Walk through it and the whole mood changes: a soaring cross-shaped arcade of iron and glass rises above you, four storeys of ochre stonework and arched windows, and at the center, directly under the glass dome, an octagon of mosaic floor with the coats of arms of Turin, Florence, Rome and Milan laid out in stone.
 
-This is the Galleria Vittorio Emanuele II, built in the 1860s-70s and named for Italy's first king, and it's often called the world's oldest active shopping mall, though "mall" undersells what's really an architectural showpiece that happens to have Prada and Louis Vuitton in it.
+This is the Galleria Vittorio Emanuele II, built in the 1860s-70s and named for Italy's first king, and it's often called Italy's oldest active shopping mall, though "mall" undersells what's really an architectural showpiece that happens to have Prada and Louis Vuitton in it.
 
 ## What you'll actually see
 

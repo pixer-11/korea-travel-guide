@@ -37,7 +37,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-02'
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
 
 ## Three days of prams, toys and baby formula
@@ -87,7 +87,7 @@ Exhibitors deal with the organiser directly for stand space, shipping and build-
 
 ## Around Yunusobod after the show
 
-The venue's northern location puts several sights close by. The **Tashkent TV Tower** rises a short taxi ride to the west, and it is the tallest structure in Central Asia. Next to it are the **Tashkent Botanical Garden** and the **Japanese Garden**, although both are low season in December.
+The venue's northern location puts several sights close by. The **Tashkent TV Tower** rises a short taxi ride to the west, and it is the tallest tower in Central Asia. Next to it are the **Tashkent Botanical Garden** and the **Japanese Garden**, although both are low season in December.
 
 For dinner, many visitors head back toward the centre. Plov is the dish to order, and the **Central Asian Plov Centre** (Besh Qozon), near the TV Tower, cooks it in enormous cauldrons. It is traditionally a lunchtime meal. For an evening walk, people go to **Amir Temur Square** and the old Soviet-era **Broadway** (Sayilgoh Street).
 

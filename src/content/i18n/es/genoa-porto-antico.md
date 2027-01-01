@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: genoa-porto-antico
-srcHash: 'b718593bd011'
+srcHash: 'e1e58982b177'
 title: 'Porto Antico: Guía de viaje de Génova (4,5★)'
-description: El Porto Antico es el viejo puerto revitalizado de Génova, sede del segundo acuario más grande de Europa, el elevador panorámico Bigo y un paseo marítimo bordeado de palmeras.
-quickAnswer: El Porto Antico es el viejo puerto revitalizado de Génova, sede del segundo acuario más grande de Europa, el elevador panorámico Bigo y un paseo marítimo bordeado de palmeras. Permanece abierto las 24 horas, aunque el acuario y los museos tienen horarios diurnos que conviene consultar con antelación. Las mañanas de fin de semana entre las 7:00 y las 9:00 son las más tranquilas; conviene evitar el tramo de 14:00 a 23:00 los sábados y domingos, cuando la afluencia alcanza su punto máximo.
+description: El Porto Antico es el viejo puerto revitalizado de Génova, sede del acuario más grande de Italia, el elevador panorámico Bigo y un paseo marítimo bordeado de palmeras.
+quickAnswer: El Porto Antico es el viejo puerto revitalizado de Génova, sede del acuario más grande de Italia, el elevador panorámico Bigo y un paseo marítimo bordeado de palmeras. Permanece abierto las 24 horas, aunque el acuario y los museos tienen horarios diurnos que conviene consultar con antelación. Las mañanas de fin de semana entre las 7:00 y las 9:00 son las más tranquilas; conviene evitar el tramo de 14:00 a 23:00 los sábados y domingos, cuando la afluencia alcanza su punto máximo.
 faq:
   - q: ¿Cuánto tiempo hay que dedicarle al Porto Antico?
     a: 'Conviene reservar al menos medio día: de dos a tres horas solo para el acuario, más el tiempo para el elevador Bigo, el Galata Museo del Mare y el paseo marítimo.'

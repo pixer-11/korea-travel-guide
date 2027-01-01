@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-tokyo-tower
-srcHash: 'debf256b4019'
+srcHash: '1539d571814c'
 title: 'Torre de Tokio: Guía de viaje'
 description: La Torre de Tokio, en el distrito de Shibakoen (Minato City), se disfruta mejor en una tarde despejada, para ver cómo el atardecer se funde con el perfil nocturno de la ciudad desde el Main Deck (150 m) o desde el más caro Top Deck (250 m).
 quickAnswer: La Torre de Tokio, en el distrito de Shibakoen (Minato City), se disfruta mejor en una tarde despejada, para ver cómo el atardecer se funde con el perfil nocturno de la ciudad desde el Main Deck (150 m) o desde el más caro Top Deck (250 m). Reserva entre 60 y 90 minutos para la visita, calcula unos 5 minutos a pie desde la estación de Akabanebashi o entre 6 y 8 minutos desde la de Onarimon y compra las entradas al Top Deck online con antelación para evitar parte de la fila. Más que por la eficiencia, vale la pena por la silueta inspirada en la Torre Eiffel y por el encanto retro y sin pretensiones que la distingue de la más moderna Tokyo Skytree.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-La Torre de Tokio (Tokyo Tower) vigila la ciudad desde 1958, cuando se construyó como torre de radiodifusión y llegó a ser, brevemente, la estructura más alta de Japón. Con 333 metros de altura, pintada en "blanco Tokyo Tower" y naranja internacional (una combinación de colores exigida por la normativa de aviación), es una prima visual evidente de la Torre Eiffel: patas más esbeltas, pero la misma era de optimismo en celosía de acero.
+La Torre de Tokio (Tokyo Tower) vigila la ciudad desde 1958, cuando se construyó como torre de radiodifusión. Fue la torre más alta de Japón hasta que la superó la Tokyo Skytree. Con 333 metros de altura, pintada en "blanco Tokyo Tower" y naranja internacional (una combinación de colores exigida por la normativa de aviación), es una prima visual evidente de la Torre Eiffel: patas más esbeltas, pero la misma era de optimismo en celosía de acero.
 
 A diferencia del más moderno y comercialmente pulido Tokyo Skytree, al otro lado de la ciudad, la Torre de Tokio se siente como un ícono de mediados de siglo con el que Tokio creció, más que como una máquina turística construida a propósito. Con una calificación de 4.5 sobre casi 100,000 reseñas, sigue siendo uno de los monumentos más queridos de la ciudad, apreciado tanto por su atmósfera retro y el marco que ofrece del skyline (el Monte Fuji es visible en los días despejados de invierno) como por las vistas en sí.
 

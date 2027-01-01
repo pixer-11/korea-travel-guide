@@ -36,7 +36,7 @@ faq:
     a: Riverside Market, New Regent Street, the Avon River promenade, Cathedral Square and the Margaret Mahy Family Playground are all within an easy walk. Hagley Park and the Botanic Gardens are on the western edge of the central city.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
 ## The fixture at a glance
 
@@ -57,7 +57,7 @@ Te Kaha is the replacement. It was built on cleared land in the rebuilt east of 
 
 ## Te Kaha: a stadium with a sky-lit roof
 
-The roof is the defining feature. Te Kaha has a fully covered, translucent roof over the seating and pitch, which makes it New Zealand's largest roofed stadium. Daylight comes through, and Canterbury's weather stays out.
+The roof is the defining feature. Te Kaha has a fully covered, translucent roof over the seating and pitch, like Forsyth Barr Stadium in Dunedin. Daylight comes through, and Canterbury's weather stays out.
 
 That matters in mid-November. Late spring in Christchurch can bring a warm, gusty nor'wester one day and a cold southerly change the next. Under the roof, wind and rain stay off the seats and the pitch, so a wind-blown match is far less likely here than at an open ground. Only the walk to and from the stadium is exposed.
 

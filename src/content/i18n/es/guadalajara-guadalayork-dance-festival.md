@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guadalajara-guadalayork-dance-festival
-srcHash: 'af597a148c7e'
+srcHash: '97d32625e36e'
 title: 'Festival de Baile Guadalayork en Guadalajara: fechas, entradas y sede'
 description: Las fechas de la edición de 2027 del Festival de Baile Guadalayork son del 27 al 31 de enero. Los cinco días transcurren en el HMB Hotel Guadalajara.
 quickAnswer: Las fechas de la edición de 2027 del Festival de Baile Guadalayork (Guadalayork Dance Festival) son del 27 al 31 de enero, en Guadalajara. Los cinco días tienen como sede el HMB Hotel Guadalajara. Su programa combina talleres de salsa, bachata, zouk y baile afrocubano con fiestas sociales por la noche. Los organizadores publican en sus propios canales los pases, las entradas y el horario de clases.
@@ -18,7 +18,7 @@ faq:
     a: El principal atractivo diurno es el Centro Histórico, con la Catedral y el Hospicio Cabañas y sus murales de Orozco. Tlaquepaque es conocido por su artesanía y por los mariachis de El Parián, mientras que la Avenida Chapultepec es la calle de referencia para tomar algo y cenar. Los platos típicos de la ciudad son la torta ahogada y la birria.
 ---
 
-Un festival de baile dentro de un hotel no se vive igual que uno en una discoteca. En el ascensor, en el vestíbulo y en el comedor del desayuno uno se cruza con las mismas caras con las que estuvo girando la noche anterior. Así funciona Guadalayork: cinco días de baile latino bajo un mismo techo en Guadalajara, la segunda ciudad de México y capital de Jalisco.
+Un festival de baile dentro de un hotel no se vive igual que uno en una discoteca. En el ascensor, en el vestíbulo y en el comedor del desayuno uno se cruza con las mismas caras con las que estuvo girando la noche anterior. Así funciona Guadalayork: cinco días de baile latino bajo un mismo techo en Guadalajara, capital de Jalisco.
 
 El nombre ya deja ver el carácter del evento. Funde Guadalajara con Nueva York, y los salseros suelen interpretarlo como un guiño a la salsa al estilo neoyorquino. El propio festival se define como un evento en crecimiento. En la práctica, eso se traduce en un programa con clases de día y baile social de noche, repartido en cuatro estilos en lugar de uno solo.
 

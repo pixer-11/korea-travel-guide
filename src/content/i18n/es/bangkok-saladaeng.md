@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bangkok-saladaeng
-srcHash: '927a335a498c'
+srcHash: '7e0896d2b964'
 title: The NORM en Bangkok
 description: The NORM es un club social y bar en la azotea, ubicado en el piso 42 de la torre de oficinas Dusit Central Park en Bangkok.
 quickAnswer: The NORM es un club social y bar en la azotea, ubicado en el piso 42 de la torre de oficinas Dusit Central Park en Bangkok. Se divide en cuatro zonas temáticas con vistas al perfil urbano y reúne más de 100 piezas de mobiliario Fritz Hansen. Es un lugar con fuerte impronta de diseño, abierto todos los días desde las 17:00, y lo mejor es ir en una noche entre semana, cuando el ambiente es más tranquilo. Conviene reservar con antelación y vestir de manera smart-casual.
@@ -56,4 +56,4 @@ Los locales suelen referirse a la zona por su nombre de estación de BTS, Sala D
 
 ## Qué visitar cerca
 
-Lumpini Park, justo enfrente sobre Rama IV Road, es el espacio verde central más grande de Bangkok y un buen contrapunto para el día: una caminata matutina o un paseo en bote de pedales por el lago antes de una noche en The NORM forman una combinación natural. Los puestos de comida callejera de Silom Road y el mercado nocturno de Patpong quedan a poca distancia caminando por Silom Road, como contraste sencillo y económico frente al brillo de la torre.
+Lumpini Park, justo enfrente sobre Rama IV Road, es uno de los mayores parques del centro de Bangkok y un buen contrapunto para el día: una caminata matutina o un paseo en bote de pedales por el lago antes de una noche en The NORM forman una combinación natural. Los puestos de comida callejera de Silom Road y el mercado nocturno de Patpong quedan a poca distancia caminando por Silom Road, como contraste sencillo y económico frente al brillo de la torre.

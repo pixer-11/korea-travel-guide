@@ -22,7 +22,7 @@ Al cruzar una sencilla puerta de madera que se abre desde el camino principal de
 
 ## Por qué este jardín, y por qué ahora
 
-Construido en 1985, este es un auténtico jardín japonés de estilo *karesansui* combinado con estanques, no un parque floral de estilo occidental. Se encuentra dentro del mucho más amplio Ohori Park, que a su vez fue construido alrededor de un antiguo foso del Castillo de Fukuoka.
+Este es un auténtico jardín japonés de estilo *karesansui* combinado con estanques, no un parque floral de estilo occidental. Se encuentra dentro del mucho más amplio Ohori Park, que a su vez fue construido alrededor de un antiguo foso del Castillo de Fukuoka.
 
 Precisamente ese contraste es lo interesante. En un momento estás junto a un amplio lago público con corredores y botes de pedales, y al siguiente te encuentras dentro de un jardín amurallado concebido para la contemplación tranquila.
 

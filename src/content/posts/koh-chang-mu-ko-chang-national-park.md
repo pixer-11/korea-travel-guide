@@ -80,12 +80,12 @@ faq:
       busiest windows.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Mu Ko Chang Is Worth the Trip
 
-Most of Koh Chang, Thailand's second-largest island, actually sits inside this national park boundary. That means the jungle ridge running down its spine, the waterfalls tumbling off it, and the reefs scattered around 40-plus smaller islands nearby are all protected under one designation.
+Most of Koh Chang, Thailand's third-largest island, actually sits inside this national park boundary. That means the jungle ridge running down its spine, the waterfalls tumbling off it, and the reefs scattered around 40-plus smaller islands nearby are all protected under one designation.
 
 You feel the scale of it the moment the ferry from the mainland pulls in at Ao Sapparot or Dan Kao pier. Forested hills rise almost straight out of the Gulf of Thailand, with strips of white sand tucked into the coves below.
 

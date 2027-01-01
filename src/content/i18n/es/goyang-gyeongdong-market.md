@@ -39,8 +39,7 @@ Algunas cosas que no hay que perderse:
 - **Ginseng y productos de ginseng rojo**, en rodajas, entero o embotellado como extracto
 - **Granos y frutos secos tostados**, vendidos a cucharadas, ideales para picar mientras se camina
 - **Anchoas y algas secas**, apiladas en cajas abiertas
-- **Un plato de kalguksu (sopa de fideos cortados a cuchillo)** en alguno de los puestos de comida del mercado
-- **Bindaetteok (tortitas de judía mungo)**, chisporroteando en planchas cerca de las entradas
+- **Puestos de comida callejera**, con tentempiés calientes cerca de las entradas del mercado
 - **Starbucks Gyeongdong 1960**, una cafetería en el antiguo cine del mercado, donde las gradas siguen mirando al escenario
 
 No hay que esperar carteles impecables ni menús en inglés por todas partes. Parte de la gracia está en señalar lo que huele bien y, si el idioma se convierte en un obstáculo, preguntar el precio con los dedos.

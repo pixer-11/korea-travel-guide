@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-kinderexpo-uzbekistan-2026
-srcHash: '1a6f02b76e75'
+srcHash: '96e518713438'
 title: 'KinderExpo Uzbekistan 2026: fechas, entradas y recinto (Taskent)'
 description: Las fechas de KinderExpo Uzbekistan 2026 son del 9 al 11 de diciembre de 2026, en el recinto Uzexpocentre de la avenida Amir Temur, en Taskent.
 quickAnswer: Las fechas de KinderExpo Uzbekistan 2026 son del 9 al 11 de diciembre de 2026, y su sede es Uzexpocentre, en la avenida Amir Temur de Taskent. Se trata de una feria comercial internacional dedicada a los productos de maternidad e infancia. Para llegar en metro, la parada más cercana es Bodomzor, en la línea Yunusobod. La mayoría de los visitantes profesionales recorren todos los pabellones en una jornada completa y vuelven un segundo día para sus reuniones.
@@ -65,7 +65,7 @@ Los expositores tratan directamente con el organizador todo lo relativo al espac
 
 ## Yunusobod y alrededores después de la feria
 
-Gracias a la ubicación del recinto, en el norte, varios lugares de interés quedan muy cerca. A un corto trayecto en taxi hacia el oeste se alza la **Torre de Televisión de Taskent**, la estructura más alta de Asia Central. Junto a ella están el **Jardín Botánico de Taskent** y el **Jardín Japonés**, si bien en diciembre ambos se encuentran en temporada baja.
+Gracias a la ubicación del recinto, en el norte, varios lugares de interés quedan muy cerca. A un corto trayecto en taxi hacia el oeste se alza la **Torre de Televisión de Taskent**, la torre más alta de Asia Central. Junto a ella están el **Jardín Botánico de Taskent** y el **Jardín Japonés**, si bien en diciembre ambos se encuentran en temporada baja.
 
 Para cenar, muchos visitantes vuelven hacia el centro. El plato que no hay que dejar de pedir es el plov, y en el **Centro del Plov de Asia Central** (Besh Qozon), cerca de la Torre de Televisión, lo preparan en calderos enormes. Por tradición, se toma a mediodía. Para un paseo nocturno, la gente acude a la **plaza Amir Temur** y al antiguo **Broadway** de la época soviética (calle Sayilgoh).
 

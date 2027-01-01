@@ -3,7 +3,7 @@ lang: es
 slug: paris-pantheon
 srcHash: '24e96a65ff9d'
 title: 'Panteón de París: guía de viaje (4.6★)'
-description: En lo alto del Barrio Latino, sobre la Plaza del Panteón (Place du Panthéon) del distrito 5 de París, se alza el Panteón. Con 4.6★ y 69,926 reseñas, aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
+description: En lo alto del Barrio Latino, sobre la Plaza del Panteón (Place du Panthéon) del distrito 5 de París, se alza el Panteón. Con 4.6★ y 71,397 reseñas, aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En lo alto del Barrio Latino, sobre la Plaza del Panteón (Place du Panthéon) del distrito 5 de París, se alza el Panteón. Abre de 10:00 a 18:30 de abril a septiembre y de 10:00 a 18:00 de octubre a marzo, salvo el primer lunes laborable de cada mes, cuando abre a mediodía. Los días en que abre a las 10:00, la hora más tranquila es de 10:00 a 11:00. Conviene evitar los sábados y domingos de 13:00 a 18:00, cuando se concentra la mayor afluencia. Para recorrer la nave, ver el péndulo de Foucault y bajar a la cripta donde reposan Voltaire, Victor Hugo y Marie Curie, calcule unos 90 minutos.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Panteón?

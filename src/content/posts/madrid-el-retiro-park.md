@@ -79,10 +79,10 @@ faq:
     a: Yes, the park itself is free, and so are the exhibitions in the Palacio de Velázquez. Only extras like rowboat rentals carry a cost.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
 
-Madrid's biggest park doesn't hide from you. It runs for 350 acres along the eastern edge of the old city, bordered by the Prado Museum on one side and a grid of 19th-century apartment blocks on the other, and on any given afternoon it looks like half the city has walked over to sit in it.
+Madrid's best-loved park doesn't hide from you. It runs for 350 acres along the eastern edge of the old city, bordered by the Prado Museum on one side and a grid of 19th-century apartment blocks on the other, and on any given afternoon it looks like half the city has walked over to sit in it.
 
 That's not a knock. El Retiro was a royal garden for three centuries before it opened to the public in 1868, and it still has the bones of something built for kings: long straight promenades, a rectangular boating lake with a semicircular colonnade behind it, and enough statuary that you could spend a whole visit just reading plaques.
 

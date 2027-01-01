@@ -3,7 +3,7 @@ lang: es
 slug: arequipa-santa-catalina-monastery
 srcHash: '8aeaa8486566'
 title: 'Monasterio de Santa Catalina: guía de viaje de Arequipa (4.7★)'
-description: El Monasterio de Santa Catalina se encuentra en Santa Catalina 301, en el centro histórico de Arequipa y a pocos pasos al norte de la Plaza de Armas. Tiene una valoración de 4.7★ con 10,618 reseñas. Aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
+description: El Monasterio de Santa Catalina se encuentra en Santa Catalina 301, en el centro histórico de Arequipa y a pocos pasos al norte de la Plaza de Armas. Tiene una valoración de 4.7★ con 10,620 reseñas. Aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: El Monasterio de Santa Catalina se encuentra en Santa Catalina 301, en pleno centro histórico de Arequipa y a pocos pasos al norte de la Plaza de Armas. Este convento dominico del siglo XVI funciona como una pequeña ciudad amurallada, y para recorrerlo con calma hacen falta entre dos y tres horas. Para una visita completa, vaya de 9am a 10am cualquier día de apertura. Para un recorrido breve, vaya de 4pm a 5pm los fines de semana. Evite los fines de semana entre el mediodía y las 2pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Monasterio de Santa Catalina?

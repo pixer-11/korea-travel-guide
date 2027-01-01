@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: causeway-bay-tin-hau-temple-causeway-bay
-srcHash: '1a5867da6af3'
+srcHash: 'b43e614cf292'
 title: 'Templo de Tin Hau: Guía de Viaje de Causeway Bay (4.0★)'
 description: 'El templo de Tin Hau está en Tin Hau Temple Road, a poca distancia a pie del bullicio comercial de Causeway Bay. 4.0★ (330 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El templo de Tin Hau está en Tin Hau Temple Road, a poca distancia a pie del bullicio comercial de Causeway Bay. El momento de mayor calma es entre las 9:00 y las 10:00, antes de que el humo del incienso se espese y lleguen los visitantes del fin de semana entre las 11:00 y las 15:00. Basta con 20-30 minutos, ya que se trata de un pequeño santuario de barrio y no de un gran complejo.
@@ -52,7 +52,7 @@ El templo se anima a media mañana y hasta bien entrada la tarde, cuando coincid
 
 El templo de Tin Hau combina bien con un recorrido matutino más pausado antes de sumergirse en el ajetreo comercial de Causeway Bay.
 
-- Victoria Park: el parque más grande de Hong Kong, a un corto paseo hacia el oeste, ideal para sentarse en un banco y tomar un café después del templo.
+- Victoria Park: el parque más grande de la isla de Hong Kong, a un corto paseo hacia el oeste, ideal para sentarse en un banco y tomar un café después del templo.
 - La zona comercial de Causeway Bay: Times Square y los grandes almacenes SOGO, a diez minutos, para disfrutar el contraste entre lo antiguo y lo moderno.
 - Noon Day Gun: a un breve trayecto en taxi, un peculiar cañón de la era colonial que dispara todos los días al mediodía.
 

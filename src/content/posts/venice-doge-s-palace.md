@@ -61,7 +61,7 @@ faq:
     a: The Basilica di San Marco and its Campanile are steps away, and the Museo Correr sits on the opposite side of the same square, often covered by the same ticket.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -78,7 +78,7 @@ There's no metro in Venice, so water transport or walking are your only options,
 
 ## What to see inside
 
-Give yourself two to three hours minimum. The route takes you up the Golden Staircase into the Doge's private apartments, then into the institutional rooms: the Sala del Collegio, the Sala del Senato, and the vast Sala del Maggior Consiglio, whose ceiling holds Tintoretto's "Paradiso," reputedly one of the largest oil paintings in the world. From there the route crosses the enclosed Bridge of Sighs into the Prigioni Nuove, the old prison cells, where the barred windows and narrow stone corridors make the earlier opulence feel deliberately staged.
+Give yourself two to three hours minimum. The route takes you up the Golden Staircase into the Doge's private apartments, then into the institutional rooms: the Sala del Collegio, the Sala del Senato, and the vast Sala del Maggior Consiglio, where Tintoretto's "Paradiso," reputedly one of the largest oil paintings in the world, covers the wall behind the doge's throne. From there the route crosses the enclosed Bridge of Sighs into the Prigioni Nuove, the old prison cells, where the barred windows and narrow stone corridors make the earlier opulence feel deliberately staged.
 
 If you want more, the Secret Itineraries tour (book separately, in advance) takes you through the interrogation rooms and the cramped attic cells where Casanova was once held.
 
@@ -90,7 +90,7 @@ Mornings right at opening tend to be calmest. Arrive as close to 9am as you can 
 
 Buy your ticket online in advance and choose a timed entry slot, this alone cuts your wait at the door from potentially an hour to almost nothing, and it's how anyone who visits Venice regularly handles the major sights. Note that the Doge's Palace ticket is usually bundled with the Museo Correr and other Piazza San Marco museums under the "Museums of St Mark's Square" pass, so check what's included before buying a standalone ticket.
 
-Payment inside is card-friendly, but keep some cash for the small kiosks and cafés on the square itself. The single biggest mistake visitors make is treating this as a quick photo-stop between the Basilica and lunch, the palace rewards a slow pace, especially in the Sala del Maggior Consiglio, where craning your neck at the ceiling for a few extra minutes reveals details in the Tintoretto that a rushed glance misses entirely.
+Payment inside is card-friendly, but keep some cash for the small kiosks and cafés on the square itself. The single biggest mistake visitors make is treating this as a quick photo-stop between the Basilica and lunch, the palace rewards a slow pace, especially in the Sala del Maggior Consiglio, where a few extra minutes in front of the Tintoretto reveal details that a rushed glance misses entirely.
 
 Dress code is casual here (unlike the Basilica next door, which enforces covered shoulders and knees), but do keep voices low in the state rooms. They're still functioning as a serious historical archive, not just a photo backdrop.
 

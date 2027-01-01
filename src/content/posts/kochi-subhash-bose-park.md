@@ -63,51 +63,32 @@ place:
 tags:
   - kochi
   - park
-quickAnswer: >-
-  Subhash Bose Park sits on Marine Drive in Kochi, right along the Kochi
-  backwaters, and it's the easiest lakefront stop for a walk between boat-jetty
-  errands. Go early (6-9am) for a walk with joggers and boat traffic on the
-  water, or on a weekend between 11am and 2pm if you want the lawns to yourself,
-  since afternoons after 2pm get crowded fast. It's free to enter, gated, and
-  open daily except a slightly later Sunday start.
+quickAnswer: Subhash Bose Park sits on Marine Drive in Kochi, right along the Kochi backwaters, and it's the easiest lakefront stop for a walk between boat-jetty errands. Go early (6-9am) for a walk with joggers and boat traffic on the water, or on a Sunday between 11am and 2pm if you want the lawns to yourself, since weekend afternoons after 2pm get crowded fast. It's free to enter and gated, and it shuts at 9am until 2pm, or until 11am on Sundays.
 faq:
   - q: Is there an entry fee for Subhash Bose Park?
-    a: >-
-      No, entry is free, though the park is gated and only accessible during its
-      posted opening hours.
+    a: No, entry is free, though the park is gated and only accessible during its posted opening hours.
   - q: What are the opening hours?
-    a: >-
-      Monday to Saturday it's open 6:00-9:00am and again 2:00-8:30pm. Sunday it
-      opens 6:00-9:00am, closes, then reopens 11:00am-8:30pm, later than other
-      days.
+    a: Monday to Saturday it's open 6:00-9:00am and again 2:00-8:30pm. Sunday it opens 6:00-9:00am, closes, then reopens 11:00am-8:30pm, three hours earlier than on other days.
   - q: When is the quietest time to visit?
-    a: >-
-      Sunday between 11am and 2pm is the calmest window. Avoid weekend
-      afternoons after 2pm, when it gets busiest and stays crowded until around
-      8pm.
+    a: Sunday between 11am and 2pm is the calmest window. Avoid weekend afternoons after 2pm, when it gets busiest and stays crowded until around 8pm.
   - q: How long should I plan to spend here?
-    a: >-
-      Most visitors spend 20-40 minutes, treating it as one stop on a longer
-      Marine Drive walk rather than a full outing on its own.
+    a: Most visitors spend 20-40 minutes, treating it as one stop on a longer Marine Drive walk rather than a full outing on its own.
   - q: What's nearby if I want to extend the visit?
-    a: >-
-      The Marine Drive walkway and boat jetty for backwater ferries and cruises
-      are both within easy walking distance, along with views toward Willingdon
-      Island.
+    a: The Marine Drive walkway and boat jetty for backwater ferries and cruises are both within easy walking distance, along with views toward Willingdon Island.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-18'
+updatedDate: '2027-01-02'
 ---
 
 Marine Drive in Kochi is basically a long promenade with the backwaters on one side and a wall of apartment towers and hotels on the other, and Subhash Bose Park is the green pocket where that promenade widens out into actual lawn. It's not a big park by park standards, but it's positioned exactly where you want it: a flat, walkable stretch of grass and paved paths with the water right there, boats moving across it, and benches angled so you're facing the view rather than the traffic behind you.
 
-The draw isn't dramatic scenery so much as function. This is where Kochi comes to sit still for twenty minutes. Office workers cut through on lunch breaks, families bring toddlers to the playground section in the evening, and a fair number of visitors just want a bench with a backwater view that doesn't involve paying for a houseboat.
+The draw isn't dramatic scenery so much as function. This is where Kochi comes to sit still for twenty minutes. Families bring toddlers to the playground section in the evening, and a fair number of visitors just want a bench with a backwater view that doesn't involve paying for a houseboat.
 
 ## Getting there and getting in
 
 The park fronts Park Avenue on Marine Drive, an easy walk from the Marine Drive walkway and close to the boat jetty used for backwater ferries and cruises. If you're coming from Ernakulam town, most auto-rickshaws and cab drivers know it by name since it's a fixed local landmark rather than an obscure address.
 
-There's no entry fee, but the gates do control access, so you can't just wander in whenever. Hours run 6:00-9:00am and 2:00-8:30pm Monday through Saturday, with Sunday opening slightly later at 11:00am (after the same early 6-9am slot) and running to 8:30pm. That midday gap is worth planning around: turning up at noon on a weekday means a locked gate, not a quiet lawn.
+There's no entry fee, but the gates do control access, so you can't just wander in whenever. Hours run 6:00-9:00am and 2:00-8:30pm Monday through Saturday, with the gates reopening earlier on Sunday, at 11:00am (after the same early 6-9am slot), and closing at 8:30pm. That midday gap is worth planning around: turning up at noon on a weekday means a locked gate, not a quiet lawn.
 
 ## When to go if you want space
 
@@ -127,7 +108,7 @@ Locals treat these benches as a low-key evening ritual rather than a scenic phot
 
 Away from the water side, the park has a children's play area and open lawns that see toddlers, badminton-style games, and family groups spreading out mats in the evening. It's a genuinely functional neighbourhood park in this sense, not a landscaped showpiece, and the grass shows the wear of daily use rather than looking manicured for tourists.
 
-If you're travelling with kids, the 2pm Sunday opening onward or any weekday evening slot works best, since the playground gets real use once the after-school and after-work crowd shows up.
+If you're travelling with kids, Sunday from 2pm onward or any weekday evening slot works best, since the playground gets real use once the after-school and after-work crowd shows up.
 
 ## Fitting it into a Marine Drive walk
 
@@ -141,7 +122,7 @@ A few things that make the visit smoother:
 
 - Carry small cash for tea, snacks, or fruit from vendors near the gates; card payment isn't the norm for this kind of street-side stall.
 - The park is gated and closes fully between 9am and 2pm on weekdays and Saturdays, so don't plan a midday visit.
-- Sundays open later (11am rather than 2pm) after the early slot, so the schedule shifts slightly from the rest of the week.
+- On Sundays the gates reopen at 11am rather than 2pm, so the midday closure is shorter than on the rest of the week.
 - Footwear that's fine for flat paved paths and grass is all you need; there's no uneven terrain to worry about.
 - If travelling with kids, evenings after 4pm tend to have the most other children around for the playground.
 

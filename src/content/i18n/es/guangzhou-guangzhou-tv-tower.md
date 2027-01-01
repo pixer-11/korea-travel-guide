@@ -4,7 +4,7 @@ slug: guangzhou-guangzhou-tv-tower
 srcHash: 'a73c4e652ac2'
 title: 'Torre de Guangzhou (Canton Tower): Guía de viaje (4,7★)'
 description: La Torre de Guangzhou se alza en la orilla sur del río de las Perlas, con un mirador al aire libre a 488 metros. A qué hora subir y dónde ver las luces. 4,7★.
-quickAnswer: La Torre de Guangzhou (Canton Tower) se alza en la orilla sur del río de las Perlas, en el distrito de Haizhu. Mide 604 metros con la antena y se puede subir hasta una plataforma al aire libre a 488 metros. Abre todos los días de 9:30 a 22:30, con última entrada a las 22:00. Se llega con la línea 3 del metro o la línea APM, estación Canton Tower. Lo mejor es subir una hora antes de la puesta de sol, para ver la ciudad de día y después iluminada. La visita lleva unas dos horas, algo más con las atracciones de la azotea.
+quickAnswer: La Torre de Guangzhou (Canton Tower) se alza en la orilla sur del río de las Perlas, en el distrito de Haizhu. Mide 604 metros con la antena y se puede subir hasta una plataforma al aire libre a 488 metros. Abre todos los días de 9:30 a 22:30, con última entrada a las 22:00, aunque la plataforma de 488 metros abre a las 10:00, y los lunes a mediodía o más tarde. Se llega con la línea 3 del metro o la línea APM, estación Canton Tower. Lo mejor es subir una hora antes de la puesta de sol, para ver la ciudad de día y después iluminada. La visita lleva unas dos horas, algo más con las atracciones de la azotea.
 faq:
   - q: ¿Cómo se llega a la Torre de Guangzhou?
     a: Con la línea 3 del metro o la línea APM hasta la estación Canton Tower (广州塔站), que sale junto a la torre.

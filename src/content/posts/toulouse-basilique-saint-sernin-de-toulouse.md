@@ -1,6 +1,6 @@
 ---
 title: 'Basilique Saint-Sernin de Toulouse: Travel Guide (4.7★)'
-description: Basilique Saint-Sernin, near Toulouse's Capitole, is Europe's largest surviving Romanesque church and holds relics of 128 saints. 4.7★ (16,023 reviews). What visitors say, hours, and tips.
+description: Basilique Saint-Sernin, near Toulouse's Capitole, is one of Europe's largest surviving Romanesque churches and holds relics of 128 saints. 4.7★ (16,023 reviews). What visitors say, hours, and tips.
 country: France
 region: Toulouse
 category: hidden-gem
@@ -52,7 +52,7 @@ place:
 tags:
   - toulouse
   - hidden gem
-quickAnswer: Basilique Saint-Sernin, near Toulouse's Capitole, is Europe's largest surviving Romanesque church and holds relics of 128 saints. It's open daily from 8:30am, until 6pm from October to May and until 7pm from June to September. Go between 9am and 10am Monday to Saturday, the quietest window, since crowds build fast and stay heavy from 11am until closing on weekends.
+quickAnswer: Basilique Saint-Sernin, near Toulouse's Capitole, is one of Europe's largest surviving Romanesque churches and holds relics of 128 saints. It's open daily from 8:30am, until 6pm from October to May and until 7pm from June to September. Go between 9am and 10am Monday to Saturday, the quietest window, since crowds build fast and stay heavy from 11am until closing on weekends.
 faq:
   - q: What are the opening hours for Basilique Saint-Sernin?
     a: The basilica is open every day from 8:30am, until 6pm from October to May and until 7pm from June to September. It can't be visited during services. The crypt and ambulatory open from 10am to 5:30pm, until 6:30pm from June to September, and from 1pm to 5pm on Sundays.
@@ -66,13 +66,13 @@ faq:
     a: The basilica itself is generally free to enter, but the crypt with its relics typically charges a modest fee. Confirm current pricing at the door since it can change.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
 You come to Saint-Sernin for scale. Nothing else in Toulouse prepares you for the sheer length of the basilica, 115 metres of pink brick and stone vaulting, built to funnel medieval pilgrims toward Santiago de Compostela.
 
-It's the largest Romanesque church still standing in Europe, and it shows. The octagonal bell tower, tiered like a wedding cake in brick and stone, is visible from streets away and has become one of the skyline markers of the city.
+It's one of the largest Romanesque churches still standing in Europe, and it shows. The octagonal bell tower, tiered like a wedding cake in brick and stone, is visible from streets away and has become one of the skyline markers of the city.
 
 ## What you'll see inside
 

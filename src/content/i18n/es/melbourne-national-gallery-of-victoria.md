@@ -3,7 +3,7 @@ lang: es
 slug: melbourne-national-gallery-of-victoria
 srcHash: '3731d0be6b51'
 title: 'Galería Nacional de Victoria (National Gallery of Victoria): guía de viaje de Melbourne (4.7★)'
-description: La Galería Nacional de Victoria se encuentra en St Kilda Road, en el barrio de Southbank (Melbourne). Desde la estación de Flinders Street se llega en unos 10 minutos a pie hacia el sur, cruzando el puente Princes. Tiene una valoración de 4.7★ con 26,244 reseñas. Aquí encontrará las opiniones de los visitantes, el horario y varios consejos.
+description: La Galería Nacional de Victoria se encuentra en St Kilda Road, en el barrio de Southbank (Melbourne). Desde la estación de Flinders Street se llega en unos 10 minutos a pie hacia el sur, cruzando el puente Princes. Tiene una valoración de 4.7★ con 26,308 reseñas. Aquí encontrará las opiniones de los visitantes, el horario y varios consejos.
 quickAnswer: La Galería Nacional de Victoria (National Gallery of Victoria) se encuentra en St Kilda Road, en el barrio de Southbank (Melbourne). Desde la estación de Flinders Street se llega en unos 10 minutos a pie hacia el sur, cruzando el puente Princes (Princes Bridge). Abre de 10am a 5pm todos los días excepto el día de Navidad. Entre semana hay poca gente durante todo el horario de apertura, así que conviene ir esos días. Los fines de semana, en cambio, la afluencia crece desde el mediodía hasta el cierre, por lo que es mejor no llegar más tarde de esa hora.
 faq:
   - q: ¿Cuándo hay menos gente en la Galería Nacional de Victoria?

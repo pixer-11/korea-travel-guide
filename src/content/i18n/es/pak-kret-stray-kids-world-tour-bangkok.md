@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pak-kret-stray-kids-world-tour-bangkok
-srcHash: '4cf76df9deaa'
+srcHash: '3c2de09fa106'
 title: 'Gira mundial de Stray Kids en Bangkok: fechas, entradas y recinto (Pak Kret)'
 description: La gira mundial de Stray Kids hace parada en Bangkok con dos noches, el 16 y el 17 de enero de 2027, en el IMPACT Arena de Muang Thong Thani, en Pak Kret (Nonthaburi).
 quickAnswer: La gira mundial de Stray Kids llega a Bangkok con dos noches en el IMPACT Arena de Muang Thong Thani, en Pak Kret (Nonthaburi), el 16 y el 17 de enero de 2027. El recinto se encuentra en el extremo norte de Bangkok, cerca del aeropuerto de Don Mueang. La mayoría de los fans llega en la línea rosa del MRT (MRT Pink Line) o en taxi por la avenida Chaeng Watthana (Chaeng Watthana Road).
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuándo son los conciertos de Stray Kids en Bangkok?
     a: Son dos noches, el 16 y el 17 de enero de 2027, en el IMPACT Arena de Muang Thong Thani, en Pak Kret.
   - q: ¿Cómo se llega al IMPACT Arena desde el centro de Bangkok?
-    a: Hay que tomar la línea rosa del MRT (MRT Pink Line) hasta la estación Muang Thong Thani (PK10) y hacer allí transbordo a la prolongación de Muang Thong Thani. Esta línea enlaza con el BTS en Wat Phra Sri Mahathat y con la línea morada en Nonthaburi Civic Center. La otra alternativa es un taxi o un Grab, aunque en noches de concierto el tráfico suele alargar el trayecto a más de una hora.
+    a: Hay que tomar la línea rosa del MRT (MRT Pink Line) hasta la estación Muang Thong Thani (PK10) y hacer allí transbordo al ramal hasta Impact Muang Thong Thani (MT01), unida al complejo por una pasarela. La línea rosa enlaza con el BTS en Wat Phra Sri Mahathat y con la línea morada en Nonthaburi Civic Center. La otra alternativa es un taxi o un Grab, aunque en noches de concierto el tráfico suele alargar el trayecto a más de una hora.
   - q: ¿Dónde suelen alojarse los fans?
     a: Muchos se alojan en el Novotel Bangkok IMPACT o en apartamentos de alquiler dentro de Muang Thong Thani para poder ir andando al pabellón. Otros prefieren el centro de Bangkok y se desplazan hasta allí para el concierto.
   - q: ¿Hace falta un documento de identidad para entrar?
@@ -28,7 +28,7 @@ El pabellón no está en el centro de Bangkok, sino en Muang Thong Thani, un dis
 
 El trayecto lleva más tiempo del que sugiere el mapa. Desde Sukhumvit o Siam, el viaje en coche supera a menudo la hora cuando se forman atascos en la autopista y en la avenida Chaeng Watthana (Chaeng Watthana Road). En noches de concierto, el tráfico empeora todavía más.
 
-- **Línea rosa del MRT (MRT Pink Line):** este monorraíl recorre la avenida Chaeng Watthana. En la estación Muang Thong Thani (PK10) hay que hacer transbordo a la prolongación de Muang Thong Thani. En Wat Phra Sri Mahathat enlaza con el BTS, y en Nonthaburi Civic Center, con la línea morada del MRT (MRT Purple Line).
+- **Línea rosa del MRT (MRT Pink Line):** este monorraíl recorre la avenida Chaeng Watthana. En la estación Muang Thong Thani (PK10) hay que hacer transbordo al ramal hasta Impact Muang Thong Thani (MT01), unida al complejo por una pasarela. En Wat Phra Sri Mahathat enlaza con el BTS, y en Nonthaburi Civic Center, con la línea morada del MRT (MRT Purple Line).
 - **Taxi o Grab:** a la ida no plantea problemas. Al terminar el concierto, en cambio, las recogidas en torno al pabellón se colapsan, por lo que muchos fans caminan primero hasta la avenida Chaeng Watthana.
 - **Desde el aeropuerto de Don Mueang:** queda a poca distancia en coche hacia el este, algo muy práctico para quienes llegan en vuelos de aerolíneas regionales.
 

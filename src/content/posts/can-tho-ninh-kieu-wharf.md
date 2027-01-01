@@ -88,13 +88,13 @@ faq:
       weekends.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
 Ninh Kieu Wharf is where Can Tho meets its river. This curved boardwalk along the Hau River has been the city's civic front porch for over a century, and it still works that way, locals jog here at dawn, families stroll after dinner, boat touts call out from the pier.
 
-You come here for the water, not for any single monument. The Mekong Delta's biggest tributary spreads out wide and brown in front of you, dotted with cargo boats and the low wooden hulls used for the floating markets upstream.
+You come here for the water, not for any single monument. The Hau River, one of the Mekong's two main branches in the delta, spreads out wide and brown in front of you, dotted with cargo boats and the low wooden hulls used for the floating markets upstream.
 
 ## Getting there
 

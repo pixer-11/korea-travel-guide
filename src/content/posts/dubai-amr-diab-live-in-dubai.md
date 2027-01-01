@@ -42,6 +42,7 @@ heroImage:
     'y': 15
     top: 2
     bottom: 28
+updatedDate: '2027-01-02'
 ---
 Amr Diab does not need much of an introduction across the Arab world, and Dubai has long been one of his most reliable stops outside Cairo. On November 7, 2026, he brings a full-scale production to Coca-Cola Arena, mixing the newer singles that keep him on regional radio with the decades-old tracks that made him a household name from the Gulf to the Maghreb.
 
@@ -53,7 +54,7 @@ Shows built for an artist at his level in this venue typically last around two h
 
 ## Coca-Cola Arena, the venue itself
 
-Coca-Cola Arena sits inside City Walk, one of Dubai's newer retail and dining districts, a few minutes' walk from the mall's main strip of restaurants and shops. It's the UAE's largest indoor, purpose-built arena, with a bowl configuration that holds general seating, tiered stands and premium floor sections depending on the show.
+Coca-Cola Arena sits inside City Walk, one of Dubai's newer retail and dining districts, a few minutes' walk from the mall's main strip of restaurants and shops. It's one of the UAE's largest indoor, purpose-built arenas, with a bowl configuration that holds general seating, tiered stands and premium floor sections depending on the show.
 
 - **Metro:** Business Bay Station on the Red Line, then a short taxi or rideshare into City Walk, since the station isn't a direct walk-in.
 - **By car:** City Walk has multiple paid parking structures; the closest levels fill fast on concert nights.

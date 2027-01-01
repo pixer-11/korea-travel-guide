@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: bangkok-saladaeng
-srcHash: '927a335a498c'
+srcHash: '7e0896d2b964'
 title: 曼谷The NORM全攻略
 description: The NORM是一家位于曼谷都喜中央公园（Dusit Central Park）办公塔楼42层的屋顶社交俱乐部兼酒吧，内部划分为四个主题分区，坐拥天际线景观，还陈列着100多件Fritz Hansen家具。
 quickAnswer: The NORM是一家位于曼谷都喜中央公园（Dusit Central Park）办公塔楼42层的屋顶社交俱乐部兼酒吧，内部划分为四个主题分区，坐拥天际线景观，还陈列着100多件Fritz Hansen家具。这里设计感十足，每天下午5:00起营业，想要清静一些，最好选在工作日夜晚前往。请提前预订，着装以商务休闲风为宜。
@@ -52,4 +52,4 @@ The NORM并非那种以一个吧台为中心、桌椅向外辐射的传统布局
 
 ## 顺路可以一起逛逛
 
-伦披尼公园就在Rama IV路对面，是曼谷市中心最大的绿地，白天来这里散步正好和夜晚的The NORM形成呼应。早上在湖边散步或划划脚踏船，晚上再去The NORM小酌，是很自然的行程搭配。Silom路上的街头小吃摊和帕蓬夜市（Patpong night market）沿着Silom路走不远即到，能让你在体验完塔楼的精致之后，感受一下接地气、低消费的另一面曼谷。
+伦披尼公园就在Rama IV路对面，是曼谷市中心最大的公园之一，白天来这里散步正好和夜晚的The NORM形成呼应。早上在湖边散步或划划脚踏船，晚上再去The NORM小酌，是很自然的行程搭配。Silom路上的街头小吃摊和帕蓬夜市（Patpong night market）沿着Silom路走不远即到，能让你在体验完塔楼的精致之后，感受一下接地气、低消费的另一面曼谷。

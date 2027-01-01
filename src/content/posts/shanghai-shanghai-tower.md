@@ -59,11 +59,11 @@ faq:
     a: The Oriental Pearl Tower and Shanghai World Financial Center are both within walking distance in Lujiazui, and a river ferry connects across to the Bund on the Puxi side.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
-At 632 metres, Shanghai Tower is the tallest building in China and the second-tallest habitable structure on Earth, and you feel that scale the moment you stand at its base and try to find the top with your neck craned all the way back. The twisting glass facade, nine cylindrical zones stacked and rotated as it rises, was engineered specifically to cut wind loads on a megatall tower, and from the street it reads less like a wall of glass than a slow-motion corkscrew of light.
+At 632 metres, Shanghai Tower is the tallest building in China and the third-tallest in the world, and you feel that scale the moment you stand at its base and try to find the top with your neck craned all the way back. The twisting glass facade, nine cylindrical zones stacked and rotated as it rises, was engineered specifically to cut wind loads on a megatall tower, and from the street it reads less like a wall of glass than a slow-motion corkscrew of light.
 
 Inside, the building holds two observation decks, restaurants, a boutique hotel occupying the upper floors, and a fitted-out atrium that developers call the "world's highest" of its kind. Close by stand the older Lujiazui towers (the Oriental Pearl Tower's pink spheres, the bottle-opener-shaped Shanghai World Financial Center), so the view isn't just about height. You see Shanghai's entire skyward ambition laid out in one frame.
 

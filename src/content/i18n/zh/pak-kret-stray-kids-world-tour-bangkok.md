@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: pak-kret-stray-kids-world-tour-bangkok
-srcHash: '4cf76df9deaa'
+srcHash: '3c2de09fa106'
 title: Stray Kids世界巡演曼谷站：日期、门票与场馆（巴革）
 description: Stray Kids世界巡演曼谷站共演两场，日期为2027年1月16日和17日，场馆为暖武里府巴革县（Pak Kret）蒙通他尼（Muang Thong Thani）的IMPACT Arena。
 quickAnswer: Stray Kids世界巡演曼谷站共演两场，日期为2027年1月16日和17日，场馆为暖武里府巴革县（Pak Kret）蒙通他尼（Muang Thong Thani）的IMPACT Arena。场馆位于曼谷北郊，离廊曼机场不远。大多数歌迷搭乘MRT粉红线前往，也有人沿Chaeng Watthana路打车过去。
@@ -9,7 +9,7 @@ faq:
   - q: Stray Kids曼谷站演唱会是哪天？
     a: 共演两晚，日期为2027年1月16日和17日，场馆为巴革县蒙通他尼的IMPACT Arena。
   - q: 从曼谷市中心怎么去IMPACT Arena？
-    a: 可搭乘MRT粉红线到蒙通他尼站（PK10），再换乘蒙通他尼延长线。粉红线在Wat Phra Sri Mahathat站与BTS换乘，在暖武里市政中心站（Nonthaburi Civic Center）与紫线换乘。也可以选择出租车或Grab，不过演出当晚交通拥堵，车程常常超过一小时。
+    a: 可搭乘MRT粉红线到蒙通他尼站（PK10），再换乘支线到Impact Muang Thong Thani站（MT01），车站有天桥连接园区。粉红线在Wat Phra Sri Mahathat站与BTS换乘，在暖武里市政中心站（Nonthaburi Civic Center）与紫线换乘。也可以选择出租车或Grab，不过演出当晚交通拥堵，车程常常超过一小时。
   - q: 歌迷一般住在哪里？
     a: 不少人住在曼谷IMPACT诺富特酒店（Novotel Bangkok IMPACT）或蒙通他尼区内的公寓短租，步行即可到达场馆；也有人住在曼谷市中心，再专程过来看演出。
   - q: 入场需要证件吗？
@@ -28,7 +28,7 @@ Stray Kids曼谷站在IMPACT Arena连演两场，日期为2027年1月16日和17�
 
 实际路程比地图上看起来要费时。从素坤逸或暹罗一带出发，一旦高速公路和Chaeng Watthana路堵起来，车程往往超过一小时，演出当晚还会更久。
 
-- **MRT粉红线**：这条单轨线路沿Chaeng Watthana路延伸。在蒙通他尼站（PK10）换乘蒙通他尼延长线。可在Wat Phra Sri Mahathat站换乘BTS，在暖武里市政中心站（Nonthaburi Civic Center）换乘MRT紫线。
+- **MRT粉红线**：这条单轨线路沿Chaeng Watthana路延伸。在蒙通他尼站（PK10）换乘支线，到Impact Muang Thong Thani站（MT01）下车，车站有天桥连接园区。可在Wat Phra Sri Mahathat站换乘BTS，在暖武里市政中心站（Nonthaburi Civic Center）换乘MRT紫线。
 - **出租车或Grab**：去程很方便。散场后场馆周边上车点会严重拥堵，因此不少歌迷先步行到Chaeng Watthana路再叫车。
 - **从廊曼机场出发**：机场在场馆以东，车程不远，搭乘区域航班飞来的歌迷因此相当便利。
 

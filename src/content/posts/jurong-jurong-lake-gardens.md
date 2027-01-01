@@ -1,6 +1,6 @@
 ---
 title: 'Jurong Lake Gardens: Travel Guide (4.6★)'
-description: Jurong Lake Gardens is Singapore's largest park outside the city centre, wrapped around Jurong Lake with a wetland boardwalk, playgrounds, a dog run and kayaking. 4.6★ (6,528 reviews). What visitors say, hours, and tips.
+description: Jurong Lake Gardens is Singapore's national garden in the heartlands, outside the city centre, wrapped around Jurong Lake with a wetland boardwalk, playgrounds, a dog run and kayaking. 4.6★ (6,528 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Jurong
 category: attraction
@@ -52,7 +52,7 @@ place:
 tags:
   - jurong
   - top attraction
-quickAnswer: Jurong Lake Gardens is Singapore's largest park outside the city centre, wrapped around Jurong Lake with a wetland boardwalk, playgrounds, a dog run and kayaking. Lakeside Garden is open 24 hours daily (the Chinese and Japanese Gardens open from 5.30am to midnight), so early morning before 8am is your best bet to beat the crowds. Stay out of the Grasslands and Neram Stream after dark. Weekends get busy from 8am to 10pm. Budget half a day, and wear closed shoes for the swamp forest boardwalk.
+quickAnswer: Jurong Lake Gardens is Singapore's national garden in the heartlands, outside the city centre, wrapped around Jurong Lake with a wetland boardwalk, playgrounds, a dog run and kayaking. Lakeside Garden is open 24 hours daily (the Chinese and Japanese Gardens open from 5.30am to midnight), so early morning before 8am is your best bet to beat the crowds. Stay out of the Grasslands and Neram Stream after dark. Weekends get busy from 8am to 10pm. Budget half a day, and wear closed shoes for the swamp forest boardwalk.
 faq:
   - q: How do I get to Jurong Lake Gardens without a car?
     a: Take the East-West Line MRT to Lakeside station, about 3 minutes' walk from the Lakeside Plaza entrance, or Chinese Garden station, about 5 minutes from Chinese Garden Bridge.
@@ -66,11 +66,11 @@ faq:
     a: Yes, the Chinese Garden and Japanese Garden are part of Jurong Lake Gardens too and are an easy add-on walk. Part of the Water Lily Garden in the Japanese Garden is closed and expected to reopen between April and June 2027.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why Jurong Lake Gardens is worth the trip out west
 
-You come here for space, the kind that's hard to find in central Singapore. This is the country's largest park outside downtown, built around the still, wide surface of Jurong Lake.
+You come here for space, the kind that's hard to find in central Singapore. This is the national garden in the heartlands, the residential towns outside downtown, built around the still, wide surface of Jurong Lake.
 
 Locals bring bikes, dogs and toddlers. You'll see all three within five minutes of walking in. Flying kites is not allowed.
 

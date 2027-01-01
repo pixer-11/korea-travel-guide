@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el horario del Monasterio Po Lin?
     a: El monasterio abre todos los días de 9:00 a 18:00. El teleférico suele funcionar de 10:00 a 18:00 entre semana y de 9:00 a 18:30 los fines de semana y festivos. Consulte el calendario de mantenimiento antes de viajar. En los días de revisión programada (del 12 al 15 de enero en 2027) no hay servicio de teleférico, aunque la aldea sigue abierta.
   - q: ¿Cuándo es el momento más tranquilo para visitarlo?
-    a: Entre semana suele haber menos gente de 9:00 a 11:00 y de 17:00 a 18:00. Los fines de semana, las horas más tranquilas son de 9:00 a 10:00 y de 17:00 a 18:00.
+    a: Entre semana suele haber menos gente de 9:00 a 11:00 y de 17:00 a 18:00. Los fines de semana, las horas más tranquilas son de 9:00 a 10:00 y de 17:00 a 18:00; conviene evitar la franja de 10:00 a 16:00, cuando coinciden los grupos organizados.
   - q: ¿Cómo llego al Monasterio Po Lin desde el centro de Hong Kong?
     a: Tome la línea Tung Chung del MTR hasta la estación de Tung Chung. Desde allí puede continuar en el teleférico Ngong Ping 360 o en el autobús 23.
   - q: ¿Cuánto tiempo debería dedicarle?

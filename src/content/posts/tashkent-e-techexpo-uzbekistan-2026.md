@@ -39,6 +39,7 @@ faq:
     a: The Japanese Garden and Tashkent TV Tower are next door. Amir Timur Square and Chorsu Bazaar are a short metro or taxi ride away.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## Three days of circuit boards on Amir Temur Avenue
@@ -90,7 +91,7 @@ The halls themselves are heated, so a jacket that comes off easily works better 
 You do not need to go far once the stands close.
 
 - **Japanese Garden:** next door, with ponds, bridges and paths for a quiet half hour.
-- **Tashkent TV Tower:** the tallest structure in Central Asia, with an observation deck when it is open.
+- **Tashkent TV Tower:** the tallest tower in Central Asia, with an observation deck when it is open.
 - **Amir Timur Square:** a short metro ride south, ringed by the Hotel Uzbekistan and the Amir Timur Museum.
 - **Chorsu Bazaar:** under its turquoise dome in the old city, the place for plov, non bread and dried fruit to take home.
 

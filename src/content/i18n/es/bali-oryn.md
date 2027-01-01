@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué llevan los cócteles?
     a: En agosto de 2026 la barra trabajaba con ginebra, ron y destilados de agave. Para dar aroma usaba, entre otros ingredientes, jengibre antorcha y madera de cafeto.
   - q: ¿Hay hora feliz?
-    a: En octubre de 2026 había hora feliz todos los días.
+    a: En octubre de 2026 había hora feliz todos los días de 17:00 a 19:00.
 ---
 
 En ORYn hay sitio para 75 comensales alrededor de una cocina donde se prepara la comida a fuego vivo. Los platos están pensados para compartir, desde el marisco a la leña hasta una costilla de gran tamaño. Tom y Bina Philip, responsables también de The Blue Door, abrieron este restaurante y coctelería en junio de 2026 en Jl. Monkey Forest, en el centro de Ubud.

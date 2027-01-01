@@ -44,7 +44,7 @@ updatedDate: '2027-01-02'
 
 ## One night in Senayan
 
-The date is October 24, 2026. American rapper Kanye West, who now goes by Ye, plays Gelora Bung Karno Main Stadium. Indonesia's largest stadium sits inside the GBK sports complex in Senayan, Central Jakarta.
+The date is October 24, 2026. American rapper Kanye West, who now goes by Ye, plays Gelora Bung Karno Main Stadium. One of Indonesia's largest stadiums, it sits inside the GBK sports complex in Senayan, Central Jakarta.
 
 The bowl opened for the 1962 Asian Games and was rebuilt for the 2018 edition. It now seats roughly 77,000. A steel ring roof covers the stands, but the pitch is open to the sky. That matters in October, when Jakarta's rainy season is starting.
 

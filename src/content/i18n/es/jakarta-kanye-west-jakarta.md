@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-kanye-west-jakarta
-srcHash: '19544e8d0382'
+srcHash: '07cdb1eec4e3'
 title: 'Kanye West en Yakarta: fechas, entradas y recinto (Yakarta)'
 description: El concierto de Kanye West en Yakarta estaba programado para el 24 de octubre de 2026 en el estadio principal Gelora Bung Karno, en Senayan (Yakarta Central). Las entradas se vendían en los canales oficiales del promotor.
 quickAnswer: El concierto de Kanye West en Yakarta estaba programado para el 24 de octubre de 2026 en el estadio principal Gelora Bung Karno, en Senayan (Yakarta Central). Las entradas se vendían en los canales oficiales del promotor. Para llegar, lo más sencillo era tomar el MRT Jakarta hasta la estación Istora Mandiri y recorrer después un breve tramo a pie por el complejo GBK.
@@ -20,7 +20,7 @@ faq:
 
 ## Una noche en Senayan
 
-La fecha anunciada era el 24 de octubre de 2026. Ese día, el rapero estadounidense Kanye West, que ahora se hace llamar Ye, tenía previsto actuar en el estadio principal Gelora Bung Karno. Es el mayor estadio de Indonesia y se encuentra dentro del complejo deportivo GBK de Senayan, en Yakarta Central.
+La fecha anunciada era el 24 de octubre de 2026. Ese día, el rapero estadounidense Kanye West, que ahora se hace llamar Ye, tenía previsto actuar en el estadio principal Gelora Bung Karno. Es uno de los mayores estadios de Indonesia y se encuentra dentro del complejo deportivo GBK de Senayan, en Yakarta Central.
 
 El recinto se inauguró con motivo de los Juegos Asiáticos de 1962 y se reconstruyó para la edición de 2018. Hoy tiene capacidad para unas 77.000 personas. Las gradas están protegidas por una cubierta anular de acero, mientras que el césped queda a cielo abierto. En octubre, cuando empieza la temporada de lluvias en Yakarta, este detalle no es menor.
 

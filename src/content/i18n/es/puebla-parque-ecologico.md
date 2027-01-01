@@ -3,7 +3,7 @@ lang: es
 slug: puebla-parque-ecologico
 srcHash: '157bb63914f2'
 title: 'Parque Ecológico: guía de viaje de Puebla (4.6★)'
-description: En la colonia Azcarate, sobre la Calle 24 Sur, el Parque Ecológico de Puebla ocupa 58 hectáreas con una ciclopista, canchas deportivas, juegos infantiles, dos lagos pequeños y el parque de naturaleza ArboTerra. Con 4.6★ y 30,216 reseñas, aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
+description: En la colonia Azcarate, sobre la Calle 24 Sur, el Parque Ecológico de Puebla ocupa 58 hectáreas con una ciclopista, canchas deportivas, juegos infantiles, dos lagos pequeños y el parque de naturaleza ArboTerra. Con 4.6★ y 30,275 reseñas, aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: En la colonia Azcarate, sobre la Calle 24 Sur, el Parque Ecológico de Puebla ocupa 58 hectáreas con una ciclopista, canchas deportivas, juegos infantiles, dos lagos pequeños y el parque de naturaleza ArboTerra. Abre todos los días de 6:00 AM a 9:00 PM. Si busca senderos tranquilos, vaya entre semana de 7am–9am; los fines de semana procure no llegar entre las 9am y las 7pm, que es cuando más gente hay.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Parque Ecológico?

@@ -37,9 +37,10 @@ faq:
     a: The Centro Histórico, with the Cathedral and Hospicio Cabañas and its Orozco murals, is the main daytime draw. Tlaquepaque is known for crafts and mariachi at El Parián, and Avenida Chapultepec is the go-to street for bars and dinner. Torta ahogada and birria are the local dishes.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
-A dance festival inside a hotel feels different from one in a club. The lift, the lobby and the breakfast room fill with the same faces you were spinning with the night before. That is the format of Guadalayork: five days of Latin dance under one roof in Guadalajara, Mexico's second city and the capital of Jalisco.
+A dance festival inside a hotel feels different from one in a club. The lift, the lobby and the breakfast room fill with the same faces you were spinning with the night before. That is the format of Guadalayork: five days of Latin dance under one roof in Guadalajara, the capital of Jalisco.
 
 The name gives the attitude away. It splices Guadalajara with New York, and salsa dancers tend to read that as a nod to New York-style salsa. The festival describes itself as growing. In practice that means a programme built around classes by day and social dancing by night, in four styles rather than one.
 

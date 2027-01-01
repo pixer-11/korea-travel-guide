@@ -3,7 +3,7 @@ lang: es
 slug: niagara-falls-table-rock-welcome-centre
 srcHash: 'd1b1555c7210'
 title: 'Table Rock Welcome Centre: guía de viaje de las cataratas del Niágara (4.6★)'
-description: Al borde mismo de las cataratas Horseshoe, en la Niagara River Parkway de Niagara Falls (Ontario), se encuentra el Table Rock Welcome Centre. Con una valoración de 4.6★ en 2,539 reseñas, aquí encontrará las opiniones de los visitantes, los horarios y consejos útiles.
+description: Al borde mismo de las cataratas Horseshoe, en la Niagara River Parkway de Niagara Falls (Ontario), se encuentra el Table Rock Welcome Centre. Con una valoración de 4.6★ en 2,541 reseñas, aquí encontrará las opiniones de los visitantes, los horarios y consejos útiles.
 quickAnswer: En la Niagara River Parkway de Niagara Falls (Ontario), justo al borde de las cataratas Horseshoe, se alza el Table Rock Welcome Centre. En tierra firme no hay otro lugar desde el que pueda acercarse más a las cataratas, y la atracción Journey Behind the Falls comienza dentro del propio edificio. A la barandilla exterior se puede acudir también a primera hora y ya entrada la noche, con el edificio cerrado. Este abre a las 9am y cierra entre las 4pm de pleno invierno y las 9pm del verano.
 faq:
   - q: ¿El Table Rock Welcome Centre está abierto por la noche?

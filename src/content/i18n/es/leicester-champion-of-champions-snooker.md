@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: leicester-champion-of-champions-snooker
-srcHash: 'c9f260342768'
+srcHash: 'e1cf104afe54'
 title: 'Champion of Champions de snooker: fechas, entradas y sede (Leicester)'
 description: Las fechas anunciadas para el Champion of Champions de snooker eran del 9 al 15 de noviembre de 2026, en el Leicester Arena de Leicester, con Matchroom Sport como organizador.
 quickAnswer: Las fechas anunciadas para el Champion of Champions de snooker eran del 9 al 15 de noviembre de 2026, en el Leicester Arena de Leicester, con Matchroom Sport como organizador. El torneo enfrenta durante siete días a dieciséis jugadores que han conquistado títulos importantes a lo largo del año anterior. Tras las jornadas de grupos solo quedan cuatro semifinalistas, de modo que los encuentros de mayor peso se concentran en el último fin de semana.
@@ -67,7 +67,7 @@ Leicester ofrece más de lo que la mayoría de los visitantes imagina, y buena p
 - **El King Richard III Visitor Centre** cuenta la historia de los restos del rey, hallados en 2012 bajo un aparcamiento de la ciudad. El propio lugar de la excavación puede visitarse.
 - **La catedral de Leicester (Leicester Cathedral)**, justo enfrente, alberga la tumba donde volvió a ser enterrado.
 - **El National Space Centre**, al norte del centro, se reconoce fácilmente por su alta torre en forma de cohete.
-- **El Leicester Market** es uno de los mayores mercados cubiertos al aire libre del país y está cerca de las tiendas de Highcross.
+- **El Leicester Market** tiene más de 700 años de historia. Sus puestos al aire libre se trasladaron en noviembre de 2023 a Green Dragon Square, detrás del Corn Exchange, para poder renovar el recinto antiguo, y está cerca de las tiendas de Highcross.
 
 Las fechas de 2026 tenían un aliciente añadido. Ese año, el Diwali caía a principios de noviembre, y las celebraciones de Leicester en Belgrave Road, la llamada Golden Mile (Milla de Oro), figuran entre las mayores que se organizan fuera de la India. Durante todo el año, la calle está repleta de dulcerías y restaurantes indios, lo que la convierte en el sitio idóneo para comer antes o después de una sesión.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taiyuan-yingze-park
-srcHash: 'fd26cc427ea1'
+srcHash: 'e27ee9c92fb1'
 title: 'Parque Yingze: Guía de viaje de Taiyuan'
 description: El parque Yingze se encuentra en Yingze Da Jie, en el distrito de Yingze, Taiyuan, a poca distancia en taxi o autobús al oeste del centro de la ciudad.
 quickAnswer: El parque Yingze se encuentra en Yingze Da Jie, en el distrito de Yingze, Taiyuan, a poca distancia en taxi o autobús al oeste del centro de la ciudad. Se trata de un gran parque público construido alrededor de un lago, más popular entre los habitantes locales para sus paseos matutinos que como parada en los circuitos turísticos. Los fines de semana, venga entre las 9:00 y las 11:00, ya que la mayor afluencia se concentra de 14:00 a 20:00.
@@ -20,7 +20,7 @@ faq:
 
 ## Qué encontrará dentro
 
-El parque Yingze es el más antiguo y más grande de Taiyuan entre los espacios públicos de la ciudad. Está construido alrededor de un lago central rodeado de senderos pavimentados. En los meses más cálidos funcionan botes de pedales sobre el lago. Caminos bordeados de sauces conectan varios jardines más pequeños, una sección de rocalla y amplios prados donde los residentes practican tai chi y baile con abanicos.
+El parque Yingze es uno de los parques urbanos más grandes de Taiyuan. Está construido alrededor de un lago central rodeado de senderos pavimentados. En los meses más cálidos funcionan botes de pedales sobre el lago. Caminos bordeados de sauces conectan varios jardines más pequeños, una sección de rocalla y amplios prados donde los residentes practican tai chi y baile con abanicos.
 
 El parque ocupa una extensión lo bastante grande como para que recorrerlo por completo, a paso normal, lleve entre 45 minutos y una hora. Pabellones y puentes interrumpen el circuito alrededor del lago, ofreciendo lugares donde detenerse a contemplar el agua. Por las mañanas se forman grupos que realizan rutinas de ejercicio cerca de las entradas; hacia el mediodía los senderos se despejan y solo quedan paseantes de perros y jubilados.
 

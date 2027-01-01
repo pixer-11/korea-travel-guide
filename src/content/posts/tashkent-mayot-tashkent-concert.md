@@ -41,9 +41,10 @@ faq:
   - q: Can I pay by card around the venue?
     a: Local Humo and Uzcard cards are accepted almost everywhere, and Visa and Mastercard are common but not universal. Small Uzbek som notes are useful at food stalls and kiosks.
   - q: What else is near Yunusabad?
-    a: The Tashkent Television Tower, Central Asia's tallest structure at 375 metres, stands at the district's southern edge. The white marble Minor Mosque on the Ankhor canal is close to Minor metro station.
+    a: The Tashkent Television Tower, Central Asia's tallest tower at 375 metres, stands at the district's southern edge. The white marble Minor Mosque on the Ankhor canal is close to Minor metro station.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## One November night in Yunusabad
 
@@ -85,7 +86,7 @@ Phones work as tickets, maps and taxi apps all at once, so a charged battery mat
 
 ## Making a day of the north side
 
-Yunusabad isn't only a place to sleep. The Tashkent Television Tower, at 375 metres the tallest structure in Central Asia, rises over the district's southern edge. Its observation level shows the whole flat grid of the city at once. Its opening hours vary through the year.
+Yunusabad isn't only a place to sleep. The Tashkent Television Tower, at 375 metres the tallest tower in Central Asia, rises over the district's southern edge. Its observation level shows the whole flat grid of the city at once. Its opening hours vary through the year.
 
 Close to Minor station, the Minor Mosque sits on the bank of the Ankhor canal. It opened in 2014, a white marble building with a pale blue dome. Visitors dress modestly, women cover their hair, and nobody walks in during prayer.
 

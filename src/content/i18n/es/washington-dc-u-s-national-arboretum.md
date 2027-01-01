@@ -3,7 +3,7 @@ lang: es
 slug: washington-dc-u-s-national-arboretum
 srcHash: '5502e3a6f577'
 title: 'Arboreto Nacional de EE. UU.: Guía de viaje de Washington DC'
-description: El Arboreto Nacional de EE. UU.
+description: El Arboreto Nacional de EE. UU. (U.S. National Arboretum), en 3501 New York Ave NE, en el noreste de Washington DC, es un jardín de investigación gratuito de 180 hectáreas, conocido por sus 22 columnas corintias rescatadas y por su Museo Nacional de Bonsái y Penjing.
 quickAnswer: El Arboreto Nacional de EE. UU. (U.S. National Arboretum), en 3501 New York Ave NE, en el noreste de DC, es un jardín de investigación gratuito de 180 hectáreas conocido sobre todo por sus 22 columnas corintias rescatadas y por su Museo Nacional de Bonsái y Penjing (National Bonsai & Penjing Museum), de primer nivel mundial. Reserva al menos dos o tres horas, idealmente una mañana entre semana, y ve en coche o en bicicleta, ya que las estaciones de Metro más cercanas quedan a 20-25 minutos a pie. Con una calificación de 4.7 sobre más de 6,000 reseñas, es realmente uno de los mejores planes gratuitos en Washington DC; eso sí, no esperes tenerlo para ti solo.
 faq:
   - q: ¿Es gratuito el Arboreto Nacional de EE. UU.?

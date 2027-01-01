@@ -1,6 +1,6 @@
 ---
 title: 'Yuexiu Park: Guangzhou Travel Guide (4.6★)'
-description: Yuexiu Park is Guangzhou's largest green space — a hilly sprawl of lakes, old city walls, and the landmark Five Rams statue, best explored on foot in the early morning. 4.6★ (1,135 reviews). What visitors say, hours, and tips.
+description: Yuexiu Park is one of central Guangzhou's largest parks — a hilly sprawl of lakes, old city walls, and the landmark Five Rams statue, best explored on foot in the early morning. 4.6★ (1,135 reviews). What visitors say, hours, and tips.
 country: China
 region: Guangzhou
 category: attraction
@@ -30,7 +30,7 @@ place:
 tags:
   - guangzhou
   - park
-quickAnswer: Yuexiu Park is Guangzhou's largest green space — a hilly sprawl of lakes, old city walls, and the landmark Five Rams statue, best explored on foot in the early morning. Give yourself two to three hours, enter near the Zhenhai Tower side if you want the museum (closed Mondays), and go before 9am to have the paths mostly to yourself. It's free to enter the park grounds, though the tower and museum inside charge separate admission.
+quickAnswer: Yuexiu Park is one of central Guangzhou's largest parks — a hilly sprawl of lakes, old city walls, and the landmark Five Rams statue, best explored on foot in the early morning. Give yourself two to three hours, enter near the Zhenhai Tower side if you want the museum (closed Mondays), and go before 9am to have the paths mostly to yourself. It's free to enter the park grounds, though the tower and museum inside charge separate admission.
 faq:
   - q: Is Yuexiu Park free to enter?
     a: Yes, the park grounds are free. Zhenhai Tower and its museum, along with a couple of smaller sights inside, charge separate admission. Confirm current fees before you go.
@@ -44,13 +44,13 @@ faq:
     a: The Nanyue King Museum, the Orchid Garden and the Sun Yat-sen Memorial Hall sit close by, and Canton Tower and Shamian Island are reachable by metro with a change of line.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
 Yuexiu Park is where Guangzhou goes to breathe. Spread across seven low hills in the northern part of the city, it mixes red-brick Ming-dynasty wall fragments, three interlinked lakes, and enough shaded footpaths that you can lose the traffic noise within five minutes of walking in.
 
-It's the largest park in the city, and locals treat it as a working green space rather than a tourist checkbox, badminton games, tai chi circles, and retirees fishing along Beixiu Lake are the norm, not a show put on for visitors.
+It's one of the largest parks downtown, and locals treat it as a working green space rather than a tourist checkbox, badminton games, tai chi circles, and retirees fishing along Beixiu Lake are the norm, not a show put on for visitors.
 
 ## What to see
 

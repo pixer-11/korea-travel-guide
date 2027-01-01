@@ -40,6 +40,7 @@ faq:
     a: Museum Le Mayeur on Sanur Beach, the 10th-century Prasasti Blanjong pillar, and Sanur Harbour, where fast boats leave for Nusa Lembongan and Nusa Penida.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## Kites, outriggers and a beach full of stalls
 
@@ -69,7 +70,7 @@ Visitors staying in central Sanur often skip the road entirely. A paved beachfro
 Nearby, for before or after:
 
 - **Museum Le Mayeur** on Sanur Beach, the former home of the Belgian painter Adrien-Jean Le Mayeur.
-- **Prasasti Blanjong**, a stone pillar inscribed in 914 CE and Bali's oldest dated inscription.
+- **Prasasti Blanjong**, a stone pillar inscribed in 914 CE, one of Bali's oldest dated inscriptions.
 - **Sanur Harbour**, where fast boats leave for Nusa Lembongan and Nusa Penida.
 
 ## Paying, eating and behaving on the sand

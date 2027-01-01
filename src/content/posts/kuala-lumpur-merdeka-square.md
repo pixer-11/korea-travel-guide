@@ -67,7 +67,7 @@ faq:
     a: The Sultan Abdul Samad Building and Royal Selangor Club border the square directly, Masjid Jamek and the Klang-Gombak river confluence are a few minutes north, and central shophouse streets with food stalls lie just to the east.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 heroImage:
   url: >-
     https://fastly.4sqi.net/img/general/original/4670882_3a9xJbDDfBEOp44v_ek6hvZOgneeE5BvTGXSNSOwn4U.jpg
@@ -87,7 +87,7 @@ Stand underneath the flagpole and look up. On a breezy afternoon you can hear th
 
 ## What you'll see
 
-The square is really an open-air stage for the buildings around it. On the east side, the Sultan Abdul Samad Building runs almost the full length of the field, a red-brick, Moorish-influenced confection of onion domes, horseshoe arches, and a clock tower that used to be the tallest structure in the city. It once housed British colonial administrative offices. The restored building houses Kuala Lumpur City Gallery and the Royal Selangor Gallery.
+The square is really an open-air stage for the buildings around it. On the east side, the Sultan Abdul Samad Building runs almost the full length of the field, a red-brick, Moorish-influenced confection of onion domes, horseshoe arches, and a 41-metre clock tower. It once housed British colonial administrative offices. The restored building houses Kuala Lumpur City Gallery and the Royal Selangor Gallery.
 
 Across the grass, the mock-Tudor Royal Selangor Club, with its black timber beams and wraparound veranda, has been a cricket and social club since 1884. The pitch it faces is the same lawn now known as Merdeka Square. Walk a few minutes north to the meeting point of the Klang and Gombak rivers, the site of KL's original settlement, now lit up at night as the River of Life installation.
 

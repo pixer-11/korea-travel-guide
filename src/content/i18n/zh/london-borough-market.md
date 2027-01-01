@@ -3,7 +3,7 @@ lang: zh
 slug: london-borough-market
 srcHash: '2c7f2d1ba480'
 title: 伦敦博罗市场美食指南（4.6★）
-description: 博罗市场（Borough Market）是伦敦最负盛名的食品市场，坐落在萨瑟克区（Southwark）伦敦桥站旁的铁路高架桥下（SE1 9AH）。这里评分4.6★，共有131,255条评价。本文汇总游客口碑、营业时间和实用贴士。
+description: 博罗市场（Borough Market）是伦敦最负盛名的食品市场，坐落在萨瑟克区（Southwark）伦敦桥站旁的铁路高架桥下（SE1 9AH）。这里评分4.6★，共有131,361条评价。本文汇总游客口碑、营业时间和实用贴士。
 quickAnswer: 博罗市场（Borough Market）位于萨瑟克区（Southwark）伦敦桥站旁的铁路高架桥下（SE1 9AH），是伦敦名气最大的食品市场。市场周二至周日营业，周一休市。大多数人在熟食摊买了吃的就站着吃。最好挑工作日上午去。周末尽量避开上午11点至下午5点；周末没有哪个时段特别清静，最好赶在周六上午9点开门时到。
 faq:
   - q: 什么时候去博罗市场人最少？

@@ -53,7 +53,6 @@ El museo abre de 9:00 a 17:00 de lunes a sábado y permanece cerrado todo el dom
 Casa Gorordo es un lugar conocido dentro del circuito patrimonial de Cebú, pero no sufre las aglomeraciones de Fort San Pedro o la Basílica del Santo Niño, así que rara vez hace falta disputarse el espacio. Aun así, algunos hábitos facilitan la visita.
 
 - Llegar temprano un día entre semana en lugar de sumarse a un grupo numeroso
-- Llevar billetes pequeños, ya que en la taquilla y la tienda de recuerdos se prefiere el efectivo a la tarjeta
 - En un recorrido guiado en grupo, hacer preguntas a medida que se avanza
 - Usar calzado apto para andar en calcetines, ya que en algunas salas se restringe cierto tipo de calzado para proteger los pisos originales
 - Reservar tiempo para el café al final, en vez de dejarlo como algo secundario: está en el patio y es, sin duda, uno de los rincones tranquilos más agradables del centro

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: siem-reap-tini-tinou-international-circus-festival
-srcHash: '54ff294a63bd'
+srcHash: '6046198aff8a'
 title: 'Festival Internacional de Circo Tini Tinou: fechas, entradas y sede (Siem Reap)'
 description: El Festival Internacional de Circo Tini Tinou tenía como fechas anunciadas del 17 al 24 de noviembre de 2026, en las ciudades camboyanas de Siem Reap y Battambang. Su cartel reunía a más de 100 artistas de más de 10 países.
 quickAnswer: Las fechas anunciadas para el Festival Internacional de Circo Tini Tinou eran del 17 al 24 de noviembre de 2026, en Siem Reap y Battambang (Camboya). El cartel incluía a más de 100 artistas de más de 10 países. Es el único festival internacional de circo bienal de la ASEAN. Su programa combinaba funciones de pago con espectáculos callejeros y desfiles gratuitos, de modo que una parte del festival no requería entrada.
@@ -29,7 +29,7 @@ Tini Tinou es el único festival internacional de circo bienal de la ASEAN, por 
 El festival abarcaba ocho días, del 17 al 24 de noviembre de 2026, repartidos entre dos ciudades.
 
 - **Siem Reap:** punto de partida de la mayoría de los visitantes extranjeros, cerca de Angkor y del aeropuerto.
-- **Battambang:** segunda ciudad de Camboya, a unas tres o cuatro horas al oeste por carretera.
+- **Battambang:** una de las mayores ciudades de Camboya, a unas tres o cuatro horas al oeste por carretera.
 
 Las raíces del festival están en Battambang. Allí nació, de la mano de Phare Ponleu Selpak, escuela de artes y ONG que forma a jóvenes camboyanos en circo, música y artes visuales. Muchos asistentes se alojan en una sola ciudad, mientras que otros reparten sus noches entre ambas para no perderse ninguna de las dos mitades del programa.
 

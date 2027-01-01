@@ -38,6 +38,7 @@ faq:
     a: Easily. Visitors in Siem Reap usually spend mornings at Angkor Wat, Bayon and Ta Prohm and keep evenings free. Late November is the start of Siem Reap's cooler, drier season.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## When the circus spills onto the street
 
@@ -50,7 +51,7 @@ Tini Tinou is ASEAN's only biennial international circus festival, so it comes r
 The festival was planned across eight days, November 17–24, 2026, in two cities.
 
 - **Siem Reap:** the base for most international visitors, close to Angkor and the airport.
-- **Battambang:** Cambodia's second-largest city, roughly three to four hours west by road.
+- **Battambang:** one of Cambodia's largest cities, roughly three to four hours west by road.
 
 The festival is rooted in Battambang. It grew out of Phare Ponleu Selpak, the arts school and NGO there that trains young Cambodians in circus, music and visual art. Festival visitors often stay in one city. Others split their nights between the two to take in both halves of the programme.
 

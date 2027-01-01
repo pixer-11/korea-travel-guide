@@ -4,10 +4,10 @@ slug: giza-shakira-las-mujeres-ya-no-lloran-tour-pyramids-of-giza
 srcHash: '2e6efc634b52'
 title: '샤키라 ''라스 무헤레스 야 노 요란'' 투어 기자 피라미드 공연: 일정, 티켓, 공연장 안내 (기자)'
 description: 샤키라 '라스 무헤레스 야 노 요란' 투어 기자 피라미드 공연의 일정은 2027년 4월 2일, 장소는 이집트 기자의 피라미드 고원입니다. 티켓 판매처는 ticketegypt.venflare.com입니다.
-quickAnswer: 샤키라 '라스 무헤레스 야 노 요란(Las Mujeres Ya No Lloran)' 투어 기자 피라미드 공연의 일정은 2027년 4월 2일이며, 장소는 이집트 기자의 피라미드 고원(Giza Pyramids Plateau)입니다. 티켓은 ticketegypt.venflare.com에서 판매합니다. 원래는 다른 날짜로 계획되어 있었으나 봄으로 일정이 옮겨졌습니다. 주최사는 벤처 라이프스타일(Venture Lifestyle)입니다.
+quickAnswer: 샤키라 '라스 무헤레스 야 노 요란(Las Mujeres Ya No Lloran)' 투어 기자 피라미드 공연의 일정은 2027년 4월 2일이며, 장소는 이집트 기자의 피라미드 고원(Giza Pyramids Plateau)입니다. 티켓은 ticketegypt.venflare.com에서 판매합니다. 원래 일정은 2026년 11월 28일이었으나 지역 안보 우려로 옮겨졌습니다. 주최사는 벤처 라이프스타일(Venture Lifestyle)입니다.
 faq:
   - q: 샤키라의 기자 피라미드 공연은 언제인가요?
-    a: 공연 일정은 2027년 4월 2일, 장소는 기자 피라미드 고원입니다. 원래는 다른 날짜로 계획되어 있었으나 봄으로 날짜가 바뀌었습니다.
+    a: 공연 일정은 2027년 4월 2일, 장소는 기자 피라미드 고원입니다. 원래 일정은 2026년 11월 28일이었으나 지역 안보 우려로 바뀌었습니다.
   - q: 공식 티켓은 어디에서 판매하나요?
     a: 이번 공연의 공식 티켓 페이지인 티켓 이집트(Ticket Egypt)의 ticketegypt.venflare.com에서 판매합니다. 좌석 등급과 현재 가격도 이 페이지에 게시되어 있습니다. 주최사는 벤처 라이프스타일(Venture Lifestyle)입니다.
   - q: 공연을 보러 기자 고원까지 어떻게 가나요?

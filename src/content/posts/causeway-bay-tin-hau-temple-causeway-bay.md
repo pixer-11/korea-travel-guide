@@ -96,7 +96,7 @@ The temple gets busier later in the morning and into the afternoon, as local wor
 
 Tin Hau Temple pairs naturally with a slower morning loop before you head into Causeway Bay's retail crush.
 
-- Victoria Park, Hong Kong's largest park, a short walk west, good for a bench and a coffee after the temple
+- Victoria Park, the largest park on Hong Kong Island, a short walk west, good for a bench and a coffee after the temple
 - Causeway Bay's shopping strip, Times Square and the SOGO department store, ten minutes away for the contrast of old and new
 - Noon Day Gun, a short taxi ride, a quirky colonial-era cannon fired daily at noon
 

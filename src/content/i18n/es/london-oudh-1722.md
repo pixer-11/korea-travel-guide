@@ -3,7 +3,7 @@ lang: es
 slug: london-oudh-1722
 srcHash: '26d49ae7f007'
 title: 'Oudh 1722: dónde comer en Londres'
-description: Oudh 1722, en el barrio londinense de Borough, sirve la cocina de Awadh de Aktar Islam. Las mesas se reservan con hasta 90 días de antelación.
+description: Oudh 1722, en el barrio londinense de Borough, sirve la cocina de Awadh de Aktar Islam. En mayo de 2026 su carta incluía biryani de rabo de buey. Las mesas se reservan con hasta 90 días de antelación.
 quickAnswer: Oudh 1722 es el restaurante de Aktar Islam especializado en cocina de Awadh. Está en el 66 de Union Street, en el barrio londinense de Borough, cerca de la estación de metro del mismo nombre. En mayo de 2026, Hot Dinners probó un biryani de rabo de buey, arroz basmati envejecido y zanahoria dulce. En diciembre de 2026, The Infatuation encontró especialmente difícil conseguir mesa para cenar. Las reservas se abrían con 90 días de antelación y a última hora se liberaban más mesas.
 faq:
   - q: ¿Dónde está Oudh 1722 en Londres?

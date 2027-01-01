@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: guangzhou-yuexiu-park
-srcHash: '4585495cf513'
+srcHash: 'cb86cf5a4a4f'
 title: 'Parque Yuexiu: Guía de Viaje de Guangzhou (4.6★)'
-description: 'El Parque Yuexiu es el mayor espacio verde de Guangzhou: una extensión de colinas con lagos, restos de la antigua muralla y la emblemática estatua de las Cinco Cabras, ideal para recorrer a pie temprano por la mañana. 4.6★ (1.135 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El Parque Yuexiu es el mayor espacio verde de Guangzhou: una extensión de colinas con lagos, restos de la antigua muralla y la emblemática estatua de las Cinco Cabras, ideal para recorrer a pie temprano por la mañana. Conviene reservar entre dos y tres horas, entrar por el lado de la Torre Zhenhai si se quiere visitar el museo (cerrado los lunes), e ir antes de las 9 de la mañana para tener los senderos casi para uno solo. La entrada al recinto del parque es gratuita, aunque la torre y el museo del interior cobran entrada aparte.'
+description: 'El Parque Yuexiu es uno de los mayores parques del centro de Guangzhou: una extensión de colinas con lagos, restos de la antigua muralla y la emblemática estatua de las Cinco Cabras, ideal para recorrer a pie temprano por la mañana. 4.6★ (1.135 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: 'El Parque Yuexiu es uno de los mayores parques del centro de Guangzhou: una extensión de colinas con lagos, restos de la antigua muralla y la emblemática estatua de las Cinco Cabras, ideal para recorrer a pie temprano por la mañana. Conviene reservar entre dos y tres horas, entrar por el lado de la Torre Zhenhai si se quiere visitar el museo (cerrado los lunes), e ir antes de las 9 de la mañana para tener los senderos casi para uno solo. La entrada al recinto del parque es gratuita, aunque la torre y el museo del interior cobran entrada aparte.'
 faq:
   - q: ¿La entrada al Parque Yuexiu es gratuita?
     a: 'Sí, el acceso al recinto del parque es gratuito. La Torre Zhenhai y su museo, junto con un par de atracciones menores del interior, cobran entrada aparte: conviene confirmar las tarifas vigentes antes de ir.'
@@ -22,7 +22,7 @@ faq:
 
 El Parque Yuexiu es el lugar al que Guangzhou acude para respirar. Repartido sobre siete colinas bajas en la parte norte de la ciudad, combina fragmentos de la muralla de ladrillo rojo de la dinastía Ming, tres lagos conectados entre sí y suficientes senderos sombreados como para perder el ruido del tráfico a los cinco minutos de haber entrado.
 
-Es el parque más grande de la ciudad, y los habitantes lo tratan como un espacio verde de uso cotidiano y no como una atracción turística: partidos de bádminton, círculos de tai chi y jubilados pescando junto al lago Beixiu son parte de la rutina, no un espectáculo montado para los visitantes.
+Es uno de los parques más grandes del centro, y los habitantes lo tratan como un espacio verde de uso cotidiano y no como una atracción turística: partidos de bádminton, círculos de tai chi y jubilados pescando junto al lago Beixiu son parte de la rutina, no un espectáculo montado para los visitantes.
 
 ## Qué ver
 

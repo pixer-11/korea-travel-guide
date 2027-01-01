@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: madrid-el-retiro-park
-srcHash: '7801465d395c'
+srcHash: '5d1225200edf'
 title: 'Parque del Retiro: guía de viaje de Madrid (4,8★)'
 description: 'El Parque del Retiro se encuentra en el distrito madrileño de Retiro, a 15 minutos a pie al este de Sol y a un paso del Prado. 4,8★ (218.871 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque del Retiro se encuentra en el distrito madrileño de Retiro, a 15 minutos a pie al este de Sol y a un paso del Prado. La entrada es gratuita. Abre todos los días a las 6:00 y cierra a medianoche de abril a septiembre y a las 22:00 de octubre a marzo. Las horas más tranquilas van de 7:00 a 10:00; conviene evitar la avalancha de familias, patinadores y músicos callejeros de los fines de semana entre las 12:00 y las 22:00. El Palacio de Cristal está cerrado por restauración, con el fin de las obras previsto para 2027, pero el cercano Palacio de Velázquez está abierto y es gratuito. Conviene reservar al menos dos horas, más si se quiere remar en el lago.
@@ -18,7 +18,7 @@ faq:
     a: Sí, el acceso al parque es gratuito, igual que las exposiciones del Palacio de Velázquez. Solo tienen coste los extras, como el alquiler de barcas.
 ---
 
-El parque más grande de Madrid no se anda con timidez. Se extiende a lo largo de 140 hectáreas por el borde este del casco antiguo, limitando por un lado con el Museo del Prado y, por el otro, con una retícula de edificios de viviendas del siglo XIX. Cualquier tarde, da la impresión de que media ciudad ha decidido venir a sentarse aquí.
+El parque más querido de Madrid no se anda con timidez. Se extiende a lo largo de 140 hectáreas por el borde este del casco antiguo, limitando por un lado con el Museo del Prado y, por el otro, con una retícula de edificios de viviendas del siglo XIX. Cualquier tarde, da la impresión de que media ciudad ha decidido venir a sentarse aquí.
 
 Y no es exageración. Durante tres siglos, El Retiro fue un jardín real antes de abrirse al público en 1868, y todavía conserva la estructura de algo pensado para reyes: largos paseos rectilíneos, un lago rectangular para botes con una columnata semicircular detrás y estatuas suficientes como para pasarse toda la visita leyendo placas.
 

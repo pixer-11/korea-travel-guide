@@ -39,10 +39,11 @@ faq:
     a: After a big show, everyone heads for AsiaWorld-Expo station at the same moment, so queues are long. Some fans wait at the venue for a while or walk over to the airport terminals before catching a train.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## One night, one arena
 
-Vaundy's Hong Kong show was set for Saturday, October 3, 2026. It was a stop on his Asia Arena Tour "HORO", and the venue was AsiaWorld-Expo, the city's largest purpose-built exhibition and concert complex.
+Vaundy's Hong Kong show was set for Saturday, October 3, 2026. It was a stop on his Asia Arena Tour "HORO", and the venue was AsiaWorld-Expo, home to AsiaWorld-Arena, the city's largest purpose-built indoor arena.
 
 Vaundy is a Japanese singer-songwriter who writes, arranges and produces his own songs, and he also handles much of his own visual direction. Since debuting online in 2019 he has become one of Japan's most-streamed young artists. Hong Kong audiences tend to know him through anime tie-ins as much as the charts:
 

@@ -1,6 +1,6 @@
 ---
 title: 'Porto Antico: Genoa Travel Guide (4.5★)'
-description: Porto Antico is Genoa's revitalized old harbor, home to Europe's second-largest aquarium, the Bigo panoramic lift, and a palm-lined waterfront promenade.
+description: Porto Antico is Genoa's revitalized old harbor, home to Italy's largest aquarium, the Bigo panoramic lift, and a palm-lined waterfront promenade.
 country: Italy
 region: Genoa
 category: hidden-gem
@@ -58,7 +58,7 @@ place:
 tags:
   - genoa
   - hidden gem
-quickAnswer: Porto Antico is Genoa's revitalized old harbor, home to Europe's second-largest aquarium, the Bigo panoramic lift, and a palm-lined waterfront promenade. It's open 24 hours, but the aquarium and museums keep daytime hours you should check ahead. Weekend mornings between 7am and 9am are calmest. Avoid 2pm to 11pm on Saturday and Sunday when crowds peak.
+quickAnswer: Porto Antico is Genoa's revitalized old harbor, home to Italy's largest aquarium, the Bigo panoramic lift, and a palm-lined waterfront promenade. It's open 24 hours, but the aquarium and museums keep daytime hours you should check ahead. Weekend mornings between 7am and 9am are calmest. Avoid 2pm to 11pm on Saturday and Sunday when crowds peak.
 faq:
   - q: How long should I spend at Porto Antico?
     a: 'Budget at least half a day: two to three hours for the aquarium alone, plus time for the Bigo lift, Galata Museo del Mare, and the waterfront promenade.'
@@ -72,7 +72,7 @@ faq:
     a: It's on the pricier side for an Italian attraction, but it's the largest aquarium in Italy and one of Europe's biggest, easily filling a couple of hours.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 

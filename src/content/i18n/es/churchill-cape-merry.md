@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega a Cabo Merry desde el pueblo de Churchill?
     a: Se puede ir en coche, en taxi o con una excursión organizada por Cape Merry Road, que pasa junto al puerto cerealero y termina en la desembocadura del río. No vaya caminando, porque los osos polares frecuentan esta costa.
   - q: ¿Cuándo hay menos gente en Cabo Merry?
-    a: Entre semana suele haber poca diferencia de una hora a otra. Los fines de semana, el momento más tranquilo suele ser de 3pm a 7pm. Los fines de semana hay más afluencia a media mañana y a mediodía, así que es mejor evitar esas horas.
+    a: Entre semana suele haber poca diferencia de una hora a otra. Los fines de semana, el momento más tranquilo suele ser de 3pm a 7pm. Los fines de semana hay más afluencia de 8am a 9am, de 12pm a 1pm, de 2pm a 3pm y de 7pm a 11pm, así que es mejor evitar esas horas.
   - q: ¿Se pueden ver belugas desde Cabo Merry?
     a: Sí, sobre todo en julio y agosto, cuando miles de belugas entran en el estuario del río Churchill. No olvide los prismáticos.
   - q: ¿Cuánto tiempo conviene dedicar a Cabo Merry?

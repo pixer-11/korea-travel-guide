@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: kochi-subhash-bose-park
-srcHash: '8f6459703cc3'
+srcHash: '8801f404585d'
 title: 'Parque Subhash Bose: Guía de viaje de Kochi (4,5★)'
 description: 'El parque Subhash Bose se encuentra en Marine Drive, en Kochi, justo junto a los remansos de Kochi (Kochi backwaters), y es la parada junto al agua más sencilla para pasear entre trámites en el embarcadero. 4,5★ (30.036 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El parque Subhash Bose se encuentra en Marine Drive, en Kochi, justo junto a los remansos de Kochi, y es la parada junto al agua más sencilla para pasear entre trámites en el embarcadero. Conviene ir temprano (de 6 a 9 de la mañana) para caminar entre corredores y el tráfico de barcas sobre el agua, o un fin de semana entre las 11 y las 14 h si se prefiere tener el césped para uno mismo, ya que las tardes después de las 14 h se llenan con rapidez. La entrada es gratuita, el parque está vallado y abre todos los días, salvo los domingos, que empieza un poco más tarde.
+quickAnswer: El parque Subhash Bose se encuentra en Marine Drive, en Kochi, justo junto a los remansos de Kochi, y es la parada junto al agua más sencilla para pasear entre trámites en el embarcadero. Conviene ir temprano (de 6 a 9 de la mañana) para caminar entre corredores y el tráfico de barcas sobre el agua, o un domingo entre las 11 y las 14 h si se prefiere tener el césped para uno mismo, ya que las tardes de fin de semana después de las 14 h se llenan con rapidez. La entrada es gratuita; el parque está vallado y cierra de 9 a 14 h, o de 9 a 11 h los domingos.
 faq:
   - q: ¿Hay que pagar entrada en el parque Subhash Bose?
     a: No, la entrada es gratuita, aunque el parque está vallado y solo se puede acceder durante el horario indicado.
   - q: ¿Cuál es el horario de apertura?
-    a: De lunes a sábado abre de 6:00 a 9:00 y de nuevo de 14:00 a 20:30. Los domingos abre de 6:00 a 9:00, cierra y vuelve a abrir de 11:00 a 20:30, más tarde que el resto de los días.
+    a: De lunes a sábado abre de 6:00 a 9:00 y de nuevo de 14:00 a 20:30. Los domingos abre de 6:00 a 9:00, cierra y vuelve a abrir de 11:00 a 20:30, tres horas antes que el resto de los días.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: El domingo entre las 11:00 y las 14:00 es la franja más tranquila. Conviene evitar las tardes de fin de semana después de las 14:00, cuando se llena más y se mantiene concurrido hasta cerca de las 20:00.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
@@ -20,13 +20,13 @@ faq:
 
 Marine Drive, en Kochi, es básicamente un paseo largo con los remansos a un lado y una hilera de torres de apartamentos y hoteles al otro, y el parque Subhash Bose es el rincón verde donde ese paseo se ensancha hasta convertirse en césped de verdad. No es un parque grande según los estándares habituales, pero está situado exactamente donde conviene: un tramo llano y transitable de hierba y senderos pavimentados con el agua justo ahí al lado, barcas cruzando por delante y bancos orientados hacia las vistas y no hacia el tráfico de la calle.
 
-El atractivo no está tanto en un paisaje espectacular como en su función. Aquí es donde Kochi viene a quedarse quieta durante veinte minutos. Los oficinistas lo atraviesan en la pausa del almuerzo, las familias llevan a los más pequeños a la zona de juegos por la tarde, y bastantes visitantes solo buscan un banco con vistas a los remansos sin tener que pagar por un houseboat.
+El atractivo no está tanto en un paisaje espectacular como en su función. Aquí es donde Kochi viene a quedarse quieta durante veinte minutos. Las familias llevan a los más pequeños a la zona de juegos por la tarde, y bastantes visitantes solo buscan un banco con vistas a los remansos sin tener que pagar por un houseboat.
 
 ## Cómo llegar y cómo entrar
 
 El parque da a Park Avenue, en Marine Drive, a poca distancia a pie del paseo de Marine Drive y cerca del embarcadero que se usa para los ferris y cruceros por los remansos. Si se viene desde el centro de Ernakulam, la mayoría de los conductores de auto-rickshaw y de taxi lo conocen por su nombre, ya que se trata de un punto de referencia local fijo y no de una dirección difícil de ubicar.
 
-No hay entrada de pago, pero las verjas sí controlan el acceso, así que no se puede entrar en cualquier momento. El horario es de 6:00 a 9:00 y de 14:00 a 20:30 de lunes a sábado, mientras que los domingos abre un poco más tarde, a las 11:00 (después de la misma franja matutina de 6 a 9), y cierra a las 20:30. Ese hueco de mediodía conviene tenerlo en cuenta: presentarse al mediodía entre semana significa encontrar la verja cerrada, no un césped tranquilo.
+No hay entrada de pago, pero las verjas sí controlan el acceso, así que no se puede entrar en cualquier momento. El horario es de 6:00 a 9:00 y de 14:00 a 20:30 de lunes a sábado, mientras que los domingos vuelve a abrir antes, a las 11:00 (después de la misma franja matutina de 6 a 9), y cierra a las 20:30. Ese hueco de mediodía conviene tenerlo en cuenta: presentarse al mediodía entre semana significa encontrar la verja cerrada, no un césped tranquilo.
 
 ## Cuándo ir si se busca tranquilidad
 
@@ -60,7 +60,7 @@ Algunos detalles que facilitan la visita:
 
 - Conviene llevar algo de efectivo para el té, los tentempiés o la fruta de los vendedores junto a las verjas, ya que el pago con tarjeta no es habitual en este tipo de puestos callejeros.
 - El parque está vallado y cierra por completo entre las 9:00 y las 14:00 entre semana y los sábados, así que no conviene planear una visita al mediodía.
-- Los domingos abre más tarde (a las 11:00 en lugar de a las 14:00) después del turno matutino, por lo que el horario varía un poco respecto al resto de la semana.
+- Los domingos vuelve a abrir a las 11:00 en lugar de a las 14:00, así que el cierre de mediodía es más corto que el resto de la semana.
 - Basta con calzado apto para senderos pavimentados llanos y césped; no hay terreno irregular del que preocuparse.
 - Si se viaja con niños, las tardes después de las 16:00 suelen tener más niños por la zona de juegos.
 

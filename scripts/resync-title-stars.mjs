@@ -29,8 +29,9 @@ const LANGS = ['ko', 'ja', 'es', 'zh'];
 const APPLY = process.argv.includes('--apply');
 
 // The star as it is written in a title, in either bracket width, with the
-// rating right before the symbol: (4.6★) （評価4.6★） （4.6星）
-const STAR_IN_TITLE = /(\d\.\d)(\s*(?:★|星))/;
+// rating right before the symbol: (4.6★) （評価4.6★） （4.6星） (4.6점). Spanish
+// writes the decimal with a comma, "(4,6★)", and keeps it.
+const STAR_IN_TITLE = /(\d)([.,])(\d)(\s*(?:★|星|점))/;
 
 const frontmatter = (raw) => raw.match(/^---([\s\S]*?)^---/m);
 
@@ -58,9 +59,10 @@ for (const file of readdirSync(POSTS).filter((f) => f.endsWith('.md'))) {
     const titleLine = text.match(/^title:.*$/m);
     if (!titleLine) continue;
     const hit = titleLine[0].match(STAR_IN_TITLE);
-    if (!hit || hit[1] === want) continue;
-    const fixed = titleLine[0].replace(STAR_IN_TITLE, `${want}$2`);
-    changes.push({ target, slug, from: hit[1], to: want, before: titleLine[0], after: fixed });
+    const has = hit && `${hit[1]}.${hit[3]}`;
+    if (!hit || has === want) continue;
+    const fixed = titleLine[0].replace(STAR_IN_TITLE, `${want.replace('.', hit[2])}$4`);
+    changes.push({ target, slug, from: has, to: want, before: titleLine[0], after: fixed });
     if (APPLY) writeFileSync(target, text.replace(titleLine[0], () => fixed), 'utf8');
   }
 }

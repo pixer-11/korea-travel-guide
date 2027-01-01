@@ -3,7 +3,7 @@ lang: es
 slug: barra-mandarin-s-house
 srcHash: 'b36a4f6398e4'
 title: 'Casa del Mandarín: guía de viaje por Barra (4.4★)'
-description: La Casa del Mandarín se encuentra en la Travessa de António da Silva, en el barrio de Barra (Macao), a pocos pasos de la plaza de Lilau. Con 4.4★ y 1,105 reseñas, aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
+description: La Casa del Mandarín se encuentra en la Travessa de António da Silva, en el barrio de Barra (Macao), a pocos pasos de la plaza de Lilau. Con 4.4★ y 1,106 reseñas, aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En la Travessa de António da Silva, dentro del barrio de Barra (Macao) y a pocos pasos de la plaza de Lilau, se alza la Casa del Mandarín (Mandarin's House). Este amplio conjunto residencial familiar de estilo cantonés, hoy restaurado, forma parte del Centro Histórico de Macao, declarado Patrimonio de la Humanidad por la UNESCO, y ofrece visitas guiadas en cantonés. Abre todos los días de 10am a 6pm (sin acceso después de las 5:30pm), salvo los miércoles, en que permanece cerrado. Conviene reservar entre una y dos horas para recorrerlo.
 faq:
   - q: ¿Qué día cierra la Casa del Mandarín?

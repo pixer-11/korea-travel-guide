@@ -13,7 +13,7 @@ faq:
   - q: ¿Hay sitio para sentarse?
     a: No. Se trata de un pequeño quiosco con ventanilla, así que lo habitual es comer de pie por los alrededores o llevarse el kebab al Viktoriapark, a unos 15 minutos a pie.
   - q: ¿Hasta qué hora abre?
-    a: De lunes a miércoles cierra a las 11:30pm, y viernes y sábados, a las 2:30am; el horario de jueves y domingos varía, así que conviene comprobarlo con antelación. Abre todos los días a las 11am, salvo los viernes, en que lo hace a la 1pm.
+    a: De lunes a miércoles cierra a las 11:30pm; jueves y domingos, a las 12:30am, y viernes y sábados, a las 2:30am. Abre todos los días a las 11am, salvo los viernes, en que lo hace a la 1pm.
   - q: ¿Qué más hay por la zona?
     a: En el mismo tramo de Mehringdamm se encuentra Curry 36, un conocido puesto de currywurst. El Bergmannkiez, el mercado Marheineke Markthalle y el Viktoriapark quedan a poca distancia a pie.
 ---

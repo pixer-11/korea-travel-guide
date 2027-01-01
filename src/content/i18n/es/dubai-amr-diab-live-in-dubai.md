@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-amr-diab-live-in-dubai
-srcHash: '0be251d01a4a'
+srcHash: '49a9d76b8b5c'
 title: 'Amr Diab en concierto en Dubái: fecha, entradas y recinto (Dubái)'
 description: El concierto de Amr Diab en Dubái se anunció para el 7 de noviembre de 2026 en el Coca-Cola Arena de City Walk, con temas nuevos y los grandes éxitos de toda su carrera.
 quickAnswer: La fecha anunciada para el concierto de Amr Diab en Dubái era el 7 de noviembre de 2026, en el Coca-Cola Arena. La superestrella egipcia ofrecería un concierto completo que combinaría temas nuevos con los éxitos de toda su carrera. El recinto se encuentra dentro de City Walk, adonde se llega cómodamente en metro o en taxi desde la mayoría de los hoteles de Dubái. Con un artista de esta magnitud, las puertas suelen abrirse bastante antes de que salga al escenario.
@@ -28,7 +28,7 @@ En este recinto, los conciertos de un artista de su categoría suelen durar unas
 
 ## El Coca-Cola Arena
 
-El Coca-Cola Arena se levanta dentro de City Walk, una de las zonas comerciales y gastronómicas más recientes de Dubái, a pocos minutos a pie de la calle principal de restaurantes y tiendas. Es el mayor recinto cubierto construido expresamente para espectáculos en los Emiratos Árabes Unidos. Su graderío envolvente admite, según el evento, zonas de asientos generales, gradas escalonadas y sectores preferentes en pista.
+El Coca-Cola Arena se levanta dentro de City Walk, una de las zonas comerciales y gastronómicas más recientes de Dubái, a pocos minutos a pie de la calle principal de restaurantes y tiendas. Es uno de los mayores recintos cubiertos construidos expresamente para espectáculos en los Emiratos Árabes Unidos. Su graderío envolvente admite, según el evento, zonas de asientos generales, gradas escalonadas y sectores preferentes en pista.
 
 - **En metro:** hasta la estación Business Bay, en la Línea Roja (Red Line). Como la estación no conecta a pie directamente con City Walk, el último tramo se cubre con un trayecto corto en taxi o en coche de alquiler con conductor.
 - **En coche:** City Walk cuenta con varios aparcamientos de pago, aunque las plantas más próximas se llenan enseguida en las noches de concierto.

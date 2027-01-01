@@ -74,4 +74,4 @@ Locals refer to the surrounding area by its BTS name, Sala Daeng, so use that wh
 
 ## Nearby to pair with a visit
 
-Lumpini Park, directly across Rama IV Road, is Bangkok's largest central green space and a good daytime counterpoint, a morning walk or paddleboat on the lake before an evening at The NORM makes a natural pairing. Silom Road's street-food stalls and the Patpong night market are a short walk along Silom for a grounded, low-cost contrast to the tower's polish.
+Lumpini Park, directly across Rama IV Road, is one of central Bangkok's largest parks and a good daytime counterpoint, a morning walk or paddleboat on the lake before an evening at The NORM makes a natural pairing. Silom Road's street-food stalls and the Patpong night market are a short walk along Silom for a grounded, low-cost contrast to the tower's polish.

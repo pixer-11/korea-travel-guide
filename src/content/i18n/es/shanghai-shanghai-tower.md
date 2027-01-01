@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: shanghai-shanghai-tower
-srcHash: '4d672c76284d'
+srcHash: '9d0b65c61aca'
 title: 'Shanghai Tower: Guía de viaje (4.6★)'
 description: El mirador de la Shanghai Tower (pisos 118-119) abre a diario de 8:30 a 22:00 en Lujiazui, Pudong. La franja más tranquila es de 8:30 a 9:30 cualquier día, mientras que las noches de fin de semana de 19:00 a 21:00 atraen a las multitudes más numerosas para ver el horizonte nocturno. 4.6★ (3,383 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: El mirador de la Shanghai Tower (pisos 118-119) abre a diario de 8:30 a 22:00 en Lujiazui, Pudong. La franja más tranquila es de 8:30 a 9:30 cualquier día, mientras que las noches de fin de semana de 19:00 a 21:00 atraen a las multitudes más numerosas para ver el horizonte nocturno. Reserva entradas con horario fijo en línea con antelación, toma la línea 2 del metro hasta la estación Lujiazui, y calcula unas dos horas en total, incluyendo el control de seguridad y el trayecto en el ascensor de dos pisos.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Con 632 metros de altura, la Shanghai Tower es el edificio más alto de China y la segunda estructura habitable más alta del planeta, y esa escala se siente desde el momento en que te plantas en su base e intentas encontrar la cima con el cuello estirado hacia atrás. La fachada de vidrio, que se retuerce en nueve zonas cilíndricas apiladas y rotadas a medida que asciende, fue diseñada específicamente para reducir la carga del viento en una torre megaalta, y desde la calle no parece tanto un muro de cristal como un sacacorchos de luz a cámara lenta.
+Con 632 metros de altura, la Shanghai Tower es el edificio más alto de China y el tercero más alto del mundo, y esa escala se siente desde el momento en que te plantas en su base e intentas encontrar la cima con el cuello estirado hacia atrás. La fachada de vidrio, que se retuerce en nueve zonas cilíndricas apiladas y rotadas a medida que asciende, fue diseñada específicamente para reducir la carga del viento en una torre megaalta, y desde la calle no parece tanto un muro de cristal como un sacacorchos de luz a cámara lenta.
 
 En su interior, el edificio alberga dos miradores, restaurantes, un hotel boutique que ocupa los pisos superiores y un atrio acondicionado que los promotores describen como el "más alto del mundo" en su tipo. Muy cerca se alzan las torres más antiguas de Lujiazui —la Oriental Pearl Tower con sus esferas rosadas y el Shanghai World Financial Center con forma de abrebotellas—, así que el atractivo de las vistas va más allá de la altura. En un solo encuadre puedes contemplar toda la ambición vertical de Shanghái.
 

@@ -90,7 +90,7 @@ itinerary:
     stops:
       - slug: seoul-seoul-forest-park
         slot: morning
-        why: A weekday morning is a quieter time to explore the deer enclosure, butterfly park and rose garden. Allow two and a half hours before setting off for Eungbongsan.
+        why: A weekday morning is a quieter time to explore the deer enclosure, the mirror pond and, from May to October, the butterfly garden. Allow two and a half hours before setting off for Eungbongsan.
         dwellMin: 150
         walkToNext:
           km: 1
