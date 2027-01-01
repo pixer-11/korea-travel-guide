@@ -2,7 +2,7 @@
 lang: es
 slug: da-nang-3-days
 sourceHash: 80c968420e1dda6ff491612acf4aaa16e619af68
-sourceText: 01045da08708505fa70e055dc22e605af9c212ba
+sourceText: 869789c4921bda75f5cd3cd8a1e1320b4c7e9878
 title: 'Da Nang en 3 días: itinerario por el Puente del Dragón, las Montañas de Mármol y las Colinas de Ba Na'
 description: Empiece con un café en las alturas de Sơn Trà y termine la noche en el Puente del Dragón. Al día siguiente, explore My Son y las Montañas de Mármol. La última mañana, suba en teleférico a Ba Na Hills y vuelva a la ciudad para recorrer el Mercado Con.
 quickAnswer: El primer día, tome un café en Son Tra Viewpoint y un cóctel en The Roof. Después de cenar barbacoa en Sơn Trà, camine hasta el Puente del Dragón. El segundo día, visite My Son y las Montañas de Mármol por la mañana y el Museo de Esculturas Cham por la tarde. El tercero, suba temprano a Ba Na Hills y vuelva a Hải Châu para visitar el Museo de Bellas Artes y el Mercado Con.
@@ -21,7 +21,7 @@ days:
   - label: De las alturas de Sơn Trà al Puente del Dragón
     intro: Disfrute de las vistas con un café por la mañana en Son Tra Viewpoint. Por la tarde, baje a The Roof, en la avenida costera de An Hải. Camine hasta Sơn Trà para cenar a la brasa y siga a pie hasta el Puente del Dragón, sobre el río Hàn.
   - label: Templos de My Son, cuevas de mármol y escultura cham
-    intro: Salga temprano para pasar una hora entre los templos de ladrillo rojo de My Son, en el distrito de Duy Xuyên. Continúe hacia las Montañas de Mármol, en Hoà Hải, para subir por la mañana a los templos de las cuevas. Por la tarde, vuelva a la ribera del Hàn para visitar el Museo de Esculturas Cham.
+    intro: Salga temprano para pasar una hora entre los templos de ladrillo rojo de My Son. Continúe hacia las Montañas de Mármol para subir por la mañana a los templos de las cuevas. Por la tarde, vuelva a la ribera del Hàn para visitar el Museo de Esculturas Cham.
   - label: Ba Na Hills, bellas artes y Mercado Con
     intro: Suba temprano en teleférico a Ba Na Hills y reserve cinco horas para el Puente Dorado y el parque de la cima. Por la tarde, de vuelta en Hải Châu, visite el Museo de Bellas Artes y camine hasta los puestos cubiertos del Mercado Con.
 whys:

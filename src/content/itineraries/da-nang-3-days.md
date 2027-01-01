@@ -53,7 +53,7 @@ itinerary:
         walkToNext: null
     rainSwapSlug: null
   - label: My Son temples, marble caves and Cham sculpture
-    intro: Get an early start for an hour among the red-brick temples of My Son in Duy Xuyên District. Travel on to the Marble Mountains in Hoà Hải for a morning climb through the cave temples. Spend the afternoon back by the Han River at the Cham Sculpture Museum.
+    intro: Get an early start for an hour among the red-brick temples of My Son. Travel on to the Marble Mountains for a morning climb through the cave temples. Spend the afternoon back by the Han River at the Cham Sculpture Museum.
     stops:
       - slug: da-nang-my-son
         slot: morning
