@@ -163,28 +163,30 @@
     "tokyo-the-tale-of-genji-radiant-culture-of-the-japanese-imperial-court-exhibitio",
     "taipei-ive-world-tour-2026-show-what-i-am-taipei",
     "dubai-dubai-duty-free-tennis-championships",
-    "cologne-ihf-men-s-handball-world-championship-2027-final"
+    "cologne-ihf-men-s-handball-world-championship-2027-final",
+    "hong-kong-boynextdoor-knock-on-vol-2-world-tour-in-hong-kong"
   ],
-  "lastSentDay": "2027-01-01",
+  "lastSentDay": "2027-01-02",
   "material": {
-    "day": "2027-01-01",
-    "slug": "cologne-ihf-men-s-handball-world-championship-2027-final",
-    "title": "IHF Men's Handball World Championship 2027 (Final): Dates, Tickets & Venue (Cologne)",
+    "day": "2027-01-02",
+    "slug": "hong-kong-boynextdoor-knock-on-vol-2-world-tour-in-hong-kong",
+    "title": "BOYNEXTDOOR - KNOCK ON Vol.2 World Tour in Hong Kong: Dates, Tickets & Venue (Hong Kong)",
     "urls": [
-      "https://wanderatlasguides.com/og/social/2027-01-01-cologne-ihf-men-s-handball-world-championship-2027-final-1.jpg",
-      "https://wanderatlasguides.com/og/social/2027-01-01-cologne-ihf-men-s-handball-world-championship-2027-final-2.jpg",
-      "https://wanderatlasguides.com/og/social/2027-01-01-cologne-ihf-men-s-handball-world-championship-2027-final-3.jpg"
+      "https://wanderatlasguides.com/og/social/2027-01-02-hong-kong-boynextdoor-knock-on-vol-2-world-tour-in-hong-kong-1.jpg",
+      "https://wanderatlasguides.com/og/social/2027-01-02-hong-kong-boynextdoor-knock-on-vol-2-world-tour-in-hong-kong-2.jpg",
+      "https://wanderatlasguides.com/og/social/2027-01-02-hong-kong-boynextdoor-knock-on-vol-2-world-tour-in-hong-kong-3.jpg",
+      "https://wanderatlasguides.com/og/social/2027-01-02-hong-kong-boynextdoor-knock-on-vol-2-world-tour-in-hong-kong-4.jpg"
     ],
-    "igCaption": "The 2027 Handball World Championship final lands at Cologne's Lanxess Arena on January 31 — the same arena that hosted the 2007 final when Germany beat Poland. Walk the Hohenzollern Bridge from the cathedral, grab a Kölsch in a Stange, and settle in for four matches in one day.\n\n#Cologne #Germany #events #IHF2027 #LanxessArena\n📷 Photo: dronepicr / Wikimedia Commons (CC BY 2.0) (edited)\n📷 Photo: Foursquare user content (LANXESS arena) (edited)",
-    "thOption": "The final kicks off on a Sunday when many Cologne shops are closed — so fans fit in cathedral visits and brewhouse lunches around the match. What would your gameday itinerary look like?",
-    "link": "https://wanderatlasguides.com/posts/cologne-ihf-men-s-handball-world-championship-2027-final/"
+    "igCaption": "BOYNEXTDOOR brings KNOCK ON Vol.2 to AsiaWorld-Arena for two nights only, right beside Hong Kong's airport on Chek Lap Kok. Land, watch the show, and fly out—some fans never even enter the city.\n\n#HongKong #events #BOYNEXTDOOR #KNOCKONVol2 #AsiaWorldArena\n📷 Photo: 티비텐 TV10 / Wikimedia Commons (CC BY 4.0) (edited)\n📷 Photo: Foursquare user content (AsiaWorld-Expo (亞洲國際博覽館)) (edited)",
+    "thOption": "Saturday's show starts at 6pm, Sunday's at 5pm, both inside one flat-floor hall. Would you brave the post-show crowd rush for the Airport Express, or book a room right next door?",
+    "link": "https://wanderatlasguides.com/posts/hong-kong-boynextdoor-knock-on-vol-2-world-tour-in-hong-kong/"
   },
   "social": {
-    "thDay": "2027-01-01",
-    "thId": "18174954865480320",
+    "thDay": "2027-01-02",
+    "thId": "17927485626530008",
     "igDay": "2027-01-01",
     "igId": "17961968559295618",
-    "thSlug": "cologne-ihf-men-s-handball-world-championship-2027-final",
+    "thSlug": "hong-kong-boynextdoor-knock-on-vol-2-world-tour-in-hong-kong",
     "igSlug": "cologne-ihf-men-s-handball-world-championship-2027-final",
     "history": [
       {
@@ -1642,7 +1644,17 @@
       {
         "day": "2026-12-26",
         "slug": "denpasar-galungan-and-kuningan",
-        "thId": "18154432618569041"
+        "thId": "18154432618569041",
+        "insights": {
+          "at": "2027-01-02",
+          "th": {
+            "views": 23,
+            "likes": 0,
+            "replies": 0,
+            "reposts": 0,
+            "quotes": 0
+          }
+        }
       },
       {
         "day": "2026-12-27",
@@ -1676,6 +1688,11 @@
         "slug": "cologne-ihf-men-s-handball-world-championship-2027-final",
         "thId": "18174954865480320",
         "igId": "17961968559295618"
+      },
+      {
+        "day": "2027-01-02",
+        "slug": "hong-kong-boynextdoor-knock-on-vol-2-world-tour-in-hong-kong",
+        "thId": "17927485626530008"
       }
     ]
   }
