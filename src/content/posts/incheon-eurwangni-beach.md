@@ -8,11 +8,11 @@ pubDate: '2026-08-10T09:08:39.192Z'
 place:
   id: ChIJI7k-oduRezURB6_95x-oTYg
   name: Eurwangni Beach
-  address: '16-15 Yongyuseo-ro 302beon-gil, Jung-gu, Incheon, South Korea'
+  address: 16-15 Yongyuseo-ro 302beon-gil, Yeongjong-gu, Incheon, South Korea
+  addressSource: https://www.yeongjong.go.kr/main/content/view.do?sn=205
   rating: 4.4
   userRatingsTotal: 138
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=9821691217354534663&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=9821691217354534663&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 37.4455429
   lng: 126.3729801

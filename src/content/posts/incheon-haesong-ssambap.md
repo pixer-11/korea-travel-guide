@@ -9,12 +9,12 @@ gallery: []
 place:
   id: ChIJRTA16iaRezURSc2ugUohFos
   name: Haesong Ssambap
-  address: '177 Gonghangseo-ro, Nambuk-dong, Jung-gu, Incheon, South Korea'
+  address: 177 Gonghangseo-ro, Nambuk-dong, Yeongjong-gu, Incheon, South Korea
+  addressSource: https://www.yeongjong.go.kr/main/content/view.do?sn=205
   rating: 4
   userRatingsTotal: 3005
   priceLevel: 2
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=10022234624646630729&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=10022234624646630729&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 37.4427112
   lng: 126.43043349999999
@@ -29,10 +29,21 @@ place:
     - 'Sunday: 10:30 AM – 9:00 PM'
   busyness:
     updated: '2026-12-28'
-    weekdayQuiet: [20]
-    weekdayBusy: [12, 13]
-    weekendBusy: [11, 12, 13, 14, 15, 16, 17, 18]
-    venueId: 'ven_736f46686f55677532635352557a6552616936314154524a496843'
+    weekdayQuiet:
+      - 20
+    weekdayBusy:
+      - 12
+      - 13
+    weekendBusy:
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+      - 16
+      - 17
+      - 18
+    venueId: ven_736f46686f55677532635352557a6552616936314154524a496843
 tags:
   - incheon
   - street food

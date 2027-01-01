@@ -25,11 +25,11 @@ gallery:
 place:
   id: ChIJ14998Jp4ezURyTMW5UI09Jc
   name: Incheon Chinatown
-  address: '12-17 Chinatown-ro 26beon-gil, Jung-gu, Incheon, South Korea'
+  address: 12-17 Chinatown-ro 26beon-gil, Jemulpo-gu, Incheon, South Korea
+  addressSource: https://www.jemulpo.go.kr/tour/trsptInfoDetail.do?trspt_seq=87&menu_code=01
   rating: 4
   userRatingsTotal: 13460
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=10949434055960441801&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=10949434055960441801&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 37.475589
   lng: 126.61788489999999

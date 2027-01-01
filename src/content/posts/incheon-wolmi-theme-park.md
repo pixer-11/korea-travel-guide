@@ -23,11 +23,11 @@ heroImage:
 place:
   id: ChIJ_99FToiCezURBfrQIL7RhFE
   name: Wolmi Theme Park
-  address: '81 Wolmimunhwa-ro, Jung-gu, Incheon, South Korea'
+  address: 81 Wolmimunhwa-ro, Jemulpo-gu, Incheon, South Korea
+  addressSource: https://www.jemulpo.go.kr/tour/trsptInfoDetail.do?trspt_seq=33&menu_code=11
   rating: 4
   userRatingsTotal: 8174
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=5874050428522527237&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=5874050428522527237&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 37.471363499999995
   lng: 126.59628579999999
