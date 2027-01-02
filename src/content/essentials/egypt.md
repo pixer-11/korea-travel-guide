@@ -2,7 +2,7 @@
 country: "Egypt"
 title: "Egypt Travel Essentials: Visa, Transport & More"
 description: "Know before you go to Egypt — current visa & entry, getting around, money, best time to visit, and emergency numbers, with official sources."
-lastReviewed: 2027-01-01
+lastReviewed: 2027-01-02
 draft: false
 ---
 
@@ -42,7 +42,7 @@ If you can be flexible, Christmas, New Year and Easter are the busiest weeks wit
 
 Egypt operates a single, unified emergency number, 112, which connects callers to all emergency services, complemented by direct lines for police (122), ambulance (123), fire (180), and tourist police (126). The direct-dial numbers remain widely used and worth keeping saved, since 112 coverage can be patchy outside major cities.
 
-The Tourist Police line deserves special mention: they have offices at the main sites and are the people to go to for a scam, a theft or a problem with a guide. Expect visible security at tourist infrastructure, since metal detectors at hotel doors and site gates, tourist police at every major site, and checkpoints on intercity roads are standard. As of January 2027 the UK government advises against all travel to North Sinai and to the strip within 20km of the Libyan border, and against all but essential travel to the inland north of South Sinai and to parts of the Western Desert away from the main oases and roads; Cairo, Luxor, Aswan, Abu Simbel and the Red Sea resorts are outside those areas. The conflict in the Middle East can also lead to flight cancellations and airspace closures at short notice, so check your home government's current advisory before finalising your itinerary.
+The Tourist Police line deserves special mention: they have offices at the main sites and are the people to go to for a scam, a theft or a problem with a guide. Expect visible security at tourist infrastructure, since metal detectors at hotel doors and site gates, tourist police at every major site, and checkpoints on intercity roads are standard. As of January 2027 the UK government advises against all travel to North Sinai and to the strip within 20km of the Libyan border, and against all but essential travel to the inland north of South Sinai and to parts of the Western Desert away from the main oases and roads; Cairo, Luxor, Aswan, Abu Simbel and the Red Sea resorts are outside those areas. Military strikes in the Middle East resumed in January 2027, and the UK government warns of further escalation, flight cancellations and airspace closures at short notice, so check your home government's current advisory before finalising your itinerary and again before you fly.
 
 ## Official sources
 

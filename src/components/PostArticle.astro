@@ -811,6 +811,7 @@ const saveExtra = tripExtra(post);
   popupCountry={d.country}
   searchRegion={d.region}
   searchCountry={d.country ?? 'South Korea'}
+  alertCountry={isEvent && isEventPast(d) ? null : d.country}
   suppressPopup={true}
 >
   <article class="article article--post wrap">

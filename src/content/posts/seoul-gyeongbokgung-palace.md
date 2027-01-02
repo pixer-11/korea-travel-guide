@@ -45,7 +45,7 @@ faq:
   - q: What's the best time of year to visit?
     a: Late October to early November is considered peak season for foliage around Gyeonghoeru and Hyangwonjeong, while April brings cherry blossoms along the palace walls. Early mornings year-round are quieter than midday.
 aiGenerated: true
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -72,6 +72,6 @@ The palace opens at 9am, but closing time moves with the season: 5pm from Novemb
 
 ## Nearby & tips
 
-Bukchon Hanok Village, a preserved hillside neighborhood of traditional houses, sits just east of the palace and pairs naturally with a visit. Insadong, known for tea houses, galleries, and antique shops, is a short walk further east. Directly north is Cheong Wa Dae (the Blue House), which is the president's office again. Public tours stopped in August 2025, and no reopening date has been announced. For food, the streets around Gyeongbokgung Station and Tongin Market (a few minutes northwest) offer inexpensive Korean lunches, including the market's well-known dosirak (lunch box) stalls using brass coin currency.
+Bukchon Hanok Village, a preserved hillside neighborhood of traditional houses, sits just east of the palace and pairs naturally with a visit. Insadong, known for tea houses, galleries, and antique shops, is a short walk further east. Directly north is Cheong Wa Dae (the Blue House), which is the president's office again. Public tours stopped in August 2025. The presidential office said in September 2026 that it planned to bring them back during 2027, without giving a date. For food, the streets around Gyeongbokgung Station and Tongin Market (a few minutes northwest) offer inexpensive Korean lunches, including the market's well-known dosirak (lunch box) stalls using brass coin currency.
 
 Budget 2-3 hours for the palace alone, more if combining it with the folk museum or a hanbok rental session, which typically adds photo time in front of Gyeonghoeru.

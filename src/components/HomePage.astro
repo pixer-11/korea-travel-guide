@@ -30,6 +30,8 @@ import { MONTH_SLUGS } from '../lib/when-to-go.mjs';
 import { esimCountries } from '../lib/esim-paths.mjs';
 import { longWeekends, homeGroup, GROUP_ORDER, bandString, diverseNewest, roundRobinByCountry, countLastWeek } from '../lib/home-data.mjs';
 import countriesData from '../../data/countries.json';
+import travelAlerts from '../../data/travel-alerts.json';
+import { warnedCountries } from '../lib/travel-alert.mjs';
 import countryFacts from '../../data/country-facts.json';
 import refreshCursor from '../../data/refresh-cursor.json';
 import { heroIsWideEnough } from '../lib/ogPhoto.mjs';
@@ -172,9 +174,13 @@ const itinFor = (c: any) => {
     .sort((a, b) => a.data.days - b.data.days || (cityGuides.get(b.data.city) ?? 0) - (cityGuides.get(a.data.city) ?? 0))[0];
   return it ? { href: P(`/itinerary/${it.id}/`), city: localizePlace(it.data.city, lang) } : null;
 };
+const warned = warnedCountries(travelAlerts);
 const pickCountries = live.map((c) => {
   const f = factsBy[c.name];
-  const bands = bandString(f?.climate);
+  const monthly = bandString(f?.climate);
+  // Under a whole-country travel warning the weather is still shown, but there is no
+  // verdict: no "good in January" pill, no itinerary picked for the month.
+  const bands = warned.has(c.name) ? '' : monthly;
   const tz = COUNTRY_TIME[c.iso2.toUpperCase()];
   return {
     slug: c.slug,
@@ -183,7 +189,7 @@ const pickCountries = live.map((c) => {
     iso2: c.iso2,
     guides: c.count,
     bands,
-    climate: bands ? f.climate.map((m: any) => ({ hi: Math.round(m.hi), rain: Math.round(m.rain) })) : null,
+    climate: monthly ? f.climate.map((m: any) => ({ hi: Math.round(m.hi), rain: Math.round(m.rain) })) : null,
     city: f?.climateCity ? localizePlace(f.climateCity, lang) : '',
     itin: itinFor(c),
     esim: esimSlugs.has(c.slug),

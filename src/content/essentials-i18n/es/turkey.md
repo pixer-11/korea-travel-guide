@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: turkey
-srcHash: dce416073dd5
+srcHash: 5476f4f909d2
 title: 'Turquía: información esencial para viajar (visado, transporte y más)'
 description: 'Lo que debe saber antes de viajar a Turquía: visado y entrada al país, cómo moverse, dinero, mejor época para visitar y números de emergencia, con fuentes oficiales.'
 ---
@@ -51,7 +51,7 @@ La geografía de Turquía hace que la "mejor" época dependa del itinerario, per
 
 Turquía utiliza un único número de emergencias unificado, el 112, que conecta a quien llama con todos los servicios, incluidos policía, bomberos, ambulancia, guardacostas y gendarmería. Turquía ha completado el proceso de fusionar todos los servicios de emergencia en un único centro de despacho; al llamar al 112 se puede solicitar ambulancia, policía dentro de los límites de la ciudad, cuerpo de bomberos, gendarmería fuera de las zonas urbanas, servicio forestal para incendios forestales, y guardacostas y rescate acuático. Las líneas directas más antiguas, como el 155 (policía), el 110 (bomberos), el 156 (gendarmería) y el 158 (guardacostas), siguen existiendo, pero el 112 es el número que hay que recordar en todo el país. Otras líneas directas útiles incluyen la policía municipal (153), emergencias de gas (187), electricidad (186) y agua (185), además de la Policía Turística en el 176. Las llamadas a los números cortos de emergencia son gratuitas desde cualquier operador móvil o de telefonía fija, y normalmente hay disponibilidad de inglés en el 112, aunque no de forma instantánea en todas las centrales de llamadas.
 
-Consejos generales de seguridad: conserve copias digitales y en papel de su pasaporte y de su visado/e-Visa, use las cajas fuertes del hotel en lugar de llevar grandes cantidades de efectivo, y consulte el aviso de viaje vigente de su propio gobierno para advertencias específicas de cada región, incluidas las zonas cercanas a la frontera con Siria, antes de finalizar su itinerario. En enero de 2027, el Gobierno británico desaconseja cualquier viaje a menos de 10 km de la frontera con Siria y advierte de que el conflicto en Oriente Medio puede provocar cancelaciones de vuelos y cierres del espacio aéreo con poca antelación.
+Consejos generales de seguridad: conserve copias digitales y en papel de su pasaporte y de su visado/e-Visa, use las cajas fuertes del hotel en lugar de llevar grandes cantidades de efectivo, y consulte el aviso de viaje vigente de su propio gobierno para advertencias específicas de cada región, incluidas las zonas cercanas a la frontera con Siria, antes de finalizar su itinerario. En enero de 2027, el Gobierno británico desaconseja cualquier viaje a menos de 10 km de la frontera con Siria. Desde que ese mes se reanudaron los ataques militares en Oriente Medio, advierte además del riesgo de una nueva escalada, de cancelaciones de vuelos y de cierres del espacio aéreo con poca antelación, así que vuelva a consultar las recomendaciones antes de volar.
 
 ## Fuentes oficiales
 

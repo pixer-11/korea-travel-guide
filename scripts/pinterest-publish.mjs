@@ -25,6 +25,7 @@ import sharp from 'sharp';
 import { upright } from './lib/upright.mjs';
 import { getAccessToken } from './lib/pinterest-token.mjs';
 import { imageFetch } from './lib/image-fetch.mjs';
+import { warnedPlaces } from './lib/travel-alerts.mjs';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
@@ -35,6 +36,9 @@ const SITE_URL = 'https://wanderatlasguides.com';
 // NOTE: the API sandbox (api-sandbox.pinterest.com) requires its own console-
 // generated token — our OAuth token 401s there, so there is no sandbox mode.
 const API = process.env.PINTEREST_API_BASE || 'https://api.pinterest.com/v5';
+
+// No pin that sends people to a place under a travel warning; its guides wait their turn.
+const WARNED = warnedPlaces();
 
 // Direct token (secret override) OR the OAuth refresh store (PINTEREST_APP_SECRET
 // + data/pinterest-token.enc) — resolved in main().
@@ -168,7 +172,7 @@ async function loadMagnetTargets(state) {
       const key = `magnet:itinerary:${f.replace(/\.md$/, '')}`;
       if (state.magnetPinned?.[key]) continue;
       const { data } = matter(await readFile(join(ITINERARIES_DIR, f), 'utf8'));
-      if (data.draft) continue;
+      if (data.draft || WARNED.has(data.country)) continue;
       const firstStop = data.itinerary?.[0]?.stops?.[0]?.slug;
       if (!firstStop) continue;
       // Hero comes from the first stop's post — a real photo of a real place,
@@ -246,7 +250,7 @@ async function main() {
     if (state.pinned[slug]) continue;
     try {
       const { data } = matter(await readFile(join(POSTS_DIR, f), 'utf8'));
-      unpinned.push({ slug, ...data });
+      if (!WARNED.has(data.country)) unpinned.push({ slug, ...data });
     } catch {}
   }
   const posts = choosePins(unpinned, { types: trial?.types, stopped, today });

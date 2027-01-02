@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: egypt
-srcHash: 48f016bc0024
+srcHash: 0b2232063231
 title: 'Información esencial para viajar a Egipto: visado, transporte y más'
 description: 'Lo que debe saber antes de viajar a Egipto: visado y entrada al país, cómo moverse, dinero, la mejor época para viajar y números de emergencia, con fuentes oficiales.'
 ---
@@ -42,7 +42,7 @@ Si puede ser flexible, Navidad, Año Nuevo y Semana Santa son las semanas de may
 
 Egipto opera un único número de emergencia unificado, el 112, que conecta a quien llama con todos los servicios de emergencia, complementado por líneas directas para la policía (122), ambulancia (123), bomberos (180) y policía turística (126). Los números de marcado directo siguen usándose ampliamente y conviene guardarlos, ya que la cobertura del 112 puede ser irregular fuera de las grandes ciudades.
 
-La línea de la Policía Turística merece una mención especial: tienen oficinas en los principales sitios y son a quienes acudir en caso de estafa, robo o problema con un guía. Es normal encontrar seguridad visible en la infraestructura turística, ya que los detectores de metales en las puertas de los hoteles y en los accesos a los yacimientos, la policía turística en cada sitio importante y los puestos de control en las carreteras interurbanas son habituales. En enero de 2027, el Gobierno británico desaconseja cualquier viaje al norte del Sinaí y a la franja de 20 km junto a la frontera con Libia, así como los viajes no esenciales al interior de la parte norte de Sinaí del Sur y a zonas del desierto occidental alejadas de los principales oasis y carreteras; El Cairo, Luxor, Asuán, Abu Simbel y los centros turísticos del mar Rojo quedan fuera de esas zonas. El conflicto en Oriente Medio también puede provocar cancelaciones de vuelos y cierres del espacio aéreo con poca antelación, así que consulte la advertencia de viaje vigente de su propio gobierno antes de finalizar su itinerario.
+La línea de la Policía Turística merece una mención especial: tienen oficinas en los principales sitios y son a quienes acudir en caso de estafa, robo o problema con un guía. Es normal encontrar seguridad visible en la infraestructura turística, ya que los detectores de metales en las puertas de los hoteles y en los accesos a los yacimientos, la policía turística en cada sitio importante y los puestos de control en las carreteras interurbanas son habituales. En enero de 2027, el Gobierno británico desaconseja cualquier viaje al norte del Sinaí y a la franja de 20 km junto a la frontera con Libia, así como los viajes no esenciales al interior de la parte norte de Sinaí del Sur y a zonas del desierto occidental alejadas de los principales oasis y carreteras; El Cairo, Luxor, Asuán, Abu Simbel y los centros turísticos del mar Rojo quedan fuera de esas zonas. En enero de 2027 se reanudaron los ataques militares en Oriente Medio, y el Gobierno británico advierte del riesgo de una nueva escalada, de cancelaciones de vuelos y de cierres del espacio aéreo con poca antelación, así que consulte la advertencia de viaje vigente de su propio gobierno antes de finalizar su itinerario y de nuevo antes de volar.
 
 ## Fuentes oficiales
 

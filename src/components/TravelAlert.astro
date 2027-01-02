@@ -1,0 +1,33 @@
+---
+import alerts from '../../data/travel-alerts.json';
+import { localizePlace } from '../i18n/places';
+import { localeCodes, type Lang } from '../i18n/utils';
+import { travelAlertFor, travelAlertText } from '../lib/travel-alert.mjs';
+
+// One line under the search box on every page of a place under a whole-country travel
+// warning (data/travel-alerts.json, rewritten nightly). Nothing at all elsewhere.
+interface Props { country?: string | null; lang: Lang }
+const { country, lang } = Astro.props;
+const alert = travelAlertFor(alerts as any, country);
+const text = alert && travelAlertText({
+  level: alert.level,
+  place: localizePlace(country as string, lang),
+  date: new Date(`${alert.asOf}T00:00:00Z`).toLocaleDateString(localeCodes[lang], { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' }),
+  lang,
+});
+---
+{alert && text && (
+  <aside class="travel-alert" aria-label={text.label}>
+    <div class="wrap">
+      <p><b>{text.label}</b>{' '}{text.body}{' '}<a href={alert.source} target="_blank" rel="noopener">{text.link}</a></p>
+    </div>
+  </aside>
+)}
+
+<style>
+  .travel-alert { background: var(--accent-soft); border-bottom: 1px solid color-mix(in srgb, var(--accent) 32%, var(--line)); color: var(--ink); }
+  .travel-alert p { margin: 0; padding: 0.7rem 0; font-size: 0.95rem; line-height: 1.55; max-width: 62rem; text-wrap: pretty; }
+  .travel-alert b { margin-right: 0.35em; }
+  .travel-alert a { color: var(--accent-text); font-weight: 600; text-decoration: underline; text-underline-offset: 0.16em; white-space: nowrap; }
+  @media (max-width: 640px) { .travel-alert b { display: block; } .travel-alert a { white-space: normal; } }
+</style>

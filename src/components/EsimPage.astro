@@ -160,7 +160,7 @@ const jsonLd = {
 };
 ---
 
-<BaseLayout image={ogPhoto} title={metaTitle} description={metaDesc} lang={lang} localized={true} suppressPopup={true}>
+<BaseLayout image={ogPhoto} title={metaTitle} description={metaDesc} lang={lang} localized={true} suppressPopup={true} alertCountry={country.name}>
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 
   <article class="es" data-esim={country.slug}>

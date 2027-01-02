@@ -1,0 +1,10 @@
+{
+  "_comment": "Places the UK government warns against travelling to as a WHOLE (all travel, or all but essential travel). Written by scripts/refresh-travel-alerts.mjs, nightly, from gov.uk's own content API. Every page of a listed place opens with the strip in src/components/TravelAlert.astro, and the home page stops recommending it. Warnings for part of a country are not listed here: the country page's safety section carries them.",
+  "alerts": {
+    "United Arab Emirates": {
+      "level": "all-but-essential",
+      "asOf": "2027-01-02",
+      "source": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates"
+    }
+  }
+}

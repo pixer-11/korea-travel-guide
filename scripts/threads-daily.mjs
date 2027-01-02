@@ -23,6 +23,7 @@ import { socialCover, grade } from './lib/social-cover.mjs';
 import { sendTelegram, sendTelegramForm, telegramCreds } from './lib/telegram.mjs';
 import { buildIgCaption } from './lib/ig-caption.mjs';
 import { newCardAllowed } from './lib/social-window.mjs';
+import { warnedPlaces } from './lib/travel-alerts.mjs';
 
 const POSTS_DIR = 'src/content/posts';
 const STATE_FILE = 'data/threads-daily.json';
@@ -107,6 +108,7 @@ const cardEligible = (slug, fm) => {
 };
 const files = readdirSync(POSTS_DIR).filter(f => f.endsWith('.md'));
 const candidates = [];
+const warned = warnedPlaces(); // no card that sends people to a place under a travel warning
 let ineligible = 0;
 for (const f of files) {
   const raw = readFileSync(join(POSTS_DIR, f), 'utf8');
@@ -115,7 +117,7 @@ for (const f of files) {
   let fm;
   try { fm = yaml.load(m[1]); } catch { continue; }
   const slug = f.replace(/\.md$/, '');
-  if (!cardEligible(slug, fm)) { if (!fm?.draft) ineligible++; continue; }
+  if (!cardEligible(slug, fm) || warned.has(fm.country)) { if (!fm?.draft) ineligible++; continue; }
   if (state.used.includes(slug)) continue;
   candidates.push({ slug, fm, body: m[2] });
 }
@@ -125,7 +127,7 @@ const pool = candidates.length ? candidates : files.map(f => {
   const raw = readFileSync(join(POSTS_DIR, f), 'utf8');
   const m = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/);
   return m ? { slug: f.replace(/\.md$/, ''), fm: yaml.load(m[1]), body: m[2] } : null;
-}).filter(p => p && cardEligible(p.slug, p.fm)); // same bar when the backlog cycles
+}).filter(p => p && cardEligible(p.slug, p.fm) && !warned.has(p.fm.country)); // same bar when the backlog cycles
 // `--slug=x` picks one post instead of drawing at random. The carousel bugs are
 // only visible in the finished image, and re-rolling the dice hoping to land on
 // the broken post again is no way to check a fix.

@@ -173,7 +173,7 @@ const seeds = data.events
 const onThisMonth: { name: string; region: string; href: string; at: number; when: string }[] = [...guides, ...seeds].sort((a, b) => a.at - b.at || 0);
 ---
 
-<BaseLayout image={ogPhoto} title={title} description={dek} lang={lang} localized={true} suppressPopup={true} noindex={monthNoindex}>
+<BaseLayout image={ogPhoto} title={title} description={dek} lang={lang} localized={true} suppressPopup={true} noindex={monthNoindex} alertCountry={data.country}>
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
 
   <article class="wtg">

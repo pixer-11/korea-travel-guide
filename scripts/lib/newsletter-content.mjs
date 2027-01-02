@@ -2,18 +2,20 @@ import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import matter from 'gray-matter';
 import { isOffTopicHero } from './offtopic.mjs';
+import { warnedPlaces } from './travel-alerts.mjs';
 
 const MAX_STORIES = 4;   // hero + up to 3 more cards
 const MAX_EVENTS = 3;
 
-export function loadPosts(dir) {
+// A letter recommends, so a place under a whole-country travel warning stays out of it.
+export function loadPosts(dir, warned = warnedPlaces()) {
   return readdirSync(dir)
     .filter((f) => f.endsWith('.md'))
     .map((f) => {
       const { data } = matter(readFileSync(join(dir, f), 'utf8'));
       return { slug: f.replace(/\.md$/, ''), data };
     })
-    .filter((p) => !p.data.draft);
+    .filter((p) => !p.data.draft && !warned.has(p.data.country));
 }
 
 export function audienceKey(regionSlug, lang) {
@@ -38,7 +40,7 @@ const byPubDesc = (a, b) => new Date(b.data.pubDate) - new Date(a.data.pubDate);
 // next month ranks in the country's top-4 months AND improves on this month,
 // which is what makes the list rotate through the year instead of repeating
 // the same three mild countries.
-export function pickTimingCountries({ factsPath, now, count = 3 }) {
+export function pickTimingCountries({ factsPath, now, count = 3, warned = warnedPlaces() }) {
   let facts;
   try { facts = JSON.parse(readFileSync(factsPath, 'utf8')).countries || {}; }
   catch { return []; }
@@ -47,6 +49,7 @@ export function pickTimingCountries({ factsPath, now, count = 3 }) {
   const out = [];
   for (const [country, f] of Object.entries(facts)) {
     const climate = f?.climate;
+    if (warned.has(country)) continue;
     if (!Array.isArray(climate) || climate.length !== 12) continue;
     const totalRain = Math.max(1, climate.reduce((s, c) => s + (c.rain || 0), 0));
     const comfort = (c) => Math.abs(c.hi - 24) + ((c.rain || 0) / totalRain) * 100;

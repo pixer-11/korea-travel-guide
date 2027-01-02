@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-gyeongbokgung-palace
-srcHash: 'd4658723c5af'
+srcHash: '142428ccc5c4'
 title: 'Palacio Gyeongbokgung: Guía de viaje de Seúl'
 description: El Palacio Gyeongbokgung, el palacio real más grande y majestuoso de la era Joseon en Seúl, se accede mejor por la Estación Gyeongbokgung (Línea 3), Salida 5, que conduce casi directamente a la puerta principal.
 quickAnswer: 'El Palacio Gyeongbokgung, el palacio real más grande y majestuoso de la era Joseon en Seúl, se accede mejor por la Estación Gyeongbokgung (Línea 3), Salida 5, que conduce casi directamente a la puerta principal. Calcula entre 2 y 3 horas para ver el Salón del Trono Geunjeongjeon, el Pabellón Gyeonghoeru y el Museo Folclórico Nacional dentro del recinto, y trata de coordinar tu visita con la Ceremonia del Cambio de la Guardia Real en la puerta principal. El palacio cierra los martes, y la última entrada es una hora antes del cierre: a las 16:00 de noviembre a febrero.'
@@ -46,6 +46,6 @@ El verano es caluroso y hay poca sombra en los patios abiertos, por lo que las v
 
 ## Cerca de allí y consejos
 
-La Aldea Hanok de Bukchon, un barrio de casas tradicionales conservado en la ladera de una colina, se encuentra justo al este del palacio y combina muy bien con la visita. Insadong, conocido por sus casas de té, galerías y tiendas de antigüedades, está un poco más al este, a poca distancia caminando. Justo al norte está Cheong Wa Dae (la Casa Azul), que vuelve a ser la oficina presidencial. Las visitas se suspendieron en agosto de 2025 y aún no se ha anunciado la fecha de reapertura.
+La Aldea Hanok de Bukchon, un barrio de casas tradicionales conservado en la ladera de una colina, se encuentra justo al este del palacio y combina muy bien con la visita. Insadong, conocido por sus casas de té, galerías y tiendas de antigüedades, está un poco más al este, a poca distancia caminando. Justo al norte está Cheong Wa Dae (la Casa Azul), que vuelve a ser la oficina presidencial. Las visitas se suspendieron en agosto de 2025. En septiembre de 2026 la oficina presidencial dijo que tenía previsto retomarlas durante 2027, sin dar una fecha.
 
 Para comer, las calles alrededor de la Estación Gyeongbokgung y el Mercado Tongin (a pocos minutos al noroeste) ofrecen almuerzos coreanos económicos, incluidos los conocidos puestos de dosirak (cajas de almuerzo) del mercado, que funcionan con monedas de latón como moneda interna. Reserva de 2 a 3 horas solo para el palacio, más si lo combinas con el museo folclórico o una sesión de alquiler de hanbok, que suele añadir tiempo extra para las fotos frente a Gyeonghoeru.

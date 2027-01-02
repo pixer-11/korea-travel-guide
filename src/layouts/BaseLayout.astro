@@ -12,6 +12,7 @@ import { SITE } from '../siteConfig';
 import { getLangFromUrl, localeCodes, localizePath, stripLocale, useTranslations, type Lang } from '../i18n/utils';
 import { fitsWidth } from '../lib/textWidth.mjs';
 import { localizePlace } from '../i18n/places';
+import TravelAlert from '../components/TravelAlert.astro';
 
 interface Props {
   title: string;
@@ -60,9 +61,12 @@ interface Props {
   siteSearch?: boolean;
   searchRegion?: string;
   searchCountry?: string;
+  // Whose travel warning opens the page (TravelAlert, English country name). Defaults
+  // to `searchCountry`; null on a page that plans no trip (an event already over).
+  alertCountry?: string | null;
 }
 
-const { title, description, image, article = false, jsonLd, localized = false, localizedLangs, noindex = false, suppressPopup = false, noAnalytics = false, popupRegion, popupCountry, siteSearch = true, searchRegion, searchCountry } = Astro.props;
+const { title, description, image, article = false, jsonLd, localized = false, localizedLangs, noindex = false, suppressPopup = false, noAnalytics = false, popupRegion, popupCountry, siteSearch = true, searchRegion, searchCountry, alertCountry = searchCountry } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 const t = useTranslations(lang);
 // The place the search box names (region first, else country), localized.
@@ -413,6 +417,7 @@ const orgLd = {
         </div>
       </div>
     )}
+    <TravelAlert country={alertCountry} lang={lang} />
     <main id="main" tabindex="-1">
       <slot />
     </main>

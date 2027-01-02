@@ -146,7 +146,7 @@ const jsonLd = {
 };
 ---
 
-<BaseLayout title={metaTitle} description={metaDesc} image={ogPhoto} jsonLd={jsonLd} localized={true} suppressPopup={true}>
+<BaseLayout title={metaTitle} description={metaDesc} image={ogPhoto} jsonLd={jsonLd} localized={true} suppressPopup={true} alertCountry={first.country}>
   <article class="wtg wrap">
     <nav class="wtg-crumb" aria-label={indexShort}>
       <a href={localizePath('/', lang)}>{t('post.home')}</a>

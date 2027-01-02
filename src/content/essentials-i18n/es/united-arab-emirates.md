@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: united-arab-emirates
-srcHash: 2d99681e35f9
+srcHash: 86a3fc424a1f
 title: 'Emiratos Árabes Unidos: información esencial para viajar (visado, transporte y más)'
 description: 'Lo que debe saber antes de viajar a los Emiratos Árabes Unidos: visado y requisitos de entrada vigentes, cómo moverse, dinero, mejor época para viajar y números de emergencia, con fuentes oficiales.'
 ---
@@ -46,7 +46,7 @@ Una nota de planificación: el Ramadán es una observancia lunar que se adelanta
 
 Los EAU tienen una baja tasa de delitos violentos y servicios de emergencia eficientes. Puede llamar al 999 para la Policía, al 998 para Ambulancia, al 997 para el Departamento de Bomberos (Defensa Civil), al 996 para Guardacostas y al 995 para Búsqueda y Rescate, desde cualquier punto de los EAU. Estas llamadas son gratuitas desde cualquier teléfono móvil o fijo. Para asuntos policiales que no sean emergencias, Dubái dispone de una línea aparte, el 901, que atiende consultas generales y no ayuda urgente; el 999 sigue siendo el número para cualquier asunto verdaderamente urgente.
 
-La situación regional es otra cuestión. Desde que empezó el conflicto a principios de 2026 ha habido ataques y represalias en distintos puntos de Oriente Medio, y la información para viajeros del Gobierno británico (actualizada el 18 de noviembre de 2026) considera alto el riesgo de una escalada repentina y advierte de posibles cancelaciones de vuelos y cierres del espacio aéreo con poca antelación. Consulte las recomendaciones de su propio Gobierno antes de reservar y de nuevo antes de volar.
+La situación regional es otra cuestión. A principios de enero de 2027, Estados Unidos e Israel reanudaron los ataques contra Irán, e Irán respondió con ataques en toda la región, también en los Emiratos Árabes Unidos. A 2 de enero de 2027, el Gobierno británico desaconseja todos los viajes no esenciales al país entero, y el Departamento de Estado de Estados Unidos lo tiene en su nivel de alerta más alto, el 4: «No viajar». Esa mañana se cerró durante un tiempo parte del espacio aéreo emiratí y hubo retrasos y cancelaciones en los dos aeropuertos de Dubái. Lea las recomendaciones de su propio Gobierno y consulte a su aerolínea antes de reservar y de nuevo antes de volar. Si ya está en el país, siga las indicaciones de las autoridades locales y, si le piden que se refugie, quédese en el interior de un edificio, lejos de las ventanas.
 
 Si se ve involucrado en un incidente de tráfico, no intente resolverlo por su cuenta: llame a la policía al 999 desde cualquier punto de los EAU. En caso de incendio, llame a Defensa Civil al 997 desde cualquier punto de los EAU, y abandone el lugar con calma por las salidas señalizadas, sin detenerse a recoger pertenencias.
 
@@ -65,5 +65,6 @@ Se aplican las precauciones habituales de seguridad para viajeros: conserve copi
 - [Visit Dubai – Guía oficial de divisas del organismo de turismo](https://www.visitdubai.com/en/plan-your-trip/currency)
 - [Banco Central de los EAU](https://www.centralbank.ae/en/)
 - [Información para viajeros del Gobierno británico: Emiratos Árabes Unidos](https://www.gov.uk/foreign-travel-advice/united-arab-emirates)
+- [Embajada de Estados Unidos en los EAU: avisos de viaje y alertas de seguridad (en inglés)](https://ae.usembassy.gov/category/alert/)
 
 *Las normas sobre visados, tarifas y duración de las estancias cambian periódicamente, a veces con poco margen de aviso, como ocurrió con la multa unificada por exceso de estancia en febrero de 2026 y la ampliación del visado condicionado a la llegada en junio de 2026; verifique siempre los requisitos específicos de su nacionalidad en los enlaces oficiales anteriores poco antes de viajar.*
