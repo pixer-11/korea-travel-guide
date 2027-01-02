@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: takamatsu-ritsurin-garden
-srcHash: 'd3137eb56922'
+srcHash: 'c869821429d5'
 title: 'Jardín Ritsurin: guía de viaje de Takamatsu (4.5★)'
 description: En Ritsurin-chō (Takamatsu), a unos 2 km al sur de la estación JR de Takamatsu, se encuentra el Jardín Ritsurin, un jardín de paseo que un señor feudal mandó crear en el siglo XVII y donde hay estanques, puentes en arco, una casa de té y paseos en barca de madera. Con una valoración de 4.5★ (16,296 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En Ritsurin-chō (Takamatsu), a unos 2 km al sur de la estación JR de Takamatsu, se encuentra el Jardín Ritsurin, un jardín de paseo que un señor feudal mandó crear en el siglo XVII. Cuenta con estanques, puentes en arco y una casa de té, y ofrece paseos en barca de madera. El horario varía según el mes, con apertura entre las 5:30am y las 7am y cierre entre las 5pm y las 7pm. Para recorrer los senderos con tranquilidad, lo ideal es llegar entre las 7am y las 9am. Los fines de semana conviene evitar la franja de 10am a 4pm, que es la de mayor afluencia.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Qué horario tiene el Jardín Ritsurin?
     a: El jardín abre todos los días de 7am a 5pm en diciembre y enero, de 7am a 5:30pm en febrero y de 6:30am a 6pm en marzo. En abril, mayo y septiembre abre de 5:30am a 6:30pm, y de junio a agosto, de 5:30am a 7pm. En octubre el horario es de 6am a 5:30pm y en noviembre, de 6:30am a 5pm.
   - q: ¿Cómo se llega al Jardín Ritsurin desde la estación de Takamatsu?
-    a: Puede tomar un autobús que baja hacia el sur por Chūō-dōri hasta la puerta este o ir caminando, en unos 25 minutos. Otra opción es la línea Kotoden Kotohira hasta la estación de Ritsurin-Kōen, o la línea JR Kōtoku hasta la estación de Ritsurin-Kōen-Kitaguchi, junto a la puerta norte.
+    a: Puede tomar un autobús que baja hacia el sur por Chūō-dōri hasta la puerta este o ir caminando, en unos 30 minutos. Otra opción es la línea Kotoden Kotohira hasta la estación de Ritsurin-Kōen, o la línea JR Kōtoku hasta la estación de Ritsurin-Kōen-Kitaguchi, junto a la puerta norte.
   - q: ¿Cuánto tiempo se necesita para visitar el Jardín Ritsurin?
     a: Para dar la vuelta al jardín sur, calcule entre unos 90 minutos y dos horas. Si quiere tomar el té en Kikugetsu-tei o dar el paseo en barca wasen, necesitará más tiempo.
   - q: ¿Qué se puede hacer cerca del Jardín Ritsurin?
@@ -51,7 +51,7 @@ Normas de cortesía que aquí conviene respetar:
 
 ## Cómo llegar y qué ver en los alrededores
 
-La entrada principal es la puerta este, que da a la avenida Chūō-dōri. Desde la estación JR de Takamatsu se puede tomar un autobús que baja hacia el sur por Chūō-dōri o bien ir caminando, en unos 25 minutos.
+La entrada principal es la puerta este, que da a la avenida Chūō-dōri. Desde la estación JR de Takamatsu se puede tomar un autobús que baja hacia el sur por Chūō-dōri o bien ir caminando, en unos 30 minutos.
 
 Hay dos estaciones más cercanas:
 

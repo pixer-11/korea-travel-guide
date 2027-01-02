@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: munich-dianatempel
-srcHash: '885ac14f5432'
+srcHash: '775ce68ff2f6'
 title: 'Dianatempel: guía de viaje de Múnich (4.7★)'
 description: 'En el centro del Hofgarten de Múnich, en el barrio de Altstadt-Lehel, se alza el Dianatempel, un pabellón renacentista con cúpula situado a dos minutos a pie de la estación de U-Bahn de Odeonsplatz. Valoración de 4.7★ (733 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el centro del Hofgarten de Múnich, en el barrio de Altstadt-Lehel, se alza el Dianatempel (templo de Diana), un pabellón renacentista coronado por una cúpula. Se llega en dos minutos a pie desde la estación de U-Bahn de Odeonsplatz. El jardín abre todos los días de 7am a 10pm. Los momentos de mayor calma son de 11am a 1pm entre semana y de 7am a 8am los fines de semana; la mayor afluencia se concentra los fines de semana de 10am a 9pm.
@@ -28,7 +28,7 @@ El Dianatempel data de 1615. Se construyó cuando el duque Maximiliano I mandó 
 
 El bronce que corona la cúpula es una copia de la *Tellus Bavarica*, figura que representa a Baviera. El original, atribuido a Hubert Gerhard, se conserva en el interior de la Residenz.
 
-Pese a su nombre, la estatua de lo alto no es Diana. Aun así, la denominación de «templo de Diana» ha perdurado, y los muniqueses la emplean sin pensárselo dos veces.
+La figura nació como una Diana. Gerhard la hizo hacia 1600 para una fuente de la Residenz, y se convirtió en la *Tellus Bavarica* al colocarla sobre el pabellón en 1615. Aun así, la denominación de «templo de Diana» ha perdurado, y los muniqueses la emplean sin pensárselo dos veces.
 
 ## Lo que la cúpula hace con el sonido
 

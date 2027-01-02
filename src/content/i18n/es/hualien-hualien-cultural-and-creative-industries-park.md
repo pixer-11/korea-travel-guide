@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hualien-hualien-cultural-and-creative-industries-park
-srcHash: '1b7d58781fb8'
+srcHash: 'b7c52a9cf2d8'
 title: 'Parque de las Industrias Culturales y Creativas de Hualien: Guía de viaje'
 description: 'El Parque de las Industrias Culturales y Creativas de Hualien reúne antiguos almacenes de una destilería de la era japonesa, de principios del siglo XX, hoy convertidos en galerías de ladrillo rojo, tiendas de artesanía y cafés de aire industrial en pleno centro de la ciudad de Hualien. 4.1★ (12.964 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque de las Industrias Culturales y Creativas de Hualien reúne antiguos almacenes de una destilería de la era japonesa, de principios del siglo XX, hoy convertidos en galerías de ladrillo rojo, tiendas de artesanía y cafés de aire industrial en pleno centro de la ciudad de Hualien. Las zonas al aire libre están abiertas las 24 horas y se pueden recorrer gratis. Los espacios interiores cierran los lunes y el resto de la semana tienen sus propios horarios. El centro de atención al visitante abre de martes a domingo, de 10:00 a 18:00. Los fines de semana, entre las 11:00 y las 18:00, es cuando más gente hay, así que, si es posible, conviene ir por la mañana de martes a viernes.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuándo hay menos gente?
     a: Si se quiere entrar en los edificios, las mañanas de martes a viernes suelen ser las más tranquilas. Los fines de semana, conviene llegar a las 10:00, cuando abre el centro de atención al visitante. El tramo de mayor afluencia es de 11:00 a 18:00, cuando los patios y las tiendas se llenan de excursionistas de un día.
   - q: ¿Cómo se llega desde la estación de tren de Hualien?
-    a: A pie son unos 15-20 minutos, o unos pocos minutos en taxi o en YouBike de alquiler. El parque está en el centro de la ciudad de Hualien, en la calle Zhonghua (Zhonghua Road).
+    a: A pie son unos 30 minutos, o un trayecto corto en taxi o en YouBike de alquiler. El parque está en el centro de la ciudad de Hualien, en la calle Zhonghua (Zhonghua Road).
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Entre 1,5 y 2 horas, si se quiere entrar de verdad en las tiendas y galerías en lugar de solo pasear entre los edificios.
 ---
@@ -26,7 +26,7 @@ Hoy, esas mismas naves albergan estudios de diseño, boutiques independientes y 
 
 ## Cómo llegar
 
-El parque se encuentra en la calle Zhonghua (Zhonghua Road), en pleno centro de la ciudad de Hualien, a solo 15-20 minutos a pie de la estación de tren de Hualien (Hualien Railway Station). Si se prefiere no caminar, un taxi o un YouBike alquilado en la estación llevan hasta allí en pocos minutos.
+El parque se encuentra en la calle Zhonghua (Zhonghua Road), en pleno centro de la ciudad de Hualien, a unos 30 minutos a pie de la estación de tren de Hualien (Hualien Railway Station). Si se prefiere no caminar, un taxi o un YouBike alquilado en la estación llevan hasta allí en pocos minutos.
 
 Muchos visitantes lo incluyen en una misma caminata junto con el mercado nocturno de Dongdamen (Dongdamen Night Market) y el paseo junto al río cercano, ya que los tres puntos están dentro de una zona céntrica muy compacta.
 

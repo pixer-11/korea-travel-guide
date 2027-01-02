@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pisac-pisac
-srcHash: 'eaf20f2a3cf0'
+srcHash: '802cf9721a59'
 title: 'Mirador «pisac»: guía de viaje (4.7★)'
 description: En Pisac, el pueblo del Valle Sagrado situado a una hora en coche de Cusco, se encuentra «pisac», un pequeño mirador que recibe valoraciones excelentes de forma constante. Su horario actual es de 8am–3pm.
 quickAnswer: En Pisac, el pueblo del Valle Sagrado situado a una hora en coche de Cusco, se encuentra «pisac», un pequeño mirador que recibe valoraciones excelentes de forma constante. Su horario actual es de 8am–3pm. Conviene ir por la mañana, ya que por la tarde suelen acumularse nubes sobre el valle, sobre todo en temporada de lluvias. Para localizarlo, utilice el código plus H5J2+CQP. Con una hora de visita basta; después puede bajar caminando al pueblo para recorrer el mercado.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Es lo mismo que las ruinas de Pisac?
     a: No. El Parque Arqueológico de Pisac es un recinto distinto que se encuentra más arriba en la montaña, y para entrar se necesita el boleto turístico de Cusco. El precio vigente puede consultarse en los puntos de venta oficiales o en la web de la autoridad de turismo de Cusco.
   - q: ¿Qué más hay cerca del mirador?
-    a: El principal atractivo es el mercado de Pisac, que se instala alrededor de la plaza del pueblo y alcanza su mayor animación los domingos. Valle Sagrado arriba se encuentran Urubamba y Ollantaytambo.
+    a: El principal atractivo es el mercado artesanal de Pisac, junto a la plaza del pueblo. Abre a diario y se anima sobre todo los martes, jueves y domingos. Valle Sagrado arriba se encuentran Urubamba y Ollantaytambo.
 ---
 
 Desde aquí arriba, Pisac parece un mapa de sí mismo. Por el fondo del valle discurre el río como una cinta pálida. A su lado se extiende la cuadrícula de tejados de calamina y teja del pueblo, y sobre ella las laderas aparecen talladas en los característicos andenes escalonados incas que han dado fama al lugar.
@@ -26,7 +26,7 @@ En Google, este mirador aparece sencillamente como «pisac». Aunque tiene pocas
 
 El río que se ve abajo es el Urubamba, aunque en este tramo los lugareños suelen llamarlo Vilcanota. Fue él quien modeló el Valle Sagrado, que desde aquí se prolonga hacia el noroeste en dirección al pueblo de Urubamba y a Ollantaytambo. En los campos del fondo del valle se cultiva maíz, y los incas construyeron los andenes para poder labrar las empinadas tierras que quedan por encima.
 
-Mirando hacia abajo se distingue con claridad el trazado del pueblo. La plaza central y las calles del mercado quedan muy próximas entre sí, mientras la carretera a Cusco sale del valle trepando en curvas cerradas. No hay mejor manera de entender la distribución de Pisac antes de recorrerlo a pie.
+Mirando hacia abajo se distingue con claridad el trazado del pueblo. La plaza central y el mercado artesanal quedan muy próximos entre sí, mientras la carretera a Cusco sale del valle trepando en curvas cerradas. No hay mejor manera de entender la distribución de Pisac antes de recorrerlo a pie.
 
 ## Cómo encontrar H5J2+CQP
 
@@ -80,6 +80,6 @@ Algunas costumbres le serán útiles:
 
 ## Bajada al mercado de Pisac
 
-Después de contemplar el valle desde lo alto, baje caminando hasta la plaza. El **mercado de Pisac** llena las calles del centro de tejidos, cerámica, platería y productos del campo. El domingo es tradicionalmente su gran día, cuando la gente de las comunidades agrícolas de los alrededores acude a comerciar. Por tradición, los martes y los jueves también hay más movimiento.
+Después de contemplar el valle desde lo alto, baje caminando hasta la plaza. El **mercado de Pisac**, con sus tejidos, cerámica y platería, tiene desde 2021 su propio centro artesanal a un paso de la plaza. El domingo es tradicionalmente uno de sus grandes días, cuando la gente de las comunidades agrícolas de los alrededores acude a comerciar. Por tradición, los martes y los jueves también hay más movimiento.
 
 En las calles que salen del mercado encontrará panaderías con hornos de barro donde se cuecen panes redondos y empanadas. Después puede tomar un colectivo de regreso a Cusco o seguir valle arriba hacia Urubamba y Ollantaytambo, que son las siguientes paradas para la mayoría de quienes van camino de Machu Picchu.

@@ -69,7 +69,7 @@ faq:
     a: An hour or two is typical for a walk and playground stop; picnicking families often stay much longer, especially in the evening.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -80,7 +80,7 @@ The lawns are the main event. They're mowed and irrigated to a green that looks 
 
 ## What's actually there
 
-Don't expect rides or ticketed attractions. This is a park in the traditional sense, and its charm is in the basics done well.
+This is a park in the traditional sense, and its charm is in the basics done well.
 
 - Wide lawns for picnics and ball games
 - A children's playground with shaded seating nearby
@@ -88,7 +88,7 @@ Don't expect rides or ticketed attractions. This is a park in the traditional se
 - Paved walking paths looping through planted trees
 - Benches and shaded pavilions for resting out of the sun
 
-Bring your own food if you want a real picnic. There's little in the way of formal dining inside, so a cooler bag and a mat go further than a wallet full of cash.
+Bring your own food if you want a real picnic. A cooler bag and a mat are all you need.
 
 ## Getting there
 
@@ -110,7 +110,7 @@ Sharjah National Park is genuinely one of the busiest green spaces in the emirat
 
 - Go on a weekday morning if you want the lawns mostly to yourself, as weekends and evenings draw big family crowds
 - Avoid Friday and Saturday evenings, when the park is at its fullest. Sharjah's weekend runs from Friday to Sunday
-- Bring your own mat, food, and drinks rather than expecting concessions on-site
+- Bring your own mat, food, and drinks for a picnic
 - Entry is free, but bring cash or a card in case you come across a small on-site vendor. It's for people who arrive prepared
 - Modest dress is appreciated, as with any public park in the UAE, even though there's no formal rule enforced
 - The most common visitor mistake is treating it like a theme park and expecting attractions. Come instead for a picnic and a walk

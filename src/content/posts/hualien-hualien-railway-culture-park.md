@@ -81,12 +81,12 @@ faq:
       Dongdamen Night Market area is within easy reach for food afterward.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-07'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-Long before Hualien became a jumping-off point for Taroko Gorge day trips, this stretch of Zhongshan Road was the nerve center of the narrow-gauge Hualien Port Line, the railway that hauled marble, sugar and passengers along Taiwan's east coast. The Railway Culture Park preserves the 1932 depot complex almost intact: low wooden dormitories with deep eaves, a red-brick machine shop, rusted turntables and rail spurs half-swallowed by grass.
+Long before Hualien became a jumping-off point for Taroko Gorge day trips, this stretch of Zhongshan Road was the nerve center of the narrow-gauge Taitung line, the railway that hauled marble, sugar and passengers along Taiwan's east coast. The Railway Culture Park preserves the 1932 depot complex almost intact: low wooden dormitories with deep eaves, a red-brick machine shop, rusted turntables and rail spurs half-swallowed by grass.
 
 You come here less for a single knockout sight than for the accumulated texture of the place, the way afternoon light slants through wooden louvers onto worn floorboards, the smell of old timber and machine oil that still clings to the workshop buildings, the quiet click of your own footsteps on gravel where steam locomotives once idled.
 

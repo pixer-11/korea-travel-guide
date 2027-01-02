@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: pisa-piazza-dei-cavalieri
-srcHash: '71eaecf539c7'
+srcHash: '8fd4129a2bd2'
 title: 骑士广场:比萨旅行指南(4.6★)
 description: 骑士广场(Piazza dei Cavalieri)是比萨的第二广场，从斜塔步行五分钟即到，工作日早上7点到9点(周末7点到10点)是旅行团到来前最安静的时段。
 quickAnswer: 骑士广场是比萨的第二广场，从斜塔步行五分钟即到，工作日早上7点到9点(周末7点到10点)是旅行团到来前最安静的时段。广场全天开放，免费通行，不过卡罗万宫(Palazzo della Carovana)和圣斯特凡诺教堂(Santo Stefano)有各自的开放时间。安排20到30分钟即可，若在广场边喝杯咖啡多坐一会儿，时间可以更长。
@@ -30,7 +30,7 @@ faq:
 
 他的雕像至今仍矗立在广场中央，神情严肃，身披全套铠甲，身后便是卡罗万宫(Palazzo della Carovana)。这座宫殿如今是比萨高等师范学校(Scuola Normale Superiore)的所在地。真正的亮点是宫殿的立面，乔尔乔·瓦萨里(Giorgio Vasari)在灰泥上刻下的寓意人物形象盘旋交织。
 
-宫殿旁矗立着骑士团圣斯特凡诺教堂(Santo Stefano dei Cavalieri),这座教堂低矮敦实，正面饰有条纹大理石，内部收藏着数百年前海战中缴获的奥斯曼海军旗帜。抬头看看附近钟楼宫(Palazzo dell'Orologio)上的大钟。宫殿的东北翼将“饥饿塔”纳入其中，这座塔背后藏着一段阴森的故事。
+宫殿旁矗立着骑士团圣斯特凡诺教堂(Santo Stefano dei Cavalieri),这座教堂的正面用白色大理石砌成，内部收藏着数百年前海战中缴获的奥斯曼海军旗帜。抬头看看附近钟楼宫(Palazzo dell'Orologio)上的大钟。宫殿的东北翼将“饥饿塔”纳入其中，这座塔背后藏着一段阴森的故事。
 
 但丁在《地狱篇》(*Inferno*)中曾提及这座塔。据说，一场政治背叛之后，一位比萨伯爵和他的儿子们在这里被活活饿死。
 

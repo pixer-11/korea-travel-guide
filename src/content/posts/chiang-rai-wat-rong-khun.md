@@ -78,7 +78,7 @@ faq:
     a: Yes, the Blue Temple (Wat Rong Suea Ten) and the Black House (Baan Dam Museum) are both in the Chiang Rai area and pair naturally with Wat Rong Khun for a full day of the city's modern temple art.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Wat Rong Khun is worth the trip
@@ -97,7 +97,7 @@ Wat Rong Khun is located in Pa O Don Chai subdistrict, Mueang Chiang Rai Distric
 
 ## What to see and do
 
-Start at the entrance bridge flanked by hundreds of outstretched hands rising from the ground. The installation is called "The Cycle of Rebirth," and crossing it symbolically means leaving the cycle of desire behind before reaching enlightenment. Beyond it, a small bridge guarded by two mythical Kala/Rahu figures leads to the main **Ubosot** (ordination hall), the temple's centerpiece, decorated inside with murals that blend traditional Buddhist iconography with startling modern imagery: jet engines, superheroes, and apocalyptic scenes are woven alongside the Buddha's teachings. Photography is generally not allowed inside this hall.
+Start at the entrance bridge flanked by hundreds of outstretched hands rising from the ground. The installation is called "The Cycle of Rebirth," and crossing it symbolically means leaving the cycle of desire behind before reaching enlightenment. Beyond it, the "gate of heaven", guarded by figures representing Death and Rahu, leads to the main **Ubosot** (ordination hall), the temple's centerpiece, decorated inside with murals that blend traditional Buddhist iconography with startling modern imagery: jet engines, superheroes, and apocalyptic scenes are woven alongside the Buddha's teachings. Photography is generally not allowed inside this hall.
 
 Don't skip the rest of the grounds: the striking gold-colored building near the entrance is not a shrine but the restrooms, deliberately gilded to represent the body (contrasted with the white temple representing the mind). There's also a gallery/gift shop selling Chalermchai's prints and postcards, and a large ceremonial bell that visitors can ring once for good luck. Set aside 60–90 minutes to walk the grounds at an easy pace without rushing the bridge photo queue.
 

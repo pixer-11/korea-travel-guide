@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sai-kung-tin-hau-temple-joss-house-bay
-srcHash: '048302b5177b'
+srcHash: '0be8a0c4e03c'
 title: 'Templo de Tin Hau de Joss House Bay: guía de viaje de Sai Kung (4.3★)'
 description: En la orilla norte de Joss House Bay, en el distrito de Sai Kung, el Templo de Tin Hau abre todos los días de 8am a 5pm. Con 4.3★ (179 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
 quickAnswer: El Templo de Tin Hau de Joss House Bay se alza en la orilla norte de la bahía, en el distrito de Sai Kung, y abre a diario de 8am a 5pm. Es una parada tranquila y poco conocida, salvo el día de la festividad de la diosa. La visita más sosegada se da entre semana, de 8am a 9am. Los fines de semana se llena enseguida entre las 9am y las 4pm, así que conviene madrugar.
@@ -28,7 +28,7 @@ El camino de acceso forma parte de la experiencia. Desde la carretera desciende 
 
 ## Cómo interpretar el recinto
 
-En la sala principal, de techo bajo, el aroma del incienso de sándalo impregna el ambiente. Una roca al fondo del templo conserva una inscripción de 1274, la inscripción fechada más antigua que se conoce en Hong Kong. Las salas laterales albergan altares más pequeños consagrados a otras deidades populares, entre ellas Kwun Yum y el Dios de la Tierra.
+En la sala principal, de techo bajo, el aroma del incienso de sándalo impregna el ambiente. En la ladera que hay detrás del templo, una roca conserva una inscripción de 1274, la inscripción fechada más antigua que se conoce en Hong Kong. Las salas laterales albergan altares más pequeños consagrados a otras deidades populares, entre ellas Kwun Yum y el Dios de la Tierra.
 
 En el exterior, un enorme quemador de incienso permanece siempre encendido, y los fieles lo rodean en el sentido de las agujas del reloj antes de entrar. En un pabellón cercano se guardan un par gigante de bloques adivinatorios y una gran ancla ceremonial, guiño a la vocación marinera del templo. Por lo general se pueden hacer fotos al aire libre; en el interior, en cambio, conviene ser más discreto si hay personas rezando.
 

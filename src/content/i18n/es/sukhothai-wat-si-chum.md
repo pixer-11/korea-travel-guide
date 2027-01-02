@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sukhothai-wat-si-chum
-srcHash: '5f7a7afc1496'
+srcHash: '809affb02bca'
 title: 'Wat Si Chum: guía de viaje de Sukhothai (4,8★)'
 description: 'Wat Si Chum se encuentra en la zona exterior del Parque Histórico de Sukhothai, al noroeste de la ciudad amurallada, y abre todos los días de 7:30 a 17:00. 4,8★ (5.347 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Wat Si Chum se encuentra en la zona exterior del Parque Histórico de Sukhothai, al noroeste de la ciudad amurallada, y abre todos los días de 7:30 a 17:00. La razón para visitarlo es el Buda sentado de 15 metros, Phra Achana, encajado dentro de un mondop de piedra sin techo, con una estrecha ranura que permite ver su rostro desde afuera. Como es una parada muy popular dentro del circuito norte del parque, conviene ir a primera hora de la mañana o al final de la tarde para evitar la aglomeración de grupos turísticos al mediodía.
@@ -28,7 +28,7 @@ Esa famosa ranura es una abertura vertical y estrecha en el muro frontal, diseñ
 
 ## Por qué falta el techo
 
-Tanto los lugareños como los guías explican que el techo abierto no es fruto del deterioro, sino un rasgo original o al menos aceptado desde hace mucho tiempo, ya que cubrir una figura sentada de 15 metros habría exigido una ingeniería que los constructores de Sukhothai no poseían. Por esa abertura entra la lluvia, y también la luz plena del mediodía, que cambia el aspecto de la estatua según la hora.
+La sala tuvo en su día un techo. La parte superior se derrumbó y solo quedan en pie los muros que rodean la figura sentada de 15 metros. Por esa abertura entra la lluvia, y también la luz plena del mediodía, que cambia el aspecto de la estatua según la hora.
 
 Por la mañana temprano, el sol entra en ángulo bajo hacia la cámara y realza primero el dorado de las manos. Hacia el mediodía, la luz cae de forma directa y plana desde arriba, resulta menos favorecedora y hay más gente circulando.
 

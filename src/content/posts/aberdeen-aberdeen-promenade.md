@@ -77,7 +77,7 @@ Aberdeen sits on the south side of Hong Kong Island, a world away from the Centr
 
 - **Bus:** Routes from Central (Exchange Square) and Causeway Bay run directly to Aberdeen. The journey takes roughly 20–30 minutes depending on traffic.
 - **Taxi:** Straightforward from Central or Ocean Park, usually 15–20 minutes.
-- **On foot:** If you're coming from Ocean Park, it's a manageable downhill walk of about 15–20 minutes.
+- **On foot:** Ocean Park is about 2 km away in a straight line, so the walk takes at least half an hour.
 
 There's no MTR station right in Aberdeen, which is part of why it feels less overrun than harbourfronts closer to the metro grid.
 
@@ -94,7 +94,7 @@ Avoid the hottest hours in summer, roughly 11am to 3pm; there's little shelter a
 Aberdeen rewards pairing with something else on the same trip:
 
 - **Aberdeen Fish Market**, a working wholesale market best seen at dawn if you're an early riser.
-- **Ocean Park**, Hong Kong's long-running theme park, a short ride or walk away.
+- **Ocean Park**, Hong Kong's long-running theme park, a short ride away.
 - **Ap Lei Chau**, reachable by sampan or the road bridge, worth a wander for its boatyards and seafood restaurants.
 
 Budget an hour for the promenade alone, or half a day if you're combining it with Ocean Park or a sampan ride.

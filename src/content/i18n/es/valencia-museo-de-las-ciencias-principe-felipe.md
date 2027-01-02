@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: valencia-museo-de-las-ciencias-principe-felipe
-srcHash: 'cb851c01fd61'
+srcHash: 'ba8354aa500b'
 title: 'Museo de las Ciencias Príncipe Felipe: guía de viaje de Valencia'
 description: 'Con sus nervaduras de hormigón y su piel de cristal, el Museo de las Ciencias Príncipe Felipe es el gran museo científico de la Ciudad de las Artes y de las Ciencias de Valencia. Recorrer sus tres plantas de exposiciones interactivas lleva unas 2–3 horas. Valoración de 4.4★ (59,240 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Con sus nervaduras de hormigón y su piel de cristal, el Museo de las Ciencias Príncipe Felipe es el gran museo científico de la Ciudad de las Artes y de las Ciencias de Valencia. Calcule unas 2–3 horas para recorrer sus tres plantas de exposiciones interactivas. Entre semana hay poca gente durante todo el día. En fin de semana conviene evitar las aglomeraciones a partir de las 11am y llegar nada más abrir, entre las 10am y las 11am. Para llegar, tome la Línea 3 o la Línea 5 del metro hasta Alameda; desde allí quedan unos 20 minutos a pie (o un trayecto en autobús) por el parque que ocupa el antiguo cauce del Turia.
+quickAnswer: Con sus nervaduras de hormigón y su piel de cristal, el Museo de las Ciencias Príncipe Felipe es el gran museo científico de la Ciudad de las Artes y de las Ciencias de Valencia. Calcule unas 2–3 horas para recorrer sus tres plantas de exposiciones interactivas. Entre semana hay poca gente durante todo el día. En fin de semana conviene evitar las aglomeraciones a partir de las 11am y llegar nada más abrir, entre las 10am y las 11am. Para llegar, el tranvía de la Línea 10 para a pocos minutos a pie, en Ciutat Arts i Ciències - Justícia. Desde la estación de Alameda (Líneas 3 y 5 del metro) son unos 30 minutos a pie por el parque que ocupa el antiguo cauce del Turia.
 faq:
   - q: ¿Cuánto tiempo conviene dedicar al Museo de las Ciencias Príncipe Felipe?
     a: Para una visita completa, calcule entre 2–3 horas. Las familias con niños que quieren probar todos los módulos interactivos suelen quedarse media jornada, sobre todo si combinan la visita con el Oceanogràfic, que está justo al lado.
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
     a: Entre semana hay tranquilidad durante todo el horario de apertura. En fin de semana, evite la franja de mayor afluencia, que empieza a las 11am, y llegue nada más abrir, entre las 10am y las 11am, cuando hay menos gente. Fuera del verano, el museo abre de 10am a 6pm de domingo a viernes y de 10am a 8pm los sábados, festivos y vísperas de festivo. En verano abre todos los días de 10am a 9pm.
   - q: ¿Cómo se llega en transporte público?
-    a: Tome la Línea 3 o la Línea 5 del metro hasta la estación de Alameda. Desde allí, un paseo de unos 20 minutos por el Jardín del Turia, el parque que ocupa el antiguo cauce del río, le llevará hasta el complejo de la Ciudad de las Artes y de las Ciencias.
+    a: Tome el tranvía de la Línea 10 en la estación de Alacant, en el centro, hasta Ciutat Arts i Ciències - Justícia, a pocos minutos a pie del museo. También puede ir en la Línea 3 o la Línea 5 del metro hasta la estación de Alameda y caminar unos 30 minutos por el Jardín del Turia, el parque que ocupa el antiguo cauce del río.
   - q: ¿Es recomendable comprar las entradas con antelación?
     a: Sí. El museo recibe muchísimas visitas, así que comprar por internet entradas con hora asignada permite evitar largas colas, sobre todo los fines de semana y en vacaciones escolares.
   - q: ¿Merece la pena combinarlo con otras atracciones cercanas?
@@ -34,7 +34,7 @@ Cerca de la entrada, una gran sala acoge exposiciones temporales que van cambian
 
 ## Cómo llegar
 
-El museo forma parte del complejo de la Ciudad de las Artes y de las Ciencias, en la Avenida del Professor López Piñero, dentro del distrito de Quatre Carreres, al sureste del centro histórico de Valencia. La opción más fiable es tomar la Línea 3 o la Línea 5 del metro hasta la estación de Alameda. Desde allí, un paseo llano y a la sombra de unos 20 minutos recorre el Jardín del Turia, el largo parque hundido que ocupa el antiguo cauce del río. Entre fuentes y naranjos, el trayecto merece la pena por sí solo.
+El museo forma parte del complejo de la Ciudad de las Artes y de las Ciencias, en la Avenida del Professor López Piñero, dentro del distrito de Quatre Carreres, al sureste del centro histórico de Valencia. Lo más cómodo es tomar el tranvía de la Línea 10 en la estación de Alacant, en el centro, hasta la parada Ciutat Arts i Ciències - Justícia, a pocos minutos a pie. Si prefiere pasear, vaya en la Línea 3 o la Línea 5 del metro hasta la estación de Alameda. Desde allí, un paseo llano y a la sombra de unos 30 minutos recorre el Jardín del Turia, el largo parque hundido que ocupa el antiguo cauce del río. Entre fuentes y naranjos, el trayecto merece la pena por sí solo.
 
 Si prefiere no caminar, hay autobuses urbanos que van directamente desde el centro hasta el complejo. En taxi o en vehículo con conductor se tarda unos 10–15 minutos desde Ciutat Vella. Quienes vayan en coche encontrarán un aparcamiento de pago en el propio recinto, aunque los fines de semana las plazas se agotan enseguida.
 

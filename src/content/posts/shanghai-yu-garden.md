@@ -1,6 +1,6 @@
 ---
 title: 'Yu Garden: Shanghai Travel Guide (4.5★)'
-description: Yu Garden is a 5-acre Ming-dynasty garden (built in 1577) in Shanghai's Old City, packed with rockeries, koi ponds, zigzag bridges, and carved pavilions. It's open 9am to 4:30pm and closed on Mondays, except public holidays. 4.5★ (5,796 reviews). What visitors say, hours, and tips.
+description: Yu Garden is a 5-acre Ming-dynasty garden (begun in 1559) in Shanghai's Old City, packed with rockeries, koi ponds, zigzag bridges, and carved pavilions. It's open 9am to 4:30pm and closed on Mondays, except public holidays. 4.5★ (5,796 reviews). What visitors say, hours, and tips.
 country: China
 region: Shanghai
 category: attraction
@@ -35,7 +35,7 @@ place:
 tags:
   - shanghai
   - Yu Garden
-quickAnswer: Yu Garden is a 5-acre Ming-dynasty garden (built in 1577) in Shanghai's Old City, packed with rockeries, koi ponds, zigzag bridges, and carved pavilions. It's open 9am to 4:30pm and closed on Mondays, except public holidays. Arrive right at 9am, because it's one of Shanghai's most-visited sights and the paths through the rockeries are narrow enough that a busy afternoon crowd changes the whole experience. Give it 60–90 minutes for the garden itself, plus extra time to get lost in the surrounding bazaar.
+quickAnswer: Yu Garden is a 5-acre Ming-dynasty garden (begun in 1559) in Shanghai's Old City, packed with rockeries, koi ponds, zigzag bridges, and carved pavilions. It's open 9am to 4:30pm and closed on Mondays, except public holidays. Arrive right at 9am, because it's one of Shanghai's most-visited sights and the paths through the rockeries are narrow enough that a busy afternoon crowd changes the whole experience. Give it 60–90 minutes for the garden itself, plus extra time to get lost in the surrounding bazaar.
 faq:
   - q: How much time should I budget for Yu Garden?
     a: Plan on 60–90 minutes inside the garden itself. If you also want to explore the surrounding Yuyuan Bazaar with its shops and snack stalls, add another 1–2 hours.
@@ -49,11 +49,11 @@ faq:
     a: No. Yu Garden is the ticketed Ming-dynasty garden itself; Yuyuan Bazaar is the free-to-enter maze of shops, teahouses, and food stalls surrounding it. Many visitors only realize the distinction once they arrive.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
-Long before Shanghai had a skyline, it had this garden. Yu Garden was laid out in 1577 by a Ming dynasty official named Pan Yunduan as a private retreat for his father, and what survives today (restored after damage over the centuries, including during the Opium War and Cultural Revolution) is still recognizably a scholar's garden: compressed, layered, designed so that no view repeats.
+Long before Shanghai had a skyline, it had this garden. Yu Garden was begun in 1559 by a Ming dynasty official named Pan Yunduan as a private retreat for his father, and what survives today (restored after damage over the centuries, including during the Opium War and Cultural Revolution) is still recognizably a scholar's garden: compressed, layered, designed so that no view repeats.
 
 You walk through a moon gate and the sightlines close down to a wall of grey rockery; you turn a corner and suddenly there's a pond with koi hanging motionless under a zigzag bridge. Five acres sounds small, and it is, but the whole point of this style of garden is that it doesn't reveal itself all at once.
 

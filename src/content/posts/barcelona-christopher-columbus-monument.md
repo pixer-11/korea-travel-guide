@@ -57,11 +57,11 @@ faq:
     a: Port Vell marina and the Rambla de Mar footbridge to Maremagnum and the Barcelona Aquarium are steps away, and Golondrinas harbor-tour boats depart from the adjacent dock.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-30'
+updatedDate: '2027-01-02'
 ---
 ## Why it's here
 
-Walk the full length of La Rambla, past the flower stalls and the Boqueria's fruit stands, and the street eventually spills out into an open plaza where the smell of the Mediterranean starts to reach you before you see the water. That's when the column comes into view: a fluted, deep-red Corinthian shaft rising out of a stone base crowded with allegorical bronze figures, lions, winged victories, women representing the old Catalan kingdoms.
+Walk the full length of La Rambla, past the flower stalls and the Boqueria's fruit stands, and the street eventually spills out into an open plaza where the smell of the Mediterranean starts to reach you before you see the water. That's when the column comes into view: a fluted, deep-red Corinthian shaft rising out of a stone base crowded with allegorical bronze figures, lions, winged victories, and seated figures representing Catalonia, León, Aragon and Castile.
 
 At the very top, small enough from the ground that you have to squint, stands Christopher Columbus, cloak draped over one shoulder, arm extended out over the harbor. It was raised for the 1888 Barcelona Universal Exposition, the same wave of civic ambition that gave the city Ciutadella Park and reshaped this whole waterfront, and it was deliberately built as a gateway moment, the point where the city's grand promenade meets the port.
 
@@ -73,7 +73,7 @@ The Golondrinas harbor-tour boats depart from docks right beside the monument, a
 
 ## What to see
 
-Up close, the base rewards a slow circle on foot: bronze reliefs depict scenes from Columbus's voyages, and the four corners are guarded by seated lion figures that generations of visitors have posed astride for photos. Inside the column's base is a small lift that carries visitors up to a viewing platform just beneath the statue's feet. The payoff is a wide-angle look back up La Rambla on one side and out over the fishing boats and cruise-ship berths of Port Vell on the other.
+Up close, the base rewards a slow circle on foot: bronze reliefs depict scenes from Columbus's voyages, and pairs of lions flank the staircases, where generations of visitors have posed astride them for photos. Inside the column's base is a small lift that carries visitors up to a viewing platform just beneath the statue's feet. The payoff is a wide-angle look back up La Rambla on one side and out over the fishing boats and cruise-ship berths of Port Vell on the other.
 
 It's a short ride and a tight platform, not a long visit, but the vantage point is unlike anything else in this part of the city since almost nothing else nearby lets you look down on the harbor. The plaza and statue can be seen and photographed at any hour, but the inside normally closes at 1:30pm, and the last visitors are let in before that.
 

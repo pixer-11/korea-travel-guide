@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: udaipur-pichola-lake-udaipur
-srcHash: 'df76a46210fa'
+srcHash: 'aa65881e7c85'
 title: 'Lago Pichola: guía de viaje de Udaipur (4,7★)'
 description: 'El lago Pichola es el corazón de Udaipur: un lago artificial de 1362 rodeado de ghats, palacios y las colinas Aravalli, que luce mejor al atardecer desde un barco o una terraza. 4,7★ (3.315 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'El lago Pichola es el corazón de Udaipur: un lago artificial de 1362 rodeado de ghats, palacios y las colinas Aravalli, que luce mejor al atardecer desde un barco o una terraza. Los paseos en barco suelen realizarse dentro del horario de 8:00 a 18:00; conviene reservar la salida de última hora de la tarde para estar sobre el agua justo cuando el City Palace se tiñe de dorado. Calcule entre 2 y 3 horas para disfrutar de un paseo en barco y una caminata por los ghats.'
@@ -22,9 +22,9 @@ faq:
 
 Toda la ciudad gira en torno al agua. Palacios, havelis, templos y ghats miran hacia el lago, y basta pararse en sus orillas para entender por qué Udaipur se llama a sí misma la Ciudad de los Lagos.
 
-Excavado en 1362 y ampliado más tarde por el maharaná Udai Singh II, el Pichola no es un lago natural, sino una obra de ingeniería que todavía define el perfil de la ciudad. El City Palace se extiende a lo largo de su orilla oriental durante casi 250 metros de balcones tallados y cúpulas.
+Creado en 1362 y ampliado más tarde por el maharaná Udai Singh II, el Pichola no es un lago natural, sino una obra de ingeniería que todavía define el perfil de la ciudad. El City Palace se extiende a lo largo de su orilla oriental durante casi 250 metros de balcones tallados y cúpulas.
 
-En el centro del lago se alzan dos islas: Jag Niwas, hoy convertida en el hotel Taj Lake Palace, y Jag Mandir, con sus pabellones de mármol y sus patios ajardinados. No hace falta ningún motivo especial para visitarlas: basta con verlas flotar al atardecer.
+Las dos más conocidas de las cuatro islas del lago son Jag Niwas, hoy convertida en el hotel Taj Lake Palace, y Jag Mandir, con sus pabellones de mármol y sus patios ajardinados. No hace falta ningún motivo especial para visitarlas: basta con verlas flotar al atardecer.
 
 ## Cómo llegar y orientarse
 

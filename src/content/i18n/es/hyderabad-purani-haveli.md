@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hyderabad-purani-haveli
-srcHash: '745d578f6b89'
+srcHash: '1643390a6c78'
 title: 'Purani Haveli: guía de viaje de Hyderabad (4.4★)'
 description: 'A un kilómetro de Charminar, junto a Pathar Gatti, se alza Purani Haveli, un palacio de estilo europeo del siglo XIX situado en la Ciudad Vieja de Hyderabad. Valoración de 4.4★ (662 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la Ciudad Vieja de Hyderabad, cerca de Pathar Gatti y a un kilómetro de Charminar, se encuentra Purani Haveli, un palacio de estilo europeo del siglo XIX. Hoy alberga el Museo del Nizam (Nizam's Museum), donde se exponen los regalos que recibió el último nizam con motivo de su jubileo, además de un armario de madera célebre por su enorme longitud. Abre de 10am a 5pm y cierra los viernes. Las fuentes publicadas no coinciden sobre el domingo, así que conviene planear la visita para un día laborable que no sea viernes, o para el sábado.
@@ -39,7 +39,7 @@ No deje de fijarse en estas piezas:
 - **La fiambrera de oro**: este recipiente para el almuerzo, adornado con piedras preciosas, da una idea de hasta dónde llegaba la riqueza del nizam.
 - **Las maquetas de plata**: entre ellas destaca una miniatura del Pabellón del Jubileo (Jubilee Pavilion), el edificio donde tuvo lugar la celebración.
 - **Los cofres grabados y los pergaminos de homenaje** que le ofrecieron las distintas comunidades de la ciudad.
-- **El armario de Mir Mahboob Ali Khan**, sexto nizam: un vestidor de madera de dos niveles, accionado a manivela, que ocupa toda la longitud de un ala y al que se suele describir como el más largo del mundo.
+- **El armario de Mir Mahboob Ali Khan**, sexto nizam: un vestidor de madera de dos niveles, con un elevador de madera accionado a manivela, que ocupa toda la longitud de un ala y al que se suele describir como el más largo del mundo.
 
 Es precisamente este armario lo que atrae a muchos visitantes. Basta con situarse en un extremo y contemplar las hileras de vitrinas para comprender mejor cómo era una casa real que con cualquier cartel explicativo.
 

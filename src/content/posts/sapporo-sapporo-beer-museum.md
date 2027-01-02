@@ -50,7 +50,7 @@ faq:
   - q: Is admission to the Sapporo Beer Museum free?
     a: No. Since July 2026, visitors of junior high school age or older need a ticket for the exhibits. Guided tours and tastings in the separate tasting hall cost extra.
   - q: How do I get to the Sapporo Beer Museum from Sapporo Station?
-    a: It's about a 10-15 minute walk from the east side of JR Sapporo Station, or you can take a bus from the station to Sapporo Beer Garden if you prefer not to walk.
+    a: Take a bus from Sapporo Station to the Sapporo Beer Garden stop. On foot, the closest stations are JR Naebo (about 8 minutes from the north exit) and Higashi-Kuyakusho-mae on the Toho subway line (about 10 minutes from Exit 4). From Sapporo Station itself the walk takes more than 20 minutes.
   - q: How long should I spend there?
     a: Plan on about 45-60 minutes for the self-guided exhibits, plus extra time for a tasting. Two hours total covers most visits comfortably.
   - q: What's the best time to visit to avoid crowds?
@@ -59,7 +59,7 @@ faq:
     a: Order Sapporo Classic, a maltier Hokkaido-only beer you won't easily find elsewhere in Japan, plus any seasonal limited release on the menu.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 This is where Japanese beer actually started, and the building makes no attempt to hide its age. The Sapporo Beer Museum occupies a former sugar-then-beer factory dating to 1890, all dark red brick and iron trusses, on the northeast edge of central Sapporo in Higashi Ward.
 
@@ -67,7 +67,7 @@ You come here for the story more than for museum-shop polish. Exhibits trace Hok
 
 ## Getting there and getting oriented
 
-The museum sits at 9-chōme-1-1 Kita 7 Jōhigashi, about a 10-15 minute walk from JR Sapporo Station's east side. Alternatively, take a bus from JR Sapporo Station to the Sapporo Beer Garden stop, or a short taxi ride, if you'd rather not walk.
+The museum sits at 9-chōme-1-1 Kita 7 Jōhigashi, about an 8-minute walk from the north exit of JR Naebo Station. Alternatively, take a bus from JR Sapporo Station to the Sapporo Beer Garden stop, or a short taxi ride, if you'd rather not walk.
 
 Look for the brick smokestack visible from several blocks away; it's the easiest landmark. The museum sits within Sapporo Garden Park, so there's green space to wander before or after your visit.
 

@@ -22,13 +22,10 @@ gallery:
 place:
   id: ChIJ4dTQxkZ04jARljZU5XA_yr0
   name: Wat Phra Si Sanphet
-  address: >-
-    Pratu Chai Sub-district, Phra Nakhon Si Ayutthaya District, Phra Nakhon Si
-    Ayutthaya 13000, Thailand
+  address: Pratu Chai Sub-district, Phra Nakhon Si Ayutthaya District, Phra Nakhon Si Ayutthaya 13000, Thailand
   rating: 4.7
   userRatingsTotal: 13880
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=13675812972580320918&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=13675812972580320918&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 14.3558722
   lng: 100.5580695
@@ -50,24 +47,18 @@ place:
       - 16
     venueId: ven_3072795f415835555a6a6c52416a34305a6b78515464344a496843
   openingHours:
-    - 'Monday: 8:00 AM – 6:30 PM'
-    - 'Tuesday: 8:00 AM – 6:30 PM'
-    - 'Wednesday: 8:00 AM – 6:30 PM'
-    - 'Thursday: 8:00 AM – 6:30 PM'
-    - 'Friday: 8:00 AM – 6:30 PM'
-    - 'Saturday: 8:00 AM – 6:30 PM'
-    - 'Sunday: 8:00 AM – 6:30 PM'
+    - 'Monday: 8:00 AM – 6:00 PM'
+    - 'Tuesday: 8:00 AM – 6:00 PM'
+    - 'Wednesday: 8:00 AM – 6:00 PM'
+    - 'Thursday: 8:00 AM – 6:00 PM'
+    - 'Friday: 8:00 AM – 6:00 PM'
+    - 'Saturday: 8:00 AM – 6:00 PM'
+    - 'Sunday: 8:00 AM – 6:00 PM'
+  hoursSource: https://go.ayutthaya.go.th/publicize/wat-phhra-si-sanphet-phra-si-sanphet-temple/
 tags:
   - ayutthaya
   - historic site
-quickAnswer: >-
-  Wat Phra Si Sanphet is the three-chedi silhouette you've likely already seen
-  in every Ayutthaya photo — the ceremonial heart of the old royal palace, now a
-  wide field of brick ruins on the edge of Ayutthaya's historic island. Give it
-  45–60 minutes, come right at opening or after mid-afternoon to dodge tour
-  buses, and pair it with the nearby Wihan Phra Mongkhon Bophit next door.
-  Weekends get busiest between 10am and 5pm, so aim outside that window even
-  though the site technically runs 8am to 6:30pm daily.
+quickAnswer: Wat Phra Si Sanphet is the three-chedi silhouette you've likely already seen in every Ayutthaya photo — the ceremonial heart of the old royal palace, now a wide field of brick ruins on the edge of Ayutthaya's historic island. Give it 45–60 minutes, come right at opening or after mid-afternoon to dodge tour buses, and pair it with the nearby Wihan Phra Mongkhon Bophit next door. Weekends get busiest between 10am and 5pm, so aim outside that window even though the site is open 8am to 6pm daily.
 faq:
   - q: How much time should I budget for Wat Phra Si Sanphet?
     a: Plan on 45–60 minutes to walk the platform, view all three chedis from multiple angles, and read the site markers. Add extra time if you're combining it with the adjacent Wihan Phra Mongkhon Bophit.
@@ -81,17 +72,17 @@ faq:
     a: Wihan Phra Mongkhon Bophit sits right next door with a large seated Buddha, and Wat Mahathat and Wat Ratchaburana are both a short bike or tuk-tuk ride away within Ayutthaya Historic Park.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
-You see the three chedis before you see anything else. They rise in a line above the treetops as you approach from Naresuan Road, bell-shaped and the color of old terracotta, and it's only once you're through the gate and standing on the open field of the former palace grounds that you understand the scale of what's left. There's no roof, no walls to speak of, just brick platforms, headless Buddha images, and stubs of columns that once held up a royal residence.
+You see the three chedis before you see anything else. They rise in a line above the treetops as you approach from Naresuan Road, bell-shaped and the color of old terracotta, and it's only once you're through the gate and standing on the open field of the former palace grounds that you understand the scale of what's left. There's no roof, no walls to speak of, just brick platforms, headless Buddha images, and stubs of columns that once held up the halls of the royal temple.
 
-That absence is the point. This was the spiritual center of the Ayutthaya Kingdom for four centuries, and what survives is what fire and time couldn't fully erase.
+That absence is the point. This was the spiritual center of the Ayutthaya Kingdom for more than three centuries, and what survives is what fire and time couldn't fully erase.
 
 ## Why this place matters
 
 Wat Phra Si Sanphet sat inside the royal palace compound itself, which set it apart from every other temple in the city. No monks lived here, as it served purely as a royal chapel where kings made merit and held state ceremonies. The three chedis you're looking at were built to enshrine the ashes of three Ayutthaya kings, and the temple once held a 16-meter standing Buddha sheathed in gold, a detail worth knowing because it explains why Burmese forces stripped and melted the gold cladding off the statue when they sacked the city in 1767.
 
-Walking the grounds today, past low brick foundations that once marked out halls and shrines, you're essentially tracing the footprint of a palace that no longer exists above knee height.
+Walking the grounds today, past low brick foundations that once marked out halls and shrines, you're essentially tracing the plan of the king's own temple, most of which no longer stands above knee height.
 
 ## Getting there
 
@@ -107,7 +98,7 @@ There's a viewing point near the front where the three towers line up almost sym
 
 ## When to go
 
-The park runs 8am to 6:30pm, but weekends between 10am and 5pm are when tour groups and day-trippers from Bangkok stack up hardest. If you're visiting on a Saturday or Sunday, arriving close to 8am or after 5pm gets you the ruins with far fewer people crossing your frame.
+The site is open 8am to 6pm, but weekends between 10am and 5pm are when tour groups and day-trippers from Bangkok stack up hardest. If you're visiting on a Saturday or Sunday, arriving close to 8am or after 5pm gets you the ruins with far fewer people crossing your frame.
 
 Early morning also means softer light and cooler temperatures, which matters here since there's almost no shade across the open field. Weekday visits are comparatively easy any time within opening hours.
 

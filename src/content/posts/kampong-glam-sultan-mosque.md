@@ -56,12 +56,12 @@ faq:
     a: The mosque is closed to walk-in sightseeing all day on Fridays. From Saturday to Thursday, visiting hours are from 10am to noon and from 2pm to 4pm. You can enter the main and second-floor prayer halls only with a mosque official.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-Sultan Mosque (Masjid Sultan) is the spiritual and visual centerpiece of Kampong Glam, Singapore's historic Malay-Muslim quarter. Its golden domes, ringed at the base with thousands of glass bottle-ends donated by poorer members of the congregation in the 1930s, make it one of the most photographed religious buildings in the city. The current structure dates to 1932, designed by Denis Santry of Swan & Maclaren in an Indo-Saracenic style, replacing an earlier 1824 mosque commissioned by Sultan Hussain Shah after Raffles' 1819 treaty settled the Malay royal family in this district. It is one of Singapore's most popular sights. Expect company.
+Sultan Mosque (Masjid Sultan) is the spiritual and visual centerpiece of Kampong Glam, Singapore's historic Malay-Muslim quarter. Its golden domes, ringed at the base with thousands of glass bottle-ends donated by poorer members of the congregation in the 1930s, make it one of the most photographed religious buildings in the city. The current structure dates to 1932, designed by Denis Santry of Swan & Maclaren in an Indo-Saracenic style, replacing an earlier mosque of the 1820s commissioned by Sultan Hussain Shah after Raffles' 1819 treaty settled the Malay royal family in this district. It is one of Singapore's most popular sights. Expect company.
 
 ## Getting there
 

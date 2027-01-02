@@ -58,10 +58,10 @@ faq:
     a: Entry is covered by the Boleto Turístico del Cusco, which also includes Ollantaytambo, Chinchero and Moray. Current options and prices are posted on the official Cusco tourism ticket channels and at the ticket offices. Bring your passport.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2027-01-02'
 ---
 
-Stand in Pisac's plaza and look up. The green steps climbing the mountain behind the market stalls are Inca agricultural terraces, and the ruins are spread along the ridge above them. Parque Arqueológico Pisac is the site that draws most visitors to this town.
+Stand in Pisac's plaza and look up. The green steps climbing the mountain behind the town are Inca agricultural terraces, and the ruins are spread along the ridge above them. Parque Arqueológico Pisac is the site that draws most visitors to this town.
 
 It is one of the best-reviewed Inca sites in the Cusco region, and the crowds match that reputation. Don't come expecting solitude. Come with a plan for when you arrive and which way you walk.
 
@@ -128,6 +128,6 @@ Plan on 2–3 hours for the upper sectors plus the walk down. Allow longer if yo
 
 ## Down into the market and onward
 
-The trail drops you back in Pisac town, close to the artisan market around the main plaza. It runs every day, and it is at its fullest on its traditional days, especially Sunday, when weavings, ceramics and produce spill across the square.
+The trail drops you back in Pisac town, close to the artisan market just off the main plaza. It runs every day, and it is at its fullest on its traditional days, Tuesday, Thursday and Sunday.
 
 Pisac makes a natural first stop on a Sacred Valley loop. From here the road follows the river through Calca and Urubamba to Ollantaytambo, where another set of Inca terraces climbs above town. Your Boleto Turístico covers that site too. Chinchero and Moray sit on the high plateau on the way back toward Cusco.

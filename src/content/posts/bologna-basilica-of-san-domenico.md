@@ -1,8 +1,6 @@
 ---
 title: 'Basilica of San Domenico: Bologna Travel Guide'
-description: >-
-  The Basilica of San Domenico sits a 12-minute walk south of Piazza Maggiore,
-  in the university quarter near Bologna's old city walls.
+description: The Basilica of San Domenico stands on Piazza San Domenico in Bologna's historic center, about an 8-minute walk south of Piazza Maggiore.
 country: Italy
 region: Bologna
 category: hidden-gem
@@ -52,10 +50,10 @@ place:
 tags:
   - bologna
   - hidden gem
-quickAnswer: The Basilica of San Domenico sits a 12-minute walk south of Piazza Maggiore, in the university quarter near Bologna's old city walls. It's open 7am to 1pm and 3:30pm to 8pm on weekdays, 7:15am to 1pm and 3:30pm to 7:30pm on Saturdays, and 7:55am to 12:30pm and 3:30pm to 7pm on Sundays and holidays; weekends are calmest 8am–10am, and Saturdays again from 7pm until closing, with no standout quiet hour on weekdays. The windows to avoid are 4pm–6pm daily and 9am–1pm on weekdays, when tour groups cluster around the Arca di San Domenico. Budget 45 minutes to an hour, and it costs nothing to step inside.
+quickAnswer: The Basilica of San Domenico stands on Piazza San Domenico in Bologna's historic center, about an 8-minute walk south of Piazza Maggiore. It's open 7am to 1pm and 3:30pm to 8pm on weekdays, 7:15am to 1pm and 3:30pm to 7:30pm on Saturdays, and 7:55am to 12:30pm and 3:30pm to 7pm on Sundays and holidays; weekends are calmest 8am–10am, and Saturdays again from 7pm until closing, with no standout quiet hour on weekdays. The windows to avoid are 4pm–6pm daily and 9am–1pm on weekdays, when tour groups cluster around the Arca di San Domenico. Budget 45 minutes to an hour, and it costs nothing to step inside.
 faq:
   - q: How do I get to the Basilica of San Domenico?
-    a: It's about a 12–15 minute walk south from Piazza Maggiore via Via Garibaldi, or a 20–25 minute walk from Bologna Centrale station straight through the historic center. No car needed. The area is largely pedestrianized.
+    a: It's about an 8-minute walk south from Piazza Maggiore along Via dell'Archiginnasio and Via Garibaldi, or a 20–25 minute walk from Bologna Centrale station straight through the historic center. No car needed. The area is largely pedestrianized.
   - q: How much does it cost to visit?
     a: Entry to the basilica itself is free. Donation boxes near the chapels are customary but optional.
   - q: When is the quietest time to visit?
@@ -66,7 +64,7 @@ faq:
     a: The Arca di San Domenico, Saint Dominic's tomb-shrine, sculpted by Nicola Pisano, Nicolò dell'Arca, and a young Michelangelo, who carved a kneeling angel on the right side around 1494.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 You come to San Domenico for one man's bones and one genius's chisel-work, and you leave having wandered through eight centuries of Bologna almost by accident. The basilica sits at the southern edge of the historic center, on a piazza that feels several notches quieter than the student bustle around Piazza Maggiore or Via Zamboni, a wide, sunbaked square with a slightly shabby elegance, ringed by porticoed buildings and punctuated by two odd little columns holding statues of the Madonna and San Domenico himself, put up centuries ago, the Madonna's to mark the end of a plague.
 
@@ -82,7 +80,7 @@ Beyond the tomb, the church holds a run of side chapels dense with paintings, ca
 
 ## Getting there
 
-From Piazza Maggiore, walk south along Via Garibaldi, then Via Frate Diamante, and you'll reach Piazza San Domenico in about 12–15 minutes on foot. This is a compact, walkable part of Bologna's centro storico, and driving is neither necessary nor pleasant given the restricted traffic zones. If you're coming from Bologna Centrale train station, it's a flat 20–25 minute walk straight down Via dell'Indipendenza and through the center, or a short bus ride if you'd rather save your legs for wandering the porticoes afterward.
+From Piazza Maggiore, walk south along Via dell'Archiginnasio, cross Via Farini and continue down Via Garibaldi, and you'll reach Piazza San Domenico in about 8 minutes on foot. This is a compact, walkable part of Bologna's centro storico, and driving is neither necessary nor pleasant given the restricted traffic zones. If you're coming from Bologna Centrale train station, it's a flat 20–25 minute walk straight down Via dell'Indipendenza and through the center, or a short bus ride if you'd rather save your legs for wandering the porticoes afterward.
 
 ## What to see, and how long to stay
 

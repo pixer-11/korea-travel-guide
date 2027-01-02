@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: central-tai-kwun
-srcHash: '1be4cc6b11aa'
+srcHash: '5b2f6fcbb57d'
 title: 'Tai Kwun: guía de viaje de Central (4.4★)'
 description: 'Tai Kwun, el antiguo complejo de la Comisaría Central en Hollywood Road, abre todos los días de 8:00 a 23:00 y la entrada es gratuita. 4.4★ (14.045 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Tai Kwun, el antiguo complejo de la Comisaría Central en Hollywood Road, abre todos los días de 8:00 a 23:00 y la entrada es gratuita. Es un lugar muy popular, así que conviene llegar justo a las 8:00 o después de las 19:00 para recorrer los patios de granito sin aglomeraciones. Las exposiciones sobre el patrimonio histórico, incluido el bloque de celdas F Hall, abren de 11:00 a 19:00. Los fines de semana el aforo se llena rápido entre el mediodía y las 19:00. Calcule entre 2 y 3 horas para ver los edificios históricos, el espacio de arte JC Contemporary y los bares instalados en los antiguos cuarteles.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar a la visita de Tai Kwun?
     a: Calcule entre dos y tres horas para ver el Parade Ground, un par de exposiciones y los antiguos calabozos, además de tiempo para tomar un café o una bebida.
   - q: ¿Qué hay cerca para prolongar la visita?
-    a: El mercado de antigüedades de Upper Lascar Row (Cat Street) y el centro de diseño PMQ están a unos cinco minutos a pie, lo que permite armar fácilmente una ruta combinada por el patrimonio de Central.
+    a: El centro de diseño PMQ está a unos cinco minutos a pie y el mercado de antigüedades de Upper Lascar Row (Cat Street) a unos diez, lo que permite armar fácilmente una ruta combinada por el patrimonio de Central.
 ---
 
 ## Por qué ir
@@ -66,4 +66,4 @@ Tai Kwun es, en la actualidad, uno de los lugares más visitados de Central, no 
 - **Olvide el mito de la cola para entradas**: el acceso general a los edificios históricos y al Parade Ground es gratuito; solo algunas exposiciones especiales cobran entrada de forma ocasional, así que conviene revisar los carteles en la puerta en lugar de dar por hecho que se necesita boleto.
 - **Entre por Old Bailey Street**: es una vía más tranquila y menos empinada que las escaleras de Hollywood Road que usa la mayoría de los turistas.
 - **Error común**: mucha gente trata Tai Kwun como una parada rápida para fotos y se pierde los calabozos y las exposiciones sobre la historia penitenciaria escondidas en las alas laterales, que son precisamente las partes que explican de verdad qué fue este lugar.
-- **Combine la visita**: hay solo cinco minutos a pie hasta las tiendas de antigüedades de Upper Lascar Row (Cat Street) y hasta PMQ, lo que permite armar un recorrido natural de medio día por los sitios patrimoniales de Central.
+- **Combine la visita**: hay unos cinco minutos a pie hasta PMQ y unos diez hasta las tiendas de antigüedades de Upper Lascar Row (Cat Street), lo que permite armar un recorrido natural de medio día por los sitios patrimoniales de Central.

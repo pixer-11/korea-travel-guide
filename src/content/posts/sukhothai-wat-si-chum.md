@@ -60,7 +60,7 @@ faq:
     a: Twenty to thirty minutes is enough for the site itself, longer if you're waiting for a clear shot through the slot. Pair it with nearby Wat Phra Phai Luang to make the trip to the north zone worthwhile.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 Most of Sukhothai's temples give you the whole Buddha at once. Wat Si Chum makes you work for it: a slot in a wall, a shaft of light, then gilded fingers and the face of a 15-metre seated Buddha looking straight back down at you.
@@ -73,7 +73,7 @@ That famous slot is a narrow vertical opening in the front wall, deliberately bu
 
 ## Why the roof is missing
 
-Locals and guides will tell you the open ceiling isn't decay, it's original design or at least an accepted long-standing feature, since a roof over a 15-meter seated figure this size would need engineering the Sukhothai builders didn't have. Rain gets in. So does full daylight at midday, which changes how the statue looks hour to hour.
+The hall once had a roof. The top has collapsed, and only the walls still stand around the 15-meter seated figure. Rain gets in. So does full daylight at midday, which changes how the statue looks hour to hour.
 
 Early morning, low sun angles into the chamber and catches the gilding on the hands first. By midday the light is flat and directly overhead, less flattering, more people underfoot.
 

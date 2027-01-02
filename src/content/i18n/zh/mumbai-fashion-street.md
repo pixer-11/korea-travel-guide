@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: mumbai-fashion-street
-srcHash: '7f5afcec2501'
+srcHash: 'd3baf8ab14a3'
 title: 孟买购物指南：时尚街（Fashion Street）攻略（4.0★）
 description: 时尚街位于孟买教堂门（Churchgate），沿圣雄甘地路（MG Road）分布，就在孟买体育俱乐部（Bombay Gymkhana）对面，每天10:00至22:00营业。4.0星评分（43,292条评价），本文汇总游客评价、营业时间与实用建议。
 quickAnswer: 时尚街位于孟买教堂门（Churchgate），是圣雄甘地路（MG Road）上孟买体育俱乐部（Bombay Gymkhana）对面的一整条路边摊集市，每天10:00至22:00营业。这里积累了超过43,000条评价，人气一直很旺，如果想悠闲逛逛，建议工作日上午10点到下午1点之间前往。周末下午2点以后要避开，那时人潮会一直持续到打烊，挤得几乎走不动。
 faq:
   - q: 怎么去孟买的时尚街？
-    a: 从教堂门站（西线，Western Line）步行五分钟即可到达，或从CST站（中线，Central Line）步行十分钟前往。地址在圣雄甘地路（MG Road），正对孟买体育俱乐部（Bombay Gymkhana）。
+    a: 从教堂门站（西线，Western Line）或CST站（中线，Central Line）步行过来都是十分钟左右。地址在圣雄甘地路（MG Road），正对孟买体育俱乐部（Bombay Gymkhana）。
   - q: 什么时候人最少？
     a: 工作日上午10点到下午1点是最安静的时段，周末正午前的上午时段也差不多。要避开周末下午2点到晚上9点，这是人流最密集的时间段。
   - q: 时尚街卖什么？
@@ -24,7 +24,7 @@ faq:
 
 ## 怎么去，以及如何认路
 
-从教堂门站（西部铁路终点站，Western Railway terminus）步行过来只要五分钟；从另一个方向的CST站出发则要十分钟。市场沿着十字广场（Cross Maidan）旁的人行道展开，马路对面就是孟买体育俱乐部（Bombay Gymkhana）和阿扎德广场（Azad Maidan）。这里没有单一的入口，直接沿着这条街往前走就行，摊位一个接一个，连绵数百米，界限并不明显。
+从教堂门站（西部铁路终点站，Western Railway terminus）步行过来不到十分钟；从另一个方向的CST站出发则要十分钟左右。市场沿着十字广场（Cross Maidan）旁的人行道展开，马路对面就是孟买体育俱乐部（Bombay Gymkhana）和阿扎德广场（Azad Maidan）。这里没有单一的入口，直接沿着这条街往前走就行，摊位一个接一个，连绵数百米，界限并不明显。
 
 - 最近的车站：教堂门站（西线）或CST站（中线）
 - 定位标志：马路对面的孟买体育俱乐部（Bombay Gymkhana）

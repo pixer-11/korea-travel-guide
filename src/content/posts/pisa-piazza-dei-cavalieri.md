@@ -92,7 +92,7 @@ faq:
     a: The Botanical Garden of Pisa, one of Europe's oldest, is a short walk away, along with student cafés and trattorias serving local dishes like cecina.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why bother with a second square
@@ -107,7 +107,7 @@ The square was once Pisa's medieval civic heart before Cosimo I de' Medici, firs
 
 His statue still stands at the centre, stern and in full armour, with the Palazzo della Carovana behind it. The palace is now home to the Scuola Normale Superiore university. Its facade is the real showstopper, with Giorgio Vasari's swirling allegorical figures etched into the plaster.
 
-Beside it rises Santo Stefano dei Cavalieri, a squat church with a striped marble front and, inside, a collection of Ottoman naval banners captured in battle centuries ago. Look up at the clock on the nearby Palazzo dell'Orologio. The palace's north-eastern wing incorporates the Tower of Hunger, which hides a grim story.
+Beside it rises Santo Stefano dei Cavalieri, a church with a white marble front and, inside, a collection of Ottoman naval banners captured in battle centuries ago. Look up at the clock on the nearby Palazzo dell'Orologio. The palace's north-eastern wing incorporates the Tower of Hunger, which hides a grim story.
 
 Dante mentions the tower in the *Inferno*. A Pisan count and his sons were reportedly starved to death there after a political betrayal.
 

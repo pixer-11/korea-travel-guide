@@ -78,7 +78,7 @@ faq:
   - q: What are the opening hours for Central Park Tashkent?
     a: It's open daily from 10:00 AM to 11:00 PM, with no weekly closing day, so evenings and mornings are both options.
   - q: When is the quietest time to visit?
-    a: Weekdays between 10am and 12pm are calmest, followed by weekend mornings from 11am to 4pm. Avoid weekends from 2pm to 11pm, when it's busiest.
+    a: Weekdays between 10am and 12pm are calmest, followed by weekend mornings from 11am to noon. Avoid weekends from 2pm to 11pm, when it's busiest.
   - q: How do I get to Central Park Tashkent?
     a: It's located on Movarounnahr Street; the easiest way in is a taxi or ride-hailing app like Yandex Go from central Tashkent, since exact fares are shown upfront.
   - q: How long should I spend there?
@@ -87,14 +87,14 @@ faq:
     a: It's a good add-on rather than a must-see headline stop, best for travelers who want a slower, greener side of the city away from the main historic sites.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-25'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
 Central Park doesn't try to dazzle you at the gate. You walk in past rows of plane trees, and the noise of Movarounnahr Street falls away almost immediately.
 
-This is Tashkent's older, gentler amusement park, built in the Soviet era as the Mirzo Ulugbek park, still known locally by its older nickname, Telman park. Rusted-nostalgia charm meets working Ferris wheel. It's the kind of place where families come to walk, not just to queue for rides.
+This is Tashkent's older, gentler amusement park. It opened in 1934 as Telman park and took the name of Mirzo Ulugbek after independence. A 2018 makeover kept the old avenues and trees and added new rides. Many locals still say Telman park. It's the kind of place where families come to walk, not just to queue for rides.
 
 With a 4.7-star rating from close to a thousand reviews, it's clearly well-loved by the people who do visit, even if it stays under the radar for most international travelers.
 
@@ -102,7 +102,7 @@ With a 4.7-star rating from close to a thousand reviews, it's clearly well-loved
 
 The park sits on Movarounnahr Street, within the wider Tashkent city grid, easily reached by taxi or ride-hailing app from most central hotels. Yandex Go and local taxi apps are the simplest way to get an exact fare before you climb in.
 
-If you're using public transport, ask your hotel for the nearest metro stop to Movarounnahr Street on the day you go, since Tashkent's metro map has expanded in recent years. Walking the last stretch under the park's tree canopy is part of the appeal anyway.
+If you're using public transport, the nearest metro station is Hamid Olimjon, about ten minutes' walk to the north. Walking the last stretch under the park's tree canopy is part of the appeal anyway.
 
 Gates are open daily from 10am to 11pm, so there's no early-morning rush. You can plan around lunch, an afternoon lull, or a cooler evening visit.
 
@@ -123,7 +123,7 @@ A few things worth building into your visit:
 
 Evenings bring out the crowds, especially on weekends. According to recent foot-traffic patterns, the busiest stretch is 2pm to 11pm on weekends, when families and groups fill the paths and ride queues lengthen.
 
-If you want the park closer to empty, aim for weekday mornings between 10am and noon, right after opening. Weekend mornings, from 11am to 4pm, are also noticeably calmer than the evening rush.
+If you want the park closer to empty, aim for weekday mornings between 10am and noon, right after opening. Weekend mornings, from 11am to noon, are also noticeably calmer than the evening rush.
 
 Given Tashkent's hot summers, mornings are also simply more comfortable, the tree cover helps, but midday sun in July and August is intense. Spring and autumn evenings, once the heat breaks, are when the park feels most alive without being packed.
 

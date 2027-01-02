@@ -40,7 +40,7 @@ tags:
 quickAnswer: City Books is an independent bookshop at 23 Western Road in Hove, just west of the Brighton boundary and a two-minute walk from Brunswick Square and the seafront lawns. It opens 9:30am–5:30pm Monday to Saturday and 11am–4:30pm on Sunday. Give it half an hour of browsing and pair it with a walk down to the Hove promenade.
 faq:
   - q: Where is City Books and how do I get there from Brighton station?
-    a: It's at 23 Western Road, Hove BN3 1AF, just west of the Brighton boundary near Brunswick Square. From Brighton station, walk down Queen's Road to the Clock Tower and follow Western Road west for about 25 minutes. Hove station is about 15 minutes away on foot, and many local buses run along Western Road.
+    a: It's at 23 Western Road, Hove BN3 1AF, just west of the Brighton boundary near Brunswick Square. From Brighton station, walk down Queen's Road to the Clock Tower and follow Western Road west for about 25 minutes. Hove station is about 20 minutes away on foot, and many local buses run along Western Road.
   - q: What are City Books' opening hours?
     a: It opens 9:30am–5:30pm Monday to Saturday and 11am–4:30pm on Sunday. The shop is closed on bank holidays.
   - q: How long should I spend there?
@@ -51,7 +51,7 @@ faq:
     a: Brunswick Square and its Regency terraces are just south. So is the Regency Town House at 13 Brunswick Square, which opens on selected days. Hove Lawns, the seafront promenade, Adelaide Crescent and Palmeira Square are all within a few minutes' walk, and Church Road's shops continue to the west.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## A bookshop where Brighton turns into Hove
 
@@ -72,7 +72,7 @@ Look south down the side streets as you walk. The cream-painted terraces of Brun
 Parking along Western Road is tight and largely metered, so most people arrive on foot or by bus.
 
 - **From Brighton station:** walk down Queen's Road to the Clock Tower, then head west along Western Road. Allow around 25 minutes at a steady pace.
-- **From Hove station:** walk south through the residential streets toward the sea. It takes roughly 15 minutes.
+- **From Hove station:** walk south through the residential streets toward the sea. It takes roughly 20 minutes.
 - **By bus:** a large share of Brighton & Hove's routes run along Western Road. Ask for stops near Palmeira Square or Brunswick Square.
 - **From the seafront:** climb any street north from Hove Lawns, such as the roads either side of Brunswick Square, and you reach Western Road in a few minutes.
 

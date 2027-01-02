@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: washington-dc-old-ebbitt-grill
-srcHash: '476177922f99'
+srcHash: 'bc7b0f206bcd'
 title: 'Old Ebbitt Grill: dónde comer en Washington DC (4.6★)'
 description: Old Ebbitt Grill, una taberna victoriana iluminada con lámparas de gas ubicada en 675 15th St NW, se encuentra a una cuadra de la Casa Blanca y abre todos los días desde las 8am (9am los fines de semana) hasta las 2am, lo que la convierte en uno de los pocos lugares del centro para un buen desayuno tardío, un almuerzo sentado o una hora de ostras después del trabajo. 4.6★ (20,891 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: Old Ebbitt Grill, una taberna victoriana iluminada con lámparas de gas ubicada en 675 15th St NW, se encuentra a una cuadra de la Casa Blanca y abre todos los días desde las 8am (9am los fines de semana) hasta las 2am, lo que la convierte en uno de los pocos lugares del centro para un buen desayuno tardío, un almuerzo sentado o una hora de ostras después del trabajo. Es muy popular, así que conviene ir en la ventana entre el ajetreo del desayuno y el mediodía, o después de las 9:30pm, para evitar la espera. Cuenta con precios de rango medio, una barra de mariscos crudos que vale la pena priorizar, y un ambiente que mezcla trajes, turistas y clientes habituales en la larga barra de caoba.
 faq:
   - q: ¿Cómo llego a Old Ebbitt Grill sin auto?
-    a: Toma el Metro hasta Metro Center (líneas Red, Orange, Silver o Blue) y usa la salida de 13th & G Streets; desde ahí hay aproximadamente dos minutos a pie, y el restaurante está a una cuadra y media de la Casa Blanca.
+    a: Toma el Metro hasta Metro Center (líneas Red, Orange, Silver o Blue) y usa la salida de 13th & G Streets; desde ahí hay unos cinco minutos a pie, y el restaurante está a una cuadra y media de la Casa Blanca.
   - q: ¿Cuál es el mejor momento para ir y evitar las multitudes?
     a: Ve a desayunar tarde, entre las 9:30 y las 10:30am, o llega después de las 9:30pm para cenar. La cocina cierra todos los días a la 1am. El almuerzo entre semana (mediodía a 2pm) y la cena de 6 a 9pm atraen a las mayores multitudes de las oficinas cercanas y de los turistas.
   - q: ¿Necesito reservar?
@@ -26,7 +26,7 @@ Es el tipo de restaurante donde las conchas de ostra chocan sobre el hielo en la
 
 ## Cómo llegar
 
-La dirección es 675 15th St NW, encajada entre la Casa Blanca y Metro Center, en el corazón del núcleo federal del centro de D. C. La estación de Metro Center (líneas Red, Orange, Silver y Blue) está a unos dos minutos a pie: toma la salida de 13th & G Streets y verás el toldo casi de inmediato. Si estás haciendo turismo, se encuentra a una distancia cómoda a pie de la Casa Blanca, el Departamento del Tesoro (Treasury Building) y el National Mall, por lo que funciona de manera natural como parada para el almuerzo entre monumentos, más que como una salida especial al otro lado de la ciudad.
+La dirección es 675 15th St NW, encajada entre la Casa Blanca y Metro Center, en el corazón del núcleo federal del centro de D. C. La estación de Metro Center (líneas Red, Orange, Silver y Blue) está a unos cinco minutos a pie: toma la salida de 13th & G Streets y camina dos cuadras hacia el oeste. Si estás haciendo turismo, se encuentra a una distancia cómoda a pie de la Casa Blanca, el Departamento del Tesoro (Treasury Building) y el National Mall, por lo que funciona de manera natural como parada para el almuerzo entre monumentos, más que como una salida especial al otro lado de la ciudad.
 
 ## Qué comer
 

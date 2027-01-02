@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nashville-the-parthenon
-srcHash: '218540bdae48'
+srcHash: 'c1f9be5b0caf'
 title: 'El Partenón: guía de viaje de Nashville (4,6★)'
 description: 'El Partenón se alza en el centro del Centennial Park, justo al oeste del centro de Nashville, y su horario habitual es de 9:00 a 16:30 h de lunes a sábado y de 12:30 a 16:30 h los domingos. 4,6★ (15.719 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Partenón se alza en el centro del Centennial Park, justo al oeste del centro de Nashville, y su horario habitual es de 9:00 a 16:30 h de lunes a sábado y de 12:30 a 16:30 h los domingos. Conviene reservar entre 45 y 75 minutos para ver la estatua de Atenea Partenos en el piso superior y las galerías de arte en la planta baja. Se trata de un lugar realmente concurrido, nada secreto, así que el mejor momento para contemplar la estatua con tranquilidad es el lunes o el viernes por la mañana, justo a la apertura.
@@ -32,7 +32,7 @@ Vale la pena recorrer el perímetro de la sala para apreciar sus proporciones y 
 
 En la planta baja y en las alas este y oeste, el Partenón funciona además como museo de arte. La colección permanente reúne pinturas estadounidenses de los siglos XIX y XX, incluidas obras de la colección Cowan, además de exposiciones temporales de arte contemporáneo. Para organizar el tiempo:
 
-- 20–30 minutos para Atenea Partenos y los moldes del friso
+- 20–30 minutos para Atenea Partenos y los vaciados de las esculturas del frontón
 - 20–30 minutos para las galerías de arte estadounidense
 - Tiempo adicional para recorrer la columnata exterior y fotografiar las esculturas del frontón
 

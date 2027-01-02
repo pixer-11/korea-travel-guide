@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pisa-piazza-dei-cavalieri
-srcHash: '71eaecf539c7'
+srcHash: '8fd4129a2bd2'
 title: 'Piazza dei Cavalieri: Guía de viaje de Pisa (4,6★)'
 description: Piazza dei Cavalieri es la segunda plaza de Pisa, a cinco minutos a pie de la Torre Inclinada, y está más tranquila entre las 7 y las 9 de la mañana entre semana (de 7 a 10 los fines de semana) antes de que lleguen los grupos turísticos.
 quickAnswer: Piazza dei Cavalieri es la segunda plaza de Pisa, a cinco minutos a pie de la Torre Inclinada, y está más tranquila entre las 7 y las 9 de la mañana entre semana (de 7 a 10 los fines de semana) antes de que lleguen los grupos turísticos. Está abierta las 24 horas y es de acceso libre, aunque el Palazzo della Carovana y la iglesia de Santo Stefano tienen sus propios horarios de visita. Calcula entre 20 y 30 minutos, más si te quedas tomando un café en el borde de la plaza.
@@ -30,7 +30,7 @@ La plaza fue en su día el corazón cívico medieval de Pisa, antes de que Cosme
 
 Su estatua sigue en pie en el centro, con expresión severa y armadura completa, con el Palazzo della Carovana a sus espaldas. El palacio es hoy sede de la universidad Scuola Normale Superiore. El verdadero espectáculo es su fachada, con las figuras alegóricas que Giorgio Vasari grabó en el estuco formando remolinos.
 
-A su lado se alza Santo Stefano dei Cavalieri, una iglesia de perfil bajo con una fachada de mármol a rayas y, en su interior, una colección de estandartes navales otomanos capturados en batalla siglos atrás. Levanta la vista hacia el reloj del cercano Palazzo dell'Orologio. En el ala noreste del palacio está integrada la Torre del Hambre, que esconde una historia siniestra.
+A su lado se alza Santo Stefano dei Cavalieri, una iglesia con una fachada de mármol blanco y, en su interior, una colección de estandartes navales otomanos capturados en batalla siglos atrás. Levanta la vista hacia el reloj del cercano Palazzo dell'Orologio. En el ala noreste del palacio está integrada la Torre del Hambre, que esconde una historia siniestra.
 
 Dante menciona la torre en el *Infierno*. Según se cuenta, tras una traición política dejaron morir de hambre allí a un conde pisano y a sus hijos.
 

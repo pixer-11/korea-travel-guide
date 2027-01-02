@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barcelona-christopher-columbus-monument
-srcHash: '543b49a01a3b'
+srcHash: '4b81098a32ad'
 title: 'Monumento a Cristóbal Colón: Guía de viaje de Barcelona (4,5★)'
 description: 'El Monumento a Colón se alza en el extremo marítimo de La Rambla, donde la calle más famosa de Barcelona se encuentra con el mar: una columna de hierro fundido y piedra de 60 metros erigida en 1888, con una estatua de Cristóbal Colón en la cima, con un brazo extendido hacia el agua. 4,5★ (54.134 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Monumento a Colón se alza en el extremo marítimo de La Rambla, donde la calle más famosa de Barcelona se encuentra con el mar: una columna de hierro fundido y piedra de 60 metros erigida en 1888, con una estatua de Cristóbal Colón en la cima, con un brazo extendido hacia el agua. Es gratis admirarlo desde la plaza, pero si quieres subir en el pequeño ascensor hasta la plataforma mirador, ve justo a las 8:30 de la mañana, cuando abre, ya que es una parada muy popular y la última entrada es antes del cierre. Reserva de 20 a 30 minutos, salvo que tengas que hacer cola para el ascensor, lo cual puede llevar más tiempo.'
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué está aquí
 
-Camina por toda La Rambla, más allá de los puestos de flores y los tenderetes de fruta de la Boqueria, y la calle termina desembocando en una plaza abierta donde el olor del Mediterráneo empieza a llegar antes de que veas el agua. Es entonces cuando aparece la columna: un fuste corintio acanalado, de color rojo intenso, que se eleva desde una base de piedra repleta de figuras alegóricas de bronce: leones, victorias aladas, mujeres que representan los antiguos reinos catalanes.
+Camina por toda La Rambla, más allá de los puestos de flores y los tenderetes de fruta de la Boqueria, y la calle termina desembocando en una plaza abierta donde el olor del Mediterráneo empieza a llegar antes de que veas el agua. Es entonces cuando aparece la columna: un fuste corintio acanalado, de color rojo intenso, que se eleva desde una base de piedra repleta de figuras alegóricas de bronce: leones, victorias aladas y figuras sentadas que representan a Cataluña, León, Aragón y Castilla.
 
 En lo más alto, tan pequeño desde el suelo que hay que forzar la vista para verlo, se encuentra Cristóbal Colón, con la capa echada sobre un hombro y el brazo extendido sobre el puerto. Se erigió para la Exposición Universal de Barcelona de 1888, la misma oleada de ambición cívica que le dio a la ciudad el Parque de la Ciutadella y transformó todo este frente marítimo, y se concibió deliberadamente como un punto de entrada: el lugar donde el gran paseo de la ciudad se encuentra con el puerto.
 
@@ -32,7 +32,7 @@ Los barcos de las Golondrinas para paseos por el puerto salen de los muelles jus
 
 ## Qué ver
 
-De cerca, la base merece un recorrido lento a pie: los relieves de bronce representan escenas de los viajes de Colón, y las cuatro esquinas están vigiladas por leones sentados sobre los que generaciones de visitantes se han fotografiado montados a horcajadas. En el interior de la base de la columna hay un pequeño ascensor que sube a los visitantes hasta una plataforma mirador justo debajo de los pies de la estatua: la recompensa es una vista panorámica de La Rambla hacia atrás por un lado y de los barcos de pesca y los atracaderos de cruceros de Port Vell por el otro.
+De cerca, la base merece un recorrido lento a pie: los relieves de bronce representan escenas de los viajes de Colón, y a ambos lados de las escalinatas hay parejas de leones sobre los que generaciones de visitantes se han fotografiado montados a horcajadas. En el interior de la base de la columna hay un pequeño ascensor que sube a los visitantes hasta una plataforma mirador justo debajo de los pies de la estatua: la recompensa es una vista panorámica de La Rambla hacia atrás por un lado y de los barcos de pesca y los atracaderos de cruceros de Port Vell por el otro.
 
 Es un trayecto corto y una plataforma reducida, no una visita larga, pero el mirador ofrece una perspectiva única en esta parte de la ciudad, ya que casi ningún otro lugar cercano permite ver el puerto desde arriba. Puedes ver y fotografiar la plaza y la estatua a cualquier hora, pero el interior suele cerrar a las 13:30 y la última entrada es antes de esa hora.
 

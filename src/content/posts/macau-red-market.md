@@ -78,7 +78,7 @@ updatedDate: '2027-01-02'
 
 ## Red brick on Avenida Almirante Lacerda
 
-The building is red, as the name promises. Red Market stands on a corner of Avenida do Almirante Lacerda, a block of brick and pale trim with a clock tower above the junction. Low-rise flats and shop signs in Chinese and Portuguese surround it.
+The building is red, as the name promises. Red Market stands on a corner of Avenida do Almirante Lacerda, a block of brick and pale trim with a clock tower at its centre. Low-rise flats and shop signs in Chinese and Portuguese surround it.
 
 Inside, it is a working wet market. Expect counters of fish on ice, butchers' blocks, vegetable stalls and wet tiled floors, along with the sound of cleavers and Cantonese bargaining. Nobody built it for visitors, and that is why it rewards an hour of your morning.
 
@@ -86,7 +86,7 @@ It sees a fraction of the traffic that goes to the Ruins of St. Paul's or Senado
 
 ## A 1936 building, renovated and back at work
 
-The market opened in 1936. Portuguese architect Júlio Alberto Basto designed it in the Art Deco style that was fashionable across colonial ports at the time. The clean vertical lines, banded windows and corner clock tower all date from that design. Renovation work began in May 2022, and the market reopened on 30 May 2024.
+The market opened in 1936. Portuguese architect Júlio Alberto Basto designed it in the Art Deco style that was fashionable across colonial ports at the time. The clean vertical lines, banded windows and central clock tower all date from that design. Renovation work began in May 2022, and the market reopened on 30 May 2024.
 
 Its Chinese name, 紅街市 (Hung Gaai Si), simply means "red market". Taxi drivers know it by that name rather than by the Portuguese, Mercado Vermelho.
 
@@ -135,7 +135,7 @@ Dried goods, snacks and small packaged items also travel well. The fish and meat
 Red Market makes a good anchor for a morning in a part of Macau that most day-trippers skip.
 
 - **Three Lamps District (San Kio):** a short walk south, centred on Rotunda de Carlos da Maia. This is a dense area of street shopping, cheap clothing and small eateries, with strong Southeast Asian and Burmese influences.
-- **Lin Fong Temple:** a Qing-era temple dedicated to Tin Hau and Kun Iam, north toward the Border Gate.
+- **Lin Fong Temple:** a temple dating back to the Ming dynasty, dedicated to Tin Hau and Kun Iam, north toward the Border Gate.
 - **Kun Iam Tong (Kun Iam Temple):** in the Mong Ha area, a short ride or walk away. The 1844 Treaty of Wangxia between China and the United States was signed here.
 - **Border Gate:** worth pairing with your visit if you're crossing to or from Zhuhai.
 

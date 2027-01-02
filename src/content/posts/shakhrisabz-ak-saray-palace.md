@@ -83,7 +83,7 @@ faq:
   - q: When is the quietest time to visit?
     a: Weekdays between 7am and 8am, or weekends between 7am and 10am. Weekend afternoons and evenings, roughly 11am to 8pm, draw the biggest crowds.
   - q: How do I get to Shakhrisabz from Samarkand?
-    a: It's a drive of about an hour and a half to two hours over the Takhtakaracha pass by shared taxi, private car, or day-tour minibus. Ak-Saray sits centrally in town, an easy walk from the main bazaar.
+    a: It's a drive of about an hour and a half to two hours over the Takhtakaracha pass by shared taxi, private car, or day-tour minibus. Ak-Saray stands at the north end of the old centre, and you can walk there from the main bazaar.
   - q: What's actually left of the original palace?
     a: Just the two flanking towers of the monumental entrance portal, with original turquoise and navy mosaic tilework. The halls, courtyards, and gardens described by historical visitors no longer survive.
 aiGenerated: true
@@ -109,7 +109,7 @@ Walk between the two towers and look up at the remaining fragment of the arch. I
 
 Shakhrisabz sits south of Samarkand, about an hour and a half to two hours' drive away, over the Takhtakaracha mountain pass. Most visitors come as a day trip from Samarkand by shared taxi, private car, or organized tour, though staying overnight lets you see the town's other Timurid sites too.
 
-Ak-Saray itself is unmissable once you're in town, it anchors the main pedestrian park at Shakhrisabz's center, and you can walk on from there to the bazaar and the mausoleums of Dorut Tilovat and Dorus Saodat.
+Ak-Saray itself is unmissable once you're in town, it stands at the north end of Shakhrisabz's main pedestrian park, and you can walk on from there to the bazaar and the mausoleums of Dorut Tilovat and Dorus Saodat.
 
 ## When to go
 

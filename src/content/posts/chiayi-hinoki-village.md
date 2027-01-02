@@ -92,13 +92,13 @@ faq:
       history.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 You smell Hinoki Village before you fully see it. Warm cypress oil drifts off the raised wooden porches, a scent that clings to the whole East District block once used to house forestry officials during Japanese rule.
 
 ## Why go
 
-This isn't a single building but a small neighborhood, nearly 30 low-slung dormitories, their dark timber frames and pitched tile roofs preserved from the early 1900s. Chiayi grew rich on hinoki cypress logged from Alishan, and this village housed the workers who managed that trade. Walking through feels less like visiting a museum and more like wandering someone's old, quiet street.
+This isn't a single building but a small neighborhood, nearly 30 low-slung dormitories built between 1914 and 1943, with dark timber frames and pitched tile roofs. Chiayi grew rich on hinoki cypress logged from Alishan, and this village housed the workers who managed that trade. Walking through feels less like visiting a museum and more like wandering someone's old, quiet street.
 
 ## Getting there
 

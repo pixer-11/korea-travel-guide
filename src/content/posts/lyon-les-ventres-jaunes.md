@@ -61,12 +61,12 @@ faq:
   - q: How much should I expect to pay?
     a: 'It''s mid-range for Lyon: not a budget bouchon, but reasonable given the generous portions and quality of traditional cooking.'
   - q: How do I get there by public transport?
-    a: Take Metro Line D to Vieux Lyon–Cathédrale Saint-Jean station; the restaurant is about a two-minute walk into the old town.
+    a: Take Metro Line D to Vieux Lyon–Cathédrale Saint-Jean station; the restaurant is about a five-minute walk into the old town.
   - q: What should I order?
     a: The quenelle de brochet in nantua sauce and the andouillette are the signature choices.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## First impressions
@@ -81,7 +81,7 @@ This is homestyle Lyonnais cooking, the kind built for appetite rather than plat
 
 ## Getting there
 
-The restaurant sits at 1 Place Neuve Saint-Jean, right in the heart of Vieux Lyon, Lyon's UNESCO-listed old town. The closest metro stop is Vieux Lyon–Cathédrale Saint-Jean on Line D, a two-minute walk through pedestrian streets lined with traboules, the hidden passageways that once let silk workers cut through buildings. If you're coming from Presqu'île, it's an easy walk across the Saône via the Palais de Justice footbridge.
+The restaurant sits at 1 Place Neuve Saint-Jean, right in the heart of Vieux Lyon, Lyon's UNESCO-listed old town. The closest metro stop is Vieux Lyon–Cathédrale Saint-Jean on Line D, about a five-minute walk through pedestrian streets lined with traboules, the hidden passageways that once let silk workers cut through buildings. If you're coming from Presqu'île, it's an easy walk across the Saône via the Palais de Justice footbridge.
 
 Because the streets here are narrow and cobbled, don't count on driving. This is a neighborhood built for wandering, not parking.
 

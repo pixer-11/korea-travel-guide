@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: xi-an-giant-wild-goose-pagoda
-srcHash: '6aeb9b71899b'
+srcHash: '2891229390b0'
 title: 'Gran Pagoda de la Oca Salvaje: guía de viaje de Xi''an (4.5★)'
 description: En el distrito de Yanta, en Xi'an, la Gran Pagoda de la Oca Salvaje se alza dentro del templo Da Ci'en, a pocos pasos de la estación Dayanta (líneas 3 y 4 del metro). Con 4.5★ (1,098 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: 'La Gran Pagoda de la Oca Salvaje se encuentra dentro del templo Da Ci''en, en el distrito de Yanta de Xi''an, a poca distancia a pie de la estación Dayanta, por donde pasan las líneas 3 y 4 del metro. Para recorrer los patios del templo y subir a la pagoda conviene reservar entre 1.5 y 2 horas. Merece la pena quedarse hasta el anochecer: en la Plaza Norte hay un espectáculo de fuentes y, hacia el sur, se extiende un paseo peatonal que se ilumina por la noche.'
@@ -18,11 +18,11 @@ faq:
     a: Aproximadamente a 1 km al noroeste se encuentra el Museo de Historia de Shaanxi. Justo al este está Tang Paradise, y el paseo peatonal de Datang Everbright City arranca del templo en dirección sur.
 ---
 
-## Siete pisos de ladrillo de la dinastía Tang
+## Siete pisos de ladrillo
 
 Más que esbelta, la torre cuadrada transmite una sensación de solidez. Sus siete cuerpos de ladrillo pardo grisáceo se van estrechando a medida que ganan altura, y en cada una de sus caras se abren ventanas en arco. En total, alcanza unos 64 metros.
 
-Se levantó en el año 652, durante el reinado del emperador Gaozong de la dinastía Tang, para guardar las escrituras budistas que el monje Xuanzang había traído de la India. Aquel viaje inspiraría más tarde *Viaje al Oeste*. En la Plaza Sur, una estatua de bronce del monje recibe al visitante: vestido con su túnica y bastón en mano, tiene la pagoda elevándose a sus espaldas.
+Se levantó por primera vez en el año 652, durante el reinado del emperador Gaozong de la dinastía Tang, para guardar las escrituras budistas que el monje Xuanzang había traído de la India. Se reconstruyó bajo la emperatriz Wu Zetian, y el exterior de ladrillo que se ve hoy procede en gran parte de obras de la dinastía Ming. Aquel viaje inspiraría más tarde *Viaje al Oeste*. En la Plaza Sur, una estatua de bronce del monje recibe al visitante: vestido con su túnica y bastón en mano, tiene la pagoda elevándose a sus espaldas.
 
 ## El templo Da Ci'en
 

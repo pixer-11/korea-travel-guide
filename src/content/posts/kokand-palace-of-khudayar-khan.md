@@ -1,6 +1,6 @@
 ---
 title: 'Palace of Khudáyár Khán: Kokand Travel Guide (4.7★)'
-description: The Palace of Khudáyár Khán, at 2 Istiqlol Street in Kokand, is open daily 9am–10pm and rarely feels crowded. Go weekdays 9am–11am or weekend mornings before noon for the quietest look at its tiled courtyards. 4.7★ (987 reviews). What visitors say, hours, and tips.
+description: The Palace of Khudáyár Khán, at 2 Istiqlol Street in Kokand, is open daily 9am–10pm and rarely feels crowded. Go between 9am and 11am, on weekdays or weekends, for the quietest look at its tiled courtyards. 4.7★ (987 reviews). What visitors say, hours, and tips.
 country: Uzbekistan
 region: Kokand
 category: attraction
@@ -59,12 +59,12 @@ place:
 tags:
   - kokand
   - top attraction
-quickAnswer: The Palace of Khudáyár Khán, at 2 Istiqlol Street in Kokand, is open daily 9am–10pm and rarely feels crowded. Go weekdays 9am–11am or weekend mornings before noon for the quietest look at its tiled courtyards. Budget 60–90 minutes to see the surviving rooms and museum displays. It's an easy add-on to a Fergana Valley trip and still flies under most tourists' radar.
+quickAnswer: The Palace of Khudáyár Khán, at 2 Istiqlol Street in Kokand, is open daily 9am–10pm and rarely feels crowded. Go between 9am and 11am, on weekdays or weekends, for the quietest look at its tiled courtyards. Budget 60–90 minutes to see the surviving rooms and museum displays. It's an easy add-on to a Fergana Valley trip and still flies under most tourists' radar.
 faq:
   - q: What are the opening hours?
     a: The palace is open daily from 9:00 AM to 10:00 PM, with no weekly closing day.
   - q: When is the quietest time to visit?
-    a: Weekdays between 9am and 11am are calmest; weekend mornings before noon are a close second. Avoid weekends after 11am, when crowds build through the evening.
+    a: Weekdays between 9am and 11am are calmest; weekend mornings before 11am are a close second. Avoid weekends after 11am, when crowds build through the evening.
   - q: How long should I plan to spend there?
     a: Most visitors need 60-90 minutes to walk the courtyard, tour the surviving rooms and browse the museum exhibits.
   - q: How do I get to Kokand from Tashkent?
@@ -73,7 +73,7 @@ faq:
     a: Yes, the Jami Mosque and the mausoleum of Modari Khan are both within walking distance, making it easy to build a half-day around Kokand's old town.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## First impression
 
@@ -102,8 +102,8 @@ Pair the visit with the nearby Jami Mosque and the mausoleum of Modari Khan, bot
 The palace opens daily from 9am to 10pm, so there's no rush to arrive at dawn. That said, timing still shapes the experience.
 
 - Weekdays, 9am–11am: the quietest stretch, courtyards nearly to yourself
-- Weekend mornings, 9am–12pm: still calm, a good backup if you're only passing through on a Saturday or Sunday
-- Weekends, 12pm–10pm: the busiest window, local families and tour groups fill the courtyard
+- Weekend mornings, 9am–11am: still calm, a good backup if you're only passing through on a Saturday or Sunday
+- Weekends, 11am–10pm: the busiest window, local families and tour groups fill the courtyard
 
 If you're visiting at the weekend, aim for the morning before the courtyard fills up.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: shakhrisabz-ak-saray-palace
-srcHash: 'f26d2b3f44d6'
+srcHash: '225f2ba8916a'
 title: 'Palacio Ak-Saray: Guía de viaje de Shakhrisabz (4.5★)'
 description: El Palacio Ak-Saray es un par de colosales torres-puerta en ruinas en Shakhrisabz, Uzbekistán, todo lo que queda del palacio de verano de Timur del siglo XIV. 4.5★ (660 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: El Palacio Ak-Saray es un par de colosales torres-puerta en ruinas en Shakhrisabz, Uzbekistán, todo lo que queda del palacio de verano de Timur del siglo XIV. Está abierto las 24 horas y es gratis acercarse a pie, así que conviene ir entre las 7:00 y las 8:00 en días laborables o antes de las 10:00 los fines de semana, bien antes de la avalancha de visitantes de 11:00 a 20:00 en fin de semana. Calcula entre 30 y 45 minutos, y luego pasea por el parque circundante y el casco antiguo.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Entre semana, de 7:00 a 8:00, o los fines de semana de 7:00 a 10:00. Las tardes y noches de fin de semana, aproximadamente de 11:00 a 20:00, atraen a la mayor cantidad de gente.
   - q: ¿Cómo llego a Shakhrisabz desde Samarcanda?
-    a: Es un trayecto en auto de aproximadamente una hora y media a dos horas cruzando el paso de Takhtakaracha, ya sea en taxi compartido, auto privado o minibús de excursión de un día. Ak-Saray está en el centro de la ciudad, a poca distancia a pie del bazar principal.
+    a: Es un trayecto en auto de aproximadamente una hora y media a dos horas cruzando el paso de Takhtakaracha, ya sea en taxi compartido, auto privado o minibús de excursión de un día. Ak-Saray está en el extremo norte del centro histórico, y desde el bazar principal se puede ir a pie.
   - q: ¿Qué queda realmente del palacio original?
     a: Solo las dos torres laterales del portal de entrada monumental, con el mosaico original de azulejos turquesa y azul marino. Los salones, patios y jardines descritos por visitantes históricos ya no existen.
 ---
@@ -36,7 +36,7 @@ Camina entre las dos torres y mira hacia arriba, al fragmento del arco que todav
 
 Shakhrisabz se encuentra al sur de Samarcanda, a una hora y media o dos horas en auto, cruzando el paso de montaña de Takhtakaracha. La mayoría de los visitantes llega en una excursión de un día desde Samarcanda, en taxi compartido, auto privado o tour organizado, aunque quedarse a pasar la noche permite ver también los otros sitios timúridas de la ciudad.
 
-Una vez en la ciudad, Ak-Saray es imposible de pasar por alto: es el eje del parque peatonal principal en el centro de Shakhrisabz, y desde allí puedes seguir a pie hasta el bazar y los mausoleos de Dorut Tilovat y Dorus Saodat.
+Una vez en la ciudad, Ak-Saray es imposible de pasar por alto: se alza en el extremo norte del parque peatonal principal de Shakhrisabz, y desde allí puedes seguir a pie hasta el bazar y los mausoleos de Dorut Tilovat y Dorus Saodat.
 
 ## Cuándo ir
 

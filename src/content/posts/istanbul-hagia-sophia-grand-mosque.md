@@ -64,14 +64,14 @@ faq:
   - q: What's the quietest time to visit?
     a: Weekdays right at 9am. Avoid weekends from 10am until closing, when it's busiest, and Fridays from about noon to 2:30pm, when it closes to sightseers.
   - q: How do I get there?
-    a: Take the T1 tram to Sultanahmet station; it's a two-minute walk from there, right next to the Blue Mosque and Topkapı Palace.
+    a: Take the T1 tram to Sultanahmet station; it's about a five-minute walk from there, right next to the Blue Mosque and Topkapı Palace.
   - q: How long should I plan for a visit?
     a: Allow 30 to 45 minutes for the upper gallery, plus time for the security queue.
   - q: Is there a dress code?
     a: 'Yes: shoulders and knees covered for all visitors, and women need a headscarf, which is available at the entrance if needed. Shoes come off before you step onto the prayer carpets.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 Domes stacked on domes, a nave that swallows sound, and shafts of light falling through high windows onto marble worn smooth by fifteen centuries of feet. That's the first impression inside Hagia Sophia, and it doesn't fade with repetition.
@@ -84,7 +84,7 @@ Look for the surviving Christian mosaics in the upper galleries, gold-ground fig
 
 ## Getting in
 
-It's in Sultanahmet, Fatih district, right beside the Blue Mosque and Topkapı Palace. Nearest stop is Sultanahmet on the T1 tram line, a two-minute walk.
+It's in Sultanahmet, Fatih district, right beside the Blue Mosque and Topkapı Palace. Nearest stop is Sultanahmet on the T1 tram line, about a five-minute walk.
 
 Foreign visitors go in by a separate entrance opposite the Fountain of Ahmed III and follow a ticketed route through the upper gallery, where most mosaics live. The ground-floor prayer hall is for worshippers.
 

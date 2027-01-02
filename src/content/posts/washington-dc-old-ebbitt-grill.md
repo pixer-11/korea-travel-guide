@@ -46,7 +46,7 @@ quickAnswer: >-
   tourists, and regulars at the long mahogany bar.
 faq:
   - q: How do I get to Old Ebbitt Grill without a car?
-    a: Take the Metro to Metro Center (Red, Orange, Silver or Blue lines) and use the 13th & G Streets exit. It's about a two-minute walk from there, and the restaurant is a block and a half from the White House.
+    a: Take the Metro to Metro Center (Red, Orange, Silver or Blue lines) and use the 13th & G Streets exit. It's about a five-minute walk from there, and the restaurant is a block and a half from the White House.
   - q: What's the best time to visit to avoid crowds?
     a: Go for a late breakfast between 9:30 and 10:30am, or arrive after 9:30pm for dinner. The kitchen closes at 1am every day. Weekday lunch (noon-2pm) and dinner (6-9pm) draw the biggest crowds from nearby offices and tourists.
   - q: Do I need a reservation?
@@ -57,7 +57,7 @@ faq:
     a: 'It''s mid-range for DC: expect moderate entree prices rather than budget diner rates or high-end fine-dining prices. Confirm current menu prices on the restaurant''s website before you go.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -68,7 +68,7 @@ It's the kind of restaurant where the oyster shells click on ice at the raw bar,
 
 ## Getting there
 
-The address is 675 15th St NW, wedged between the White House and Metro Center, in the heart of downtown DC's federal core. Metro Center station (Red, Orange, Silver and Blue lines) is about a two-minute walk. Take the 13th & G Streets exit and you'll see the awning almost immediately. If you're sightseeing, it sits within easy walking distance of the White House, the Treasury Building, and the National Mall, so it works naturally as a lunch stop between monuments rather than a special trip across town.
+The address is 675 15th St NW, wedged between the White House and Metro Center, in the heart of downtown DC's federal core. Metro Center station (Red, Orange, Silver and Blue lines) is about a five-minute walk. Take the 13th & G Streets exit and walk two blocks west. If you're sightseeing, it sits within easy walking distance of the White House, the Treasury Building, and the National Mall, so it works naturally as a lunch stop between monuments rather than a special trip across town.
 
 ## What to eat
 

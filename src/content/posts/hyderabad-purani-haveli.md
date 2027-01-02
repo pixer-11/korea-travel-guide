@@ -47,7 +47,7 @@ faq:
     a: The rules are posted at the ticket counter by the entrance. Check there before photographing the galleries.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## A palace the tour buses drive past
@@ -71,7 +71,7 @@ Look for these:
 - **The gold tiffin box**, a jewelled lunch carrier that shows how far the Nizam's wealth went.
 - **The silver models**, including a miniature of the Jubilee Pavilion, the building where the jubilee was celebrated.
 - **Engraved caskets and citations** presented by the city's communities.
-- **The wardrobe of Mir Mahboob Ali Khan**, the sixth Nizam. It is a hand-cranked, two-level walk-in wooden wardrobe running the length of a wing, often described as the longest in the world.
+- **The wardrobe of Mir Mahboob Ali Khan**, the sixth Nizam. It is a two-level walk-in wooden wardrobe running the length of a wing, with a hand-cranked wooden lift, and is often described as the longest in the world.
 
 The wardrobe is the reason many people come. Standing at one end and looking down the rows of cabinets tells you more about a royal household than any wall text can.
 

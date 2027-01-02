@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: siena-palazzo-salimbeni
-srcHash: '0d580b340537'
+srcHash: 'ee7833cecb60'
 title: 'Palazzo Salimbeni: Guía de viaje de Siena (4,6★)'
 description: 'El Palazzo Salimbeni se alza en la Piazza Salimbeni de Siena, a pocos minutos a pie al norte de la Piazza del Campo, y es la sede histórica del Monte dei Paschi di Siena, el banco en activo más antiguo del mundo. 4,6★ (3.062 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: El Palazzo Salimbeni se alza en la Piazza Salimbeni de Siena, a pocos minutos a pie al norte de la Piazza del Campo, y es la sede histórica del Monte dei Paschi di Siena, el banco en activo más antiguo del mundo. No es posible visitar el interior de manera informal, pero la plaza que hay delante es pública y está siempre abierta, y merece la pena dedicar diez minutos a contemplar con calma la fachada y la estatua de Sallustio Bandini. Conviene ir por la mañana, antes de que las tiendas de Banchi di Sopra se llenen de gente.
@@ -42,7 +42,7 @@ Si no le viene bien ir por la mañana, deténgase cuando pase por allí. Solo le
 
 Vale la pena dedicar esos diez minutos a mirar de verdad, no solo a fotografiar. Algunos detalles recompensan la atención:
 
-- Las almenas del remate son de estilo güelfo, de corte cuadrado y no en forma de cola de golondrina, un detalle pequeño pero revelador de la filiación política medieval de Siena.
+- Las almenas del remate son de estilo güelfo, de corte cuadrado y no en forma de cola de golondrina. Proceden de la remodelación del siglo XIX, no de la casa medieval.
 - Las ventanas de la planta baja son notablemente más pesadas y de aspecto más defensivo que las de los pisos superiores, más refinados, un rasgo heredado de la función defensiva original del edificio.
 - Busque el escudo del Monte dei Paschi cerca de la entrada, recordatorio de que se trata de una institución todavía en funcionamiento y no de una reliquia restaurada.
 - La unión entre el Palazzo Salimbeni y los dos palacios que lo flanquean es sutil; hace falta mirar dos veces para distinguir dónde termina un edificio y empieza el siguiente.

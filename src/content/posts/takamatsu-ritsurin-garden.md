@@ -60,14 +60,14 @@ faq:
   - q: What are Ritsurin Garden's opening hours?
     a: The garden opens daily from 7am to 5pm in December and January, from 7am to 5:30pm in February and from 6:30am to 6pm in March. It opens from 5:30am to 6:30pm in April, May and September, and from 5:30am to 7pm from June to August. October hours are from 6am to 5:30pm and November hours are from 6:30am to 5pm.
   - q: How do I get to Ritsurin Garden from Takamatsu Station?
-    a: Take a bus south along Chūō-dōri to the east gate, or walk for about 25 minutes. You can also take the Kotoden Kotohira Line to Ritsurin-Kōen Station, or the JR Kōtoku Line to Ritsurin-Kōen-Kitaguchi Station by the north gate.
+    a: Take a bus south along Chūō-dōri to the east gate, or walk for about 30 minutes. You can also take the Kotoden Kotohira Line to Ritsurin-Kōen Station, or the JR Kōtoku Line to Ritsurin-Kōen-Kitaguchi Station by the north gate.
   - q: How long should I spend at Ritsurin Garden?
     a: Allow about 90 minutes to two hours for the south garden loop. Add more time for tea at Kikugetsu-tei or the wasen boat ride.
   - q: What is there to do near Ritsurin Garden?
     a: Tamamo Park and the Takamatsu Castle ruins are near the port, and ferries to Naoshima leave from there too. There are also plenty of sanuki udon counters around the city.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Pines, ponds and Mount Shiun
@@ -103,7 +103,7 @@ Some etiquette that matters here:
 
 ## Getting there and what's nearby
 
-The east gate is the main entrance and faces Chūō-dōri. From JR Takamatsu Station, take a bus south along Chūō-dōri or walk for about 25 minutes.
+The east gate is the main entrance and faces Chūō-dōri. From JR Takamatsu Station, take a bus south along Chūō-dōri or walk for about 30 minutes.
 
 Two stations are closer:
 

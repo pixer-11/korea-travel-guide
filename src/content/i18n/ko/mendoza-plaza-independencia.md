@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: mendoza-plaza-independencia
-srcHash: 'a99db29c0141'
+srcHash: 'cdd06f113aa5'
 title: '독립 광장(Plaza Independencia): 멘도사 여행 가이드 (4.5★)'
 description: 독립 광장(Plaza Independencia)은 멘도사 도심 한가운데에 있는 중앙 광장으로, 네 블록에 걸쳐 있습니다. 주소는 Gral. Espejo 300이며, 그늘을 드리우는 나무와 반원형 분수가 있고 노점상도 많습니다. 평점 4.5★(리뷰 79,361개)이며, 방문객 후기와 운영 시간, 여행 팁을 정리했습니다.
 quickAnswer: 독립 광장(Plaza Independencia)은 멘도사 도심 중심부의 Gral. Espejo 300에 있습니다. 네 블록을 통째로 차지하는 중앙 광장으로, 나무 그늘과 반원형 분수가 있고 노점상도 늘 있습니다. 24시간 개방됩니다. 둘러보는 데는 45분에서 1시간 정도면 충분합니다. 주말에 수공예품 노점이 들어서면 조금 더 여유를 두시는 편이 좋습니다. 주변에 있는 작은 광장 네 곳을 걸어서 돌아볼 때 출발점으로 삼기에도 알맞습니다.
@@ -31,7 +31,7 @@ faq:
 이 광장은 위에도 아래에도 볼거리가 겹겹이 있습니다. 다음 장소들을 찾아보세요.
 
 - **시립 현대미술관(Museo Municipal de Arte Moderno)**: 광장 바로 아래 지하에 지어졌습니다. 땅속으로 이어지는 입구를 찾으시면 됩니다.
-- **독립 극장(Teatro Independencia)**: 에스페호 거리 쪽에 있는 유서 깊은 극장입니다.
+- **독립 극장(Teatro Independencia)**: 칠레 거리(Calle Chile) 쪽에 있는 유서 깊은 극장입니다.
 - **파크 하얏트(Park Hyatt)**: 옛 플라사 호텔(Plaza Hotel) 건물을 복원해 쓰고 있으며, 칠레 거리 쪽에서 광장을 마주 보고 있습니다.
 - **수공예품 장터**: 주로 주말에 산책로를 따라 공예가들의 노점이 들어섭니다.
 - **사르미엔토 거리(Paseo Sarmiento)**: 광장에서 동쪽의 산마르틴 대로(Avenida San Martín) 방향으로 이어지는 보행자 거리로, 카페가 모여 있습니다.

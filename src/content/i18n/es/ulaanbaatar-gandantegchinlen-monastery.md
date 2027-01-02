@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ulaanbaatar-gandantegchinlen-monastery
-srcHash: 'd0f817b06e88'
+srcHash: '3a447e1d5deb'
 title: 'Monasterio de Gandantegchinlen: guía de viaje de Ulán Bator (4.4★)'
 description: 'Sobre una suave colina del distrito de Bayangol, a unos 2km al oeste de la plaza Sükhbaatar, se alza el monasterio de Gandantegchinlen (Gandan), cuyo gran atractivo es la estatua dorada de Megjid Janraisig, de 26.5 metros. 4.4★ (3,587 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El monasterio de Gandantegchinlen (Gandan) ocupa una suave colina del distrito de Bayangol, en Ulán Bator, a unos 2km al oeste de la plaza Sükhbaatar. Su gran atractivo es la estatua dorada de Megjid Janraisig, de 26.5 metros de altura. Los momentos más tranquilos son entre las 9am y las 11am entre semana, y de 9am–10am los fines de semana. Calcule entre 1–1.5 horas de visita y consulte el horario oficial antes de ir, ya que el de los templos varía a lo largo del año.
@@ -24,7 +24,7 @@ Lejos de ser un museo, Gandan es un monasterio en plena actividad. Entre clase y
 
 El conjunto se encuentra en el distrito de Bayangol, a unos 2km al oeste de la plaza Sükhbaatar. Como Ulán Bator no tiene metro, las opciones son ir a pie o en taxi. Desde la plaza, el paseo dura unos 25–30 minutos entre bloques de la época soviética y termina con una ligera subida. Si el tráfico lo permite, un taxi le dejará en la puerta principal en pocos minutos.
 
-Fundado en el siglo XIX, Gandan sobrevivió a las purgas comunistas de finales de los años treinta, que arrasaron la mayoría de los monasterios de Mongolia. Fue además el único al que se permitió seguir abierto durante las décadas socialistas, lo que le confiere aquí una importancia muy superior a la que haría pensar su tamaño.
+Fundado en el siglo XIX, Gandan sobrevivió a las purgas comunistas de finales de los años treinta, que arrasaron la mayoría de los monasterios de Mongolia. Se cerró en 1939 y, desde su reapertura en 1944 hasta 1989, fue el único monasterio activo del país, lo que le confiere aquí una importancia muy superior a la que haría pensar su tamaño.
 
 ## El interior del templo de Janraisig
 

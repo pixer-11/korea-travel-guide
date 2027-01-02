@@ -52,7 +52,7 @@ faq:
     a: Pair the museum with the Hierapolis theatre, the necropolis (tomb-lined road), and the Antique Pool, all within walking distance inside the same archaeological site.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Why bother with a museum when you came for the terraces
@@ -69,7 +69,7 @@ A smaller gallery is devoted to everyday and votive objects, coins, jewelry, gla
 
 ## Getting there and timing your visit
 
-The museum sits inside the Hierapolis-Pamukkale archaeological site, a short walk from the main theatre and not far from the Antique Pool (the submerged-column swimming pool). If you're coming up via the south entrance near Karahayıt or the north entrance near Pamukkale village, you'll pass close to it either way. It's roughly in the middle of the ruined city, near the former bath-gymnasium complex.
+The museum sits inside the Hierapolis-Pamukkale archaeological site, a short walk from the main theatre and not far from the Antique Pool (the submerged-column swimming pool). The south gate is the closest one. From the north gate, on the Karahayıt side, you walk the length of the ancient city to reach it. It's roughly in the middle of the ruined city, near the former bath-gymnasium complex.
 
 Most visitors do the terraces first, walk up through the ruins, then loop past the museum near the end, which is sensible: your feet are tired of gravel and travertine by then, and the shaded rooms are a welcome change of pace. Plan on 45 minutes if you're moving quickly, up to 90 if you like reading every placard and looking closely at the sarcophagi carving.
 

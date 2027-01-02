@@ -59,14 +59,14 @@ faq:
     a: The Bayon is a 5-minute walk southeast, and the Terrace of the Elephants and Terrace of the Leper King are just north of Baphuon.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Baphuon still stands out
 
 Baphuon draws fewer visitors than Angkor Wat or the Bayon. It's a three-tiered pyramid built in the mid-11th century under King Udayadityavarman II, dedicated to Shiva, and it predates the Bayon by over a century.
 
-What strikes you first is the scale of the reconstruction. French archaeologists spent decades piecing it back together using the *anastylosis* method, numbering and re-fitting tens of thousands of original sandstone blocks after the structure had partially collapsed. The result feels less polished than Angkor Wat, more raw and geological, like a hill made of carved stone rather than a finished monument.
+What strikes you first is the scale of the reconstruction. French archaeologists spent decades piecing it back together using the *anastylosis* method, re-fitting some 300,000 numbered sandstone blocks after the structure had partially collapsed. The result feels less polished than Angkor Wat, more raw and geological, like a hill made of carved stone rather than a finished monument.
 
 ## Getting there and getting in
 

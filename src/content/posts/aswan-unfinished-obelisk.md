@@ -55,14 +55,14 @@ faq:
     a: Hardly any. The quarry is open granite that reflects the heat, so go early in the day and bring a hat and plenty of water.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A monument still lying in the ground
 
 The obelisk never left its quarry. It lies on its side in the pink-grey Aswan granite. Three faces have been cut free and the fourth is still part of the bedrock, so you are looking at a work site the stonecutters walked away from roughly 3,500 years ago.
 
-Had it been raised, it would have stood about 42 metres tall and weighed something like 1,200 tonnes. That makes it larger than any obelisk the ancient Egyptians ever erected. The work is often linked to the reign of Hatshepsut, whose builders were quarrying here for monuments at Karnak.
+Had it been raised, it would have stood about 42 metres tall and weighed something like 1,100 tonnes. That makes it larger than any obelisk the ancient Egyptians ever erected. The work is often linked to the reign of Hatshepsut, whose builders were quarrying here for monuments at Karnak.
 
 ## Reading the cracks and tool marks
 

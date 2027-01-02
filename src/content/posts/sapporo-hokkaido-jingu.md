@@ -68,9 +68,9 @@ faq:
     a: No, entry to the shrine grounds is free; you'll only spend money if you buy an omamori charm or make an offering.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
-Walk through the first torii gate at Hokkaido Jingu and the city noise from Sapporo's grid streets drops away almost immediately. Tall Katsura and oak trees line the approach, planted when the shrine was founded in 1869 as Sapporo's guardian shrine for the newly settled island of Hokkaido. The gravel path bends twice before the main hall comes into view, a deliberate layout meant to slow your steps and clear your head before you arrive.
+Walk through the first torii gate at Hokkaido Jingu and the city noise from Sapporo's grid streets drops away almost immediately. Tall katsura and oak trees line the approach. The shrine was founded in 1869 as the guardian of the newly settled island of Hokkaido and has stood on this site since 1871. The gravel path bends twice before the main hall comes into view, a deliberate layout meant to slow your steps and clear your head before you arrive.
 
 ## The shrine and its four deities
 

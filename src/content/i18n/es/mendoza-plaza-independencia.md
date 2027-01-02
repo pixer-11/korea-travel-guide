@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mendoza-plaza-independencia
-srcHash: 'a99db29c0141'
+srcHash: 'cdd06f113aa5'
 title: 'Plaza Independencia: guía de viaje de Mendoza (4.5★)'
 description: 'En pleno centro de Mendoza, en Gral. Espejo 300, la Plaza Independencia ocupa cuatro manzanas con árboles de sombra, una fuente semicircular y vendedores ambulantes. 4.5★ (79,361 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno centro de Mendoza, en Gral. Espejo 300, la Plaza Independencia ocupa cuatro manzanas con árboles de sombra, una fuente semicircular y vendedores ambulantes. Permanece abierta las 24 horas. Para recorrerla bastan entre 45 minutos y una hora, aunque conviene dedicarle más tiempo si los fines de semana están instalados los puestos de artesanía. Además, es el punto de partida ideal para llegar a pie a las cuatro plazas más pequeñas que la rodean.
@@ -31,7 +31,7 @@ En el centro se encuentra la fuente semicircular. Los senderos están flanqueado
 La plaza esconde varias capas. No se pierda:
 
 - **El Museo Municipal de Arte Moderno**, construido bajo la propia plaza. Su entrada está hundida en el suelo.
-- **El Teatro Independencia**, el antiguo teatro de la ciudad, en el lado de la calle Espejo.
+- **El Teatro Independencia**, el antiguo teatro de la ciudad, en el lado de la calle Chile.
 - **El Park Hyatt**, que ocupa el antiguo Plaza Hotel, ya restaurado, y mira a la plaza desde la calle Chile.
 - **La feria de artesanías**, cuyos puestos se reparten por los senderos, sobre todo los fines de semana.
 - **El Paseo Sarmiento**, una calle peatonal llena de cafés que parte de la plaza hacia el este, en dirección a la Avenida San Martín.

@@ -64,7 +64,7 @@ tags:
 quickAnswer: The Prado is Madrid's essential art museum, home to Velázquez's "Las Meninas," Goya's "Black Paintings," and one of the world's finest El Greco collections. Enter via the Jerónimos entrance on Calle Felipe IV, allow at least 2.5–3 hours, and book timed tickets online in advance to skip the queue. Go at opening on a weekday morning for the calmest visit.
 faq:
   - q: How do I get to the Prado by metro?
-    a: Take Line 2 to Banco de España station, then walk about 5 minutes south along Paseo del Prado and turn up Calle Felipe IV to the Jerónimos entrance.
+    a: Take Line 2 to Banco de España station, then walk about 10 minutes south along Paseo del Prado and turn up Calle Felipe IV to the Jerónimos entrance.
   - q: How long should I plan to spend at the Prado?
     a: Budget at least 2.5–3 hours for the highlights (Velázquez, Goya, El Greco, Bosch); serious art fans often spend half a day.
   - q: Is there a way to visit for free?
@@ -74,7 +74,7 @@ faq:
   - q: What else is nearby if I want to see more art?
     a: The Prado is part of Madrid's 'Golden Triangle of Art' with the Thyssen-Bornemisza Museum and Reina Sofía (home to Picasso's Guernica), both within a 10-minute walk, and Retiro Park borders the museum for a break afterward.
 aiGenerated: true
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -85,7 +85,7 @@ Beyond the Spanish canon, the Prado's Flemish and Italian holdings (Bosch's "The
 
 ## Getting there
 
-The museum sits at Paseo del Prado, in the Retiro neighborhood, an easy walk from central Madrid. The closest metro stop is **Banco de España (Line 2)**, about a 5-minute walk north along Paseo del Prado. **Atocha (Lines 1 and Cercanías/AVE trains)** is roughly 10–15 minutes on foot to the south and convenient if arriving by train from the airport or other cities.
+The museum sits at Paseo del Prado, in the Retiro neighborhood, an easy walk from central Madrid. The closest metro stops are **Estación del Arte (Line 1)** to the south and **Banco de España (Line 2)** to the north, each about a 10-minute walk along Paseo del Prado. **Atocha (Lines 1 and Cercanías/AVE trains)** is roughly 10–15 minutes on foot to the south and convenient if arriving by train from the airport or other cities.
 
 Estación del Arte is on Metro Line 1. For Cercanías commuter trains, use Atocha. Several bus lines (9, 10, 14, 19, 27, 34, 37, 45) stop along Paseo del Prado directly outside. The main visitor entrance is the Jerónimos entrance on the east side, next to the modern glass extension designed by Rafael Moneo; the ticket offices are at the Goya entrance (Puerta de Goya), also on Calle Felipe IV.
 

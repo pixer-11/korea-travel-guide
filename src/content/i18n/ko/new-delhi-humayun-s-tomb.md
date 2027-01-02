@@ -1,13 +1,13 @@
 ---
 lang: ko
 slug: new-delhi-humayun-s-tomb
-srcHash: '9d0fa417ee77'
+srcHash: '19bd5777a54b'
 title: '후마윤의 묘: 뉴델리 여행 가이드'
 description: 후마윤의 묘(Humayun's Tomb)는 델리를 대표하는 무굴 시대 건축물 중 하나로, 타지마할의 원형이 된 붉은 사암 건축물이다. 니자무딘(Nizamuddin) 지역 마투라 로드(Mathura Road) 인근, 페르시아 양식의 담장 정원 안에 자리하고 있다.
 quickAnswer: 후마윤의 묘(Humayun's Tomb)는 델리를 대표하는 무굴 시대 건축물 중 하나로, 타지마할의 원형이 된 붉은 사암 건축물이다. 니자무딘(Nizamuddin) 지역 마투라 로드(Mathura Road) 인근, 페르시아 양식의 담장 정원 안에 자리하고 있다. 인기가 매우 많은 곳이니 관광버스 행렬과 한낮의 더위를 피하려면 평일 개장 시간에 맞춰 가는 것이 좋다. 관람 시간은 1.5~2시간 정도 잡고, 인근의 니자무딘 다르가(Nizamuddin Dargah)나 선더 너서리(Sunder Nursery)와 묶어서 둘러보면 반나절 일정을 알차게 채울 수 있다. 2026년 12월 4일부터 2027년 3월 21일까지는 입장하려면 인도 비엔날레 패스가 필요하다.
 faq:
   - q: 후마윤의 묘까지 지하철로 어떻게 가나요?
-    a: 보라색 노선(Violet Line)을 타고 자와할랄 네루 스타디움(Jawaharlal Nehru Stadium)역에서 내리면 됩니다. 그곳에서 도보로 15~20분 거리이며, 오토릭샤를 타면 마투라 로드(Mathura Road)에 있는 입구까지 금방 도착합니다.
+    a: 보라색 노선(Violet Line)을 타고 자와할랄 네루 스타디움(Jawaharlal Nehru Stadium)역에서 내리면 됩니다. 그곳에서 도보로 25~30분 거리이며, 오토릭샤를 타면 마투라 로드(Mathura Road)에 있는 입구까지 금방 도착합니다.
   - q: 관람 시간은 얼마나 잡아야 하나요?
     a: 본 묘당과 정원, 그리고 이사 칸의 묘(Isa Khan's Tomb) 같은 부속 건축물까지 제대로 둘러보려면 1.5~2시간 정도 계획하는 것이 좋습니다.
   - q: 혼잡을 피하려면 언제 방문하는 것이 가장 좋나요?
@@ -24,7 +24,7 @@ faq:
 
 ## 가는 방법
 
-이 묘는 니자무딘 이스트(Nizamuddin East) 지역 마투라 로드(Mathura Road)에 위치하며, 중세 시대 성지인 하즈라트 니자무딘 다르가(Hazrat Nizamuddin Dargah) 단지 맞은편에 있다. 지하철을 이용한다면 보라색 노선(Violet Line)의 자와할랄 네루 스타디움(Jawaharlal Nehru Stadium)역이 하나의 선택지로, 도보로 약 15\~20분 거리다. JLN 스타디움이나 니자무딘 인근에서 오토릭샤를 타면 적은 요금으로 몇 분 만에 도착할 수 있다. 분홍색 노선(Pink Line)의 사라이 칼레 칸-니자무딘(Sarai Kale Khan-Nizamuddin)역은 직선거리로 더 가깝다. 기차로 온다면 근교 철도 노선의 니자무딘 기차역(Nizamuddin Railway Station)이 더 가깝다. 대부분의 방문객은 앱으로 호출한 택시나 오토릭샤를 타고 니자무딘 다르가 맞은편의 마투라 로드 쪽에서 들어온다.
+이 묘는 니자무딘 이스트(Nizamuddin East) 지역 마투라 로드(Mathura Road)에 위치하며, 중세 시대 성지인 하즈라트 니자무딘 다르가(Hazrat Nizamuddin Dargah) 단지 맞은편에 있다. 지하철을 이용한다면 보라색 노선(Violet Line)의 자와할랄 네루 스타디움(Jawaharlal Nehru Stadium)역이 하나의 선택지로, 도보로 약 25\~30분 거리다. JLN 스타디움이나 니자무딘 인근에서 오토릭샤를 타면 적은 요금으로 몇 분 만에 도착할 수 있다. 분홍색 노선(Pink Line)의 사라이 칼레 칸-니자무딘(Sarai Kale Khan-Nizamuddin)역은 직선거리로 더 가깝다. 기차로 온다면 근교 철도 노선의 니자무딘 기차역(Nizamuddin Railway Station)이 더 가깝다. 대부분의 방문객은 앱으로 호출한 택시나 오토릭샤를 타고 니자무딘 다르가 맞은편의 마투라 로드 쪽에서 들어온다.
 
 ## 내부에서 볼 수 있는 것
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ulaanbaatar-choijin-lama-temple-museum
-srcHash: '18cd6ae277f9'
+srcHash: '6d89d97183ad'
 title: 'Museo del Templo de Choijin Lama: guía de viaje de Ulán Bator (4.4★)'
 description: El Museo del Templo de Choijin Lama está en la calle Genden, en el distrito de Sükhbaatar, en pleno centro de Ulán Bator y a pocos minutos a pie al sur de la plaza Sükhbaatar. Tiene una valoración de 4.4★ (867 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y varios consejos.
 quickAnswer: El Museo del Templo de Choijin Lama está en la calle Genden (Genden St), en el distrito de Sükhbaatar, en pleno centro de Ulán Bator. Desde la plaza Sükhbaatar se llega caminando hacia el sur en pocos minutos. Este antiguo recinto monástico de principios del siglo XX es hoy un museo, y en sus salas se conservan esculturas budistas, pinturas en rollo y máscaras rituales tsam. Conviene reservar entre 1 y 1,5 horas para la visita. En invierno abre solo de martes a sábado, de 10:00 a 17:00. En verano abre todos los días a partir de las 9:00.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el horario?
     a: En invierno abre de martes a sábado, de 10:00 a 17:00, y cierra los domingos y los lunes. En verano abre todos los días, por lo general de 9:00 a 18:00.
   - q: ¿Sigue siendo un monasterio en activo?
-    a: 'No. Se clausuró en 1938, durante las purgas, y desde 1942 es un museo. Aun así, compórtese como lo haría en un templo: camine en el sentido de las agujas del reloj, quítese el sombrero y guarde silencio.'
+    a: 'No. Se clausuró a finales de los años treinta, durante las purgas, y desde 1942 es un museo. Aun así, compórtese como lo haría en un templo: camine en el sentido de las agujas del reloj, quítese el sombrero y guarde silencio.'
   - q: ¿Se pueden hacer fotos en el interior?
     a: Tradicionalmente se ha exigido un permiso aparte para fotografiar el interior de las salas. En la taquilla de la entrada le informarán de la norma vigente, y allí figura también el precio, si lo hay.
 ---
@@ -28,7 +28,7 @@ El Museo del Templo de Choijin Lama ocupa un monasterio amurallado de principios
 
 Entre 1904 y 1908 se levantó el monasterio para Luvsankhaidav, el Choijin Lama, título que designa al oráculo del Estado. Era hermano del Bogd Kan, el octavo Jebtsundamba Khutugtu, líder religioso de Mongolia y, a partir de 1911, su monarca teocrático. Al oráculo le correspondía entrar en trance y hablar en nombre de las deidades protectoras sobre los asuntos del Estado.
 
-En 1938 se clausuró el complejo. Fue en plena época de las purgas, que arrasaron cientos de monasterios en toda Mongolia y costaron la vida a miles de monjes. Su conversión en museo, inaugurado en 1942, fue lo que lo salvó. De ahí procede su aspecto actual: un conjunto sagrado conservado como en una vitrina, sin ninguna comunidad de monjes en activo.
+El complejo se clausuró a finales de los años treinta. Fue en plena época de las purgas, que arrasaron cientos de monasterios en toda Mongolia y costaron la vida a miles de monjes. Su conversión en museo, inaugurado en 1942, fue lo que lo salvó. De ahí procede su aspecto actual: un conjunto sagrado conservado como en una vitrina, sin ninguna comunidad de monjes en activo.
 
 ## Las salas del templo
 

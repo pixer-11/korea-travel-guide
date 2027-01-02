@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sapporo-hokkaido-jingu
-srcHash: '41ca81667853'
+srcHash: '1f612d0ca4ba'
 title: 'Hokkaido Jingu: Guía de viaje de Sapporo (4.6★)'
 description: 'Hokkaido Jingu es un santuario sintoísta ubicado en Maruyama, en el centro de Sapporo, junto al frondoso parque Maruyama. 4.6★ (17.068 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Hokkaido Jingu es un santuario sintoísta ubicado en Maruyama, en el centro de Sapporo, junto al frondoso parque Maruyama. Abre todos los días, de 6:00 a 17:00 de abril a octubre y de 7:00 a 16:00 de noviembre a febrero. Los momentos más tranquilos para visitarlo son de 7:00 a 8:00 cualquier día o, de marzo a octubre, de 16:00 a 17:00 entre semana, ya que los fines de semana la afluencia de visitantes aumenta rápidamente de 9:00 a 16:00. Conviene reservar entre 45 minutos y una hora, más si después se pasea por el parque o se sube al monte Maruyama.
@@ -18,7 +18,7 @@ faq:
     a: No, el acceso a los terrenos del santuario es gratuito; el único gasto posible sería comprar un amuleto omamori o hacer una ofrenda.
 ---
 
-Nada más cruzar el primer torii de Hokkaido Jingu, el bullicio de las calles en cuadrícula de Sapporo desaparece casi por completo. El camino de acceso está flanqueado por altos árboles de katsura y roble, plantados cuando se fundó el santuario en 1869 como guardián de la isla de Hokkaido, entonces recién colonizada. El sendero de grava traza dos curvas antes de que aparezca el salón principal, un trazado pensado deliberadamente para aminorar el paso y despejar la mente antes de llegar.
+Nada más cruzar el primer torii de Hokkaido Jingu, el bullicio de las calles en cuadrícula de Sapporo desaparece casi por completo. El camino de acceso está flanqueado por altos árboles de katsura y roble. El santuario se fundó en 1869 como guardián de la isla de Hokkaido, entonces recién colonizada, y ocupa este lugar desde 1871. El sendero de grava traza dos curvas antes de que aparezca el salón principal, un trazado pensado deliberadamente para aminorar el paso y despejar la mente antes de llegar.
 
 ## El santuario y sus cuatro deidades
 

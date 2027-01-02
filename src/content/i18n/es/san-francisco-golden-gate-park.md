@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-francisco-golden-gate-park
-srcHash: 'ec1905b07e7c'
+srcHash: '4cf97a67f502'
 title: 'Golden Gate Park: guía de viaje de San Francisco (4,8★)'
 description: 'El Golden Gate Park de San Francisco se extiende a lo largo de 412 hectáreas desde el Haight hasta el mismísimo Pacífico, y es tan grande que el "mejor momento" para visitarlo depende de lo que busques: mañanas entre semana para disfrutar de senderos tranquilos, fines de semana para vivir el ambiente más animado del tramo este de JFK Drive, libre de coches. 4,8★ (44.860 reseñas): lo que opinan los visitantes, horarios y consejos.'
 quickAnswer: 'El Golden Gate Park de San Francisco se extiende a lo largo de 412 hectáreas desde el Haight hasta el mismísimo Pacífico, y es tan grande que el "mejor momento" para visitarlo depende de lo que busques: mañanas entre semana para disfrutar de senderos tranquilos, fines de semana para vivir el ambiente más animado del tramo este de JFK Drive, libre de coches. Si quieres combinar los museos con los jardines, resérvale al menos medio día, y muévete a pie o en bicicleta en lugar de intentar ir en coche de un punto a otro, ya que el aparcamiento cerca del de Young y de la California Academy of Sciences se llena rápido los fines de semana.'
@@ -46,7 +46,7 @@ La torre del de Young tiene un mirador gratuito con vistas que abarcan el parque
 
 ## El ritual matinal del Japanese Tea Garden
 
-En algunas de sus secciones, el Tea Garden es anterior al resto de las plantaciones del parque: se trazó originalmente para la Exposición de Invierno de California de 1894 (California Midwinter Exposition) y desde entonces se ha mantenido como un jardín formal de estilo japonés, con estanques de koi, una pagoda y un puente tambor de arco pronunciado que luce mejor en foto de lo que se disfruta al cruzarlo.
+El Tea Garden se trazó originalmente para la Exposición de Invierno de California de 1894 (California Midwinter Exposition) y desde entonces se ha mantenido como un jardín formal de estilo japonés, con estanques de koi, una pagoda y un puente tambor de arco pronunciado que luce mejor en foto de lo que se disfruta al cruzarlo.
 
 Es una de las pocas atracciones de pago dentro del parque, y abre antes que la mayoría de los museos cercanos. Llegar a la hora de apertura permite evitar tanto los autobuses turísticos como los cuellos de botella que se forman en los senderos angostos hacia el mediodía.
 

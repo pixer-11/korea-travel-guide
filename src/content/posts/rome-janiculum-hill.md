@@ -81,7 +81,7 @@ faq:
     a: Early morning (7–9am) gives soft light and empty foreground for wide shots; sunset gives the most dramatic sky behind St. Peter's dome but comes with heavier crowds at the railing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 You climb out of Trastevere's tangle of ochre buildings and washing lines, past the Orto Botanico wall, and the noise of scooters and clinking trattoria glasses just falls away behind you. The road switchbacks up through umbrella pines, and every few turns there's a gap in the trees where the whole basin of Rome opens up below, domes first, then rooftops, then the hazy line of hills beyond.
@@ -90,7 +90,7 @@ This is the Gianicolo, one of Rome's highest points, and unlike the Colosseum or
 
 ## Why go
 
-Janiculum Hill isn't part of ancient Rome's official Seven Hills. It sits just across the Tiber, which is exactly why it became the city's best panoramic balcony: nobody built over it. Garibaldi's equestrian statue commands the main terrace, sword drawn, facing the city he fought to unite. Below him, St. Peter's dome punctuates the skyline to the northwest, and on a clear afternoon you can pick out the Pantheon's grey curve, the Altare della Patria's white marble, and the distant Alban Hills.
+Janiculum Hill isn't part of ancient Rome's official Seven Hills. It sits just across the Tiber, which is exactly why it became the city's best panoramic balcony. Garibaldi's equestrian statue commands the main terrace, sword drawn, facing the city he fought to unite. Below him, St. Peter's dome punctuates the skyline to the northwest, and on a clear afternoon you can pick out the Pantheon's grey curve, the Altare della Patria's white marble, and the distant Alban Hills.
 
 At noon, a cannon still fires from the terrace, a tradition dating to the 1800s, once used so Romans could set their clocks.
 

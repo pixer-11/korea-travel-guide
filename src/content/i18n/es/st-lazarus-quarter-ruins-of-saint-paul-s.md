@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: st-lazarus-quarter-ruins-of-saint-paul-s
-srcHash: '3da09e2e7de4'
+srcHash: 'ddfd2052206c'
 title: 'Ruinas de San Pablo: guía de viaje del Barrio de San Lázaro'
 description: En lo alto de una amplia escalinata de granito de la Calçada de São Paulo, en el casco antiguo de Macao, se alzan las Ruinas de San Pablo, a pocos minutos a pie del Barrio de San Lázaro. Con una valoración de 4.4★ (26,771 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: Las Ruinas de San Pablo (Ruínas de São Paulo) coronan una amplia escalinata de granito en la Calçada de São Paulo. Se encuentran en el casco antiguo de Macao, a pocos minutos a pie del Barrio de San Lázaro. La fachada se levanta en una plaza abierta que puede visitar a cualquier hora. La cripta y el museo de arte sacro, situados tras la fachada, abren de 9:00 AM a 6:00 PM, con última entrada a las 5:30 PM, pero los martes cierran a las 2:00 PM. Lo mejor es ir a primera hora de la mañana, antes de que suban los grupos organizados desde la Plaza del Senado.
@@ -42,7 +42,7 @@ Por la mañana, la luz incide de forma constante sobre la fachada, así que es e
 
 ## Detrás de la fachada: la cripta y el museo
 
-Al cruzar la puerta central, uno se encuentra en el lugar que ocupaba la iglesia. Los bajos muros de los cimientos dibujan sobre el suelo el trazado de la antigua nave. Al fondo, una escalera metálica permite subir a media altura y asomarse por las ventanas superiores, desde donde la vista desciende por la escalinata hacia el casco antiguo.
+Al cruzar la puerta central, uno se encuentra en el lugar que ocupaba la iglesia. Los bajos muros de los cimientos dibujan sobre el suelo el trazado de la antigua nave.
 
 Unos escalones bajan hasta la cripta y el Museo de Arte Sacro. En la cripta se conservan, tras un cristal, los huesos de mártires cristianos japoneses y vietnamitas, además de la tumba de Alessandro Valignano, fundador de la iglesia. El museo es pequeño: una única sala con pinturas, platería y estatuas procedentes de iglesias y monasterios de Macao.
 

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: tsim-sha-tsui-tsim-sha-tsui-promenade
-srcHash: '52f85ac98827'
+srcHash: '5b5461f0891a'
 title: 'Paseo Marítimo de Tsim Sha Tsui: Guía de Viaje (4.5★)'
 description: 'El Paseo Marítimo de Tsim Sha Tsui (Tsim Sha Tsui Promenade) es el camino frente al mar a lo largo del Puerto Victoria, con vistas al perfil urbano de la Isla de Hong Kong: gratuito, abierto las 24 horas y más tranquilo temprano por la mañana, antes de que lleguen los autobuses turísticos. 4.5★ (125 reseñas). Lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Paseo Marítimo de Tsim Sha Tsui es el camino frente al mar a lo largo del Puerto Victoria, con vistas al perfil urbano de la Isla de Hong Kong: gratuito, abierto las 24 horas y más tranquilo temprano por la mañana, antes de que lleguen los autobuses turísticos. Ven por la vista, la Avenida de las Estrellas (Avenue of Stars) y los rascacielos que se encienden tras la puesta de sol, pero puedes pasear por aquí a cualquier hora para disfrutar de aire fresco y cielo abierto, algo poco común en esta ciudad tan densa.'
 faq:
   - q: ¿Cómo llego al Paseo Marítimo de Tsim Sha Tsui?
-    a: Toma el MTR hasta la estación East Tsim Sha Tsui (Línea Tuen Ma, salida J o L) o la estación Tsim Sha Tsui (Línea Tsuen Wan, salida L6), ambas a poca distancia a pie del paseo marítimo. El Star Ferry desde Central también llega cerca.
+    a: Toma el MTR hasta la estación East Tsim Sha Tsui (Línea Tuen Ma, salida J o L6) o la estación Tsim Sha Tsui (Línea Tsuen Wan, salida E), ambas a poca distancia a pie del paseo marítimo. El Star Ferry desde Central también llega cerca.
   - q: ¿Hay que pagar entrada?
     a: No, el paseo es gratuito y está abierto las 24 horas todos los días, sin boletos ni puertas de acceso.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
@@ -29,7 +29,7 @@ Desde el borde del paseo, las torres de Central y Admiralty se apilan al otro la
 El paseo recorre Tsim Sha Tsui East y es fácil de alcanzar a pie desde varias salidas del MTR.
 
 - **Muelle del Star Ferry / Avenida de las Estrellas**: sal en la estación East Tsim Sha Tsui (Línea Tuen Ma), salida J o L
-- **Ramal cerca de la Torre del Reloj (Clock Tower)**: estación Tsim Sha Tsui (Línea Tsuen Wan), salida L6
+- **Ramal cerca de la Torre del Reloj (Clock Tower)**: estación Tsim Sha Tsui (Línea Tsuen Wan), salida E, o estación East Tsim Sha Tsui (Línea Tuen Ma), salida L6
 - Como alternativa, toma el propio Star Ferry desde Central: la travesía dura unos diez minutos y te deja casi directamente en el paseo
 
 Una vez allí, el camino se extiende por más de un kilómetro, así que elige un extremo y camina hacia el otro.

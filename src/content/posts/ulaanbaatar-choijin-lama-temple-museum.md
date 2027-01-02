@@ -43,7 +43,7 @@ faq:
   - q: What are the opening hours?
     a: In winter it opens from Tuesday to Saturday, 10am–5pm, and closes on Sundays and Mondays. In summer it opens every day, usually 9am–6pm.
   - q: Is it still an active monastery?
-    a: 'No. It was closed in 1938 during the purges and has been a museum since 1942. Behave as you would in a temple anyway: walk clockwise, remove your hat and keep quiet.'
+    a: 'No. It was closed in the late 1930s during the purges and has been a museum since 1942. Behave as you would in a temple anyway: walk clockwise, remove your hat and keep quiet.'
   - q: Can I take photos inside?
     a: Photography inside the halls has traditionally needed a separate permit. Ask at the ticket desk at the entrance for the current rule. Any price is posted there.
 aiGenerated: true
@@ -61,7 +61,7 @@ Choijin Lama Temple Museum is a walled monastery from the early 1900s. It surviv
 
 The monastery was built between 1904 and 1908 for Luvsankhaidav, the Choijin Lama. That title means the state oracle. He was the brother of the Bogd Khan, the eighth Jebtsundamba Khutugtu, who was Mongolia's religious leader and, from 1911, its theocratic monarch. The oracle's job was to go into trance and speak for protector deities on matters of state.
 
-The complex was closed in 1938, during the purges that destroyed hundreds of monasteries across Mongolia and killed thousands of monks. It survived because it was turned into a museum, which opened in 1942. That is why it looks the way it does now: a sacred complex preserved under glass, with no working community of monks.
+The complex was closed in the late 1930s, during the purges that destroyed hundreds of monasteries across Mongolia and killed thousands of monks. It survived because it was turned into a museum, which opened in 1942. That is why it looks the way it does now: a sacred complex preserved under glass, with no working community of monks.
 
 ## Inside the temple halls
 

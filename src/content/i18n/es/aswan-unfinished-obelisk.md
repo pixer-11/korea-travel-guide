@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: aswan-unfinished-obelisk
-srcHash: '226dead893a0'
+srcHash: '0656e6f1679d'
 title: 'Obelisco Inacabado de Asuán: guía de viaje (4.3★)'
 description: 'En las antiguas Canteras del Norte de Asuán, a pocos minutos en taxi al sur del centro, junto al Cementerio Fatimí y el Museo Nubio, se encuentra el Obelisco Inacabado. 4.3★ (5,788 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'En las antiguas Canteras del Norte de Asuán, a pocos minutos en taxi al sur del centro y cerca del Cementerio Fatimí y del Museo Nubio, se encuentra el Obelisco Inacabado. Calcule entre 30 y 60 minutos para la visita y procure llegar temprano: el recinto abre a las 7am y cierra a las 4pm, con último acceso a las 3pm, y a mediodía el granito al descubierto apenas ofrece sombra.'
@@ -22,7 +22,7 @@ faq:
 
 El obelisco nunca salió de su cantera. Yace de costado sobre el granito rosado y gris de Asuán, con tres de sus caras ya liberadas y la cuarta todavía unida al lecho rocoso. Lo que el visitante contempla es, en realidad, una obra que los canteros abandonaron hace unos 3,500 años.
 
-De haberse levantado, habría alcanzado unos 42 metros de altura y un peso cercano a las 1,200 toneladas, lo que lo convertiría en el mayor obelisco jamás erigido por los antiguos egipcios. Suele asociarse al reinado de Hatshepsut, cuyos constructores extraían aquí piedra para los monumentos de Karnak.
+De haberse levantado, habría alcanzado unos 42 metros de altura y un peso cercano a las 1,100 toneladas, lo que lo convertiría en el mayor obelisco jamás erigido por los antiguos egipcios. Suele asociarse al reinado de Hatshepsut, cuyos constructores extraían aquí piedra para los monumentos de Karnak.
 
 ## Lo que cuentan las grietas y las marcas de herramientas
 

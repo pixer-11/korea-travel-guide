@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-zojo-ji
-srcHash: 'f6d836f96a55'
+srcHash: '3245e4273c42'
 title: 'Zojo-ji: Guía de viaje de Tokio (4,5★)'
 description: 'Zojo-ji es el gran templo budista Jodo-shu de Shibakoen, en Minato, conocido por su puerta de madera Sanmon, en restauración hasta noviembre de 2032. 4,5★ (13.225 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Zojo-ji es el gran templo budista Jodo-shu de Shibakoen, en Minato, conocido por su puerta de madera Sanmon, en restauración hasta noviembre de 2032. El servicio religioso matutino comienza todos los días a las 6:00 y recorrer los terrenos es gratuito. Tanto entre semana como el fin de semana, el momento más tranquilo para la visita es de 9:00 a 10:00, antes de la mayor afluencia de 11:00 a 16:00. Calcule entre 45 minutos y una hora, más si se detiene junto a las hileras de estatuas de Kosodate Jizo.
@@ -20,7 +20,7 @@ faq:
 
 Si camina desde la estación de metro de Onarimon o la de Shibakoen, al llegar a Zojo-ji notará un cambio de escala. Su puerta de madera de dos plantas, lacada en bermellón y con vigas macizas, se alza delante del entramado rojo y blanco de la Torre de Tokio (Tokyo Tower), aunque una estructura provisional la cubre durante la restauración. Esa puerta, la Sanmon, data de 1622 y es una de las estructuras de madera más antiguas que quedan en el centro de Tokio, ya que sobrevivió a los bombardeos incendiarios de 1945 que destruyeron la mayor parte del resto del recinto.
 
-Zojo-ji es el templo principal de la secta Jodo-shu (Tierra Pura) desde la década de 1590, cuando fue trasladado aquí para servir como templo funerario del shogunato Tokugawa. Seis shogunes Tokugawa están enterrados en el recinto, en una zona de mausoleos hoy más modesta que la original de la era Edo, pero que aún conserva faroles y puertas de piedra tallada rescatados del antiguo complejo.
+Zojo-ji es uno de los templos principales de la secta Jodo-shu (Tierra Pura). Tokugawa Ieyasu lo eligió como templo de su familia en 1590, y en 1598 se trasladó a este lugar. Seis shogunes Tokugawa están enterrados en el recinto, en una zona de mausoleos hoy más modesta que la original de la era Edo, pero que aún conserva faroles y puertas de piedra tallada rescatados del antiguo complejo.
 
 ## La Sanmon y el Daiden
 
@@ -30,7 +30,7 @@ Tras la puerta, el Daiden (salón principal) se alza sobre un terreno elevado; s
 
 - Puerta Sanmon: de 1622, uno de los edificios de madera más antiguos de Tokio
 - Daiden: reconstrucción de hormigón del siglo XX, salón principal del templo
-- Ankokuden: un salón lateral más pequeño que alberga una imagen de Buda Amida pintada de negro, que se dice perteneció a Tokugawa Ieyasu
+- Ankokuden: un salón lateral más pequeño que alberga la imagen negra de Buda Amida a la que rezaba Tokugawa Ieyasu
 
 ## Las hileras de estatuas de Kosodate Jizo
 

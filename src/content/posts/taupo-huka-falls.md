@@ -45,12 +45,12 @@ faq:
     a: "Aratiatia Rapids, with its scheduled dam releases, Craters of the Moon geothermal walk, Huka Prawn Park and Wairakei Terraces are all a few minutes' drive away in the Wairakei area."
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A wide river forced through a slot
 
-Upstream, the Waikato is a calm, broad river. Then it reaches a gorge of hard volcanic rock roughly 15 metres wide. All of that water drives into the gap at once, and for a few hundred metres it turns into a white, shuddering chute before it drops about 11 metres into the basin below.
+Upstream, the Waikato is a calm, broad river. Then it reaches a gorge roughly 15 metres wide. All of that water drives into the gap at once, and for a few hundred metres it turns into a white, shuddering chute before it drops about 11 metres into the basin below.
 
 The water is a vivid blue-green. That's not filtered by a camera: it's Lake Taupō water, clear enough that the colour shows through the foam. The name comes from the Māori word *hukanui*, meaning a great body of spray. Stand at the lookouts and you'll understand why.
 

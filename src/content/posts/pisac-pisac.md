@@ -52,33 +52,18 @@ quickAnswer: >-
   hour, then walk down into town for the market.
 faq:
   - q: How do I get to the pisac viewpoint from Cusco?
-    a: >-
-      Take a colectivo minivan from the Calle Puputi area of Cusco to Pisac,
-      about an hour's drive, or hire a taxi. In town, show a mototaxi driver the
-      plus code H5J2+CQP on Google Maps, since the spot is listed only as
-      "pisac".
+    a: Take a colectivo minivan from the Calle Puputi area of Cusco to Pisac, about an hour's drive, or hire a taxi. In town, show a mototaxi driver the plus code H5J2+CQP on Google Maps, since the spot is listed only as "pisac".
   - q: What time should I visit?
-    a: >-
-      It currently opens 8am–3pm, and the hours can change with the seasons, so
-      check first. Mornings are best: in the rainy season, roughly November to
-      March, cloud often builds over the valley by early afternoon.
+    a: 'It currently opens 8am–3pm, and the hours can change with the seasons, so check first. Mornings are best: in the rainy season, roughly November to March, cloud often builds over the valley by early afternoon.'
   - q: How long do I need there?
-    a: >-
-      About an hour is enough to take in the view, take photos and catch your
-      breath at altitude. Allow more time if you're also visiting the
-      archaeological park or the market.
+    a: About an hour is enough to take in the view, take photos and catch your breath at altitude. Allow more time if you're also visiting the archaeological park or the market.
   - q: Is this the same as the Pisac ruins?
-    a: >-
-      No. The Pisac Archaeological Park is a separate site higher up the
-      mountain and needs Cusco's boleto turístico. Check the current price at
-      official ticket points or on the Cusco tourism authority's website.
+    a: No. The Pisac Archaeological Park is a separate site higher up the mountain and needs Cusco's boleto turístico. Check the current price at official ticket points or on the Cusco tourism authority's website.
   - q: What else is near the viewpoint?
-    a: >-
-      The Pisac market around the town plaza is the main draw, and Sunday is its
-      biggest day. Further up the Sacred Valley are Urubamba and Ollantaytambo.
+    a: The Pisac craft market just off the town plaza is the main draw. It opens daily and is busiest on Tuesdays, Thursdays and Sundays. Further up the Sacred Valley are Urubamba and Ollantaytambo.
 aiGenerated: true
 draft: true
-updatedDate: '2026-11-02'
+updatedDate: '2027-01-02'
 heldReason: duplicate
 heldFinal: a second listing (117 reviews) for the same Inca ruins as pisac-parque-arqueologico-pisac (10,264), which receives this address. Decided 2026-12-26.
 ---
@@ -91,7 +76,7 @@ This viewpoint is listed on Google simply as "pisac". It has few reviews but a s
 
 The river below is the Urubamba. Along this stretch locals often call it the Vilcanota. It formed the Sacred Valley, which runs northwest from here toward Urubamba town and Ollantaytambo. The fields on the valley floor grow maize, and the Inca built the terraces to farm the steep land above them.
 
-Looking down, you can make out the pattern of the town clearly. The central plaza and the market streets sit close together, and the road to Cusco climbs out of the valley in switchbacks. It's the easiest way to understand Pisac's layout before you walk around it.
+Looking down, you can make out the pattern of the town clearly. The central plaza and the craft market sit close together, and the road to Cusco climbs out of the valley in switchbacks. It's the easiest way to understand Pisac's layout before you walk around it.
 
 ## Finding H5J2+CQP
 
@@ -145,6 +130,6 @@ A few habits help:
 
 ## Down into Pisac's market
 
-Once you've seen the valley from above, walk down to the plaza. The **Pisac market** fills the central streets with textiles, ceramics, silver and produce. Sunday is its traditional big day, when people from the surrounding farming communities come in to trade. Tuesdays and Thursdays are also traditionally busier.
+Once you've seen the valley from above, walk down to the plaza. The **Pisac market**, with its textiles, ceramics and silver, has had its own craft centre just off the square since 2021. Sunday is a traditional big day, when people from the surrounding farming communities come in to trade. Tuesdays and Thursdays are also traditionally busier.
 
 Look for the bakeries with clay ovens off the market streets, which bake round loaves and empanadas. Then catch a colectivo back toward Cusco. You can also continue up the valley toward Urubamba and Ollantaytambo, the next stops for most people working their way toward Machu Picchu.

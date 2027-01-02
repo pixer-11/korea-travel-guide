@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: medan-maha-vihara-maitreya
-srcHash: '2e80528e1e86'
+srcHash: 'a100f797bd80'
 title: 'Maha Vihara Maitreya: Guía de viaje de Medan (4,7★)'
 description: 'El Maha Vihara Maitreya se encuentra en la urbanización Cemara Asri, al noreste de Medan, a unos 20-30 minutos del centro en coche o app de transporte. 4,7★ (4.582 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: El Maha Vihara Maitreya se encuentra en la urbanización Cemara Asri, al noreste de Medan, a unos 20-30 minutos del centro en coche o app de transporte. Abre todos los días de 6:00 a 20:00, y el momento más tranquilo es de 7:00 a 11:00 entre semana o de 7:00 a 10:00 los fines de semana, bastante antes de que se llene de gente entre las 9:00 y las 20:00 los fines de semana. Calcule una hora para recorrer el recinto y el patio, más si además come en la cafetería vegetariana.
+quickAnswer: El Maha Vihara Maitreya se encuentra en la urbanización Cemara Asri, al noreste de Medan, a unos 20-30 minutos del centro en coche o app de transporte. Abre todos los días de 6:00 a 20:00, y el momento más tranquilo es de 7:00 a 11:00 entre semana o de 7:00 a 9:00 los fines de semana, antes de que se llene de gente entre las 9:00 y las 20:00 los fines de semana. Calcule una hora para recorrer el recinto y el patio, más si además come en la cafetería vegetariana.
 faq:
   - q: ¿Cómo se llega al Maha Vihara Maitreya desde el centro de Medan?
     a: En coche o con una app de transporte (Gojek/Grab); el trayecto desde el centro de Medan hasta la urbanización Cemara Asri dura entre 20 y 30 minutos, según el tráfico.
   - q: ¿Cuál es el horario de apertura?
     a: Todos los días de 6:00 a 20:00, sin variaciones a lo largo de la semana.
   - q: ¿Cuándo hay menos gente?
-    a: Los momentos más tranquilos son de 7:00 a 11:00 entre semana y de 7:00 a 10:00 los fines de semana. Los fines de semana, entre las 9:00 y las 20:00, se concentra la mayor afluencia, así que conviene evitar ese tramo si es posible.
+    a: Los momentos más tranquilos son de 7:00 a 11:00 entre semana y de 7:00 a 9:00 los fines de semana. Los fines de semana, entre las 9:00 y las 20:00, se concentra la mayor afluencia, así que conviene evitar ese tramo si es posible.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Alrededor de una hora para recorrer el salón principal, los patios y los jardines; más tiempo si se come en la cafetería vegetariana del recinto.
   - q: ¿Hay algún lugar para comer cerca?

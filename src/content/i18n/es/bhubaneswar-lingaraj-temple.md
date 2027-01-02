@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bhubaneswar-lingaraj-temple
-srcHash: 'abaffdd4d107'
+srcHash: '187d58d3fcd0'
 title: 'Templo de Lingaraj: guía de viaje de Bhubaneswar (4,7★)'
 description: 'El templo de Lingaraj, en la Ciudad Vieja de Bhubaneswar, abre temprano cada mañana, cierra al mediodía para hacer una pausa y vuelve a abrir hasta alrededor de las 21:00. La franja más tranquila para visitarlo es de 7:00 a 8:00, cualquier día de la semana. 4,7★ (45.531 reseñas): lo que dicen los visitantes, los horarios y algunos consejos.'
 quickAnswer: El templo de Lingaraj, en la Ciudad Vieja de Bhubaneswar, abre temprano cada mañana, cierra al mediodía para hacer una pausa y vuelve a abrir hasta alrededor de las 21:00. La franja más tranquila para visitarlo es de 7:00 a 8:00, cualquier día de la semana. Conviene evitar el tramo entre las 17:00 y las 19:00 los fines de semana, cuando el recinto se llena más rápido. Solo los hindúes pueden entrar en el recinto del templo, pero desde la plataforma exterior todos los demás pueden contemplar la torre del siglo XI en su totalidad.
@@ -12,7 +12,7 @@ El templo de Lingaraj se alza en un recinto amurallado de la Ciudad Vieja (Old T
 
 Se trata del más grande y mejor conservado de los templos que llegaron a sumar cientos en esta antigua ciudad templo, y sigue siendo un santuario en activo, no un monumento tras una vitrina.
 
-El templo está dedicado a Harihara, una forma combinada de Shiva y Vishnu, lo que explica en parte que atraiga a un abanico tan amplio de peregrinos. Aquí la arquitectura de estilo Kalinga de Odisha se muestra en todo su esplendor: una alta torre curvilínea sobre el santuario, una sala de asambleas escalonada al frente y un pórtico jagamohana donde se viste a las deidades y se hacen las ofrendas antes de que la multitud desfile ante ellas.
+El templo está dedicado a Shiva, venerado aquí como Lingaraja, y también alberga imágenes de Vishnu, lo que explica en parte que atraiga a un abanico tan amplio de peregrinos. Aquí la arquitectura de estilo Kalinga de Odisha se muestra en todo su esplendor: una alta torre curvilínea sobre el santuario y, a continuación, una sala de asambleas (jagamohana), una sala de fiestas y una sala de ofrendas.
 
 ## Cómo acceder al recinto
 
@@ -22,7 +22,7 @@ Todos los días de la semana, el templo abre temprano por la mañana, cierra apr
 
 ## La plataforma: quién puede entrar y dónde
 
-Solo los hindúes pueden entrar en el recinto del templo, una norma vigente desde hace décadas que el personal del templo se encarga de hacer cumplir. En su lugar, hay una plataforma elevada para la observación justo fuera del muro perimetral, construida expresamente para que los visitantes puedan ver la torre y la actividad del patio sin necesidad de entrar.
+Solo los hindúes pueden entrar en el recinto del templo, una norma vigente desde hace décadas que el personal del templo se encarga de hacer cumplir. En su lugar, hay una plataforma elevada para la observación justo fuera del muro perimetral. Se levantó en su origen para una visita de lord Curzon, entonces virrey de la India, y desde ella los visitantes pueden ver la torre y la actividad del patio sin necesidad de entrar.
 
 Esto no es un sucedáneo ni un premio de consolación: es la forma habitual en que la mayoría de los visitantes externos experimentan el templo, y los guías apostados cerca de la plataforma señalan desde allí la sala de asambleas y la línea de tejados del santuario. Conviene llevar un teleobjetivo o unos prismáticos si lo que se busca es apreciar el detalle de las tallas, ya que la plataforma queda a cierta distancia de la torre.
 

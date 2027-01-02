@@ -48,7 +48,7 @@ place:
 tags:
   - hiroshima
   - historic site
-quickAnswer: Mitaki Temple (Mitaki-ji) is a wooded, waterfall-fed Shingon Buddhist temple tucked into a ravine above Mitaki Station, about 10 minutes by JR train from Hiroshima Station — a quiet counterpoint to the Peace Memorial Park. Budget 45–75 minutes to walk the mossy stone paths past three waterfalls, a three-story pagoda, and hundreds of weathered Jizo statues. It's open from 8am to 5:30pm from February to November and from 8am to 5pm in December and January. It stays calm on most weekdays, but it can fill up between 9am and 4pm on Saturdays and Sundays, so an early or late visit is your best bet.
+quickAnswer: Mitaki Temple (Mitaki-ji) is a wooded, waterfall-fed Shingon Buddhist temple tucked into a ravine above Mitaki Station, about 10 minutes by JR train from Hiroshima Station — a quiet counterpoint to the Peace Memorial Park. Budget 45–75 minutes to walk the mossy stone paths past three waterfalls, a vermilion pagoda, and hundreds of weathered Jizo statues. It's open from 8am to 5:30pm from February to November and from 8am to 5pm in December and January. It stays calm on most weekdays, but it can fill up between 9am and 4pm on Saturdays and Sundays, so an early or late visit is your best bet.
 faq:
   - q: How do I get to Mitaki Temple from Hiroshima Station?
     a: Take the JR Kabe Line to Mitaki Station (about 10 minutes), then walk uphill roughly 15-20 minutes following signage to the temple entrance.
@@ -62,14 +62,14 @@ faq:
     a: Mid-November to early December for fall foliage around the pagoda and waterfalls; spring offers fresh greenery and light cherry blossoms near the entrance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Mitaki Temple is worth the detour
 
 Most visitors spend their Hiroshima day between the Peace Memorial Park and Itsukushima Shrine and never make it up the hill to Mitaki-ji, which is exactly why it feels so different when you do. The name means "three waterfalls," and that's the first thing you register once you're past the gate: the sound of falling water threading through cedar and maple, echoing off wet rock.
 
-Founded in the 9th century and rebuilt after the 1945 bombing, the temple grounds also hold a multi-tiered pagoda relocated from Wakayama Prefecture in the 1950s as a memorial to atomic bomb victims, a quietly weighty detail that gives the greenery here more resonance than a typical temple stroll.
+Founded in the 9th century, the temple came through the 1945 bombing almost undamaged. Its grounds also hold a vermilion *tahoto*, a two-story pagoda moved here from Wakayama Prefecture in 1951 as a memorial to atomic bomb victims, a quietly weighty detail that gives the greenery here more resonance than a typical temple stroll.
 
 ## Getting there
 
@@ -81,7 +81,7 @@ Because it sits outside the main tourist loop around the Peace Park and A-Bomb D
 
 Follow the main stone path and you'll pass the first of the three namesake waterfalls within a few minutes, its spray cooling the air even in summer. The trail climbs gently past a cluster of weathered Jizo statues (small stone figures wrapped in faded red cloth, some missing noses or hands to centuries of weather) tucked into niches along the rock face.
 
-Higher up, the pagoda stands in a small clearing, its dark wood and curved eaves set against a backdrop of maples that turn deep red and gold from mid-to-late November. The Main Hall (Hondo), with its heavy thatched-style roof, sits partway up the slope; take your shoes off if you step onto the wooden platform to look inside. Most people spend 45 minutes to just over an hour here, longer if you linger by the second and third waterfalls further up the ravine, which see far fewer visitors than the lower path.
+Higher up, the pagoda stands in a small clearing, its vermilion wood and curved eaves set against a backdrop of maples that turn deep red and gold from mid-to-late November. The Main Hall (Hondo), with its heavy thatched-style roof, sits partway up the slope; take your shoes off if you step onto the wooden platform to look inside. Most people spend 45 minutes to just over an hour here, longer if you linger by the second and third waterfalls further up the ravine, which see far fewer visitors than the lower path.
 
 ## When to go
 

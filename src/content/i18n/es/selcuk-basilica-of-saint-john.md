@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: selcuk-basilica-of-saint-john
-srcHash: '02d0ef0d7d37'
+srcHash: 'cc92245d704b'
 title: 'Basílica de San Juan: Guía de Viaje de Selçuk (4,7★)'
 description: 'La Basílica de San Juan en Selçuk se alza sobre la colina de Ayasuluk, encima del centro del pueblo, y abre a diario a las 8:00. 4,7★ (3.198 reseñas): lo que dicen los visitantes, horarios y consejos prácticos.'
 quickAnswer: La Basílica de San Juan en Selçuk se alza sobre la colina de Ayasuluk, encima del centro del pueblo, y abre a diario a las 8:00. En invierno cierra a las 18:00, con última entrada a las 17:30, y en verano cierra más tarde. Conviene reservar entre 45 y 60 minutos para recorrer la nave en ruinas y subir hacia las vistas de la fortaleza. Se combina fácilmente con Éfeso y con la Mezquita de Isa Bey, ambos a poca distancia a pie o en coche.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el horario de apertura?
     a: Abre todos los días a las 8:00. En invierno cierra a las 18:00, con última entrada a las 17:30, y en verano cierra más tarde.
   - q: ¿Está cerca de Éfeso?
-    a: Sí, se encuentra a unos 15 minutos en taxi o dolmuş desde Éfeso, o aproximadamente a 20 minutos a pie.
+    a: Sí, se encuentra a unos 15 minutos en taxi o dolmuş desde Éfeso, o aproximadamente a 45 minutos a pie.
   - q: ¿Cuál es el mejor momento del día para visitarla?
     a: Justo después de la apertura, a las 8:00, es cuando hay menos gente y hace más fresco; el sol de mediodía sobre la colina, totalmente expuesta, aprieta bastante, sobre todo en verano.
   - q: ¿Puedo combinarla con otros lugares de interés en Selçuk?
@@ -30,7 +30,7 @@ Conviene fijarse en los fragmentos de frescos desvaídos de una capilla lateral 
 
 El sitio se encuentra en pleno Selçuk, a cinco minutos cuesta arriba desde la estación de trenes y autobuses del pueblo, en la calle St. Jean Caddesi, en el distrito de Atatürk. La mayoría de los visitantes llega a pie desde el centro, pasando junto a la Mezquita de Isa Bey durante el ascenso.
 
-Desde Éfeso, el trayecto en taxi o dolmuş dura unos 15 minutos, o unos 20 minutos a pie si no importa un tramo final en suave subida. La estación de trenes de Selçuk conecta con İzmir, lo que facilita una excursión de un día desde la ciudad.
+Desde Éfeso, el trayecto en taxi o dolmuş dura unos 15 minutos, o unos 45 minutos a pie si no importa un tramo final en suave subida. La estación de trenes de Selçuk conecta con İzmir, lo que facilita una excursión de un día desde la ciudad.
 
 ## Qué ver dentro del recinto
 

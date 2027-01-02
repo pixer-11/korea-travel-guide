@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taiping-bukit-larut
-srcHash: '6379505b7dac'
+srcHash: '55937388e64e'
 title: 'Bukit Larut: Guía de viaje de Taiping (4.3★)'
 description: 'Bukit Larut (antes Maxwell Hill) es la estación de montaña más antigua de Malasia, en la que los visitantes de un día suben a pie por la carretera estrecha desde la ciudad de Taiping y los Land Rover del gobierno solo llevan a los huéspedes de los bungalós. 4.3★ (623 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Bukit Larut (antes Maxwell Hill) es la estación de montaña más antigua de Malasia, en la que los visitantes de un día suben a pie por la carretera estrecha desde la ciudad de Taiping y los Land Rover del gobierno solo llevan a los huéspedes de los bungalós. Ve temprano en un día de semana para disfrutar de la niebla fresca y los miradores vacíos, y reserva un día completo para la subida a pie, un recorrido por los claros del jardín de té y el regreso caminando. Las puertas abren a las 4am los fines de semana y a las 5am los días de semana, y cierran a las 5pm.
@@ -22,7 +22,7 @@ faq:
 
 Bukit Larut no es como los demás centros turísticos de montaña de Malasia. No hay teleférico, ni parque temático, ni atascos de coches privados. Solo un camino de un solo carril, la selva apretándose por ambos lados, y una flota de Land Rovers envejecidos haciendo el trabajo que vienen haciendo desde la década de 1950.
 
-La colina se encuentra justo detrás de Taiping, y la recompensa es la temperatura: mientras la ciudad de abajo se abrasa, la estación superior se mantiene genuinamente fresca, entre 15 y 20 °C. Las nubes se deslizan entre los árboles de casuarina a la altura de los ojos. Todavía se siente como el somnoliento refugio de la época británica para el que fue construido, y no como una atracción reconstruida.
+La colina se encuentra justo detrás de Taiping, y la recompensa es la temperatura: mientras la ciudad de abajo se abrasa, la estación superior se mantiene genuinamente fresca, entre 15 y 25 °C durante el día. Las nubes se deslizan entre los árboles de casuarina a la altura de los ojos. Todavía se siente como el somnoliento refugio de la época británica para el que fue construido, y no como una atracción reconstruida.
 
 ## Cómo llegar
 

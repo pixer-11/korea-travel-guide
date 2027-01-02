@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: aberdeen-aberdeen-promenade
-srcHash: '4631964fe8c5'
+srcHash: '50476844663d'
 title: 'Aberdeen Promenade: Guía de viaje (4.0★)'
 description: 'Aberdeen Promenade es un paseo marítimo arbolado a lo largo de Aberdeen Praya Road, en el lado sur de la isla de Hong Kong, ideal para pasar una hora tranquila observando el pueblo pesquero flotante y el tráfico del puerto. 4.0★ (2,770 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Aberdeen Promenade es un paseo marítimo arbolado a lo largo de Aberdeen Praya Road, en el lado sur de la isla de Hong Kong, ideal para pasar una hora tranquila observando el pueblo pesquero flotante y el tráfico del puerto. Es más tranquilo a primera hora de la mañana, antes de que apriete el calor, o justo al atardecer, cuando los sampanes regresan a puerto. No hay entrada ni horario fijo: es un parque abierto frente al mar, así que basta con acercarse y ver qué ocurre en el agua.'
@@ -43,7 +43,7 @@ Aberdeen se encuentra en el lado sur de la isla de Hong Kong, un mundo aparte de
 
 - **Autobús:** Hay rutas directas desde Central (Exchange Square) y Causeway Bay hasta Aberdeen; el trayecto dura entre 20 y 30 minutos según el tráfico.
 - **Taxi:** Es un trayecto sencillo desde Central o desde Ocean Park, normalmente de 15 a 20 minutos.
-- **A pie:** Si vienes desde Ocean Park, es una caminata cuesta abajo asequible, de unos 15 a 20 minutos.
+- **A pie:** Ocean Park queda a unos 2 km en línea recta, así que se tarda al menos media hora andando.
 
 No hay ninguna estación de MTR justo en Aberdeen, lo cual explica en parte por qué se siente menos masificado que otros frentes marítimos más cercanos a la red de metro.
 
@@ -60,7 +60,7 @@ Evita las horas de más calor en verano, aproximadamente de 11:00 a 15:00; hay p
 Aberdeen se disfruta más si lo combinas con algo más en la misma salida:
 
 - **Aberdeen Fish Market**, un mercado mayorista en activo que se ve mejor al amanecer si eres de los que se levantan temprano.
-- **Ocean Park**, el veterano parque temático de Hong Kong, a poca distancia en transporte o a pie.
+- **Ocean Park**, el veterano parque temático de Hong Kong, a poca distancia en transporte.
 - **Ap Lei Chau**, a la que se llega en sampán o por el puente de carretera, merece un paseo por sus astilleros y restaurantes de marisco.
 
 Reserva una hora solo para el paseo marítimo, o media jornada si lo combinas con Ocean Park o un paseo en sampán.

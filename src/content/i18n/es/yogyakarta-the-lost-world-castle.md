@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: yogyakarta-the-lost-world-castle
-srcHash: '6260ab2e903a'
+srcHash: 'b811158dbf12'
 title: 'The Lost World Castle: guía de viaje de Yogyakarta'
-description: The Lost World Castle es un mirador con estilo de fortaleza medieval y centro de visitantes de geología, ubicado en las laderas del monte Merapi, en Cangkringan, Sleman, a unos 25-30 km al norte del centro de Yogyakarta.
-quickAnswer: 'The Lost World Castle es un mirador con estilo de fortaleza medieval y centro de visitantes de geología, situado en las laderas del monte Merapi, en Cangkringan, Sleman, a unos 25-30 km al norte del centro de Yogyakarta. Conviene ir temprano (antes de las 9 a. m.) o a media tarde, ya que así el clima es más fresco, las vistas del volcán se ven más despejadas y hay menos gente: es una parada muy popular, sobre todo los fines de semana y días festivos, así que hay que esperar bastante afluencia durante todo el año. Calcula entre 1,5 y 2 horas para la visita, y ya que estás en la falda del volcán, combínala con el circuito en jeep por la lava del Merapi o con Kaliadem/Bunker Kaliadem, que quedan cerca.'
+description: The Lost World Castle es un parque para fotos con aspecto de fortaleza medieval, ubicado en las laderas del monte Merapi, en Cangkringan, Sleman, a unos 25-30 km al norte del centro de Yogyakarta.
+quickAnswer: 'The Lost World Castle es un parque para fotos con aspecto de fortaleza medieval, situado en las laderas del monte Merapi, en Cangkringan, Sleman, a unos 25-30 km al norte del centro de Yogyakarta. Conviene ir temprano (antes de las 9 a. m.) o a media tarde, ya que así el clima es más fresco, las vistas del volcán se ven más despejadas y hay menos gente: es una parada muy popular, sobre todo los fines de semana y días festivos, así que hay que esperar bastante afluencia durante todo el año. Calcula entre 1,5 y 2 horas para la visita, y ya que estás en la falda del volcán, combínala con el circuito en jeep por la lava del Merapi o con Kaliadem/Bunker Kaliadem, que quedan cerca.'
 faq:
   - q: ¿Cómo se llega a The Lost World Castle desde la ciudad de Yogyakarta?
     a: Está a unos 25-30 km al norte, en Cangkringan, Sleman, es decir, entre 45 y 60 minutos en auto, motocicleta o aplicación de transporte. Muchos visitantes optan por un paquete de tour en jeep al Merapi que incluye el transporte y combina la visita con otras paradas en la ladera del volcán.
   - q: ¿Cuánto tiempo conviene planear para la visita?
-    a: Entre 1,5 y 2 horas suele ser suficiente para recorrer sin apuros las terrazas de la fortaleza, los puntos fotográficos y las exhibiciones de geología.
+    a: Entre 1,5 y 2 horas suele ser suficiente para recorrer sin apuros las terrazas de la fortaleza y los puntos fotográficos.
   - q: ¿Cuál es el mejor momento del día para ver el volcán?
     a: La mañana temprano, poco después de la apertura, ofrece las vistas más despejadas de la cima del Merapi antes de que se acumulen las nubes, sobre todo durante la temporada seca (abril-octubre).
   - q: ¿Hay mucha gente y cómo se pueden evitar los momentos de mayor afluencia?
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-The Lost World Castle se alza en la ladera sur del monte Merapi, uno de los volcanes más activos de Indonesia, y su arquitectura de fortaleza de piedra está pensada como escenario fotográfico: torres almenadas, una amplia terraza mirador y una puerta enorme con forma de cráneo de dragón, construida con roca volcánica. El lugar también funciona como un pequeño centro de visitantes de geología, con exhibiciones que explican el material que transformó este paisaje tras la gran erupción del Merapi en 2010 —gran parte de la zona quedó sepultada bajo el flujo piroclástico, y el propio "castillo" se construyó en parte con piedra volcánica recuperada de esa erupción.
+The Lost World Castle se alza en la ladera sur del monte Merapi, uno de los volcanes más activos de Indonesia, y su arquitectura de fortaleza de piedra está pensada como escenario fotográfico: torres almenadas, una amplia terraza mirador y una puerta enorme con forma de cráneo de dragón, construida con roca volcánica. Lo abrieron en 2016 los vecinos junto con un empresario local, y el nombre recuerda la gran erupción del Merapi de 2010, que arrasó Kepuharjo y sus alrededores. Dentro hay fondos para fotos que van desde un jardín de vaqueros hasta una alfombra voladora.
 
 En las mañanas despejadas, la cima del Merapi se puede ver desde las almenas, y esa es en realidad la mayor atracción del lugar, más allá del telón de fondo para Instagram.
 
@@ -32,11 +32,11 @@ La dirección es Jl. Petung Merapi, Petung, Kepuharjo, Kecamatan Cangkringan, Ka
 
 Muchos tours de un día combinan Lost World Castle con el Merapi Volcano Jeep Tour, que sale desde pueblos como Kaliurang o Kinahrejo, más cerca de la base del volcán.
 
-Los caminos se vuelven más angostos y empinados a medida que uno se acerca a Cangkringan, así que conviene calcular tiempo extra, sobre todo después de la lluvia, cuando el suelo volcánico puede volverse resbaladizo.
+Los caminos se vuelven más angostos y empinados a medida que uno se acerca a Cangkringan, así que conviene calcular tiempo extra, sobre todo después de la lluvia, cuando el suelo volcánico puede volverse resbaladizo. El castillo está a unos 6 km de la cima, dentro de la zona oficial de riesgo, así que conviene consultar el nivel de alerta del Merapi antes de ir.
 
 ## Qué ver y hacer
 
-Además de la estructura principal de la fortaleza y sus terrazas fotográficas, vale la pena buscar las exhibiciones de geología que explican qué son el lahar (flujo de lodo volcánico) y el material piroclástico; esta información resulta útil si también se visita el cercano Museo Merapi o el búnker de Kaliadem, donde históricamente se refugiaban los aldeanos durante las erupciones. Las terrazas superiores ofrecen las mejores vistas sin obstáculos hacia la cima, así que conviene subir en lugar de quedarse solo en el nivel del suelo.
+Además de la estructura principal de la fortaleza y sus terrazas fotográficas, hay fondos de trampantojo en 3D y cerezos artificiales. Para conocer el volcán en sí, lo mejor es ir después al Museo Merapi o al búnker de Kaliadem, donde históricamente se refugiaban los aldeanos durante las erupciones. Las terrazas superiores ofrecen las mejores vistas sin obstáculos hacia la cima, así que conviene subir en lugar de quedarse solo en el nivel del suelo.
 
 Hay varios puntos fotográficos temáticos repartidos por todo el recinto (el cráneo de dragón de la entrada, las murallas del castillo, las torres mirador), por lo que conviene reservar tiempo para recorrer todo el sitio y no quedarse solo cerca de la entrada.
 
@@ -54,7 +54,7 @@ Como se trata de una atracción muy visitada y no de un hallazgo tranquilo, la m
 
 La entrada suele pagarse en efectivo en la puerta (conviene llevar rupias indonesias en denominaciones pequeñas, ya que el cambio puede ser limitado), y vale la pena confirmar en el lugar el precio de admisión vigente y cualquier cargo adicional por cámara o dron, ya que estos detalles cambian con el tiempo.
 
-Conviene usar calzado cerrado y con buen agarre, porque los caminos y escaleras de piedra volcánica pueden ser irregulares y resbaladizos. También es recomendable llevar una chaqueta ligera, dado que la altura trae un clima más fresco y con viento, además de protección solar para las terrazas superiores, que están muy expuestas al sol. El error más común de los visitantes es tratarlo como una parada rápida de 20 minutos para fotos y bajar de inmediato sin explorar las exhibiciones de geología ni los miradores superiores, con lo cual se pierden tanto el contexto del lugar como el mejor ángulo para ver el Merapi.
+Conviene usar calzado cerrado y con buen agarre, porque los caminos y escaleras de piedra volcánica pueden ser irregulares y resbaladizos. También es recomendable llevar una chaqueta ligera, dado que la altura trae un clima más fresco y con viento, además de protección solar para las terrazas superiores, que están muy expuestas al sol. El error más común de los visitantes es tratarlo como una parada rápida de 20 minutos para fotos y bajar de inmediato sin subir a los miradores superiores, con lo cual se pierde el mejor ángulo para ver el Merapi.
 
 ## Paradas cercanas que vale la pena combinar
 

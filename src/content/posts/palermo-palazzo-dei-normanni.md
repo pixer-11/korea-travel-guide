@@ -75,7 +75,7 @@ This is Sicily's oldest royal residence, and also its seat of government today, 
 
 ## Getting your bearings on Piazza del Parlamento
 
-The palace fronts a wide square at the western end of Corso Vittorio Emanuele, Palermo's old main street, just past the cathedral. The facade you see now is largely 17th and 18th century neoclassical work, cream-colored and formal, added over foundations that go back to the 9th century when Arab emirs first built a fortress here. Norman kings expanded it in the 12th century; Spanish viceroys used it after that. That layering is the whole point of the visit, not a footnote.
+The palace fronts a wide square at the western end of Corso Vittorio Emanuele, Palermo's old main street, just past the cathedral. The facade you see now is largely 17th and 18th century neoclassical work, cream-colored and formal, added to a palace with much older roots. Its foundations take in remains of Phoenician and Punic fortifications, and Arab emirs built a fortress here in the 9th century. Norman kings expanded it in the 12th century; Spanish viceroys used it after that. That layering is the whole point of the visit, not a footnote.
 
 Entry is on the square itself, through a courtyard where the ticket line forms. Security screening is routine here because of the working parliament, so bags get checked and it moves a bit slower than a typical museum queue.
 

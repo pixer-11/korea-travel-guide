@@ -50,7 +50,7 @@ faq:
     a: Na Tcha Temple and a section of the old city wall are right beside the facade. Mount Fortress and the Macau Museum are up the hill next door. Senado Square is a 10-minute walk downhill, and the St. Lazarus Quarter's cobbled lanes are a short walk east.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## A church that is only a front wall
@@ -77,7 +77,7 @@ Steady morning light falls on the front, so the lower carvings are easiest to re
 
 ## Behind the facade: crypt and museum
 
-Walk through the central doorway and you're standing where the church used to be. Low foundation walls trace out the old nave on the ground. A metal stairway at the back lets you climb part of the way up and look out through the upper window openings, back down the steps toward the old town.
+Walk through the central doorway and you're standing where the church used to be. Low foundation walls trace out the old nave on the ground.
 
 Steps lead down to the crypt and the Museum of Sacred Art. The crypt holds the bones of Japanese and Vietnamese Christian martyrs behind glass, along with the tomb of the church's founder, Alessandro Valignano. The museum is small. It's one room of paintings, silverware and statues from Macau's churches and monasteries.
 

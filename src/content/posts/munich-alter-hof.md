@@ -55,6 +55,7 @@ faq:
     a: The Alte Münze's arcaded courtyard, the Hofbräuhaus, Marienplatz with the Neues Rathaus, St. Peter's Church and the Residenz are all within a few minutes' walk.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## A courtyard most people walk past
@@ -69,7 +70,7 @@ It's a small place, and it doesn't pretend otherwise. You won't find a ticket ha
 
 Alter Hof means "Old Court". It was the first residence of the Wittelsbach dukes inside Munich's walls. Under Louis IV, known in German as Ludwig der Bayer, it became an imperial residence. Louis was the first Wittelsbach to be crowned Holy Roman Emperor, so for a time this courtyard was the centre of an empire.
 
-The dukes later outgrew it. They moved into the far larger Residenz a short walk to the north, and the Alter Hof became an administrative building. That's partly why it survived so plainly: nobody had a reason to dress it up with Baroque layers.
+After several uprisings the dukes no longer felt safe here. They moved into the far larger Residenz a short walk to the north, and the Alter Hof became an administrative building. Like most of the old town, it was destroyed in World War II and rebuilt.
 
 The five wings each have their own name:
 
@@ -127,6 +128,6 @@ You can spend a whole morning without walking more than ten minutes in any direc
 - **Hofbräuhaus:** a couple of minutes east on Platzl, for the city's best-known beer hall.
 - **Marienplatz and the Neues Rathaus:** time your walk back for the Glockenspiel.
 - **St. Peter's (Alter Peter):** climb the tower for a view over the same roofs you've just stood under.
-- **Residenz and Max-Joseph-Platz:** the palace the Wittelsbachs moved into once they'd outgrown this one.
+- **Residenz and Max-Joseph-Platz:** the palace the Wittelsbachs moved into after this one.
 
-Seeing the Alter Hof first and the Residenz second shows you how the dynasty grew. They started with five modest wings around a cobbled yard and ended up in one of Europe's largest city palaces.
+Seeing the Alter Hof first and the Residenz second shows you how the dynasty grew. They started with a modest court around a cobbled yard and ended up in one of Europe's largest city palaces.

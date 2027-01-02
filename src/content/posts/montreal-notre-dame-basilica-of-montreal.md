@@ -1,9 +1,6 @@
 ---
 title: 'Notre-Dame Basilica of Montreal: Travel Guide (4.7★)'
-description: >-
-  Notre-Dame Basilica of Montreal stands on Place d'Armes in Old Montreal, a
-  two-minute walk from Place-d'Armes metro station on the Orange Line. 4.7★
-  (41,300 reviews). What visitors say, hours, and tips.
+description: Notre-Dame Basilica of Montreal stands on Place d'Armes in Old Montreal, a five-minute walk from Place-d'Armes metro station on the Orange Line. 4.7★ (41,300 reviews). What visitors say, hours, and tips.
 country: Canada
 region: Montreal
 category: attraction
@@ -61,12 +58,7 @@ place:
 tags:
   - montreal
   - Notre-Dame Basilica of Montreal
-quickAnswer: >-
-  Notre-Dame Basilica of Montreal stands on Place d'Armes in Old Montreal, a
-  two-minute walk from Place-d'Armes metro station on the Orange Line. Go
-  between 9am and 10am, on a weekday or a Saturday, when it is quietest, and
-  avoid weekend afternoons from 12pm to 4pm. Allow 45–60 minutes inside. It
-  opens 9am–4pm Monday to Saturday and 12:30–4pm on Sunday.
+quickAnswer: Notre-Dame Basilica of Montreal stands on Place d'Armes in Old Montreal, a five-minute walk from Place-d'Armes metro station on the Orange Line. Go between 9am and 10am, on a weekday or a Saturday, when it is quietest, and avoid weekend afternoons from 12pm to 4pm. Allow 45–60 minutes inside. It opens 9am–4pm Monday to Saturday and 12:30–4pm on Sunday.
 faq:
   - q: When is the quietest time to visit Notre-Dame Basilica of Montreal?
     a: >-
@@ -94,7 +86,7 @@ faq:
       the basilica. Check the official site for show dates and tickets.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Under a ceiling the colour of deep water

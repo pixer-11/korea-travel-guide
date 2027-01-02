@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: oxford-the-covered-market
-srcHash: 'c7261787b213'
+srcHash: 'db23a49d076f'
 title: 'Covered Market: guía de viaje de Oxford (4.5★)'
 description: En Market Street, entre High Street y Cornmarket, el Covered Market de Oxford reúne bajo un mismo techo georgiano carnicerías, panaderías, cafeterías y pequeñas tiendas. Con una valoración de 4.5★ (11,942 reseñas), le contamos qué opinan los visitantes, cuál es el horario y algunos consejos prácticos.
 quickAnswer: En Market Street, entre High Street y Cornmarket, se encuentra el Covered Market de Oxford, un mercado cubierto de época georgiana que reúne bajo un mismo techo carnicerías, panaderías, cafeterías y pequeñas tiendas. Entre semana, el momento más tranquilo es de 8am a 10am. Los fines de semana conviene ir de 8am a 11am o de 9pm a 10pm y evitar la franja de 11am a 6pm, cuando los pasillos se llenan de gente.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 45 minutos y una hora para recorrer los pasillos y hacer una parada para tomar un café o picar algo. Si quiere hacer una buena compra en las carnicerías y fruterías, reserve más tiempo.
   - q: ¿Qué hay cerca?
-    a: Junto a la entrada de High Street se alza la torre Carfax. Justo al norte quedan el Jesus College y Turl Street, y la Radcliffe Camera está a unos cinco minutos a pie hacia el este.
+    a: Junto a la entrada de High Street se alza la torre Carfax. Justo al norte, al otro lado de Market Street, queda el Jesus College; Turl Street pasa por el lado este, y la Radcliffe Camera está a unos cinco minutos a pie hacia el este.
 ---
 
 ## Un mercado más antiguo que el césped de la mayoría de los colleges
@@ -32,7 +32,7 @@ El mercado tiene varios accesos, y conviene conocerlos, porque el interior es un
 - **Desde la estación de autobuses de Gloucester Green:** menos de 10 minutos a pie hacia el sur por Cornmarket.
 - **En coche:** aparcar en el centro es complicado. Los autobuses del servicio Park & Ride paran muy cerca.
 
-Justo al norte quedan el Jesus College y Turl Street. A cinco minutos hacia el este se alza la Radcliffe Camera, de modo que el mercado encaja sin esfuerzo en un paseo a pie por el casco antiguo.
+Justo al norte, al otro lado de Market Street, queda el Jesus College, y Turl Street pasa por el lado este. A cinco minutos hacia el este se alza la Radcliffe Camera, de modo que el mercado encaja sin esfuerzo en un paseo a pie por el casco antiguo.
 
 ## Qué comer entre puesto y puesto
 

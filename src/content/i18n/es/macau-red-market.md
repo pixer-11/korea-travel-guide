@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: macau-red-market
-srcHash: '8604cecdb4c2'
+srcHash: 'e57441bd945d'
 title: 'Mercado Rojo: guía de viaje de Macao (4.0★)'
 description: 'El Mercado Rojo (紅街市) es un mercado de abastos art déco de 1936 que sigue en plena actividad. Se encuentra en el 125 de la Avenida do Almirante Lacerda, en el norte de la península de Macao, a pocos pasos del barrio de las Tres Lámparas. 4.0★ (449 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el 125 de la Avenida do Almirante Lacerda, en el norte de la península de Macao y a pocos pasos del barrio de las Tres Lámparas, se alza el Mercado Rojo (紅街市), un mercado de abastos art déco construido en 1936 que sigue en plena actividad. Abre todos los días de 6:00 AM a 7:00 PM. Tanto entre semana como en fin de semana, la franja más tranquila va de 7am a 9am. Conviene evitar los fines de semana entre las 11am y las 7pm, cuando el mercado registra su mayor afluencia.
@@ -20,7 +20,7 @@ faq:
 
 ## Ladrillo rojo en la Avenida Almirante Lacerda
 
-Tal como anuncia su nombre, el edificio es rojo. El Mercado Rojo ocupa una esquina de la Avenida do Almirante Lacerda: un bloque de ladrillo con remates claros, coronado por una torre del reloj que domina el cruce. A su alrededor se suceden bloques de viviendas bajos y letreros comerciales en chino y en portugués.
+Tal como anuncia su nombre, el edificio es rojo. El Mercado Rojo ocupa una esquina de la Avenida do Almirante Lacerda: un bloque de ladrillo con remates claros y una torre del reloj en el centro. A su alrededor se suceden bloques de viviendas bajos y letreros comerciales en chino y en portugués.
 
 Por dentro es un mercado de abastos en plena actividad. Le esperan mostradores de pescado sobre hielo, tajos de carnicero, puestos de verdura y suelos de baldosa siempre mojados, todo ello acompañado por el golpe de las cuchillas y el regateo en cantonés. No se construyó pensando en los turistas, y precisamente por eso merece una hora de su mañana.
 
@@ -28,7 +28,7 @@ Recibe apenas una pequeña parte del público que acude a las Ruinas de San Pabl
 
 ## Un edificio de 1936, renovado y de nuevo en activo
 
-El mercado se inauguró en 1936. Lo diseñó el arquitecto portugués Júlio Alberto Basto en el estilo art déco que por entonces estaba de moda en los puertos coloniales. De aquel proyecto original proceden las líneas verticales depuradas, las ventanas corridas y la torre del reloj de la esquina. Las obras de renovación comenzaron en mayo de 2022 y el mercado reabrió el 30 de mayo de 2024.
+El mercado se inauguró en 1936. Lo diseñó el arquitecto portugués Júlio Alberto Basto en el estilo art déco que por entonces estaba de moda en los puertos coloniales. De aquel proyecto original proceden las líneas verticales depuradas, las ventanas corridas y la torre del reloj central. Las obras de renovación comenzaron en mayo de 2022 y el mercado reabrió el 30 de mayo de 2024.
 
 Su nombre chino, 紅街市 (Hung Gaai Si), significa sencillamente «mercado rojo». Los taxistas lo conocen por ese nombre y no por el portugués, Mercado Vermelho.
 
@@ -77,7 +77,7 @@ Los productos secos, los aperitivos y los pequeños artículos envasados tambié
 El Mercado Rojo es un buen punto de partida para pasar la mañana en una zona de Macao que la mayoría de los excursionistas de un día pasa por alto.
 
 - **Barrio de las Tres Lámparas (San Kio):** a poca distancia a pie hacia el sur, en torno a la Rotunda de Carlos da Maia. Es una zona densa de comercio callejero, ropa barata y pequeños locales de comida, con una marcada influencia del sudeste asiático y, en particular, de Birmania.
-- **Templo de Lin Fong:** templo de la dinastía Qing dedicado a Tin Hau y a Kun Iam, situado más al norte, hacia la Puerta del Cerco.
+- **Templo de Lin Fong:** templo con origen en la dinastía Ming, dedicado a Tin Hau y a Kun Iam, situado más al norte, hacia la Puerta del Cerco.
 - **Kun Iam Tong (templo de Kun Iam):** en la zona de Mong Ha, a un corto trayecto o paseo. Aquí se firmó en 1844 el Tratado de Wangxia entre China y Estados Unidos.
 - **Puerta del Cerco:** conviene combinarla con la visita si va a cruzar hacia Zhuhai o viene de allí.
 

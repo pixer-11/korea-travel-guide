@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-angeles-hollyhock-house
-srcHash: '1ff35f68a674'
+srcHash: '7d1b5f308b6c'
 title: 'Hollyhock House: guía de viaje de Los Ángeles (4.6★)'
 description: En lo alto del Barnsdall Art Park, en East Hollywood, se alza la Hollyhock House, la residencia que Frank Lloyd Wright terminó en 1921 para la empresaria petrolera Aline Barnsdall; solo abre de jueves a sábado, de 11am a 4pm. Con 4.6★ (686 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En lo alto del Barnsdall Art Park, en East Hollywood, se encuentra la Hollyhock House, la residencia que Frank Lloyd Wright concluyó en 1921 para la empresaria petrolera Aline Barnsdall. Solo abre de jueves a sábado, de 11am a 4pm. Calcule entre 45 y 60 minutos para recorrer la casa por libre y, después, pasee entre los olivares y las terrazas que la rodean para disfrutar de la vista del perfil urbano. Recibe todavía pocas visitas en comparación con otros monumentos de Los Ángeles, de modo que reservar a primera hora un jueves o un viernes es la mejor manera de tener las estancias casi para usted solo.
@@ -22,7 +22,7 @@ faq:
 
 De todos los edificios de Frank Lloyd Wright en Los Ángeles, este es el único abierto al público y, por si fuera poco, figura en la lista del Patrimonio Mundial de la UNESCO. La casa se levantó entre 1919 y 1921 por encargo de Aline Barnsdall, heredera de una fortuna petrolera, y debía ser la pieza central de un complejo artístico que nunca llegó a completarse.
 
-Lo que sí se construyó resulta tan extraño como fascinante. Se trata de una casa de hormigón envuelta en motivos abstractos inspirados en la malvarrosa (*hollyhock*), a medio camino entre un templo maya y un bungalow californiano. Wright, en plena madurez profesional, tenía la cabeza puesta en el Hotel Imperial de Tokio, de modo que buena parte de la obra quedó bajo la supervisión de su ayudante Rudolph Schindler y de su hijo Lloyd Wright.
+Lo que sí se construyó resulta tan extraño como fascinante. Se trata de una casa de estuco envuelta en motivos abstractos inspirados en la malvarrosa (*hollyhock*), a medio camino entre un templo maya y un bungalow californiano. Wright, en plena madurez profesional, tenía la cabeza puesta en el Hotel Imperial de Tokio, de modo que buena parte de la obra quedó bajo la supervisión de su ayudante Rudolph Schindler y de su hijo Lloyd Wright.
 
 ## Cómo llegar
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lyon-les-ventres-jaunes
-srcHash: '47f94591327c'
+srcHash: '82b58a2ca3db'
 title: 'Les Ventres Jaunes: dónde comer en Lyon (4,6★)'
 description: 'Les Ventres Jaunes es un restaurante estilo "bouchon" en la Place Neuve Saint-Jean, en Vieux Lyon, que sirve generosa cocina casera francesa (quenelles, andouillette, gratinados) en un comedor rústico de tonos amarillos con vigas vistas. 4,6★ (4.151 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Les Ventres Jaunes es un restaurante estilo "bouchon" en la Place Neuve Saint-Jean, en Vieux Lyon, que sirve generosa cocina casera francesa (quenelles, andouillette, gratinados) en un comedor rústico de tonos amarillos con vigas vistas. Abre todos los días de 11:30 a 14:30 y de 18:30 a 22:00, es muy conocido y suele estar siempre lleno, así que conviene reservar con antelación o llegar justo a la apertura, tanto para el almuerzo como para la cena. Cuenta con precios de gama media y espera encontrarlo lleno todo el fin de semana, desde el mediodía hasta las 22:00 sin pausa.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto debería esperar pagar?
     a: 'Es de gama media para Lyon: no es un bouchon económico, pero el precio es razonable dadas las generosas porciones y la calidad de la cocina tradicional.'
   - q: ¿Cómo llego en transporte público?
-    a: Toma la línea D del metro hasta la estación Vieux Lyon–Cathédrale Saint-Jean; el restaurante está a unos dos minutos a pie dentro del casco antiguo.
+    a: Toma la línea D del metro hasta la estación Vieux Lyon–Cathédrale Saint-Jean; el restaurante está a unos cinco minutos a pie dentro del casco antiguo.
   - q: ¿Qué debería pedir?
     a: La quenelle de brochet en salsa nantua y la andouillette son las opciones estrella.
 ---
@@ -32,7 +32,7 @@ Las porciones son generosas y los precios se sitúan en la gama media: no es bar
 
 ## Cómo llegar
 
-El restaurante se encuentra en 1 Place Neuve Saint-Jean, en pleno corazón de Vieux Lyon, el casco antiguo de Lyon declarado Patrimonio de la Humanidad por la UNESCO. La parada de metro más cercana es Vieux Lyon–Cathédrale Saint-Jean, en la línea D, a dos minutos a pie por calles peatonales flanqueadas de traboules, esos pasajes ocultos que antaño permitían a los trabajadores de la seda atravesar los edificios.
+El restaurante se encuentra en 1 Place Neuve Saint-Jean, en pleno corazón de Vieux Lyon, el casco antiguo de Lyon declarado Patrimonio de la Humanidad por la UNESCO. La parada de metro más cercana es Vieux Lyon–Cathédrale Saint-Jean, en la línea D, a unos cinco minutos a pie por calles peatonales flanqueadas de traboules, esos pasajes ocultos que antaño permitían a los trabajadores de la seda atravesar los edificios.
 
 Si vienes desde la Presqu'île, es un paseo sencillo cruzando el Saona por la pasarela del Palais de Justice. Como las calles de la zona son estrechas y empedradas, no cuentes con ir en coche: es un barrio pensado para pasear, no para aparcar.
 

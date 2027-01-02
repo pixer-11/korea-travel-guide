@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: munich-alter-hof
-srcHash: '522b9976fd80'
+srcHash: '0c27cea07c34'
 title: 'Alter Hof: guía de viaje de Múnich (4.4★)'
 description: En pleno casco antiguo de Múnich, a pocos minutos a pie al norte de Marienplatz, se esconde el Alter Hof, la antigua residencia imperial medieval del emperador Luis IV. Con una valoración de 4.4★ (1,020 reseñas), aquí encontrará lo que opinan los visitantes, los horarios y consejos prácticos.
 quickAnswer: En pleno casco antiguo (Altstadt) de Múnich, a pocos minutos a pie al norte de Marienplatz, se esconde el Alter Hof, la antigua residencia imperial medieval del emperador Luis IV. Sus cinco alas rodean un patio tranquilo. La bodega abovedada abre de lunes a sábado, 10am–6pm, y cierra los domingos. Calcule entre 30–45 minutos para la visita y aprovéchela para conocer también la Hofbräuhaus y la Alte Münze, que quedan a la vuelta de la esquina.
@@ -30,7 +30,7 @@ El lugar es pequeño y no aparenta ser otra cosa. No hay taquillas ni escalinata
 
 Alter Hof significa «Corte Vieja». Fue la primera residencia de los duques de Wittelsbach dentro de las murallas de Múnich. Con Luis IV, a quien en alemán se conoce como Ludwig der Bayer, se convirtió en residencia imperial. Luis fue el primer Wittelsbach coronado emperador del Sacro Imperio Romano Germánico, de modo que durante un tiempo este patio fue el centro de un imperio.
 
-Con los años, el recinto se les quedó pequeño a los duques. Se trasladaron a la Residenz, mucho más amplia y situada a poca distancia hacia el norte, y el Alter Hof pasó a ser un edificio administrativo. En parte por eso ha llegado hasta hoy con un aspecto tan sobrio: nadie tuvo motivos para revestirlo de capas barrocas.
+Tras varios levantamientos, los duques dejaron de sentirse seguros aquí. Se trasladaron a la Residenz, mucho más amplia y situada a poca distancia hacia el norte, y el Alter Hof pasó a ser un edificio administrativo. Como la mayor parte del casco antiguo, fue destruido en la Segunda Guerra Mundial y después reconstruido.
 
 Cada una de las cinco alas tiene nombre propio:
 
@@ -88,6 +88,6 @@ Puede llenar toda una mañana sin caminar más de diez minutos en ninguna direcc
 - **Hofbräuhaus:** a un par de minutos hacia el este, en el Platzl, se encuentra la cervecería más famosa de la ciudad.
 - **Marienplatz y el Neues Rathaus:** calcule el camino de vuelta para llegar a tiempo al Glockenspiel.
 - **Iglesia de San Pedro (Alter Peter):** suba a la torre para contemplar desde lo alto los mismos tejados bajo los que acaba de estar.
-- **Residenz y Max-Joseph-Platz:** el palacio al que se mudaron los Wittelsbach cuando este se les quedó pequeño.
+- **Residenz y Max-Joseph-Platz:** el palacio al que se mudaron los Wittelsbach al dejar este.
 
-Visitar primero el Alter Hof y después la Residenz permite apreciar cómo creció la dinastía: de cinco modestas alas en torno a un patio empedrado a uno de los mayores palacios urbanos de Europa.
+Visitar primero el Alter Hof y después la Residenz permite apreciar cómo creció la dinastía: de una modesta corte en torno a un patio empedrado a uno de los mayores palacios urbanos de Europa.

@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: brighton-city-books
-srcHash: 'bfa39281e36e'
+srcHash: '8b4afdbe7157'
 title: 'City Books: guía de viaje de Brighton (4.8★)'
 description: 'En el número 23 de Western Road, en Hove, justo al oeste del límite con Brighton, se encuentra City Books, una librería independiente a dos minutos a pie de Brunswick Square y de los jardines del paseo marítimo. Valoración de 4.8★ (255 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el número 23 de Western Road, en Hove, justo al oeste del límite con Brighton, se encuentra City Books, una librería independiente a dos minutos a pie de Brunswick Square y de los jardines del paseo marítimo. Abre de lunes a sábado de 9:30am a 5:30pm y los domingos de 11am a 4:30pm. Merece media hora de visita sin prisas, que puede completarse con un paseo hasta el paseo marítimo de Hove.
 faq:
   - q: ¿Dónde está City Books y cómo se llega desde la estación de Brighton?
-    a: La librería está en 23 Western Road, Hove BN3 1AF, cerca de Brunswick Square y justo al oeste del límite con Brighton. Desde la estación de Brighton, baje por Queen's Road hasta la torre del reloj (Clock Tower) y siga Western Road hacia el oeste durante unos 25 minutos. La estación de Hove queda a unos 15 minutos andando, y por Western Road circulan muchas líneas de autobús locales.
+    a: La librería está en 23 Western Road, Hove BN3 1AF, cerca de Brunswick Square y justo al oeste del límite con Brighton. Desde la estación de Brighton, baje por Queen's Road hasta la torre del reloj (Clock Tower) y siga Western Road hacia el oeste durante unos 25 minutos. La estación de Hove queda a unos 20 minutos andando, y por Western Road circulan muchas líneas de autobús locales.
   - q: ¿Cuál es el horario de City Books?
     a: Abre de lunes a sábado de 9:30am a 5:30pm y los domingos de 11am a 4:30pm. La tienda cierra los festivos.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -37,7 +37,7 @@ Mientras camina, fíjese en las bocacalles que bajan hacia el sur. Casi de inmed
 Aparcar en Western Road es complicado y la mayoría de las plazas son de pago, por lo que casi todo el mundo llega a pie o en autobús.
 
 - **Desde la estación de Brighton:** baje por Queen's Road hasta la torre del reloj y siga después hacia el oeste por Western Road. A buen paso, calcule unos 25 minutos.
-- **Desde la estación de Hove:** diríjase hacia el sur, en dirección al mar, por las calles residenciales. El trayecto dura unos 15 minutos.
+- **Desde la estación de Hove:** diríjase hacia el sur, en dirección al mar, por las calles residenciales. El trayecto dura unos 20 minutos.
 - **En autobús:** buena parte de las líneas de Brighton & Hove recorren Western Road. Pregunte por las paradas próximas a Palmeira Square o a Brunswick Square.
 - **Desde el paseo marítimo:** basta con subir hacia el norte desde Hove Lawns por cualquier calle, por ejemplo las que flanquean Brunswick Square, para llegar a Western Road en pocos minutos.
 

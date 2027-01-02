@@ -51,7 +51,7 @@ faq:
     a: Yes as a brief stop on a Banchi di Sopra walk rather than a standalone destination. It's a striking, uncrowded piece of neo-Gothic architecture tied to the world's oldest surviving bank, best seen in the morning.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 Most people walking Via Banchi di Sopra glance right, catch a wall of dark stone battlements rising above a quiet square, and keep moving toward the Campo. That's the mistake. Palazzo Salimbeni is one of the few places in Siena where you can stand still for a few minutes and feel the medieval banking city rather than just the tourist one.
@@ -78,7 +78,7 @@ If the morning doesn't fit your day, stop whenever you pass. It only takes five 
 
 Spend your ten minutes actually looking rather than just photographing. A few details reward it:
 
-- The crenellations along the roofline are Guelph-style, square-cut rather than swallow-tailed, a small but genuine clue to medieval Sienese political allegiance.
+- The crenellations along the roofline are Guelph-style, square-cut rather than swallow-tailed. They came with the 19th-century remodel, not with the medieval house.
 - The ground floor windows are noticeably heavier and more fortress-like than the finer upper stories, a holdover from the building's original defensive purpose.
 - Look for the Monte dei Paschi crest near the entrance, a reminder this is still a functioning institution and not a restored relic.
 - The join between Palazzo Salimbeni and the two flanking palazzi is subtle; it takes a second look to see where one building ends and the next begins.

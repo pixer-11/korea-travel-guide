@@ -50,12 +50,12 @@ faq:
     a: Back in Tigre, the Puerto de Frutos market and the Museo de Arte Tigre are both close to the Estación Fluvial. Riverside recreos along the Río Sarmiento route are good places to eat.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## A house kept under glass
 
-The house is wooden and the delta is wet. That is why the timber cabin Sarmiento built on the river that now carries his name sits inside a protective glass enclosure. You walk around a 19th-century island home sealed inside a modern case, with the trees and the brown water of the Paraná Delta reflected all over it.
+The house is wooden and the delta is wet. That is why Sarmiento's timber cabin, on the river that now carries his name, sits inside a protective glass enclosure. You walk around a 19th-century island home sealed inside a modern case, with the trees and the brown water of the Paraná Delta reflected all over it.
 
 Sarmiento was a writer, educator and president. He championed the delta islands as a place to settle and farm, and he promoted crops like wicker and fruit trees here. The site is a National Historic Monument. Its displays cover his life on the islands, and you can walk the grounds along the riverbank.
 

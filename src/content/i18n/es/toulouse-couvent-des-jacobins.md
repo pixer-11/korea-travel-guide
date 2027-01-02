@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toulouse-couvent-des-jacobins
-srcHash: 'dabaaa023ed6'
+srcHash: 'ed7de51d7897'
 title: 'Couvent des Jacobins: guía de viaje de Toulouse (4,6★)'
 description: El Couvent des Jacobins, en pleno centro de Toulouse y a pocos pasos de la Place du Capitole, abre los martes, miércoles, viernes, sábado y domingo de 10:00 a 18:00, y permanece cerrado los lunes y jueves. Descubre aquí su valoración de 4,6★ (7.919 reseñas), qué opinan los visitantes, los horarios y algunos consejos prácticos.
 quickAnswer: El Couvent des Jacobins, en pleno centro de Toulouse y a pocos pasos de la Place du Capitole, abre los martes, miércoles, viernes, sábado y domingo de 10:00 a 18:00, y cierra los lunes y jueves. Los fines de semana hay bastante afluencia durante todo el horario de apertura, de 10:00 a 18:00, así que la mejor opción para encontrar la nave vacía es acudir un martes, miércoles o viernes en torno a la hora de apertura. Conviene reservar entre 45 minutos y una hora para recorrer la iglesia, el claustro y el jardín.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el horario de apertura del Couvent des Jacobins?
     a: Abre los martes, miércoles, viernes, sábado y domingo de 10:00 a 18:00. Los lunes permanece cerrado y los jueves solo abre para grupos con reserva previa. También cierra el 1 de enero, el 1 de mayo y el 25 de diciembre, y los días 24 y 31 de diciembre cierra a las 16:00.
   - q: ¿Cómo se llega al Couvent des Jacobins?
-    a: Toma la línea A del metro hasta la estación Capitole; desde allí hay unos 3 minutos a pie, y unos 5 minutos desde la Place du Capitole.
+    a: Toma la línea A del metro hasta la estación Capitole; desde allí, igual que desde la Place du Capitole, hay unos 5 minutos a pie.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
     a: Entre 45 minutos y una hora es suficiente para ver la nave, la tumba de Santo Tomás de Aquino, los frescos de la Chapelle Saint-Antonin y el jardín del claustro.
   - q: ¿Cuándo hay menos aglomeraciones?
@@ -35,7 +35,7 @@ Al salir por la puerta lateral se llega a un claustro cubierto, con arcadas en s
 - **Abierto:** martes, miércoles, viernes, sábado y domingo, de 10:00 a 18:00
 - **Cerrado:** lunes y jueves, además del 1 de enero, el 1 de mayo y el 25 de diciembre
 - **Cierre anticipado:** a las 16:00 los días 24 y 31 de diciembre
-- **Metro:** estación Capitole (línea A), a 3 minutos a pie
+- **Metro:** estación Capitole (línea A), a 5 minutos a pie
 - **Cerca de allí:** la Place du Capitole y el propio Capitole, a 5 minutos a pie
 - Conviene confirmar los precios de entrada vigentes antes de ir; históricamente el interior de la iglesia ha sido gratuito, con un pequeño cargo para acceder al claustro.
 

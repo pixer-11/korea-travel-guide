@@ -68,12 +68,12 @@ faq:
       post their current fees at the gate and on their official sites.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Where Kyoto meets the mountains
 
-The city simply ends here. Low, forested hills rise straight from the far bank of the Katsura River, and the long wooden-railed span of Togetsukyo Bridge crosses toward them. Upstream of Togetsukyo Bridge the river is called the Hozu, and downstream it's called the Oi. Rowing boats are tied along the bank. Rickshaw pullers wait at the end of the bridge.
+The city simply ends here. Low, forested hills rise straight from the far bank of the Katsura River, and the long wooden-railed span of Togetsukyo Bridge crosses toward them. Upstream of Togetsukyo Bridge the river is called the Oi, and downstream it's called the Katsura. Rowing boats are tied along the bank. Rickshaw pullers wait at the end of the bridge.
 
 Arashiyama spreads across both banks of the river, in Kyoto's Ukyo and Nishikyo wards. The north side, Sagano, holds the bamboo grove and most of the temples. The south side climbs into the hills of Iwatayama. Expect crowds from the start: this is one of the most visited corners of Kyoto, and nobody will mistake it for a secret.
 

@@ -71,11 +71,11 @@ faq:
     a: Shiba Park surrounds part of the temple grounds and offers another view of Tokyo Tower. Tokyo Tower itself is a short walk north.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 Walk from Onarimon or Shibakoen subway station and Zojo-ji arrives as a change of scale. Its two-story wooden gate, vermilion-lacquered and heavy-beamed, stands in front of Tokyo Tower's red-and-white lattice, though a temporary structure covers it during restoration. That gate, the Sanmon, dates to 1622 and is one of the oldest wooden structures left in central Tokyo, having survived the 1945 firebombing that destroyed most of the rest of the compound.
 
-Zojo-ji has been the head temple of the Jodo-shu (Pure Land) sect since the 1590s, when it was moved here to serve as the funerary temple of the Tokugawa shogunate. Six Tokugawa shoguns are buried on the grounds, in a mausoleum area that's more modest today than its Edo-period original but still marked by carved stone lanterns and gates salvaged from the old complex.
+Zojo-ji is one of the main temples of the Jodo-shu (Pure Land) sect. Tokugawa Ieyasu chose it as his family's temple in 1590, and it moved to this site in 1598. Six Tokugawa shoguns are buried on the grounds, in a mausoleum area that's more modest today than its Edo-period original but still marked by carved stone lanterns and gates salvaged from the old complex.
 
 ## The Sanmon and the Daiden
 
@@ -85,7 +85,7 @@ Beyond the gate the Daiden (main hall) sits on raised ground, a 1970s concrete r
 
 - Sanmon gate: 1622, one of Tokyo's oldest wooden buildings
 - Daiden: a 20th-century concrete rebuild, the temple's main hall
-- Ankokuden: a smaller side hall holding a black-painted image of Amida Buddha said to have belonged to Tokugawa Ieyasu
+- Ankokuden: a smaller side hall holding the Black Image of Amida Buddha, which Tokugawa Ieyasu worshipped
 
 ## The rows of Kosodate Jizo
 

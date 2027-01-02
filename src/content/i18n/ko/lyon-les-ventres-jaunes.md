@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: lyon-les-ventres-jaunes
-srcHash: '47f94591327c'
+srcHash: '82b58a2ca3db'
 title: '레 방트르 존느(Les Ventres Jaunes): 리옹에서 식사할 곳 (4.6★)'
 description: 레 방트르 존느(Les Ventres Jaunes)는 비외 리옹(Vieux Lyon)의 플라스 뇌브 생장(Place Neuve Saint-Jean)에 위치한 "부숑(bouchon)" 스타일 레스토랑으로, 노출된 서까래가 있는 소박한 노란빛 다이닝 룸에서 넉넉한 양의 가정식 프랑스 요리(크넬, 앙두이예트, 그라탱)를 선보입니다. 4.6★(리뷰 4,151개). 방문자들의 후기, 영업시간, 팁을 소개합니다.
 quickAnswer: 레 방트르 존느(Les Ventres Jaunes)는 비외 리옹(Vieux Lyon)의 플라스 뇌브 생장(Place Neuve Saint-Jean)에 위치한 "부숑(bouchon)" 스타일 레스토랑으로, 노출된 서까래가 있는 소박한 노란빛 다이닝 룸에서 넉넉한 양의 가정식 프랑스 요리(크넬, 앙두이예트, 그라탱)를 선보입니다. 매일 오전 11시 30분~오후 2시 30분, 오후 6시 30분~10시에 문을 열며, 워낙 유명해서 늘 만석이니 미리 예약하거나 오픈 시간에 딱 맞춰 가는 것이 좋습니다. 가격대는 중간 수준을 예상하면 되고, 주말에는 정오부터 밤 10시까지 계속 만석인 편입니다.
@@ -13,7 +13,7 @@ faq:
   - q: 가격대는 어느 정도로 예상하면 되나요?
     a: 리옹 기준으로 중간 가격대입니다. 저렴한 부숑(bouchon)은 아니지만, 넉넉한 양과 전통 요리의 품질을 감안하면 합리적인 가격입니다.
   - q: 대중교통으로 어떻게 가나요?
-    a: 지하철 D선(Metro Line D)을 타고 비외 리옹-카테드랄 생장(Vieux Lyon–Cathédrale Saint-Jean)역에서 내리세요. 레스토랑은 구시가지 안쪽으로 도보 약 2분 거리에 있습니다.
+    a: 지하철 D선(Metro Line D)을 타고 비외 리옹-카테드랄 생장(Vieux Lyon–Cathédrale Saint-Jean)역에서 내리세요. 레스토랑은 구시가지 안쪽으로 도보 약 5분 거리에 있습니다.
   - q: 무엇을 주문해야 하나요?
     a: 낭투아 소스를 곁들인 크넬 드 브로셰(quenelle de brochet)와 앙두이예트(andouillette)가 대표 메뉴입니다.
 ---
@@ -28,7 +28,7 @@ faq:
 
 ## 가는 방법
 
-레스토랑은 리옹의 유네스코 세계문화유산 구시가지인 비외 리옹(Vieux Lyon) 한복판, 1 Place Neuve Saint-Jean에 자리하고 있습니다. 가장 가까운 지하철역은 D선(Line D)의 비외 리옹-카테드랄 생장(Vieux Lyon–Cathédrale Saint-Jean)역으로, 트라불(traboules, 과거 실크 직공들이 건물을 가로질러 다닐 수 있게 해주던 숨겨진 통로)이 늘어선 보행자 거리를 따라 도보 2분 거리입니다. 프레스킬(Presqu'île) 쪽에서 온다면 팔레 드 쥐스티스 보행자 다리(Palais de Justice footbridge)를 건너 손 강(Saône)을 가로지르면 쉽게 걸어올 수 있습니다. 이 일대는 거리가 좁고 자갈이 깔려 있어 운전은 권하지 않습니다. 주차보다는 걸어 다니기에 알맞은 동네입니다.
+레스토랑은 리옹의 유네스코 세계문화유산 구시가지인 비외 리옹(Vieux Lyon) 한복판, 1 Place Neuve Saint-Jean에 자리하고 있습니다. 가장 가까운 지하철역은 D선(Line D)의 비외 리옹-카테드랄 생장(Vieux Lyon–Cathédrale Saint-Jean)역으로, 트라불(traboules, 과거 실크 직공들이 건물을 가로질러 다닐 수 있게 해주던 숨겨진 통로)이 늘어선 보행자 거리를 따라 도보 5분쯤 걸립니다. 프레스킬(Presqu'île) 쪽에서 온다면 팔레 드 쥐스티스 보행자 다리(Palais de Justice footbridge)를 건너 손 강(Saône)을 가로지르면 쉽게 걸어올 수 있습니다. 이 일대는 거리가 좁고 자갈이 깔려 있어 운전은 권하지 않습니다. 주차보다는 걸어 다니기에 알맞은 동네입니다.
 
 ## 언제 방문할까
 

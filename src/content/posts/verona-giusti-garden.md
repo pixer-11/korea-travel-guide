@@ -63,7 +63,7 @@ faq:
     a: Sant'Anastasia church and the Roman Theatre are both within walking distance back across the river, making it easy to build a half-day loop around Veronetta and central Verona.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 Cross the Ponte Nuovo from central Verona and the streets of Veronetta feel almost residential, shutters and parked scooters rather than souvenir stalls. Giusti Garden sits behind a plain gate on Via Giardino Giusti, and nothing about the entrance prepares you for the fact that a Medici duke, a Habsburg emperor and Goethe all walked through it before you.
@@ -72,7 +72,7 @@ The garden has belonged to the Giusti family since the 16th century and still do
 
 ## The cypress avenue and the maze of hedges
 
-Walk straight ahead from the entrance and you hit the garden's signature view: a dead-straight avenue of cypress trees, some reputedly planted in the 1500s, running toward the hillside. Dante is said to have admired these same trees, though take that claim as garden lore rather than documented fact.
+Walk straight ahead from the entrance and you hit the garden's signature view: a dead-straight avenue of cypress trees, some reputedly planted in the 1500s, running toward the hillside.
 
 Either side of the avenue, low box hedges form a parterre pattern you can only fully read from above. That's the trick of Giusti Garden: it's designed to be seen twice, once at ground level among the hedges and once from the terrace higher up, where the geometry suddenly makes sense.
 

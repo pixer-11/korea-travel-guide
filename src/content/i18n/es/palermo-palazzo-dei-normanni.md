@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: palermo-palazzo-dei-normanni
-srcHash: 'c4cd36780d30'
+srcHash: 'b2dd7cf94972'
 title: 'Palazzo dei Normanni: guía de viaje de Palermo (4.5★)'
 description: 'El Palazzo dei Normanni se alza en lo alto del Corso Vittorio Emanuele de Palermo, y los mosaicos dorados de la Capilla Palatina junto con la entrada del mismo día son lo que todo visitante busca. 4.5★ (28.915 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Palazzo dei Normanni se alza en lo alto del Corso Vittorio Emanuele de Palermo, y los mosaicos dorados de la Capilla Palatina junto con la entrada del mismo día son lo que todo visitante busca. Abre todos los días excepto el 25 de diciembre y el 1 de enero, y los domingos y festivos el último acceso es a las 12:30. Los fines de semana se llena bastante entre las 11:00 y las 12:00, así que conviene ir hacia las 9:00 o un sábado entre las 13:00 y las 14:00 para contemplar la capilla con más calma.
@@ -22,7 +22,7 @@ Esta es la residencia real más antigua de Sicilia y, al mismo tiempo, su sede d
 
 ## Orientarse en la Piazza del Parlamento
 
-El palacio da a una amplia plaza en el extremo occidental del Corso Vittorio Emanuele, la antigua calle principal de Palermo, justo después de la catedral. La fachada que vemos hoy es en gran parte obra neoclásica de los siglos XVII y XVIII, de tono crema y aspecto formal, levantada sobre cimientos que se remontan al siglo IX, cuando los emires árabes construyeron aquí una fortaleza.
+El palacio da a una amplia plaza en el extremo occidental del Corso Vittorio Emanuele, la antigua calle principal de Palermo, justo después de la catedral. La fachada que vemos hoy es en gran parte obra neoclásica de los siglos XVII y XVIII, de tono crema y aspecto formal, pero el palacio es mucho más antiguo. Sus cimientos conservan restos de fortificaciones fenicias y púnicas, y en el siglo IX los emires árabes construyeron aquí una fortaleza.
 
 Los reyes normandos la ampliaron en el siglo XII, y más tarde la usaron los virreyes españoles. Esa superposición de capas históricas es, precisamente, el motivo de la visita, no un detalle secundario.
 

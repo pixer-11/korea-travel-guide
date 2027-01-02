@@ -46,14 +46,14 @@ faq:
     a: Shaanxi History Museum is about 1 km northwest. Tang Paradise is just east, and the Datang Everbright City pedestrian avenue runs south from the temple.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
-## Seven storeys of Tang brick
+## Seven storeys of brick
 
 The square tower looks heavier than it is tall. Its seven tiers of grey-brown brick step inward as they rise, and each one is cut with arched windows on every face. Altogether it stands about 64 metres high.
 
-It was built in 652 under the Tang emperor Gaozong to house the Buddhist scriptures the monk Xuanzang carried back from India. Xuanzang's journey later became the basis for *Journey to the West*. His bronze statue faces you in the South Square, robed and holding a staff, with the pagoda rising behind him.
+It was first built in 652 under the Tang emperor Gaozong to house the Buddhist scriptures the monk Xuanzang carried back from India. It was rebuilt under Empress Wu Zetian, and the brick exterior you see largely dates from Ming dynasty work. Xuanzang's journey later became the basis for *Journey to the West*. His bronze statue faces you in the South Square, robed and holding a staff, with the pagoda rising behind him.
 
 ## Inside Da Ci'en Temple
 

@@ -54,12 +54,12 @@ faq:
     a: Segovia's Alcázar castle and Gothic cathedral are both a short walk through the old town from the aqueduct, making it easy to combine all three in one visit.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-You come around a corner from the newer part of Segovia and it just appears, 167 arches, stacked two tiers high, cutting straight through the middle of the city. No mortar holds it together. Roman engineers fitted the cut granite blocks so precisely roughly two thousand years ago that the aqueduct still stands today and carried water until modern times.
+You come around a corner from the newer part of Segovia and it just appears, 167 arches, rising to two tiers where the ground drops, cutting straight through the middle of the city. No mortar holds it together. Roman engineers fitted the cut granite blocks so precisely roughly two thousand years ago that the aqueduct still stands today and carried water until modern times.
 
 The scale is what gets people. At its tallest, near Plaza del Azoguejo, it rises about 28 meters, nearly nine stories of stacked stone arches framing the square below.
 

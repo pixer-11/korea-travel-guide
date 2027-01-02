@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bukhara-ark-of-bukhara
-srcHash: 'e809a68a4e53'
+srcHash: '4776af385f1d'
 title: 'Ark de Bujará: Guía de viaje (4,6★)'
 description: 'El Ark de Bujará (Ark of Bukhara) abre todos los días de 9:00 a 18:00, y el momento más tranquilo para explorar sus polvorientas murallas es justo a la apertura, entre las 9:00 y las 10:00. 4,6★ (5.285 opiniones): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: El Ark de Bujará abre todos los días de 9:00 a 18:00, y el momento más tranquilo para explorar sus polvorientas murallas es justo a la apertura, entre las 9:00 y las 10:00. Calcula entre 1,5 y 2 horas para recorrer las murallas de la fortaleza, el patio del trono y los pequeños museos del interior. Evita llegar entre las 17:00 y las 18:00 los fines de semana, cuando los grupos turísticos se acumulan antes del cierre.
@@ -26,7 +26,7 @@ El Ark se alza sobre Bujará como un acantilado de arcilla cruda, y sus murallas
 
 El Ark se encuentra en la calle Afrosiab, en el extremo occidental del casco antiguo de Bujará, a solo 15-20 minutos a pie desde la alberca de Lyabi-Hauz y los bazares cubiertos del núcleo histórico. La mayoría de los viajeros llega a pie desde algún alojamiento en la ciudad vieja, ya que casi todo lo interesante se concentra a distancia caminable.
 
-Los taxis y las aplicaciones de transporte funcionan bien si vienes desde la estación de trenes o un hotel más alejado. Pide que te lleven al "Ark Fortress" o "Ark qal'asi": los conductores lo reconocen al instante. No hay un estacionamiento específico, así que la mayoría de los visitantes se bajan en la puerta principal, en el lado sur, frente a la amplia plaza pública (Registán de Bujará).
+Los taxis y las aplicaciones de transporte funcionan bien si vienes desde la estación de trenes o un hotel más alejado. Pide que te lleven al "Ark Fortress" o "Ark qal'asi": los conductores lo reconocen al instante. No hay un estacionamiento específico, así que la mayoría de los visitantes se bajan en la puerta principal, en el lado oeste, frente a la amplia plaza pública (Registán de Bujará).
 
 ## Qué ver en el interior
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kampong-glam-sultan-mosque
-srcHash: '92d049a2e602'
+srcHash: 'fe18d3d8471f'
 title: 'Mezquita del Sultán: Guía de viaje de Kampong Glam'
 description: La Mezquita del Sultán (Masjid Sultan), en 3 Muscat St, es el corazón de Kampong Glam y una de las mezquitas más conocidas de Singapur. Se llega fácilmente desde la estación Bugis MRT (líneas Downtown/East-West).
 quickAnswer: La Mezquita del Sultán (Masjid Sultan), en 3 Muscat St, es el corazón de Kampong Glam y una de las mezquitas más conocidas de Singapur. Se llega fácilmente desde la estación Bugis MRT (líneas Downtown/East-West). Visítala de sábado a jueves en horario de visitas turísticas, respeta las normas de vestimenta y reserva entre 30 y 45 minutos para admirar las cúpulas doradas y recorrer el patio antes de pasear por las cercanas Haji Lane y Arab Street. Solo puedes entrar a los salones de oración en compañía de un miembro del personal de la mezquita.
@@ -22,7 +22,7 @@ faq:
 
 La Mezquita del Sultán (Masjid Sultan) es el centro espiritual y visual de Kampong Glam, el histórico barrio malayo-musulmán de Singapur. Sus cúpulas doradas, ceñidas en la base por miles de fondos de botellas de vidrio donados en la década de 1930 por los miembros más humildes de la congregación, la convierten en uno de los edificios religiosos más fotografiados de la ciudad.
 
-La estructura actual data de 1932, diseñada por Denis Santry, del estudio Swan & Maclaren, en estilo indosarraceno, y sustituyó a una mezquita anterior de 1824 encargada por el sultán Hussain Shah después de que el tratado de Raffles de 1819 estableciera a la familia real malaya en este distrito. Es uno de los lugares más populares de Singapur, así que hay que contar con la presencia de otros visitantes.
+La estructura actual data de 1932, diseñada por Denis Santry, del estudio Swan & Maclaren, en estilo indosarraceno, y sustituyó a una mezquita anterior de la década de 1820 encargada por el sultán Hussain Shah después de que el tratado de Raffles de 1819 estableciera a la familia real malaya en este distrito. Es uno de los lugares más populares de Singapur, así que hay que contar con la presencia de otros visitantes.
 
 ## Cómo llegar
 

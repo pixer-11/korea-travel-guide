@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taichung-rainbow-village
-srcHash: 'cac4135905cc'
+srcHash: 'f19db0d121bf'
 title: 'Aldea Arcoíris (Rainbow Village): Guía de viaje de Taichung'
 description: Rainbow Village (彩虹眷村) es una antigua aldea de dependientes militares en el distrito de Nantun, en Taichung, que un veterano de avanzada edad, Huang Yung-fu, cubrió él solo con vívidas pinturas de pájaros, animales y figuras para salvarla de la demolición.
 quickAnswer: Rainbow Village (彩虹眷村) es una antigua aldea de dependientes militares en el distrito de Nantun, en Taichung, que un veterano de avanzada edad, Huang Yung-fu, cubrió él solo con vívidas pinturas de pájaros, animales y figuras para salvarla de la demolición. Calcula entre 45 y 60 minutos, ve una mañana de martes a viernes para evitar las aglomeraciones que traen los autobuses turísticos y combínala con el cercano mercado nocturno de Fengjia o con Xitou si estás organizando un día completo. La entrada es gratuita, y la forma más sencilla de llegar es en autobús urbano en dirección a Lingdong/Ling Tung University, con una parada justo al lado del lugar.
@@ -22,7 +22,7 @@ faq:
 
 Doblas una esquina en una calle residencial cualquiera del distrito de Nantun y de pronto el propio pavimento se convierte en un lienzo: soldados de dibujos animados, búhos con rostro humano, tigres y aviones en azul cobalto, amarillo mostaza y rojo intenso trepan por los muros bajos de hormigón de una hilera de casas bajas de un solo piso. Esto es Rainbow Village, y la historia detrás de ella es tan entrañable como su colorido: a principios de la década de 2010, este era uno de los cientos de "pueblos de dependientes militares" construidos para los soldados nacionalistas y sus familias después de 1949, y estaba destinado a la demolición una vez que sus residentes se mudaran.
 
-Un hombre que se negó a marcharse, un veterano de unos noventa años llamado Huang Yung-fu, comenzó a pintar las paredes de su propia casa por aburrimiento. Estudiantes universitarios de la zona se dieron cuenta, hicieron campaña para salvarla, y la ciudad terminó preservando una docena de casas como espacio de arte público en lugar de derribarlas.
+Un hombre que se negó a marcharse, un veterano de más de ochenta años llamado Huang Yung-fu, comenzó a pintar las paredes de su propia casa por aburrimiento. Estudiantes universitarios de la zona se dieron cuenta, hicieron campaña para salvarla, y la ciudad terminó preservando una docena de casas como espacio de arte público en lugar de derribarlas.
 
 ## Cómo llegar
 

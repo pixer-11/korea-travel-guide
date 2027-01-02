@@ -67,7 +67,7 @@ faq:
   - q: What are the opening hours for Couvent des Jacobins?
     a: Tuesday, Wednesday, Friday, Saturday and Sunday from 10am to 6pm. It's closed on Mondays and, except for booked groups, on Thursdays. It also closes on 1 January, 1 May and 25 December, and at 4pm on 24 and 31 December.
   - q: How do I get to Couvent des Jacobins?
-    a: Take Metro Line A to Capitole station; it's about a 3-minute walk from there, and 5 minutes from Place du Capitole.
+    a: Take Metro Line A to Capitole station; it's about a 5-minute walk from there or from Place du Capitole.
   - q: How long should I spend inside?
     a: 45 minutes to an hour covers the nave, Aquinas' tomb, the Chapelle Saint-Antonin frescoes and the cloister garden.
   - q: When is it least crowded?
@@ -76,7 +76,7 @@ faq:
     a: The palmier, the last of the seven columns, is where 22 stone ribs fan out to hold up the vault over the choir.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Palm-tree vaults, not palm trees
@@ -94,7 +94,7 @@ Step out the side door into a covered cloister walk, arcaded on all four sides a
 - **Open:** Tuesday, Wednesday, Friday, Saturday, Sunday, 10am–6pm
 - **Closed:** Monday and Thursday, plus 1 January, 1 May and 25 December
 - **Early closing:** 4pm on 24 and 31 December
-- **Metro:** Capitole station (Line A), 3-minute walk
+- **Metro:** Capitole station (Line A), 5-minute walk
 - **Nearby:** Place du Capitole and the Capitole itself, a 5-minute walk
 - Confirm current admission prices before you go; the church interior has historically been free, with a small fee for the cloister.
 

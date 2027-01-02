@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fethiye-gemiler-island
-srcHash: 'a06fa74b4cd4'
+srcHash: '54293fcac975'
 title: 'Isla de Gemiler: Guía de viaje de Fethiye (4,8★)'
 description: La isla de Gemiler, frente a la costa de Fethiye cerca de Ölüdeniz, es una isla deshabitada a la que solo se llega en barco, salpicada de ruinas bizantinas —iglesias, arcadas de bóveda de cañón y una misteriosa "Tumba de San Nicolás". 4,8★ (766 opiniones). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: La isla de Gemiler, frente a la costa de Fethiye cerca de Ölüdeniz, es una isla deshabitada a la que solo se llega en barco, salpicada de ruinas bizantinas —iglesias, arcadas de bóveda de cañón y una misteriosa "Tumba de San Nicolás". Ve en un barco de excursión diaria o en un chárter privado, lleva calzado adecuado para la subida hasta las ruinas, y procura llegar por la mañana antes de que se acumule la multitud de las excursiones en barco de la tarde.
@@ -22,13 +22,13 @@ faq:
 
 Aquí no se llega en coche. Y ese es justamente el atractivo.
 
-La isla de Gemiler se encuentra en una bahía entre Ölüdeniz y Kaya Köyü, a la que solo se puede llegar en barco, y la propia travesía ya marca el ambiente: agua turquesa, laderas cubiertas de pinos y, más adelante, la silueta de cúpulas derruidas que se alza entre la maleza. Los lugareños la llaman Gemiler Adası, y en la antigüedad los marineros la conocían como la Isla de San Nicolás, pues creían que allí reposaron brevemente las reliquias del santo antes de ser trasladadas a Bari.
+La isla de Gemiler se encuentra en una bahía entre Ölüdeniz y Kaya Köyü, a la que solo se puede llegar en barco, y la propia travesía ya marca el ambiente: agua turquesa, laderas cubiertas de pinos y, más adelante, la silueta de cúpulas derruidas que se alza entre la maleza. Los lugareños la llaman Gemiler Adası, y también se la conoce como la Isla de San Nicolás. Los arqueólogos creen que el santo fue enterrado primero aquí y que sus reliquias se trasladaron a Myra en la década de 650.
 
 ## Qué verás realmente
 
 La isla está deshabitada, y eso es precisamente lo que la hace sentir diferente de las ruinas que se visitan en autobús en otras partes de Turquía.
 
-Unos escalones de piedra ascienden entre pinos y matorral de tomillo, pasando junto a cuatro iglesias bizantinas en ruinas, cisternas y un pasaje de piedra techado que antiguamente usaban los peregrinos. En la cima, un mirador azotado por el viento se abre directamente hacia la bahía de Gemiler y las montañas que se alzan detrás de Ölüdeniz.
+Unos escalones de piedra ascienden entre pinos y matorral de tomillo, pasando junto a las ruinas de varias iglesias bizantinas, cisternas y un pasaje de piedra techado que antiguamente usaban los peregrinos. En la cima, un mirador azotado por el viento se abre directamente hacia la bahía de Gemiler y las montañas que se alzan detrás de Ölüdeniz.
 
 Cosas que buscar durante la subida:
 

@@ -92,7 +92,7 @@ faq:
       dance groups use it on summer evenings.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-12'
+updatedDate: '2027-01-02'
 ---
 
 Eight gravel paths run through the Hofgarten and all of them end at the same place. At the centre stands an open stone pavilion with arched sides and a copper-green dome. A bronze figure stands on top of the dome. That is the Dianatempel. The garden around it is laid out so that every route brings you here.
@@ -105,7 +105,7 @@ The Dianatempel dates from 1615. It was built when Duke Maximilian I had the Hof
 
 The bronze on the dome is a copy of the *Tellus Bavarica*, a figure representing Bavaria. The original is attributed to Hubert Gerhard and is kept inside the Residenz.
 
-Despite the name, the statue on top isn't Diana. The "Diana temple" name has stuck regardless, and locals use it without a second thought.
+The figure started out as a Diana. Gerhard made it around 1600 for a fountain in the Residenz, and it was turned into the *Tellus Bavarica* when it was set on the pavilion in 1615. The "Diana temple" name has stuck regardless, and locals use it without a second thought.
 
 ## What the dome does to sound
 

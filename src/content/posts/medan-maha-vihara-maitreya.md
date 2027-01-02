@@ -64,35 +64,21 @@ place:
 tags:
   - medan
   - historic site
-quickAnswer: >-
-  Maha Vihara Maitreya sits in the Cemara Asri housing estate on Medan's
-  northeast side, roughly 20-30 minutes from downtown by car or ride-hail app.
-  It's open daily 6am-8pm, and the calmest window is 7am-11am on weekdays or
-  7am-10am on weekends, well before the 9am-8pm weekend crowds build. Budget an
-  hour for the grounds and courtyard, longer if you eat at the vegetarian cafe.
+quickAnswer: Maha Vihara Maitreya sits in the Cemara Asri housing estate on Medan's northeast side, roughly 20-30 minutes from downtown by car or ride-hail app. It's open daily 6am-8pm, and the calmest window is 7am-11am on weekdays or 7am-9am on weekends, before the 9am-8pm weekend crowds build. Budget an hour for the grounds and courtyard, longer if you eat at the vegetarian cafe.
 faq:
   - q: How do I get to Maha Vihara Maitreya from central Medan?
-    a: >-
-      By car or ride-hail app (Gojek/Grab); it's roughly 20-30 minutes from
-      downtown Medan to the Cemara Asri estate, depending on traffic.
+    a: By car or ride-hail app (Gojek/Grab); it's roughly 20-30 minutes from downtown Medan to the Cemara Asri estate, depending on traffic.
   - q: What are the opening hours?
-    a: 'Daily, 6:00 AM to 8:00 PM, with no variation across the week.'
+    a: Daily, 6:00 AM to 8:00 PM, with no variation across the week.
   - q: When is it least crowded?
-    a: >-
-      Weekdays 7am-11am and weekends 7am-10am are the quietest windows. Weekends
-      from 9am to 8pm draw the heaviest crowds, so avoid that stretch if you
-      can.
+    a: Weekdays 7am-11am and weekends 7am-9am are the quietest windows. Weekends from 9am to 8pm draw the heaviest crowds, so avoid that stretch if you can.
   - q: How long should I plan to spend there?
-    a: >-
-      About an hour to walk the main hall, courtyards and gardens; longer if you
-      eat at the on-site vegetarian cafe.
+    a: About an hour to walk the main hall, courtyards and gardens; longer if you eat at the on-site vegetarian cafe.
   - q: Is there anywhere to eat nearby?
-    a: >-
-      Yes, the temple has its own vegetarian cafe on the grounds, useful since
-      options directly outside the gates are limited.
+    a: Yes, the temple has its own vegetarian cafe on the grounds, useful since options directly outside the gates are limited.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-23'
+updatedDate: '2027-01-02'
 ---
 ## What you're looking at
 

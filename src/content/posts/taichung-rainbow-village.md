@@ -62,13 +62,13 @@ faq:
     a: Ling Tung University's night market is a short trip away, and either Fengjia Night Market or the Taichung Metropolitan Opera House works well as a next stop if you're spending a half-day in the Nantun/Xitun area.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
 You round a corner off an ordinary residential street in Nantun District and the pavement itself turns into a canvas. Cartoon soldiers, owls with human faces, tigers, and planes in cobalt blue, mustard yellow, and fire-engine red climb up the low concrete walls of a row of squat single-story houses. This is Rainbow Village, and the story behind it is as disarming as the paint job: in the early 2010s this was one of hundreds of "military dependents' villages" built for Nationalist soldiers and their families after 1949, and it was slated for demolition once residents moved out.
 
-One holdout, a veteran in his nineties named Huang Yung-fu, started painting the walls of his own house out of boredom. Local university students noticed, campaigned to save it, and the city eventually preserved roughly a dozen houses as a public art site instead of bulldozing them.
+One holdout, a veteran in his eighties named Huang Yung-fu, started painting the walls of his own house out of boredom. Local university students noticed, campaigned to save it, and the city eventually preserved roughly a dozen houses as a public art site instead of bulldozing them.
 
 ## Getting there
 

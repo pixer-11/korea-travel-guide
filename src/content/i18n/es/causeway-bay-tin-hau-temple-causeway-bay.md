@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: causeway-bay-tin-hau-temple-causeway-bay
-srcHash: 'b43e614cf292'
+srcHash: 'be69e80ae350'
 title: 'Templo de Tin Hau: Guía de Viaje de Causeway Bay (4.0★)'
 description: 'El templo de Tin Hau está en Tin Hau Temple Road, a poca distancia a pie del bullicio comercial de Causeway Bay. 4.0★ (330 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El templo de Tin Hau está en Tin Hau Temple Road, a poca distancia a pie del bullicio comercial de Causeway Bay. El momento de mayor calma es entre las 9:00 y las 10:00, antes de que el humo del incienso se espese y lleguen los visitantes del fin de semana entre las 11:00 y las 15:00. Basta con 20-30 minutos, ya que se trata de un pequeño santuario de barrio y no de un gran complejo.
@@ -22,7 +22,7 @@ faq:
 
 Aquí se viene en busca de contraste, no de grandeza. Basta cruzar una pequeña puerta para dejar atrás las calles congestionadas de Causeway Bay y sentir que el ruido desaparece casi de inmediato.
 
-El templo en sí es modesto: un edificio de dos salas con siglos de antigüedad, dedicado a Tin Hau, la diosa taoísta del mar. Las comunidades pesqueras rendían culto aquí cuando este tramo de Causeway Bay todavía era costa, mucho antes de que la recuperación de tierras hiciera retroceder el agua y se levantaran los rascacielos.
+El templo en sí es modesto: un edificio de dos salas de 1868, dedicado a Tin Hau, la diosa taoísta del mar. Las comunidades pesqueras rendían culto aquí cuando este tramo de Causeway Bay todavía era costa, mucho antes de que la recuperación de tierras hiciera retroceder el agua y se levantaran los rascacielos.
 
 De los aleros cuelgan farolillos rojos. Del techo penden espirales de incienso tan gruesas como platos de mesa, que arden lentamente durante días y dejan caer la ceniza en volutas perezosas.
 

@@ -59,7 +59,7 @@ faq:
     a: Teatro Independencia and the Park Hyatt (the former Plaza Hotel) face the square, and the Museo Municipal de Arte Moderno is underneath it. The pedestrian cafés of Paseo Sarmiento start at the east edge.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A city rebuilt around one square
@@ -75,7 +75,7 @@ The semicircular fountain sits at the centre. Benches line the paths, and vendor
 The plaza has several layers to it. Look for:
 
 - **Museo Municipal de Arte Moderno**, built below the plaza itself. Look for the entrance set into the ground.
-- **Teatro Independencia**, the city's old theatre, on the Espejo side.
+- **Teatro Independencia**, the city's old theatre, on the Chile side.
 - **The Park Hyatt**, in the restored former Plaza Hotel, facing the square on Chile.
 - **The craft fair**, with artisan stalls along the paths, mainly at weekends.
 - **Paseo Sarmiento**, the pedestrian street of cafés that runs east from the plaza toward Avenida San Martín.

@@ -52,6 +52,7 @@ faq:
     a: Rabati Castle is right above it. The Vardzia cave monastery is about an hour and a half south, and Sapara Monastery is around 12 km southeast of town.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## A table under the castle
@@ -62,7 +63,7 @@ The castle is the reason most people come to Akhaltsikhe. Old Rabati is where yo
 
 ## The fortress next door
 
-Rabati is one of the most unusual sights in Georgia. The fortress began as the seat of the Jakeli family, the atabegs who ruled Samtskhe in the Middle Ages. From the late 16th century it was an Ottoman provincial centre, until Russian forces took it in 1828.
+Rabati is one of the most unusual sights in Georgia. The fortress dates from the 9th century, when it was called Lomsia. It later became the seat of the Jakeli family, the atabegs who ruled Samtskhe in the Middle Ages. From the late 16th century it was an Ottoman provincial centre, until Russian forces took it in 1828.
 
 That layered past shows in the buildings. Inside the walls you'll find:
 

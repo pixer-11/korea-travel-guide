@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: aswan-old-cataract-aswan
-srcHash: '9e0f06cb12de'
+srcHash: '2bd57a49052f'
 title: 'Old Cataract: guía de viaje de Asuán (4.9★)'
 description: En el extremo sur de la Corniche de Asuán, sobre la calle Abtal Al Tahrir, se alza el Old Cataract, un palacio victoriano convertido en hotel cuya terraza mira de frente a la isla Elefantina, al otro lado del Nilo. Con 4.9★ (9,951 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: En el extremo sur de la Corniche de Asuán, sobre la calle Abtal Al Tahrir, se alza el Old Cataract, un palacio victoriano convertido en hotel cuya terraza mira de frente a la isla Elefantina, al otro lado del Nilo. Conviene reservar habitación o mesa en la terraza con mucha antelación y llegar a última hora de la tarde, cuando el sol se oculta tras las dunas de la orilla occidental.
@@ -20,7 +20,7 @@ faq:
 
 ## Un palacio sobre la Primera Catarata
 
-El nombre del hotel procede del río que corre a sus pies. En este punto, el Nilo rompe contra los bloques de granito de la Primera Catarata, que en tiempos de los faraones marcaba la frontera sur de Egipto. Fue la compañía de Thomas Cook la que lo inauguró en 1899 para acoger a los viajeros victorianos que remontaban el río en vapor durante el invierno.
+El nombre del hotel procede del río que corre a sus pies. En este punto, el Nilo rompe contra los bloques de granito de la Primera Catarata, que en tiempos de los faraones marcaba la frontera sur de Egipto. Fue la compañía de Thomas Cook la que lo construyó en 1899 para acoger a los viajeros victorianos que remontaban el río en vapor durante el invierno.
 
 Se trata de un alargado edificio victoriano de color terracota, levantado sobre un promontorio rocoso. Desde su terraza, orientada al oeste, la vista pasa por encima de las falucas y alcanza la isla Elefantina y las dunas que hay detrás. Agatha Christie se alojó aquí y el hotel sale en *Muerte en el Nilo*, un vínculo literario que explica en buena medida la gran afluencia de visitantes.
 
@@ -58,4 +58,4 @@ Gracias a su ubicación, gran parte de Asuán queda al alcance nada más salir p
 - **Mausoleo del Aga Khan:** se divisa en la colina de la orilla occidental, justo enfrente de la terraza.
 - **Templo de Filae:** se accede en lancha desde Shellal, al sur de la ciudad, pasada la antigua presa de Asuán.
 
-Para la terraza bastan una o dos horas. Si pasa la noche aquí, el hotel puede servirle de base durante dos o tres días para recorrer los lugares mencionados. La temporada clásica abarca los meses más frescos, de octubre a abril, igual que para los viajeros de los vapores en 1899.
+Para la terraza bastan una o dos horas. Si pasa la noche aquí, el hotel puede servirle de base durante dos o tres días para recorrer los lugares mencionados. La temporada clásica abarca los meses más frescos, de octubre a abril, igual que para los viajeros de los vapores hacia 1900.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nape-templo-de-kun-iam
-srcHash: 'b5ccf3057c45'
+srcHash: 'ef3bcfee4f54'
 title: 'Templo de Kun Iam: guía de viaje de la península de Macao (4.5★)'
 description: En la Avenida do Coronel Mesquita, dentro de la zona de Mong Ha de la península de Macao, se alza el Templo de Kun Iam, un templo budista de la época Ming dedicado a la diosa de la Misericordia. Con una valoración de 4.5★ (357 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: El Templo de Kun Iam es un templo budista de la época Ming dedicado a la diosa de la Misericordia. Se encuentra en la Avenida do Coronel Mesquita, en la zona de Mong Ha de la península de Macao. Consta de tres salas alineadas y de un jardín trasero a la sombra de los banianos, donde se conserva la mesa de piedra sobre la que se firmó el Tratado de Wangxia en 1844. Abre todos los días de 7 de la mañana a 4 de la tarde. Lo ideal es ir entre las 7 y las 9 de la mañana los días laborables, o entre las 7 y las 8 los fines de semana. Conviene evitar los fines de semana de 10 de la mañana a 3 de la tarde, que es cuando más gente hay.
@@ -37,7 +37,7 @@ No mire solo a su alrededor: alce también la vista. Entre los farolillos, la ma
 
 ## El jardín y la mesa del tratado
 
-Detrás de las salas se extiende un jardín escalonado. Los banianos brotan de la roca y trepan por los muros, y sus raíces aéreas cuelgan sobre los senderos. Dos de estos árboles crecieron hasta entrelazarse. Se los conoce como el Árbol de los Enamorados, y antaño las parejas acudían a ellos para pedir un amor duradero.
+Detrás de las salas se extiende un jardín escalonado. Los banianos brotan de la roca y trepan por los muros, y sus raíces aéreas cuelgan sobre los senderos. Cuatro de los más viejos crecieron con las ramas entrelazadas. Se los conoce como el Árbol de los Enamorados, y antaño las parejas acudían a ellos para pedir un amor duradero.
 
 En el jardín se conservan también una mesa redonda de granito y sus taburetes. Sobre esta mesa firmaron en 1844 el virrey Qiying y el enviado estadounidense Caleb Cushing el Tratado de Wangxia, primer tratado entre China y los Estados Unidos. Para un hecho de tanta trascendencia, el objeto es de lo más sencillo, y resulta fácil pasar a su lado sin reparar en él.
 

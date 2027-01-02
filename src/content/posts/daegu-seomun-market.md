@@ -85,12 +85,12 @@ faq:
     a: Yes, it sits right beside Yangnyeongsi, Daegu's historic herbal medicine market, and the two blend together at the edges, so a single visit can easily cover both.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 Seomun Market doesn't announce itself with a single gate or a photogenic archway. It spreads across several linked buildings and open lanes in Jung-gu, Daegu, and the scale only becomes clear once you're inside a row of stalls and realize the row keeps going for another hundred meters.
 
-This is one of Korea's three largest traditional markets, and it has operated in some form on this site since the Joseon dynasty, when Daegu was a hub for the silk and textile trade. That history still shows: whole sections are devoted to fabric, bedding, and hanbok material, sold by vendors who've clearly done this for decades.
+This is one of Korea's three largest traditional markets. It grew out of a market of the Joseon dynasty, when Daegu was a hub for the silk and textile trade, and moved to this site in 1920. That history still shows: whole sections are devoted to fabric, bedding, and hanbok material, sold by vendors who've clearly done this for decades.
 
 ## Finding your way through the sections
 

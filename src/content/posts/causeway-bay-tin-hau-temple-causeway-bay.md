@@ -66,7 +66,7 @@ updatedDate: '2027-01-02'
 
 You come here for contrast, not scale. Step off Causeway Bay's traffic-choked streets and through a small gate, and the noise drops away almost immediately.
 
-The temple itself is modest, a two-hall building dating back centuries, dedicated to Tin Hau, the Taoist goddess of the sea. Fishing communities once worshipped here when this stretch of Causeway Bay was still shoreline, long before land reclamation pushed the water back and the skyscrapers rose.
+The temple itself is modest, a two-hall building from 1868, dedicated to Tin Hau, the Taoist goddess of the sea. Fishing communities once worshipped here when this stretch of Causeway Bay was still shoreline, long before land reclamation pushed the water back and the skyscrapers rose.
 
 Red lanterns hang from the eaves. Coils of incense, thick as dinner plates, spiral from the ceiling and burn slowly for days, dropping ash in lazy curls.
 

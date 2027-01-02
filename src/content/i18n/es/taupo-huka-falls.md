@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taupo-huka-falls
-srcHash: '2d032e79cbda'
+srcHash: 'bcfe3778d4db'
 title: 'Cataratas Huka: guía de viaje de Taupō (4.8★)'
 description: 'Las cataratas Huka (Huka Falls) se encuentran en Wairakei, muy cerca de Taupō por el norte. Una pasarela atraviesa el desfiladero en el que se estrecha el río Waikato, que precipita hasta 220.000 litros de agua por segundo. Valoración de 4.8★ (13,106 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Las cataratas Huka (Huka Falls) se encuentran en Wairakei, muy cerca de Taupō por el norte. Una pasarela atraviesa el desfiladero en el que se estrecha el río Waikato, que precipita hasta 220.000 litros de agua por segundo. Desde el aparcamiento bastan entre 30 y 45 minutos para recorrerlas. También puede llegar a pie por la orilla del río desde Spa Thermal Park. Conviene ir temprano, antes de que lleguen los autocares turísticos.
@@ -20,7 +20,7 @@ faq:
 
 ## Un río caudaloso encajonado en una grieta
 
-Aguas arriba, el Waikato discurre ancho y tranquilo. De pronto alcanza un desfiladero de roca volcánica dura de unos 15 metros de anchura. Toda esa masa de agua se precipita a la vez por la abertura y, a lo largo de unos cientos de metros, se convierte en un canal blanco y estremecido, hasta que cae unos 11 metros a la poza inferior.
+Aguas arriba, el Waikato discurre ancho y tranquilo. De pronto alcanza un desfiladero de unos 15 metros de anchura. Toda esa masa de agua se precipita a la vez por la abertura y, a lo largo de unos cientos de metros, se convierte en un canal blanco y estremecido, hasta que cae unos 11 metros a la poza inferior.
 
 El agua es de un intenso color verde azulado. No se trata de ningún filtro fotográfico: procede del lago Taupō y es tan transparente que su color se aprecia incluso bajo la espuma. El nombre viene de la palabra maorí *hukanui*, que significa «gran masa de rocío». Basta con asomarse a los miradores para comprenderlo.
 

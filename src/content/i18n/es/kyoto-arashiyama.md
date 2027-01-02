@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kyoto-arashiyama
-srcHash: '58c1a01d3ac8'
+srcHash: '73d9a2d258b6'
 title: 'Arashiyama: guía de viaje de Kioto (4.5★)'
 description: 'Arashiyama, en el oeste de Kioto, se extiende por los distritos de Ukyo y Nishikyo y es famoso por el bosque de bambú de Sagano, el templo Tenryu-ji, el puente Togetsukyo y los macacos en libertad del parque de monos de Iwatayama. 4.5★ (7,771 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el oeste de Kioto, Arashiyama se extiende por los distritos de Ukyo y Nishikyo y es famoso por el bosque de bambú de Sagano, el templo Tenryu-ji, el puente Togetsukyo y los macacos en libertad del parque de monos de Iwatayama. Figura entre los lugares más concurridos de la ciudad, por lo que conviene ir a primera hora de la mañana y, a ser posible, entre semana. El recorrido principal requiere media jornada; si se suman los templos del norte o una excursión por el río, hará falta el día entero.
@@ -20,7 +20,7 @@ faq:
 
 ## Donde Kioto se encuentra con las montañas
 
-Aquí la ciudad se acaba sin más. En la otra orilla del río Katsura se alzan de golpe unas colinas bajas cubiertas de bosque, y hacia ellas se tiende el largo puente Togetsukyo con su barandilla de madera. Aguas arriba del puente Togetsukyo, el río recibe el nombre de Hozu y, aguas abajo, el de Oi. Junto a la orilla hay barcas de remos amarradas, y en la cabecera del puente aguardan los conductores de rickshaw.
+Aquí la ciudad se acaba sin más. En la otra orilla del río Katsura se alzan de golpe unas colinas bajas cubiertas de bosque, y hacia ellas se tiende el largo puente Togetsukyo con su barandilla de madera. Aguas arriba del puente Togetsukyo, el río recibe el nombre de Oi y, aguas abajo, el de Katsura. Junto a la orilla hay barcas de remos amarradas, y en la cabecera del puente aguardan los conductores de rickshaw.
 
 Arashiyama se extiende por ambas márgenes del río, en los distritos de Ukyo y Nishikyo de Kioto. En la orilla norte, Sagano, se concentran el bosque de bambú y la mayoría de los templos, mientras que la orilla sur asciende hacia las colinas de Iwatayama. Cuente con encontrar gente desde el primer momento: es uno de los rincones más visitados de Kioto y nadie lo confundiría con un secreto.
 

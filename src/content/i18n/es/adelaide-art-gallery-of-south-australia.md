@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: adelaide-art-gallery-of-south-australia
-srcHash: '7b5a5001f382'
+srcHash: '1dfa485bd9dd'
 title: 'Galería de Arte de Australia Meridional: guía de viaje de Adelaida (4.7★)'
 description: 'En el 490 de North Terrace, en pleno centro de Adelaida, la Galería de Arte de Australia Meridional (Art Gallery of South Australia) comparte manzana con el Museo de Australia Meridional y queda a pocos pasos del Jardín Botánico. Valoración de 4.7★ (4,645 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Galería de Arte de Australia Meridional (Art Gallery of South Australia) se encuentra en el 490 de North Terrace, en el centro de Adelaida. Tiene al lado el Museo de Australia Meridional (South Australian Museum), y el Jardín Botánico queda a un corto paseo. Abre todos los días de 10am–5pm. Las franjas más tranquilas suelen ser de 10am–11am y de 4pm–5pm, así que conviene evitar los fines de semana entre las 12pm y las 3pm. Para recorrer las colecciones australiana y aborigen, calcule entre dos y tres horas.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Galería de Arte de Australia Meridional?
     a: Según las previsiones de BestTime, las horas de menor afluencia son de 10am–11am y de 4pm–5pm, tanto entre semana como en fin de semana. Es mejor no ir los fines de semana entre las 12pm y las 3pm, que es cuando suele haber más gente.
   - q: ¿Cómo se llega a la Galería de Arte de Australia Meridional?
-    a: La galería está en el 490 de North Terrace, a unos diez minutos a pie al norte de Rundle Mall. El tranvía urbano, que es gratuito, recorre North Terrace, y la estación de ferrocarril de Adelaida (Adelaide Railway Station) queda a unos cinco minutos andando hacia el oeste.
+    a: La galería está en el 490 de North Terrace, a unos diez minutos a pie al norte de Rundle Mall. El tranvía urbano, que es gratuito, recorre North Terrace, y la estación de ferrocarril de Adelaida (Adelaide Railway Station) queda a unos diez minutos andando hacia el oeste.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para ver con calma las colecciones australiana y aborigen hacen falta entre dos y tres horas. Si hay alguna exposición temporal o se celebra Tarnanthi, reserve algo más de tiempo.
   - q: ¿Cuál es el horario de apertura?
@@ -51,7 +51,7 @@ La galería se sitúa en el centro de la ciudad, de modo que se llega cómodamen
 
 - **A pie desde Rundle Mall:** suba hacia el norte por Pulteney Street o atraviese las galerías comerciales hasta North Terrace; son unos diez minutos.
 - **En tranvía:** la línea de North Terrace recorre el bulevar justo delante de la galería, y los trayectos en tranvía por el centro son gratuitos.
-- **En tren:** la estación de ferrocarril de Adelaida (Adelaide Railway Station) está en el extremo occidental de North Terrace. Desde allí, un paseo llano de unos cinco minutos hacia el este le llevará hasta la galería, pasando por delante del Parlamento y de la Biblioteca Estatal.
+- **En tren:** la estación de ferrocarril de Adelaida (Adelaide Railway Station) está en el extremo occidental de North Terrace. Desde allí, un paseo llano de unos diez minutos hacia el este le llevará hasta la galería, pasando por delante del Parlamento y de la Biblioteca Estatal.
 - **En autobús:** la línea circular gratuita City Connector tiene paradas en North Terrace.
 
 El coche es la opción menos práctica. En las calles cercanas apenas hay sitio y el aparcamiento es de pago, así que lo más realista es dejar el vehículo en alguno de los aparcamientos del centro.

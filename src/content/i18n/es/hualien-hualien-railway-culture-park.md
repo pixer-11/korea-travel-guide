@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hualien-hualien-railway-culture-park
-srcHash: '04f787cfa6c9'
+srcHash: 'b21a2c76ab78'
 title: 'Parque Cultural Ferroviario de Hualien: Guía de viaje'
 description: El Parque Cultural Ferroviario de Hualien (Hualien Railway Culture Park) es un conjunto de edificios administrativos ferroviarios y patios de talleres de la era japonesa de 1932, restaurados, en la ciudad de Hualien, a poca distancia a pie o en bicicleta del casco antiguo, cerca del Parque Nan Bin (Nan Bin Park).
 quickAnswer: El Parque Cultural Ferroviario de Hualien (Hualien Railway Culture Park) es un conjunto de edificios administrativos ferroviarios y patios de talleres de la era japonesa de 1932, restaurados, en la ciudad de Hualien, a poca distancia a pie o en bicicleta del casco antiguo, cerca del Parque Nan Bin (Nan Bin Park). Dedícale entre 45 y 90 minutos para recorrer los bajos dormitorios de madera, los talleres de maquinaria y los terrenos del patio ferroviario; caminar por las áreas exteriores es gratis, aunque hay algunas salas de exhibición interiores. Ve a media tarde para disfrutar de una luz más suave y menos multitudes, y combínalo con un paseo hasta el cercano mercado nocturno o el paseo marítimo.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Mucho antes de que Hualien se convirtiera en el punto de partida para las excursiones de un día a la Garganta de Taroko (Taroko Gorge), este tramo de la calle Zhongshan (Zhongshan Road) era el centro neurálgico de la línea de vía angosta del Puerto de Hualien, el ferrocarril que transportaba mármol, azúcar y pasajeros a lo largo de la costa este de Taiwán.
+Mucho antes de que Hualien se convirtiera en el punto de partida para las excursiones de un día a la Garganta de Taroko (Taroko Gorge), este tramo de la calle Zhongshan (Zhongshan Road) era el centro neurálgico de la línea de Taitung, de vía angosta, el ferrocarril que transportaba mármol, azúcar y pasajeros a lo largo de la costa este de Taiwán.
 
 El Parque Cultural Ferroviario conserva casi intacto el complejo del depósito de 1932: bajos dormitorios de madera con aleros profundos, un taller de maquinaria de ladrillo rojo, mesas giratorias oxidadas y ramales de vía medio cubiertos por la hierba. Aquí no se viene en busca de un único punto imponente, sino por la textura acumulada del lugar: la manera en que la luz de la tarde se cuela a través de las celosías de madera sobre los tablones de piso desgastados, el olor a madera vieja y aceite de máquina que aún impregna los talleres, el silencioso crujido de tus propios pasos sobre la grava donde alguna vez descansaban las locomotoras de vapor.
 

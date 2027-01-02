@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pisac-parque-arqueologico-pisac
-srcHash: '38be2ceec2b7'
+srcHash: '514da5d30f1c'
 title: 'Parque Arqueológico de Pisac: guía de viaje (4.8★)'
 description: En la cresta que domina el pueblo de Pisac, en el Valle Sagrado del Perú, el Parque Arqueológico de Pisac reúne andenes, templos y un cementerio excavado en el acantilado, todo ello a gran altura sobre el río Urubamba. Con una valoración de 4.8★ (10,264 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: Justo encima del pueblo de Pisac, en el Valle Sagrado del Perú, se extiende por la ladera de la montaña el Parque Arqueológico de Pisac. Sus andenes incas, sus templos y su cementerio en el acantilado dominan desde lo alto el río Urubamba. El sitio recibe muchísimos visitantes, así que suba en taxi desde el pueblo a primera hora, antes de que lleguen las excursiones de un día desde Cusco, y termine la visita hacia las 4:30pm como muy tarde. Calcule entre 2 y 3 horas y regrese a pie por el sendero que baja hasta el mercado.
@@ -18,7 +18,7 @@ faq:
     a: El acceso está incluido en el Boleto Turístico del Cusco, que también da entrada a Ollantaytambo, Chinchero y Moray. Las modalidades y precios vigentes se publican en los canales oficiales de venta del boleto turístico de Cusco y en las taquillas. No olvide llevar el pasaporte.
 ---
 
-Desde la plaza de Pisac, basta con alzar la vista. Esos escalones verdes que trepan por la montaña detrás de los puestos del mercado son andenes agrícolas incas, y por encima de ellos, a lo largo de la cresta, se reparten las ruinas. El Parque Arqueológico de Pisac es, de hecho, el principal motivo por el que la mayoría de los viajeros llega a este pueblo.
+Desde la plaza de Pisac, basta con alzar la vista. Esos escalones verdes que trepan por la montaña detrás del pueblo son andenes agrícolas incas, y por encima de ellos, a lo largo de la cresta, se reparten las ruinas. El Parque Arqueológico de Pisac es, de hecho, el principal motivo por el que la mayoría de los viajeros llega a este pueblo.
 
 Figura entre los sitios incas mejor valorados de la región de Cusco, y la cantidad de gente que lo visita está a la altura de esa fama. Así que no venga buscando soledad. Venga, en cambio, con un plan claro sobre la hora de llegada y el sentido del recorrido.
 
@@ -85,6 +85,6 @@ Cuente con 2–3 horas para los sectores altos y la bajada. Si tiene previsto pa
 
 ## Bajada al mercado y siguientes etapas
 
-El sendero termina de nuevo en el pueblo de Pisac, a poca distancia del mercado artesanal que rodea la plaza principal. Abre a diario, pero alcanza su máximo esplendor en los días de mercado tradicional, sobre todo el domingo, cuando los tejidos, la cerámica y los productos del campo desbordan la plaza.
+El sendero termina de nuevo en el pueblo de Pisac, a poca distancia del mercado artesanal, situado junto a la plaza principal. Abre a diario, pero alcanza su máximo esplendor en los días de mercado tradicionales: martes, jueves y domingo.
 
 Pisac es la primera parada natural de un circuito por el Valle Sagrado. Desde aquí, la carretera sigue el curso del río y pasa por Calca y Urubamba hasta llegar a Ollantaytambo, donde otro conjunto de andenes incas asciende por encima del pueblo. Ese sitio también está incluido en su Boleto Turístico. Ya de regreso hacia Cusco, en la meseta alta, le esperan Chinchero y Moray.

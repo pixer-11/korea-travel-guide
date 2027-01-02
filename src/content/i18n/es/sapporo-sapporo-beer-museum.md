@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sapporo-sapporo-beer-museum
-srcHash: '7781e511d4c1'
+srcHash: '6ecf3c7ec2b4'
 title: 'Museo de la Cerveza Sapporo: Guía de viaje (4.3★)'
 description: 'El Museo de la Cerveza Sapporo, en el distrito de Higashi Ward, en Sapporo, es el único museo de la cerveza de Japón y ocupa una fábrica de ladrillo rojo construida en 1890 dentro del Parque Sapporo Garden. 4.3★ (19.156 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: El Museo de la Cerveza Sapporo, en el distrito de Higashi Ward, en Sapporo, es el único museo de la cerveza de Japón y ocupa una fábrica de ladrillo rojo construida en 1890 dentro del Parque Sapporo Garden. El museo abre de 11:00 a 18:00, con último ingreso a las 17:30, y cierra durante las fiestas de Año Nuevo. A partir de la edad de ingreso a la secundaria, se necesita una entrada para la visita autoguiada. Es muy popular entre los grupos turísticos, así que conviene llegar justo a la apertura o a última hora de la tarde para evitar las aglomeraciones.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Es gratuita la entrada al Museo de la Cerveza Sapporo?
     a: No. Desde julio de 2026, se necesita una entrada para visitar las salas de exposición a partir de la edad de ingreso a la secundaria. Las visitas guiadas y las catas en el salón independiente se pagan aparte.
   - q: ¿Cómo se llega al Museo de la Cerveza Sapporo desde la estación de Sapporo?
-    a: Se llega caminando en unos 10-15 minutos desde el lado este de la estación JR de Sapporo, o bien, si prefiere no caminar, puede tomar un autobús desde la estación hasta Sapporo Beer Garden.
+    a: Tome un autobús desde la estación de Sapporo hasta la parada Sapporo Beer Garden. A pie, las estaciones más cercanas son JR Naebo (unos 8 minutos desde la salida norte) y Higashi-Kuyakusho-mae, de la línea de metro Toho (unos 10 minutos desde la salida 4). Desde la propia estación de Sapporo se tarda más de 20 minutos andando.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
     a: Calcule unos 45-60 minutos para recorrer las exposiciones por cuenta propia, más un tiempo adicional si hace una cata. En total, dos horas suelen ser suficientes para la mayoría de las visitas.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
@@ -24,7 +24,7 @@ Se viene aquí más por la historia que por el brillo de una tienda de museo. La
 
 ## Cómo llegar y ubicarse
 
-El museo se encuentra en 9-chōme-1-1 Kita 7 Jōhigashi, a unos 10-15 minutos a pie del lado este de la estación JR de Sapporo (JR Sapporo Station). Si prefiere no caminar, puede tomar un autobús desde la estación JR de Sapporo hasta la parada Sapporo Beer Garden o hacer el breve trayecto en taxi.
+El museo se encuentra en 9-chōme-1-1 Kita 7 Jōhigashi, a unos 8 minutos a pie de la salida norte de la estación JR de Naebo. Si prefiere no caminar, puede tomar un autobús desde la estación JR de Sapporo hasta la parada Sapporo Beer Garden o hacer el breve trayecto en taxi.
 
 Busque la chimenea de ladrillo, visible desde varias cuadras de distancia: es el punto de referencia más fácil de identificar. El museo está dentro del Parque Sapporo Garden (Sapporo Garden Park), por lo que hay espacios verdes para pasear antes o después de la visita.
 

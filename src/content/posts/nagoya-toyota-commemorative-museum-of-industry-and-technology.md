@@ -76,11 +76,11 @@ faq:
     a: Noritake Garden, the ceramics maker's former factory site turned public park, is an easy walk away and makes a good pairing for a half-day out in Nishi Ward.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
-This isn't a car showroom with shiny concept vehicles under spotlights. It's a working history lesson, housed in the actual red-brick factory where Sakichi Toyoda built automatic looms before his son Kiichiro pivoted the family business into cars.
+This isn't a car showroom with shiny concept vehicles under spotlights. It's a working history lesson, housed in the red-brick Toyoda Automatic Weaving Mill that Sakichi Toyoda set up before his son Kiichiro pivoted the family business into cars.
 
 You come for the machines themselves—dozens of them, still running. Staff demonstrate century-old power looms clattering at full speed, shuttles snapping back and forth so fast you flinch the first time. The noise, the oil smell, the vibration in the floorboards. This is industrial heritage you feel, not just read about.
 

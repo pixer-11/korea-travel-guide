@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: central-man-mo-temple
-srcHash: '0092a6f05426'
+srcHash: 'a23872a37f91'
 title: 'Templo Man Mo: guía de viaje de Sheung Wan (4,3★)'
 description: 'El templo Man Mo, en Hollywood Road, en Sheung Wan, suele abrir de 8:00 a 18:00. El momento más tranquilo para visitarlo es de 8:00 a 9:00 los fines de semana o prácticamente a cualquier hora entre semana, ya que los sábados y domingos se llena rápido entre las 11:00 y las 16:00. 4,3★ (7.314 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El templo Man Mo, en Hollywood Road, en Sheung Wan, suele abrir de 8:00 a 18:00. El momento más tranquilo para visitarlo es de 8:00 a 9:00 los fines de semana o prácticamente a cualquier hora entre semana, ya que los sábados y domingos se llena rápido entre las 11:00 y las 16:00. Conviene reservar entre 20 y 30 minutos para contemplar las espirales de incienso y los dos altares dedicados a Man (la literatura) y Mo (la guerra). La entrada es gratuita, aunque es habitual dejar un pequeño donativo.
@@ -28,7 +28,7 @@ Construido en la década de 1840, es uno de los templos más antiguos y con más
 
 ## Qué se puede ver en el interior
 
-La distribución es sencilla: tres salas conectadas, un patio y, a la entrada, dos ciervos de bronce que, según se dice, simbolizan la longevidad.
+La distribución es sencilla: tres edificios contiguos, separados por dos callejones, y, a la entrada, dos ciervos de bronce que, según se dice, simbolizan la longevidad.
 
 Al recorrerlo, conviene fijarse en estos detalles:
 

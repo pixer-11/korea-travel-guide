@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: kokand-palace-of-khudayar-khan
-srcHash: '803be713a37f'
+srcHash: 'b3bb32bc8d0e'
 title: 'Palacio de Khudáyár Khán: guía de viaje de Kokand (4.7★)'
-description: 'El Palacio de Khudáyár Khán, en el número 2 de la calle Istiqlol de Kokand, abre todos los días de 9am a 10pm y rara vez está lleno de gente: ve entre semana de 9am a 11am o en fines de semana por la mañana antes del mediodía para ver con calma sus patios de azulejos. 4.7★ (987 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El Palacio de Khudáyár Khán, en el número 2 de la calle Istiqlol de Kokand, abre todos los días de 9am a 10pm y rara vez está lleno de gente: ve entre semana de 9am a 11am o en fines de semana por la mañana antes del mediodía para ver con calma sus patios de azulejos. Calcula entre 60 y 90 minutos para recorrer las salas que se conservan y las exhibiciones del museo. Es un complemento fácil para un viaje al Valle de Fergana y todavía pasa bastante desapercibido para la mayoría de los turistas.'
+description: 'El Palacio de Khudáyár Khán, en el número 2 de la calle Istiqlol de Kokand, abre todos los días de 9am a 10pm y rara vez está lleno de gente: ve de 9am a 11am, entre semana o en fin de semana, para ver con calma sus patios de azulejos. 4.7★ (987 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: 'El Palacio de Khudáyár Khán, en el número 2 de la calle Istiqlol de Kokand, abre todos los días de 9am a 10pm y rara vez está lleno de gente: ve de 9am a 11am, entre semana o en fin de semana, para ver con calma sus patios de azulejos. Calcula entre 60 y 90 minutos para recorrer las salas que se conservan y las exhibiciones del museo. Es un complemento fácil para un viaje al Valle de Fergana y todavía pasa bastante desapercibido para la mayoría de los turistas.'
 faq:
   - q: ¿Cuál es el horario de apertura?
     a: El palacio abre todos los días de 9:00 a 22:00, sin día de cierre semanal.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Entre semana, de 9am a 11am, es cuando hay más calma; las mañanas de fin de semana antes del mediodía son la segunda mejor opción. Evita los fines de semana después de las 11am, cuando la afluencia aumenta hasta el anochecer.
+    a: Entre semana, de 9am a 11am, es cuando hay más calma; las mañanas de fin de semana antes de las 11am son la segunda mejor opción. Evita los fines de semana después de las 11am, cuando la afluencia aumenta hasta el anochecer.
   - q: ¿Cuánto tiempo debería planear pasar allí?
     a: La mayoría de los visitantes necesita entre 60 y 90 minutos para recorrer el patio, visitar las salas que se conservan y ver las exhibiciones del museo.
   - q: ¿Cómo llego a Kokand desde Tashkent?
@@ -45,8 +45,8 @@ Combina la visita con la cercana Mezquita Jami y el mausoleo de Modari Khan, amb
 El palacio abre todos los días de 9am a 10pm, así que no hay necesidad de llegar al amanecer. Aun así, el horario elegido sigue marcando la experiencia.
 
 - Entre semana, de 9am a 11am: el momento más tranquilo, con los patios casi para ti solo
-- Mañanas de fin de semana, de 9am a 12pm: todavía hay calma, una buena opción de respaldo si solo estás de paso un sábado o domingo
-- Fines de semana, de 12pm a 10pm: la franja de mayor afluencia, con familias locales y grupos turísticos llenando el patio
+- Mañanas de fin de semana, de 9am a 11am: todavía hay calma, una buena opción de respaldo si solo estás de paso un sábado o domingo
+- Fines de semana, de 11am a 10pm: la franja de mayor afluencia, con familias locales y grupos turísticos llenando el patio
 
 Si vas el fin de semana, procura ir por la mañana, antes de que se llene el patio.
 

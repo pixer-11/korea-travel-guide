@@ -72,7 +72,7 @@ faq:
     a: Most visitors spend 20-30 minutes taking in the two main altars, the incense spirals, and the antique sedan chairs.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -84,7 +84,7 @@ Built in the 1840s, this is one of Hong Kong Island's oldest and most atmospheri
 
 ## What you'll see inside
 
-The layout is simple: three connected halls, a courtyard, and two brass deer statues at the entrance said to symbolize longevity.
+The layout is simple: three buildings side by side with two narrow lanes between them, and two brass deer statues at the entrance said to symbolize longevity.
 
 Look for these details as you move through:
 

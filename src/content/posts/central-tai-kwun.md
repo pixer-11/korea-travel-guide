@@ -75,10 +75,10 @@ faq:
   - q: How long should I spend at Tai Kwun?
     a: Plan on two to three hours to see the Parade Ground, a couple of exhibitions, and the cellblocks, plus time for a coffee or drink.
   - q: What's nearby if I want to extend the visit?
-    a: Upper Lascar Row (Cat Street) antique market and PMQ design center are both about a five-minute walk away, making an easy combined Central heritage route.
+    a: PMQ design center is about a five-minute walk away and the Upper Lascar Row (Cat Street) antique market about ten, making an easy combined Central heritage route.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -129,5 +129,5 @@ Tai Kwun is genuinely one of Central's most-visited sites now, not a hidden find
 - **Skip the ticket line myth**: general entry to the heritage buildings and Parade Ground is free, only special exhibitions occasionally charge, so check signage at the entrance rather than assuming you need a ticket.
 - **Enter from Old Bailey Street**: it's quieter and less steep than the Hollywood Road stairs most tourists use.
 - **Common mistake**: people treat Tai Kwun as a quick photo stop and miss the cellblocks and prison history exhibits tucked in the side wings. These are the parts that actually explain what the site was.
-- **Combine your trip**: it's a five-minute walk to the antique shops of Upper Lascar Row (Cat Street) and to PMQ, making a natural half-day loop through Central's heritage sites.
+- **Combine your trip**: it's about five minutes on foot to PMQ and ten to the antique shops of Upper Lascar Row (Cat Street), making a natural half-day loop through Central's heritage sites.
 

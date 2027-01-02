@@ -43,7 +43,7 @@ tags:
 quickAnswer: The Tsim Sha Tsui Promenade is the waterfront path along Victoria Harbour, facing the Hong Kong Island skyline. It's free, open 24 hours, and calmest in the early morning before the tour buses arrive. Come for the view, the Avenue of Stars, and the towers lighting up after sunset, but stroll it any time for cooler air and open sky, both rare in this dense city.
 faq:
   - q: How do I get to Tsim Sha Tsui Promenade?
-    a: Take the MTR to East Tsim Sha Tsui Station (Tuen Ma Line, Exit J or L) or Tsim Sha Tsui Station (Tsuen Wan Line, Exit L6), both a short walk from the waterfront. The Star Ferry from Central also lands nearby.
+    a: Take the MTR to East Tsim Sha Tsui Station (Tuen Ma Line, Exit J or L6) or Tsim Sha Tsui Station (Tsuen Wan Line, Exit E), both a short walk from the waterfront. The Star Ferry from Central also lands nearby.
   - q: Is there an entrance fee?
     a: No, the promenade is free and open 24 hours every day, with no tickets or gates.
   - q: When is the quietest time to visit?
@@ -54,7 +54,7 @@ faq:
     a: Plan on 45 minutes to an hour for a walk-through, or longer if you're staying to see the skyline light up or continuing on to Kowloon Park or Harbour City nearby.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -68,7 +68,7 @@ From the promenade's edge, the towers of Central and Admiralty stack up across t
 The promenade runs along Tsim Sha Tsui East, easy to reach on foot from several MTR exits.
 
 - **Star Ferry Pier / Avenue of Stars**: exit at East Tsim Sha Tsui Station (Tuen Ma Line), Exit J or L
-- **Central spur near the Clock Tower**: Tsim Sha Tsui Station (Tsuen Wan Line), Exit L6
+- **Central spur near the Clock Tower**: Tsim Sha Tsui Station (Tsuen Wan Line), Exit E, or East Tsim Sha Tsui Station (Tuen Ma Line), Exit L6
 - Alternatively, ride the Star Ferry itself from Central. The crossing takes about ten minutes and drops you almost onto the walkway
 
 Once you're there, the path stretches for over a kilometer, so pick an end and walk toward the other.

@@ -74,18 +74,18 @@ quickAnswer: >-
   morning or the last hour before closing.
 faq:
   - q: How much time should I budget for Uchisar Castle?
-    a: Plan for 45–60 minutes, including the climb up through the carved passages and time at the summit viewpoint.
+    a: Plan for 45–60 minutes, including the climb and time at the summit viewpoint.
   - q: What are the opening hours?
     a: Uchisar Castle is open daily from 7:00 AM to 9:00 PM, with no day-of-week closures.
   - q: When is the quietest time to visit?
     a: Early morning or evening, outside the 10am–7pm weekend window, is calmest — the site sees its heaviest crowds on weekends during that midday-to-evening stretch.
   - q: How do I get to Uchisar Castle without a car?
-    a: Take a dolmuş (local minibus) or taxi from Göreme, about 7km away. The ride takes roughly 15 minutes, then it's a short walk uphill to the entrance.
+    a: Take a dolmuş (local minibus) or taxi from Göreme, about 4km away. The ride takes roughly 15 minutes, then it's a short walk uphill to the entrance.
   - q: Is Uchisar Castle accessible for visitors with mobility issues?
     a: No, the route to the summit involves steep, uneven stone steps and narrow passages with no elevator or paved path.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -96,7 +96,7 @@ From the top, you get the widest panorama in Cappadocia: Pigeon Valley falling a
 
 ## What you'll actually see
 
-The climb starts at the base with a ticket booth, then winds up through carved staircases and narrow passages cut directly into the tuff rock centuries ago.
+The climb starts at the base with a ticket booth, then follows a stepped path up the rock to the summit. The old ways up through the tuff are closed for safety.
 
 Locals once used these chambers as dovecotes, storing pigeon droppings for fertilizer. You'll still spot the small rectangular openings pocking the cliff face on the walk up.
 

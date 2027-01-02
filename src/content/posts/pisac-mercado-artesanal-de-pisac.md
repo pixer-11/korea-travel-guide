@@ -1,6 +1,6 @@
 ---
 title: 'Mercado Artesanal de Písac: Pisac Travel Guide (4.4★)'
-description: Mercado Artesanal de Písac fills the streets around the main plaza of Pisac, a Sacred Valley town about an hour's drive from Cusco, with stalls of alpaca knitwear, ceramics and silver. 4.4★ (2,259 reviews). What visitors say, hours, and tips.
+description: Mercado Artesanal de Písac is the craft market of Pisac, a Sacred Valley town about an hour's drive from Cusco. Its stalls of alpaca knitwear, ceramics and silver stand just off the main plaza. 4.4★ (2,259 reviews). What visitors say, hours, and tips.
 country: Peru
 region: Pisac
 category: hidden-gem
@@ -45,26 +45,26 @@ place:
 tags:
   - pisac
   - Pisac Market
-quickAnswer: Mercado Artesanal de Písac fills the streets around the main plaza of Pisac, a Sacred Valley town about an hour's drive from Cusco, with stalls of alpaca knitwear, ceramics and silver. It trades 9am–5pm every day. Pair it with the Inca ruins on the ridge above town for a half-day trip.
+quickAnswer: Mercado Artesanal de Písac is the craft market of Pisac, a Sacred Valley town about an hour's drive from Cusco. Its stalls of alpaca knitwear, ceramics and silver stand just off the main plaza. It trades 9am–5pm every day. Pair it with the Inca ruins on the ridge above town for a half-day trip.
 faq:
   - q: What are the market's opening hours?
     a: It usually trades from about 9am to 5pm, every day of the week. Individual stalls set their own pace, so some may pack up early.
   - q: How do I get to Pisac from Cusco?
     a: Pisac is about 33 km from Cusco along the Sacred Valley road. Shared colectivos and vans run there, taxis can be hired, and most Sacred Valley day tours stop in town.
   - q: Is Sunday the best day to visit?
-    a: Sunday has traditionally been the biggest market day, with more produce and more villagers from the hills. It also draws the most tour groups. A weekday morning is calmer if you want space to browse.
+    a: Sunday, Tuesday and Thursday are the traditional fair days, when the most traders and visitors come. A Monday, Wednesday or Friday morning is calmer if you want space to browse.
   - q: How long should I spend there?
     a: One to two hours covers the market. Add two to three hours if you're also visiting the Pisac Archaeological Park above town.
   - q: Can I pay by card?
     a: Plan on cash in Peruvian soles. Small notes help, because many stalls struggle to break large ones.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
-## Stalls under the plaza tree
+## Stalls just off the plaza
 
-The market fills Pisac's main square. Blue tarps and wooden frames run out from the Plaza de Armas, where a huge pisonay tree shades the centre. From there the stalls carry on down the cobbled lanes towards Vigil 247. Textiles hang from poles overhead, and some aisles are only as wide as one shopper.
+The market used to take over Pisac's main square. In 2020 the town council announced a move, and since June 2021 the craft sellers have had their own market centre on Calle Intihuatana, close to the church and the plaza. Older photos with stalls all over the square show the market before that.
 
 This is one of the best-known craft markets in the Sacred Valley, and tour groups from Cusco come through every day. Don't expect a secret. Expect volume and choice, and some sellers who are happy to explain how their work is made.
 
@@ -76,7 +76,7 @@ The range is wide, and quality varies a lot from one stall to the next. Look for
 - **Ceramics:** painted beads, bowls and the small clay figures sold all over Cusco region
 - **Mates burilados:** gourds carved with village scenes
 - **Silver and stone jewellery**, much of it set with turquoise-coloured stone
-- **Produce stands** at the edges, selling Andean corn, potatoes and fruit
+- **Musical instruments and wood carvings** by local makers
 
 Rub the fabric between your fingers before you believe a "baby alpaca" label. Real alpaca feels soft and slightly cool. Synthetic blends feel squeaky or shiny. Hand-woven pieces have small irregularities, and machine-made ones repeat perfectly.
 
@@ -88,11 +88,11 @@ Bargaining is expected here, but it's done gently. Ask "¿Cuánto cuesta?" and l
 - **Ask before you photograph** a vendor or their children. Some will want you to buy something first.
 - **Learn "sulpayki"**, Quechua for thank you. Many sellers here speak Quechua as a first language.
 
-Sunday has traditionally been Pisac's largest market day, when villagers come down from the hills. It is also the day most tour buses add Pisac to their routes. For a calmer browse, go on a weekday morning soon after the 9am opening, before the day-tour vans from Cusco usually arrive.
+Pisac's traditional fair days are Tuesday, Thursday and Sunday, and they still draw the most traders and visitors. For a calmer browse, go on a Monday, Wednesday or Friday morning soon after the 9am opening, before the day-tour vans from Cusco usually arrive.
 
 ## Getting to Pisac and what's nearby
 
-Pisac sits on the Urubamba River, roughly 33 km from Cusco by road. Shared colectivos and vans run along the valley, and taxis and Sacred Valley day tours stop here too. From the bridge it's a short walk uphill into the plaza.
+Pisac sits on the Urubamba River, roughly 33 km from Cusco by road. Shared colectivos and vans run along the valley, and taxis and Sacred Valley day tours stop here too. From the bridge it's a short walk uphill to the plaza, and the market is about a block further on, near the church.
 
 Allow one to two hours for the market. Then go up to the **Pisac Archaeological Park** on the ridge above town. Its Inca terraces, ceremonial centre and cliff tombs need at least two to three hours. Many visitors take a taxi to the top and walk the steep trail back down into town.
 

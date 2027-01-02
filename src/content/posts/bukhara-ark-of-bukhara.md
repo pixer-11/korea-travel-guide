@@ -69,7 +69,7 @@ faq:
     a: The Bolo Hauz Mosque sits directly across the square, and the Kalyan Minaret and old town bazaars are within a 15–20 minute walk, making it easy to combine into one half-day route.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -80,7 +80,7 @@ The Ark rises out of Bukhara like a raw clay cliff, its sloped ramparts catching
 
 The Ark sits on Afrosiab Street on the western edge of Bukhara's old town, an easy 15–20 minute walk from the Lyabi-Hauz pool and the covered bazaars at the historic core. Most travelers arrive on foot from a guesthouse in the old city, since almost everything worth seeing clusters within walking distance here.
 
-Taxis and ride-hail apps work fine if you're coming from the train station or a hotel further out. Ask for "Ark Fortress" or "Ark qal'asi", drivers know it instantly. There's no dedicated parking lot, so most visitors are dropped at the main gate on the south side, facing the wide public square (Registan of Bukhara).
+Taxis and ride-hail apps work fine if you're coming from the train station or a hotel further out. Ask for "Ark Fortress" or "Ark qal'asi", drivers know it instantly. There's no dedicated parking lot, so most visitors are dropped at the main gate on the west side, facing the wide public square (Registan of Bukhara).
 
 ## What to see inside
 

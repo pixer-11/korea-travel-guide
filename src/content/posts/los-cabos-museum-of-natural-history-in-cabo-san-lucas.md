@@ -36,34 +36,36 @@ place:
 tags:
   - "los cabos"
   - "hidden gem"
-quickAnswer: "The Museum of Natural History in Cabo San Lucas sits on Plaza Amelia Wilkes in the Centro district, a short walk uphill from the marina. It's a small museum about the geology and archaeology of Baja California Sur, and most people see it in under an hour. It's open Monday to Saturday from 10am to 3pm and closed on Sunday, so plan on a morning visit."
+quickAnswer: The Museum of Natural History in Cabo San Lucas sits on Plaza Amelia Wilkes in the Centro district, a short walk uphill from the marina. It's a small museum about the geology, marine life and early peoples of Baja California Sur, and most people see it in under an hour. It's open Monday to Saturday from 10am to 3pm and closed on Sunday, so plan on a morning visit.
 faq:
-  - q: "Where exactly is the Museum of Natural History in Cabo San Lucas?"
-    a: "It's on Plaza Amelia Wilkes in Centro, Cabo San Lucas (postcode 23410). That's the town's old main square, a few blocks uphill from the marina and easy to reach on foot."
-  - q: "When is it open?"
-    a: "It's open Monday to Saturday from 10am to 3pm. It's closed on Sunday."
-  - q: "How long should I spend there?"
-    a: "It's a small museum, so allow 30 to 60 minutes. Many visitors pair it with a walk around Plaza Amelia Wilkes and lunch in Centro."
-  - q: "What will I see?"
-    a: "Displays on the geological and archaeological history of Baja California Sur. They cover how the peninsula's landscape formed and the human past of the Cape region."
-  - q: "What's nearby?"
-    a: "The Cabo San Lucas marina is a short walk away. From there, water taxis go to El Arco and Lover's Beach, and Medano Beach is just east of the marina."
+  - q: Where exactly is the Museum of Natural History in Cabo San Lucas?
+    a: It's on Plaza Amelia Wilkes in Centro, Cabo San Lucas (postcode 23410). That's the town's old main square, a few blocks uphill from the marina and easy to reach on foot.
+  - q: When is it open?
+    a: It's open Monday to Saturday from 10am to 3pm. It's closed on Sunday.
+  - q: How long should I spend there?
+    a: It's a small museum, so allow 30 to 60 minutes. Many visitors pair it with a walk around Plaza Amelia Wilkes and lunch in Centro.
+  - q: What will I see?
+    a: Displays on geology, fossil plants, marine life, astronomy and anthropology, along with skeletons of marine mammals, birds and reptiles from the area.
+  - q: What's nearby?
+    a: The Cabo San Lucas marina is a short walk away. From there, water taxis go to El Arco and Lover's Beach, and Medano Beach is just east of the marina.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## A quiet room off the main square
 
 Plaza Amelia Wilkes is the old town square of Cabo San Lucas. It's a small square of benches and shade trees a few blocks back from the marina's restaurant strip. The Museum of Natural History stands on the square itself, so you'll find it as soon as you reach the plaza.
 
-This is a small place. The displays cover the geological and archaeological history of Baja California Sur. That means how the peninsula formed and what traces people left on it long before the resort hotels went up. It gets far less traffic than the boat tours at the marina, and that makes it a good short break from the waterfront.
+This is a small place. The displays range from geology and fossil plants to marine life, astronomy and the people who lived here long before the resort hotels went up. It gets far less traffic than the boat tours at the marina, and that makes it a good short break from the waterfront.
 
 ## What's inside, and how long it takes
 
-There are two broad themes:
+The main themes are:
 
 - **Geology:** how the southern tip of the Baja peninsula was shaped. It's the same rock and coastline you'll see at Land's End and El Arco.
-- **Archaeology:** the human past of the Cape region, whose original inhabitants were the Pericú people.
+- **Anthropology:** the human past of the Cape region, whose original inhabitants were the Pericú people.
+- **Animals:** skeletons of marine mammals, birds and reptiles native to the area.
 
 Allow 30 to 60 minutes. Labels may be mainly in Spanish, so a translation app with a camera mode helps. The museum is useful background before a water taxi out to the Arch. Once you've seen it, the granite headland means more than a photo backdrop.
 

@@ -33,7 +33,7 @@ place:
 tags:
   - batumi
   - top attraction
-quickAnswer: Alphabetic Tower stands in Miracle Park at the northern end of Batumi Boulevard, on the seafront in Batumi, Georgia. It is a steel double helix wrapped in the 33 letters of the Georgian alphabet, with an observation platform and a revolving restaurant at the top. It opens 11am–10pm, so going up just before dusk gives you the Black Sea in daylight and the letters lit up on your way down.
+quickAnswer: Alphabetic Tower stands in Miracle Park at the northern end of Batumi Boulevard, on the seafront in Batumi, Georgia. It is a double helix wrapped in the 33 letters of the Georgian alphabet, with an observation platform and a revolving restaurant at the top. It opens 11am–10pm, so going up just before dusk gives you the Black Sea in daylight and the letters lit up on your way down.
 faq:
   - q: Where exactly is the Alphabetic Tower in Batumi?
     a: It's in Miracle Park at the northern end of Batumi Boulevard, on the seafront next to the Ali and Nino statue and the Batumi Lighthouse. It's about a quarter of an hour's walk north from Europe Square.
@@ -60,7 +60,7 @@ heroImage:
 
 ## Letters climbing into the sky
 
-Look up and you're reading. Two white steel ribbons twist around a central shaft, and fixed between them are the letters of the Mkhedruli script, the alphabet Georgians still write every day. There are 33 of them, spiralling up to a sphere that holds the viewing level and restaurant.
+Look up and you're reading. Two white metal ribbons twist around a central shaft, and fixed between them are the letters of the Mkhedruli script, the alphabet Georgians still write every day. There are 33 of them, spiralling up to a sphere that holds the viewing level and restaurant.
 
 The tower rises about 130 metres above the waterfront in Miracle Park. It went up in the early 2010s as part of Batumi's push to rebuild its seafront as a showpiece. Locals call it Anbanis Koshki (ანბანის კოშკი), "the alphabet tower", and it works as a monument to a script found nowhere else on earth.
 

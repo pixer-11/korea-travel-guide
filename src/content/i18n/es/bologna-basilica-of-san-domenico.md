@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: bologna-basilica-of-san-domenico
-srcHash: 'c1de4d9e3b9e'
+srcHash: '7f858b7c73de'
 title: 'Basílica de San Domenico: Guía de viaje de Bolonia'
-description: La Basílica de San Domenico se encuentra a 12 minutos a pie al sur de la Piazza Maggiore, en el barrio universitario cerca de las antiguas murallas de Bolonia.
-quickAnswer: La Basílica de San Domenico se encuentra a 12 minutos a pie al sur de la Piazza Maggiore, en el barrio universitario cerca de las antiguas murallas de Bolonia. Abre de 7:00 a 13:00 y de 15:30 a 20:00 entre semana, de 7:15 a 13:00 y de 15:30 a 19:30 los sábados, y de 7:55 a 12:30 y de 15:30 a 19:00 los domingos y festivos; los fines de semana está más tranquila de 8:00 a 10:00, y los sábados también desde las 19:00 hasta el cierre, mientras que entre semana no hay ninguna franja claramente tranquila; las franjas que conviene evitar son de 16:00 a 18:00 todos los días y de 9:00 a 13:00 entre semana, cuando los grupos turísticos se concentran alrededor del Arca di San Domenico. Calcula entre 45 minutos y una hora, y la entrada es gratuita.
+description: La Basílica de San Domenico se alza en la Piazza San Domenico, en el centro histórico de Bolonia, a unos 8 minutos a pie al sur de la Piazza Maggiore.
+quickAnswer: La Basílica de San Domenico se alza en la Piazza San Domenico, en el centro histórico de Bolonia, a unos 8 minutos a pie al sur de la Piazza Maggiore. Abre de 7:00 a 13:00 y de 15:30 a 20:00 entre semana, de 7:15 a 13:00 y de 15:30 a 19:30 los sábados, y de 7:55 a 12:30 y de 15:30 a 19:00 los domingos y festivos; los fines de semana está más tranquila de 8:00 a 10:00, y los sábados también desde las 19:00 hasta el cierre, mientras que entre semana no hay ninguna franja claramente tranquila; las franjas que conviene evitar son de 16:00 a 18:00 todos los días y de 9:00 a 13:00 entre semana, cuando los grupos turísticos se concentran alrededor del Arca di San Domenico. Calcula entre 45 minutos y una hora, y la entrada es gratuita.
 faq:
   - q: ¿Cómo llego a la Basílica de San Domenico?
-    a: 'Está a unos 12–15 minutos a pie hacia el sur desde la Piazza Maggiore por Via Garibaldi, o a 20–25 minutos a pie desde la estación de Bologna Centrale atravesando el centro histórico. No hace falta coche: la zona está en gran parte peatonalizada.'
+    a: 'Está a unos 8 minutos a pie hacia el sur desde la Piazza Maggiore por Via dell''Archiginnasio y Via Garibaldi, o a 20–25 minutos a pie desde la estación de Bologna Centrale atravesando el centro histórico. No hace falta coche: la zona está en gran parte peatonalizada.'
   - q: ¿Cuánto cuesta visitarla?
     a: La entrada a la basílica en sí es gratuita. Las alcancías de donativos cerca de las capillas son habituales pero opcionales.
   - q: ¿Cuál es el mejor momento para visitarla sin aglomeraciones?
@@ -32,7 +32,7 @@ Más allá del sepulcro, la iglesia alberga una serie de capillas laterales repl
 
 ## Cómo llegar
 
-Desde la Piazza Maggiore, camina hacia el sur por Via Garibaldi y luego por Via Frate Diamante, y llegarás a la Piazza San Domenico en unos 12–15 minutos a pie; esta es una zona compacta y fácil de recorrer a pie dentro del centro storico de Bolonia, y conducir no es necesario ni agradable dadas las zonas de tráfico restringido.
+Desde la Piazza Maggiore, camina hacia el sur por Via dell'Archiginnasio, cruza Via Farini y sigue por Via Garibaldi, y llegarás a la Piazza San Domenico en unos 8 minutos a pie; esta es una zona compacta y fácil de recorrer a pie dentro del centro storico de Bolonia, y conducir no es necesario ni agradable dadas las zonas de tráfico restringido.
 
 Si vienes desde la estación de tren de Bologna Centrale, es una caminata llana de 20–25 minutos siguiendo Via dell'Indipendenza y atravesando el centro, o un breve trayecto en autobús si prefieres reservar energías para pasear después bajo los pórticos.
 

@@ -41,7 +41,7 @@ tags:
 quickAnswer: Humayun's Tomb is one of Delhi's great Mughal monuments — the red-sandstone forerunner to the Taj Mahal, set in a walled Persian-style garden off Mathura Road in Nizamuddin. It's very popular, so aim for opening time on a weekday to beat the tour buses and midday heat. Budget 1.5 to 2 hours, and combine it with the nearby Nizamuddin Dargah or Sunder Nursery for a fuller half-day. From December 4, 2026 through March 21, 2027 you need an India Biennale Pass to get in.
 faq:
   - q: How do I get to Humayun's Tomb by metro?
-    a: Take the Violet Line to Jawaharlal Nehru Stadium station, then it's a 15–20 minute walk or a short auto-rickshaw ride to the entrance on Mathura Road.
+    a: Take the Violet Line to Jawaharlal Nehru Stadium station, then it's a 25–30 minute walk or a short auto-rickshaw ride to the entrance on Mathura Road.
   - q: How much time should I set aside?
     a: Plan for 1.5 to 2 hours to see the main tomb, gardens, and secondary monuments like Isa Khan's Tomb properly.
   - q: When is the best time to visit to avoid crowds?
@@ -52,7 +52,7 @@ faq:
     a: It's not essential, but booking online ahead saves time queuing at the counter, especially given how busy the site gets. From December 4, 2026 through March 21, 2027 ordinary tickets are suspended and you need an India Biennale Pass, sold online and at venue counters.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -63,7 +63,7 @@ It has the same bones as the Taj, with marble and stone inlay of its own in geom
 
 ## Getting there
 
-The tomb sits on Mathura Road in the Nizamuddin East area, opposite the medieval shrine complex of Hazrat Nizamuddin Dargah. By metro, one option is Jawaharlal Nehru Stadium on the Violet Line, about a 15 to 20 minute walk, or JLN Stadium/Nizamuddin auto-rickshaws will get you there in a few minutes for a small fare. The Pink Line's Sarai Kale Khan-Nizamuddin station is closer in a straight line. Nizamuddin Railway Station, on the suburban rail line, is closer still if you're coming by train. Most visitors arrive by app-based cab or auto, approaching from the Mathura Road side opposite Nizamuddin Dargah.
+The tomb sits on Mathura Road in the Nizamuddin East area, opposite the medieval shrine complex of Hazrat Nizamuddin Dargah. By metro, one option is Jawaharlal Nehru Stadium on the Violet Line, about a 25 to 30 minute walk, or JLN Stadium/Nizamuddin auto-rickshaws will get you there in a few minutes for a small fare. The Pink Line's Sarai Kale Khan-Nizamuddin station is closer in a straight line. Nizamuddin Railway Station, on the suburban rail line, is closer still if you're coming by train. Most visitors arrive by app-based cab or auto, approaching from the Mathura Road side opposite Nizamuddin Dargah.
 
 ## What you'll see inside
 

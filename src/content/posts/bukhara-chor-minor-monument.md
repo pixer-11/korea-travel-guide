@@ -65,7 +65,7 @@ updatedDate: '2027-01-02'
 
 ## Why go
 
-Chor Minor looks like a lone gateway because most of what once stood around it has gone. Built in 1807, it once marked the entrance to a religious school that has since crumbled away, leaving this odd, top-heavy structure standing alone like a stage set with the play removed.
+Chor Minor looks like a lone gateway because most of what once stood around it has gone. Built in 1807, it once marked the entrance to a religious school that has since disappeared, leaving this odd, top-heavy structure standing alone like a stage set with the play removed.
 
 What you notice first is the mismatch. Four squat turrets, each capped with a different turquoise-tiled dome, rise from a boxy brick base that looks almost too plain to support them. No two domes are identical, locals have long debated what the four towers symbolize, from the four schools of Sunni thought to Bukhara's Zoroastrian roots.
 
@@ -85,7 +85,7 @@ Budget 15 to 20 minutes here. This isn't a site you linger at for hours. It's a 
 
 ## The vanished madrasa
 
-The madrasa that Chor Minor once fronted was built by a wealthy Turkmen merchant named Khalif Niyazkul. Fire, earthquakes, and time took the rest of the complex over the 19th and 20th centuries, leaving only this gatehouse.
+The madrasa that Chor Minor once fronted was built by a wealthy Turkmen merchant named Khalif Niyazkul. In the 1950s part of the madrasa and its mosque were taken apart for bricks and building material, and little apart from this gatehouse is left.
 
 That history is easy to miss if you just snap a photo and move on. Look at the base of the structure and you can still make out where the surrounding walls of the madrasa once connected, a faint outline of a much larger building.
 

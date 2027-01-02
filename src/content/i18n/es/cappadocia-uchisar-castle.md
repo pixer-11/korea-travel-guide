@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: cappadocia-uchisar-castle
-srcHash: '94a0cd005d57'
+srcHash: '680d97686d4d'
 title: 'Castillo de Uchisar: guía de viaje de Capadocia (4,6★)'
 description: 'El castillo de Uchisar es el punto natural más alto de Capadocia, una ciudadela rocosa horadada como un panal en el pueblo de Uçhisar, abierta todos los días de 7:00 a 21:00, con vistas panorámicas sobre el Valle de las Palomas y Göreme. 4,6★ (33.333 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El castillo de Uchisar es el punto natural más alto de Capadocia: una ciudadela rocosa horadada como un panal en el pueblo de Uçhisar, abierta todos los días de 7:00 a 21:00, con vistas panorámicas sobre el Valle de las Palomas y Göreme. Conviene reservar entre 45 y 60 minutos para la subida y la plataforma de observación. Los fines de semana se llena de gente entre las 10:00 y las 19:00, así que lo mejor es ir a primera hora de la mañana o en la última hora antes del cierre.'
 faq:
   - q: ¿Cuánto tiempo hay que reservar para visitar el castillo de Uchisar?
-    a: Calcule entre 45 y 60 minutos, incluyendo la subida por los pasadizos excavados en la roca y el tiempo en el mirador de la cima.
+    a: Calcule entre 45 y 60 minutos, incluyendo la subida y el tiempo en el mirador de la cima.
   - q: ¿Cuál es el horario de apertura?
     a: El castillo de Uchisar abre todos los días de 7:00 a 21:00, sin días de cierre a la semana.
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
     a: Temprano por la mañana o al final de la tarde, fuera de la franja de 10:00 a 19:00 los fines de semana, es cuando hay más calma; el lugar recibe su mayor afluencia los fines de semana durante ese tramo de mediodía a tarde.
   - q: ¿Cómo se llega al castillo de Uchisar sin coche?
-    a: Se puede tomar un dolmuş (minibús local) o un taxi desde Göreme, a unos 7 km de distancia; el trayecto dura aproximadamente 15 minutos, y luego queda un breve paseo cuesta arriba hasta la entrada.
+    a: Se puede tomar un dolmuş (minibús local) o un taxi desde Göreme, a unos 4 km de distancia; el trayecto dura aproximadamente 15 minutos, y luego queda un breve paseo cuesta arriba hasta la entrada.
   - q: ¿Es accesible el castillo de Uchisar para personas con problemas de movilidad?
     a: 'No: el camino hasta la cima incluye escalones de piedra empinados e irregulares, además de pasadizos estrechos, sin ascensor ni ruta pavimentada.'
 ---
@@ -26,7 +26,7 @@ Desde la cima se obtiene el panorama más amplio de toda Capadocia: a un lado se
 
 ## Qué encontrará realmente
 
-La subida comienza en la base, junto a una taquilla, y a partir de ahí serpentea por escaleras y pasadizos estrechos tallados directamente en la roca de toba hace siglos.
+La subida comienza en la base, junto a una taquilla, y a partir de ahí sigue un sendero con escalones por la roca hasta la cima. Los antiguos pasos por el interior de la toba están cerrados por seguridad.
 
 Los habitantes de la zona usaban antiguamente estas cámaras como palomares, donde almacenaban el estiércol de las palomas para usarlo como fertilizante; todavía pueden verse las pequeñas aberturas rectangulares que salpican la ladera durante el ascenso.
 

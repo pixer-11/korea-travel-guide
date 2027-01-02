@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pamukkale-hierapolis-archaeological-museum
-srcHash: '1643078d1832'
+srcHash: 'f54ec6d2d5be'
 title: 'Museo Arqueológico de Hierápolis: Guía de viaje de Pamukkale'
 description: El Museo Arqueológico de Hierápolis se encuentra dentro de las antiguas termas romanas (thermae), justo al norte de las terrazas de travertino, y merece 45-60 minutos de tu visita, ya sea de camino a las ruinas o de vuelta.
 quickAnswer: El Museo Arqueológico de Hierápolis se encuentra dentro de las antiguas termas romanas (thermae), justo al norte de las terrazas de travertino, y merece 45-60 minutos de tu visita, ya sea de camino a las ruinas o de vuelta. Alberga sarcófagos, estatuas y hallazgos menores de Hierápolis y de la cercana Laodicea, y como la mayoría de los visitantes pasa de largo hacia las terrazas, se mantiene notablemente más tranquilo que el yacimiento exterior. Ve a primera hora o a media tarde, combínalo con el teatro y la necrópolis de Hierápolis y conserva tu entrada del yacimiento, ya que el museo no cobra entrada aparte. Abre todos los días a las 8:00 y cierra a las 20:00 de mayo a septiembre y a las 17:30 en invierno.
@@ -32,7 +32,7 @@ Una galería más pequeña está dedicada a objetos cotidianos y votivos —mone
 
 ## Cómo llegar y cuándo planificar la visita
 
-El museo se encuentra dentro del yacimiento arqueológico de Hierápolis-Pamukkale, a poca distancia a pie del teatro principal y no lejos de la Piscina Antigua (Antique Pool, la piscina con columnas sumergidas). Tanto si accedes por la entrada sur cerca de Karahayıt como por la entrada norte cerca del pueblo de Pamukkale, pasarás cerca de él en cualquier caso: está más o menos en el centro de la ciudad en ruinas, junto al antiguo complejo de baños-gimnasio.
+El museo se encuentra dentro del yacimiento arqueológico de Hierápolis-Pamukkale, a poca distancia a pie del teatro principal y no lejos de la Piscina Antigua (Antique Pool, la piscina con columnas sumergidas). La entrada más cercana es la puerta sur. Desde la puerta norte, en el lado de Karahayıt, hay que recorrer a pie toda la ciudad antigua. El museo está más o menos en el centro de la ciudad en ruinas, junto al antiguo complejo de baños-gimnasio.
 
 La mayoría de los visitantes hace primero las terrazas, sube caminando por las ruinas y luego pasa por el museo hacia el final, algo bastante lógico: para entonces los pies ya están cansados de la grava y el travertino, y las salas en sombra suponen un cambio de ritmo muy bienvenido. Cuenta con 45 minutos si vas con prisa, hasta 90 si te gusta leer todos los carteles y observar de cerca las tallas de los sarcófagos.
 

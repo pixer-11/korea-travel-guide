@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: clarke-quay-tan-si-chong-su-temple
-srcHash: '34867c35624d'
+srcHash: 'fdc00127ffd2'
 title: 'Templo Tan Si Chong Su: Guía de viaje de Clarke Quay'
 description: El templo Tan Si Chong Su se encuentra en 15 Magazine Road, a cinco minutos a pie desde la ribera de Clarke Quay en dirección a Havelock Road, y abre todos los días de 9:00 a 21:00.
 quickAnswer: El templo Tan Si Chong Su se encuentra en 15 Magazine Road, a cinco minutos a pie desde la ribera de Clarke Quay en dirección a Havelock Road, y abre todos los días de 9:00 a 21:00. Es una parada que pasa bastante desapercibida frente a los bares y restaurantes cercanos, así que es habitual tener el patio para uno solo. Los fines de semana son más tranquilos de 10:00 a 18:00, mientras que entre las 18:00 y las 21:00 suele haber más movimiento.
@@ -30,7 +30,7 @@ Dentro, el ambiente cambia por completo. El humo del incienso se eleva entre las
 
 ## Lo que se puede ver
 
-La distribución sigue el trazado clásico de patio, con un espacio al aire libre entre el salón delantero y el trasero.
+La distribución sigue el trazado clásico de patio, con patios al aire libre entre la sala de entrada, la sala principal y la trasera.
 
 No hay que perderse:
 

@@ -72,16 +72,16 @@ faq:
       with a few hours of sightseeing on foot.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-23'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Lake Pichola anchors Udaipur
 
 Everything in this city orients itself around the water. Palaces, havelis, temples and ghats all face the lake, and once you're standing on its banks you understand why Udaipur calls itself the City of Lakes.
 
-Dug out in 1362 and later expanded by Maharana Udai Singh II, Pichola isn't natural. It's a masterpiece of engineering that still defines the skyline. The City Palace runs along its eastern shore for nearly 250 metres of carved balconies and domes.
+Created in 1362 and later expanded by Maharana Udai Singh II, Pichola isn't natural. It's a masterpiece of engineering that still defines the skyline. The City Palace runs along its eastern shore for nearly 250 metres of carved balconies and domes.
 
-Two islands rise from the middle of the lake: Jag Niwas, now the Taj Lake Palace hotel, and Jag Mandir, with its marble pavilions and garden courtyards. Neither needs a reason beyond how they look floating there at dusk.
+The two best known of the lake's four islands are Jag Niwas, now the Taj Lake Palace hotel, and Jag Mandir, with its marble pavilions and garden courtyards. Neither needs a reason beyond how they look floating there at dusk.
 
 ## Getting there and getting oriented
 

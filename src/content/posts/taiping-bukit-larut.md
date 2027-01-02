@@ -56,7 +56,7 @@ updatedDate: '2027-01-02'
 
 Bukit Larut isn't like Malaysia's other hill resorts. There's no cable car, no theme park, no traffic jam of private cars. Just a single-lane road, jungle pressing in on both sides, and a fleet of aging Land Rovers doing the job they've done since the 1950s.
 
-The hill sits directly behind Taiping, and the payoff is temperature: while the town below swelters, the upper station stays a genuinely cool 15-20°C. Clouds drift through the casuarina trees at eye level. It still feels like the sleepy British-era retreat it was built as, not a rebuilt attraction.
+The hill sits directly behind Taiping, and the payoff is temperature: while the town below swelters, the upper station stays a genuinely cool 15-25°C by day. Clouds drift through the casuarina trees at eye level. It still feels like the sleepy British-era retreat it was built as, not a rebuilt attraction.
 
 ## Getting there
 

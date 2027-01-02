@@ -71,7 +71,7 @@ faq:
     a: No admission fee; donations for incense and offerings are optional and go into marked boxes on site.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 This is one of the oldest and largest of Hong Kong's Tin Hau temples, though the current structure has been rebuilt and renovated over the centuries. It faces the sea on the shore of Joss House Bay, the small inlet that takes its name directly from the temple. Fishing families have prayed here to Tin Hau, goddess of the sea, for protection on the water for generations.
 
@@ -83,7 +83,7 @@ The approach itself is part of the experience: a steep staircase lined with ince
 
 ## Reading the temple grounds
 
-Inside, the smell of sandalwood incense sits thick in the low-ceilinged main hall. A rock at the back of the temple carries an inscription from 1274, the oldest dated inscription known in Hong Kong. Side halls hold smaller shrines to other folk deities, including Kwun Yum and the Earth God.
+Inside, the smell of sandalwood incense sits thick in the low-ceilinged main hall. On the hillside behind the temple, a rock carries an inscription from 1274, the oldest dated inscription known in Hong Kong. Side halls hold smaller shrines to other folk deities, including Kwun Yum and the Earth God.
 
 Outside, a huge incense burner stands permanently lit, and worshippers circle it clockwise before entering. A separate pavilion nearby houses a giant pair of fortune-telling blocks and a large ceremonial anchor, a nod to the temple's maritime purpose. Photography is generally fine outdoors; be more discreet inside if people are actively praying.
 

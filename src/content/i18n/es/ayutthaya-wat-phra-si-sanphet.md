@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: ayutthaya-wat-phra-si-sanphet
-srcHash: '20ded680677f'
+srcHash: 'c9a75e90e2c3'
 title: 'Wat Phra Si Sanphet: Guía de viaje de Ayutthaya (4.7★)'
 description: 'Wat Phra Si Sanphet es esa silueta de tres chedis que probablemente ya haya visto en cualquier foto de Ayutthaya: el corazón ceremonial del antiguo palacio real, hoy convertido en un amplio campo de ruinas de ladrillo en el borde de la isla histórica de Ayutthaya. 4.7★ (13.880 reseñas): qué opinan los visitantes, horarios y consejos.'
-quickAnswer: 'Wat Phra Si Sanphet es esa silueta de tres chedis que probablemente ya haya visto en cualquier foto de Ayutthaya: el corazón ceremonial del antiguo palacio real, hoy convertido en un amplio campo de ruinas de ladrillo en el borde de la isla histórica de Ayutthaya. Dedíquele entre 45 y 60 minutos, y venga justo a la apertura o después de media tarde para evitar los autobuses de turistas; combínelo con el cercano Wihan Phra Mongkhon Bophit, justo al lado. Los fines de semana la afluencia es mayor entre las 10:00 y las 17:00, así que conviene evitar esa franja, aunque el recinto abre en realidad de 8:00 a 18:30 todos los días.'
+quickAnswer: 'Wat Phra Si Sanphet es esa silueta de tres chedis que probablemente ya haya visto en cualquier foto de Ayutthaya: el corazón ceremonial del antiguo palacio real, hoy convertido en un amplio campo de ruinas de ladrillo en el borde de la isla histórica de Ayutthaya. Dedíquele entre 45 y 60 minutos, y venga justo a la apertura o después de media tarde para evitar los autobuses de turistas; combínelo con el cercano Wihan Phra Mongkhon Bophit, justo al lado. Los fines de semana la afluencia es mayor entre las 10:00 y las 17:00, así que conviene evitar esa franja, aunque el recinto abre de 8:00 a 18:00 todos los días.'
 faq:
   - q: ¿Cuánto tiempo debo reservar para visitar Wat Phra Si Sanphet?
     a: Calcule entre 45 y 60 minutos para recorrer la plataforma, contemplar los tres chedis desde distintos ángulos y leer los carteles informativos del sitio. Si piensa combinarlo con el cercano Wihan Phra Mongkhon Bophit, añada un poco más de tiempo.
@@ -20,15 +20,15 @@ faq:
 
 Los tres chedis se ven antes que cualquier otra cosa. Se elevan en línea por encima de las copas de los árboles a medida que uno se acerca desde la calle Naresuan (Naresuan Road), con su forma de campana y su color de terracota envejecida, y solo al cruzar la puerta y pisar el campo abierto de lo que fueron los terrenos del palacio se entiende la escala real de lo que queda en pie.
 
-No hay techo ni apenas muros: solo plataformas de ladrillo, imágenes de Buda sin cabeza y los restos de columnas que alguna vez sostuvieron una residencia real.
+No hay techo ni apenas muros: solo plataformas de ladrillo, imágenes de Buda sin cabeza y los restos de columnas que alguna vez sostuvieron las salas del templo real.
 
-Esa ausencia es precisamente lo que importa. Este fue el centro espiritual del Reino de Ayutthaya durante cuatro siglos, y lo que ha sobrevivido es justo aquello que el fuego y el tiempo no lograron borrar por completo.
+Esa ausencia es precisamente lo que importa. Este fue el centro espiritual del Reino de Ayutthaya durante más de tres siglos, y lo que ha sobrevivido es justo aquello que el fuego y el tiempo no lograron borrar por completo.
 
 ## Por qué importa este lugar
 
 Wat Phra Si Sanphet se encontraba dentro del propio recinto del palacio real, lo que lo distinguía de cualquier otro templo de la ciudad: aquí nunca vivieron monjes, ya que funcionaba únicamente como capilla real, un espacio donde los reyes acumulaban méritos y celebraban ceremonias de Estado. Los tres chedis que se contemplan hoy fueron erigidos para guardar las cenizas de tres reyes de Ayutthaya, y el templo llegó a albergar una imagen de Buda en pie de 16 metros recubierta de oro, un dato que conviene conocer porque explica por qué las tropas birmanas arrancaron y fundieron ese revestimiento dorado cuando saquearon la ciudad en 1767.
 
-Recorrer hoy el terreno, entre los cimientos bajos de ladrillo que antes delimitaban salones y santuarios, equivale en esencia a seguir la huella de un palacio que ya no existe por encima de la altura de una rodilla.
+Recorrer hoy el terreno, entre los cimientos bajos de ladrillo que antes delimitaban salones y santuarios, equivale en esencia a seguir la planta del templo del rey, del que casi nada queda en pie por encima de la altura de una rodilla.
 
 ## Cómo llegar
 
@@ -46,7 +46,7 @@ Cerca de la entrada hay un punto de observación desde el que las tres torres se
 
 ## Cuándo ir
 
-El parque abre de 8:00 a 18:30, pero los fines de semana entre las 10:00 y las 17:00 son cuando más se acumulan los grupos turísticos y los visitantes que llegan de excursión desde Bangkok. Si la visita cae en sábado o domingo, llegar cerca de las 8:00 o después de las 17:00 permite recorrer las ruinas con mucha menos gente cruzándose en el encuadre.
+El recinto abre de 8:00 a 18:00, pero los fines de semana entre las 10:00 y las 17:00 son cuando más se acumulan los grupos turísticos y los visitantes que llegan de excursión desde Bangkok. Si la visita cae en sábado o domingo, llegar cerca de las 8:00 o después de las 17:00 permite recorrer las ruinas con mucha menos gente cruzándose en el encuadre.
 
 Ir temprano por la mañana también significa una luz más suave y temperaturas más frescas, algo que aquí importa especialmente, ya que el campo abierto apenas ofrece sombra. Entre semana, en cambio, la visita resulta cómoda en cualquier momento dentro del horario de apertura.
 

@@ -1,9 +1,6 @@
 ---
 title: 'Menara Taming Sari: Malacca Travel Guide'
-description: >-
-  Menara Taming Sari is the 80-metre revolving gyro tower on Jalan Merdeka in
-  Banda Hilir, right beside the Malacca River mouth and a 5-minute walk from A
-  Famosa and the Stadthuys.
+description: Menara Taming Sari is the revolving gyro tower on Jalan Merdeka in Banda Hilir that carries you 80 metres up, right beside the Malacca River mouth and a 5-minute walk from A Famosa and the Stadthuys.
 country: Malaysia
 region: Malacca
 category: attraction
@@ -46,7 +43,7 @@ place:
 tags:
   - malacca
   - top attraction
-quickAnswer: Menara Taming Sari is the 80-metre revolving gyro tower on Jalan Merdeka in Banda Hilir, right beside the Malacca River mouth and a 5-minute walk from A Famosa and the Stadthuys. A ride takes about 7 minutes as the enclosed pod slowly spins its way up and back down, giving a full 360-degree view over the old town, the Straits of Malacca and the port cranes beyond. It's extremely popular, so aim for the first hour after opening, or just before sunset on a weekday, to avoid the worst queues.
+quickAnswer: Menara Taming Sari is the revolving gyro tower on Jalan Merdeka in Banda Hilir that carries you 80 metres up, right beside the Malacca River mouth and a 5-minute walk from A Famosa and the Stadthuys. A ride takes about 7 minutes as the enclosed pod slowly spins its way up and back down, giving a full 360-degree view over the old town, the Straits of Malacca and the port cranes beyond. It's extremely popular, so aim for the first hour after opening, or just before sunset on a weekday, to avoid the worst queues.
 faq:
   - q: How long does the ride last?
     a: About 7 minutes for the full rise, rotation, and descent — enough for roughly two full 360-degree turns.
@@ -60,7 +57,7 @@ faq:
     a: A Famosa, the Stadthuys, Christ Church, St Paul's Hill and the Melaka River cruise jetties are all within walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go

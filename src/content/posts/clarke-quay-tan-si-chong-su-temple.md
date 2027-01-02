@@ -103,7 +103,7 @@ Inside, the air changes. Incense smoke curls up past dark wood beams, and the li
 
 ## What you'll actually see
 
-The layout follows a classic courtyard plan, with an open-air space between the front and rear halls.
+The layout follows a classic courtyard plan, with open-air courtyards between the entrance hall, the main hall and the rear hall.
 
 Look for:
 

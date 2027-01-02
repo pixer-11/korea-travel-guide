@@ -86,7 +86,7 @@ faq:
       and take in the scene.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-21'
+updatedDate: '2027-01-02'
 ---
 
 ## Finding it above the crowds
@@ -97,7 +97,7 @@ Qingyun Temple sits further up, on Biner Road in Jishan Village, Ruifang Distric
 
 ## What's actually here
 
-This is a working place of worship, not a museum piece, so expect incense smoke, folding tables of offerings, and the low murmur of prayer rather than exhibits or placards. The temple's draw is less about ornate carving and more about position: it looks down over Jiufen's rooftops toward the coastline near Keelung.
+The temple is dedicated mainly to Shennong, god of the five grains. This is a working place of worship, not a museum piece, so expect incense smoke, folding tables of offerings, and the low murmur of prayer rather than exhibits or placards. The temple's draw is less about ornate carving and more about position: it looks down over Jiufen's rooftops toward the coastline near Keelung.
 
 On a clear day you can see the sea from the forecourt, which is the main reason to make the climb. Locals still come to burn incense and pray, so keep voices down and stay out of the immediate space in front of the main altar when someone is mid-ritual.
 

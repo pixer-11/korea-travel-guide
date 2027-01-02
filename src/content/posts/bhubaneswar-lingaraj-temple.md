@@ -52,14 +52,14 @@ quickAnswer: Lingaraj Temple in Old Town, Bhubaneswar opens early every morning,
 faq: []
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 Lingaraj Temple sits on a walled compound in Old Town, a part of Bhubaneswar that still feels like a separate settlement from the newer state capital built around it. The main tower, or deul, rises about 55 metres over the courtyard, carved from local sandstone and laterite blocks that have gone soft grey and green with a thousand years of monsoons.
 
 It's the largest and most complete of the temples that once numbered in the hundreds across this old temple city, and it's still a working shrine, not a monument behind glass.
 
-The temple is dedicated to Harihara, a combined form of Shiva and Vishnu, which is part of why it draws such a broad cross-section of pilgrims. Odisha's Kalinga-style architecture is on full display here: a tall curvilinear tower over the sanctum, a stepped assembly hall in front, and a jagamohana porch where deities are dressed and offerings are made before the crowd files past.
+The temple is dedicated to Shiva, worshipped here as Lingaraja, and it also holds images of Vishnu, which is part of why it draws such a broad cross-section of pilgrims. Odisha's Kalinga-style architecture is on full display here: a tall curvilinear tower over the sanctum, then an assembly hall (jagamohana), a festival hall and a hall of offerings.
 
 ## Getting inside the compound
 
@@ -69,7 +69,7 @@ The temple opens early in the morning, closes from about 12:30pm to 3:30pm and t
 
 ## The platform, and who can go where
 
-Only Hindus may enter the temple complex, a rule that has held here for decades and is enforced by temple staff. Instead, there's a raised viewing platform just outside the boundary wall, built specifically so visitors can see the tower and courtyard activity without entering.
+Only Hindus may enter the temple complex, a rule that has held here for decades and is enforced by temple staff. Instead, there's a raised viewing platform just outside the boundary wall. It was first put up for a visit by Lord Curzon, then viceroy of India, and from it visitors can see the tower and courtyard activity without entering.
 
 The platform is the accepted way most outside visitors experience the temple. Guides stationed nearby will point out the assembly hall and sanctum roofline from there. Bring a zoom lens or binoculars if the carving detail is what you're after, since the platform sits at some distance from the tower itself.
 

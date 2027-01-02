@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: daegu-seomun-market
-srcHash: '07ef765429e1'
+srcHash: '542e65f133e3'
 title: 'Mercado Seomun: Guía de viaje de Daegu (4.2★)'
 description: 'El mercado Seomun, en Jung-gu, Daegu, es el mercado tradicional más grande de la ciudad: un laberinto de puestos cubiertos durante el día y una calle de comida nocturna independiente. 4.2★ (18.726 opiniones): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El mercado Seomun, en Jung-gu, Daegu, es el mercado tradicional más grande de la ciudad: un laberinto de puestos cubiertos durante el día y una calle de comida nocturna independiente. Es muy popular, así que los fines de semana se llena rápido entre las 11:00 y las 17:00; ir justo a la apertura, a las 9:00, en un día de semana, es la opción más tranquila. Conviene reservar al menos dos o tres horas si se quiere recorrer tanto las secciones diurnas de telas y artículos como los puestos de comida de la noche.'
@@ -20,7 +20,7 @@ faq:
 
 El mercado Seomun no se anuncia con una sola entrada ni con un arco fotogénico. Se extiende por varios edificios conectados y callejones abiertos en Jung-gu, Daegu, y su verdadera magnitud solo se revela cuando uno está dentro de una hilera de puestos y se da cuenta de que esa hilera sigue durante otros cien metros.
 
-Este es uno de los tres mercados tradicionales más grandes de Corea, y en este mismo lugar ha funcionado de alguna forma desde la dinastía Joseon, cuando Daegu era un centro del comercio de seda y textiles. Esa historia todavía se nota: secciones enteras están dedicadas a telas, ropa de cama y tejidos para hanbok, vendidos por comerciantes que claramente llevan décadas en el oficio.
+Este es uno de los tres mercados tradicionales más grandes de Corea. Nació de un mercado de la dinastía Joseon, cuando Daegu era un centro del comercio de seda y textiles, y se trasladó a este lugar en 1920. Esa historia todavía se nota: secciones enteras están dedicadas a telas, ropa de cama y tejidos para hanbok, vendidos por comerciantes que claramente llevan décadas en el oficio.
 
 ## Cómo orientarse entre las secciones
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: humahuaca-serrania-de-hornocal
-srcHash: '1f17ee93a240'
+srcHash: 'f4d4a9e8318b'
 title: 'Serranía de Hornocal: guía de viaje desde Humahuaca (4.9★)'
 description: A unos 25 km al este de Humahuaca, en la provincia argentina de Jujuy, se alza la Serranía de Hornocal, una cordillera de piedra caliza con franjas en zigzag a la que se llega por la Ruta Provincial 73, de ripio. Con 4.9★ (1,608 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: A unos 25 km al este de Humahuaca, en la provincia argentina de Jujuy, se alza la Serranía de Hornocal, una cordillera de piedra caliza con franjas en zigzag a la que se accede por la Ruta Provincial 73, de ripio. El mirador se encuentra a unos 4,350 m de altitud. Lo ideal es subir por la tarde, cuando el sol ilumina la ladera, y pasar antes un día en Humahuaca para que la altura afecte menos.
@@ -20,9 +20,9 @@ faq:
 
 ## Una montaña plegada como un abanico de papel
 
-Imagine una muralla de roca doblada en afiladas formas de V, con cada pliegue pintado de ocre, óxido, mostaza, ciruela, crema y verde. Los lugareños la llaman *Cerro de los 14 Colores*, y desde el mirador la cordillera entera se extiende de un extremo a otro de la vista, sin nada que se interponga. Hay tramos completos de la ladera que parecen impresos.
+Imagine una muralla de roca tallada en afiladas formas de V, cada una pintada de ocre, óxido, mostaza, ciruela, crema y verde. Los lugareños la llaman *Cerro de los 14 Colores*, y desde el mirador la cordillera entera se extiende de un extremo a otro de la vista, sin nada que se interponga. Hay tramos completos de la ladera que parecen impresos.
 
-Los colores proceden de capas de piedra caliza y otros sedimentos. Cada una se depositó con minerales distintos y luego todas se plegaron hacia arriba. En su punto más alto, la serranía alcanza los 4,761 m. Desde el mirador se ven los pliegues repetirse a lo largo de la cresta, hilera tras hilera, y por eso las fotografías rara vez logran transmitir su verdadera escala.
+Los colores proceden de capas de piedra caliza y otros sedimentos. Cada una se depositó con minerales distintos. Los zigzags parecen pliegues, pero se deben a la erosión, que corta en ángulo un conjunto de capas paralelas. En su punto más alto, la serranía alcanza los 4,761 m. Desde el mirador se ven los pliegues repetirse a lo largo de la cresta, hilera tras hilera, y por eso las fotografías rara vez logran transmitir su verdadera escala.
 
 El Hornocal es muy conocido y figura en casi todos los itinerarios por la Quebrada de Humahuaca, así que no espere encontrarlo en soledad. Lo que sí ofrece es espacio: la zona de observación es un amplio rellano abierto en la montaña donde la gente se reparte sin agobios.
 

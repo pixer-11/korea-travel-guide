@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: los-cabos-museum-of-natural-history-in-cabo-san-lucas
-srcHash: '7bb094095dd6'
+srcHash: 'c26c78e9fc37'
 title: 'Museo de Historia Natural de Cabo San Lucas: guía de viaje de Los Cabos'
 description: En plena Plaza Amelia Wilkes, en el barrio del Centro, se encuentra el Museo de Historia Natural de Cabo San Lucas, a pocos minutos a pie cuesta arriba desde la marina. Con 4.3★ (672 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
-quickAnswer: En plena Plaza Amelia Wilkes, en el barrio del Centro, se encuentra el Museo de Historia Natural de Cabo San Lucas, a pocos minutos a pie cuesta arriba desde la marina. Este pequeño museo está dedicado a la geología y la arqueología de Baja California Sur, y la mayoría de la gente lo recorre en menos de una hora. Abre de lunes a sábado de 10am a 3pm y cierra los domingos, así que conviene ir por la mañana.
+quickAnswer: En plena Plaza Amelia Wilkes, en el barrio del Centro, se encuentra el Museo de Historia Natural de Cabo San Lucas, a pocos minutos a pie cuesta arriba desde la marina. Este pequeño museo está dedicado a la geología, la vida marina y los antiguos habitantes de Baja California Sur, y la mayoría de la gente lo recorre en menos de una hora. Abre de lunes a sábado de 10am a 3pm y cierra los domingos, así que conviene ir por la mañana.
 faq:
   - q: ¿Dónde se encuentra exactamente el Museo de Historia Natural de Cabo San Lucas?
     a: Está en la Plaza Amelia Wilkes, en el Centro de Cabo San Lucas (código postal 23410). Esta antigua plaza principal de la ciudad queda a unas cuadras cuesta arriba de la marina, y se llega fácilmente caminando.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Al tratarse de un museo pequeño, bastan entre 30 y 60 minutos. Muchos visitantes aprovechan para pasear por la Plaza Amelia Wilkes y comer después en el Centro.
   - q: ¿Qué se puede ver?
-    a: 'Sus salas repasan la historia geológica y arqueológica de Baja California Sur: cómo se formó el paisaje de la península y cuál fue el pasado humano de la región del Cabo.'
+    a: Hay muestras de geología, plantas fósiles, vida marina, astronomía y antropología, además de esqueletos de mamíferos marinos, aves y reptiles de la zona.
   - q: ¿Qué hay en los alrededores?
     a: La marina de Cabo San Lucas queda a un corto paseo. Desde allí salen taxis acuáticos hacia El Arco y la Playa del Amor (Lover's Beach), y justo al este de la marina se extiende la Playa El Médano (Medano Beach).
 ---
@@ -22,14 +22,15 @@ faq:
 
 La Plaza Amelia Wilkes es la antigua plaza del centro histórico de Cabo San Lucas. Se trata de un espacio pequeño, con bancas y árboles que dan sombra, situado a unas cuadras de la franja de restaurantes de la marina. Como el Museo de Historia Natural se levanta en la propia plaza, lo verá en cuanto llegue a ella.
 
-El lugar es modesto. Sus salas recorren la historia geológica y arqueológica de Baja California Sur, es decir, cómo se formó la península y qué huellas dejaron en ella sus pobladores mucho antes de que se construyeran los grandes hoteles. Recibe muchos menos visitantes que los paseos en barco de la marina, lo que lo convierte en una buena pausa lejos del bullicio del malecón.
+El lugar es modesto. Sus salas van de la geología y las plantas fósiles a la vida marina, la astronomía y los pueblos que vivieron aquí mucho antes de que se construyeran los grandes hoteles. Recibe muchos menos visitantes que los paseos en barco de la marina, lo que lo convierte en una buena pausa lejos del bullicio del malecón.
 
 ## Qué hay dentro y cuánto tiempo lleva
 
-El museo gira en torno a dos grandes temas:
+Los temas principales son:
 
 - **Geología:** la formación del extremo sur de la península de Baja California. Son las mismas rocas y el mismo litoral que podrá contemplar en Finisterra (Land's End) y El Arco.
-- **Arqueología:** el pasado humano de la región del Cabo, cuyos primeros habitantes fueron los pericúes.
+- **Antropología:** el pasado humano de la región del Cabo, cuyos primeros habitantes fueron los pericúes.
+- **Animales:** esqueletos de mamíferos marinos, aves y reptiles propios de la zona.
 
 Reserve entre 30 y 60 minutos. Es posible que las cédulas estén sobre todo en español; si no domina el idioma, le resultará útil una aplicación de traducción con cámara. Antes de tomar un taxi acuático hacia El Arco, la visita aporta un contexto valioso: después de verla, aquel promontorio de granito dejará de ser un simple fondo para sus fotos.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: segovia-segovia-aqueduct
-srcHash: 'd14261dfa492'
+srcHash: 'eb064e95cc97'
 title: 'Acueducto de Segovia: Guía de viaje (4.9★)'
 description: 'El Acueducto de Segovia se alza justo en la Plaza del Azoguejo, el corazón natural de la ciudad, y es gratuito y de acceso libre las 24 horas. 4.9★ (121.571 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Acueducto de Segovia se alza justo en la Plaza del Azoguejo, el corazón natural de la ciudad, y es gratuito y de acceso libre las 24 horas. Ve al amanecer o justo después para ver cómo los bloques de granito brillan en tonos dorados casi sin nadie alrededor. Es un lugar muy visitado, así que si vas al mediodía, espera encontrar aglomeraciones: calcula entre 20 y 30 minutos para verlo, más si subes a disfrutar de las vistas.'
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Doblas una esquina desde la parte más moderna de Segovia y, de repente, ahí está: 167 arcos, apilados en dos niveles, que atraviesan el centro de la ciudad de punta a punta. No hay argamasa que lo sostenga. Solo bloques de granito tallados, encajados con tanta precisión por ingenieros romanos hace unos dos mil años que la estructura sigue en pie y, hasta épocas recientes, siguió transportando agua.
+Doblas una esquina desde la parte más moderna de Segovia y, de repente, ahí está: 167 arcos, de dos niveles allí donde baja el terreno, que atraviesan el centro de la ciudad de punta a punta. No hay argamasa que lo sostenga. Solo bloques de granito tallados, encajados con tanta precisión por ingenieros romanos hace unos dos mil años que la estructura sigue en pie y, hasta épocas recientes, siguió transportando agua.
 
 Lo que impresiona es la escala. En su punto más alto, cerca de la Plaza del Azoguejo, se eleva unos 28 metros, casi nueve pisos de arcos de piedra apilados que enmarcan la plaza a sus pies.
 

@@ -58,7 +58,7 @@ faq:
     a: Centennial Park surrounds the building with a lake, walking paths, a sunken garden, and a WWI memorial, easy to combine with your visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -75,7 +75,7 @@ Walk the perimeter and take in the proportions of the room and its coffered ceil
 
 Downstairs and in the east and west wings, the Parthenon doubles as an art museum. The permanent collection holds 19th- and 20th-century American paintings, including work from the Cowan collection, plus rotating contemporary exhibitions. Budget:
 
-- 20–30 minutes for Athena Parthenos and the frieze casts
+- 20–30 minutes for Athena Parthenos and the casts of the pediment sculptures
 - 20–30 minutes for the American art galleries
 - Extra time to loop the exterior colonnade and photograph the pediment sculptures
 

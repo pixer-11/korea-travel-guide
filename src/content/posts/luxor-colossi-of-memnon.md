@@ -68,12 +68,12 @@ faq:
       el-Bahari are a little further into the hills.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-12'
+updatedDate: '2027-01-02'
 ---
 
 ## Two kings in a field of sugar cane
 
-They are seated, and they are facing east. Two stone figures of Amenhotep III sit with their hands on their knees, staring across farmland toward the Nile. Each is roughly 18 metres tall. Traffic for the West Bank's tombs and temples runs right past their feet.
+They are seated, and they are facing east. Two stone figures of Amenhotep III sit with their hands on their knees, staring across farmland toward the Nile. With its stone platform, each is roughly 18 metres tall. Traffic for the West Bank's tombs and temples runs right past their feet.
 
 Their faces have been eroded almost smooth. The bodies are cracked and patched, and the northern figure is pieced together from stacked blocks. What survives is scale. Standing at the plinth, you reach about as high as the king's ankle.
 

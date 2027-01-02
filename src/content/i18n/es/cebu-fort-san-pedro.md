@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cebu-fort-san-pedro
-srcHash: '8d438c0e779a'
+srcHash: '4a822fc96adb'
 title: 'Fuerte San Pedro: Guía de viaje de Cebú'
 description: El Fuerte San Pedro se encuentra en el límite de la Plaza Independencia, en el centro de la ciudad de Cebú, una fortaleza de piedra triangular y baja que se puede recorrer en 30-45 minutos.
 quickAnswer: El Fuerte San Pedro se encuentra en el límite de la Plaza Independencia, en el centro de la ciudad de Cebú, una fortaleza de piedra triangular y baja que se puede recorrer en 30-45 minutos. Es un hito muy visitado (4.2 estrellas, casi 8,000 reseñas), así que procura ir a primera hora de la mañana, justo después de la apertura, para evitar las aglomeraciones de autobuses turísticos. Combínalo con la cercana Malacañang sa Sugbo y la zona del muelle del puerto de Cebú para pasar medio día de historia colonial española.
@@ -20,9 +20,9 @@ faq:
 
 ## Por qué ir
 
-El Fuerte San Pedro es el fuerte triangular más antiguo y pequeño de Filipinas, y estar dentro de sus gruesos muros de piedra coralina es lo más cerca que estarás del Cebú que los colonizadores españoles construyeron desde cero en el siglo XVIII. La estructura actual data de 1738, aunque el sitio en sí se remonta a 1565, cuando la expedición de Miguel López de Legazpi fortificó por primera vez este tramo de costa.
+El Fuerte San Pedro es el fuerte triangular más antiguo y pequeño de Filipinas, y estar dentro de sus gruesos muros de piedra coralina es lo más cerca que estarás del primer Cebú español. La estructura actual data de 1738, aunque el sitio en sí se remonta a 1565, cuando la expedición de Miguel López de Legazpi fortificó por primera vez este tramo de costa.
 
-Hoy en día, el interior alberga un jardín sombreado y un pequeño museo, pero el verdadero atractivo es el fuerte mismo: murallas de piedra irregulares, emplazamientos de cañones apuntando hacia lo que antes era mar abierto, y muros gruesos que han sobrevivido a terremotos, asedios y una ocupación de las fuerzas japonesas durante la Segunda Guerra Mundial.
+Hoy en día, el interior alberga un jardín sombreado y un pequeño museo, pero el verdadero atractivo es el fuerte mismo: murallas de piedra irregulares, emplazamientos de cañones apuntando hacia lo que antes era mar abierto, y muros gruesos, restaurados después de que a finales de los años sesenta estuvieran en gran parte derruidos.
 
 ## Qué verás dentro
 
@@ -30,7 +30,7 @@ Al entrar por la puerta principal, el ruido de la ciudad circundante —los jeep
 
 Escaleras de piedra suben hasta las murallas, donde se puede caminar por el perímetro y mirar hacia el foso seco y hacia el puerto. En las antiguas salas del cuartel, el museo exhibe una colección modesta: reliquias de la época colonial, objetos religiosos, fotografías antiguas del fuerte en estado de deterioro antes de la restauración, y una maqueta a escala que muestra cómo ha cambiado el trazado a lo largo de cuatro siglos.
 
-No es una colección grande, y se puede ver todo en unos 20 minutos, pero los paneles informativos explican muy bien cómo el fuerte fue cambiando de función: guarnición española, puesto militar estadounidense, sitio de internamiento japonés y, finalmente, parque público.
+No es una colección grande, y se puede ver todo en unos 20 minutos, pero los paneles informativos explican muy bien cómo el fuerte fue cambiando de función: guarnición española, puesto militar estadounidense, refugio de los residentes japoneses durante la guerra y, finalmente, parque público.
 
 ## Cómo llegar
 

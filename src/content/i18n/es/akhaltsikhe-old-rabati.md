@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: akhaltsikhe-old-rabati
-srcHash: '78461a245848'
+srcHash: '39f9b18c2eea'
 title: 'Old Rabati: guía de viaje de Ajaltsije (4.7★)'
 description: Old Rabati es un restaurante situado en Tsikhisdziri 6, en el barrio de Rabati de Ajaltsije (Akhaltsikhe), en la calle que bordea el pie de la fortaleza de Rabati. Con 4.7★ (636 reseñas), le contamos qué opinan los visitantes, el horario y algunos consejos.
 quickAnswer: En el barrio de Rabati de Ajaltsije (Akhaltsikhe), en Tsikhisdziri 6, se encuentra el restaurante Old Rabati, en plena calle que recorre el pie de la fortaleza de Rabati. Abre todos los días de 8am a medianoche, de modo que puede comer allí antes o después de visitar el castillo. Lo ideal es combinarlo con un paseo por la fortaleza. Para conocer los platos disponibles y los precios vigentes, consulte la carta en el propio local.
@@ -26,7 +26,7 @@ La mayoría de los viajeros llega a Ajaltsije atraída por el castillo, y Old Ra
 
 ## La fortaleza vecina
 
-Pocos monumentos de Georgia resultan tan singulares como Rabati. En sus orígenes, la fortaleza fue la sede de los Jakeli, la familia de atabegs que gobernó Samtskhe durante la Edad Media. A partir de finales del siglo XVI se convirtió en un centro provincial otomano, hasta que las tropas rusas la tomaron en 1828.
+Pocos monumentos de Georgia resultan tan singulares como Rabati. La fortaleza data del siglo IX, cuando se llamaba Lomsia. Más tarde fue la sede de los Jakeli, la familia de atabegs que gobernó Samtskhe durante la Edad Media. A partir de finales del siglo XVI se convirtió en un centro provincial otomano, hasta que las tropas rusas la tomaron en 1828.
 
 Esa historia superpuesta se refleja en sus edificios. Dentro del recinto amurallado encontrará:
 

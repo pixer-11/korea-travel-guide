@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: lyon-les-ventres-jaunes
-srcHash: '47f94591327c'
+srcHash: '82b58a2ca3db'
 title: 莱旺特茹恩（Les Ventres Jaunes）：里昂美食指南（4.6★）
 description: 莱旺特茹恩（Les Ventres Jaunes）是一家位于里昂老城（Vieux Lyon）新圣让广场（Place Neuve Saint-Jean）的"布匈"（bouchon）风格餐厅，主打分量十足的法式家常菜（如肉丸、安杜耶特香肠、焗烤菜），用餐环境古朴，黄色调墙面配裸露横梁。4.6★（4,151条评价）。看看食客怎么说，附营业时间与实用建议。
 quickAnswer: 莱旺特茹恩（Les Ventres Jaunes）是一家位于里昂老城（Vieux Lyon）新圣让广场（Place Neuve Saint-Jean）的"布匈"（bouchon）风格餐厅，供应分量十足的法式家常菜（如肉丸、安杜耶特香肠、焗烤菜），室内装潢古朴，黄色调墙面搭配裸露横梁。餐厅每天营业，中午11:30至下午2:30，晚上6:30至10:00，人气很旺，几乎场场爆满，建议提前订位，或是掐着开门时间到店。价位中等，周末从中午到晚上10点几乎座无虚席。
@@ -13,7 +13,7 @@ faq:
   - q: 大概要花多少钱？
     a: 价位在里昂属于中等水平：不算是便宜的布匈餐厅，但考虑到分量十足、传统菜品做得地道，价格算是合理。
   - q: 怎么坐公共交通过去？
-    a: 搭乘地铁D线到Vieux Lyon–Cathédrale Saint-Jean站，出站后步行约两分钟即可进入老城，到达餐厅。
+    a: 搭乘地铁D线到Vieux Lyon–Cathédrale Saint-Jean站，出站后在老城里步行约五分钟即可到达餐厅。
   - q: 应该点什么菜？
     a: 南图阿酱汁梭鱼肉丸（quenelle de brochet）和安杜耶特香肠（andouillette）是招牌必点。
 ---
@@ -30,7 +30,7 @@ faq:
 
 ## 交通指南
 
-餐厅地址是1 Place Neuve Saint-Jean，正处于里昂老城（Vieux Lyon，联合国教科文组织世界遗产）的核心地带。最近的地铁站是D线的Vieux Lyon–Cathédrale Saint-Jean站，从那里步行两分钟，沿途会经过步行街，两旁还能看到"traboules"（穿廊）——过去丝绸工人用来穿楼而过的隐秘通道。如果你是从半岛区（Presqu'île）过来，穿过法院人行桥（Palais de Justice footbridge）跨过索恩河（Saône），走过去也很方便。
+餐厅地址是1 Place Neuve Saint-Jean，正处于里昂老城（Vieux Lyon，联合国教科文组织世界遗产）的核心地带。最近的地铁站是D线的Vieux Lyon–Cathédrale Saint-Jean站，从那里步行约五分钟，沿途会经过步行街，两旁还能看到"traboules"（穿廊）——过去丝绸工人用来穿楼而过的隐秘通道。如果你是从半岛区（Presqu'île）过来，穿过法院人行桥（Palais de Justice footbridge）跨过索恩河（Saône），走过去也很方便。
 
 这一带街道狭窄且铺着鹅卵石，开车过来不太现实。这片街区天生就是用来漫步的，不是用来停车的。
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: mendoza-plaza-independencia
-srcHash: 'a99db29c0141'
+srcHash: 'cdd06f113aa5'
 title: 门多萨独立广场旅行指南（4.5★）
 description: 独立广场（Plaza Independencia）位于门多萨市中心Gral. Espejo 300，占地四个街区，是城市的中心广场。这里绿树成荫，有一座半圆形喷泉，还有不少街头摊贩。评分4.5★（79,361条评价），本文整理了游客评价、开放时间和游览建议。
 quickAnswer: 独立广场（Plaza Independencia）坐落在门多萨市中心，地址为Gral. Espejo 300。广场占地四个街区，是全城的中心广场，园内绿树成荫，中央有一座半圆形喷泉，周围还有不少街头摊贩。广场全天开放。逛完广场一般需要45分钟到1小时，周末有手工艺市集时可以多留一会儿。不妨以这里为起点，步行游览四周的四座小广场。
@@ -31,7 +31,7 @@ faq:
 这座广场的内容远比表面丰富，以下几处值得留意：
 
 - **市立现代艺术博物馆（Museo Municipal de Arte Moderno）**：就建在广场地下，找一找嵌在地面里的入口。
-- **独立剧院（Teatro Independencia）**：门多萨的老剧院，位于广场靠Espejo街的一侧。
+- **独立剧院（Teatro Independencia）**：门多萨的老剧院，位于广场靠Chile街的一侧。
 - **柏悦酒店（Park Hyatt）**：由原Plaza Hotel修复改建而成，在Chile街一侧与广场相望。
 - **手工艺市集**：手工艺人的摊位沿步道一字排开，主要在周末出摊。
 - **萨米恩托步行街（Paseo Sarmiento）**：从广场往东延伸至圣马丁大道（Avenida San Martín），街边咖啡馆一家挨着一家。

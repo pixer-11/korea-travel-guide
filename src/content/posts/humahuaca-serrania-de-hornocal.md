@@ -40,14 +40,14 @@ faq:
     a: "Allow about three hours from Humahuaca: an hour up, an hour or so at the viewpoint and an hour back. Spend the morning in town and leave in the early afternoon."
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## A mountain folded like a paper fan
 
-Picture a wall of rock folded into sharp V shapes. Each fold is striped in ochre, rust, mustard, plum, cream and green. Locals call it the *Cerro de los 14 Colores*, the hill of fourteen colours, and from the viewpoint the whole range runs across your field of vision with nothing in front of it. Whole sections of the slope look printed on.
+Picture a wall of rock carved into sharp V shapes. Each one is striped in ochre, rust, mustard, plum, cream and green. Locals call it the *Cerro de los 14 Colores*, the hill of fourteen colours, and from the viewpoint the whole range runs across your field of vision with nothing in front of it. Whole sections of the slope look printed on.
 
-The colours come from layers of limestone and other sediments, each laid down with different minerals and then buckled upward. The range reaches 4,761 m at its highest point. From the lookout you see the folds repeated down the ridge, row after row, which is why photos so rarely show the full scale.
+The colours come from layers of limestone and other sediments, each laid down with different minerals. The zigzags look like folds, but they come from erosion cutting at an angle through a stack of parallel layers. The range reaches 4,761 m at its highest point. From the lookout you see the folds repeated down the ridge, row after row, which is why photos so rarely show the full scale.
 
 Hornocal is well known and appears on most Quebrada de Humahuaca itineraries. Don't expect solitude. What it does have is space: the viewing area is a broad open shoulder of land, and people spread out along it.
 

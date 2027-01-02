@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: batumi-alphabetic-tower
-srcHash: 'ff221dd627aa'
+srcHash: 'fc5b0cd20364'
 title: 'Torre del Alfabeto: guía de viaje de Batumi (4.3★)'
 description: 'La Torre del Alfabeto se alza en el Parque de los Milagros, en el extremo norte del bulevar de Batumi, frente al mar (Georgia). 4.3★ (5,404 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La Torre del Alfabeto (Alphabetic Tower) se alza en el Parque de los Milagros (Miracle Park), en el extremo norte del bulevar de Batumi, junto al paseo marítimo de esta ciudad georgiana. Se trata de una doble hélice de acero en la que se enroscan las 33 letras del alfabeto georgiano. En lo alto hay un mirador y un restaurante giratorio. Abre de 11am–10pm, de modo que, si sube poco antes del anochecer, contemplará el mar Negro con luz de día y verá las letras ya iluminadas al bajar.
+quickAnswer: La Torre del Alfabeto (Alphabetic Tower) se alza en el Parque de los Milagros (Miracle Park), en el extremo norte del bulevar de Batumi, junto al paseo marítimo de esta ciudad georgiana. Se trata de una doble hélice en la que se enroscan las 33 letras del alfabeto georgiano. En lo alto hay un mirador y un restaurante giratorio. Abre de 11am–10pm, de modo que, si sube poco antes del anochecer, contemplará el mar Negro con luz de día y verá las letras ya iluminadas al bajar.
 faq:
   - q: ¿Dónde se encuentra exactamente la Torre del Alfabeto de Batumi?
     a: En el Parque de los Milagros, en el extremo norte del bulevar de Batumi, junto al mar, al lado de la estatua de Ali y Nino y del faro de Batumi. Desde la plaza de Europa se llega en un cuarto de hora aproximadamente caminando hacia el norte.
@@ -20,7 +20,7 @@ faq:
 
 ## Un alfabeto que trepa hacia el cielo
 
-Basta con alzar la vista para ponerse a leer. Alrededor de un eje central se retuercen dos cintas de acero blanco y, entre ellas, van fijadas las letras del mkhedruli, la escritura que los georgianos siguen usando a diario. Son 33 y ascienden en espiral hasta una esfera que alberga el mirador y el restaurante.
+Basta con alzar la vista para ponerse a leer. Alrededor de un eje central se retuercen dos cintas de metal blanco y, entre ellas, van fijadas las letras del mkhedruli, la escritura que los georgianos siguen usando a diario. Son 33 y ascienden en espiral hasta una esfera que alberga el mirador y el restaurante.
 
 Con unos 130 metros de altura, la torre domina el litoral desde el Parque de los Milagros. Se construyó a principios de la década de 2010, cuando Batumi se propuso renovar su frente marítimo para convertirlo en un escaparate. Los habitantes la llaman Anbanis Koshki (ანბანის კოშკი), es decir, «la torre del alfabeto», y es todo un monumento a una escritura que no existe en ningún otro lugar del mundo.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chiayi-hinoki-village
-srcHash: '2ca1963e366d'
+srcHash: 'bbbe6ee3d8dc'
 title: 'Aldea Hinoki: Guía de viaje de Chiayi (4.3★)'
 description: La Aldea Hinoki es un conjunto de casi 30 dormitorios de madera restaurados de la era japonesa en la ciudad de Chiayi, abierto todos los días de 10:00 a 18:00, y se explora mejor entre las 10:00 y el mediodía en días laborables antes de que lleguen los grupos turísticos. 4.3★ (41,261 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: La Aldea Hinoki es un conjunto de casi 30 dormitorios de madera restaurados de la era japonesa en la ciudad de Chiayi, abierto todos los días de 10:00 a 18:00, y se explora mejor entre las 10:00 y el mediodía en días laborables antes de que lleguen los grupos turísticos. Calcula entre 1.5 y 2 horas para recorrer las callejuelas con aroma a ciprés, curiosear en las tiendas de artesanía y detenerte a tomar un té. Los fines de semana, evita el tramo de 12:00 a 17:00, cuando se llena rápidamente.
@@ -22,7 +22,7 @@ Hueles la Aldea Hinoki (Hinoki Village) antes de verla del todo. El cálido arom
 
 ## Por qué ir
 
-Esto no es un solo edificio, sino un pequeño barrio: casi 30 dormitorios bajos, con sus estructuras de madera oscura y tejados a dos aguas conservados desde principios del siglo XX. Chiayi se enriqueció gracias al ciprés hinoki talado en Alishan, y esta aldea albergaba a los trabajadores que gestionaban ese comercio. Recorrerla se siente menos como visitar un museo y más como pasear por la antigua y tranquila calle de alguien.
+Esto no es un solo edificio, sino un pequeño barrio: casi 30 dormitorios bajos construidos entre 1914 y 1943, con sus estructuras de madera oscura y tejados a dos aguas. Chiayi se enriqueció gracias al ciprés hinoki talado en Alishan, y esta aldea albergaba a los trabajadores que gestionaban ese comercio. Recorrerla se siente menos como visitar un museo y más como pasear por la antigua y tranquila calle de alguien.
 
 ## Cómo llegar
 

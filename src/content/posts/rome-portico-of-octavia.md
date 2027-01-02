@@ -85,7 +85,7 @@ faq:
     a: Many kosher restaurants and shops close from Friday evening until Saturday evening for Shabbat. Plan your meal for another day, or for Saturday night once Shabbat has ended.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Columns with a church inside them
@@ -101,7 +101,7 @@ A raised metal walkway runs over the excavated ancient ground level. From it you
 What to look for:
 
 - **The Severan inscription** on the architrave, dated to the early 3rd century AD.
-- **The medieval brick arch**, a patch put in after the original columns collapsed.
+- **The brick arch**, put in after an earthquake in 442 brought down two of the columns.
 - **The fish-market plaque** on a nearby pillar. For centuries this was Rome's fish market, the *pescheria*, which gave the church its name. The Latin text claims the heads of fish longer than the slab for the city officials.
 - **Column fragments** lying loose in the excavated area below the walkway.
 

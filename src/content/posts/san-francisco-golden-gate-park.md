@@ -58,7 +58,7 @@ faq:
     a: Most visitors think so; it's compact but historically distinct from the rest of the park, dating to 1894, and going right at opening avoids the worst of the crowds and tour groups.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 Most people picture Golden Gate Park as one thing, maybe the bison paddock or the Japanese Tea Garden, and then get there and realize it's three miles long. It runs from the edge of the Haight almost to the Pacific Ocean, a rectangle of reclaimed sand dunes that San Francisco spent the 1870s onward turning into meadows, lakes, and windbreaks of eucalyptus and Monterey pine. At 1,017 acres it's bigger than Central Park, and it doesn't reveal itself from any single entrance.
@@ -87,7 +87,7 @@ The de Young's tower has a free observation floor with views back across the par
 
 ## Japanese Tea Garden's morning ritual
 
-The Tea Garden predates the rest of the park's plantings in some sections, laid out originally for the 1894 California Midwinter Exposition and maintained since as a formal Japanese-style garden of koi ponds, a pagoda, and a steeply arched drum bridge that photographs better than it walks.
+The Tea Garden was laid out originally for the 1894 California Midwinter Exposition and has been maintained since as a formal Japanese-style garden of koi ponds, a pagoda, and a steeply arched drum bridge that photographs better than it walks.
 
 It's one of the few paid attractions inside the park, and it opens before most of the surrounding museums. Getting there at opening avoids both the tour buses and the narrow-path bottlenecks that build up by midday.
 

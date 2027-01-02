@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jiufen-jiufen-qingyun-temple
-srcHash: 'ad17eaa7cd40'
+srcHash: 'a9b17298369f'
 title: 'Templo Qingyun de Jiufen: Guía de viaje (4,7★)'
 description: 'El templo Qingyun se alza sobre el casco antiguo de Jiufen, en la calle Biner (Biner Road), a poca distancia cuesta arriba de la calle comercial principal, Shuqi Road, y permanece abierto todos los días de 7:00 a 17:30. 4,7★ (879 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: El templo Qingyun se alza sobre el casco antiguo de Jiufen, en la calle Biner (Biner Road), a poca distancia cuesta arriba de la calle comercial principal, Shuqi Road, y permanece abierto todos los días de 7:00 a 17:30. Es más tranquilo que las casas de té y los callejones de faroles de Jiufen; las horas de mayor calma son justo a la apertura los fines de semana (7:00-8:00), ya que entre las 9:00 y las 16:00 se llena de visitantes. Calcule entre 20 y 30 minutos, más si se queda a contemplar la vista del puerto.
@@ -26,7 +26,7 @@ El templo Qingyun se encuentra más arriba, en Biner Road, en la aldea de Jishan
 
 ## Qué encontrará realmente
 
-Se trata de un templo en pleno funcionamiento, no de una pieza de museo, así que hay que esperar humo de incienso, mesas plegables con ofrendas y el murmullo bajo de las oraciones, más que vitrinas o carteles explicativos. Su atractivo no reside tanto en tallas ornamentadas como en su emplazamiento: domina desde lo alto los tejados de Jiufen y se asoma hacia la costa cercana a Keelung.
+El templo está dedicado sobre todo a Shennong, dios de los cinco granos. Se trata de un lugar de culto en pleno funcionamiento, no de una pieza de museo, así que hay que esperar humo de incienso, mesas plegables con ofrendas y el murmullo bajo de las oraciones, más que vitrinas o carteles explicativos. Su atractivo no reside tanto en tallas ornamentadas como en su emplazamiento: domina desde lo alto los tejados de Jiufen y se asoma hacia la costa cercana a Keelung.
 
 En un día despejado se puede ver el mar desde la explanada de entrada, y esa es la razón principal para emprender la subida. Los vecinos siguen acudiendo a quemar incienso y a orar, así que conviene hablar en voz baja y evitar el espacio justo frente al altar principal cuando alguien esté en medio de un ritual.
 

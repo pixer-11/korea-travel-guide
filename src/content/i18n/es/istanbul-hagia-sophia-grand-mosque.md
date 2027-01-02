@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-hagia-sophia-grand-mosque
-srcHash: 'd1ac3168c82d'
+srcHash: 'bcc44e984f7c'
 title: 'Mezquita Mayor de Santa Sofía: Guía de Viaje de Estambul (4,8★)'
 description: 'La Mezquita Mayor de Santa Sofía se encuentra en el distrito de Sultanahmet, en Estambul, y se puede visitar de 9:00 a 19:00 aproximadamente, salvo durante los horarios de oración. 4,8★ (136.509 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Mezquita Mayor de Santa Sofía se encuentra en el distrito de Sultanahmet, en Estambul, y se puede visitar de 9:00 a 19:00 aproximadamente, salvo durante los horarios de oración. Conviene ir a las 9:00 de un día laborable, cuando hay menos gente. Los fines de semana se llena desde las 10:00 hasta el cierre. Los visitantes extranjeros necesitan una entrada para la galería superior y deben contar con controles de seguridad similares a los de un aeropuerto y llevar ropa que no deje demasiada piel al descubierto.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
     a: Entre semana, a las 9:00 en punto. Conviene evitar los fines de semana desde las 10:00 hasta el cierre, cuando hay más afluencia, y los viernes desde aproximadamente el mediodía hasta las 14:30, cuando se suspenden las visitas turísticas.
   - q: ¿Cómo se llega hasta allí?
-    a: Se toma el tranvía T1 hasta la estación de Sultanahmet; desde allí hay dos minutos a pie, justo al lado de la Mezquita Azul y el Palacio de Topkapı.
+    a: Se toma el tranvía T1 hasta la estación de Sultanahmet; desde allí hay unos cinco minutos a pie, justo al lado de la Mezquita Azul y el Palacio de Topkapı.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Conviene reservar entre 30 y 45 minutos para la galería superior y sumar el tiempo de espera en la cola del control de seguridad.
   - q: ¿Hay algún código de vestimenta?
@@ -28,7 +28,7 @@ Conviene buscar los mosaicos cristianos que sobreviven en las galerías superior
 
 ## Cómo entrar
 
-Se encuentra en Sultanahmet, en el distrito de Fatih, justo al lado de la Mezquita Azul y el Palacio de Topkapı. La parada más cercana es Sultanahmet, en la línea de tranvía T1, a dos minutos a pie.
+Se encuentra en Sultanahmet, en el distrito de Fatih, justo al lado de la Mezquita Azul y el Palacio de Topkapı. La parada más cercana es Sultanahmet, en la línea de tranvía T1, a unos cinco minutos a pie.
 
 Los visitantes extranjeros entran por un acceso independiente frente a la fuente de Ahmed III y siguen un recorrido de pago por la galería superior, donde se encuentran la mayoría de los mosaicos. La sala de oración de la planta baja está reservada a los fieles.
 

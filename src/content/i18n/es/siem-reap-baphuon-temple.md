@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: siem-reap-baphuon-temple
-srcHash: '2c60526bfe00'
+srcHash: 'ea05a4a6c20d'
 title: 'Templo de Baphuon: Guía de Viaje de Siem Reap (4.7★)'
 description: 'El templo de Baphuon se encuentra dentro de Angkor Thom, justo al norte del Bayon y a poca distancia a pie de la Terraza de los Elefantes, abierto todos los días de 7:30 a 17:30. 4.7★ (2,239 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El templo de Baphuon se encuentra dentro de Angkor Thom, justo al norte del Bayon y a poca distancia a pie de la Terraza de los Elefantes, abierto todos los días de 7:30 a 17:30. Recibe menos visitantes que Angkor Wat o el Bayon, así que conviene ir justo a la hora de apertura o al final de la tarde para tener la terraza superior casi para uno solo. Conviene reservar entre 30 y 45 minutos, incluida la empinada subida, y llevar calzado con buen agarre.
@@ -22,7 +22,7 @@ faq:
 
 Baphuon recibe menos visitantes que Angkor Wat o el Bayon. Se trata de una pirámide de tres niveles construida a mediados del siglo XI bajo el rey Udayadityavarman II, dedicada a Shiva, que es más de un siglo anterior al Bayon.
 
-Lo primero que llama la atención es la magnitud de la reconstrucción. Arqueólogos franceses dedicaron décadas a reensamblarlo mediante el método de la *anastilosis*, numerando y volviendo a colocar decenas de miles de bloques originales de arenisca después de que la estructura se derrumbara parcialmente. El resultado resulta menos pulido que Angkor Wat, más crudo y geológico, como si fuera una colina de piedra tallada en lugar de un monumento terminado.
+Lo primero que llama la atención es la magnitud de la reconstrucción. Arqueólogos franceses dedicaron décadas a reensamblarlo mediante el método de la *anastilosis*, numerando y volviendo a colocar unos 300.000 bloques originales de arenisca después de que la estructura se derrumbara parcialmente. El resultado resulta menos pulido que Angkor Wat, más crudo y geológico, como si fuera una colina de piedra tallada en lugar de un monumento terminado.
 
 ## Cómo llegar y cómo entrar
 

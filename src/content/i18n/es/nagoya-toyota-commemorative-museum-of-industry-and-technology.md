@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nagoya-toyota-commemorative-museum-of-industry-and-technology
-srcHash: 'a1c9ec1e55fd'
+srcHash: 'd9a164ee3b75'
 title: 'Museo Conmemorativo Toyota de Industria y Tecnología: Guía de Viaje de Nagoya'
 description: 'El Museo Conmemorativo Toyota de Industria y Tecnología se encuentra en el barrio de Nishi, en Nagoya, dentro de una antigua hilandería Toyoda de ladrillo rojo cerca de la estación de Sako. 4,6★ (14.527 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo Conmemorativo Toyota de Industria y Tecnología se encuentra en el barrio de Nishi, en Nagoya, dentro de una antigua hilandería Toyoda de ladrillo rojo cerca de la estación de Sako. Normalmente abre de martes a domingo, de 9:30 a 17:00, y si el lunes es festivo nacional, el cierre se traslada al martes. Los fines de semana registra la mayor afluencia entre las 10:00 y las 17:00, así que conviene visitarlo un día laborable por la mañana. Calcule entre dos y tres horas para ver los telares textiles en funcionamiento y conocer los orígenes de la empresa automovilística que surgió de ellos.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Esto no es un concesionario con vehículos conceptuales relucientes bajo focos. Es una lección de historia viva, alojada en la auténtica fábrica de ladrillo rojo donde Sakichi Toyoda construyó telares automáticos antes de que su hijo Kiichiro reorientara el negocio familiar hacia los automóviles.
+Esto no es un concesionario con vehículos conceptuales relucientes bajo focos. Es una lección de historia viva, alojada en el edificio de ladrillo rojo de la fábrica de tejidos que Sakichi Toyoda fundó antes de que su hijo Kiichiro reorientara el negocio familiar hacia los automóviles.
 
 Se viene aquí por las máquinas en sí: decenas de ellas, todavía en marcha. El personal hace demostraciones de telares mecánicos centenarios que traquetean a toda velocidad, con lanzaderas que se disparan de un lado a otro tan rápido que la primera vez uno se sobresalta. El ruido, el olor a aceite, la vibración en el suelo: este es un patrimonio industrial que se siente, no solo se lee.
 

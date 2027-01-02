@@ -62,20 +62,20 @@ faq:
     a: Go shortly after opening in the morning or later in the afternoon. Mid-morning through early afternoon tends to draw tour groups and school trips since this is one of Cebu's most-visited landmarks.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-Fort San Pedro is the oldest and smallest triangular fort in the Philippines, and standing inside its thick coral-stone walls is the closest you'll get to the Cebu that Spanish colonizers built from scratch in the 1700s. The current structure dates to 1738, though the site itself traces back to 1565, when Miguel López de Legazpi's expedition first fortified this stretch of coastline.
+Fort San Pedro is the oldest and smallest triangular fort in the Philippines, and standing inside its thick coral-stone walls is the closest you'll get to early Spanish Cebu. The current structure dates to 1738, though the site itself traces back to 1565, when Miguel López de Legazpi's expedition first fortified this stretch of coastline.
 
-Today the interior holds a shaded garden and a small museum, but the real draw is the fort itself: uneven stone ramparts, cannon emplacements aimed out toward what was once open sea, and thick walls that have survived earthquakes, sieges, and a World War II occupation by Japanese forces.
+Today the interior holds a shaded garden and a small museum, but the real draw is the fort itself: uneven stone ramparts, cannon emplacements aimed out toward what was once open sea, and thick walls, restored after they had largely crumbled by the late 1960s.
 
 ## What you'll see inside
 
 Walking in through the main gate, the noise of the surrounding city (jeepneys, tricycles, vendors along A. Pigafetta Street) drops away almost immediately. The courtyard is planted with acacia and fire trees, and benches sit in patches of shade that make this one of the cooler spots in downtown Cebu at midday. Stone stairs lead up onto the ramparts, where you can walk the perimeter and look down into the dry moat area and out toward the harbor.
 
-Inside the old barracks rooms, the museum displays a modest collection: colonial-era relics, religious artifacts, old photographs of the fort in disrepair before restoration, and a scale model showing how the layout has changed over four centuries. It's not a large collection, and you can see all of it in about 20 minutes, but the informational panels do a good job explaining how the fort shifted roles, Spanish garrison, American military post, Japanese internment site, and finally a public park.
+Inside the old barracks rooms, the museum displays a modest collection: colonial-era relics, religious artifacts, old photographs of the fort in disrepair before restoration, and a scale model showing how the layout has changed over four centuries. It's not a large collection, and you can see all of it in about 20 minutes, but the informational panels do a good job explaining how the fort shifted roles, Spanish garrison, American military post, wartime refuge for the city's Japanese residents, and finally a public park.
 
 ## Getting there
 

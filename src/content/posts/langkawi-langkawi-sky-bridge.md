@@ -1,6 +1,6 @@
 ---
 title: 'Langkawi Sky Bridge: Travel Guide (4.6★)'
-description: The Langkawi Sky Bridge is a 125-metre curved suspension bridge at the top of Gunung Mat Cincang, reached via the SkyCab cable car from Oriental Village. 4.6★ (20,877 reviews). What visitors say, hours, and tips.
+description: The Langkawi Sky Bridge is a 125-metre curved cable-stayed bridge at the top of Gunung Mat Cincang, reached via the SkyCab cable car from Oriental Village. 4.6★ (20,877 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Langkawi
 category: attraction
@@ -64,12 +64,7 @@ place:
 tags:
   - langkawi
   - museum
-quickAnswer: >-
-  The Langkawi Sky Bridge is a 125-metre curved suspension bridge at the top of
-  Gunung Mat Cincang, reached via the SkyCab cable car from Oriental Village.
-  It's open daily 9:30am–6pm; go right at opening or in the last hour (5–6pm) to
-  dodge the crowds, since 11am–4pm on weekends gets packed. Budget half a day
-  once you factor in cable car queues.
+quickAnswer: The Langkawi Sky Bridge is a 125-metre curved cable-stayed bridge at the top of Gunung Mat Cincang, reached via the SkyCab cable car from Oriental Village. It's open daily 9:30am–6pm; go right at opening or in the last hour (5–6pm) to dodge the crowds, since 11am–4pm on weekends gets packed. Budget half a day once you factor in cable car queues.
 faq:
   - q: How do you get to the Langkawi Sky Bridge?
     a: You take the SkyCab cable car from Oriental Village in Burau Bay, on Langkawi's northwest coast. It's a two-stage cable car ride of about 15 minutes, followed by a 10-minute walk on a jungle trail with steps, or a ride on the SkyGlide lift, which has its own ticket.

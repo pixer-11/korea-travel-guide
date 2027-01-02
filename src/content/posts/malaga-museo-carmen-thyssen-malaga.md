@@ -1,6 +1,6 @@
 ---
 title: 'Museo Carmen Thyssen Málaga: Malaga Travel Guide (4.6★)'
-description: Museo Carmen Thyssen Málaga sits on Calle Compañía in the Centro Histórico, inside a restored 16th-century palace just off Plaza de la Constitución. 4.6★ (10,419 reviews). What visitors say, hours, and tips.
+description: Museo Carmen Thyssen Málaga sits on Calle Compañía in the Centro Histórico, in a restored 16th-century palace and the new galleries built beside it, just off Plaza de la Constitución. 4.6★ (10,419 reviews). What visitors say, hours, and tips.
 country: Spain
 region: Malaga
 category: attraction
@@ -40,7 +40,7 @@ place:
 tags:
   - malaga
   - museum
-quickAnswer: Museo Carmen Thyssen Málaga sits on Calle Compañía in the Centro Histórico, inside a restored 16th-century palace just off Plaza de la Constitución. It's open Tuesday to Sunday, 10am to 8pm (closed Mondays), and given its popularity, aim for the first hour after opening or the last two hours before closing to avoid the biggest tour groups. Budget 90 minutes to two hours for the permanent collection of 19th-century Spanish and Andalusian painting.
+quickAnswer: Museo Carmen Thyssen Málaga sits on Calle Compañía in the Centro Histórico, in a restored 16th-century palace and the new galleries built beside it, just off Plaza de la Constitución. It's open Tuesday to Sunday, 10am to 8pm (closed Mondays), and given its popularity, aim for the first hour after opening or the last two hours before closing to avoid the biggest tour groups. Budget 90 minutes to two hours for the permanent collection of 19th-century Spanish and Andalusian painting.
 faq:
   - q: What are the opening hours for Museo Carmen Thyssen Málaga?
     a: Tuesday to Sunday, 10am to 8pm. It normally closes on Mondays, though it opens on some public-holiday Mondays. Last entry is 30 minutes before closing. The museum closes at 3pm on December 24 and 31 and stays shut on December 25, January 1 and January 6.
@@ -54,7 +54,7 @@ faq:
     a: Booking online ahead is a good idea given how consistently busy the museum runs, especially on weekends and cruise-ship days.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 The building itself is worth pausing for before you buy a ticket. The Palacio de Villalón dates to the 1500s, and the museum's renovation kept the original stone courtyard, the wooden ceilings, and the layered brickwork you'd expect from a Renaissance-era Málaga townhouse. Walking in from Calle Compañía, you cross from a narrow pedestrian street into an open patio that immediately resets the pace.

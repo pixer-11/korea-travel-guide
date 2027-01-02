@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: verona-giusti-garden
-srcHash: '609bd61b547c'
+srcHash: 'f6eef9cdfc80'
 title: 'Giardino Giusti: Guía de Viaje de Verona (4,5★)'
 description: 'El Giardino Giusti, en el barrio veronés de Veronetta, al otro lado del Adigio desde el centro histórico, es un jardín escalonado del siglo XVI famoso por su avenida de cipreses recortados y por la gruta de piedra con rostro que asoma desde la colina. 4,5★ (6.305 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Giardino Giusti, en el barrio veronés de Veronetta, al otro lado del Adigio desde el centro histórico, es un jardín escalonado del siglo XVI famoso por su avenida de cipreses recortados y por la gruta de piedra con rostro que asoma desde la colina. El horario varía según la temporada y el momento más tranquilo es justo después de la apertura, antes de que lleguen los grupos turísticos hacia el mediodía. Las tardes de fin de semana siguen siendo concurridas. Conviene reservar una hora, quizá noventa minutos si se sube hasta el mirador de la parte alta.
@@ -24,7 +24,7 @@ El jardín pertenece a la familia Giusti desde el siglo XVI y sigue en sus manos
 
 ## La avenida de cipreses y el laberinto de setos
 
-Caminando en línea recta desde la entrada se llega a la imagen más característica del jardín: una avenida perfectamente recta de cipreses, algunos supuestamente plantados en el siglo XVI, que se dirige hacia la colina. Se dice que Dante admiró estos mismos árboles, aunque conviene tomar esa afirmación como leyenda del jardín antes que como hecho documentado.
+Caminando en línea recta desde la entrada se llega a la imagen más característica del jardín: una avenida perfectamente recta de cipreses, algunos supuestamente plantados en el siglo XVI, que se dirige hacia la colina.
 
 A ambos lados de la avenida, setos bajos de boj forman un dibujo de parterre que solo se aprecia por completo desde arriba. Ese es precisamente el truco del Giardino Giusti: está pensado para contemplarse dos veces, una a nivel del suelo, entre los setos, y otra desde la terraza superior, donde de repente la geometría cobra sentido.
 

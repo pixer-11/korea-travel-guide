@@ -1,13 +1,13 @@
 ---
 lang: ko
 slug: tsim-sha-tsui-tsim-sha-tsui-promenade
-srcHash: '52f85ac98827'
+srcHash: '5b5461f0891a'
 title: 침사추이 프롬나드(Tsim Sha Tsui Promenade) 여행 가이드 (4.5★)
 description: 침사추이 프롬나드는 빅토리아 하버(Victoria Harbour)를 따라 이어지는 산책로로, 홍콩섬 스카이라인을 마주보고 있습니다. 무료이며 24시간 개방되어 있고, 관광버스가 몰려들기 전 이른 아침이 가장 한적합니다. 4.5★(리뷰 125개). 방문객 후기, 운영 시간, 팁을 확인하세요.
 quickAnswer: 침사추이 프롬나드는 빅토리아 하버를 따라 이어지는 산책로로, 홍콩섬 스카이라인을 마주보고 있습니다. 무료이며 24시간 개방되어 있고, 관광버스가 몰려들기 전 이른 아침이 가장 한적합니다. 멋진 전망과 스타의 거리(Avenue of Stars), 해가 진 뒤 불을 밝히는 빌딩들을 보러 오는 곳이지만, 이 복잡한 도시에서 보기 드문 시원한 공기와 탁 트인 하늘을 즐기러 아무 때나 산책해도 좋습니다.
 faq:
   - q: 침사추이 프롬나드는 어떻게 가나요?
-    a: MTR 이스트 침사추이역(East Tsim Sha Tsui Station, 뚠마선(Tuen Ma Line), J번 또는 L번 출구) 또는 침사추이역(Tsim Sha Tsui Station, 췬완선(Tsuen Wan Line), L6번 출구)에서 내리면 워터프론트까지 도보로 금방입니다. 센트럴(Central)에서 출발하는 스타페리(Star Ferry)도 근처에 정박합니다.
+    a: MTR 이스트 침사추이역(East Tsim Sha Tsui Station, 뚠마선(Tuen Ma Line), J번 또는 L6번 출구) 또는 침사추이역(Tsim Sha Tsui Station, 췬완선(Tsuen Wan Line), E번 출구)에서 내리면 워터프론트까지 도보로 금방입니다. 센트럴(Central)에서 출발하는 스타페리(Star Ferry)도 근처에 정박합니다.
   - q: 입장료가 있나요?
     a: 아니요, 프롬나드는 무료이며 매일 24시간 개방되어 있고 티켓이나 게이트가 없습니다.
   - q: 가장 한적한 방문 시간은 언제인가요?
@@ -29,7 +29,7 @@ faq:
 프롬나드는 침사추이 동부(Tsim Sha Tsui East)를 따라 이어져 있으며, 여러 MTR 출구에서 도보로 쉽게 접근할 수 있습니다.
 
 - **스타페리 선착장(Star Ferry Pier) / 스타의 거리(Avenue of Stars)**: 이스트 침사추이역(East Tsim Sha Tsui Station, 뚠마선(Tuen Ma Line)) J번 또는 L번 출구
-- **시계탑(Clock Tower) 인근 센트럴 방면**: 침사추이역(Tsim Sha Tsui Station, 췬완선(Tsuen Wan Line)) L6번 출구
+- **시계탑(Clock Tower) 인근 센트럴 방면**: 침사추이역(Tsim Sha Tsui Station, 췬완선(Tsuen Wan Line)) E번 출구, 또는 이스트 침사추이역(뚠마선) L6번 출구
 - 또는 센트럴에서 스타페리를 직접 타는 방법도 있습니다. 약 10분이면 건널 수 있고, 내리면 거의 바로 산책로입니다
 
 일단 도착하면 산책로가 1킬로미터 넘게 이어지므로, 한쪽 끝을 골라 반대편으로 걸어가는 것이 좋습니다.

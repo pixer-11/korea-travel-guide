@@ -59,12 +59,12 @@ faq:
   - q: When is the quietest time to visit?
     a: Mornings from Tuesday to Friday are generally calmest if you want to go inside. On weekends, try to arrive at 10am, when the visitor service centre opens. The busiest stretch is 11am to 6pm, when day-trippers pack the courtyards and shops.
   - q: How do I get there from Hualien Railway Station?
-    a: It's about a 15–20 minute walk, or a few minutes by taxi or rented YouBike. The park sits in central Hualien City on Zhonghua Road.
+    a: It's about a 30-minute walk, or a short ride by taxi or rented YouBike. The park sits in central Hualien City on Zhonghua Road.
   - q: How much time should I set aside?
     a: Plan for roughly 1.5 to 2 hours if you want to actually browse the shops and galleries rather than just walk past the buildings.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -75,7 +75,7 @@ Today those same shells house design studios, indie boutiques, and galleries sho
 
 ## Getting there
 
-The park sits on Zhonghua Road in central Hualien City, an easy 15–20 minute walk from Hualien Railway Station. If you'd rather not walk, a taxi or YouBike rental from the station gets you there in minutes.
+The park sits on Zhonghua Road in central Hualien City, about a 30-minute walk from Hualien Railway Station. If you'd rather not walk, a taxi or YouBike rental from the station gets you there in minutes.
 
 Many visitors fold it into a walk that also takes in Dongdamen Night Market and the nearby riverside, since all three sit within a compact downtown pocket.
 

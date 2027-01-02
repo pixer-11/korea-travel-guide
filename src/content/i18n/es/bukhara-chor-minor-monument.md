@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bukhara-chor-minor-monument
-srcHash: '74da2da72f88'
+srcHash: '78d5b383dd0f'
 title: 'Monumento Chor Minor: Guía de viaje de Bujará (4,6★)'
 description: 'Chor Minor es una pequeña portada de cuatro torres escondida en una callejuela residencial, a unos 10-15 minutos a pie al noreste de Lyabi-Hauz, en Bujará. 4,6★ (2.556 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Chor Minor es una pequeña portada de cuatro torres escondida en una callejuela residencial, a unos 10-15 minutos a pie al noreste de Lyabi-Hauz, en Bujará. Abre todos los días de 8:00 a 20:00, la visita apenas lleva de 15 a 20 minutos y el momento más tranquilo es entre las 8:00 y las 10:00, antes de que lleguen los grupos turísticos y los vendedores de recuerdos. Combínala con un paseo por la mahalla circundante para vivir la experiencia completa.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué visitarlo
 
-Chor Minor parece una portada solitaria porque la mayor parte de lo que antes la rodeaba ha desaparecido. Construida en 1807, marcaba en su día el acceso a una escuela religiosa que con el tiempo se derrumbó, dejando en pie esta extraña estructura desproporcionada, como el decorado de una obra de teatro sin la función.
+Chor Minor parece una portada solitaria porque la mayor parte de lo que antes la rodeaba ha desaparecido. Construida en 1807, marcaba en su día el acceso a una escuela religiosa que ya no existe, dejando en pie esta extraña estructura desproporcionada, como el decorado de una obra de teatro sin la función.
 
 Lo primero que llama la atención es el desequilibrio. Cuatro torres achaparradas, cada una coronada por una cúpula de azulejos turquesa distinta, se alzan sobre una base de ladrillo cuadrada que parece demasiado sencilla para sostenerlas. No hay dos cúpulas iguales, y los habitantes de Bujará llevan tiempo debatiendo qué simbolizan las cuatro torres: desde las cuatro escuelas del pensamiento suní hasta las raíces zoroástricas de la ciudad.
 
@@ -40,7 +40,7 @@ Calcula entre 15 y 20 minutos para la visita. No es un lugar en el que te quedes
 
 ## La madraza desaparecida
 
-La madraza a la que Chor Minor daba acceso fue construida por Khalif Niyazkul, un rico comerciante turcomano. El fuego, los terremotos y el paso del tiempo se llevaron el resto del complejo a lo largo de los siglos XIX y XX, dejando en pie únicamente esta portada.
+La madraza a la que Chor Minor daba acceso fue construida por Khalif Niyazkul, un rico comerciante turcomano. En la década de 1950 se desmontaron parte de la madraza y su mezquita para aprovechar los ladrillos y otros materiales, y hoy apenas queda nada más que esta portada.
 
 Esa historia pasa fácilmente desapercibida si uno se limita a hacer una foto y seguir camino. Si te fijas en la base de la estructura, todavía se distingue el punto donde antes se unían los muros del recinto de la madraza: el contorno tenue de un edificio mucho más grande.
 

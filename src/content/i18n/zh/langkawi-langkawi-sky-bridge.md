@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: langkawi-langkawi-sky-bridge
-srcHash: '313af91ddaa9'
+srcHash: '48500fe499bf'
 title: 兰卡威天空之桥旅行指南（4.6★）
-description: 兰卡威天空之桥是一座长125米的弧形悬索桥，坐落在瑞士山（Gunung Mat Cincang）山顶，需从东方村（Oriental Village）搭乘天空缆车（SkyCab）前往。4.6★（20,877条评价）。游客怎么说、开放时间与实用建议，一并奉上。
-quickAnswer: 兰卡威天空之桥是一座长125米的弧形悬索桥，坐落在瑞士山（Gunung Mat Cincang）山顶，需从东方村（Oriental Village）搭乘天空缆车（SkyCab）前往。这里每天上午9:30至下午6:00开放，建议一开门就去，或者赶在关门前的最后一小时（下午5点–6点）前往，以避开人潮，因为周末上午11点至下午4点时段总是人满为患。算上缆车排队的时间，游玩这里最好留出半天。
+description: 兰卡威天空之桥是一座长125米的弧形斜拉桥，坐落在Mat Cincang山（Gunung Mat Cincang）山顶，需从东方村（Oriental Village）搭乘天空缆车（SkyCab）前往。4.6★（20,877条评价）。游客怎么说、开放时间与实用建议，一并奉上。
+quickAnswer: 兰卡威天空之桥是一座长125米的弧形斜拉桥，坐落在Mat Cincang山（Gunung Mat Cincang）山顶，需从东方村（Oriental Village）搭乘天空缆车（SkyCab）前往。这里每天上午9:30至下午6:00开放，建议一开门就去，或者赶在关门前的最后一小时（下午5点–6点）前往，以避开人潮，因为周末上午11点至下午4点时段总是人满为患。算上缆车排队的时间，游玩这里最好留出半天。
 faq:
   - q: 如何前往兰卡威天空之桥？
     a: 你需要从兰卡威西北海岸布劳湾（Burau Bay）的东方村（Oriental Village）搭乘天空缆车（SkyCab）前往，缆车分两段，全程约15分钟，下车后沿着设有台阶的丛林小径步行10分钟，或搭乘需要单独购票的SkyGlide升降机即可到达桥面。
@@ -26,7 +26,7 @@ faq:
 
 ## 交通方式
 
-天空之桥坐落在瑞士山（Gunung Mat Cincang）山顶，无法开车抵达，只能搭乘天空缆车（SkyCab）前往。缆车站点位于兰卡威西北海岸布劳湾（Burau Bay）的东方村（Oriental Village）。
+天空之桥坐落在Mat Cincang山（Gunung Mat Cincang）山顶，无法开车抵达，只能搭乘天空缆车（SkyCab）前往。缆车站点位于兰卡威西北海岸布劳湾（Burau Bay）的东方村（Oriental Village）。
 
 - 起点站：布劳湾东方村
 - 车程：分两段缆车，全程约15分钟

@@ -50,19 +50,19 @@ faq:
     a: The ruins are a state archaeological site with a small admission fee. The bigger cost is the boat trip or charter, which varies by operator and season.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## Why Gemiler Island is worth the boat ride
 
 You won't drive here. That's the point.
 
-Gemiler Island sits in a bay between Ölüdeniz and Kaya Köyü, reachable only by boat, and the crossing itself sets the mood, turquoise water, pine-covered slopes, and a silhouette of broken domes rising from the scrubland ahead. Locals call it Gemiler Adası, and once ancient sailors called it Saint Nicholas Island, believing it briefly held the relics of the saint later moved to Bari.
+Gemiler Island sits in a bay between Ölüdeniz and Kaya Köyü, reachable only by boat, and the crossing itself sets the mood, turquoise water, pine-covered slopes, and a silhouette of broken domes rising from the scrubland ahead. Locals call it Gemiler Adası, and it is also known as Saint Nicholas Island. Archaeologists believe the saint was first buried here, and that his relics were moved to Myra in the 650s.
 
 ## What you'll actually see
 
 The island is uninhabited, and that's what makes it feel different from the ruins you tour by bus elsewhere in Turkey.
 
-Stone steps climb through pine and thyme scrub past four ruined Byzantine churches, cisterns, and a covered stone walkway once used by pilgrims. At the summit, a windswept viewpoint looks straight across to Gemiler Bay and the mountains behind Ölüdeniz.
+Stone steps climb through pine and thyme scrub past the ruins of several Byzantine churches, cisterns, and a covered stone walkway once used by pilgrims. At the summit, a windswept viewpoint looks straight across to Gemiler Bay and the mountains behind Ölüdeniz.
 
 Things to look for as you climb:
 

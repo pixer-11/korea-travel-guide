@@ -80,7 +80,7 @@ faq:
   - q: How long should I spend there?
     a: Allow 45 minutes to an hour to walk the avenues and stop for coffee or a snack. If you want to shop properly at the butchers and grocers, give it longer.
   - q: What's nearby?
-    a: Carfax Tower is next to the High Street entrance. Jesus College and Turl Street are just north, and the Radcliffe Camera is about five minutes' walk east.
+    a: Carfax Tower is next to the High Street entrance. Jesus College is just north across Market Street, Turl Street runs along the east side, and the Radcliffe Camera is about five minutes' walk east.
 aiGenerated: true
 draft: false
 updatedDate: '2027-01-02'
@@ -101,7 +101,7 @@ The market has several entrances, and they matter because the place is a maze. C
 - **From Gloucester Green coach station:** under 10 minutes south via Cornmarket.
 - **By car:** city-centre parking is tight. The Park & Ride buses into the centre stop within a short walk.
 
-Jesus College and Turl Street sit just north. The Radcliffe Camera is five minutes east, so it slots into a walking loop of the old centre.
+Jesus College sits just north, across Market Street, and Turl Street runs along the east side. The Radcliffe Camera is five minutes east, so it slots into a walking loop of the old centre.
 
 ## What to eat between the stalls
 

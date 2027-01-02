@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-central-park-tashkent
-srcHash: '59e6235d5c39'
+srcHash: 'f94f1ea74b97'
 title: 'Central Park: guía de viaje de Taskent (4,7★)'
 description: 'El Central Park de Taskent (antes parque Mirzo Ulugbek/Telman) es un frondoso parque de atracciones y recreo en la calle Movarounnahr, abierto todos los días de 10:00 a 23:00. 4,7★ (972 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Central Park de Taskent (antes parque Mirzo Ulugbek/Telman) es un frondoso parque de atracciones y recreo situado en la calle Movarounnahr, abierto todos los días de 10:00 a 23:00. Es una opción más tranquila y poco conocida frente a las grandes atracciones de Taskent; los momentos de menor afluencia son los días laborables de 10:00 a 12:00 y las mañanas de fin de semana de 11:00 a 12:00. Conviene reservar entre dos y tres horas para las atracciones, un paseo junto al lago y una vuelta nocturna cuando se encienden las fuentes.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el horario del Central Park de Taskent?
     a: Abre todos los días de 10:00 a 23:00, sin día de cierre semanal, así que tanto las mañanas como las noches son buenas opciones.
   - q: ¿Cuándo es el momento más tranquilo para visitarlo?
-    a: Los días laborables entre las 10:00 y las 12:00 son los más tranquilos, seguidos de las mañanas de fin de semana de 11:00 a 16:00. Conviene evitar los fines de semana de 14:00 a 23:00, cuando hay más gente.
+    a: Los días laborables entre las 10:00 y las 12:00 son los más tranquilos, seguidos de las mañanas de fin de semana de 11:00 a 12:00. Conviene evitar los fines de semana de 14:00 a 23:00, cuando hay más gente.
   - q: ¿Cómo se llega al Central Park de Taskent?
     a: Se encuentra en la calle Movarounnahr; la forma más sencilla de llegar es en taxi o mediante una aplicación como Yandex Go desde el centro de Taskent, ya que muestran la tarifa exacta antes de subir.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -22,7 +22,7 @@ faq:
 
 El Central Park no busca deslumbrar desde la entrada. Nada más cruzar la puerta, entre hileras de plátanos de sombra, el ruido de la calle Movarounnahr desaparece casi por completo.
 
-Se trata del parque de atracciones más antiguo y apacible de Taskent, construido en la época soviética como parque Mirzo Ulugbek, aunque los vecinos todavía lo conocen por su antiguo apodo, parque Telman. Aquí conviven el encanto oxidado de la nostalgia y una noria que sigue funcionando. Es un lugar al que las familias acuden para pasear, no solo para hacer cola en las atracciones.
+Se trata de un parque de atracciones de Taskent antiguo y apacible. Abrió en 1934 como parque Telman y tras la independencia tomó el nombre de Mirzo Ulugbek. La renovación de 2018 conservó las avenidas y los árboles de siempre y añadió nuevas atracciones. Muchos vecinos lo siguen llamando parque Telman. Es un lugar al que las familias acuden para pasear, no solo para hacer cola en las atracciones.
 
 Con una calificación de 4,7 estrellas basada en cerca de mil reseñas, resulta evidente que quienes lo visitan le tienen mucho cariño, aunque siga pasando desapercibido para la mayoría de los viajeros internacionales.
 
@@ -30,7 +30,7 @@ Con una calificación de 4,7 estrellas basada en cerca de mil reseñas, resulta 
 
 El parque está en la calle Movarounnahr, dentro de la trama urbana de Taskent, y se llega fácilmente en taxi o con una aplicación de transporte desde la mayoría de los hoteles del centro. Yandex Go y las aplicaciones de taxi locales son la forma más sencilla de conocer la tarifa exacta antes de subir.
 
-Quienes prefieran el transporte público deben preguntar en su hotel cuál es la parada de metro más cercana a la calle Movarounnahr el mismo día de la visita, ya que la red de metro de Taskent se ha ampliado en los últimos años. En cualquier caso, recorrer a pie el último tramo bajo el arbolado del parque forma parte del encanto.
+Para quienes prefieran el transporte público, la estación de metro más cercana es Hamid Olimjon, a unos diez minutos a pie hacia el norte. En cualquier caso, recorrer a pie el último tramo bajo el arbolado del parque forma parte del encanto.
 
 Las puertas abren todos los días de 10:00 a 23:00, así que no hay prisa por madrugar: se puede planear la visita en torno a la hora de comer, una tarde tranquila o una noche más fresca.
 
@@ -51,7 +51,7 @@ Algunas ideas que vale la pena incluir en la visita:
 
 Las tardes atraen a más público, sobre todo los fines de semana. Según los patrones recientes de afluencia, el tramo con más gente es el de los fines de semana de 14:00 a 23:00, cuando familias y grupos llenan los caminos y las colas para las atracciones se alargan.
 
-Para encontrar el parque casi vacío, lo mejor es ir entre semana por la mañana, de 10:00 a 12:00, justo después de la apertura. Las mañanas de fin de semana, de 11:00 a 16:00, también resultan notablemente más tranquilas que el ajetreo del final del día.
+Para encontrar el parque casi vacío, lo mejor es ir entre semana por la mañana, de 10:00 a 12:00, justo después de la apertura. Las mañanas de fin de semana, de 11:00 a 12:00, también resultan notablemente más tranquilas que el ajetreo del final del día.
 
 Dado el calor de los veranos en Taskent, las mañanas también son sencillamente más agradables: la sombra de los árboles ayuda, pero el sol del mediodía en julio y agosto es intenso. En primavera y otoño, una vez que baja el calor, las tardes son cuando el parque se siente más animado sin llegar a estar abarrotado.
 

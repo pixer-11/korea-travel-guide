@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: hiroshima-mitaki-temple
-srcHash: '26d61f20c3a0'
+srcHash: '558103d7d693'
 title: 'Templo Mitaki: Guía de viaje de Hiroshima (4,6★)'
 description: 'El templo Mitaki (Mitaki-ji) es un templo budista Shingon rodeado de bosque y alimentado por cascadas, escondido en un barranco sobre la estación de Mitaki, a unos 10 minutos en tren JR desde la estación de Hiroshima: un contrapunto tranquilo al Parque Memorial de la Paz. 4,6★ (1.325 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El templo Mitaki (Mitaki-ji) es un templo budista Shingon rodeado de bosque y alimentado por cascadas, escondido en un barranco sobre la estación de Mitaki, a unos 10 minutos en tren JR desde la estación de Hiroshima: un contrapunto tranquilo al Parque Memorial de la Paz. Conviene reservar entre 45 y 75 minutos para recorrer los senderos de piedra cubiertos de musgo, que pasan junto a tres cascadas, una pagoda de tres pisos y cientos de estatuas de Jizo desgastadas por el tiempo. El templo abre de 8:00 a 17:30 de febrero a noviembre y de 8:00 a 17:00 en diciembre y enero. Suele estar tranquilo entre semana, aunque puede llenarse entre las 9:00 y las 16:00 los sábados y domingos, así que lo mejor es visitarlo a primera hora o al final de la tarde.'
+quickAnswer: 'El templo Mitaki (Mitaki-ji) es un templo budista Shingon rodeado de bosque y alimentado por cascadas, escondido en un barranco sobre la estación de Mitaki, a unos 10 minutos en tren JR desde la estación de Hiroshima: un contrapunto tranquilo al Parque Memorial de la Paz. Conviene reservar entre 45 y 75 minutos para recorrer los senderos de piedra cubiertos de musgo, que pasan junto a tres cascadas, una pagoda bermellón y cientos de estatuas de Jizo desgastadas por el tiempo. El templo abre de 8:00 a 17:30 de febrero a noviembre y de 8:00 a 17:00 en diciembre y enero. Suele estar tranquilo entre semana, aunque puede llenarse entre las 9:00 y las 16:00 los sábados y domingos, así que lo mejor es visitarlo a primera hora o al final de la tarde.'
 faq:
   - q: ¿Cómo se llega al templo Mitaki desde la estación de Hiroshima?
     a: Se toma la línea JR Kabe hasta la estación de Mitaki (unos 10 minutos) y luego se camina cuesta arriba entre 15 y 20 minutos siguiendo las señales hasta la entrada del templo.
@@ -22,7 +22,7 @@ faq:
 
 La mayoría de los visitantes reparte su día en Hiroshima entre el Parque Memorial de la Paz y el santuario de Itsukushima, y nunca sube la colina hasta Mitaki-ji; precisamente por eso la experiencia resulta tan distinta cuando se hace. El nombre significa "tres cascadas", y es lo primero que se percibe al atravesar la puerta: el sonido del agua cayendo entre cedros y arces, que resuena contra la roca húmeda.
 
-Fundado en el siglo IX y reconstruido tras el bombardeo de 1945, el recinto del templo alberga también una pagoda de varios niveles trasladada desde la prefectura de Wakayama en la década de 1950 como memorial a las víctimas de la bomba atómica. Se trata de un detalle discreto pero cargado de peso, que da a la vegetación de este lugar una resonancia distinta a la de un paseo por un templo cualquiera.
+Fundado en el siglo IX, el templo salió casi indemne del bombardeo de 1945. El recinto alberga también un *tahoto* bermellón, una pagoda de dos pisos trasladada desde la prefectura de Wakayama en 1951 como memorial a las víctimas de la bomba atómica. Se trata de un detalle discreto pero cargado de peso, que da a la vegetación de este lugar una resonancia distinta a la de un paseo por un templo cualquiera.
 
 ## Cómo llegar
 
@@ -36,7 +36,7 @@ Como queda fuera del circuito turístico principal en torno al Parque de la Paz 
 
 Siguiendo el sendero principal de piedra, a los pocos minutos se llega a la primera de las tres cascadas que dan nombre al templo, cuya bruma refresca el aire incluso en verano. El camino asciende suavemente pasando junto a un grupo de estatuas de Jizo desgastadas por el tiempo —pequeñas figuras de piedra envueltas en tela roja descolorida, algunas sin nariz o sin manos tras siglos de intemperie— colocadas en huecos a lo largo de la pared rocosa.
 
-Más arriba, la pagoda se alza en un pequeño claro, con su madera oscura y sus tejados curvos recortados contra un fondo de arces que, de mediados a finales de noviembre, se tiñen de rojo intenso y dorado. El salón principal (Hondo), con su pesado tejado de estilo de paja, se encuentra a media pendiente; conviene quitarse los zapatos si se sube a la plataforma de madera para mirar el interior.
+Más arriba, la pagoda se alza en un pequeño claro, con su madera bermellón y sus tejados curvos recortados contra un fondo de arces que, de mediados a finales de noviembre, se tiñen de rojo intenso y dorado. El salón principal (Hondo), con su pesado tejado de estilo de paja, se encuentra a media pendiente; conviene quitarse los zapatos si se sube a la plataforma de madera para mirar el interior.
 
 La mayoría de los visitantes pasa aquí entre 45 minutos y poco más de una hora, más tiempo si se detienen junto a la segunda y la tercera cascada, más arriba en el barranco, que reciben muchos menos visitantes que el camino inferior.
 

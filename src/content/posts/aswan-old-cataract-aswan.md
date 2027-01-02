@@ -47,12 +47,12 @@ faq:
     a: The Nubian Museum is a few minutes uphill. Boats to Elephantine Island and felucca trips leave from the Corniche, and the Aga Khan Mausoleum is on the west bank opposite. Drive south to Shellal and take a motorboat to Philae Temple.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## A palace above the First Cataract
 
-The hotel takes its name from the river below it. Here the Nile breaks over the granite boulders of the First Cataract, the old southern frontier of pharaonic Egypt. Thomas Cook's company opened the hotel in 1899 for Victorian winter travellers coming upriver by steamer.
+The hotel takes its name from the river below it. Here the Nile breaks over the granite boulders of the First Cataract, the old southern frontier of pharaonic Egypt. Thomas Cook's company built the hotel in 1899 for Victorian winter travellers coming upriver by steamer.
 
 The building is a long terracotta-coloured Victorian block on a rocky bluff. Its terrace faces west over sailing feluccas toward Elephantine Island and the dunes beyond. Agatha Christie stayed here, and the hotel appears in *Death on the Nile*. That literary link is a large part of why so many visitors come.
 
@@ -90,4 +90,4 @@ The location lets you cover much of Aswan from the front gate.
 - **Aga Khan Mausoleum:** visible on the west-bank hill opposite the terrace.
 - **Philae Temple:** reached by motorboat from Shellal, south of town past the Old Aswan Dam.
 
-A terrace visit takes an hour or two. Stay overnight and the hotel becomes your base for two or three days of the sights above. The cooler months from October to April are the classic season, as they were for the steamer crowds in 1899.
+A terrace visit takes an hour or two. Stay overnight and the hotel becomes your base for two or three days of the sights above. The cooler months from October to April are the classic season, as they were for the steamer crowds around 1900.

@@ -68,7 +68,7 @@ faq:
     a: "Cover your shoulders and knees, take off your hat indoors, walk clockwise and step over temple thresholds rather than on them."
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Up the hill west of the centre
@@ -77,7 +77,7 @@ Gandan is a working monastery and not a museum. Maroon-robed monks cross the cou
 
 The complex stands in Bayangol district, roughly 2km west of Sükhbaatar Square. Ulaanbaatar has no metro, so you either walk or take a taxi. The walk from the square takes about 25–30 minutes through Soviet-era blocks, with a gentle climb at the end. A taxi drops you at the main gate in a few minutes when traffic allows.
 
-Gandan dates from the 19th century. It survived the communist purges of the late 1930s, which destroyed most of Mongolia's monasteries. During the socialist decades it was the only monastery allowed to stay open, so it carries more weight here than its size would suggest.
+Gandan dates from the 19th century. It survived the communist purges of the late 1930s, which destroyed most of Mongolia's monasteries. It was closed in 1939, and from its reopening in 1944 until 1989 it was the country's only active monastery, so it carries more weight here than its size would suggest.
 
 ## Inside the Janraisig temple
 

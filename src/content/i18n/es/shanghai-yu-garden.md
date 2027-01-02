@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: shanghai-yu-garden
-srcHash: '399d6eac42ab'
+srcHash: '8a8ed542d23c'
 title: 'Jardín Yu: Guía de viaje de Shanghái (4.5★)'
-description: 'El Jardín Yu es un jardín de 2 hectáreas de la dinastía Ming (construido en 1577) en la Ciudad Vieja de Shanghái, repleto de rocallas, estanques con carpas koi, puentes en zigzag y pabellones tallados. Abre de 9:00 a 16:30 y cierra los lunes, excepto los festivos. 4.5★ (5,796 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Jardín Yu es un jardín de 2 hectáreas de la dinastía Ming (construido en 1577) en la Ciudad Vieja de Shanghái, repleto de rocallas, estanques con carpas koi, puentes en zigzag y pabellones tallados. Abre de 9:00 a 16:30 y cierra los lunes, excepto los festivos. Llega justo a las 9am, ya que es uno de los sitios más visitados de Shanghái y los senderos entre las rocallas son tan estrechos que una tarde concurrida cambia toda la experiencia. Reserva entre 60 y 90 minutos para el jardín en sí, además de tiempo extra para perderte en el bazar que lo rodea.
+description: 'El Jardín Yu es un jardín de 2 hectáreas de la dinastía Ming (iniciado en 1559) en la Ciudad Vieja de Shanghái, repleto de rocallas, estanques con carpas koi, puentes en zigzag y pabellones tallados. Abre de 9:00 a 16:30 y cierra los lunes, excepto los festivos. 4.5★ (5,796 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Jardín Yu es un jardín de 2 hectáreas de la dinastía Ming (iniciado en 1559) en la Ciudad Vieja de Shanghái, repleto de rocallas, estanques con carpas koi, puentes en zigzag y pabellones tallados. Abre de 9:00 a 16:30 y cierra los lunes, excepto los festivos. Llega justo a las 9am, ya que es uno de los sitios más visitados de Shanghái y los senderos entre las rocallas son tan estrechos que una tarde concurrida cambia toda la experiencia. Reserva entre 60 y 90 minutos para el jardín en sí, además de tiempo extra para perderte en el bazar que lo rodea.
 faq:
   - q: ¿Cuánto tiempo debo destinar al Jardín Yu?
     a: Calcula entre 60 y 90 minutos dentro del jardín en sí. Si también quieres explorar el bazar Yuyuan (Yuyuan Bazaar) que lo rodea, con sus tiendas y puestos de comida, suma otra 1–2 horas.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Mucho antes de que Shanghái tuviera un horizonte de rascacielos, ya existía este jardín. El Jardín Yu fue trazado en 1577 por un funcionario de la dinastía Ming llamado Pan Yunduan como retiro privado para su padre, y lo que sobrevive hoy —restaurado tras los daños sufridos a lo largo de los siglos, incluida la Guerra del Opio y la Revolución Cultural— sigue siendo, de forma reconocible, un jardín de letrados: compacto, estratificado, diseñado para que ninguna vista se repita.
+Mucho antes de que Shanghái tuviera un horizonte de rascacielos, ya existía este jardín. El Jardín Yu lo empezó en 1559 un funcionario de la dinastía Ming llamado Pan Yunduan como retiro privado para su padre, y lo que sobrevive hoy —restaurado tras los daños sufridos a lo largo de los siglos, incluida la Guerra del Opio y la Revolución Cultural— sigue siendo, de forma reconocible, un jardín de letrados: compacto, estratificado, diseñado para que ninguna vista se repita.
 
 Atraviesas una puerta lunar y las líneas de visión se cierran ante un muro de rocalla gris; doblas una esquina y de pronto aparece un estanque con carpas koi inmóviles bajo un puente en zigzag. Dos hectáreas suenan a poco, y lo son, pero la gracia de este estilo de jardín es precisamente que no se revela todo de una vez.
 

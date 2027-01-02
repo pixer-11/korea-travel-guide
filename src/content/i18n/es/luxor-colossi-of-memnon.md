@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: luxor-colossi-of-memnon
-srcHash: 'a0b145e77da2'
+srcHash: 'c00423991b7b'
 title: 'Colosos de Memnón: guía de viaje de Luxor (4.6★)'
 description: En la orilla occidental de Luxor, junto a la carretera principal que une el Nilo con el Valle de los Reyes, Medinet Habu y el Rameseum, se alzan los Colosos de Memnón. Con una valoración de 4.6★ (12,008 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: En la orilla occidental de Luxor, junto a la carretera principal que va del Nilo al Valle de los Reyes, Medinet Habu y el Rameseum, se alzan los Colosos de Memnón. Calcule entre 20 y 30 minutos de visita y acuda a primera hora de la mañana, antes de que apriete el calor. Como la mayoría de las excursiones empiezan por aquí, conviene reservar algo de tiempo para esperar a que se marche algún grupo de autocar.
@@ -20,7 +20,7 @@ faq:
 
 ## Dos reyes entre cañaverales
 
-Sentados y con la mirada vuelta hacia el este, dos colosos de piedra de Amenhotep III contemplan los campos de cultivo que se extienden hasta el Nilo, con las manos apoyadas sobre las rodillas. Cada uno mide unos 18 metros de altura. A sus pies pasa sin cesar el tráfico que se dirige a las tumbas y templos de la orilla occidental.
+Sentados y con la mirada vuelta hacia el este, dos colosos de piedra de Amenhotep III contemplan los campos de cultivo que se extienden hasta el Nilo, con las manos apoyadas sobre las rodillas. Con su plataforma de piedra, cada uno mide unos 18 metros de altura. A sus pies pasa sin cesar el tráfico que se dirige a las tumbas y templos de la orilla occidental.
 
 La erosión casi ha borrado sus rostros. Los cuerpos están agrietados y remendados, y la figura norte se compone de bloques superpuestos. Lo que perdura es su escala: si se coloca junto al pedestal, apenas llegará a la altura del tobillo del rey.
 

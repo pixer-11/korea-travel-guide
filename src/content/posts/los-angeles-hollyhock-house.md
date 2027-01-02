@@ -62,14 +62,14 @@ faq:
     a: Barnsdall Art Park itself is free daily and includes olive groves, skyline views, and the Los Angeles Municipal Art Gallery (closed for installation until February 11, 2027), making it easy to combine with a Hollywood or Los Feliz day out.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
 This is the only Frank Lloyd Wright building open to the public in Los Angeles, and it's a UNESCO World Heritage Site to boot. Built between 1919 and 1921 for oil heiress Aline Barnsdall, the house was meant as the centerpiece of an arts complex that never fully materialized.
 
-What did materialize is strange and wonderful: a concrete house wrapped in abstracted hollyhock flower motifs, part Mayan temple, part California bungalow. Wright was mid-career and distracted by the Imperial Hotel in Tokyo, so his assistant Rudolph Schindler and his son Lloyd Wright oversaw much of the construction.
+What did materialize is strange and wonderful: a stucco house wrapped in abstracted hollyhock flower motifs, part Mayan temple, part California bungalow. Wright was mid-career and distracted by the Imperial Hotel in Tokyo, so his assistant Rudolph Schindler and his son Lloyd Wright oversaw much of the construction.
 
 ## Getting there
 

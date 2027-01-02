@@ -54,7 +54,7 @@ faq:
     a: Lin Fung Temple, Mong Ha Hill, Lou Lim Ieoc Garden and Sun Yat-sen Memorial House are all close by. Together they make an easy half-day in northern Macau.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-13'
+updatedDate: '2027-01-02'
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/20260716_Templo_de_Kun_Iam.jpg/3840px-20260716_Templo_de_Kun_Iam.jpg
   credit: 'Photo: Yumeto / Wikimedia Commons (CC BY-SA 4.0)'
@@ -84,7 +84,7 @@ Look up as well as along. Lanterns, carved wood and the smoke from the coils tur
 
 ## The garden and the treaty table
 
-There's a terraced garden behind the halls. Banyan trees grow out of rock and over walls, and their aerial roots hang above the paths. Two of the trees grew into each other. They're known as the Lovers' Tree, and couples once came to them to pray for lasting love.
+There's a terraced garden behind the halls. Banyan trees grow out of rock and over walls, and their aerial roots hang above the paths. Four of the older trees have grown with their branches intertwined. They're known as the Lovers' Tree, and couples once came to them to pray for lasting love.
 
 The garden also holds a round granite table and stools. On this table in 1844, the Viceroy Qiying and the American envoy Caleb Cushing signed the Treaty of Wangxia, the first treaty between China and the United States. It's a plain object for something so significant, and it's easy to walk past it.
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: montreal-notre-dame-basilica-of-montreal
-srcHash: '89b3530c691b'
+srcHash: '7e3dd2e126c3'
 title: 'Basílica de Notre-Dame de Montreal: guía de viaje (4.7★)'
-description: En pleno Viejo Montreal, la Basílica de Notre-Dame preside la Place d'Armes, a dos minutos a pie de la estación de metro Place-d'Armes, en la Línea Naranja. Con 4.7★ (41,300 reseñas), reunimos aquí las opiniones de los visitantes, los horarios y algunos consejos prácticos.
-quickAnswer: En pleno Viejo Montreal, la Basílica de Notre-Dame preside la Place d'Armes, a dos minutos a pie de la estación de metro Place-d'Armes, en la Línea Naranja. La franja más tranquila va de 9am a 10am, tanto entre semana como los sábados. Conviene evitar las tardes del fin de semana, de 12pm a 4pm. Para recorrer el interior, calcule entre 45 y 60 minutos. Abre de lunes a sábado de 9am–4pm, y el domingo de 12:30–4pm.
+description: En pleno Viejo Montreal, la Basílica de Notre-Dame preside la Place d'Armes, a cinco minutos a pie de la estación de metro Place-d'Armes, en la Línea Naranja. Con 4.7★ (41,300 reseñas), reunimos aquí las opiniones de los visitantes, los horarios y algunos consejos prácticos.
+quickAnswer: En pleno Viejo Montreal, la Basílica de Notre-Dame preside la Place d'Armes, a cinco minutos a pie de la estación de metro Place-d'Armes, en la Línea Naranja. La franja más tranquila va de 9am a 10am, tanto entre semana como los sábados. Conviene evitar las tardes del fin de semana, de 12pm a 4pm. Para recorrer el interior, calcule entre 45 y 60 minutos. Abre de lunes a sábado de 9am–4pm, y el domingo de 12:30–4pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la Basílica de Notre-Dame de Montreal?
     a: De 9am a 10am, tanto entre semana como los sábados. El fin de semana de 12pm a 4pm es el periodo de mayor afluencia, así que es mejor evitarlo. Los domingos, el horario de visitas empieza a las 12:30pm, por lo que le recomendamos llegar justo a la hora de apertura.

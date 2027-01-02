@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: malacca-menara-taming-sari
-srcHash: 'd079f669e096'
+srcHash: '8b1b9052cd85'
 title: 马六甲旋转塔（Menara Taming Sari）：马六甲旅游指南
-description: 马六甲旋转塔（Menara Taming Sari）是位于班达希利尔（Banda Hilir）Jalan Merdeka路上的一座80米高旋转陀螺塔，紧邻马六甲河入海口，距离法摩沙古堡（A Famosa）和红屋（Stadthuys）仅5分钟步行路程。
-quickAnswer: 马六甲旋转塔（Menara Taming Sari）是位于班达希利尔（Banda Hilir）Jalan Merdeka路上的一座80米高旋转陀螺塔，紧邻马六甲河入海口，距离法摩沙古堡（A Famosa）和红屋（Stadthuys）仅5分钟步行路程。一次乘坐大约7分钟，封闭式座舱缓缓旋转上升再下降，让游客能360度全方位俯瞰古城、马六甲海峡以及远处的港口起重机。这里非常热闹，建议选在开门后的第一个小时，或者工作日日落前不久前往，以避开最严重的排队高峰。
+description: 马六甲旋转塔（Menara Taming Sari）是位于班达希利尔（Banda Hilir）Jalan Merdeka路上的一座旋转陀螺塔，可升至80米高处，紧邻马六甲河入海口，距离法摩沙古堡（A Famosa）和红屋（Stadthuys）仅5分钟步行路程。
+quickAnswer: 马六甲旋转塔（Menara Taming Sari）是位于班达希利尔（Banda Hilir）Jalan Merdeka路上的一座旋转陀螺塔，可升至80米高处，紧邻马六甲河入海口，距离法摩沙古堡（A Famosa）和红屋（Stadthuys）仅5分钟步行路程。一次乘坐大约7分钟，封闭式座舱缓缓旋转上升再下降，让游客能360度全方位俯瞰古城、马六甲海峡以及远处的港口起重机。这里非常热闹，建议选在开门后的第一个小时，或者工作日日落前不久前往，以避开最严重的排队高峰。
 faq:
   - q: 乘坐一次需要多长时间？
     a: 从上升、旋转到下降全程大约7分钟——足够完成两次完整的360度旋转。
