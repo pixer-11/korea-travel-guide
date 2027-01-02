@@ -38,7 +38,7 @@ faq:
   - q: When and where are the ATEEZ ZERO TO ALL shows in Incheon?
     a: The Incheon dates are Friday, January 22, 2027, at 7pm, Saturday, January 23, at 5pm and Sunday, January 24, at 4pm. The venue for all three nights is Naver Arena at Inspire, formerly Inspire Arena, at the Inspire Entertainment Resort on Yeongjong Island beside Incheon International Airport.
   - q: Where are tickets and show details published?
-    a: NOL Ticket is the only seller. Overseas buyers verify their identity with a passport on NOL World before booking. Tickets are picked up at the venue and aren't posted. Nobody under 7 is admitted. The additional ticket release is on Tuesday, January 5, 2027, at 8pm Korean time.
+    a: NOL Ticket is the only seller. NOL World asks overseas buyers to verify their identity with a passport first. Tickets are picked up at the venue and aren't posted. Nobody under 7 is admitted. The additional ticket release is on Tuesday, January 5, 2027, at 8pm Korean time.
   - q: How do fans get to Naver Arena at Inspire from Seoul?
     a: Most take the AREX Airport Railroad from Seoul Station to Incheon Airport Terminal 1 Station, then a short taxi or shuttle ride to the resort. Late-night trains back to Seoul are sparse, so many fans stay on Yeongjong Island.
   - q: Where do concertgoers usually stay?
@@ -47,7 +47,7 @@ faq:
     a: Fans bring photo ID matching the ticket name (a passport for overseas visitors), the official Lightiny lightstick, a T-money card for transport, and warm layers, because late January on Yeongjong is cold and windy.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-03'
 eventOffers:
   url: https://nol.yanolja.com/ticket/products/26015983
 ---

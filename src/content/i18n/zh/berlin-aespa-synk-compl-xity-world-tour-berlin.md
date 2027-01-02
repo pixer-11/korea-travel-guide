@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: berlin-aespa-synk-compl-xity-world-tour-berlin
-srcHash: 'd4f962c2ec68'
+srcHash: 'df1393513c42'
 title: 'aespa“Synk: Complæxity”世界巡演柏林站：日期、门票与场馆（柏林）'
 description: 'aespa“Synk: Complæxity”世界巡演柏林站的演出日期为2027年1月26日，场馆为柏林弗里德里希斯海因区的Uber Arena，门票通过场馆官网的活动页面发售。'
 quickAnswer: 'aespa“Synk: Complæxity”世界巡演柏林站的演出日期为2027年1月26日，场馆为柏林弗里德里希斯海因区（Friedrichshain）的Uber Arena，门票通过场馆官网的活动页面发售。场馆紧邻东边画廊（East Side Gallery），从城铁和U1线的华沙大街站（Warschauer Straße）步行过去不远。'

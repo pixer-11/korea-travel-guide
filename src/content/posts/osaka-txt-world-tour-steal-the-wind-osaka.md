@@ -39,7 +39,7 @@ heroImage:
   focus:
     x: 55
     'y': 45
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-03'
 ---
 
 ## Two nights under the silver roof
@@ -58,7 +58,7 @@ The organiser publishes the dates, ticket links and entry rules for "Steal the W
 
 Tickets from the first two Japanese MOA membership lotteries are collected at a Lawson or Ministop in Japan.
 
-All premium-seat holders must complete an identity check before admission and show their Japanese MOA online membership card. Screenshots of the card are not accepted. The name on the ticket has to match the person holding it, so resale outside the official trade systems is a real risk.
+Admission with a premium seat requires an identity check and the holder's Japanese MOA online membership card. Screenshots of the card are not accepted. The name on the ticket has to match the person holding it, so resale outside the official trade systems is a real risk.
 
 ## Getting to Kyocera Dome Osaka
 

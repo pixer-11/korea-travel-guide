@@ -49,7 +49,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-30'
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-03'
 eventOffers:
   url: https://www.uber-arena.de/en/events/detail/aespa/
 ---
@@ -80,7 +80,7 @@ Uber Platz itself is ringed with restaurants, a cinema and a bowling alley. Fans
 Aespa's fandom is called MY, and Berlin draws fans from across Germany, Poland and the Netherlands. A few habits make the night smoother.
 
 - **Lightsticks:** fans usually bring the official Aespa lightstick and pair it via the app so it syncs with the show.
-- **Merch queues:** stands near the entrances draw long lines. Many fans buy merch in the afternoon and eat before going in, because a ticket becomes invalid once you leave the arena.
+- **Merch queues:** stands near the entrances draw long lines. Many fans buy merch and eat in the afternoon, because a ticket becomes invalid once you leave the arena.
 - **Layers:** late January in Berlin usually sits around freezing. Standing-floor fans often queue outside for long stretches, and many check their coats once they get inside.
 - **Payment:** cards are widely accepted inside the arena, though small cash is handy for kiosks on the walk from the station.
 - **Cup deposit:** German venues commonly charge a deposit (Pfand) on drinks cups, refunded when you return the cup.

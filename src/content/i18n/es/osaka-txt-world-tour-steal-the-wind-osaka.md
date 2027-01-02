@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: osaka-txt-world-tour-steal-the-wind-osaka
-srcHash: '2a9eb3713ca5'
+srcHash: '585ca707b129'
 title: 'Gira mundial «Steal the Wind» de TXT en Osaka: fechas, entradas y recinto'
 description: Las fechas de la gira mundial «Steal the Wind» de TXT en Osaka son el 30 y el 31 de enero de 2027, con ambos conciertos en el Kyocera Dome Osaka, situado en el distrito de Nishi-ku.
 quickAnswer: Las fechas de la gira mundial «Steal the Wind» de TXT en Osaka son el 30 y el 31 de enero de 2027, con ambos conciertos en el Kyocera Dome Osaka, situado en el distrito de Nishi-ku. Las entradas y las normas de acceso de TOMORROW X TOGETHER dependen del promotor japonés de la gira y de sus canales de venta. La mayoría de los fans llega en el Osaka Metro hasta la estación de Dome-mae Chiyozaki, pegada al estadio.

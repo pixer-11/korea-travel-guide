@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: berlin-aespa-synk-compl-xity-world-tour-berlin
-srcHash: 'd4f962c2ec68'
+srcHash: 'df1393513c42'
 title: '에스파 ''Synk: Complæxity'' 월드 투어 베를린 공연: 일정, 티켓, 공연장 안내 (베를린)'
 description: '에스파 ''Synk: Complæxity'' 월드 투어 베를린 공연의 일정은 2027년 1월 26일, 장소는 베를린 프리드리히스하인의 우버 아레나입니다. 티켓은 아레나 공식 이벤트 페이지에서 판매합니다.'
 quickAnswer: '에스파 ''Synk: Complæxity'' 월드 투어 베를린 공연의 일정은 2027년 1월 26일, 장소는 베를린 프리드리히스하인의 우버 아레나(Uber Arena)입니다. 티켓은 아레나 공식 이벤트 페이지에서 판매합니다. 공연장은 S반과 U1이 지나는 바르샤우어 슈트라세역(Warschauer Straße)에서 조금만 걸으면 닿고, 바로 옆에 이스트사이드 갤러리가 있습니다.'

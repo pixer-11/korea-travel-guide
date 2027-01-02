@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: incheon-ateez-world-tour-2027-zero-to-all
-srcHash: 'ecbe4a5f86a2'
+srcHash: '6fbd6517bebf'
 title: 'ATEEZ World Tour 2027: ZERO TO ALL 仁川公演の日程・チケット・会場ガイド'
 description: 'ATEEZ World Tour 2027: ZERO TO ALLの仁川公演は、日程が2027年1月22日〜24日です。3日間とも会場は旧インスパイア・アリーナのネイバーアリーナ・アット・インスパイア（Naver Arena at Inspire）で、仁川国際空港と同じ永宗島（ヨンジョンド）にあります。'
 quickAnswer: 'ATEEZ World Tour 2027: ZERO TO ALLの仁川公演は、日程が2027年1月22日〜24日です。3日間とも会場はネイバーアリーナ・アット・インスパイア（Naver Arena at Inspire）で、旧称はインスパイア・アリーナです。仁川国際空港と同じ永宗島（ヨンジョンド）にあります。開演は金曜が午後7時、土曜が午後5時、日曜が午後4時です。チケットの追加発売は韓国時間の2027年1月5日午後8時です。多くのファンは空港鉄道AREXで空港まで行き、そこからタクシーかシャトルで会場に向かいます。'

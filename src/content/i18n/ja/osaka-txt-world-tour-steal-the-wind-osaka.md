@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: osaka-txt-world-tour-steal-the-wind-osaka
-srcHash: '2a9eb3713ca5'
+srcHash: '585ca707b129'
 title: TXTワールドツアー「Steal the Wind」大阪公演：日程・チケット・会場ガイド（大阪）
 description: TXTワールドツアー「Steal the Wind」2027年1月30日(土)は午後3時開場、午後5時開演です。2027年1月31日(日)は午後2時開場、午後4時開演です。会場は2日間とも大阪市西区の京セラドーム大阪です。
 quickAnswer: TXTワールドツアー「Steal the Wind」2027年1月30日(土)は午後3時開場、午後5時開演です。2027年1月31日(日)は午後2時開場、午後4時開演です。会場は2日間とも大阪市西区の京セラドーム大阪です。TOMORROW X TOGETHERのチケットや入場ルールは、ツアーの日本側主催者とチケット販売窓口が案内しています。多くのファンは、ドームのすぐ隣にある大阪メトロのドーム前千代崎駅を利用しています。

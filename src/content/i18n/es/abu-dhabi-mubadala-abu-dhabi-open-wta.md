@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-dhabi-mubadala-abu-dhabi-open-wta
-srcHash: '835df70b0f45'
+srcHash: 'eb262c8cc5a2'
 title: 'Mubadala Abu Dhabi Open (WTA): fechas, entradas y sede (Abu Dabi)'
 description: Las fechas del Mubadala Abu Dhabi Open (WTA) en Abu Dabi son del 30 de enero al 6 de febrero de 2027.
 quickAnswer: Las fechas del Mubadala Abu Dhabi Open (WTA) en Abu Dabi son del 30 de enero al 6 de febrero de 2027. En su web oficial, la organización publica el orden de juego, la información sobre la sede y las entradas de 2027. Las ediciones anteriores se disputaron en las pistas duras al aire libre del International Tennis Centre, dentro de Zayed Sports City, a pocos minutos en taxi de la Gran Mezquita Sheikh Zayed.

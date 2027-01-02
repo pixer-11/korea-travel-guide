@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-aespa-synk-compl-xity-world-tour-berlin
-srcHash: 'd4f962c2ec68'
+srcHash: 'df1393513c42'
 title: 'Gira mundial ''Synk: Complæxity'' de Aespa en Berlín: fechas, entradas y recinto (Berlín)'
 description: 'El concierto berlinés de la gira mundial ''Synk: Complæxity'' de Aespa es el 26 de enero de 2027 en el Uber Arena, en el barrio de Friedrichshain, y las entradas se venden a través de la programación del propio recinto.'
 quickAnswer: 'El concierto berlinés de la gira mundial ''Synk: Complæxity'' de Aespa es el 26 de enero de 2027 en el Uber Arena, en el barrio de Friedrichshain, y las entradas se venden a través de la programación del propio recinto. Desde la estación de Warschauer Straße, con servicio de S-Bahn y de la línea U1, se llega al pabellón en un corto paseo; junto a él se extiende la East Side Gallery.'

@@ -47,7 +47,7 @@ draft: false
 galleryAddedOn: '2026-12-19'
 eventOffers:
   url: https://www.ticketmaster.com.mx/fuerza-regida-boletos/artist/2499958
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-03'
 ---
 
 ## Ten nights under a copper roof
@@ -77,7 +77,7 @@ The arena sits inside the Ciudad Deportiva Magdalena Mixhuca sports complex in t
 
 ## Tickets and where the schedule lives
 
-The ten dates and the venue above are the fixed schedule for this residency. Concerts at Palacio de los Deportes are normally ticketed through Ticketmaster México, the venue's usual seller. You can check the seating map on Ticketmaster México before choosing your seats.
+The ten dates and the venue above are the fixed schedule for this residency. Concerts at Palacio de los Deportes are normally ticketed through Ticketmaster México, the venue's usual seller. Ticketmaster México also shows the seating map.
 
 Fans hunting for particular seats often look across several dates, including weeknights such as February 3 and 4. Resale offered outside the official channel is a well-known risk at big Mexico City concerts. Many fans buy only through the official listing for that reason.
 

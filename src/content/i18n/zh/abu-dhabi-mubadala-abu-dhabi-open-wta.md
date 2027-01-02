@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: abu-dhabi-mubadala-abu-dhabi-open-wta
-srcHash: '835df70b0f45'
+srcHash: 'eb262c8cc5a2'
 title: 穆巴达拉阿布扎比公开赛（WTA）：日期、门票与场馆（阿布扎比）
 description: 本届穆巴达拉阿布扎比公开赛（WTA）的举办地为阿布扎比，日程为2027年1月30日至2月6日。
 quickAnswer: 本届穆巴达拉阿布扎比公开赛（WTA）的举办地为阿布扎比，日程为2027年1月30日至2月6日。每日赛程、场馆信息和2027年门票都由主办方在官网发布。往届比赛均在扎耶德体育城（Zayed Sports City）国际网球中心的室外硬地球场进行，从那里打车去谢赫扎耶德大清真寺用不了多久。

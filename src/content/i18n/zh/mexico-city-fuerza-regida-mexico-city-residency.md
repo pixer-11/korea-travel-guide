@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: mexico-city-fuerza-regida-mexico-city-residency
-srcHash: 'c95dc66f3fba'
+srcHash: '2c074ac3b0de'
 title: Fuerza Regida墨西哥城驻场演出：日期、门票与场馆（墨西哥城）
 description: Fuerza Regida墨西哥城驻场演出的日程为2027年1月28日、29日、30日、31日及2月1日、3日、4日、5日、6日、7日，全部在伊斯塔卡尔科区的体育宫（Palacio de los Deportes）举行。
 quickAnswer: Fuerza Regida墨西哥城驻场演出的日程为2027年1月28日、29日、30日、31日及2月1日、3日、4日、5日、6日、7日，全部在伊斯塔卡尔科区的体育宫（Palacio de los Deportes）举行。这十个夜晚都属于“这是我们的梦想”巡演（This Is Our Dream Tour），其间只有2月2日停演一天。这座铜顶场馆交通便利，大多数歌迷都乘地铁9号线前往，在Velódromo站或Ciudad Deportiva站下车。

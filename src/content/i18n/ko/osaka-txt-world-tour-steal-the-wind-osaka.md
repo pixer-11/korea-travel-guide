@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: osaka-txt-world-tour-steal-the-wind-osaka
-srcHash: '2a9eb3713ca5'
+srcHash: '585ca707b129'
 title: TXT 월드투어 'Steal the Wind' 오사카 공연 일정·티켓·공연장 총정리 (오사카)
 description: TXT 월드투어 'Steal the Wind' 2027년 1월 30일 토요일은 입장 시작 시각이 오후 3시, 공연 시작 시각이 오후 5시입니다. 2027년 1월 31일 일요일은 입장 시작 시각이 오후 2시, 공연 시작 시각이 오후 4시입니다. 이틀 모두 오사카 니시구에 자리한 교세라 돔 오사카에서의 공연입니다.
 quickAnswer: TXT 월드투어 'Steal the Wind' 오사카 공연 일정은 2027년 1월 30일과 31일이며, 두 공연 모두 오사카 니시구의 교세라 돔 오사카(Kyocera Dome Osaka)에서의 무대입니다. 투모로우바이투게더의 티켓 정보와 입장 규정은 일본 현지 주최사와 공식 티켓 채널을 통해 공개됩니다. 대부분의 팬은 오사카 메트로를 타고 돔 바로 옆에 있는 돔마에치요자키역(Dome-mae Chiyozaki)으로 이동합니다.

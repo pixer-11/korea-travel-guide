@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: mexico-city-fuerza-regida-mexico-city-residency
-srcHash: 'c95dc66f3fba'
+srcHash: '2c074ac3b0de'
 title: フエルサ・レヒーダ メキシコシティ公演：日程・チケット・会場ガイド（メキシコシティ）
 description: フエルサ・レヒーダのメキシコシティ連続公演の日程は2027年1月28日・29日・30日・31日、2月1日・3日・4日・5日・6日・7日です。会場はすべてイスタカルコ区のパラシオ・デ・ロス・デポルテスです。
 quickAnswer: フエルサ・レヒーダのメキシコシティ連続公演の日程は2027年1月28日・29日・30日・31日、2月1日・3日・4日・5日・6日・7日で、全公演の会場はイスタカルコ区のパラシオ・デ・ロス・デポルテス（Palacio de los Deportes）です。「This Is Our Dream Tour」の一環として計10夜が組まれ、休演日は2月2日だけです。銅のドームが目印のこのアリーナへは、地下鉄9号線のベロドロモ駅（Velódromo）かシウダー・デポルティバ駅（Ciudad Deportiva）を利用するファンが大半です。

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: osaka-txt-world-tour-steal-the-wind-osaka
-srcHash: '2a9eb3713ca5'
+srcHash: '585ca707b129'
 title: TXT世界巡演“Steal the Wind”大阪站：日期、门票与场馆（大阪）
 description: TXT世界巡演“Steal the Wind”大阪站日程为2027年1月30日和31日，两场演出均在位于大阪市西区的京瓷巨蛋大阪举行。
 quickAnswer: TXT世界巡演“Steal the Wind”大阪站日程为2027年1月30日和31日，两场演出均在位于大阪市西区的京瓷巨蛋大阪举行。TOMORROW X TOGETHER此次大阪公演的门票与入场规则，均由巡演的日本主办方及其票务渠道发布。大多数粉丝乘坐大阪地铁前往紧邻巨蛋的巨蛋前千代崎站。

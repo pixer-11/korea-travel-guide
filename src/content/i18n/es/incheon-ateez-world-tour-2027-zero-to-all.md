@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: incheon-ateez-world-tour-2027-zero-to-all
-srcHash: 'ecbe4a5f86a2'
+srcHash: '6fbd6517bebf'
 title: 'ATEEZ World Tour 2027: ZERO TO ALL en Incheon: fechas, entradas y recinto'
 description: 'Las fechas de Incheon de la gira ATEEZ World Tour 2027: ZERO TO ALL son del 22 al 24 de enero de 2027. Las tres noches tienen como escenario el Naver Arena at Inspire, antiguo Inspire Arena, en la isla de Yeongjong, junto al Aeropuerto Internacional de Incheon.'
 quickAnswer: 'Las fechas de Incheon de la gira ATEEZ World Tour 2027: ZERO TO ALL son del 22 al 24 de enero de 2027. Las tres noches tienen como escenario el Naver Arena at Inspire, antiguo Inspire Arena, situado en la isla de Yeongjong, junto al Aeropuerto Internacional de Incheon. Los conciertos empiezan el viernes a las 19:00, el sábado a las 17:00 y el domingo a las 16:00. La venta adicional de entradas es el 5 de enero de 2027 a las 20:00, hora de Corea. La mayoría de los fans llega en el tren AREX hasta el aeropuerto y recorre el último tramo en taxi o en autobús lanzadera.'

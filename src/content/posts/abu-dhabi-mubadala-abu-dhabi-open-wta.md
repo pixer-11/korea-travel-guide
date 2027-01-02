@@ -40,7 +40,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-03'
 ---
 
 Late January is the one stretch of the Abu Dhabi year when an afternoon in an open stadium feels pleasant rather than punishing. Daytime temperatures usually sit in the low-to-mid twenties Celsius. Evenings turn cool enough that people bring a light layer. That climate is the reason a women's tennis tournament can sit here on the calendar at all.
@@ -96,7 +96,7 @@ Hotels around the Corniche, Al Maryah Island and the Grand Mosque area keep trav
 
 ## Filling the gaps between sessions
 
-The tournament week leaves mornings free for anyone holding evening tickets. The Sheikh Zayed Grand Mosque is the closest major sight, a short taxi ride away, and its white marble courtyard is at its best in soft morning light. Men and women visiting the mosque must wear loose, ankle-length clothing, and women must also wear a headscarf. Sightseeing visitors must book ahead and obtain an online access pass.
+The tournament week leaves mornings free for anyone holding evening tickets. The Sheikh Zayed Grand Mosque is the closest major sight, a short taxi ride away, and its white marble courtyard is at its best in soft morning light. Men and women visiting the mosque must wear loose, ankle-length clothing, and women must also wear a headscarf. Sightseeing visits need a reservation and an online access pass.
 
 Further afield:
 
