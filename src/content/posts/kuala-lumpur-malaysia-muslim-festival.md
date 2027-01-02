@@ -1,100 +1,117 @@
 ---
 title: 'Malaysia Muslim Festival: Dates, Tickets & Venue (Kuala Lumpur)'
-description: The Malaysia Muslim Festival takes place at the World Trade Centre Kuala Lumpur (WTC KL, the old PWTC on Jalan Tun Ismail) from January 28 to 31, 2027.
+description: The Malaysia Muslim Festival takes place outdoors at Ombak KLCC, beside KLCC Park in Kuala Lumpur, from January 29 to 31, 2027.
 country: Malaysia
 region: Kuala Lumpur
 category: event
 pubDate: '2026-11-18'
-eventStartDate: '2027-01-28'
+eventStartDate: '2027-01-29'
 eventEndDate: '2027-01-31'
 eventRecurring: true
-eventVenue: World Trade Centre Kuala Lumpur
+eventVenue: Ombak KLCC
 eventFactsAsked: true
 heroImage:
-  url: 'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Bangunan_WTC_Kuala_Lumpur_dan_Menara_Dato%27_Onn_%281%29.jpg/3840px-Bangunan_WTC_Kuala_Lumpur_dan_Menara_Dato%27_Onn_%281%29.jpg'
-  credit: 'Photo: Zahirul Nukman / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Ombak_KLCC_20260905_%281%29.jpg/3840px-Ombak_KLCC_20260905_%281%29.jpg
+  credit: 'Photo: DvTor8303 / Wikimedia Commons (CC0)'
   license: wikimedia
-  source: 'https://commons.wikimedia.org/wiki/File:Bangunan_WTC_Kuala_Lumpur_dan_Menara_Dato%27_Onn_(1).jpg'
+  source: https://commons.wikimedia.org/wiki/File:Ombak_KLCC_20260905_(1).jpg
   focus:
-    x: 50
-    y: 45
-gallery: []
+    x: 55
+    'y': 55
+gallery:
+  - url: https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Kuala_Lumpur_skyline_from_the_rooftop_park_at_Ombak_KLCC.jpg/3840px-Kuala_Lumpur_skyline_from_the_rooftop_park_at_Ombak_KLCC.jpg
+    credit: 'Photo: Wlsrudals / Wikimedia Commons (CC0)'
+    license: wikimedia
+    source: https://commons.wikimedia.org/wiki/File:Kuala_Lumpur_skyline_from_the_rooftop_park_at_Ombak_KLCC.jpg
 tags:
   - kuala lumpur
   - event
-quickAnswer: The Malaysia Muslim Festival takes place at the World Trade Centre Kuala Lumpur (WTC KL, the old PWTC on Jalan Tun Ismail) from January 28 to 31, 2027. It's an annual Islamic cultural festival with exhibitions, interactive displays and lectures, and PWTC LRT station sits right next to the venue. Allow half a day for the exhibits, or a full day if there's a lecture you want to hear.
+quickAnswer: The Malaysia Muslim Festival takes place outdoors in front of Ombak KLCC, a mall beside KLCC Park in Kuala Lumpur, from January 29 to 31, 2027. It's a Muslim lifestyle and culture festival with stalls for food, modest fashion, beauty and health, plus talks. An earlier announcement named the World Trade Centre (WTC KL) and January 28, and the organiser later changed both. Persiaran KLCC MRT station leads straight into the mall.
 faq:
   - q: When and where is the Malaysia Muslim Festival 2027?
-    a: It runs from January 28 to 31, 2027 (Thursday to Sunday) at the World Trade Centre Kuala Lumpur on Jalan Tun Ismail. The venue is still widely known as PWTC, its former name.
-  - q: What's the easiest way to get to WTC Kuala Lumpur?
-    a: Take the LRT to PWTC station on the Ampang and Sri Petaling lines. It sits beside the complex and a covered walkway runs to the venue. Sultan Ismail LRT station is also within walking distance, and Grab drivers recognise both "PWTC" and "WTC Kuala Lumpur".
+    a: It runs from January 29 to 31, 2027 (Friday to Sunday), outdoors in front of Ombak KLCC, near the mall's main entrance. Listings with the World Trade Centre Kuala Lumpur and January 28 to 31 follow an earlier announcement, which the organiser later changed.
+  - q: What's the easiest way to get to Ombak KLCC?
+    a: Take the MRT Putrajaya Line to Persiaran KLCC station, where Exit C opens into the mall. From Suria KLCC and the KLCC LRT station it's about 10 minutes on foot through KLCC Park, or a ride on the free buggy.
   - q: What is there to do at the festival?
-    a: It's an Islamic cultural festival with exhibitions, interactive displays and lectures. Half a day covers the exhibits, and a full day lets you fit in one or more lectures.
+    a: Stalls cover food and drink, fashion and modest wear, beauty, health and wellness, and other products and services. The organiser's website also describes interactive displays and lectures by Islamic scholars.
   - q: Can non-Muslims attend, and what should they wear?
-    a: Yes, it's a cultural festival open to visitors. People usually wear modest, loose clothing that covers shoulders and knees. Non-Muslim women aren't expected to cover their hair.
+    a: Yes, the organiser describes the festival as open to everyone. People usually wear modest, loose clothing that covers shoulders and knees. Non-Muslim women aren't expected to cover their hair.
   - q: What else is near the venue?
-    a: Sunway Putra Mall is directly across the road. Chow Kit market and Kampung Baru are a short walk or ride away. Masjid Jamek, Masjid Negara and the Islamic Arts Museum Malaysia are a few stops south and make a good follow-on visit.
+    a: KLCC Park is next door, and the Petronas Twin Towers and Suria KLCC are on its far side. The As Syakirin Mosque is about 4 minutes away on foot. The mall's rooftop garden looks across to the towers.
 aiGenerated: true
 draft: false
-eventVerifiedOn: '2026-12-30'
-updatedDate: '2026-12-24'
+eventVerifiedOn: '2027-01-02'
+updatedDate: '2027-01-03'
+eventNotOn:
+  - '2027-01-28'
+eventOrganizer:
+  name: Malaysia Muslim Festival Organizing Committee
+  url: https://mymuslimfestival.com.my/
 ---
 
-Four days, one convention centre, and a programme built around three things: exhibitions, interactive displays and lectures. The Malaysia Muslim Festival returns to the World Trade Centre Kuala Lumpur from **January 28 to 31, 2027**. It's an annual Islamic cultural festival in a city where the call to prayer carries over the traffic five times a day, so the subject matter belongs here.
+Three days in the open air, in front of a mall shaped like a wave, with the Petronas Towers across the park. The Malaysia Muslim Festival leaves the exhibition halls for its 2027 edition. It's set at **Ombak KLCC** from **January 29 to 31, 2027**, in a city where the call to prayer carries over the traffic five times a day.
 
-This guide covers what the festival is and how to reach the hall. It also explains the venue's two names and how to move through a busy Islamic event with ease.
+This guide covers what the festival is, why older listings name another venue, and how to reach the mall. It also explains how to move through a busy Islamic event with ease.
 
-## What fills the halls
+## What fills the stalls
 
-The festival has three strands. Exhibitions make up the core, and interactive displays sit alongside them for visitors who'd rather do something than read a panel. Lectures run through the four days, and they're where the festival slows down.
+The festival is part market, part learning event. Stalls make up the core: food and drink, fashion and modest wear, beauty and personal care, health and wellness, and products and services for daily life. The organiser's website adds an Islamic book fair, interactive displays and lectures by Islamic scholars.
 
-That mix shapes the day. Exhibitions you can walk at your own pace, stopping where something catches you. Lectures are fixed points, so visitors who come for a particular talk tend to build the rest of their visit around it.
+The displays and lectures centre on the life of the Prophet Muhammad, according to the organiser, which also names harmony between faiths as one of its aims.
 
-Ticketing and programme details come from the festival organiser, not from the venue.
+That mix shapes the day. Stalls you can walk at your own pace, stopping where something catches you. Talks are fixed points, so visitors who come for a particular one tend to build the rest of their visit around it.
 
-## The building everyone still calls PWTC
+Programme and entry details come from the festival organiser, not from the mall.
 
-The World Trade Centre Kuala Lumpur used to be the Putra World Trade Centre. Plenty of locals, Grab drivers and older signs still use **PWTC**, and the LRT station next door kept that name. If someone looks blank at "WTC KL", say "PWTC" and they'll know it.
+## Why some listings say WTC KL
 
-It's a large convention complex on **Jalan Tun Ismail**, at the northern edge of the city centre. Its best-known space is **Dewan Merdeka**, the big hall used for decades of national political gatherings and trade fairs. Inside you'll find what you'd expect from a centre this size:
+An announcement in June 2026 gave January 28 to 31 at the World Trade Centre Kuala Lumpur, the old **PWTC** on Jalan Tun Ismail. That's where the festival was held in February 2026. The organiser's call for exhibitors in October 2026 gave **January 29 to 31** at Ombak KLCC instead, and called it the festival's first time there.
 
-- long carpeted concourses between halls
-- escalators linking the levels
-- strong air-conditioning, which feels sharp after the heat outside
+The two places are about 3 km apart. If your map or driver is heading for WTC KL or PWTC, that's the old plan.
 
-Sunway Putra Mall stands across the road. On a long festival day it's handy for a proper meal, an ATM or just a break from the crowds.
+## Ombak KLCC, beside the park
 
-## Getting to Jalan Tun Ismail
+*Ombak* is Malay for wave, and the building looks the part, with a long roof that swells and dips. The mall opened in August 2026 on the eastern side of KLCC Park. The festival's spot is outside, in front of the building, near the main entrance and the valet parking.
 
-The train is the simplest way to get here. **PWTC LRT station**, on the Ampang and Sri Petaling lines, sits beside the complex and a covered walkway runs to the venue. From Masjid Jamek, where these lines meet the Kelana Jaya line, it's only a few stops north.
+The mall itself is open from 10am to 10pm, which helps on a hot day. It has:
+
+- shops and places to eat on several floors
+- the Rooftop Sky Garden, which looks across to the Petronas Towers
+- a direct way down to the MRT station
+
+Suria KLCC, the older mall at the foot of the towers, is about 10 minutes away on foot through the park.
+
+## Getting to Persiaran KLCC
+
+The MRT is the simplest way to get here. **Persiaran KLCC station** is on the Putrajaya Line, and its Exit C opens straight into the mall. From Tun Razak Exchange (TRX), where the line meets the Kajang Line, it's two stops.
 
 Other options:
 
-- **Sultan Ismail station** on the Ampang and Sri Petaling LRT lines is within walking distance, though you'll cross busy roads.
-- **Grab** is the standard ride-hailing app in KL. Typing "PWTC" or "WTC Kuala Lumpur" usually pins the right entrance.
-- **Driving** means using the complex's own car parks. On convention weekends they fill up, and Jalan Tun Ismail backs up with them.
+- **KLCC station** on the Kelana Jaya LRT line is next to Suria KLCC. From there, take the covered walkway through KLCC Park or the free buggy, which also stops at the Convention Centre and the Mandarin Oriental.
+- **Grab** is the standard ride-hailing app in KL. Type "Ombak KLCC" rather than just "KLCC", because the mall is across the park from the towers.
+- **Driving** means the mall's own car park, down a ramp from Persiaran KLCC.
 
-KL Sentral is a short ride away, so it's easy to come straight from the airport rail link with your luggage.
+From KL Sentral, the Kelana Jaya line runs straight to KLCC station.
 
 ## A festival on the doorstep of Ramadan
 
-This is the part of the timing that's specific to this festival. The 2027 edition runs Thursday 28 January to Sunday 31 January. That's the last stretch of weeks before Ramadan, which in 2027 is expected to start in early February.
+This is the part of the timing that's specific to this festival. The 2027 edition runs Friday 29 January to Sunday 31 January. That's the last stretch before Ramadan, which in 2027 is expected to start around 8 February.
 
-That gives the festival a feel of preparation. For many Muslim visitors it's a chance to listen and learn in the run-up to the fasting month, and the lectures matter more because of it. Chinese New Year also falls in early February 2027, so the city around you is busy getting ready for two big seasons at once.
+That gives the festival a feel of preparation. For many Muslim visitors it's a chance to listen and learn in the run-up to the fasting month. Chinese New Year falls on 6 February 2027, so the city around you is busy getting ready for two big seasons at once.
 
-The days themselves feel different. Thursday and the morning of Friday are working days for most of KL, while Saturday and Sunday draw families. If you want quieter aisles, the weekday end is the better bet, simply because offices and schools are open.
+The days themselves feel different. Friday is a working day for most of KL, while Saturday and Sunday draw families. The Monday after, 1 February, is Federal Territory Day, a public holiday in Kuala Lumpur, so many people have a long weekend.
 
 ## Moving through an Islamic event with ease
 
 Most of this is common sense, but a few habits make a visit smoother. This applies especially if you're not Muslim, and you're welcome to attend.
 
-**Dress.** Visitors usually wear loose clothing that covers shoulders and knees. Women aren't expected to cover their hair at a cultural exhibition, but many attendees will, and modest dress is the norm in the halls.
+**Dress.** Visitors usually wear loose clothing that covers shoulders and knees. Women aren't expected to cover their hair, but many attendees will, and modest dress is the norm. The stalls are outdoors, so bring water and something against the sun.
 
-**Friday prayers.** On Friday 29 January, Muslim men leave for Jumaat prayers around midday. Many Malaysian events slow down or pause through that window. Visitors who aren't attending prayers usually spend it in the exhibition halls or have an early lunch across the road.
+**Friday prayers.** On Friday 29 January, Muslim men leave for Jumaat prayers at around 1pm. Many Malaysian events slow down or pause through that window. Visitors who aren't attending prayers usually use the time for lunch, and the mall is right there for it.
 
-**Prayer space.** Venues of this size in Malaysia have a *surau* (prayer room), and you'll see attendees heading there at prayer times. Let people pass, and don't photograph anyone praying.
+**Prayer space.** The As Syakirin Mosque is about 4 minutes on foot from the mall, and you'll see attendees heading there at prayer times. Let people pass, and don't photograph anyone praying.
 
-**Lectures.** Attendees tend to take their seats before a talk starts and stay put until it ends. Phones go on silent. If you need to leave, slip out at the back.
+**Talks.** Attendees tend to take their seats before a talk starts and stay put until it ends. Phones go on silent. If you need to leave, slip out at the back.
 
 **Greetings.** *Assalamualaikum* is the standard Muslim greeting; the reply is *waalaikumsalam*. A plain "terima kasih" (thank you) works with anyone.
 
@@ -104,15 +121,15 @@ Most of this is common sense, but a few habits make a visit smoother. This appli
 
 The festival makes a good base for exploring this end of the city. A few places to try:
 
-- **Chow Kit**: the wet market and the Bazaar Baru Chow Kit stalls are within walking distance. They're best visited in the morning, when the produce is fresh.
-- **Kampung Baru**: a Malay village of wooden houses that has survived against the Petronas Towers skyline. It's known for nasi lemak and Malay rice stalls, and it's a short Grab ride east.
-- **Masjid Jamek**: one of KL's oldest mosques, built in 1909 where the Klang and Gombak rivers meet. It's a few LRT stops south.
-- **Masjid Negara and the Islamic Arts Museum Malaysia**: the National Mosque and the museum sit together near the Lake Gardens. Together they make a natural follow-on day after the festival's exhibitions.
+- **KLCC Park**: the green space at the foot of the towers, with shaded paths and a lake. The Lake Symphony fountain plays there in the evenings.
+- **Petronas Twin Towers and Suria KLCC**: on the far side of the park, about 10 minutes on foot. The mall has food courts, and the KLCC LRT station is next to it.
+- **Kampung Baru**: a Malay village of wooden houses that has survived against the Petronas Towers skyline. It's known for nasi lemak and Malay rice stalls. The Saloma Link footbridge leads across from the KLCC side.
+- **Masjid Negara and the Islamic Arts Museum Malaysia**: the National Mosque and the museum sit together near the Lake Gardens. Together they make a natural follow-on day after the festival.
 
-If you're short on time, Sunway Putra Mall's food court across the road is the fastest option.
+If you're short on time, the mall behind the stalls is the fastest option.
 
 ## How long to give it
 
-Half a day covers the exhibitions and interactive displays at a comfortable pace. Adding a lecture or two turns it into a full day. Many visitors pair a morning at the festival with an afternoon at Masjid Jamek or Kampung Baru.
+Half a day covers the stalls and a talk at a comfortable pace. Add KLCC Park and the evening fountain show, and it fills the rest of the day.
 
-KL gets short, heavy afternoon downpours all year. The covered walkway from PWTC station is a gift on those days. Ticket and programme details come from the festival organiser, and the event itself runs at WTC Kuala Lumpur from January 28 to 31, 2027.
+KL gets short, heavy afternoon downpours all year. With no hall around the stalls, the mall is the shelter on those days. Programme and entry details come from the festival organiser, and the event itself is dated January 29 to 31, 2027, at Ombak KLCC.

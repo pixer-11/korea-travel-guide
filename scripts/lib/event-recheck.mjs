@@ -47,10 +47,14 @@ const REPEATS = /\b(?:every|each) (?:week(?:end)?|month|(?:(?:first|second|third
  * What one reply asks for.
  * @param {{ claim: {startDate:string,endDate?:string,name?:string,summary?:string|null}, country?: string, recurring?: boolean, placeholder?: boolean, verdict: object|null, applied: {ok:boolean, why?:string, item?:object, changed?:string[]}, today: string }} x
  *   placeholder: the guide only knows the month (lib/eventDates isMonthPlaceholder).
+ *   notOn: opening days the organiser has since given up, read by a person (frontmatter
+ *   `eventNotOn`). A search finds the old notice as easily as the new one: Kuala Lumpur's
+ *   Muslim festival was stamped as confirmed on 2026-12-30 with the days and the hall its
+ *   organiser had changed in October. Those days are reported, never written back.
  * @returns {{ action: 'hold', reason: string } | { action: 'rewrite', startDate: string, endDate: string, same: boolean } | { action: 'stamp' } | { action: 'report', why: string, again?: true }}
  *   again: not an answer, so it is not noted and the next run asks.
  */
-export function recheckAction({ claim, country = '', recurring = false, placeholder = false, verdict, applied, today }) {
+export function recheckAction({ claim, country = '', recurring = false, placeholder = false, verdict, applied, today, notOn = [] }) {
   const status = typeof verdict?.status === 'string' ? verdict.status.toLowerCase() : '';
   if (!/^(confirmed|corrected|unconfirmed|not_found)$/.test(status)) return { action: 'report', why: 'no readable verdict', again: true };
   const comesRound = verdict.repeats === true || REPEATS.test(`${claim.name ?? ''} ${claim.summary ?? ''} ${verdict.note ?? ''} ${verdict.summary ?? ''}`);
@@ -86,6 +90,7 @@ export function recheckAction({ claim, country = '', recurring = false, placehol
   const ownEnd = claim.endDate || claim.startDate;
   if (start === claim.startDate && end === ownEnd) return { action: 'stamp' }; // only the hall is told differently
   const other = `the source has ${start}..${end}, the guide ${claim.startDate}..${ownEnd}`;
+  if (notOn.some((d) => (d instanceof Date ? d.toISOString() : String(d)).slice(0, 10) === start)) return { action: 'report', why: `the organiser has changed these days since: ${other}` };
   const shift = days(claim.startDate, start);
   // 300, not 330: Reggio Emilia's December marathon came back as the
   // December 2027 edition (+322 days) while the guide's real target is the
@@ -147,10 +152,10 @@ export function recheckAction({ claim, country = '', recurring = false, placehol
  * @returns {Promise<{ verdict: any, applied: any, act: any }>} the first reply and
  *   what to do; a rewrite carries `venue` and `summary` for the writer.
  */
-export async function recheck({ claim, country = '', recurring = false, placeholder = false, today, verdict, ask, budget }) {
+export async function recheck({ claim, country = '', recurring = false, placeholder = false, notOn = [], today, verdict, ask, budget }) {
   const judge = (v) => {
     const applied = v ? applyVerdict({ ...claim }, v, country) : { ok: false, why: 'no readable verdict' };
-    return { verdict: v, applied, act: recheckAction({ claim, country, recurring, placeholder, verdict: v, applied, today }) };
+    return { verdict: v, applied, act: recheckAction({ claim, country, recurring, placeholder, notOn, verdict: v, applied, today }) };
   };
   const span = ({ applied: { item } }) => (item?.startDate ? `${item.startDate}..${item.endDate || item.startDate}` : 'no dates');
   const first = judge(verdict), { act } = first;

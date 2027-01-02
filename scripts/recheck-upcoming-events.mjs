@@ -101,7 +101,7 @@ const replies = new Array(asked.length), results = new Array(asked.length);
 await each(async (g, i) => { replies[i] = parseVerdict(textOf(got.get(g.slug))) ?? await askNow(g, g.claim); });
 const budget = { left: SECOND_MAX };
 await each(async (g, i) => {
-  const r = await recheck({ claim: g.claim, country: g.data.country, recurring: g.recurring, placeholder: g.placeholder, today, verdict: replies[i], ask: (blind) => askNow(g, blind), budget });
+  const r = await recheck({ claim: g.claim, country: g.data.country, recurring: g.recurring, placeholder: g.placeholder, notOn: [].concat(g.data.eventNotOn ?? []), today, verdict: replies[i], ask: (blind) => askNow(g, blind), budget });
   if (r.act.told) console.log(`  🔎  ${g.slug} — asked again, both say ${r.act.told}`);
   results[i] = { g, ...r };
 });

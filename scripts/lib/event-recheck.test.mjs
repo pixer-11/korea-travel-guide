@@ -445,3 +445,28 @@ test('a hall is stored only for the very dates of a guide that has none', () => 
   assert.equal(applyVerdict({ ...claim, city: 'Osaka', venue: 'カーデンホール' }, v({ startDate: '2027-01-19', endDate: '2027-01-20', venue: 'ガーデンホール' }), 'Japan').item.venue, 'ガーデンホール');
   assert.equal(applyVerdict({ ...claim, city: 'Paris', venue: 'Zénith Paris' }, v({ startDate: '2027-01-19', endDate: '2027-01-20', venue: 'Zenith  Paris' }), 'France').changed.length, 0);
 });
+
+// 2027-01-03: the festival's organiser moved it in October from 28-31 January at the
+// World Trade Centre to 29-31 January at Ombak KLCC; on 2026-12-30 the check still passed
+// the first notice, and a later one could have written it back over the corrected guide.
+test('days the organiser has given up are not written back', async () => {
+  const claim = { name: 'Malaysia Muslim Festival', city: 'Kuala Lumpur', startDate: '2027-01-29', endDate: '2027-01-31', venue: 'Ombak KLCC' };
+  const old = v({ startDate: '2027-01-28', endDate: '2027-01-31', venue: 'World Trade Centre Kuala Lumpur' });
+  const act = (verdict, notOn) => recheckAction({ claim, country: 'Malaysia', recurring: true, notOn, verdict, applied: applyVerdict({ ...claim }, verdict, 'Malaysia'), today: '2027-01-23' });
+  assert.equal(act(old).action, 'rewrite'); // without the note it was
+  for (const notOn of [['2027-01-28'], [new Date('2027-01-28T00:00:00Z')]]) {
+    assert.equal(act(old, notOn).action, 'report');
+    assert.match(act(old, notOn).why, /changed these days since/);
+  }
+  // a real change after that still goes through
+  assert.deepEqual(act(v({ startDate: '2027-01-30', endDate: '2027-02-01' }), ['2027-01-28']), { action: 'rewrite', startDate: '2027-01-30', endDate: '2027-02-01', same: true });
+  // the whole check: no second question is paid for
+  const budget = { left: 5 };
+  const r = await recheck({ claim, country: 'Malaysia', recurring: true, notOn: ['2027-01-28'], today: '2027-01-23', verdict: old, ask: async () => old, budget });
+  assert.equal(r.act.action, 'report');
+  assert.equal(budget.left, 5);
+});
+
+test('the nightly check hands over the days a guide says are given up', () => {
+  assert.match(readFileSync(new URL('../recheck-upcoming-events.mjs', import.meta.url), 'utf8'), /notOn: \[\]\.concat\(g\.data\.eventNotOn \?\? \[\]\)/);
+});

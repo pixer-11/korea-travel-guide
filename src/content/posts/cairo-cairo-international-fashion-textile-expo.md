@@ -38,6 +38,8 @@ faq:
 aiGenerated: true
 draft: false
 updatedDate: '2027-01-03'
+eventNotOn:
+  - '2027-03-24'
 ---
 
 ## Three days of cloth in Nasr City

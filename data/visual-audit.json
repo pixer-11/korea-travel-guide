@@ -23099,6 +23099,24 @@
   "reason": "patrol reject: Mural illustration on building, not festival photo",
   "at": "2026-11-18T21:50:52.302Z"
  },
+ "kuala-lumpur-malaysia-muslim-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Kuala_Lumpur_skyline_from_the_rooftop_park_at_Ombak_KLCC.jpg/3840px-Kuala_Lumpur_skyline_from_the_rooftop_park_at_Ombak_KLCC.jpg": {
+  "slug": "kuala-lumpur-malaysia-muslim-festival",
+  "verdict": "MATCH",
+  "reason": "hand-reviewed: the Petronas Towers and the skyline from the rooftop garden of Ombak KLCC, the 2027 venue",
+  "at": "2027-01-02T16:52:17.969Z"
+ },
+ "kuala-lumpur-malaysia-muslim-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Bangunan_WTC_Kuala_Lumpur_dan_Menara_Dato%27_Onn_%281%29.jpg/3840px-Bangunan_WTC_Kuala_Lumpur_dan_Menara_Dato%27_Onn_%281%29.jpg": {
+  "slug": "kuala-lumpur-malaysia-muslim-festival",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: the WTC Kuala Lumpur tower, the venue the organiser gave up in October 2026",
+  "at": "2027-01-02T16:52:17.891Z"
+ },
+ "kuala-lumpur-malaysia-muslim-festival\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Ombak_KLCC_20260905_%281%29.jpg/3840px-Ombak_KLCC_20260905_%281%29.jpg": {
+  "slug": "kuala-lumpur-malaysia-muslim-festival",
+  "verdict": "MATCH",
+  "reason": "hand-reviewed: Ombak KLCC seen from KLCC Park, with the plaza in front where the 2027 festival is held",
+  "at": "2027-01-02T16:52:17.931Z"
+ },
  "kuala-lumpur-malaysia-open-bwf-super-1000\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Unifi_Arena_1st.jpg/3840px-Unifi_Arena_1st.jpg": {
   "slug": "kuala-lumpur-malaysia-open-bwf-super-1000",
   "verdict": "MATCH",
