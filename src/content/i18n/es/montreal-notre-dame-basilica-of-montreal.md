@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: montreal-notre-dame-basilica-of-montreal
-srcHash: '7e3dd2e126c3'
+srcHash: '83c9f3ea1955'
 title: 'Basílica de Notre-Dame de Montreal: guía de viaje (4.7★)'
 description: En pleno Viejo Montreal, la Basílica de Notre-Dame preside la Place d'Armes, a cinco minutos a pie de la estación de metro Place-d'Armes, en la Línea Naranja. Con 4.7★ (41,300 reseñas), reunimos aquí las opiniones de los visitantes, los horarios y algunos consejos prácticos.
 quickAnswer: En pleno Viejo Montreal, la Basílica de Notre-Dame preside la Place d'Armes, a cinco minutos a pie de la estación de metro Place-d'Armes, en la Línea Naranja. La franja más tranquila va de 9am a 10am, tanto entre semana como los sábados. Conviene evitar las tardes del fin de semana, de 12pm a 4pm. Para recorrer el interior, calcule entre 45 y 60 minutos. Abre de lunes a sábado de 9am–4pm, y el domingo de 12:30–4pm.
@@ -30,7 +30,7 @@ A ambos lados de la nave discurren dos niveles de tribunas. Al fondo se alza el 
 
 ## Vidrieras que cuentan la historia de Montreal, no la de la Biblia
 
-En la mayoría de las catedrales, las vidrieras ilustran las Escrituras. Aquí, las de la parte baja siguen otro camino. Se colocaron en 1929 con motivo del centenario de la parroquia y representan escenas de la fundación y la vida religiosa de Ville-Marie, el asentamiento que acabaría convirtiéndose en Montreal.
+En la mayoría de las catedrales, las vidrieras ilustran las Escrituras. Aquí, las de la parte baja siguen otro camino. Se colocaron en 1929 y representan escenas de la fundación y la vida religiosa de Ville-Marie, el asentamiento que acabaría convirtiéndose en Montreal.
 
 Si recorre despacio las naves laterales, podrá seguir en el vidrio los primeros capítulos de la ciudad:
 

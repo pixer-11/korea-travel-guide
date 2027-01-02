@@ -78,11 +78,11 @@ faq:
     a: It is 270 steps on a staircase that gets narrow in places, with no lift to the top. Most reasonably fit visitors manage it in 20 to 30 minutes, including the walk around the outside of the dome.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## A green dome over the Lustgarten
 
-Start out on the lawn. From the Lustgarten, the cathedral covers the whole eastern edge of the square. It is a heavy neo-Renaissance pile of grey stone under a ribbed dome of oxidised green copper. To your left is the colonnade of the Altes Museum. Behind you stands the rebuilt palace front of the Humboldt Forum.
+Start out on the lawn. From the Lustgarten, the cathedral covers the whole eastern edge of the square. It is a heavy neo-Renaissance pile of grey stone under a ribbed dome of oxidised green copper. To your left is the colonnade of the Altes Museum. To your right stands the rebuilt palace front of the Humboldt Forum.
 
 The building is newer than it looks. Julius Raschdorff designed it for the Prussian royal house, and it went up between 1894 and 1905. Wartime bombing gutted it, and restoration dragged on through the divided-city decades. The main church reopened only in 1993.
 

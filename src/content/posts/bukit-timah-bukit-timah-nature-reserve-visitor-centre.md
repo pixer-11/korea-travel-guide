@@ -52,12 +52,7 @@ place:
 tags:
   - bukit timah
   - hidden gem
-quickAnswer: >-
-  Bukit Timah Nature Reserve Visitor Centre, on Hindhede Drive, is the gateway
-  to Singapore's largest patch of primary rainforest and the summit trail up
-  Bukit Timah Hill. It's open daily 7am–7pm; go on a weekday between 9am and
-  11am if you want the trails to yourself. Budget an hour just for the visitor
-  centre, or half a day if you're hiking to the summit.
+quickAnswer: Bukit Timah Nature Reserve Visitor Centre, on Hindhede Drive, is the gateway to Singapore's largest patch of primary rainforest and the summit trail up Bukit Timah Hill. It's open daily 7am–7pm; go on a weekday between 9am and 11am if you want the trails to yourself. Budget an hour just for the visitor centre, or about two hours if you're hiking to the summit.
 faq:
   - q: What are the opening hours?
     a: >-
@@ -82,7 +77,7 @@ faq:
       to book ahead.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 

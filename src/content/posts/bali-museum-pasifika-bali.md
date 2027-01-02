@@ -104,7 +104,7 @@ Since it's still under-the-radar compared to Bali's beach clubs and temples, eve
 
 ## What to see first
 
-Start at the entrance pavilion for historical context, then work chronologically rather than jumping around. The layout is designed to move you through eras and regions in sequence. Don't rush the modern Indonesian art rooms near the end; they're often the least crowded and most overlooked.
+Start at the entrance pavilion for historical context, then work chronologically rather than jumping around. The layout is designed to move you through eras and regions in sequence. Don't rush Gallery I, the rooms of Indonesian artists at the start of the sequence.
 
 - Paintings by Le Mayeur, Affandi and Walter Spies
 - Pacific and tribal art pavilion

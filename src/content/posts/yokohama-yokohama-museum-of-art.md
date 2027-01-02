@@ -93,7 +93,7 @@ faq:
       Museum are all within walking distance in the Minatomirai district.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -112,7 +112,7 @@ Either route is flat, covered for long stretches by the mall walkways, and easy 
 
 Give yourself time to look up as much as you look at the art, the grand hall alone, with its barrel-vaulted skylight and stone colonnades, sets a tone of quiet formality you don't get in most contemporary museums. Galleries are organized so you move from Western modern masters into Japanese Nihonga and Yoga painting, then into photography, a strength of the collection thanks to Yokohama's history as one of Japan's first ports opened to foreign trade.
 
-Look for how the museum uses that history: pieces referencing the port's 19th-century opening, alongside far more recent contemporary installations. Special exhibitions rotate the ground-floor galleries regularly, often bringing in major loan shows, so what's on view beyond the core collection changes throughout the year.
+Look for how the museum uses that history: pieces referencing the port's 19th-century opening, alongside far more recent contemporary installations. Special exhibitions rotate regularly, often bringing in major loan shows, so what's on view beyond the core collection changes throughout the year.
 
 ## When to go
 

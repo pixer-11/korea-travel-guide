@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nara-todai-ji
-srcHash: '50aa5e23f7dc'
+srcHash: '49d40f719320'
 title: 'Tōdai-ji: Guía de viaje de Nara'
 description: Tōdai-ji es el templo imprescindible de Nara, hogar del Daibutsu (Gran Buda), una de las estatuas de bronce más grandes de Japón, albergada en el Daibutsuden, uno de los edificios de madera más grandes del mundo.
 quickAnswer: Tōdai-ji es el templo imprescindible de Nara, hogar del Daibutsu (Gran Buda), una de las estatuas de bronce más grandes de Japón, albergada en el Daibutsuden, uno de los edificios de madera más grandes del mundo. Reserva entre 1,5 y 2 horas, llega temprano para evitar a los grupos turísticos y a los ciervos, y combina la visita con un paseo por el Parque de Nara (Nara Park). Se llega fácilmente caminando entre 20 y 25 minutos, o en un corto trayecto en autobús, desde las estaciones de JR Nara o Kintetsu Nara.
@@ -22,7 +22,7 @@ faq:
 
 Tōdai-ji fue fundado a mediados del siglo VIII bajo el emperador Shōmu como templo principal de la escuela budista Kegon y templo central de una red nacional de templos provinciales. Su salón principal, el Daibutsuden ("Salón del Gran Buda"), se ha incendiado y reconstruido dos veces; la estructura actual data principalmente del período Edo, pero sigue siendo uno de los edificios de madera más grandes del mundo, aunque es más pequeña que la versión original del siglo VIII.
 
-En su interior se encuentra el Daibutsu, un Buda de bronce sentado (Vairocana) de unos 15 metros de altura, fundido por etapas a lo largo de varios años utilizando una enorme cantidad de bronce y oro, una hazaña de ingeniería que, según se dice, tensionó la economía de Japón en su época. Con una calificación de 4,7 en más de 31,000 reseñas, se sitúa constantemente entre los sitios históricos más visitados de Japón, y forma parte de la declaración de Patrimonio Mundial de la UNESCO "Monumentos Históricos de la Antigua Nara".
+En su interior se encuentra el Daibutsu, un Buda de bronce sentado (Vairocana) de unos 15 metros de altura. Se fundió por primera vez en el siglo VIII, por etapas a lo largo de varios años, una hazaña que, según se dice, tensionó la economía de Japón en su época. Los incendios lo dañaron en más de una ocasión, y la mayor parte de lo que se ve hoy es una reconstrucción posterior. Con una calificación de 4,7 en más de 31,000 reseñas, el templo se sitúa constantemente entre los sitios históricos más visitados de Japón, y forma parte de la declaración de Patrimonio Mundial de la UNESCO "Monumentos Históricos de la Antigua Nara".
 
 ## Cómo llegar
 

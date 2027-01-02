@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kharkhorin-erdene-zuu-monastery
-srcHash: '38c507ec0c38'
+srcHash: '875a48963a85'
 title: 'Monasterio de Erdene Zuu: guía de viaje de Kharkhorin (4.5★)'
 description: A las afueras de Kharkhorin, en la provincia de Övörkhangai, se alza el monasterio de Erdene Zuu, valorado con 4.5★ (1,190 reseñas). Opiniones de los visitantes, horarios y consejos.
 quickAnswer: 'A las afueras de Kharkhorin, en la provincia de Övörkhangai, se encuentra el monasterio de Erdene Zuu, el monasterio budista más antiguo que se conserva en Mongolia. Lo rodea una larga muralla blanca jalonada de estupas. Conviene llegar a las 9:00: la franja más tranquila, todos los días, es de 9:00 a 10:00, y los fines de semana es mejor evitar el intervalo de 11:00 a 14:00.'
@@ -22,7 +22,7 @@ faq:
 
 En plena estepa abierta se extiende un cuadrado de muralla blanca, coronada cada pocos metros por una estupa. Esa muralla es Erdene Zuu. Abtai Sain Kan fundó el monasterio en 1585 y buena parte de él se levantó con piedras y ladrillos sacados de las ruinas de Karakórum, la capital mongola del siglo XIII que se alzaba antaño en este mismo lugar.
 
-Casi todo el recinto es hoy una explanada de hierba, salpicada de grupos de edificios supervivientes. Esa distribución es consecuencia de las purgas de 1937, que arrasaron la mayoría de los templos. El conjunto forma parte del Paisaje Cultural del Valle del Orjón, declarado Patrimonio de la Humanidad por la UNESCO.
+Casi todo el recinto es hoy una explanada de hierba, salpicada de grupos de edificios supervivientes. Esa distribución es consecuencia de las purgas de finales de la década de 1930, que arrasaron la mayoría de los templos. El conjunto forma parte del Paisaje Cultural del Valle del Orjón, declarado Patrimonio de la Humanidad por la UNESCO.
 
 ## Qué ver
 

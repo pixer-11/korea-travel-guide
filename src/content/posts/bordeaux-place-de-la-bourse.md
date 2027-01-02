@@ -84,7 +84,7 @@ faq:
     a: Place des Quinconces is a 15-minute walk north along the river, and the pedestrian shopping street Rue Sainte-Catherine is a few minutes inland.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 You come around the corner from Rue Fernand Philippart and the square opens up all at once, a long curve of pale stone facades, wrought-iron balconies, and, laid flat in front of them, a sheet of water so still it doubles the sky.
 
@@ -92,7 +92,7 @@ This is the Miroir d'Eau, Europe's largest reflecting pool, and it's the reason 
 
 ## Why this square matters
 
-Place de la Bourse was built between 1735 and 1755, commissioned to open Bordeaux's cramped medieval core onto the river. It opened a gap in the city walls and became the city's first real piece of urban planning, designed by royal architects Jacques Gabriel and his son Ange-Jacques Gabriel.
+Place de la Bourse was built between the 1730s and 1755, commissioned to open Bordeaux's cramped medieval core onto the river. It opened a gap in the city walls and became the city's first real piece of urban planning, designed by royal architects Jacques Gabriel and his son Ange-Jacques Gabriel.
 
 The two grand buildings flanking the square, the Bourse (stock exchange), and the Hôtel des Douanes (customs house), still show that 18th-century ambition. Between them stands a bronze fountain, the Fontaine des Trois Grâces, added a century later.
 

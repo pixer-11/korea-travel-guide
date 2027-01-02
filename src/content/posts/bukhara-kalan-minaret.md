@@ -90,7 +90,7 @@ faq:
     a: About 45 minutes to an hour covers the minaret and a walk through the adjacent mosque courtyard. Add more time if you want tea at a nearby teahouse or plan a loop to the Ark Fortress and Chor Minor.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -99,7 +99,7 @@ You spot it long before you reach it, a tapering column of honey-colored brick p
 
 ## What you actually see
 
-Up close, the brickwork is the story. Fourteen decorative bands wrap the shaft, each with a different geometric pattern, turquoise tilework threaded through terracotta, no two rows quite alike.
+Up close, the brickwork is the story. Fourteen decorative bands wrap the shaft, each with a different geometric pattern in fired brick, no two rows quite alike.
 
 At the top sits a gallery of sixteen arched windows, once used to spot approaching caravans and, for a grim stretch of history, as a site for public executions, locals nicknamed it the "Tower of Death." Today it's simply the most photographed silhouette in the city, especially at dusk when floodlights turn the brick amber.
 
@@ -132,7 +132,7 @@ This is a well-known landmark, not a hidden corner of the city, so plan around t
 - **Avoid 1pm onward on weekends**, when the plaza is at its busiest and photos get crowded.
 - **Dress modestly** if you plan to enter the mosque or madrasa courtyards, shoulders and knees covered, especially for women.
 - **Payment is informal here**. The minaret itself has no entry fee since you view it from the public square, though the mosque or madrasa interiors may ask a small entrance fee in cash (Uzbek som).
-- **Skip the guided-group scrum** and instead walk the perimeter slowly; the tilework changes character depending on which side catches the light.
+- **Skip the guided-group scrum** and instead walk the perimeter slowly; the brickwork changes character depending on which side catches the light.
 - The common tourist mistake is treating this as a five-minute photo stop. Sit at one of the teahouses ringing the square, order green tea, and let the call to prayer or the shifting afternoon light give the place its real atmosphere.
 
 Pair the visit with the nearby Ark Fortress and Chor Minor for a half-day loop through Bukhara's old city, all within easy walking distance.

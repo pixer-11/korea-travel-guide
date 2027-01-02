@@ -67,17 +67,17 @@ faq:
   - q: What are the opening hours?
     a: 9:30am–5pm Monday through Friday, and 9:30am–5:30pm on Saturday and Sunday. The ticket office normally stops selling at 3pm, and last admission is at 4pm. On Lunar New Year's Eve, ticket sales stop at 2:30pm and the park closes at 3pm. Confirm current hours on the official site before visiting, as schedules can shift seasonally.
   - q: What shouldn't I miss inside the park?
-    a: The live indigenous dance performances and the nine replica tribal dwellings along the walking trail are the highlights. Check the show schedule at the entrance so you don't miss a start time.
+    a: The live indigenous dance performances and the nine reconstructed tribal villages are the highlights. Check the show schedule at the entrance so you don't miss a start time.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
 The gates open onto something closer to a mountainside village than a theme park. Terraced gardens climb the slope in tiers, European-style fountains sit oddly beside thatched-roof tribal houses, and somewhere above you a cable car glides silently over the treeline toward the lake.
 
-It's a strange, layered place, part amusement park, part living museum of Taiwan's sixteen recognized indigenous peoples. The rides are almost beside the point.
+It's a strange, layered place, part amusement park, part living museum of nine of Taiwan's indigenous peoples. The rides are almost beside the point.
 
 ## Getting there and getting oriented
 
@@ -87,12 +87,12 @@ There's also a road entrance if you're driving or arrive by shuttle bus from Shu
 
 ## What to see and do
 
-The park splits into three loose zones: the indigenous cultural village, the European palace gardens, and the amusement rides cluster near the top.
+The park splits into three loose zones: the indigenous cultural village, the European palace gardens, and the amusement rides between the two.
 
 Don't skip the live performances. They're the reason most people come. Dancers from tribes including the Ami, Paiwan, and Rukai perform in traditional dress, with drumming, chanting, and audience participation segments that fill the amphitheater fast.
 
 - Check the show schedule board just inside the entrance first
-- Nine full-scale replica tribal dwellings sit along a walking trail, each with craft demonstrations
+- Nine reconstructed tribal villages sit on the hillside, each representing a different community
 - The amusement zone has roller coasters and a free-fall tower for a mid-day adrenaline break
 - The European Palace Garden's fountain and rose terraces make a good slow-paced finish
 
@@ -114,7 +114,7 @@ This is one of the most-visited attractions in the Sun Moon Lake region, so trea
 - Head straight to the first indigenous performance of the day before the amphitheater fills. Showtimes are posted at the entrance and space fills quickly once tour buses arrive
 - Payment is by card or Taiwan's EasyCard/iPass transit cards at most kiosks, though carrying some cash helps at smaller food stalls
 - Wear proper shoes rather than sandals, as the hillside paths between zones involve a fair bit of climbing
-- The mistake most first-timers make: treating it purely as a theme park and skipping the tribal house trail, which is genuinely the park's most distinctive feature
+- The mistake most first-timers make: treating it purely as a theme park and skipping the tribal villages, which are genuinely the park's most distinctive feature
 
 Ride the ropeway back down before it stops, at 4pm on weekdays or 4:30pm on weekends and holidays. It's a quieter, more atmospheric way to end the visit than fighting the exit queue at closing time.
 

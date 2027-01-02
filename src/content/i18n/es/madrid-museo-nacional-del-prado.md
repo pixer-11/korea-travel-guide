@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: madrid-museo-nacional-del-prado
-srcHash: '2db6d6ae697e'
+srcHash: '41fab7a8732a'
 title: 'Museo Nacional del Prado: Guía de viaje de Madrid'
 description: El Prado es el museo de arte imprescindible de Madrid, hogar de "Las Meninas" de Velázquez, las "Pinturas negras" de Goya y una de las mejores colecciones de El Greco del mundo.
 quickAnswer: El Prado es el museo de arte imprescindible de Madrid, hogar de "Las Meninas" de Velázquez, las "Pinturas negras" de Goya y una de las mejores colecciones de El Greco del mundo. Entra por la puerta de los Jerónimos, en la calle Felipe IV, reserva al menos 2,5-3 horas y compra las entradas con hora fija por internet con antelación para evitar colas. Para disfrutar de la visita con la mayor tranquilidad posible, ve entre semana por la mañana, justo a la hora de apertura.
@@ -28,7 +28,7 @@ Más allá del canon español, los fondos flamencos e italianos del Prado —"El
 
 El museo se encuentra en el Paseo del Prado, en el barrio de Retiro, a poca distancia a pie del centro de Madrid. Las paradas de metro más cercanas son **Estación del Arte (Línea 1)**, al sur, y **Banco de España (Línea 2)**, al norte, cada una a unos 10 minutos a pie por el Paseo del Prado. **Atocha (Líneas 1 y trenes de Cercanías/AVE)** está a unos 10-15 minutos a pie hacia el sur y resulta muy práctica si llegas en tren desde el aeropuerto u otras ciudades.
 
-Estación del Arte pertenece a la Línea 1 de Metro. Si viajas en Cercanías, utiliza la estación de Atocha. Varias líneas de autobús (9, 10, 14, 19, 27, 34, 37, 45) paran justo en el Paseo del Prado, a la puerta del museo. La entrada principal para visitantes es la puerta de los Jerónimos, en el lado este, junto a la moderna ampliación de cristal diseñada por Rafael Moneo. Las taquillas están en la Puerta de Goya, también en la calle Felipe IV.
+Si viajas en Cercanías, utiliza la estación de Atocha. Varias líneas de autobús (9, 10, 14, 19, 27, 34, 37, 45) paran justo en el Paseo del Prado, a la puerta del museo. La entrada principal para visitantes es la puerta de los Jerónimos, en el lado este, junto a la moderna ampliación de cristal diseñada por Rafael Moneo. Las taquillas están en la Puerta de Goya, también en la calle Felipe IV.
 
 ## Qué ver
 

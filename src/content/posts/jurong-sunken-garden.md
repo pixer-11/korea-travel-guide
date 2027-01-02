@@ -1,6 +1,6 @@
 ---
 title: "Sunken Garden: Jurong Travel Guide"
-description: "Sunken Garden in Jurong sits at 1 Chinese Garden Rd, a short walk from Chinese Garden MRT (EW25) on the East-West Line, beside Jurong Lake."
+description: Sunken Garden is a cave-like water garden with walls of moss and epiphytes, inside the Japanese Garden at Jurong Lake Gardens in western Singapore. The nearest station is Chinese Garden MRT (EW25) on the East-West Line.
 country: "Singapore"
 region: "Jurong"
 category: "attraction"
@@ -66,34 +66,34 @@ place:
 tags:
   - "jurong"
   - "night view"
-quickAnswer: "Sunken Garden in Jurong sits at 1 Chinese Garden Rd, a short walk from Chinese Garden MRT (EW25) on the East-West Line, beside Jurong Lake. Its forecast says it is calmest from 12pm–1pm on weekdays and 10am–2pm on weekends. Skip weekend mornings from 7am–9am and weekend afternoons after 2pm, when it gets busiest."
+quickAnswer: Sunken Garden is a cave-like water garden with walls of moss and epiphytes, inside the Japanese Garden at Jurong Lake Gardens in western Singapore. The nearest station is Chinese Garden MRT (EW25) on the East-West Line. Its forecast says it is calmest from 12pm–1pm on weekdays and 10am–2pm on weekends. Skip weekend mornings from 7am–9am and weekend afternoons after 2pm, when it gets busiest.
 faq:
   - q: When is the quietest time to visit Sunken Garden?
     a: On weekdays the forecast shows 12pm–1pm as the quietest hour. On weekends it's calmest from 10am–2pm. Avoid weekends from 7am–9am and 2pm–11pm, which are the busiest times.
   - q: Which MRT station is closest?
-    a: Chinese Garden MRT (EW25) on the East-West Line is the nearest. Lakeside (EW26) is one stop west and works well if you want to walk part of Jurong Lake first.
+    a: Chinese Garden MRT (EW25) on the East-West Line is the nearest. It's about 5 minutes on foot to the Chinese Garden Bridge entrance, and from there you walk through the Chinese Garden to the Japanese Garden. Lakeside (EW26) is one stop west and works well if you want to walk part of Jurong Lake first.
   - q: What are the opening hours?
     a: It opens 5:30am–12:00am daily. Hours can change for maintenance or holidays, so check the National Parks Board site before going very early or late.
   - q: How long should I spend there?
     a: Allow 20–40 minutes for the garden itself. Add an hour or more if you walk along Jurong Lake as well.
   - q: What else is nearby?
-    a: Jurong Lake and its parkland are right beside the garden. Jurong East (EW24), one MRT stop east, has malls and hawker food.
+    a: The water lilies of the Japanese Garden, Singapore's largest collection, are close by, and the Chinese Garden with its pagodas is across the bridge. Jurong Lake and its parkland surround both. Jurong East (EW24), one MRT stop east, has malls and hawker food.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
 
-## A garden set below the lake path
+## A cave of moss and water
 
-A sunken garden puts its planting below the ground around it. You look down into it before you walk in. This one sits on Chinese Garden Road in Jurong, next to the parkland around Jurong Lake. Very few people review it compared with the big lakeside attractions, which makes it a quiet detour rather than a destination. The people who do review it rate it highly.
+Sunken Garden is part of the Japanese Garden at Jurong Lake Gardens. Its design borrows from a cenote, a natural sinkhole filled with water: a water feature in the middle, with walls of moss and epiphytes around it. Epiphytes are plants that grow on trees and rocks instead of in soil, as many orchids and ferns do, and about 200 kinds of them grow here. The garden was added while the Chinese and Japanese Gardens were closed for rebuilding, and both reopened in September 2024. It's a small stop rather than a destination.
 
-Plan on 20–40 minutes for the garden itself. That stretches to half a day if you add a walk along the lake. It works best as one stop on a longer western Singapore loop. Don't come out from the city just for this.
+Plan on 20–40 minutes for the garden itself. That stretches to half a day if you add a walk along the lake. It works best as one stop on a walk through the Japanese and Chinese Gardens. Don't come out from the city just for this.
 
-## Getting to Chinese Garden Road
+## Getting there
 
 The MRT is the simplest way here.
 
-- **Chinese Garden MRT (EW25)**, East-West Line: the closest station. Head toward the lake and Chinese Garden Road from there.
+- **Chinese Garden MRT (EW25)**, East-West Line: the closest station. It's about 5 minutes on foot to the Chinese Garden Bridge entrance. From there, walk through the Chinese Garden and cross to the Japanese Garden.
 - **Lakeside MRT (EW26)**: one stop west. It suits you if you plan to walk the lake's western shore first.
 - **From the city**: the East-West Line runs straight out from City Hall and Raffles Place, so you don't need to change trains.
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: medan-tjong-a-fie-mansion
-srcHash: '4a314dc6a9e6'
+srcHash: '29e8a0396ad9'
 title: 'Casa Tjong A Fie: Guía de Viaje de Medan (4.6★)'
-description: La Casa Tjong A Fie es la mansión de un comerciante de 1895 bellamente restaurada en el antiguo distrito de Kesawan de Medan, abierta de 9am a 5pm con recorridos guiados por sus patios, salón de baile y altar familiar. 4.6★ (3,688 reseñas). Lo que dicen los visitantes, horarios y consejos.
-quickAnswer: La Casa Tjong A Fie es la mansión de un comerciante de 1895 bellamente restaurada en el antiguo distrito de Kesawan de Medan, abierta de 9am a 5pm con recorridos guiados por sus patios, salón de baile y altar familiar. Es más tranquila justo a la apertura entre semana (9–10am); los fines de semana se mantiene concurrida de 11am a 4pm. Calcula entre 45 y 60 minutos.
+description: La Casa Tjong A Fie es la mansión de un comerciante, terminada en 1900 y bellamente restaurada, en el antiguo distrito de Kesawan de Medan, abierta de 9am a 5pm con recorridos guiados por sus patios, salón de baile y altar familiar. 4.6★ (3,688 reseñas). Lo que dicen los visitantes, horarios y consejos.
+quickAnswer: La Casa Tjong A Fie es la mansión de un comerciante, terminada en 1900 y bellamente restaurada, en el antiguo distrito de Kesawan de Medan, abierta de 9am a 5pm con recorridos guiados por sus patios, salón de baile y altar familiar. Es más tranquila justo a la apertura entre semana (9–10am); los fines de semana se mantiene concurrida de 11am a 4pm. Calcula entre 45 y 60 minutos.
 faq:
   - q: ¿Cuál es el horario de apertura?
     a: La Casa Tjong A Fie está abierta de 9:00 AM a 5:00 PM todos los días excepto el día de Año Nuevo Chino, y no se permite la entrada después de las 4:30 PM. Confirma antes de visitar, ya que el horario puede cambiar en días festivos.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Vienes aquí por la historia de un hombre, contada a través de sus propias paredes. Tjong A Fie fue un magnate chino-indonesio que ayudó a construir el Medan moderno, y esta mansión fue su hogar desde 1895 hasta su muerte en 1921.
+Vienes aquí por la historia de un hombre, contada a través de sus propias paredes. Tjong A Fie fue un magnate chino-indonesio que ayudó a construir el Medan moderno, y esta mansión, terminada en 1900, fue su hogar hasta su muerte en 1921.
 
 Al cruzar las pesadas puertas principales, el ruido de la calle Jalan Ahmad Yani desaparece. La distribución combina biombos de madera tallada chinos, verandas malayas y ventanas y azulejos coloniales holandeses de una manera que aún resulta coherente, no recargada.
 

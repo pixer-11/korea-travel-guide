@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-diego-balboa-park
-srcHash: '9eb85a5b3abc'
+srcHash: '40737edf185d'
 title: 'Balboa Park: Guía de viaje de San Diego (4.8★)'
 description: 'Balboa Park es el corazón cultural de San Diego, con 486 hectáreas de extensión: un conjunto peatonal de edificios de estilo Spanish Colonial Revival que alberga el Zoológico de San Diego, 17 museos, jardines y teatros, todo de acceso libre. 4.8★ (79.763 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Balboa Park es el corazón cultural de San Diego, con 486 hectáreas de extensión: un conjunto peatonal de edificios de estilo Spanish Colonial Revival que alberga el Zoológico de San Diego, 17 museos, jardines y teatros, todo de acceso libre. El parque en sí nunca cierra, pero la mayoría de los museos abren aproximadamente de 10am a 5pm, así que conviene planear medio día o una jornada completa. Llega antes de las 10am los fines de semana para evitar tanto la saturación de estacionamiento como las multitudes en El Prado.'
@@ -26,7 +26,7 @@ Esto no es una sola atracción. Es todo un distrito cultural disfrazado de parqu
 
 ## Cómo llegar y orientarse
 
-Balboa Park está justo al noreste del centro de San Diego (downtown San Diego), delimitado por Sixth Avenue y Park Boulevard. Si estás en el centro, varias rutas de autobús de MTS, incluida la 7, paran justo en Park Boulevard. El Balboa Park Tram gratuito circula dentro del distrito cultural.
+Balboa Park está justo al noreste del centro de San Diego (downtown San Diego), delimitado por Sixth Avenue al oeste y 28th Street al este. Si estás en el centro, varias rutas de autobús de MTS, incluida la 7, paran justo en Park Boulevard. El Balboa Park Tram gratuito circula dentro del distrito cultural.
 
 Si vas en auto, toma Zoo Place para llegar al estacionamiento South Carousel, cerca del Spanish Village Art Center, o dirígete a los estacionamientos junto a Presidents Way. Los estacionamientos de ambas zonas se llenan rápido los fines de semana. Una vez estacionado, todo se distribuye a partir del Prado, la principal avenida peatonal del parque, bordeada de museos.
 

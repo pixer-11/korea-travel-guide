@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: florence-basilica-of-santa-croce-in-florence
-srcHash: '504a6d45a208'
+srcHash: '57d7e482decd'
 title: 'Basílica de la Santa Croce en Florencia: guía de viaje'
 description: La Santa Croce es la gran basílica franciscana de Florencia, situada en la Piazza di Santa Croce y célebre por los frescos de Giotto y las tumbas de Miguel Ángel, Galileo y Maquiavelo.
 quickAnswer: La Santa Croce es la gran basílica franciscana de Florencia, situada en la Piazza di Santa Croce y célebre por los frescos de Giotto y las tumbas de Miguel Ángel, Galileo y Maquiavelo. Es un lugar muy concurrido, así que conviene visitarla de lunes a sábado entre las 9:30 y las 11:00 o los domingos justo a la apertura, a las 14:00, para poder ver la Capilla Pazzi y el Crucifijo de Donatello sin una muralla de gente delante. Calcula entre 60 y 90 minutos, más si te detienes en la escuela de cuero y en los claustros.
@@ -26,13 +26,13 @@ Al cruzar las puertas baja la temperatura, el bullicio de la plaza queda atrás 
 
 Esto no es solo una iglesia: es, en la práctica, el panteón de Italia. Aquí está enterrado Miguel Ángel. También lo está Galileo, cuyo monumento se encuentra enfrente, colocado un siglo después de su muerte, una vez que se habían enfriado las objeciones de la Iglesia. Maquiavelo, Rossini y el poeta Ugo Foscolo también descansan aquí, junto con un cenotafio dedicado a Dante, quien nunca llegó a regresar del exilio para ser enterrado en su ciudad natal.
 
-Más allá de las tumbas, el gran atractivo para los amantes del arte son los ciclos de frescos de Giotto en las capillas Bardi y Peruzzi, cerca del altar: desgastados en algunas zonas, pero fundamentales para la pintura occidental, realizados décadas antes de sus obras más conocidas en Padua y Asís.
+Más allá de las tumbas, el gran atractivo para los amantes del arte son los ciclos de frescos de Giotto en las capillas Bardi y Peruzzi, cerca del altar: desgastados en algunas zonas, pero fundamentales para la pintura occidental.
 
 ## Qué ver en el interior
 
 Recorriendo la nave con calma se pasa junto a monumentos funerarios a ambos lados antes de llegar al santuario, donde los frescos de Giotto representan escenas de las vidas de San Francisco y San Juan. Desde el transepto derecho, atravesando un claustro tranquilo, se llega a la Capilla Pazzi, la pequeña obra maestra de Brunelleschi en cuanto a proporción renacentista: una calma geométrica en gris y blanco tras la ornamentada nave.
 
-En la sacristía, no te pierdas el Crucifijo de Cimabue, que sufrió graves daños durante la catastrófica inundación del Arno en 1966 y que se dejó a propósito a medio restaurar como recuerdo de aquel desastre. La Santa Croce, situada en una zona baja de la ciudad, fue uno de los lugares más castigados por las aguas. Cerca de allí merecen una mirada detenida la dorada Anunciación Cavalcanti de Donatello y su Crucifijo de madera, el mismo que, según se cuenta, Brunelleschi criticó por parecer un campesino en la cruz.
+En la sacristía, no te pierdas el Crucifijo de Cimabue, que sufrió graves daños durante la catastrófica inundación del Arno en 1966 y que se dejó a propósito a medio restaurar como recuerdo de aquel desastre. La Santa Croce, situada en una zona baja de la ciudad, fue uno de los lugares más castigados por las aguas. De vuelta en la iglesia, merecen una mirada detenida la dorada Anunciación Cavalcanti de Donatello, en el muro sur, y su Crucifijo de madera, en la capilla Bardi di Vernio, el mismo que, según se cuenta, Brunelleschi criticó por parecer un campesino en la cruz.
 
 ## Cómo llegar
 

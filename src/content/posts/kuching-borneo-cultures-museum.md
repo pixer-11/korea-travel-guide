@@ -1,6 +1,6 @@
 ---
 title: 'Borneo Cultures Museum: Kuching Travel Guide (4.7★)'
-description: The Borneo Cultures Museum, on Jalan Tun Abang Haji Openg in central Kuching, is one of Malaysia's best-executed museums — five sprawling floors covering Sarawak's indigenous cultures, wildlife and archaeology. 4.7★ (4,853 reviews). What visitors say, hours, and tips.
+description: The Borneo Cultures Museum, on Jalan Tun Abang Haji Openg in central Kuching, is one of Malaysia's best-executed museums, with four floors of exhibitions covering Sarawak's indigenous cultures, wildlife and archaeology. 4.7★ (4,853 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Kuching
 category: attraction
@@ -55,16 +55,10 @@ place:
 tags:
   - kuching
   - museum
-quickAnswer: >-
-  The Borneo Cultures Museum, on Jalan Tun Abang Haji Openg in central Kuching,
-  is one of Malaysia's best-executed museums — five sprawling floors covering
-  Sarawak's indigenous cultures, wildlife and archaeology. Go on a weekday
-  between 9am and 10am to beat the crowds, and budget at least two to three
-  hours. It's open daily except it closes slightly earlier on weekends (4:30pm
-  vs 4:45pm on weekdays).
+quickAnswer: The Borneo Cultures Museum, on Jalan Tun Abang Haji Openg in central Kuching, is one of Malaysia's best-executed museums, with four floors of exhibitions covering Sarawak's indigenous cultures, wildlife and archaeology. Go on a weekday between 9am and 10am to beat the crowds, and budget at least two to three hours. It's open daily except it closes slightly earlier on weekends (4:30pm vs 4:45pm on weekdays).
 faq:
   - q: How long should I spend at the Borneo Cultures Museum?
-    a: Plan for two to three hours at minimum. With five full floors of dense exhibits, enthusiasts often spend four hours or more.
+    a: Plan for two to three hours at minimum. With four floors of dense exhibits, enthusiasts often spend four hours or more.
   - q: When is the quietest time to visit?
     a: Weekdays between 9am and 10am, right at opening, are consistently the calmest. Avoid weekend afternoons from 12pm to 4pm, when it's busiest.
   - q: What are the opening hours?
@@ -75,12 +69,12 @@ faq:
     a: The Old Courthouse complex, Kuching Waterfront promenade, and Chinese History Museum are all within easy walking distance for a full half-day itinerary.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why it's worth your time
 
-You walk in expecting a standard regional museum and leave having spent half a day. The Borneo Cultures Museum opened in 2022 as the anchor of Kuching's revamped museum campus, and it's built at a scale that surprises first-time visitors: five floors, reportedly among the largest museum spaces in Malaysia.
+You walk in expecting a standard regional museum and leave having spent half a day. The Borneo Cultures Museum opened in 2022 as the anchor of Kuching's revamped museum campus, and it's built at a scale that surprises first-time visitors: five floors, four of them given over to exhibitions, in what is reportedly one of the largest museums in Malaysia.
 
 The building itself sets the tone. Sweeping ramps and glass atriums connect the floors, with sightlines down into gallery spaces stacked with longhouse carvings, hornbill effigies and glass cases of prehistoric tools.
 
@@ -106,7 +100,7 @@ From further out, a Grab (the regional ride-hailing app) is the simplest option;
 
 The museum runs 9am to 4:45pm Monday through Friday, and a slightly shorter 9:30am to 4:30pm on Saturday and Sunday. Note the earlier weekend closing. Don't arrive at 3:30pm on a Saturday expecting a leisurely two-hour visit.
 
-Weekday mornings, specifically 9am to 10am, are the quietest window by far. If you can visit on a weekday rather than a weekend, do it: the busiest stretch is weekend afternoons between 12pm and 4pm, when tour groups and families cluster in the ground-floor galleries and queue for tickets.
+Weekday mornings, specifically 9am to 10am, are the quietest window by far. If you can visit on a weekday rather than a weekend, do it: the busiest stretch is weekend afternoons between 12pm and 4pm, when tour groups and families cluster in the lower galleries and queue for tickets.
 
 Plan for two to three hours minimum. History or textile enthusiasts can easily lose half a day here.
 

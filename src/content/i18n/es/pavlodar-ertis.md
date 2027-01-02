@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pavlodar-ertis
-srcHash: '44305c6636e7'
+srcHash: '16326158378e'
 title: 'Museo Ertis: guía de viaje de Pavlodar (4.7★)'
 description: El Museo Ertis de Pavlodar (Kazajistán) cuenta el pasado remoto de la estepa del Irtish con fósiles, animales prehistóricos a tamaño real y pantallas táctiles.
 quickAnswer: 'El Museo Ertis, en la calle Isinaliev 2 de Pavlodar (Kazajistán), es un museo multimedia de naturaleza y prehistoria. Lo mejor son los animales: un mamut lanudo a tamaño real, el esqueleto casi completo de un ciervo gigante y el Semantor, un pariente de las focas que solo se ha encontrado aquí. Abre de martes a domingo, de 10am a 6pm, y cierra los lunes. Calcule una hora, o más si va con niños. El museo Potanin, más antiguo, queda a pocos minutos a pie.'
@@ -26,7 +26,7 @@ El museo abrió el 21 de diciembre de 2019 en un antiguo edificio de bomberos y 
 
 ## En qué fijarse
 
-Diez salas llevan desde la formación de la Tierra hasta la Edad Media. Dedique más tiempo a las primeras.
+Las salas llevan desde la formación de la Tierra hasta la Edad Media. Dedique más tiempo a las primeras.
 
 - **El ciervo gigante.** Este esqueleto de cuatro metros es la estrella de la colección. Apareció cerca del pueblo de Zhambyl, Irtish arriba desde Pavlodar. Solo le faltan una costilla y las puntas de algunos huesos, y los investigadores del museo aseguran que en Kazajistán no se expone ningún otro esqueleto de ciervo tan completo.
 - **El Semantor.** Un pariente de las focas con algo de nutria. El único hallado hasta ahora salió de un acantilado del río en Pavlodar, y sus huesos están en Moscú. Aquí se ve una reconstrucción del animal vivo.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chinatown-chinatown-singapore
-srcHash: 'c5c2cc3bc19d'
+srcHash: 'd3bae83c8ecb'
 title: 'Chinatown de Singapur: Guía de Viaje (4,4★)'
 description: 'Chinatown de Singapur está en el número 75 de Pagoda St, en pleno corazón del barrio chino, a 20 minutos a pie o tres paradas de MRT de Marina Bay. 4,4★ (8.417 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Chinatown de Singapur está en el número 75 de Pagoda St, en pleno corazón del barrio chino, a 20 minutos a pie o tres paradas de MRT de Marina Bay. Se trata de un distrito comercial muy visitado, nada secreto, así que lo inteligente es organizar la visita en torno al horario de 10:00 a 22:00 en vez de esperar callejones vacíos. Vale la pena acercarse por los templos y los puestos callejeros de Pagoda, Trengganu y Smith Streets, y combinar la visita con un paseo nocturno de regreso a Marina Bay para disfrutar del perfil urbano.
@@ -36,7 +36,7 @@ Si el destino es Thian Hock Keng o la zona de cafés de Club Street, en lugar de
 
 Se trata de un distrito comercial muy popular, así que no hay que esperar encontrarlo tranquilo. Las mañanas entre semana, justo después de la apertura a las 10:00, son el momento más calmado, antes de que lleguen los grupos turísticos y el público de la hora del almuerzo.
 
-Por la noche el barrio muestra otra cara: se encienden los puestos de comida callejera de Smith Street (Chinatown Food Street) y los templos brillan contra las fachadas de las shophouses, aunque también es entonces cuando el tránsito de gente alcanza su punto máximo.
+Por la noche el barrio muestra otra cara: los templos brillan contra las fachadas de las shophouses, aunque también es entonces cuando el tránsito de gente alcanza su punto máximo.
 
 Los fines de semana son, en general, los días de mayor afluencia, sobre todo en Trengganu y Pagoda Streets, donde los pasajes cubiertos del mercado se estrechan y se llenan rápidamente.
 

@@ -75,7 +75,7 @@ faq:
     a: Al-Abrar Mosque and Nagore Dargah are both a few minutes' walk along the same street. Tanjong Pagar's food and drink strip is a short walk away for a meal afterward.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 Telok Ayer Street runs along what used to be Singapore's shoreline, back before land reclamation pushed the sea nearly a kilometre away. Thian Hock Keng stands exactly where Hokkien immigrants once stepped off their junks and walked straight to the Goddess of the Sea to give thanks for surviving the crossing. That's the whole reason it's here: this patch of ground was the first solid land many of them touched.
@@ -84,7 +84,7 @@ Telok Ayer Street runs along what used to be Singapore's shoreline, back before 
 
 The current building dates to the 1840s, replacing a smaller joss house on the same spot. Craftsmen and materials came from southern China: granite pillars, timber beams, and roof tiles shipped over as ballast, then assembled by local masons and carpenters without using nails.
 
-Look up at the roof ridges and you'll see pairs of dragons flanking a flaming pearl, plus phoenixes and other guardian figures in ceramic shard-work called jian nian. The main hall is dedicated to Mazu, Goddess of the Sea; side halls hold Guan Yin and other deities brought over by different clan groups.
+Look up at the roof ridges and you'll see pairs of dragons flanking a flaming pearl, plus phoenixes and other guardian figures in ceramic shard-work called jian nian. The main hall is dedicated to Mazu, Goddess of the Sea; a smaller shrine to Guan Yin is at the back, and other deities are worshipped here too.
 
 ## Reading the courtyard like a ledger
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sheung-wan-lugard-road-lookout
-srcHash: '5ac9a675042f'
+srcHash: '1757d6133e4a'
 title: 'Mirador de Lugard Road: guía de viaje de Sheung Wan (4.7★)'
 description: En el Pico Victoria, a unos 400 metros de altura, el mirador de Lugard Road ofrece desde su barandilla una vista de Sheung Wan, Central y el puerto. Con 4.7★ (2,494 reseñas), le contamos qué opinan los visitantes, el horario y algunos consejos.
 quickAnswer: A unos 400 metros de altura en el Pico Victoria (Victoria Peak), el mirador de Lugard Road (Lugard Road Lookout) es un balcón con barandilla desde el que se domina Sheung Wan, Central y el puerto. Desde la Peak Tower se llega en 15–20 minutos por un camino llano. La entrada es gratuita y el mirador está abierto las 24 horas. Lo ideal es acudir al anochecer un día laborable o en una tarde despejada de otoño. Conviene evitar los fines de semana entre las 8am–9am, las 11am–2pm y las 9pm–10pm, que suelen ser las horas de mayor afluencia.
@@ -39,7 +39,7 @@ La tarjeta Octopus sirve para el tranvía, el autobús y el minibús. Al salir d
 
 ## Una cornisa excavada en la montaña
 
-Lugard Road se construyó a principios del siglo XX y debe su nombre a sir Frederick Lugard, entonces gobernador de Hong Kong. Los ingenieros tuvieron que tallarla en una pendiente demasiado empinada para una carretera convencional. Por eso, en varios tramos, la pasarela se apoya sobre soportes que sobresalen de la ladera, y bajo la barandilla el terreno cae en picado.
+Lugard Road se construyó a principios del siglo XX y debe su nombre a sir Frederick Lugard, gobernador de Hong Kong de 1907 a 1912. Los ingenieros tuvieron que tallarla en una pendiente demasiado empinada para una carretera convencional. Por eso, en varios tramos, la pasarela se apoya sobre soportes que sobresalen de la ladera, y bajo la barandilla el terreno cae en picado.
 
 Es lo que se conoce como el «camino de tablones». Aunque parece estrecho y expuesto, es lo bastante llano para carritos de bebé y para quienes caminan despacio. Buena parte del recorrido discurre bajo grandes banianos y árboles del caucho, de modo que incluso en verano se camina casi siempre a la sombra.
 

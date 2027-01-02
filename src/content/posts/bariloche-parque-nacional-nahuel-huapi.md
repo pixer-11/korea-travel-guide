@@ -31,7 +31,7 @@ tags:
 quickAnswer: "Parque Nacional Nahuel Huapi surrounds Bariloche on every side, and the park's administration sits at Av. San Martín 24, a short walk from the Centro Cívico. Give it at least three days: one for the Circuito Chico lakeshore loop, one for a hike out of Villa Catedral, and one for the long drive to Cerro Tronador. Come December to March for hiking, or June to September for skiing."
 faq:
   - q: How do I get into Parque Nacional Nahuel Huapi from Bariloche without a car?
-    a: 'You are already in it. City buses paid with a SUBE card reach the main areas: Line 20 runs along Avenida Bustillo toward Llao Llao and Puerto Pañuelo, and Line 55 goes to Villa Catedral. For Tronador and Pampa Linda, people usually take a tour or hire a car.'
+    a: 'The park surrounds the city. City buses paid with a SUBE card reach the main areas: Line 20 runs along Avenida Bustillo toward Llao Llao and Puerto Pañuelo, and Line 55 goes to Villa Catedral. For Tronador and Pampa Linda, people usually take a tour or hire a car.'
   - q: What is the best time of year to visit?
     a: December to March is best for hiking and for staffed refugios. April and May bring autumn colour in the lenga forests. June to September is ski season on Cerro Catedral.
   - q: How many days do I need?
@@ -42,12 +42,12 @@ faq:
     a: At Refugio Frey, you need a confirmed advance reservation to sleep in the hut or camp beside it. For other huts, it is wise to reserve in peak summer, especially January and February. Contact the refugio or Club Andino Bariloche ahead of time. You must also register mountain hikes, including the Frey day hike, with the park within 48 hours before you set out.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## A Park With a Town Inside It
 
-Bariloche does not sit next to this park. It sits inside it. Walk downhill from the Centro Cívico, past its grey stone arcades and dark timber balconies, and Lago Nahuel Huapi fills the end of the street. It is cold and wide, and the far shore is a row of forested ridges.
+Bariloche does not sit next to this park. The park surrounds it. Walk downhill from the Centro Cívico, past its grey stone arcades and dark timber balconies, and Lago Nahuel Huapi fills the end of the street. It is cold and wide, and the far shore is a row of forested ridges.
 
 The park's administration building stands on Av. San Martín, close to that square. It is the right first stop for trail conditions and maps.
 

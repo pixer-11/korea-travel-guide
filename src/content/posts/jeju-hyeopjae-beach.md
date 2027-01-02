@@ -90,7 +90,7 @@ faq:
     a: Hallim Park (gardens and lava tube caves) is a few minutes away, ferries leave Hallim Port for Biyangdo Island four times a day, weather permitting, and quieter Geumneung Eutteum Beach sits just south along the coast.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -101,7 +101,7 @@ The postcard element is Biyangdo Island, a small, flat-topped volcanic island si
 
 ## Getting there
 
-Hyeopjae Beach sits in Hallim-eup on Jeju's northwest coast, roughly 30–40 minutes by car from Jeju City and about 20 minutes from Jeju International Airport, depending on traffic. There's no rail system on Jeju, so options are a rental car, taxi, or public bus. Bus 202 (Jeju's coastal loop line) runs from Jeju City toward Hallim and stops near Hyeopjae; travel time is around 1 to 1.5 hours by bus, so a car is the more efficient choice if your schedule is tight.
+Hyeopjae Beach sits in Hallim-eup on Jeju's northwest coast, roughly 30–40 minutes by car from Jeju City or Jeju International Airport, depending on traffic. There's no rail system on Jeju, so options are a rental car, taxi, or public bus. Bus 202 (Jeju's coastal loop line) runs from Jeju City toward Hallim and stops near Hyeopjae; travel time is around 1 to 1.5 hours by bus, so a car is the more efficient choice if your schedule is tight.
 
 Parking is available near the beach entrance, though it fills up quickly on summer weekends, so arriving before 10am in July–August is worth the effort.
 

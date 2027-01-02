@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lyon-basilica-of-notre-dame-of-fourviere
-srcHash: 'c17c3608ed6d'
+srcHash: 'a42bf4f570aa'
 title: 'Basílica de Notre-Dame de Fourvière: Guía de viaje de Lyon'
 description: Encaramada sobre el casco antiguo de Lyon, la Basílica de Notre-Dame de Fourvière es una iglesia del siglo XIX de entrada gratuita y ricamente decorada, que se disfruta mejor temprano por la mañana (antes de las 10h), o al atardecer entre semana, para evitar la avalancha de autocares turísticos y disfrutar de la luz sobre la ciudad y los Alpes.
 quickAnswer: 'Encaramada sobre el casco antiguo de Lyon, la Basílica de Notre-Dame de Fourvière es una iglesia del siglo XIX de entrada gratuita y ricamente decorada, que se disfruta mejor temprano por la mañana (antes de las 10h), o al atardecer entre semana, para evitar la avalancha de autocares turísticos y disfrutar de la luz sobre la ciudad y los Alpes. Toma el funicular ("la Ficelle") desde la estación de metro Vieux Lyon hasta la parada Fourvière: el trayecto dura dos minutos y te ahorra una subida empinada. Calcula entre 45 y 60 minutos para el interior y la terraza, más si añades el pequeño museo de arte sacro o los teatros romanos de al lado.'
@@ -22,7 +22,7 @@ faq:
 
 La ves antes de acercarte a cualquier parte de la ciudad: cuatro torres de piedra y una estatua dorada de la Virgen María que capta la luz desde casi cualquier punto de Lyon, asentada sobre la colina de Fourvière como una corona sobre la ciudad. Las torres están en restauración, las dos del oeste desde marzo de 2026 y las dos del este a partir de abril de 2027, así que verás andamios hasta diciembre de 2027, más o menos. De cerca, la basílica resulta más extraña y teatral de lo que sugiere la vista desde abajo: un interior repleto de mosaicos en oro, azul y rojo intenso, arcos de influencia bizantina y una cripta inferior que se siente casi subterránea comparada con la nave superior, inundada de luz.
 
-Se construyó entre 1872 y 1884, financiada en gran parte por la ciudad como ofrenda votiva tras librarse Lyon de la guerra franco-prusiana, y ese origen sigue marcando el ambiente interior: a partes iguales orgullo cívico y devoción.
+Se construyó entre 1872 y 1884 con fondos privados como ofrenda votiva tras librarse Lyon de la guerra franco-prusiana, y ese origen sigue marcando el ambiente interior: a partes iguales orgullo cívico y devoción.
 
 ## Cómo llegar
 

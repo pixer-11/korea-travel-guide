@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: yokohama-harbor-view-park
-srcHash: 'c175510338ca'
+srcHash: '459b66b02c4f'
 title: 'Harbor View Park: guía de viaje de Yokohama (4,4★)'
 description: 'Harbor View Park (Minato no Mieru Oka Koen) se alza sobre el acantilado de Yamate, en el distrito de Naka, Yokohama, con vistas al barrio de Motomachi. 4,4★ (1.939 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: Harbor View Park (Minato no Mieru Oka Koen) se alza sobre el acantilado de Yamate, en el distrito de Naka, Yokohama, con vistas al barrio de Motomachi. Está abierto las 24 horas y la entrada es gratuita. Cuando menos gente hay es después de las 20:00 los días de semana, aunque para ver el jardín de rosas conviene ir de día. Los fines de semana, de 9:00 a 18:00, se concentra la mayor afluencia, sobre todo cuando las rosas están en su mejor momento, de mediados de mayo a mediados de junio y de mediados de octubre a mediados de noviembre.
@@ -22,7 +22,7 @@ faq:
 
 ## Qué hay realmente que ver
 
-Harbor View Park corona un acantilado en Yamate, dentro del distrito de Naka, en el terreno que ocuparon antiguos puestos militares británicos y franceses durante la era Meiji. El mirador se orienta hacia el norte, sobre la bahía de Yokohama, y abarca el puente de la Bahía (Bay Bridge), el muelle de Osanbashi y las grúas contenedoras que trabajan en el puerto. La mitad occidental del parque está ocupada por un jardín de rosas de estilo inglés, dispuesto en parterres formales en lugar de crecer de manera silvestre.
+Harbor View Park corona un acantilado en Yamate, dentro del distrito de Naka, donde se acantonaron tropas británicas y francesas tras la apertura del puerto de Yokohama. El mirador se orienta hacia el norte, sobre la bahía de Yokohama, y abarca el puente de la Bahía (Bay Bridge), el muelle de Osanbashi y las grúas contenedoras que trabajan en el puerto. La mitad occidental del parque está ocupada por un jardín de rosas de estilo inglés, dispuesto en parterres formales en lugar de crecer de manera silvestre.
 
 El jardín alcanza su máximo esplendor dos veces al año: de mediados de mayo a mediados de junio y, de nuevo, de mediados de octubre a mediados de noviembre. Fuera de esas fechas, los parterres se mantienen verdes y bien definidos; siguen mereciendo un paseo, aunque ya no ofrezcan la misma foto.
 

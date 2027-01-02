@@ -49,7 +49,7 @@ tags:
 quickAnswer: La Plantation is a working pepper farm outside Kampot, Cambodia, in Bosjheng village, open daily 9am–6pm. Come for a guided or self-guided walk through the pepper vines, a tasting of Kampot's famous red, black and white peppercorns, and a farm-to-table lunch with a view over the fields. Book your visit ahead from November to March, and aim for a weekday late morning to avoid weekend crowds and catch the best light for photos.
 faq:
   - q: How do I get to La Plantation from Kampot town?
-    a: It's a 20–30 minute tuk-tuk or scooter ride from central Kampot to Bosjheng village. Most guesthouses can arrange a driver, often as part of a half-day loop with other nearby sights.
+    a: Bosjheng village is about 18 km from central Kampot, roughly half an hour by car and longer by tuk-tuk. Most guesthouses can arrange a driver, often as part of a half-day loop with other nearby sights.
   - q: How long should I plan for a visit?
     a: 'Budget 1.5 to 2 hours: about 30–45 minutes for the field walk and tasting, plus time for lunch at the on-site restaurant if you stay to eat.'
   - q: What are the opening hours?
@@ -60,7 +60,7 @@ faq:
     a: Phnom Chhngok cave temple and Kampot's salt fields are both a short drive away and are commonly combined with a La Plantation visit.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 The road into La Plantation turns to red dirt well before you arrive, and that's your first clue you're headed somewhere rural. Rows of pepper vines climb wooden trellises in tidy lines, stretching toward the limestone hills that ring Kampot province. The air smells faintly peppery and green, especially after rain.
 
@@ -86,7 +86,7 @@ Along the way there are stops to rub dried peppercorns between your fingers and 
 
 ## Getting there from Kampot town
 
-La Plantation sits in Bosjheng village, a short tuk-tuk or scooter ride from central Kampot, figure on 20 to 30 minutes depending on where you start. Most guesthouses in town can arrange a tuk-tuk driver for a half-day loop that often includes a salt field or Phnom Chhngok's cave temple nearby.
+La Plantation sits in Bosjheng village, about 18 km from central Kampot. Figure on half an hour or so by car, and longer by tuk-tuk. Most guesthouses in town can arrange a tuk-tuk driver for a half-day loop that often includes a salt field or Phnom Chhngok's cave temple nearby.
 
 If you're driving yourself, the roads are unpaved for the final stretch, so a scooter with good tires or a car with decent clearance is worth requesting. There's no public bus route directly to the farm, so self-drive or hired transport is the norm.
 

@@ -70,7 +70,7 @@ quickAnswer: >-
   if you want to try kau cim fortune-stick divination.
 faq:
   - q: Is Sik Sik Yuen Wong Tai Sin Temple actually in Mong Kok?
-    a: Not quite. It's in Wong Tai Sin district, Kowloon, five MTR stops from Mong Kok on the Kwun Tong Line, at Wong Tai Sin Station Exit B2.
+    a: Not quite. It's in Wong Tai Sin district, Kowloon, five MTR stops from Mong Kok on the Kwun Tong Line, at Wong Tai Sin Station Exit B2 or B3.
   - q: What are the opening hours?
     a: Daily, 7:30am to 4:30pm, with no variation by day of the week.
   - q: When is the temple least crowded?
@@ -81,10 +81,10 @@ faq:
     a: Admission is free to the main temple grounds and the Good Wish Garden. Donations are welcome. Taisui Yuenchen Hall generally charges a separate admission fee.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
 
-Most guides file this temple under Mong Kok because that's the nearest name international visitors recognize, but the address is really Chuk Un, in Wong Tai Sin district, five MTR stops from Mong Kok on the Kwun Tong Line. Exit B2 at Wong Tai Sin Station puts you almost directly under the main gate. You won't mistake it for anywhere else: the roofline is a run of green-gold tiles and red pillars, and incense smoke drifts across the forecourt before you're through the entrance.
+Most guides file this temple under Mong Kok because that's the nearest name international visitors recognize, but the address is really Chuk Un, in Wong Tai Sin district, five MTR stops from Mong Kok on the Kwun Tong Line. Exits B2 and B3 at Wong Tai Sin Station both bring you up right beside the temple. You won't mistake it for anywhere else: the roofline is a run of green-gold tiles and red pillars, and incense smoke drifts across the forecourt before you're through the entrance.
 
 The temple is dedicated to Wong Tai Sin, a Taoist deity credited with the power to heal the sick and grant wishes, which is why it draws steady crowds of both worshippers and sightseers. It was built following feng shui principles: the Main Altar faces south, backed by hills, with the nine dragon walls and other symbolic elements positioned deliberately around the complex. That layout is worth knowing before you arrive, because it explains why the place feels laid out in deliberate stages rather than as one open courtyard.
 
@@ -131,6 +131,6 @@ Pavilions ring the water, and the pace here drops noticeably compared to the inc
 
 ## Getting there and around
 
-Wong Tai Sin Station on the Kwun Tong Line puts you steps from the entrance via Exit B2, making this one of the easiest temples in Kowloon to reach without a taxi. The temple sits close to Lion Rock and the wider Wong Tai Sin residential district, so if you're combining it with sightseeing, pair it with a walk through the nearby public housing estates or continue on to Kowloon City for Thai and Chiu Chow food streets a short bus ride away.
+Wong Tai Sin Station on the Kwun Tong Line puts you steps from the entrance via Exit B2 or B3, making this one of the easiest temples in Kowloon to reach without a taxi. The temple sits close to Lion Rock and the wider Wong Tai Sin residential district, so if you're combining it with sightseeing, pair it with a walk through the nearby public housing estates or continue on to Kowloon City for Thai and Chiu Chow food streets a short bus ride away.
 
 Since the address technically falls under Wong Tai Sin rather than Mong Kok, don't expect it to sit near Mong Kok's markets and neon signage; it's a distinct district with its own MTR stop, five stops from Mong Kok on the Kwun Tong Line.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jeju-hyeopjae-beach
-srcHash: 'ac87c0f26708'
+srcHash: 'b00db9b4cc16'
 title: 'Playa Hyeopjae: Guía de viaje de Jeju'
 description: La playa Hyeopjae, en la costa noroeste de Jeju, en Hallim-eup, es una bahía de aguas poco profundas y color turquesa, bordeada de arena blanca y pinos, con vistas despejadas de la isla Biyangdo (Biyangdo Island) frente a la costa.
 quickAnswer: La playa Hyeopjae, en la costa noroeste de Jeju, en Hallim-eup, es una bahía de aguas poco profundas y color turquesa, bordeada de arena blanca y pinos, con vistas despejadas de la isla Biyangdo (Biyangdo Island) frente a la costa. La mejor época para nadar es de junio a principios de septiembre, o al atardecer durante todo el año por las vistas; hay que calcular entre 1,5 y 3 horas, más si se añade una visita al cercano Hallim Park o una excursión en ferry a Biyangdo.
@@ -26,7 +26,7 @@ La bahía es poco profunda y tranquila durante un largo tramo desde la orilla, l
 
 ## Cómo llegar
 
-La playa Hyeopjae se encuentra en Hallim-eup, en la costa noroeste de Jeju, a unos 30-40 minutos en coche desde Jeju City y a unos 20 minutos del Aeropuerto Internacional de Jeju (Jeju International Airport), según el tráfico. Jeju no cuenta con sistema ferroviario, por lo que las opciones son coche de alquiler, taxi o autobús público. El autobús 202 (la línea costera circular de Jeju) va desde Jeju City hacia Hallim y para cerca de Hyeopjae; el trayecto en autobús dura entre 1 y 1,5 horas, así que el coche es la opción más eficiente si tu horario es ajustado.
+La playa Hyeopjae se encuentra en Hallim-eup, en la costa noroeste de Jeju, a unos 30-40 minutos en coche desde Jeju City o desde el Aeropuerto Internacional de Jeju (Jeju International Airport), según el tráfico. Jeju no cuenta con sistema ferroviario, por lo que las opciones son coche de alquiler, taxi o autobús público. El autobús 202 (la línea costera circular de Jeju) va desde Jeju City hacia Hallim y para cerca de Hyeopjae; el trayecto en autobús dura entre 1 y 1,5 horas, así que el coche es la opción más eficiente si tu horario es ajustado.
 
 Hay estacionamiento disponible cerca de la entrada de la playa, aunque se llena rápido los fines de semana de verano, por lo que vale la pena llegar antes de las 10:00 en julio y agosto.
 

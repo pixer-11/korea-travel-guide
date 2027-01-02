@@ -83,14 +83,14 @@ faq:
     a: Kasuga Taisha shrine is a 15–20 minute walk east, and Kōfuku-ji is on the way back toward Kintetsu Nara Station, though its five-story pagoda is covered for repairs until about March 2034. Nara Park's deer are everywhere along these routes, so it's easy to combine all three in a half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Tōdai-ji matters
 
 Tōdai-ji was founded in the mid-8th century under Emperor Shōmu as the head temple of the Kegon school of Buddhism and the central temple of a nationwide network of provincial temples. Its main hall, the Daibutsuden ("Hall of the Great Buddha"), has burned down and been rebuilt twice; the current structure dates mainly from the Edo period but is still one of the largest wooden buildings on Earth, even though it's smaller than the original 8th-century version.
 
-Inside sits the Daibutsu, a seated bronze Buddha (Vairocana) roughly 15 meters tall, cast in stages over several years using an enormous amount of bronze and gold, a feat of engineering that reportedly strained Japan's economy at the time. With a 4.7 rating across more than 31,000 reviews, it's consistently ranked among Japan's most-visited historic sites, and it's part of the UNESCO World Heritage designation "Historic Monuments of Ancient Nara."
+Inside sits the Daibutsu, a seated bronze Buddha (Vairocana) roughly 15 meters tall. It was first cast in the 8th century, in stages over several years, a feat that reportedly strained Japan's economy at the time. Fires damaged it more than once, and most of what you see today is later reconstruction. With a 4.7 rating across more than 31,000 reviews, the temple is consistently ranked among Japan's most-visited historic sites, and it's part of the UNESCO World Heritage designation "Historic Monuments of Ancient Nara."
 
 ## Getting there
 

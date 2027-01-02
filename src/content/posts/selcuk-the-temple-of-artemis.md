@@ -64,12 +64,12 @@ faq:
     a: The Basilica of St. John and Ayasuluk Hill are both within easy walking distance and pair well with the Temple in one visit.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 You come around a bend on Park İçi Yolu, past a row of tea gardens and a stork's nest balanced on a pole, and there it is: a marsh-fringed field with one lonely column rising out of the grass. That's the Temple of Artemis. Or what's left of it. Since 9 December 2026 you can only look at it from the road, because the site is closed to visitors until security and conservation work is done.
 
-It's hard to overstate what used to stand here. This was one of the Seven Wonders of the Ancient World, a marble temple four times the size of the Parthenon, rebuilt at least twice after fire and flood before finally sinking into the silt of the Cayster River. Today the site is a flat, waterlogged meadow with scattered column drums, a few storks nesting on the single standing pillar, and English-Turkish information boards that do most of the storytelling for you.
+It's hard to overstate what used to stand here. This was one of the Seven Wonders of the Ancient World, a marble temple four times the size of the Parthenon, rebuilt at least twice after fire and flood before the last version was destroyed in 262 AD. Today the site is a flat, waterlogged meadow with scattered column drums, a few storks nesting on the single standing pillar, and English-Turkish information boards that do most of the storytelling for you.
 
 ## Why it's worth the stop
 

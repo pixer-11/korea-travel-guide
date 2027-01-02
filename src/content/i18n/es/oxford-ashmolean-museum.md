@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: oxford-ashmolean-museum
-srcHash: 'd14a6b182e3a'
+srcHash: 'd690b5d7a675'
 title: 'Museo Ashmolean: guía de viaje de Oxford (4.7★)'
 description: 'En pleno centro de Oxford, sobre Beaumont Street, se alza el Museo Ashmolean, a pocos minutos a pie de la estación de tren y de la terminal de autobuses de Gloucester Green, con entrada general gratuita. 4.7★ (12,236 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno centro de Oxford, sobre Beaumont Street, se alza el Museo Ashmolean, a pocos minutos a pie de la estación de tren y de la terminal de autobuses de Gloucester Green. La entrada general es gratuita. Abre todos los días de 10am a 5pm, aunque el horario puede variar, por lo que conviene consultar la web oficial antes de ir. Reserve entre dos y tres horas para la visita. Si llega a la hora de apertura y empieza por las plantas superiores, normalmente se adelantará a los grupos escolares.
@@ -26,7 +26,7 @@ Pero basta con cruzar la puerta para que todo cambie. Tras la fachada se abre el
 
 ## El primer museo público de Gran Bretaña
 
-El Ashmolean abrió sus puertas en 1683, lo que lo convierte en el museo público más antiguo de Gran Bretaña y en el primer museo universitario del mundo. Su origen fue una donación de Elias Ashmole. Buena parte de aquel legado procedía de la colección de los Tradescant, padre e hijo, dos jardineros que llenaron una casa de Londres de curiosidades llegadas de todos los rincones del planeta.
+El Ashmolean abrió sus puertas en 1683, lo que lo convierte en el museo público más antiguo de Gran Bretaña. Su origen fue una donación de Elias Ashmole. Buena parte de aquel legado procedía de la colección de los Tradescant, padre e hijo, dos jardineros que llenaron una casa de Londres de curiosidades llegadas de todos los rincones del planeta.
 
 El museo sigue perteneciendo a la Universidad de Oxford, y eso se percibe en su ambiente sosegado: estudiantes que dibujan sentados en los bancos de las salas y cartelas pensadas para un visitante curioso, no para uno con prisa. Los fondos abarcan arte antiguo y moderno, antigüedades de civilizaciones de todo el mundo, bellas artes y artes aplicadas. Es demasiado para una sola visita, así que conviene tenerlo en cuenta al planificarla.
 

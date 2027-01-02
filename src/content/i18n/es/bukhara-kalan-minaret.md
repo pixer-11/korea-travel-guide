@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bukhara-kalan-minaret
-srcHash: '994b0562cb55'
+srcHash: 'fcea33ef18fe'
 title: 'Minarete Kalan: guía de viaje de Bujará (4.9★)'
 description: Junto a la mezquita Kalan y la madrasa Mir-i-Arab, en Khakikat Str. 9, el minarete Kalan se alza 48 metros sobre la ciudad vieja de Bujará. Con 4.9★ (2,251 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: 'En plena ciudad vieja de Bujará, en Khakikat Str. 9, el minarete Kalan se eleva 48 metros junto a la mezquita Kalan y la madrasa Mir-i-Arab. Como está al aire libre y abierto las 24 horas, lo ideal es acudir entre las 7am y las 10am, la franja más tranquila tanto entre semana como en fin de semana, antes de que los autobuses turísticos llenen la plaza a partir de la 1pm. Lleve un objetivo gran angular o, sencillamente, eche la cabeza hacia atrás: el minarete no se sube, sino que se admira desde abajo.'
@@ -26,7 +26,7 @@ Es la pieza central del conjunto Poi Kalan, y basta con plantarse a sus pies par
 
 ## Qué se ve realmente
 
-De cerca, lo que cuenta la historia es el ladrillo. Catorce franjas decorativas rodean el fuste y cada una luce un motivo geométrico distinto. Entre la terracota asoman azulejos turquesa, y no hay dos hileras exactamente iguales.
+De cerca, lo que cuenta la historia es el ladrillo. Catorce franjas decorativas rodean el fuste y cada una luce un motivo geométrico distinto en ladrillo cocido; no hay dos hileras exactamente iguales.
 
 En lo alto se abre una galería con dieciséis ventanas en arco. Desde ella se vigilaba la llegada de las caravanas y, durante un sombrío periodo de su historia, también se ejecutaba públicamente a los condenados, por lo que los habitantes lo apodaron la «Torre de la Muerte». Hoy es, sin más, la silueta más fotografiada de la ciudad, sobre todo al anochecer, cuando los focos tiñen el ladrillo de ámbar.
 
@@ -59,7 +59,7 @@ No es un rincón escondido de la ciudad, sino un monumento muy conocido, así qu
 - **Los fines de semana, evite la plaza a partir de la 1pm**, cuando alcanza su máxima afluencia y resulta difícil fotografiarla sin gente.
 - **Vista con recato** si piensa entrar en los patios de la mezquita o de la madrasa, con hombros y rodillas cubiertos, sobre todo en el caso de las mujeres.
 - **Aquí los pagos son informales.** Como el minarete se contempla desde la plaza pública, no tiene entrada, aunque para acceder al interior de la mezquita o de la madrasa pueden pedirle una pequeña cantidad en efectivo (en som uzbekos).
-- **Olvídese del tumulto de los grupos guiados** y rodee la plaza sin prisas: según el lado que reciba la luz, los azulejos cambian por completo de carácter.
+- **Olvídese del tumulto de los grupos guiados** y rodee la plaza sin prisas: según el lado que reciba la luz, los ladrillos cambian por completo de carácter.
 - El error más habitual entre los turistas es tomárselo como una parada de cinco minutos para hacer la foto. Siéntese en alguna de las casas de té que rodean la plaza, pida un té verde y deje que la llamada a la oración o los cambios de luz de la tarde le revelen el verdadero ambiente del lugar.
 
 Para completar media jornada por la ciudad vieja de Bujará, combine la visita con la cercana fortaleza del Ark y con Chor Minor; todo queda a un corto paseo.

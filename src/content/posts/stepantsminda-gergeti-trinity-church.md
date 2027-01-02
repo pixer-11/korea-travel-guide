@@ -61,14 +61,14 @@ faq:
     a: Trails continue uphill towards the Gergeti Glacier and Mount Kazbek. From Stepantsminda, the Truso and Juta valleys and Dariali Gorge make good day trips. On the drive from Tbilisi you pass Ananuri fortress, Gudauri and the Russia–Georgia Friendship Monument near the Jvari Pass.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
 
 ## A stone church with a 5,000-metre backdrop
 
 The church sits alone on a ridge. Below it, the roofs of Stepantsminda spread along the Tergi (Terek) River valley. Behind it, Mount Kazbek climbs to just over 5,000 metres, and its glacier fills the sky on clear days. That combination of a small stone church, open grass and a snow peak is the photograph of Georgia you've probably seen already.
 
-Its Georgian name is Tsminda Sameba, which means Holy Trinity. It's a cross-cupola church from the 14th century: a cross-shaped plan with a drum and conical dome over the crossing. A separate bell tower stands nearby on the same terrace. The pale stone walls carry carved details, and they look small against the scale of everything around them.
+Its Georgian name is Tsminda Sameba, which means Holy Trinity. It's a cross-cupola church from the 14th century: a cross-shaped plan with a drum and conical dome over the crossing. A separate bell tower stands nearby on the same terrace. The dark-grey stone walls carry carved details, and they look small against the scale of everything around them.
 
 ## Why this ridge mattered
 

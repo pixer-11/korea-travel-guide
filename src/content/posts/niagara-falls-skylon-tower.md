@@ -110,7 +110,7 @@ The late slot pays off. The falls are lit with coloured lights every night after
 
 ## Eating in the clouds, and how locals play it
 
-Two restaurants sit above the deck. The Revolving Dining Room turns a full circle about once an hour, so the view moves past your table during a sit-down meal. The Summit Suite, one floor up, is the buffet option; it is seasonal and reopens in mid May in 2027. The tower is very popular, so book ahead for sunset tables, particularly on summer weekends.
+Two restaurants share the top of the tower with the deck. The Revolving Dining Room turns a full circle about once an hour, so the view moves past your table during a sit-down meal. The Summit Suite, one floor up, is the buffet option; it is seasonal and reopens in mid May in 2027. The tower is very popular, so book ahead for sunset tables, particularly on summer weekends.
 
 Some practical points:
 

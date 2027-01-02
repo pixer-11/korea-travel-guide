@@ -37,7 +37,7 @@ place:
 tags:
   - beijing
   - viewpoint
-quickAnswer: "The Central Radio & TV Tower stands on the West Third Ring Road in Beijing's Haidian District, across the road from Yuyuantan Park. It has a revolving restaurant and an open-air observation deck that looks across the whole city. Go on a clear day, ideally after a north wind has cleared the air, and give yourself 1.5–2 hours."
+quickAnswer: The Central Radio & TV Tower stands on the West Third Ring Road in Beijing's Haidian District, across the road from Yuyuantan Park. It has a revolving restaurant and an open-air observation deck that looks across the whole city. Go on a clear day, ideally after a north wind has cleared the air, and give yourself about an hour, or 1.5–2 hours with a meal in the revolving restaurant.
 faq:
   - q: How do I get to the Central Radio & TV Tower by subway?
     a: 'Take Line 1 or Line 10 to Gongzhufen. The tower is about 1.4 km north of the station along the West Third Ring Road: walk, or take a bus to Hangtianqiao South (航天桥南), close to the gate. A taxi or Didi to 西三环中路11号 drops you right at the base.'
@@ -51,7 +51,7 @@ faq:
     a: Yuyuantan Park is right across the road and is known for its spring cherry blossoms. The China Millennium Monument and the Military Museum are a short ride south along the Chang'an Avenue corridor.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
 
 ## A concrete needle on the Third Ring
@@ -75,7 +75,7 @@ Bring a layer even in summer. It is always colder and windier up there than at s
 
 ## Eating while the city turns
 
-The revolving restaurant rotates slowly, so over the course of a meal you see the city from every side without leaving your chair. It is the main reason some visitors stay longer than half an hour. Treat it as a long, sit-down meal with a view, and expect hotel-style pricing rather than a cheap lunch.
+The revolving restaurant rotates slowly, so over the course of a meal you see the city from every side without leaving your chair. It is the main reason some visitors stay longer than an hour. Treat it as a long, sit-down meal with a view, and expect hotel-style pricing rather than a cheap lunch.
 
 If you'd rather not spend on the restaurant, the deck alone is enough. Plan on 1.5–2 hours with the restaurant and about an hour without it.
 

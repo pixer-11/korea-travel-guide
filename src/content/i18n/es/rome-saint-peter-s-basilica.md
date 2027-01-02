@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: rome-saint-peter-s-basilica
-srcHash: 'da70180ce61c'
+srcHash: '6476602e508c'
 title: 'Basílica de San Pedro: guía de viaje de Roma (4.8★)'
 description: Ve justo a las 7 de la mañana, cuando abren las puertas, o después de las 17:00. Los fines de semana, los grupos turísticos se agolpan rápidamente entre las 10:00 y las 14:00. 4.8★ (187,195 reseñas).
 quickAnswer: Ve justo a las 7 de la mañana, cuando abren las puertas, o después de las 17:00. Los fines de semana, los grupos turísticos se agolpan rápidamente entre las 10:00 y las 14:00. La basílica abre todos los días, hasta las 19:00 en invierno y hasta más tarde en verano. La entrada a la iglesia en sí es gratuita, el control de seguridad es el verdadero cuello de botella, y deberías reservar entre 1.5 y 2 horas solo para la basílica (más si subes a la cúpula).
@@ -20,7 +20,7 @@ faq:
 
 Subes por Via della Conciliazione y la basílica no deja de crecer ante tus ojos, y ese es precisamente el efecto buscado: Bernini construyó este eje para que toda la ciudad dirigiera tu mirada directo hacia la cúpula de Miguel Ángel. Al cruzar hacia la Plaza de San Pedro (Piazza San Pietro), las columnatas te envuelven como brazos, cuatro filas de columnas dóricas sosteniendo un desfile de santos contra el cielo.
 
-Solo cuando estás de pie bajo esa cúpula, con el cuello estirado hacia el artesonado dorado a unos 130 metros de altura, comprendes realmente la escala: este edificio puede albergar hasta 20,000 personas y, sin embargo, no se siente abarrotado una vez dentro, incluso cuando la plaza exterior está a reventar.
+Solo cuando estás de pie bajo esa cúpula, con el cuello estirado hacia el artesonado dorado a unos 130 metros de altura, comprendes realmente la escala: este edificio puede albergar a 60,000 personas de pie y, sin embargo, no se siente abarrotado una vez dentro, incluso cuando la plaza exterior está a reventar.
 
 ## Por qué visitarla
 

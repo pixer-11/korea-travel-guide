@@ -66,7 +66,7 @@ faq:
     a: "Yes. Lugard Road is level and paved, and it's fine for prams and slow walkers. The cantilevered sections feel exposed, but they're railed. There are no toilets or shops at the lookout, so use the ones at the Peak Tower or Peak Galleria first."
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A railing, a drop, and the whole harbour
@@ -90,7 +90,7 @@ An Octopus card works on the tram, bus and minibus. From the Peak Tower, look fo
 
 ## The ledge built into the hillside
 
-Lugard Road dates from the early 20th century and is named after Sir Frederick Lugard, governor of Hong Kong at the time. Engineers cut it into a slope that was too steep to hold a normal road. Along several sections the walkway is carried out over the hillside on supports, with the ground dropping away beneath the railing.
+Lugard Road dates from the early 20th century and is named after Sir Frederick Lugard, governor of Hong Kong from 1907 to 1912. Engineers cut it into a slope that was too steep to hold a normal road. Along several sections the walkway is carried out over the hillside on supports, with the ground dropping away beneath the railing.
 
 That's the "plank road" people talk about. It feels narrow and exposed, but it's level enough for prams and slow walkers. Large banyan and rubber trees overhang much of the route, so the walk is mostly in shade even in summer.
 

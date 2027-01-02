@@ -4,7 +4,7 @@ slug: puerto-princesa-luli-island
 srcHash: '2600285b03d8'
 title: 'Isla Luli: Guía de viaje de Puerto Princesa (4.3★)'
 description: 'La isla Luli es una franja de arena blanca frente a Puerto Princesa que solo aparece por completo con la marea baja, a la que se llega tras un viaje en bote de 30 a 40 minutos desde el muelle de Santa Lourdes, en la bahía de Honda. 4.3★ (1.048 reseñas): esto es lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: La isla Luli es una franja de arena blanca frente a Puerto Princesa que solo aparece por completo con la marea baja, a la que se llega tras un viaje en bote de 30 a 40 minutos desde el muelle de Santa Lourdes, en la bahía de Honda. Normalmente se visita como parte de un tour de island-hopping por la bahía de Honda, junto con la isla Starfish o la isla Cowrie. Los fines de semana suele haber más gente entre las 8am y las 3pm. Pregunte al operador de la excursión si puede salir temprano.
+quickAnswer: La isla Luli es una franja de arena blanca frente a Puerto Princesa que solo aparece por completo con la marea baja, a la que se llega tras un viaje en bote de 30 a 40 minutos desde el muelle de Santa Lourdes, en la bahía de Honda. Normalmente se visita como parte de un tour de island-hopping por la bahía de Honda, junto con la isla Starfish o la isla Cowrie. Los fines de semana suele haber más gente entre las 8am y las 3pm. Pregunta al operador de la excursión si puede salir temprano.
 faq:
   - q: ¿Cómo llego a la isla Luli desde Puerto Princesa?
     a: Toma un triciclo o un Grab hasta el muelle de Santa Lourdes (unos 20 minutos desde el centro) y súbete a un tour en bote de island-hopping por la bahía de Honda, que tarda aproximadamente entre 30 y 40 minutos en llegar a la isla Luli.

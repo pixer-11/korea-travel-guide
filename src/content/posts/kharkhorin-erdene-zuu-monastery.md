@@ -60,12 +60,13 @@ faq:
     a: Yes. Monks hold services in Lavrin Süm. Walk clockwise, dress modestly and ask before taking photos inside.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## Inside the stupa wall
 
 A square of white wall runs along the open steppe, topped every few metres by a stupa. That wall is Erdene Zuu. Abtai Sain Khan founded the monastery in 1585, and much of it was built from stone and brick taken from the ruins of Karakorum, the 13th-century Mongol capital that once stood here.
 
-Most of the enclosure is open grass. The surviving buildings sit in clusters across it, which is a result of the 1937 purges, when most of the site's temples were destroyed. It now forms part of the Orkhon Valley Cultural Landscape, a UNESCO World Heritage Site.
+Most of the enclosure is open grass. The surviving buildings sit in clusters across it, which is a result of the purges of the late 1930s, when most of the site's temples were destroyed. It now forms part of the Orkhon Valley Cultural Landscape, a UNESCO World Heritage Site.
 
 ## What to see
 

@@ -54,10 +54,10 @@ faq:
     a: The Donjon du Capitole tourist office is right behind the building. Couvent des Jacobins is about five minutes away on foot, Basilique Saint-Sernin about ten minutes north up Rue du Taur, and the Garonne at Pont Neuf around 15 minutes.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
-Eight columns of pink marble run across the front of the Capitole. Each one stands for one of the capitouls, the consuls who governed medieval Toulouse. Behind them is a facade of brick and pale stone, nearly 135 metres long, finished in the 1750s to designs by Guillaume Cammas. In front lies an open rectangle of paving with no fountain, no trees and nothing to get in the way.
+Eight columns of pink marble run across the front of the Capitole. Each one stands for one of the capitouls, the consuls who governed medieval Toulouse. Behind them is a facade of brick and pale stone, nearly 135 metres long, completed in 1760 to designs by Guillaume Cammas. In front lies an open rectangle of paving with no fountain, no trees and nothing to get in the way.
 
 That emptiness is why the square works. Stand in the middle and you see the city's colour scheme in one view: rose-red brick, white stone trim, café awnings along the edges.
 

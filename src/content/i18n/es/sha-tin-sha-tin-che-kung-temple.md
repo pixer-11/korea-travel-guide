@@ -34,7 +34,7 @@ El templo se encuentra en el número 7 de Che Kung Miu Rd, en Sha Tin, y llegar 
 
 No hace falta tomar taxi ni autobús, salvo que ese día se combine la visita con otra parada en los Nuevos Territorios.
 
-## Qué vas a ver
+## Qué ver
 
 Lo primero que llama la atención es el tamaño del patio principal, lo bastante amplio como para absorber a las multitudes de un domingo concurrido. Una escultura de bronce en forma de molinillo de viento —una versión gigante de los que se venden fuera— domina el espacio abierto, y los visitantes la hacen girar en busca de buena suerte.
 

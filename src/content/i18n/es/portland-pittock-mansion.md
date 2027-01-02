@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: portland-pittock-mansion
-srcHash: '1f388cfaf9dd'
+srcHash: 'b9214029a319'
 title: 'Pittock Mansion: Guía de viaje de Portland (4.7★)'
 description: 'Pittock Mansion es una mansión de estilo renacentista francés construida en 1914, situada en las colinas del West Hills. En otoño e invierno abre de 9:00 a 16:00, y los martes desde el mediodía, con último acceso media hora antes del cierre. 4.7★ (8,521 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: Pittock Mansion es una mansión de estilo renacentista francés construida en 1914, situada en las colinas del West Hills. En otoño e invierno abre de 9:00 a 16:00, y los martes desde el mediodía, con último acceso media hora antes del cierre. Conviene ir un fin de semana antes de las 10:00 para evitar las multitudes, ya que después de las 11:00 los sábados y domingos el estacionamiento y las salas se llenan rápido. Calcula entre 60 y 90 minutos para recorrer la casa y caminar por los jardines, desde donde se ven el perfil de la ciudad y el monte Hood.
@@ -37,7 +37,7 @@ Se entra por un vestíbulo central de piso de mármol, con una escalera amplia q
 Vale la pena buscar:
 
 - El salón de fumar turco, con su techo pintado
-- La cocina y las habitaciones del servicio en el piso inferior, que muestran el lado funcional de la propiedad
+- La cocina, que muestra el lado funcional de la propiedad
 - La biblioteca, hoy usada para exhibir fotografías y documentos de la familia Pittock
 
 Conviene reservar entre 45 y 60 minutos para el interior, más si te gusta leer los carteles informativos de cada sala.

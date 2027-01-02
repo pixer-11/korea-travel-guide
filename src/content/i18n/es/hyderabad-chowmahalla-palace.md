@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hyderabad-chowmahalla-palace
-srcHash: '731fa7b148bf'
+srcHash: '631ea399273d'
 title: 'Palacio de Chowmahalla: Guía de Viaje de Hyderabad'
 description: El Palacio de Chowmahalla, antigua sede del poder de los Nizams cerca de Charminar, en el casco antiguo de Hyderabad, se disfruta mejor una mañana de entre semana justo a la apertura, para evitar las multitudes de autobuses turísticos y el calor del mediodía.
 quickAnswer: El Palacio de Chowmahalla, antigua sede del poder de los Nizams cerca de Charminar, en el casco antiguo de Hyderabad, se disfruta mejor una mañana de entre semana justo a la apertura, para evitar las multitudes de autobuses turísticos y el calor del mediodía. Reserva unas dos horas para recorrer los dos patios, la sala de audiencias Khilwat Mubarak y la colección de coches antiguos, y ve en autorickshaw o caminando desde Charminar/Laad Bazaar en lugar de intentar ir en coche. Es un sitio patrimonial muy visitado y de entrada con ticket, no un hallazgo escondido, así que elegir bien el momento de la visita importa más que encontrarlo.
@@ -30,7 +30,7 @@ Las calles del casco antiguo se estrechan bastante cerca del palacio, y el estac
 
 ## Qué ver por dentro
 
-Empieza en el Khilwat Mubarak, la pieza central del palacio, donde el Nizam recibía a sus visitantes y donde su trono de mármol todavía se encuentra bajo un techo de arañas de cristal belgas: intenta contarlas y perderás la cuenta mucho antes de llegar a la pared del fondo. Desde ahí, el recorrido continúa por el Council Hall (Salón del Consejo), una torre del reloj que ha mantenido una precisión notable desde el siglo XIX, y una galería de trajes y textiles con los brocados y turbantes que realmente usaba la familia real.
+Empieza en el Khilwat Mubarak, la pieza central del palacio, donde el Nizam recibía a sus visitantes y donde su trono de mármol todavía se encuentra bajo un techo de arañas de cristal belgas. Hay 19 arañas. Desde ahí, el recorrido continúa por el Council Hall (Salón del Consejo), una torre cuyo reloj, según se dice, lleva en marcha desde 1750, y una galería de trajes y textiles con los brocados y turbantes que realmente usaba la familia real.
 
 No te pierdas el patio que alberga la colección de coches antiguos: una flota de viejos Rolls-Royce del Nizam y otros clásicos, estacionados como si esperaran que él saliera en cualquier momento. El Patio Sur, la parte más antigua del conjunto, alberga cuatro palacios. En el Patio Norte, el largo corredor llamado Bara Imam tiene una quietud que no se encuentra en las salas más concurridas de la entrada. Al final de la tarde, la luz entra de otra manera por sus arcos.
 

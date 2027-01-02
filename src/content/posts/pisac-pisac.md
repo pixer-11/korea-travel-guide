@@ -132,4 +132,4 @@ A few habits help:
 
 Once you've seen the valley from above, walk down to the plaza. The **Pisac market**, with its textiles, ceramics and silver, has had its own craft centre just off the square since 2021. Sunday is a traditional big day, when people from the surrounding farming communities come in to trade. Tuesdays and Thursdays are also traditionally busier.
 
-Look for the bakeries with clay ovens off the market streets, which bake round loaves and empanadas. Then catch a colectivo back toward Cusco. You can also continue up the valley toward Urubamba and Ollantaytambo, the next stops for most people working their way toward Machu Picchu.
+Look for the bakeries with clay ovens, which bake round loaves and empanadas. Then catch a colectivo back toward Cusco. You can also continue up the valley toward Urubamba and Ollantaytambo, the next stops for most people working their way toward Machu Picchu.

@@ -68,14 +68,14 @@ faq:
   - q: Should I visit before or after the temples?
     a: Before. The galleries explain the history and symbolism behind Angkor Wat and the other temples, so seeing the museum first makes the ruins easier to understand.
 aiGenerated: true
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go before the temples
 
 Start here before you start climbing over sandstone. The Angkor National Museum exists to explain what you're about to see at Angkor Wat, Bayon, and Ta Prohm, and it does that job well.
 
-Inside, air-conditioned galleries hold hundreds of genuine Khmer artifacts: sandstone Buddhas, Hindu deities, inscribed steles, royal costumes. Without this context, the temples become impressive rubble. With it, you start reading the carvings.
+Inside, air-conditioned galleries hold hundreds of genuine Khmer artifacts: sandstone Buddhas, Hindu deities and inscribed steles. Without this context, the temples become impressive rubble. With it, you start reading the carvings.
 
 ## What you'll actually see
 
@@ -83,7 +83,7 @@ The museum unfolds across eight themed galleries, moving roughly chronologically
 
 Other rooms cover:
 
-- Khmer costume and textiles, with mannequins in royal dress
+- Ancient Khmer dress and jewelry, shown through sculptures of gods, goddesses and apsaras
 - Religious sculpture, Shiva, Vishnu, and Hindu iconography that predates Angkor's Buddhist era
 - Angkor Wat itself, with a dedicated gallery on its construction and symbolism
 - Pre-Angkorian history, tracing the kingdoms that came before the temple-building boom

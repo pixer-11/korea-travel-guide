@@ -92,10 +92,10 @@ faq:
       half-day South Mumbai heritage walk.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
-You spot the museum before you reach it, a honey-coloured dome rising above the palm trees and monsoon-stained stone of Fort, looking more like a maharaja's palace than a repository of pottery shards and miniature paintings. That's deliberate. The building was designed in the early 1900s in the Indo-Saracenic style, stitching together Mughal arches, Rajput turrets, and British civic grandeur into one confident, slightly showy structure.
+You spot the museum before you reach it, a dome tiled in white and blue flecks rising above the palm trees and monsoon-stained stone of Fort, looking more like a maharaja's palace than a repository of pottery shards and miniature paintings. That's deliberate. The building was designed in the early 1900s in the Indo-Saracenic style, stitching together Mughal arches, Rajput turrets, and British civic grandeur into one confident, slightly showy structure.
 
 Walk the perimeter first, before you even buy a ticket, and you'll notice how the corner towers, jaali screens, and the central dome all quote different regional traditions at once. It's practically a lecture on colonial-era architectural politics before you've seen a single artifact.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mont-saint-michel-mont-saint-michel-abbey
-srcHash: '4aa02ef72ed3'
+srcHash: 'edd747cfc04a'
 title: 'Abadía del Mont-Saint-Michel: guía de viaje del Mont Saint-Michel'
 description: 'La abadía del Mont-Saint-Michel tiene un horario que varía según la temporada y, con bastante más de 15.000 reseñas, es uno de los lugares más visitados de Francia: no es un rincón secreto, sino una parada imprescindible para la que conviene elegir bien la hora de visita.'
 quickAnswer: 'La abadía del Mont-Saint-Michel tiene un horario que varía según la temporada y, con bastante más de 15.000 reseñas, es uno de los lugares más visitados de Francia: no es un rincón secreto, sino una parada imprescindible para la que conviene elegir bien la hora de visita. La abadía abre de 9:30 a 18:00 de septiembre a abril y de 9:00 a 19:00 de mayo a agosto, con último acceso una hora antes del cierre. Llegue justo a la apertura para evitar la avalancha de fin de semana entre las 11:00 y las 17:00, y reserve entre dos y tres horas para la subida, el claustro y las criptas. Use calzado adecuado: los adoquines de la Grande Rue y las escaleras de la abadía son empinados, irregulares y no perdonan un mal paso.'
@@ -26,7 +26,7 @@ Esto no es un rincón tranquilo de Francia. Es uno de los lugares más fotografi
 
 ## Cómo llegar
 
-El Mont Saint-Michel se encuentra justo frente a la costa de Normandía. Técnicamente es una isla, aunque hoy una calzada lo mantiene conectado de forma permanente con tierra firme. En el propio Mont no hay estación de tren.
+El Mont Saint-Michel se encuentra justo frente a la costa de Normandía. Técnicamente es una isla, hoy unida a tierra firme por un puente inaugurado en 2014. En el propio Mont no hay estación de tren.
 
 La mayoría de los visitantes llega en coche o en autocar, aparca en tierra firme (el aparcamiento está a un par de kilómetros) y entra caminando o toma la lanzadera gratuita. El nudo ferroviario más cercano es Pontorson o Rennes, desde donde salen autobuses de conexión hasta el lugar.
 
@@ -51,7 +51,7 @@ La abadía abre todos los días de 9:30 a 18:00 de septiembre a abril y de 9:00 
 
 Los fines de semana, la mayor afluencia se concentra entre las 11:00 y las 17:00: esa es la franja que conviene evitar si se puede. Tanto entre semana como en fin de semana, los momentos más tranquilos son justo a la apertura o, de mayo a agosto, durante la hora previa al último acceso.
 
-Llegar antes de las 9:00 también significa aire más fresco y una luz más suave para las fotos, antes de que los grupos de autocares tomen la Grande Rue. Conviene además consultar los horarios de las mareas antes de ir: las famosas mareas de la bahía pueden inundar el acceso por la calzada y cambiar radicalmente las vistas.
+Llegar antes de las 9:00 también significa aire más fresco y una luz más suave para las fotos, antes de que los grupos de autocares tomen la Grande Rue. Conviene además consultar los horarios de las mareas antes de ir: las famosas mareas de la bahía pueden cambiar radicalmente las vistas.
 
 ## Cómo visitarlo como un local
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: glasgow-glasgow-botanic-gardens
-srcHash: 'a501e9649fc0'
+srcHash: 'e65eba8b6f1a'
 title: 'Jardín Botánico de Glasgow: guía de viaje (4.7★)'
 description: En pleno West End, junto a Great Western Road y a pocos minutos a pie de la estación de metro de Hillhead, el Jardín Botánico de Glasgow (Glasgow Botanic Gardens) puede recorrerse gratis. Con 4.7★ (15,381 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y qué conviene saber.
 quickAnswer: El Jardín Botánico de Glasgow (Glasgow Botanic Gardens) se encuentra en Great Western Road, en el West End, a poca distancia a pie de la estación de metro de Hillhead, y el acceso a sus terrenos es gratuito. Los senderos están más tranquilos entre las 7am y las 10am o, en verano, entre las 4pm y las 6pm. Conviene evitar los fines de semana de 11am a 4pm, cuando el Kibble Palace y las praderas reciben la mayor afluencia. Calcule entre una y dos horas, o media jornada si añade el paseo junto al río Kelvin.
@@ -49,7 +49,7 @@ Los invernaderos abren de 10am a 6pm en verano y cierran hacia las 4pm en invier
 
 ## La estación bajo los árboles
 
-Los jardines esconden un ferrocarril fantasma. Junto a la entrada principal se encontraba la estación de Botanic Gardens, en la antigua línea Glasgow Central Railway, que dejó de prestar servicio de pasajeros en 1939. El edificio de la estación ardió en 1970. Los túneles y los andenes siguen ahí, ocultos bajo el recinto.
+Los jardines esconden un ferrocarril fantasma. Junto a la entrada principal se encontraba la estación de Botanic Gardens, en la antigua línea Glasgow Central Railway, que dejó de prestar servicio de pasajeros en 1939. El edificio de la estación ardió en 1970. Los túneles y los andenes siguen ahí, bajo el recinto, y los andenes se pueden ver desde arriba a través de unos respiraderos abiertos.
 
 No es posible bajar a ellos. Sin embargo, en los senderos inferiores, cerca del río, aparecen las bocas tapiadas de los túneles y las viejas trincheras ferroviarias. Saber que están ahí cambia por completo la manera de mirar el bosque.
 

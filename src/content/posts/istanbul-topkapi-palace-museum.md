@@ -68,11 +68,11 @@ faq:
     a: Yes, all three sit on the same historic peninsula in Sultanahmet, within a 10-15 minute walk of each other, making a single half-day itinerary easy to arrange.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
-Topkapi Palace was the administrative and residential heart of the Ottoman Empire from the 1460s, when Mehmed II began building it, until the mid-19th century, when sultans decamped to the newer Dolmabahçe Palace on the Bosphorus. What remains is less a single building than a walled complex of courtyards, kiosks, and pavilions overlooking the confluence of the Golden Horn, the Bosphorus, and the Sea of Marmara.
+Topkapi Palace, which Mehmed II began building in 1459, was the administrative and residential heart of the Ottoman Empire from the 1460s until the mid-19th century, when sultans decamped to the newer Dolmabahçe Palace on the Bosphorus. What remains is less a single building than a walled complex of courtyards, kiosks, and pavilions overlooking the confluence of the Golden Horn, the Bosphorus, and the Sea of Marmara.
 
 Its rating (4.6 from well over 100,000 reviews) reflects both the scale of the site and the density of what's inside: the Imperial Treasury with the Topkapi Dagger and the 86-carat Spoonmaker's Diamond, relics attributed to the Prophet Muhammad in the Sacred Relics room, and the Harem, where the sultan's family and household actually lived.
 

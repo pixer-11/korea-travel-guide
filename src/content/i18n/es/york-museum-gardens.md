@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: york-museum-gardens
-srcHash: 'f16ee3808c0a'
+srcHash: 'b5d7220f1f28'
 title: 'Museum Gardens: guía de viaje de York (4,7★)'
 description: Situado en Museum Street, entre el puente de Lendal (Lendal Bridge) y el río Ouse, Museum Gardens es un parque botánico gratuito de York al que se llega en 10 minutos a pie desde la estación. Tiene una valoración de 4,7★ (9.388 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: Museum Gardens es un parque botánico de acceso gratuito situado en Museum Street, en York. Se encuentra entre el puente de Lendal (Lendal Bridge) y el río Ouse, a 10 minutos a pie de la estación. En su recinto se conservan la torre romana Multangular (Multangular Tower) y las ruinas de la abadía de Santa María (St Mary's Abbey), y en él se alza también el Yorkshire Museum. Abre todos los días de 9am a 6pm, salvo el 25 y el 26 de diciembre y el 1 de enero. Para recorrer los jardines basta con una hora, aunque conviene reservar más tiempo si piensa entrar en el museo.
 faq:
   - q: ¿Cómo se llega a Museum Gardens desde la estación de York?
-    a: Hay que seguir Station Road a pie y cruzar el puente de Lendal (Lendal Bridge). Nada más pasar el puente, la entrada principal queda a la izquierda, en Museum Street. Son unos 10 minutos por terreno llano. Existe además una segunda entrada en Marygate.
+    a: Hay que seguir Station Road a pie y cruzar el puente de Lendal (Lendal Bridge). Nada más pasar el puente, la entrada principal queda a la izquierda, en Museum Street. Son unos 10 minutos por terreno llano. También hay una entrada en Marygate.
   - q: ¿Cuál es el horario?
     a: Los jardines abren todos los días de 9am a 6pm, salvo el 25 y el 26 de diciembre y el 1 de enero, cuando permanecen cerrados. El 24 y el 31 de diciembre las puertas se cierran a las 4pm. El resto del año cierran a las 6pm incluso en las tardes luminosas de verano, de modo que conviene buscar otro lugar para ver la puesta de sol.
   - q: ¿Hace falta entrada?
@@ -54,7 +54,7 @@ La torre y la abadía no son lo único que merece la pena. Busque también:
 
 La entrada principal se abre en Museum Street, en la orilla del puente de Lendal que da a la ciudad. Desde la estación de York hay que seguir Station Road y cruzar el puente. La puerta queda entonces a la izquierda. Son unos 10 minutos de camino, todo en llano.
 
-En el lado norte, en Marygate, hay una segunda entrada. Es la más práctica si viene de Bootham o si camina por la orilla del río desde el puente de Scarborough (Scarborough Bridge). Pasado el lado de la abadía se encuentran enseguida Exhibition Square, la York Art Gallery y la puerta de Bootham (Bootham Bar), de modo que los jardines sirven de enlace cómodo entre el río y las antiguas murallas.
+Hay otra entrada en Marygate, en el lado norte. Es la más práctica si viene de Bootham o si camina por la orilla del río desde el puente de Scarborough (Scarborough Bridge). Pasado el lado de la abadía se encuentran enseguida Exhibition Square, la York Art Gallery y la puerta de Bootham (Bootham Bar), de modo que los jardines sirven de enlace cómodo entre el río y las antiguas murallas.
 
 ## Pícnics, ardillas y la hora de cierre
 

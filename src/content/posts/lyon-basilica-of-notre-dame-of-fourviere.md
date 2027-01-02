@@ -62,14 +62,14 @@ faq:
     a: The Théâtres Romains de Fourvière (Roman theatre ruins) are a short walk downhill, and Vieux Lyon's Renaissance streets are easily reached back down via the funicular or the stairways.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
 You see it before you arrive anywhere near it, four stone towers and a gilded Virgin Mary statue catching the light from almost every vantage point in Lyon, sitting on the hill of Fourvière like a crown on the city. The towers are being restored, the western pair since March 2026 and the eastern pair from April 2027, so expect scaffolding until about December 2027. Up close, the basilica is stranger and more theatrical than the view from below suggests: an interior crammed with mosaics in gold, blue and deep red, Byzantine-influenced arches, and a lower crypt that feels almost subterranean compared to the light-flooded nave above.
 
-It was built between 1872 and 1884, largely funded by the city as a votive offering after Lyon was spared during the Franco-Prussian War, and that origin story still shapes the mood inside, equal parts civic pride and devotion.
+It was built between 1872 and 1884 with private funds as a votive offering after Lyon was spared during the Franco-Prussian War, and that origin story still shapes the mood inside, equal parts civic pride and devotion.
 
 ## Getting there
 

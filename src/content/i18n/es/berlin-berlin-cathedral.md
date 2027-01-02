@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-berlin-cathedral
-srcHash: '65b3106f1958'
+srcHash: '0cf1c2499795'
 title: 'Catedral de Berlín: guía de viaje (4.6★)'
 description: En la Isla de los Museos, en pleno Berlín-Mitte, la Catedral de Berlín (Berliner Dom) se alza sobre el Lustgarten, junto a la estación Museumsinsel de la U5. Con 4.6★ (47,952 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
 quickAnswer: La Catedral de Berlín (Berliner Dom) se encuentra en la Isla de los Museos, en el distrito de Berlín-Mitte. Ocupa un lado del Lustgarten, al lado de la estación Museumsinsel de la U5. Con una sola entrada se visitan la iglesia principal y su órgano de 7,269 tubos, la pasarela de la cúpula, a la que se sube por 270 escalones, y la cripta de los Hohenzollern. Conviene ir entre semana de 9am a 11am, o bien el sábado de 9am a 10am. Los fines de semana, entre las 11am y las 5pm, hay más gente que nunca, así que es mejor evitar esa franja.
@@ -20,7 +20,7 @@ faq:
 
 ## Una cúpula verde sobre el Lustgarten
 
-Empiece la visita en el césped. Desde el Lustgarten se ve cómo la catedral ocupa todo el lado oriental de la plaza. Es una mole neorrenacentista de piedra gris, coronada por una cúpula nervada de cobre que el óxido ha vuelto verde. A su izquierda queda la columnata del Altes Museum, y a su espalda, la fachada reconstruida del palacio que hoy alberga el Humboldt Forum.
+Empiece la visita en el césped. Desde el Lustgarten se ve cómo la catedral ocupa todo el lado oriental de la plaza. Es una mole neorrenacentista de piedra gris, coronada por una cúpula nervada de cobre que el óxido ha vuelto verde. A su izquierda queda la columnata del Altes Museum, y a su derecha, la fachada reconstruida del palacio que hoy alberga el Humboldt Forum.
 
 Aunque no lo parezca, el edificio es relativamente reciente. Lo proyectó Julius Raschdorff para la casa real prusiana y se levantó entre 1894 y 1905. Los bombardeos de la guerra lo dejaron destripado. La restauración se prolongó durante las décadas de la ciudad dividida, y la iglesia principal no volvió a abrir hasta 1993.
 

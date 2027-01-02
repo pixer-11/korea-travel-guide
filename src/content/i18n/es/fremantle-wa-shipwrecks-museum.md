@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fremantle-wa-shipwrecks-museum
-srcHash: '202da08dc287'
+srcHash: 'c0e8ab8b5bb0'
 title: 'Museo de los Naufragios de Australia Occidental (WA Shipwrecks Museum): guía de viaje de Fremantle (4.7★)'
 description: En el West End de Fremantle, en el 47 Cliff St y a pocos pasos de la estación de tren de Fremantle, se encuentra el Museo de los Naufragios de Australia Occidental, que abre todos los días de 9:30am a 5pm. Con una valoración de 4.7★ (2,679 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En el 47 Cliff St, dentro del West End de Fremantle y a poca distancia a pie de la estación de tren de Fremantle, se alza el Museo de los Naufragios de Australia Occidental (WA Shipwrecks Museum). Abre a diario de 9:30am a 5pm. Para recorrer con calma la galería del Batavia y los hallazgos de los pecios neerlandeses conviene reservar entre 1.5 y 2 horas. Entre semana, la franja más tranquila va de 4pm a 5pm; los fines de semana, en cambio, la mayor afluencia se concentra de 11am a 4pm.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo de los Naufragios de Australia Occidental?
     a: Entre semana, la franja más tranquila va de 4pm a 5pm. Los fines de semana conviene evitar el tramo de 11am a 4pm, que es el de mayor afluencia. El sábado o el domingo, lo mejor es llegar a la apertura, a las 9:30am.
   - q: ¿Cómo se llega desde Perth?
-    a: Tome el tren de la línea de Fremantle hasta la estación de Fremantle y camine unos 10 minutos hasta el 47 Cliff St, en el West End. El autobús gratuito CAT también circula por el centro de Fremantle.
+    a: Tome el tren de la línea de Fremantle hasta la estación de Fremantle y camine unos 10 minutos hasta el 47 Cliff St, en el West End.
   - q: ¿Cuánto tiempo conviene dedicar a la visita?
     a: Para ver bien todas las galerías, calcule entre 1.5 y 2 horas. Si solo dispone de tiempo para el casco del Batavia y el pórtico de piedra, bastan 45 minutos.
   - q: ¿Abre todos los días?
@@ -45,7 +45,7 @@ Los fines de semana resultan más complicados. Es preferible no llegar el sábad
 
 ## Cómo llegar y moverse por el West End
 
-Desde Perth, tome la línea de Fremantle hasta su final, la estación de Fremantle. Desde allí hay unos 10 minutos a pie en dirección suroeste por las calles victorianas del West End. El autobús gratuito CAT también recorre en circuito el centro de Fremantle. Antes de ir, consulte las condiciones de acceso en la web oficial del WA Museum y no en páginas de terceros.
+Desde Perth, tome la línea de Fremantle hasta su final, la estación de Fremantle. Desde allí hay unos 10 minutos a pie en dirección suroeste por las calles victorianas del West End. Antes de ir, consulte las condiciones de acceso en la web oficial del WA Museum y no en páginas de terceros.
 
 En este museo los visitantes leen en silencio, y los grupos escolares suelen acudir entre semana por la mañana. Por lo general se permite fotografiar las piezas expuestas, pero conviene desactivar el flash cerca de las maderas restauradas. La visita puede completarse con estos lugares cercanos:
 

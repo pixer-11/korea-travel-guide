@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: yilan-lanyang-museum
-srcHash: 'c75415b0cdb6'
+srcHash: 'f9bd9a9115f9'
 title: 'Museo Lanyang: guía de viaje de Yilan (4,4★)'
 description: 'El Museo Lanyang se alza junto a los antiguos humedales del puerto de Wushi, en el municipio de Toucheng, con una fachada inclinada, a modo de acantilado, que parece brotar directamente de un estanque reflectante. 4,4★ (23.057 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo Lanyang se alza junto a los antiguos humedales del puerto de Wushi, en el municipio de Toucheng, con una fachada inclinada, a modo de acantilado, que parece brotar directamente de un estanque reflectante. Abre de 9:00 a 17:00 y suele cerrar los miércoles. Los fines de semana, la mayor afluencia se concentra entre las 10:00 y las 17:00, así que lo ideal es ir un día laborable por la mañana, justo a la apertura. Conviene reservar entre dos y tres horas para recorrer las cuatro plantas y el paseo elevado sobre el humedal.
 faq:
   - q: ¿Cómo se llega al Museo Lanyang sin coche?
-    a: Lo mejor es tomar el tren hasta la estación de Toucheng, en la línea de Yilan, y desde allí un breve trayecto en taxi (unos 10-15 minutos) hasta el museo. Desde la estación de Toucheng, los autobuses 131 y 1766 paran en el Museo Lanyang o en el puerto de Wushi, y los fines de semana también lo hace el de la línea roja 1.
+    a: Lo mejor es tomar el tren hasta la estación de Toucheng, en la línea de Yilan, y desde allí un trayecto en taxi de unos pocos minutos hasta el museo. Desde la estación de Toucheng, los autobuses 131 y 1766 paran en el Museo Lanyang o en el puerto de Wushi, y los fines de semana también lo hace el de la línea roja 1.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
     a: Las mañanas entre semana, justo a la apertura a las 9:00, son las más tranquilas. Los fines de semana hay mucha afluencia entre las 10:00 y las 17:00, así que conviene evitar esa franja si se busca más calma.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
@@ -26,7 +26,7 @@ Es una de las piezas de arquitectura contemporánea más fotografiadas de Taiwá
 
 ## Cómo llegar
 
-El museo se encuentra en el municipio de Toucheng, justo en el punto donde el antiguo puerto de Wushi se unía al mar, a unos 15 minutos en coche del centro de Yilan o de la estación de Toucheng, en la línea ferroviaria de Yilan.
+El museo se encuentra en el municipio de Toucheng, justo en el punto donde el antiguo puerto de Wushi se unía al mar, a unos 2 km por carretera de la estación de Toucheng, en la línea ferroviaria de Yilan.
 
 Si no se viaja en coche, desde la estación de Toucheng se puede tomar un taxi, el autobús 131 o el 1766, o bien el de la línea roja 1 los fines de semana. Hay que bajarse en el Museo Lanyang o en el puerto de Wushi. El museo queda algo lejos para ir a pie con equipaje. Muchos visitantes lo incluyen en una excursión de un día que también abarca la calle antigua de Toucheng.
 

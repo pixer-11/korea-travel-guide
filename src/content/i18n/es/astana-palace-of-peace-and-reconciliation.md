@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: astana-palace-of-peace-and-reconciliation
-srcHash: '5d296f667a66'
+srcHash: 'f5447c3b8faa'
 title: 'Palacio de la Paz y la Reconciliación: guía de viaje de Astaná'
 description: En la avenida Tauelsizdik, junto a la plaza de la Independencia y en la orilla derecha de Astaná, se alza el Palacio de la Paz y la Reconciliación, una pirámide de vidrio y acero que alberga una sala de ópera, una sala de conferencias y varias plantas de exposiciones. 4.5★ (2,027 reseñas). Opiniones de los visitantes, horarios y consejos.
 quickAnswer: En la avenida Tauelsizdik, junto a la plaza de la Independencia y en la orilla derecha de Astaná, se alza el Palacio de la Paz y la Reconciliación, una pirámide de vidrio y acero que alberga una sala de ópera, una sala de conferencias y varias plantas de exposiciones. Abre a las 10am y, tanto entre semana como en fin de semana, la franja más tranquila es la de 10am–11am. Si va en sábado o domingo, procure no llegar entre las 2pm y las 6pm.
@@ -30,7 +30,7 @@ Vista de cerca, la fachada es una retícula de paneles triangulares que atrapan 
 
 El recorrido avanza hacia arriba por etapas, y cada nivel cumple una función distinta.
 
-- **La sala de ópera** ocupa la base, bajo el nivel del suelo. No es una pieza de exposición, sino un auditorio en pleno funcionamiento que programa sus propios conciertos.
+- **La sala de ópera** ocupa la base del edificio. No es una pieza de exposición, sino un auditorio en pleno funcionamiento que programa sus propios conciertos.
 - **El atrio central** se abre justo encima, con terrazas de vegetación escalonadas a lo largo de sus muros interiores.
 - **Las plantas de exposiciones** se suceden en la parte media, con maquetas, artesanía y materiales dedicados a las numerosas etnias y confesiones de Kazajistán.
 - **La sala de conferencias** corona la cúspide: bajo el vértice hay una mesa redonda donde se reúne el congreso religioso.

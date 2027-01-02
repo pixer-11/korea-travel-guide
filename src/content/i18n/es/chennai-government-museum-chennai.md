@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chennai-government-museum-chennai
-srcHash: 'cd6617c207c4'
+srcHash: 'ca559e6e8ceb'
 title: 'Museo Gubernamental de Chennai: Guía de viaje (4.3★)'
 description: El Museo Gubernamental (Government Museum) de Egmore es el mejor repositorio de bronces chola y escultura en piedra de Chennai, y suele abrir de 10:30 a 18:30, excepto los viernes. 4.3★ (20,375 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: El Museo Gubernamental (Government Museum) de Egmore es el mejor repositorio de bronces chola y escultura en piedra de Chennai, y suele abrir de 10:30 a 18:30, excepto los viernes. Procura ir entre las 17:00 y las 18:00, que es cuando hay menos gente. Los fines de semana se llena entre las 11:00 y las 17:00. Calcula entre dos y tres horas para recorrer la galería de bronces, las galerías principales de Bronce/Escultura en el complejo de Pantheon Road, y la National Art Gallery de al lado.
@@ -22,7 +22,7 @@ faq:
 
 Aquí se viene por los bronces. La galería de bronces de la era chola del Government Museum es una de las mejores colecciones de fundición metálica del sur de la India, y las figuras de Nataraja por sí solas justifican la visita.
 
-Más allá de los bronces, el complejo se extiende por edificios coloniales rojos y amarillos que datan de la década de 1850, conectados por pasillos cubiertos y patios sombreados. En su interior, las colecciones saltan de relieves en piedra caliza de Amaravati a tigres disecados y momias egipcias, una mezcla realmente peculiar que premia el paseo pausado más que la visita de casillas por marcar.
+Más allá de los bronces, el complejo se extiende por edificios coloniales rojos y amarillos, muchos de ellos añadidos entre 1864 y 1890, conectados por pasillos cubiertos y patios sombreados. En su interior, las colecciones saltan de relieves en piedra caliza de Amaravati a tigres disecados y momias egipcias, una mezcla realmente peculiar que premia el paseo pausado más que la visita de casillas por marcar.
 
 ## Cómo llegar
 

@@ -61,7 +61,7 @@ faq:
     a: The park grounds are open 24 hours, but museums generally close by early evening, so nighttime visits are best for the architecture and outdoor spaces rather than exhibits.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Balboa Park is worth a full day
@@ -72,7 +72,7 @@ This isn't one attraction. It's a whole cultural district disguised as a park, a
 
 ## Getting there and getting oriented
 
-Balboa Park sits just northeast of downtown San Diego, bordered by Sixth Avenue and Park Boulevard. If you're downtown, several MTS bus routes, including the 7, stop right along Park Boulevard. The free Balboa Park Tram runs within the Cultural District.
+Balboa Park sits just northeast of downtown San Diego, bounded by Sixth Avenue on the west and 28th Street on the east. If you're downtown, several MTS bus routes, including the 7, stop right along Park Boulevard. The free Balboa Park Tram runs within the Cultural District.
 
 Driving in, head for the South Carousel parking lot near the Spanish Village Art Center via Zoo Place or the lots off Presidents Way. Both fill fast on weekends. Once parked, everything radiates from the Prado, the park's main pedestrian promenade lined with museums.
 

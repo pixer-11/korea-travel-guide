@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: malaga-santa-iglesia-catedral-basilica-de-la-encarnacion-de-malaga
-srcHash: 'ad1d2a97eead'
+srcHash: 'ed60b1bfa065'
 title: 'Santa Iglesia Catedral Basílica de la Encarnación de Málaga: Guía de viaje de Málaga'
 description: La Santa Iglesia Catedral Basílica de la Encarnación de Málaga, conocida popularmente como "La Manquita" porque su segunda torre nunca se terminó, se encuentra en la calle Molina Lario, en el Distrito Centro. Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: La Santa Iglesia Catedral Basílica de la Encarnación de Málaga, conocida popularmente como "La Manquita" porque su segunda torre nunca se terminó, se encuentra en la calle Molina Lario, en el Distrito Centro. Es uno de los monumentos más visitados de Málaga, así que conviene llegar cerca de la hora de apertura para adelantarse a los grupos turísticos y a las oleadas de cruceristas. Calcule una hora para recorrer la nave y el coro. Las visitas a la azotea están suspendidas mientras duren las obras en la cubierta.
@@ -30,7 +30,7 @@ Al atravesar la entrada de Molina Lario, lo primero que impresiona es la escala 
 
 La verdadera joya son las sillerías del coro, talladas en caoba y cedro por Pedro de Mena y otros escultores del siglo XVII. Fíjese en las figuras religiosas talladas en la sillería del coro, entre ellas las 40 esculturas que completó Pedro de Mena.
 
-Del girola parten varias capillas laterales, cada una con su propio retablo, pintura o sepulcro. La Capilla del Rosario y la Capilla de la Encarnación merecen especial atención, ya que ambas conservan un arte devocional de gran valor vinculado a los encargos originales del siglo XVI de la catedral.
+Del girola parten varias capillas laterales, cada una con su propio retablo, pintura o sepulcro. La Capilla del Rosario y la Capilla de la Encarnación merecen especial atención; la de la Encarnación alberga un retablo neoclásico de 1785.
 
 ## Las terrazas de la azotea
 

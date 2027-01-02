@@ -70,7 +70,7 @@ There's a municipal car park at the square itself, with pedestrian entrances on 
 
 ## What to see and do
 
-Walk the full perimeter first. Ten gateways open into the arcade, the grandest being the Arco de Cuchilleros in the southwest corner, where stone steps drop down toward Calle Cava de San Miguel and the tapas bars of Cava Baja. Look up at the Casa de la Panadería, the former bakers' guild hall. Its painted exterior is the square's single most photographed detail after the statue itself.
+Walk the full perimeter first. Ten gateways open into the arcade, the grandest being the Arco de Cuchilleros in the southwest corner, where stone steps drop down toward Calle Cava de San Miguel and the tapas bars of Cava Baja. Look up at the Casa de la Panadería, originally the city's main bakery. Its painted exterior is the square's single most photographed detail after the statue itself.
 
 The plaza has worn many faces over the centuries: it hosted bullfights, public executions during the Inquisition, coronations, and markets, and the numbered floor tiles under your feet mark out the same grid used for royal ceremonies. Today the arcade shelters souvenir shops, a stamp-and-coin market on Sunday mornings, and cafés with outdoor seating, pleasant for a coffee if you don't mind paying a premium for the view, but skip a full meal here and walk two minutes toward Cava Baja or Mercado de San Miguel for better food at better prices.
 

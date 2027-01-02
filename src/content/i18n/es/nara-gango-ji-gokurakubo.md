@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nara-gango-ji-gokurakubo
-srcHash: '24f52627a3ed'
+srcHash: '899b9b9ecdee'
 title: 'Gango-ji (Gokurakubo): guía de viaje de Nara (4.2★)'
 description: El templo Gango-ji (Gokurakubo) se encuentra en el barrio de Naramachi, en Nara, a unos 15 minutos a pie al sur de la estación Kintetsu Nara, y abre todos los días de 9:00am a 4:30pm. Con 4.2★ (2,312 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En pleno barrio de Naramachi, a unos 15 minutos a pie al sur de la estación Kintetsu Nara, se alza el templo Gango-ji (Gokurakubo), abierto a diario de 9:00am a 4:30pm. Tanto entre semana como en fin de semana, la franja más tranquila va de 9am a 10am. Conviene evitar los fines de semana entre las 12pm y las 4pm, cuando se concentra la mayor afluencia de visitantes.
@@ -29,7 +29,7 @@ En 718, el templo se trasladó a la nueva capital, Heijo-kyo. Los dos pabellones
 El recinto es pequeño: senderos de grava, setos bajos y dos grandes pabellones de madera, uno junto al otro. Detrás se agolpan hileras de pequeños budas de piedra y estupas en miniatura. Se reunieron desde distintos puntos de las antiguas tierras del templo y hoy forman apretadas filas de figuras erosionadas y cubiertas de líquenes.
 
 Qué no debe perderse:
-- **Gokurakudo (pabellón principal):** la antigua sala de meditación del templo, reconstruida en honor de Amida, con las tejas milenarias sobre su cabeza.
+- **Gokurakudo (pabellón principal):** las antiguas dependencias de los monjes del templo, remodeladas en el período Kamakura, con las tejas milenarias sobre su cabeza.
 - **Zenshitsu:** un pabellón alargado y austero donde vivían los monjes.
 - **Campo de budas de piedra:** cientos de pequeñas figuras talladas dispuestas en hileras.
 - **Plantas de temporada:** macetas de lotos y campanillas en verano, cuando el jardín luce en todo su esplendor.

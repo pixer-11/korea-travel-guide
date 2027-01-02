@@ -88,12 +88,12 @@ faq:
     a: The Yamate foreigner's cemetery, British House, and several Western-style heritage homes are within a 10-minute walk, and Yamashita Park lies downhill toward the harbor.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## What you're actually looking at
 
-Harbor View Park caps a bluff in Yamate, Naka Ward, on the site of former British and French military posts from the Meiji era. The observatory deck faces north over Yokohama Bay, taking in the Bay Bridge, Osanbashi Pier and the container cranes working the harbor. An English-style rose garden fills the park's western half, planted in formal beds rather than left to sprawl.
+Harbor View Park caps a bluff in Yamate, Naka Ward, where British and French troops were stationed after the port of Yokohama opened. The observatory deck faces north over Yokohama Bay, taking in the Bay Bridge, Osanbashi Pier and the container cranes working the harbor. An English-style rose garden fills the park's western half, planted in formal beds rather than left to sprawl.
 
 The garden peaks twice a year: mid-May to mid-June and again from mid-October to mid-November. Outside those windows the beds are green and structural, still worth a walk but not the photo-op.
 

@@ -45,7 +45,7 @@ faq:
     a: The Place de la Bourse's 18th-century architecture right behind the pool, riverside cafés along the Quai Richelieu, and — a tram ride away — the Cité du Vin museum and the Jardin Public.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 You smell the river before you see the pool, a faint mineral dampness carried off the Garonne, mixing with waffle batter and coffee from the cafés lining the quay. Then you round the corner from Rue Fernand Philippart and the Place de la Bourse opens up in front of you: honey-colored stone, curved colonnades, and at its feet, a thin sheet of water stretched across 3,450 square meters of black granite, doubling the whole scene like a photograph folded in half.
 
@@ -55,7 +55,7 @@ It was built in 2006, part of the broader remaking of Bordeaux's riverfront that
 
 ## What you'll actually see
 
-On a clear day the reflection is close to perfect, the sky, the stone façade, and whoever happens to be standing in the water at the time, silhouetted against their own doubled image. On a still evening, after the day-trippers have moved on, the surface goes molten gold with the sunset. Then the mist cycle kicks in: jets release a fog that curls at ankle height, swallows people's legs, and drifts toward the river before the pool refills.
+On a clear day the reflection is close to perfect, the sky, the stone façade, and whoever happens to be standing in the water at the time, silhouetted against their own doubled image. On a still evening, after the day-trippers have moved on, the surface goes molten gold with the sunset. Then the mist cycle kicks in: jets release a fog that can rise to 2 metres and drifts toward the river before the pool refills.
 
 It's the kind of thing that photographs well because it genuinely looks different at each stage of the cycle, glass, then cloud, then glass again.
 

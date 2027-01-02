@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: leipzig-auerbachs-keller
-srcHash: 'f9be98f59b40'
+srcHash: '9ce2bc0301e5'
 title: 'Auerbachs Keller: dónde comer en Leipzig (4.4★)'
 description: 'Bajo el pasaje Mädler-Passage, en la Grimmaische Straße y a pocos pasos del Markt, se encuentra Auerbachs Keller, restaurante sajón en una bodega del centro de Leipzig. 4.4★ (10,164 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno centro de Leipzig, a pocos pasos del Markt, Auerbachs Keller ocupa una bodega bajo el pasaje Mädler-Passage, en la Grimmaische Straße, y sirve cocina sajona. Su mayor fama le viene de ser la taberna que Goethe incluyó en el Fausto. Si busca una mesa tranquila, lo ideal es ir entre semana de 9pm a 11pm. Conviene evitar los fines de semana entre las 12pm y las 8pm, y no olvide que los martes y los miércoles no abre hasta las 5pm.
@@ -28,7 +28,7 @@ En lo alto montan guardia unas figuras de bronce. A un lado se encuentran Fausto
 
 Además de por la comida, aquí se viene por una escena teatral concreta. En el *Fausto* de Goethe, Mefistófeles lleva a Fausto a Auerbachs Keller, gasta varias bromas a una mesa de estudiantes que beben y después se marcha. Según la leyenda en la que se inspira la escena, Fausto salió de la bodega montado en un barril de vino.
 
-Goethe conocía bien el lugar. Mientras estudiaba Derecho en Leipzig, entre 1765 y 1768, venía aquí a beber. Para entonces la bodega ya tenía solera, pues en este mismo sitio funciona una taberna de vinos desde el siglo XVI, y la fecha de fundación que suele citarse es 1525.
+Goethe conocía bien el lugar. Mientras estudiaba Derecho en Leipzig, entre 1765 y 1768, venía aquí a beber. Para entonces la bodega ya tenía solera: una taberna de vinos en este mismo sitio figura en un documento de 1438, y la fecha de fundación que suele citarse es 1525.
 
 La leyenda impregna todo el edificio. En las salas históricas cuelgan antiguos cuadros del viaje en barril. Arriba, en el pasaje, se repite además un pequeño ritual: la gente frota el pie del Fausto de bronce para tener suerte, y basta mirar la estatua para saber qué parte se toca más, porque de tanto roce ha quedado reluciente.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: turin-mole-antonelliana
-srcHash: '1f5613212d7e'
+srcHash: 'c14df4b24086'
 title: 'Mole Antonelliana: guía de viaje de Turín'
 description: La Mole Antonelliana es el imponente monumento decimonónico de Turín en Via Montebello, sede del Museo Nacional del Cine y de un ascensor de cristal que te lleva en un instante a una terraza panorámica a 85 metros de altura. Con la aguja incluida, el edificio alcanza los 167 metros.
 quickAnswer: La Mole Antonelliana es el imponente monumento decimonónico de Turín en Via Montebello, sede del Museo Nacional del Cine y de un ascensor de cristal que te lleva en un instante a una terraza panorámica a 85 metros de altura. Con la aguja incluida, el edificio alcanza los 167 metros. Es un lugar muy concurrido, así que conviene ir un día entre semana (cierra los martes) entre las 9:00 y las 10:00, o el fin de semana justo a la apertura, a las 9:00, para evitar lo peor de las aglomeraciones; los fines de semana, la franja de 11:00 a 19:00 es la más concurrida. Calcula entre 45 minutos y una hora para el ascensor y las vistas, y al menos otros 45 minutos para el museo del cine de abajo.
@@ -18,7 +18,7 @@ faq:
     a: La Piazza San Carlo, el Museo Egipcio y el Parco del Valentino, junto al río, están todos a poca distancia a pie, lo que permite combinar fácilmente la Mole con unas horas de turismo por el centro de Turín.
 ---
 
-Es lo primero que se ve de Turín, antes que cualquier otra cosa. Desde las orillas del Po, desde el tramo porticado de Via Roma, incluso desde un tren que entra en Porta Nuova, la Mole Antonelliana asoma por encima de los tejados como una aguja cosida al cielo, con su chapitel de aluminio cambiando de brillo según la hora del día.
+Es lo primero que se ve de Turín, antes que cualquier otra cosa. Desde las orillas del Po, desde el tramo porticado de Via Roma, incluso desde un tren que entra en Porta Nuova, la Mole Antonelliana asoma por encima de los tejados como una aguja cosida al cielo, con su chapitel cambiando de brillo según la hora del día.
 
 De cerca, el edificio resulta más extraño y teatral de lo que sugieren las fotos: una base achaparrada y fuertemente columnada sobre la que se eleva una cúpula que no deja de crecer, nivel tras nivel, hasta estrecharse en esa aguja imposiblemente fina. No parece que deba sostenerse en pie, y durante un tiempo, estructuralmente, apenas lo hizo.
 

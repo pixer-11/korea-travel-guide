@@ -64,7 +64,7 @@ faq:
     a: The Martyrs' Memorial and St Giles' are right outside, and the Randolph Hotel is opposite. Broad Street, the Bodleian Library and the Radcliffe Camera are a few minutes' walk away. The Pitt Rivers Museum and the Natural History Museum are up Parks Road.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## A temple front on Beaumont Street
@@ -75,7 +75,7 @@ Then you walk in. Behind the frontage, Rick Mather's 2009 extension opens into a
 
 ## Britain's first public museum
 
-The Ashmolean opened in 1683. That makes it Britain's oldest public museum and the first university museum anywhere in the world. Its founding gift came from Elias Ashmole. Much of what he gave was the collection of the gardeners John Tradescant, father and son, who filled a London house with curiosities from around the globe.
+The Ashmolean opened in 1683. That makes it Britain's oldest public museum. Its founding gift came from Elias Ashmole. Much of what he gave was the collection of the gardeners John Tradescant, father and son, who filled a London house with curiosities from around the globe.
 
 The museum still belongs to the University of Oxford. You feel it in the quiet: students sketching on gallery benches, and labels that assume you're curious rather than in a hurry. The collection spans ancient and modern art and antiquities from civilisations worldwide, plus fine and applied arts. It is too much for a single visit, so plan on that.
 

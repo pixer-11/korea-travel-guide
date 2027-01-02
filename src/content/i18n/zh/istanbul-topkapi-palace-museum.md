@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: istanbul-topkapi-palace-museum
-srcHash: 'bd528461cba0'
+srcHash: '8d3c147f2a89'
 title: 托普卡帕宫博物馆:伊斯坦布尔旅行指南
 description: 托普卡帕宫(Topkapi Palace)作为奥斯曼苏丹近400年的宫廷所在地，坐落在苏丹艾哈迈德区(Sultanahmet)历史半岛的尖端，从圣索菲亚大教堂步行即可到达。
 quickAnswer: 托普卡帕宫作为奥斯曼苏丹近400年的宫廷所在地，坐落在苏丹艾哈迈德区历史半岛的尖端，从圣索菲亚大教堂步行即可到达。建议提前在网上购票(联票包含宫殿、后宫[Harem]和圣伊琳娜教堂)，开门时准时到达，并至少预留三个小时游览庭院、宝库和后宫，才不至于太赶。
@@ -20,7 +20,7 @@ faq:
 
 ## 为什么要去
 
-托普卡帕宫(Topkapi Palace)自15世纪60年代穆罕默德二世(Mehmed II)开始兴建以来，一直是奥斯曼帝国的行政与居住中心，直到19世纪中叶苏丹们迁往博斯普鲁斯海峡(Bosphorus)畔更新的多尔玛巴赫切宫(Dolmabahçe Palace)为止。如今留存下来的与其说是一座单一建筑，不如说是一座由庭院、亭阁与楼阁组成的围墙建筑群，俯瞰着金角湾(Golden Horn)、博斯普鲁斯海峡与马尔马拉海(Sea of Marmara)交汇之处。
+托普卡帕宫(Topkapi Palace)由穆罕默德二世(Mehmed II)于1459年开始兴建，从15世纪60年代起一直是奥斯曼帝国的行政与居住中心，直到19世纪中叶苏丹们迁往博斯普鲁斯海峡(Bosphorus)畔更新的多尔玛巴赫切宫(Dolmabahçe Palace)为止。如今留存下来的与其说是一座单一建筑，不如说是一座由庭院、亭阁与楼阁组成的围墙建筑群，俯瞰着金角湾(Golden Horn)、博斯普鲁斯海峡与马尔马拉海(Sea of Marmara)交汇之处。
 
 它的评分(超过10万条评价中获得4.6分)既体现了景点的规模，也反映了馆藏内容的丰富程度：帝国宝库(Imperial Treasury)中的托普卡帕匕首(Topkapi Dagger)和86克拉的“汤匙工匠钻石”(Spoonmaker's Diamond)、圣物室(Sacred Relics room)中相传属于先知穆罕默德的圣物，以及苏丹家眷与内廷成员真正生活起居的后宫(Harem)。
 

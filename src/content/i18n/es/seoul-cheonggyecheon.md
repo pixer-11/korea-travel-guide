@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-cheonggyecheon
-srcHash: '80805c225a61'
+srcHash: 'fee35963bed9'
 title: 'Cheonggyecheon: Guía de viaje de Seúl'
 description: Cheonggyecheon es un arroyo restaurado que discurre por debajo del nivel de la calle, atraviesa el centro de Seúl y continúa más allá de Dongdaemun. A sus orillas hay un paseo gratuito al aire libre con sauces, pasos de piedra y arte público, más adecuado para una caminata de una hora que para pasar allí todo el día.
 quickAnswer: Cheonggyecheon es un arroyo restaurado que discurre por debajo del nivel de la calle, atraviesa el centro de Seúl y continúa más allá de Dongdaemun. A sus orillas hay un paseo gratuito al aire libre con sauces, pasos de piedra y arte público, más adecuado para una caminata de una hora que para pasar allí todo el día. Empieza en la Plaza Cheonggye (Cheonggye Plaza, cerca de la estación Gwanghwamun, Línea 5, Salida 5) y camina hacia el este en dirección a Dongdaemun; ve antes de las 9:00 entre semana o antes del mediodía en fin de semana para evitar las multitudes.
@@ -26,7 +26,7 @@ No es un espacio salvaje —nunca estás a más de unos metros de un puente peat
 
 ## Qué es realmente lo que ves
 
-Cheonggyecheon no es un elemento natural que estés redescubriendo: es un proyecto de ingeniería civil de 2005. Durante décadas el arroyo corrió bajo una autopista. Gran parte del agua que circulaba por debajo se bombeaba, y el tramo de 5,84 km desde Taepyeong-ro hasta el puente ferroviario de Sindap, pasando por Dongdaemun, se restauró como parque lineal.
+Cheonggyecheon no es un elemento natural que estés redescubriendo: es un proyecto de ingeniería civil de 2005. Durante décadas el arroyo corrió bajo una autopista. La mayor parte del agua que ves llega bombeada, y el tramo de 5,84 km desde Taepyeong-ro hasta el puente ferroviario de Sindap, pasando por Dongdaemun, se restauró como parque lineal.
 
 Saber esto cambia la forma en que interpretas lo que ves: los muros de piedra, las hileras de puentes bajos, cada uno con su propio nombre y diseño, el patrón iluminado con LED de la "Fuente de las Velas" (Candlelight Fountain) cerca del inicio, y el mural de mosaico que representa una procesión real de la era Joseon forman parte de un diseño deliberado y continuo, no de una historia acumulada.
 

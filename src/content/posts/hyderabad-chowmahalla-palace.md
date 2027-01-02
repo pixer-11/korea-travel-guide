@@ -78,7 +78,7 @@ faq:
       current opening schedule before you plan your visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-30'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -93,7 +93,7 @@ The old city's streets narrow considerably near the palace, and parking is tight
 
 ## What to see inside
 
-Start in the Khilwat Mubarak, the palace's centerpiece, where the Nizam once received guests and where his marble throne still sits beneath a ceiling of Belgian chandeliers. Count them and you'll lose track well before you reach the far wall. From there the route takes you through the Council Hall, a clock tower that's kept remarkably good time since the 19th century, and a costume and textile gallery with the brocades and turbans the royal household actually wore.
+Start in the Khilwat Mubarak, the palace's centerpiece, where the Nizam once received guests and where his marble throne still sits beneath a ceiling of Belgian chandeliers. There are 19 of them. From there the route takes you through the Council Hall, a clock tower whose clock is said to have been ticking since 1750, and a costume and textile gallery with the brocades and turbans the royal household actually wore.
 
 Don't skip the courtyard housing the vintage car collection, a fleet of the Nizam's old Rolls-Royces and other classics parked as if waiting for him to step out. The Southern Courtyard, the palace's oldest part, holds four palaces. In the Northern Courtyard, the long corridor called the Bara Imam has a stillness to it that the busier front rooms don't; the light falls differently through its arches in late afternoon.
 

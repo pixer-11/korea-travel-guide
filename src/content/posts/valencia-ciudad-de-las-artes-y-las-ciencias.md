@@ -71,7 +71,7 @@ faq:
     a: Early morning or late afternoon are best to avoid heat and crowds, and spring or early autumn offer milder weather than the peak summer months; the complex is also lit up attractively at night.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -85,7 +85,7 @@ Even visitors who skip every ticketed attraction still walk away impressed simpl
 The complex is made up of distinct buildings, and it helps to know what each one actually is before you go:
 
 - **L'Hemisfèric** – the "eye" building, with a huge concave eyelid-like structure housing an IMAX cinema, planetarium, and digital projection dome. It's the oldest part of the complex, opened in 1998.
-- **Museu de les Ciències Príncipe Felipe** – an interactive science museum shaped like a giant fish skeleton, aimed at families, with hands-on exhibits on genetics, physics, and space.
+- **Museu de les Ciències Príncipe Felipe** – an interactive science museum shaped like a giant whale skeleton, aimed at families, with hands-on exhibits on genetics, physics, and space.
 - **L'Oceanogràfic** – one of Europe's largest aquariums, designed by Félix Candela, organized around marine ecosystems (Arctic, tropical, Mediterranean, Red Sea) with a beluga and dolphin section and a restaurant surrounded by a circular aquarium. This is the complex's biggest single draw and usually needs a separate, timed ticket.
 - **L'Àgora** – the former Valencia Open tennis venue, now home to CaixaForum València and its exhibitions and cultural events.
 - **Umbracle** – a landscaped walkway/garden with native and Mediterranean plant species, free to walk through, offering good vantage points for photos of the whole site.

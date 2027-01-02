@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ho-chi-minh-city-war-remnants-museum
-srcHash: 'eedc5de4dcfe'
+srcHash: 'c69c045b16c1'
 title: 'Museo de los Vestigios de Guerra: Guía de viaje de Ciudad Ho Chi Minh'
 description: El Museo de los Vestigios de Guerra se encuentra en 28 Vo Van Tan Street, en el barrio de Xuan Hoa, que formaba parte del antiguo Distrito 3, a un corto paseo o viaje en taxi del Palacio de la Reunificación y a unos 10–15 minutos de la zona del mercado Ben Thanh.
 quickAnswer: El Museo de los Vestigios de Guerra se encuentra en 28 Vo Van Tan Street, en el barrio de Xuan Hoa, que formaba parte del antiguo Distrito 3, a un corto paseo o viaje en taxi del Palacio de la Reunificación y a unos 10–15 minutos de la zona del mercado Ben Thanh. Reserva entre 1,5 y 2,5 horas para ver el material militar al aire libre y las galerías fotográficas interiores, que son crudas y emocionalmente intensas. Ve temprano en la mañana en un día entre semana para evitar las multitudes de los tours en autobús y el peor calor del mediodía.
@@ -34,7 +34,7 @@ Todavía no hay una línea de metro que llegue directamente al museo, por lo que
 
 Empieza por el exterior: el patio exhibe aviones estadounidenses capturados (incluidos un caza F-5 y un helicóptero Chinook), tanques y artillería, algo que niños y visitantes ocasionales suelen encontrar como el punto de entrada más accesible. En el interior, la planta baja generalmente cubre la historia del conflicto y los movimientos internacionales de protesta contra la guerra, mientras que las plantas superiores albergan las galerías más duras: la exposición sobre el Agente Naranja/dioxina, que documenta los efectos de la guerra química tanto en civiles vietnamitas como en veteranos estadounidenses, y la exposición "Requiem" con fotografías tomadas por periodistas (de ambos bandos) que murieron cubriendo la guerra, curada con la colaboración del fotógrafo Tim Page.
 
-Las réplicas de la guillotina y de las jaulas de tigre, trasladadas desde la prisión de Con Dao, muestran los métodos de detención de la era francesa y survietnamita. Nada de esto está suavizado: hay que esperar fotografías crudas de víctimas y deformidades por exposición química, por lo que no se recomienda para niños pequeños.
+La guillotina y las reproducciones de las jaulas de tigre muestran los métodos de detención de la era francesa y survietnamita. Nada de esto está suavizado: hay que esperar fotografías crudas de víctimas y deformidades por exposición química, por lo que no se recomienda para niños pequeños.
 
 ## Cuándo ir
 

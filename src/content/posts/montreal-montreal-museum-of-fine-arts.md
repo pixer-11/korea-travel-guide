@@ -71,7 +71,7 @@ faq:
     a: McGill University and the mansions of the Golden Square Mile are a short walk away. Rue Crescent's cafés are a few blocks south. Mount Royal park starts up the hill to the north.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Five buildings on one street
@@ -90,7 +90,7 @@ What each building holds, roughly:
 - **Jean-Noël Desmarais Pavilion** (Safdie, 1991): the main entrance and the big temporary exhibitions.
 - **Claire and Marc Bourgie Pavilion**: Québec and Canadian art in a converted church. It still has its Tiffany stained-glass windows, and Bourgie Hall concerts are held in the old nave.
 - **Liliane and David M. Stewart Pavilion**: decorative arts and design.
-- **Michel de la Chenelière International Pavilion** (2016): international art across several floors.
+- **Michal and Renata Hornstein Pavilion for Peace** (2016): international art across several floors.
 
 Pick up a floor plan at the entrance. The levels don't line up neatly between buildings, and it's easy to come up a staircase in the wrong century.
 

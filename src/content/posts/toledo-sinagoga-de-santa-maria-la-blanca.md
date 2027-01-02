@@ -65,7 +65,7 @@ faq:
     a: The Sinagoga del Tránsito and the Museo del Greco are both a short walk away in the same Judería district, making it easy to combine all three.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 ## A synagogue that became a church
 
@@ -93,7 +93,7 @@ It sits a short walk from the Sinagoga del Tránsito and the El Greco museum, so
 
 ## Reading the space without a guide
 
-There's no synagogue furniture, no ark, no women's gallery left to see; the building was stripped and reconsecrated centuries ago, so treat it as an architecture stop rather than a working religious site. Photography is generally allowed inside without flash, but keep voices down since it still functions as consecrated space.
+There's no synagogue furniture, no ark, no women's gallery left to see; the building was stripped and reconsecrated centuries ago, so treat it as an architecture stop rather than a working religious site. Photography is generally allowed inside without flash, but keep voices down.
 
 Entry is via ticket at the door, and given the volume of visitors, having exact change or a card ready speeds things along. Because the whole visit is one open hall, there's no fixed circulation route: walk the full length first to feel the scale, then double back along the side aisles to look closely at the capital carvings, which vary more than they first appear.
 

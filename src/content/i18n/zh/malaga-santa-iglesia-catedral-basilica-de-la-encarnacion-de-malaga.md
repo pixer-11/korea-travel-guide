@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: malaga-santa-iglesia-catedral-basilica-de-la-encarnacion-de-malaga
-srcHash: 'ad1d2a97eead'
+srcHash: 'ed60b1bfa065'
 title: 马拉加主教座堂（Santa Iglesia Catedral Basílica de la Encarnación de Málaga）：马拉加旅行指南
 description: 马拉加主教座堂坐落在市中心区（Distrito Centro）的莫利纳拉里奥街（Calle Molina Lario）上，当地人称它"独臂女士"（La Manquita），因为它的第二座钟塔始终没有完工。看看游客怎么说、开放时间及游览贴士。
 quickAnswer: 马拉加主教座堂坐落在市中心区（Distrito Centro）的莫利纳拉里奥街（Calle Molina Lario）上，当地人称它"独臂女士"（La Manquita），因为它的第二座钟塔始终没有完工。这里是马拉加最热门的景点之一，建议尽量赶在开门后不久前往，避开旅行团和邮轮游客的人潮。建议预留一小时参观主殿和唱诗席。屋顶施工期间暂停屋顶参观活动。
@@ -28,7 +28,7 @@ faq:
 
 真正的重头戏是唱诗席，由佩德罗·德·梅纳（Pedro de Mena）等17世纪雕塑家用红木和雪松雕刻而成。留意唱诗席上雕刻的宗教人物像，其中有40尊雕像由佩德罗·德·梅纳完成。
 
-回廊两侧分出多间侧礼拜堂，每一间都各有自己的祭坛画、绘画或墓室。玫瑰经礼拜堂（Capilla del Rosario）和圣化礼拜堂（Capilla de la Encarnación）值得放慢脚步细看，两处都保存着与教堂16世纪最初委托制作相关的重要宗教艺术品。
+回廊两侧分出多间侧礼拜堂，每一间都各有自己的祭坛画、绘画或墓室。玫瑰经礼拜堂（Capilla del Rosario）和圣化礼拜堂（Capilla de la Encarnación）值得放慢脚步细看，其中圣化礼拜堂内有一座1785年的新古典主义祭坛屏。
 
 ## 屋顶露台
 

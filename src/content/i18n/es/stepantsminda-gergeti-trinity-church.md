@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: stepantsminda-gergeti-trinity-church
-srcHash: '64c8d839eef3'
+srcHash: '804e721231d5'
 title: 'Iglesia de la Trinidad de Gergeti: guía de viaje de Stepantsminda (4.8★)'
 description: Sobre una loma de hierba, a unos 2,170 metros de altitud, la iglesia de la Trinidad de Gergeti domina la localidad de Stepantsminda (Kazbegi), en el norte de Georgia. Con una valoración de 4.8★ (10,519 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: A unos 2,170 metros de altitud, sobre una loma de hierba que domina la localidad de Stepantsminda (Kazbegi), en el norte de Georgia, se alza la iglesia de la Trinidad de Gergeti. Desde el pueblo se sube a pie en aproximadamente 1.5–2 horas, aunque también puede tomar un taxi 4x4 por la carretera asfaltada. Como recibe muchísimos visitantes, conviene hacer noche en Stepantsminda y llegar a la apertura de las 9am, antes de que aparezcan las excursiones de un día desde Tiflis.
@@ -22,7 +22,7 @@ faq:
 
 En lo alto de una loma, la iglesia se levanta en completa soledad. A sus pies, los tejados de Stepantsminda se extienden por el valle del río Tergi (Terek). A su espalda, el monte Kazbek supera por poco los 5,000 metros y, en los días despejados, su glaciar ocupa todo el cielo. Esa estampa de una pequeña iglesia de piedra entre praderas abiertas y bajo una cumbre nevada es, con toda probabilidad, la imagen de Georgia que usted ya conoce.
 
-En georgiano se la llama Tsminda Sameba, es decir, Santísima Trinidad. Data del siglo XIV y pertenece al tipo de iglesia de cruz inscrita con cúpula: su planta tiene forma de cruz y, sobre el crucero, un tambor sostiene una cúpula cónica. En la misma explanada, aunque separado del templo, se encuentra el campanario. Los muros de piedra clara lucen detalles tallados y parecen diminutos frente a la inmensidad del paisaje que los rodea.
+En georgiano se la llama Tsminda Sameba, es decir, Santísima Trinidad. Data del siglo XIV y pertenece al tipo de iglesia de cruz inscrita con cúpula: su planta tiene forma de cruz y, sobre el crucero, un tambor sostiene una cúpula cónica. En la misma explanada, aunque separado del templo, se encuentra el campanario. Los muros de piedra gris oscuro lucen detalles tallados y parecen diminutos frente a la inmensidad del paisaje que los rodea.
 
 ## La importancia de esta loma
 

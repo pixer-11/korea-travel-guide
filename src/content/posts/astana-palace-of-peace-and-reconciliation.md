@@ -68,7 +68,7 @@ faq:
     a: Independence Square with the Kazakh Eli Monument, the Hazrat Sultan Mosque and the Shabyt Palace of Arts are all part of the same ensemble on the right bank. Khan Shatyr, another Foster building, is a taxi ride away on the other side of the river.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2027-01-02'
 ---
 
 ## A pyramid on the steppe
@@ -83,7 +83,7 @@ Up close, the façade is a grid of triangular panels. They catch the flat steppe
 
 You move upward through the building in stages. Each level has its own purpose.
 
-- **The opera hall** sits in the base, below ground level. It is a real working auditorium, not a display, and it hosts concerts on its own schedule.
+- **The opera hall** sits in the base of the building. It is a real working auditorium, not a display, and it hosts concerts on its own schedule.
 - **The central atrium** opens above it. Terraces of greenery step up its inner walls.
 - **Exhibition floors** run through the middle. They show models, crafts and material on Kazakhstan's many ethnic groups and faiths.
 - **The conference chamber** is at the apex: a round table under the peak where the religious congress meets.

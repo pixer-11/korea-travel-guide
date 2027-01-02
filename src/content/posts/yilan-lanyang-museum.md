@@ -63,7 +63,7 @@ tags:
 quickAnswer: Lanyang Museum sits on the edge of the old Wushi Harbor wetlands in Toucheng Township, its slanted, cliff-like facade rising straight out of a reflecting pond. It's open from 9am to 5pm and usually closes on Wednesdays. Weekend crowds peak from 10am to 5pm, so aim for a weekday morning right at opening. Budget two to three hours to cover all four floors plus the wetland boardwalk outside.
 faq:
   - q: How do I get to Lanyang Museum without a car?
-    a: Take the train to Toucheng Station on the Yilan line, then a short taxi ride (about 10-15 minutes) to the museum. Buses 131 and 1766 from Toucheng Station stop at Lanyang Museum or Wushi Harbor, and the Red 1 does at weekends.
+    a: Take the train to Toucheng Station on the Yilan line, then a taxi ride of a few minutes to the museum. Buses 131 and 1766 from Toucheng Station stop at Lanyang Museum or Wushi Harbor, and the Red 1 does at weekends.
   - q: When is the quietest time to visit?
     a: Weekday mornings right at the 9am opening are calmest. Weekends get busy from 10am to 5pm, so avoid that window if you want breathing room.
   - q: How much time should I plan for a visit?
@@ -74,7 +74,7 @@ faq:
     a: Toucheng's old street is nearby, making this an easy pairing for a half-day trip in Toucheng Township.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -85,7 +85,7 @@ It's one of Taiwan's most photographed pieces of contemporary architecture, and 
 
 ## Getting there
 
-The museum sits in Toucheng Township, right where the old Wushi Harbor met the sea, about a 15-minute drive from Yilan's town center or Toucheng Station on the Yilan rail line.
+The museum sits in Toucheng Township, right where the old Wushi Harbor met the sea, about 2 km by road from Toucheng Station on the Yilan rail line.
 
 If you're not driving, take a taxi from Toucheng Station, or bus 131 or 1766, or the Red 1 at weekends. Get off at Lanyang Museum or Wushi Harbor. The museum is a bit far to walk with luggage. Many visitors fold it into a day trip that also covers Toucheng's old street.
 

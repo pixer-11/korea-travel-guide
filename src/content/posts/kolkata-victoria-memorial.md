@@ -87,7 +87,7 @@ Built from Makrana marble and finished in 1921, Victoria Memorial was commission
 
 ## What you'll actually see
 
-Inside, the central hall holds a marble statue of Victoria herself, ringed by murals and portraits documenting the building's own history. Side galleries hold miniature paintings, old maps of Calcutta, weapons, coins, and manuscripts.
+Inside, the central hall holds a statue of Victoria herself, and canvas paintings of key moments in her life line the walls of the rotunda. Side galleries hold miniature paintings, old maps of Calcutta, weapons, coins, and manuscripts.
 
 The Calcutta Gallery, a separate wing dedicated to the city's transformation from marshy river settlement to colonial capital, is closed for major renovation. No reopening date has been announced.
 

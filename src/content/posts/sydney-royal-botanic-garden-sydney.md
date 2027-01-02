@@ -65,7 +65,7 @@ faq:
     a: The Sydney Opera House and Circular Quay are at the western edge. The Domain and the Art Gallery of New South Wales are on the eastern side, and Mrs Macquarie's Chair is at the tip of the peninsula.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2027-01-02'
 ---
 
 ## Farm Cove, the oldest garden in the country
@@ -134,6 +134,6 @@ If you want a sit-down coffee, find it early. Café seats fill fast on weekend a
 
 The garden sits between some of Sydney's best-known sights, so plan it as part of a walk. Start at the Opera House and enter through the Queen Elizabeth II Gate. Follow the Farm Cove seawall to Mrs Macquarie's Chair, then cut back through the beds.
 
-From the Woolloomooloo side, The Domain leads straight to the Art Gallery of New South Wales. Government House sits within the garden's grounds near the Opera House end, and St Mary's Cathedral is a short walk up from Palace Garden Gate.
+From the Woolloomooloo side, The Domain leads straight to the Art Gallery of New South Wales. Government House stands beside the garden near the Opera House end, and St Mary's Cathedral is a short walk up from Palace Garden Gate.
 
 Finish at Circular Quay, where the ferries to Manly and Watsons Bay leave. That way the morning ends on the same water it started beside.

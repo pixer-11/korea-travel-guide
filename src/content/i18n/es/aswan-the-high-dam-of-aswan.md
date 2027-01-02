@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: aswan-the-high-dam-of-aswan
-srcHash: '89da789a0e0a'
+srcHash: 'fedc8ad0d1c6'
 title: 'La Presa Alta de Asuán: guía de viaje (4.4★)'
 description: A unos 13 km al sur de la ciudad egipcia de Asuán se alza la Presa Alta. Con una valoración de 4.4★ (6,699 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: A unos 13 km al sur de la ciudad egipcia de Asuán se encuentra la Presa Alta. La mayoría de los visitantes le dedica entre 30–60 minutos, como una parada más de un recorrido de media jornada que incluye el templo de Filae y el Obelisco Inacabado. Conviene ir por la mañana, antes de que apriete el calor. Lleve consigo el pasaporte para el control policial y consulte en la entrada la tarifa vigente, que está expuesta allí mismo.
@@ -24,7 +24,7 @@ No es bonita en el sentido habitual de la palabra, pero sí descomunal. Precisam
 
 ## Dos presas para un mismo río
 
-En Asuán hay dos presas, y los visitantes suelen confundirlas. La más antigua, la Presa Baja de Asuán, la construyeron los británicos en 1898 y después se recreció en dos ocasiones. Se encuentra aguas abajo, más cerca de la ciudad, y por encima de ella pasa la carretera que lleva al aeropuerto y a Filae.
+En Asuán hay dos presas, y los visitantes suelen confundirlas. La más antigua, la Presa Baja de Asuán, la construyeron los británicos entre 1898 y 1902 y después se recreció en dos ocasiones. Se encuentra aguas abajo, más cerca de la ciudad, y por encima de ella pasa la carretera que lleva al aeropuerto y a Filae.
 
 La Presa Alta es la de mayor tamaño. Se terminó en 1970, tras una década de obras impulsadas por el presidente Gamal Abdel Nasser. Cuando los financiadores occidentales abandonaron el proyecto, fueron ingenieros y fondos soviéticos los que contribuyeron a levantarla. Aquel episodio desembocó directamente en la crisis de Suez de 1956.
 

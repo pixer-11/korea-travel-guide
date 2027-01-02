@@ -57,14 +57,14 @@ faq:
     a: A painted blue line on the pavement leads about 15–20 minutes on foot to the Museo Nacional de Arqueología, Antropología e Historia del Perú on Plaza Bolívar. The historic Antigua Taberna Queirolo bar is close by too.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A white mansion on top of a pyramid
 
 Start at the entrance at Calle Navarra 169. The walls are whitewashed, and the gardens behind them are thick with bougainvillea. It looks like a colonial country house dropped into a residential street in Pueblo Libre, and in a sense it is one. The viceregal-era mansion was built on top of a much older pre-Columbian pyramid.
 
-Rafael Larco Hoyle started the collection in 1926 on his family's hacienda in northern Peru. He moved it to Lima in 1958, and it is still privately run. The scale is unusual for a private museum: tens of thousands of objects covering several thousand years of Peruvian history.
+Rafael Larco Hoyle founded the museum in 1926 on his family's hacienda in northern Peru. He moved it to Lima in 1958, and it is still privately run. The scale is unusual for a private museum: tens of thousands of objects covering several thousand years of Peruvian history.
 
 It is one of Lima's most visited and most reviewed museums. Expect company, especially in the smaller rooms.
 

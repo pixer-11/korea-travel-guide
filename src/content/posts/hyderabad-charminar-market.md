@@ -87,12 +87,12 @@ faq:
       walkable. Plan on a half-day for the market and the monuments together.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Where the four arches meet
 
-The address tells you most of the story. Charminar Kaman Rd runs through Char Kaman, the four ceremonial arches the Qutb Shahi rulers built around the Charminar in the late 16th century. Laad Bazar is the lane running west from the monument, while Mecca Masjid stands to the southwest. It is lined with bangle shops.
+The address tells you most of the story. Charminar Kaman Rd runs through Char Kaman, the four ceremonial arches the Qutb Shahi rulers built north of the Charminar in the late 16th century. Laad Bazar is the lane running west from the monument, lined with bangle shops, while Mecca Masjid stands to the southwest.
 
 *Laad* means lac, the resin used for Hyderabad's traditional bangles. These are set with glass, stones or mirror chips and stacked in glass cases up to the ceiling. The market on Charminar Kaman Rd sits inside that grid of lanes.
 

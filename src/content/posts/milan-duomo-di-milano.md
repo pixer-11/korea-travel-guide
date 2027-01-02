@@ -80,12 +80,12 @@ faq:
     a: The Galleria Vittorio Emanuele II shopping arcade connects the piazza to La Scala opera house, and Palazzo Reale next door houses the Museo del Duomo with original cathedral statuary and construction models.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-The Duomo di Milano is one of the largest cathedrals on earth and took roughly six centuries to complete, from its start in 1386 under Gian Galeazzo Visconti to the final touches on the facade in the early 20th century. The result is an almost overwhelming forest of white marble spires, 135 of them, with some 3,400 statues spread across the whole building, including the gilded Madonnina that has watched over the city from the highest spire since 1774.
+The Duomo di Milano is one of the largest cathedrals on earth and took roughly six centuries to complete, from its start in 1386 under Gian Galeazzo Visconti to the last details in 1965. The result is an almost overwhelming forest of white marble spires, 135 of them, with some 3,400 statues spread across the whole building, including the gilded Madonnina that has watched over the city from the highest spire since 1774.
 
 It's the unmissable centrepiece of the city, with French Gothic bones dressed in distinctly Lombard, Italian ornamentation.
 

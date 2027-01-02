@@ -86,7 +86,7 @@ faq:
       Ancient Nara World Heritage Site.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Roof tiles older than Nara itself
@@ -100,7 +100,7 @@ The temple moved to the new capital at Heijo-kyo in 718. The two surviving halls
 The precinct is compact, with gravel paths, low hedges and two main wooden halls side by side. Behind them, rows of small stone Buddhas and miniature stupas stand packed together. They were gathered from around the old temple lands and stand weathered and lichen-marked in tight lines.
 
 What to look for:
-- **Gokurakudo (main hall):** the old temple's meditation hall rebuilt to honour Amida, with the ancient tiles overhead.
+- **Gokurakudo (main hall):** the old temple's monks' quarters, remodelled in the Kamakura period, with the ancient tiles overhead.
 - **Zenshitsu:** a long, plain hall that housed monks.
 - **Stone Buddha field:** hundreds of small carved figures in rows.
 - **Seasonal planting:** lotus pots and bellflowers in summer, when the garden is at its fullest.

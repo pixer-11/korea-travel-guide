@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Los fines de semana, procura llegar a las 16:00 para disfrutar del momento más tranquilo del día. La última entrada es a las 16:30 y el jardín cierra a las 17:00. Conviene evitar el mediodía de los fines de semana, especialmente de 12:00 a 15:00, cuando está más concurrido con excursionistas de un día.
   - q: ¿Cuánto tiempo debería dedicar a Yoshikien?
-    a: Calcule entre 30 y 45 minutos para recorrer los tres jardines y sentarse en la terraza de la casa de té; añada más tiempo si lo combina con el vecino Isuien.
+    a: Calcula entre 30 y 45 minutos para recorrer los tres jardines y sentarse en la terraza de la casa de té; añada más tiempo si lo combina con el vecino Isuien.
   - q: ¿Cuál es la mejor temporada para ver Yoshikien?
     a: Finales de noviembre, con el color otoñal de los arces en su punto máximo, es la temporada estrella, aunque el verdor fresco de la primavera y las ocasionales flores también valen la pena.
 ---

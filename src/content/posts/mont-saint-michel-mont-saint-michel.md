@@ -30,7 +30,7 @@ tags:
 quickAnswer: 'Mont Saint-Michel''s abbey opens 9:30am to 6pm September to April and 9am to 7pm May to August. High tides can block village access. Come at opening to avoid the worst crowds on the Grande Rue, and check tide tables before you go. Last admission to the abbey is an hour before closing. This is a very-popular site, so expect company year-round. Give it a half-day minimum: an hour up to the abbey, more if you linger on the ramparts or catch the tide surging in across the bay.'
 faq:
   - q: How do I get to Mont Saint-Michel?
-    a: Drive or bus to the mainland parking area, then take the free shuttle (about 12 minutes) or walk the causeway (30–40 minutes). The nearest railway station is Pontorson, 9 km away, with onward buses to the Mont.
+    a: Drive or bus to the mainland parking area, then take the free shuttle (about 12 minutes) or walk across the bridge (30–40 minutes). The nearest railway station is Pontorson, 9 km away, with onward buses to the Mont.
   - q: What are the opening hours?
     a: The abbey opens from 9:30am to 6pm from 1 September to 30 April and from 9am to 7pm from 2 May to 31 August. Last entry is an hour before closing, and the abbey closes on 1 January, 1 May and 25 December.
   - q: When is the best time to visit to avoid crowds?
@@ -41,7 +41,7 @@ faq:
     a: Yes, without a guide. Tides can rush in faster than walking pace and there are quicksand patches; always join a licensed guided walk if you want to explore the sand.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -52,7 +52,7 @@ The abbey crowning the island dates to the 11th century, Romanesque bones wrappe
 
 ## Getting there
 
-There's no driving onto the Mont itself. You park on the mainland, at a large lot 2.7 kilometres out, and finish the journey by free shuttle or on foot along the causeway.
+There's no driving onto the Mont itself. You park on the mainland, at a large lot 2.7 kilometres out, and finish the journey by free shuttle or on foot across the bridge.
 
 The walk from the parking area takes about 30–40 minutes and gives you the classic slow reveal of the island growing larger. Shuttles take roughly 12 minutes and run from 8:30am to 10pm in low season, 7:30am to 11pm in intermediate and high seasons and 7am to 1am in July and August. Overnight transport is by telephone request. The nearest railway station is Pontorson, 9 km away, with onward buses to the Mont.
 

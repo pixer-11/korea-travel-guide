@@ -32,7 +32,7 @@ La mayoría de los visitantes llega desde Hoi An (unos 40 minutos por carretera)
 
 Existen tours al amanecer que salen de Hoi An lo bastante temprano como para llegar justo a la apertura, a las 6am, y así evitar tanto el calor como las multitudes, aunque no son para todo el mundo.
 
-## Qué vas a ver realmente
+## Qué se ve realmente
 
 Los primeros arqueólogos franceses dividieron el sitio en 13 grupos, identificados con letras de la A a la N. Un breve circuito a pie por el valle pasa junto a las torres. El grupo B/C/D reúne el conjunto de torres más denso y mejor conservado, con dinteles de piedra arenisca y relieves de ladrillo todavía legibles de cerca.
 

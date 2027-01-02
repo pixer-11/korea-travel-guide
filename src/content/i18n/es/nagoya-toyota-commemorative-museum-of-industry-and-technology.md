@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: nagoya-toyota-commemorative-museum-of-industry-and-technology
-srcHash: 'd9a164ee3b75'
+srcHash: '6fbb1a66f06e'
 title: 'Museo Conmemorativo Toyota de Industria y Tecnología: Guía de Viaje de Nagoya'
-description: 'El Museo Conmemorativo Toyota de Industria y Tecnología se encuentra en el barrio de Nishi, en Nagoya, dentro de una antigua hilandería Toyoda de ladrillo rojo cerca de la estación de Sako. 4,6★ (14.527 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo Conmemorativo Toyota de Industria y Tecnología se encuentra en el barrio de Nishi, en Nagoya, dentro de una antigua hilandería Toyoda de ladrillo rojo cerca de la estación de Sako. Normalmente abre de martes a domingo, de 9:30 a 17:00, y si el lunes es festivo nacional, el cierre se traslada al martes. Los fines de semana registra la mayor afluencia entre las 10:00 y las 17:00, así que conviene visitarlo un día laborable por la mañana. Calcule entre dos y tres horas para ver los telares textiles en funcionamiento y conocer los orígenes de la empresa automovilística que surgió de ellos.
+description: 'El Museo Conmemorativo Toyota de Industria y Tecnología se encuentra en el barrio de Nishi, en Nagoya, dentro de una antigua fábrica textil Toyoda de ladrillo rojo cerca de la estación de Sako. 4,6★ (14.527 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Museo Conmemorativo Toyota de Industria y Tecnología se encuentra en el barrio de Nishi, en Nagoya, dentro de una antigua fábrica textil Toyoda de ladrillo rojo cerca de la estación de Sako. Normalmente abre de martes a domingo, de 9:30 a 17:00, y si el lunes es festivo nacional, el cierre se traslada al martes. Los fines de semana registra la mayor afluencia entre las 10:00 y las 17:00, así que conviene visitarlo un día laborable por la mañana. Calcule entre dos y tres horas para ver los telares textiles en funcionamiento y conocer los orígenes de la empresa automovilística que surgió de ellos.
 faq:
   - q: ¿Cómo se llega al Museo Conmemorativo Toyota de Industria y Tecnología?
     a: Tome la línea principal Meitetsu Nagoya hasta la estación de Sako, a una parada de Meitetsu Nagoya, y camine unos 5 minutos. Los trenes JR no paran allí.

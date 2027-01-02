@@ -122,7 +122,7 @@ Bronze figures stand guard at the top. On one side are Faust and Mephistopheles.
 
 You come here for the food, but also for one scene in a play. In Goethe's *Faust*, Mephistopheles brings Faust to Auerbachs Keller, plays tricks on a table of drinking students and then leaves. In the legend behind the scene, Faust rides out of the cellar on a wine barrel.
 
-Goethe knew the place first-hand. He studied law in Leipzig between 1765 and 1768 and drank here. The cellar was already old by then: a wine tavern has run on this spot since the 16th century, and 1525 is the usual founding date.
+Goethe knew the place first-hand. He studied law in Leipzig between 1765 and 1768 and drank here. The cellar was already old by then: a wine bar on this spot appears in a record from 1438, and 1525 is the usual founding date.
 
 The legend shows up all over the building. Old paintings of the barrel ride hang in the historic rooms. One small ritual happens up in the arcade, too. People rub the bronze Faust's foot for luck, and you can see which part of the statue gets touched most because it has been polished bright.
 

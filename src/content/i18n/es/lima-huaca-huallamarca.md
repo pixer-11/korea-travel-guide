@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lima-huaca-huallamarca
-srcHash: '9968f0117520'
+srcHash: 'eca72e765e12'
 title: 'Huaca Huallamarca: guía de viaje de Lima (4.4★)'
 description: En la esquina de la Avenida Nicolás de Ribera con la Avenida El Rosario, en San Isidro (Lima), se alza Huaca Huallamarca, una pirámide de adobe restaurada que alberga un pequeño museo de sitio. Con una valoración de 4.4★ (2,028 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos prácticos.
 quickAnswer: 'En la esquina de la Avenida Nicolás de Ribera con la Avenida El Rosario, en el distrito limeño de San Isidro, se encuentra Huaca Huallamarca: una pirámide de adobe restaurada que cuenta con un pequeño museo de sitio. Abre de martes a sábado, de 9am a 5pm, y cierra los lunes y la mayoría de los domingos. La visita lleva entre 45 minutos y una hora, y combina muy bien con un paseo por el cercano olivar de El Olivar.'
@@ -28,9 +28,9 @@ Se trata de un sitio conocido y con valoraciones constantemente altas, así que 
 
 ## Pan de Azúcar: el montículo y sus pequeños adobes
 
-Los limeños de más edad llaman a veces a la huaca Pan de Azúcar, por la hacienda del mismo nombre en cuyas tierras se encontraba. La palabra «huaca» procede del quechua y designa un lugar sagrado. En Lima se ha convertido en el término habitual para referirse a los cientos de montículos prehispánicos de adobe repartidos por la ciudad.
+Los limeños de más edad llaman a veces a la huaca Pan de Azúcar, por la forma cónica que tuvo en otro tiempo el montículo. La palabra «huaca» procede del quechua y designa un lugar sagrado. En Lima se ha convertido en el término habitual para referirse a los cientos de montículos prehispánicos de adobe repartidos por la ciudad.
 
-Fíjese bien en los muros. Están hechos con pequeños adobes elaborados a mano, dispuestos en hileras que todavía se distinguen a simple vista. Las plataformas se elevan en niveles sucesivos, y la rampa frontal por la que se sube sigue el trazado del acceso original.
+Fíjese bien en los muros. Están hechos con pequeños adobes elaborados a mano, dispuestos en hileras que todavía se distinguen a simple vista. Las plataformas se elevan en niveles sucesivos, y la rampa frontal por la que se sube es moderna y cubre un gran hueco que dejó la extracción de material.
 
 En un primer momento, la huaca fue una plataforma ceremonial; más tarde se usó como cementerio. Gran parte de lo que hoy se ve procede de una restauración realizada a finales de la década de 1950 bajo la dirección del arqueólogo peruano Arturo Jiménez Borja. La reconstrucción fue profunda, y los bordes nítidos y limpios son en parte obra moderna. Lo que tiene delante no es una ruina conservada tal como se halló, sino un edificio antiguo reconstruido en buena medida.
 

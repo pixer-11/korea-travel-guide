@@ -80,7 +80,7 @@ faq:
     a: The Fremont Street Experience and downtown casinos like the Golden Nugget and El Cortez are about a 10–15 minute walk away, making it easy to pair a museum visit with an afternoon or evening downtown.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 You come around the corner from Fremont Street, past the neon and the noise, and suddenly you're standing in front of a squared-off, sand-colored Neoclassical building that looks like it belongs in front of a judge, not a slot machine. That's the point. This was Las Vegas's federal courthouse and post office, built in 1933, and it's the same building where, in 1950, Senator Estes Kefauver's traveling committee held hearings on organized crime, one of fourteen cities visited, but the only one where that history now anchors a museum on the very site it happened.
 
@@ -100,7 +100,7 @@ Metered street parking exists nearby, but the museum's own parking garage just b
 
 ## What to see and do
 
-Plan on two to three hours minimum; history buffs often stretch it to four. Don't rush the ground floor's origin-of-organized-crime section. It's the connective tissue for everything upstairs. Look for the recreated wiretapping room, the Kefauver hearing room itself, and the exhibit on how mob money quietly built and skimmed early Strip casinos, which reframes a lot of what you'll see later that night on Fremont Street or the Strip.
+Plan on two to three hours minimum; history buffs often stretch it to four. Don't rush the third floor, where the tour starts. From there the route winds down to the second and first floors. Look for the recreated wiretapping room, the Kefauver hearing room itself, and the exhibit on how mob money quietly built and skimmed early Strip casinos, which reframes a lot of what you'll see later that night on Fremont Street or the Strip.
 
 The rooftop Mob Bar (open to the public even without a museum ticket) pours Prohibition-era-style cocktails and is a good way to decompress after the darker exhibits on federal crackdowns and mob violence.
 

@@ -55,7 +55,7 @@ Unlike the fenced, ticketed lavender museums near Sault or Gordes, this is open 
 
 ## Getting there
 
-Valensole sits roughly 45 minutes northeast of Aix-en-Provence and a short drive from neighboring Manosque, connected by the D6 and D8 departmental roads. There is no train station in Valensole and no direct bus service to the outlying fields, so a rental car is effectively mandatory; Aix-en-Provence TGV station or Marseille Provence Airport are the most practical starting points, both roughly 1 to 1.5 hours away by car.
+Valensole sits about an hour's drive northeast of Aix-en-Provence and a short drive from neighboring Manosque, connected by the D6 and D8 departmental roads. There is no train station in Valensole and no direct bus service to the outlying fields, so a rental car is effectively mandatory; Aix-en-Provence TGV station or Marseille Provence Airport are the most practical starting points, both roughly 1 to 1.5 hours away by car.
 
 GPS navigation will get you to the general area, but the exact field is unmarked. Plan to drive the minor roads radiating from Valensole village (particularly toward Puimoisson and Riez) and look for pull-offs where other cars are already parked, a reliable sign of an accessible, photogenic row.
 

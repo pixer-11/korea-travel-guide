@@ -102,13 +102,13 @@ faq:
       Freedom Trail continues toward the Old State House and Boston Common.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 ## Granite, cobblestones and a domed roof
 
 Three long market buildings run side by side toward the harbour. The middle one, Quincy Market, is fronted by Doric columns at each end and topped by a domed rotunda. On either side, North Market and South Market face it across wide pedestrian lanes paved in brick and cobblestone.
 
-At the western end stands Faneuil Hall itself, the brick meeting house from 1742. A gilded grasshopper weathervane turns on its cupola. Between the two, you are standing in one of the most-visited public spaces in the United States. It is consistently well rated, and nobody here will mistake it for a quiet corner.
+At the western end stands Faneuil Hall itself, the brick meeting house opened in 1742, rebuilt after a 1761 fire and expanded in 1806. A gilded grasshopper weathervane turns on its cupola. Between the two, you are standing in one of the most-visited public spaces in the United States. It is consistently well rated, and nobody here will mistake it for a quiet corner.
 
 ## How the three markets fit together
 

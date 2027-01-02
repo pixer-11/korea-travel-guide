@@ -67,7 +67,7 @@ From the promenade's edge, the towers of Central and Admiralty stack up across t
 
 The promenade runs along Tsim Sha Tsui East, easy to reach on foot from several MTR exits.
 
-- **Star Ferry Pier / Avenue of Stars**: exit at East Tsim Sha Tsui Station (Tuen Ma Line), Exit J or L
+- **Star Ferry Pier / Avenue of Stars**: exit at East Tsim Sha Tsui Station (Tuen Ma Line), Exit J or L6
 - **Central spur near the Clock Tower**: Tsim Sha Tsui Station (Tsuen Wan Line), Exit E, or East Tsim Sha Tsui Station (Tuen Ma Line), Exit L6
 - Alternatively, ride the Star Ferry itself from Central. The crossing takes about ten minutes and drops you almost onto the walkway
 

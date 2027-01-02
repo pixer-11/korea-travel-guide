@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: kampot-la-plantation
-srcHash: 'f4abab5bd110'
+srcHash: '64ac411856e1'
 title: 'La Plantation: guía de viaje de Kampot (4,7★)'
 description: 'La Plantation es una finca de pimienta en funcionamiento a las afueras de Kampot, Camboya, en la aldea de Bosjheng, abierta todos los días de 9:00 a 18:00. 4,7★ (2.450 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Plantation es una finca de pimienta en funcionamiento a las afueras de Kampot, Camboya, en la aldea de Bosjheng, abierta todos los días de 9:00 a 18:00. Vale la pena venir para hacer una visita guiada o un recorrido libre por los viñedos de pimienta, probar las famosas pimientas roja, negra y blanca de Kampot, y disfrutar de un almuerzo de la granja a la mesa con vistas a los campos. De noviembre a marzo conviene reservar la visita con antelación. Lo ideal es ir un día de semana a media mañana para evitar las multitudes del fin de semana y aprovechar la mejor luz para las fotos.
 faq:
   - q: ¿Cómo se llega a La Plantation desde el pueblo de Kampot?
-    a: El trayecto en tuk-tuk o scooter desde el centro de Kampot hasta la aldea de Bosjheng dura entre 20 y 30 minutos. La mayoría de los alojamientos pueden organizar un conductor, a menudo como parte de un recorrido de medio día que incluye otros puntos de interés cercanos.
+    a: 'La aldea de Bosjheng queda a unos 18 km del centro de Kampot: alrededor de media hora en coche y algo más en tuk-tuk. La mayoría de los alojamientos pueden organizar un conductor, a menudo como parte de un recorrido de medio día que incluye otros puntos de interés cercanos.'
   - q: ¿Cuánto tiempo debería reservar para la visita?
     a: 'Calcula entre 1,5 y 2 horas: unos 30–45 minutos para el recorrido por los campos y la degustación, más el tiempo del almuerzo en el restaurante del lugar si decides quedarte a comer.'
   - q: ¿Cuál es el horario de apertura?
@@ -42,7 +42,7 @@ En el camino hay paradas para frotar pimientas secas entre los dedos y notar el 
 
 ## Cómo llegar desde el pueblo de Kampot
 
-La Plantation se encuentra en la aldea de Bosjheng, a un corto trayecto en tuk-tuk o scooter desde el centro de Kampot; hay que calcular entre 20 y 30 minutos según el punto de partida. La mayoría de los alojamientos del pueblo pueden organizar un conductor de tuk-tuk para un recorrido de medio día que suele incluir también los campos de sal o el templo-cueva de Phnom Chhngok, cercanos a la zona.
+La Plantation se encuentra en la aldea de Bosjheng, a unos 18 km del centro de Kampot; hay que calcular alrededor de media hora en coche y algo más en tuk-tuk. La mayoría de los alojamientos del pueblo pueden organizar un conductor de tuk-tuk para un recorrido de medio día que suele incluir también los campos de sal o el templo-cueva de Phnom Chhngok, cercanos a la zona.
 
 Para quienes prefieran conducir por su cuenta, conviene saber que el tramo final del camino no está pavimentado, así que es recomendable pedir una scooter con buenas ruedas o un auto con suficiente altura al piso. No existe una línea de autobús público directa hasta la finca, por lo que lo habitual es ir por cuenta propia o contratar transporte.
 

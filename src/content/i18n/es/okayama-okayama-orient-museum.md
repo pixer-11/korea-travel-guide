@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: okayama-okayama-orient-museum
-srcHash: '5c5b0c177d86'
+srcHash: 'e351b6d78e2a'
 title: 'Museo de Oriente de Okayama: guía de viaje (4.3★)'
 description: El Museo de Oriente de Okayama se encuentra en Tenjinchō, en el distrito de Kita, a pocos pasos de la parada de tranvía Shiroshita y en la misma calle que el Museo de Arte de la Prefectura de Okayama. Con 4.3★ (623 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos para la visita.
 quickAnswer: En Tenjinchō, en el distrito de Kita, a pocos pasos de la parada de tranvía Shiroshita, se encuentra el Museo de Oriente de Okayama (Okayama Orient Museum), en la misma calle que el Museo de Arte de la Prefectura de Okayama. Sus fondos reúnen miles de obras de arte histórico de Oriente Próximo y Medio, y bastan unos 60–90 minutos para recorrerlo con calma. Abre de martes a domingo, de 9am a 5pm, y cierra los lunes y en Año Nuevo, aunque conviene consultar la web oficial antes de ir.
@@ -26,7 +26,7 @@ Pocos viajeros lo conocen. Las salas suelen estar tranquilas y uno puede detener
 
 ## Qué hay tras las vitrinas
 
-La colección abarca varios milenios y un vasto territorio, que se extiende aproximadamente desde las actuales Turquía y Siria hasta Irán. Predominan los objetos de pequeño formato frente a la gran escultura monumental, de modo que merece la pena dedicar tiempo a cada vitrina. Entre las piezas habituales destacan:
+La colección abarca varios milenios y un vasto territorio, que se extiende aproximadamente desde las actuales Turquía y Siria hasta Irán. Conviene buscar el relieve asirio alado procedente del palacio de Asurnasirpal II en Nimrud y dedicar tiempo a cada vitrina. Entre las piezas habituales destacan:
 
 - **Tablillas de arcilla y sellos** con escritura cuneiforme, procedentes de las primeras culturas que conocieron la escritura
 - **Vidrio antiguo**, con los finos recipientes iridiscentes por los que la región es célebre

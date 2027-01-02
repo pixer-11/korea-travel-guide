@@ -82,12 +82,12 @@ faq:
       visitors, regardless of weather or how far you've traveled to get there.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 You come up Via della Conciliazione and the basilica just keeps getting bigger, which is the point, Bernini built this axis so the whole city funnels your eye straight toward Michelangelo's dome. Cross into Piazza San Pietro and the colonnades wrap around you like arms, four rows of Doric columns holding up a parade of saints against the sky.
 
-It's only once you're standing under that dome, craning your neck at the gilded coffering 130-odd meters overhead, that the scale actually lands: this building can hold up to 20,000 people and somehow still doesn't feel crowded once you're inside its footprint, even when the piazza outside is jammed.
+It's only once you're standing under that dome, craning your neck at the gilded coffering 130-odd meters overhead, that the scale actually lands: this building can hold 60,000 people standing and somehow still doesn't feel crowded once you're inside its footprint, even when the piazza outside is jammed.
 
 ## Why go
 

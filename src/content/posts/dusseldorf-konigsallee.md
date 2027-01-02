@@ -56,12 +56,12 @@ faq:
     a: The avenue was renamed "King's Avenue" in 1851. It was a conciliatory gesture after King Friedrich Wilhelm IV of Prussia was insulted there in 1848.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
 
 ## Two Banks, One Canal
 
-The Kö is split by water. The Stadtgraben, a leftover of the old city moat, runs straight down the centre of the boulevard. Rows of mature trees line it, and small stone bridges cross it.
+The Kö is split by water. The Stadtgraben, dug between 1802 and 1804 where the old fortifications had stood, runs straight down the centre of the boulevard. Rows of mature trees line it, and small stone bridges cross it.
 
 The two sides feel different. The east bank holds the flagship fashion and jewellery houses, the window displays that put the street on postcards. The west bank leans towards banks, offices and hotel entrances, so it is quieter on the pavement.
 

@@ -54,11 +54,11 @@ faq:
     a: The Tan Ky House, Phung Hung House, riverside market, and several well-known cao lầu noodle stalls are all within a five-minute walk, making the bridge a good anchor point for an old town walking loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
-Few structures pack as much symbolism into 18 meters as the Japanese Bridge (locally called Chùa Cầu, or "Pagoda Bridge"). Built by Hoi An's Japanese merchant community in the late 16th or early 17th century and rebuilt several times since, it has a shrine built directly into its structure. The curved tiled roof, weathered wood, and pairs of guardian statues (monkeys on one end, dogs on the other, believed to mark the years the bridge's construction began and ended in the Vietnamese zodiac) make it the most photographed spot in town, and it's even printed on the Vietnamese 20,000-dong note.
+Few structures pack as much symbolism into 18 meters as the Japanese Bridge (locally called Chùa Cầu, or "Pagoda Bridge"). Built by Hoi An's Japanese merchant community in the late 16th or early 17th century and rebuilt several times since, it has a shrine built directly into its structure. The curved tiled roof and pairs of guardian statues (monkeys on one end, dogs on the other, believed to mark the years the bridge's construction began and ended in the Vietnamese zodiac) make it the most photographed spot in town, and it's even printed on the Vietnamese 20,000-dong note.
 
 ## Getting there
 
@@ -68,7 +68,7 @@ Since the Ancient Town is closed to cars and largely closed to motorbikes during
 
 ## What to see and do
 
-The bridge itself is short enough to cross in under a minute, but the details reward a closer look. Step inside the small shrine on the north side, dedicated to Bắc Đế Trấn Võ, a deity believed to control weather and protect against floods, which were and remain a real threat to this low-lying river town. Look for the carved wooden panels, the slightly sagging roofline from centuries of settling, and the stone tablet with an inscription dating a renovation.
+The bridge itself is short enough to cross in under a minute, but the details reward a closer look. Step inside the small shrine on the north side, dedicated to Bắc Đế Trấn Võ, a deity believed to control weather and protect against floods, which were and remain a real threat to this low-lying river town. Look for the carved wooden panels and the stone tablet with an inscription dating a renovation.
 
 Photographers tend to shoot from the small side street just downstream, which frames the bridge with its own reflection in the canal.
 

@@ -86,14 +86,14 @@ faq:
       2020 and has no reopening date.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
 You feel the scale before you understand it. The plaza opens up in a vast brick-and-tile semicircle, a moat-like canal curving in front of it, four bridges representing Spain's medieval kingdoms crossing the water at intervals. Built for the 1929 Ibero-American Exposition, it was never a palace or a fort. It was a stage set, designed by architect Aníbal González to show off what Andalusian craft could do, and it still works exactly that way.
 
-Sunlight moves across the central tower's orange-and-yellow tiles through the day, and the whole building seems to change color with it. This isn't a quiet corner of Seville; it's one of the most photographed squares in Spain, and it earns that reputation on sight.
+Sunlight moves across the orange-and-yellow tiles through the day, and the whole building seems to change color with it. This isn't a quiet corner of Seville; it's one of the most photographed squares in Spain, and it earns that reputation on sight.
 
 ## What to see
 

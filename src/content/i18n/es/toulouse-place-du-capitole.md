@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toulouse-place-du-capitole
-srcHash: 'b2baf7ba253c'
+srcHash: 'a78c390e0b7a'
 title: 'Plaza del Capitolio (Place du Capitole): guía de viaje de Toulouse (4.6★)'
 description: En pleno centro de Toulouse, la plaza del Capitolio es una enorme explanada presidida por el Capitolio, un edificio de ladrillo rosado y piedra que alberga a la vez el ayuntamiento y la ópera. Con 4.6★ (32,995 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: La plaza del Capitolio (Place du Capitole) es la plaza mayor del centro de Toulouse. Ante esta enorme explanada se alza el Capitolio, de ladrillo rosado y piedra, que acoge tanto el ayuntamiento como la ópera. La plaza está abierta a todas horas y los salones de gala del edificio, decorados con frescos, se visitan gratis. Como el palacio fija sus propios horarios de visita, conviene consultar la web oficial del ayuntamiento antes de ir.
@@ -18,7 +18,7 @@ faq:
     a: Justo detrás del edificio se encuentra la oficina de turismo del Donjon du Capitole. El convento de los Jacobinos queda a unos cinco minutos a pie; la basílica de Saint-Sernin, a unos diez minutos hacia el norte por la Rue du Taur, y el Garona, a la altura del Pont Neuf, a unos 15 minutos.
 ---
 
-Ocho columnas de mármol rosa recorren la fachada del Capitolio. Cada una simboliza a uno de los capitouls, los cónsules que gobernaron la Toulouse medieval. Tras ellas se extiende un frente de ladrillo y piedra clara de casi 135 metros de largo, concluido en la década de 1750 según el proyecto de Guillaume Cammas. Delante se abre un rectángulo enlosado sin fuentes, sin árboles y sin nada que estorbe la vista.
+Ocho columnas de mármol rosa recorren la fachada del Capitolio. Cada una simboliza a uno de los capitouls, los cónsules que gobernaron la Toulouse medieval. Tras ellas se extiende un frente de ladrillo y piedra clara de casi 135 metros de largo, concluido en 1760 según el proyecto de Guillaume Cammas. Delante se abre un rectángulo enlosado sin fuentes, sin árboles y sin nada que estorbe la vista.
 
 Precisamente ese vacío es el secreto de la plaza. Desde el centro se abarca de un solo vistazo la paleta de colores de la ciudad: el rojo rosado del ladrillo, los remates de piedra blanca y los toldos de los cafés que bordean el perímetro.
 

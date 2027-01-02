@@ -45,17 +45,17 @@ faq:
   - q: When is the best time to visit to avoid crowds?
     a: Go on a Tuesday to Friday morning as close to opening time as possible. Crowds build steadily by mid-morning and stay heavy through the afternoon, especially on weekends and Chinese public holidays.
   - q: What else is nearby?
-    a: The Humble Administrator's Garden sits right next door, the Prince Zhong's Mansion backs onto the museum, and Guanqian Street's shops and Pingjiang Road's canal-side teahouses are both a short walk away.
+    a: The Humble Administrator's Garden sits right next door, the Prince Zhong's Mansion is the museum's old wing, and Guanqian Street's shops and Pingjiang Road's canal-side teahouses are both a short walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
 You come around the corner from the Humble Administrator's Garden expecting more whitewashed walls and grey roof tiles, and that's exactly what you get, except reimagined in glass, steel, and honed granite. I.M. Pei, whose family came from Suzhou and who returned late in his career to design this building, took the city's classic black-and-white Ming and Qing dynasty architecture and distilled it into sharp geometric lines and diamond-shaped skylights.
 
-The museum sits directly beside the Zhuozheng Yuan (Humble Administrator's Garden) and backs onto the old Prince Zhong's Mansion, so the setting does half the work before you've even seen an artifact.
+The museum sits directly beside the Zhuozheng Yuan (Humble Administrator's Garden) and includes the old Prince Zhong's Mansion, so the setting does half the work before you've even seen an artifact.
 
 ## What you'll actually see
 
@@ -71,7 +71,7 @@ Bring a few extra minutes just to sit by the courtyard water rather than moving 
 
 ## Getting there
 
-The museum sits at 204 Dongbei Jie in the Gusu District, in the historic core north of the Guanqian Street shopping area. It's a short walk from Suzhou's canal-lined old town, and most visitors combine it with the Humble Administrator's Garden and the Suzhou Museum's neighbor, the Prince Zhong's Mansion, all within a few minutes of each other on foot.
+The museum sits at 204 Dongbei Jie in the Gusu District, in the historic core north of the Guanqian Street shopping area. It's a short walk from Suzhou's canal-lined old town, and most visitors combine the museum and its old wing, the Prince Zhong's Mansion, with the Humble Administrator's Garden next door.
 
 By metro, take Line 6 to Zhuozhengyuan Subo station, which is named after the Humble Administrator's Garden and the museum and is only a few minutes away on foot. Beisita on Line 4 is about a 15-minute walk. If you take a taxi or rideshare from a hotel outside the old city, traffic on the narrow lanes near Pingjiang Road can slow things down.
 

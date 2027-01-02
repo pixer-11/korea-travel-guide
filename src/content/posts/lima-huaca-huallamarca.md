@@ -46,7 +46,7 @@ faq:
     a: Bosque El Olivar, a historic olive grove, is a few minutes' walk away. Huaca Pucllana, a much larger adobe complex in Miraflores, is a short taxi ride and makes a good second stop.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## A pyramid at a city intersection
@@ -59,9 +59,9 @@ The site is well known and consistently well rated, so don't expect to have it t
 
 ## Pan de Azúcar: the sugarloaf and its little bricks
 
-Older Limeños sometimes call the huaca Pan de Azúcar, or Sugarloaf, after the hacienda of that name on whose land it lay. The word "huaca" comes from Quechua and refers to a sacred place. In Lima it has become the everyday term for the hundreds of pre-Hispanic adobe mounds scattered through the city.
+Older Limeños sometimes call the huaca Pan de Azúcar, or Sugarloaf, after the conical shape the mound once had. The word "huaca" comes from Quechua and refers to a sacred place. In Lima it has become the everyday term for the hundreds of pre-Hispanic adobe mounds scattered through the city.
 
-Look closely at the walls. They're built from small, handmade adobe bricks, laid in courses that you can still pick out by eye. The platforms rise in tiers, and the ramp that takes you up the front follows the line of the original access.
+Look closely at the walls. They're built from small, handmade adobe bricks, laid in courses that you can still pick out by eye. The platforms rise in tiers, and the ramp that takes you up the front is modern, covering a large hollow left by quarrying.
 
 The huaca was a ceremonial platform first. Later it was used as a burial ground. Much of what you see today comes from a restoration in the late 1950s led by the Peruvian archaeologist Arturo Jiménez Borja. The rebuilding was heavy, and the clean, crisp edges are partly modern work. You're looking at an ancient building that has been substantially reconstructed, not a ruin left as it was found.
 

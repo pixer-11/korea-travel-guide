@@ -59,12 +59,12 @@ faq:
     a: Calci's small town centre is walkable from the monastery, and the Monti Pisani hills offer further walking or driving routes if you have your own transport.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 Most people come to Pisa for the Leaning Tower and never make it the extra eight kilometres east to Calci, which is exactly why the Certosa's courtyards feel so much bigger than the crowds inside them. The building itself is the first surprise: a Carthusian monastery founded in 1366 that the last monks left in 1972. Its cloisters, monks' cells and frescoed church are visited through the separate National Museum of the Charterhouse, while another part holds one of Italy's largest natural history collections.
 
-You enter through the monastery's grand baroque facade, past a formal garden laid out in geometric box hedges, before the route funnels you into room after room of taxidermy, minerals, fossils and skeletons assembled over more than four centuries by the Medici and Lorraine grand dukes.
+You enter through the monastery's grand baroque facade, past a formal garden laid out in geometric box hedges, before the route funnels you into room after room of taxidermy, minerals, fossils and skeletons.
 
 ## The whale skeletons are the reason to go
 

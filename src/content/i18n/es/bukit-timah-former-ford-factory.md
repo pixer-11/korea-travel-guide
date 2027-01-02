@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bukit-timah-former-ford-factory
-srcHash: 'a2a21223ddb3'
+srcHash: 'd0e9d7744984'
 title: 'Former Ford Factory: guía de viaje de Bukit Timah (4,5★)'
 description: 'El Former Ford Factory, en Bukit Timah, es el edificio art déco donde los británicos rindieron Singapur a Japón el 15 de febrero de 1942, hoy convertido en un museo compacto gestionado por el Archivo Nacional. 4,5★ (1.494 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Former Ford Factory, en Bukit Timah, es el edificio art déco donde los británicos rindieron Singapur a Japón el 15 de febrero de 1942, hoy convertido en un museo compacto gestionado por el Archivo Nacional. Abre de martes a domingo, de 9:00 a 17:30, salvo el primer día del Año Nuevo chino. Calcule entre 45 y 60 minutos para la visita. Pasa bastante desapercibido frente a la afluencia de la vecina reserva natural de Bukit Timah, así que las mañanas entre semana están casi vacías.
@@ -28,7 +28,7 @@ Vale la pena observar el propio edificio antes incluso de entrar: ventanas horiz
 
 ## Dentro de las salas
 
-Las exhibiciones avanzan de forma cronológica, desde la caída de Malasia hasta la rendición y los años de ocupación que siguieron. Encontrará grabaciones de historia oral, objetos domésticos de la época del racionamiento, carteles de propaganda y una reconstrucción de la sala donde se firmaron los documentos de rendición. Los paneles se apoyan en testimonios en primera persona de singapurenses que vivieron entre 1942 y 1945, lo que le da un registro más personal que el de un museo de historia bélica convencional.
+Las exhibiciones avanzan de forma cronológica, desde la caída de Malasia hasta la rendición y los años de ocupación que siguieron. Encontrará grabaciones de historia oral, objetos domésticos de la época del racionamiento, carteles de propaganda y la sala de juntas donde tuvo lugar la rendición, con una réplica de la mesa original. Los paneles se apoyan en testimonios en primera persona de singapurenses que vivieron entre 1942 y 1945, lo que le da un registro más personal que el de un museo de historia bélica convencional.
 
 - Calcule entre 45 y 60 minutos para un recorrido completo
 - Las salas tienen aire acondicionado y son mayormente interiores, algo útil en una tarde calurosa

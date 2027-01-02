@@ -63,7 +63,7 @@ faq:
     a: Spring, roughly March through May, is when the rose garden is in full bloom, though it's also the park's busiest season.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -74,7 +74,7 @@ The grounds split into two distinct moods. On one side, a formal Western-style g
 
 ## Getting there
 
-The park sits in Shilin District, on Zhongshan North Road Section 5, tucked down a lane near the Shilin Official Residence complex. The closest MRT stop is Shilin Station on the Red Line (Tamsui-Xinyi Line), and from there it's roughly a 10-minute walk.
+The park is the garden of the Shilin Official Residence, on Zhongshan North Road Section 5 in Shilin District. The closest MRT stop is Shilin Station on the Red Line (Tamsui-Xinyi Line), and from there it's roughly a 10-minute walk.
 
 Many visitors combine this with a trip to the nearby Taipei Fine Arts Museum or the Shilin Night Market, both within reasonable distance. If you're coming from central Taipei, factor in the walk or a quick taxi from the station rather than relying purely on foot traffic signs, which can be sparse.
 

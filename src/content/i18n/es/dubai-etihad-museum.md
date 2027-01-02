@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dubai-etihad-museum
-srcHash: 'a41ebe8cc5b5'
+srcHash: '182c1933eaee'
 title: 'Museo Etihad: guía de viaje de Dubái (4,6★)'
 description: 'El Museo Etihad se alza en la calle Jumeira, en el mismo lugar donde los padres fundadores de los Emiratos firmaron el acuerdo de unión de 1971, y su fachada blanca en forma de manuscrito ondulante merece verse incluso antes de entrar. 4,6★ (3.382 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo Etihad se alza en la calle Jumeira, en el mismo lugar donde los padres fundadores de los Emiratos firmaron el acuerdo de unión de 1971, y su fachada blanca en forma de manuscrito ondulante merece verse incluso antes de entrar. Reserva entre 60 y 90 minutos para las salas interactivas y luego recorre el pabellón exterior con los documentos originales conservados. Los fines de semana, el momento más tranquilo es entre las 10:00 y las 11:00, justo a la apertura.
@@ -18,7 +18,7 @@ faq:
     a: 'Sí: la Mezquita de Jumeirah y la playa de Jumeirah están muy cerca, lo que facilita organizar media jornada en torno a esta zona de Jumeira. También queda cerca J1 Beach, una hilera de restaurantes y clubes de playa en parte del antiguo paseo marítimo de La Mer.'
 ---
 
-Lo primero que llama la atención es la silueta del tejado. Siete pilares blancos y curvos se elevan del suelo como páginas atrapadas a medio pasar, cada uno en representación de uno de los siete emiratos que firmaron la unión en 1971. Ese gesto arquitectónico no es un simple adorno: es la razón de ser del edificio y marca el tono de todo lo que hay dentro.
+Lo primero que llama la atención es la silueta del tejado. El edificio tiene la forma de un manuscrito, y sus siete columnas están diseñadas para asemejarse a las plumas con las que se firmó la declaración de la unión en 1971. Ese gesto arquitectónico no es un simple adorno: es la razón de ser del edificio y marca el tono de todo lo que hay dentro.
 
 ## Por qué importa este lugar
 
@@ -53,7 +53,7 @@ Si puedes, compra la entrada por internet con antelación: te ahorras la cola en
 
 El código de vestimenta es informal-elegante; aquí no se aplica el mismo criterio estricto que en los lugares religiosos cercanos, pero la ropa recatada sigue siendo la opción más sensata en esta zona de Jumeira.
 
-El error más habitual entre quienes visitan el museo por primera vez es tratarlo como un complemento rápido de 20 minutos a la visita de la Mezquita de Jumeirah de al lado. Las salas son más densas de lo que sugiere el aspecto elegante del edificio, y ir con prisa significa perderse los documentos de archivo que, en realidad, justifican el precio de la entrada.
+El error más habitual entre quienes visitan el museo por primera vez es tratarlo como un complemento rápido de 20 minutos a la visita de la cercana Mezquita de Jumeirah. Las salas son más densas de lo que sugiere el aspecto elegante del edificio, y ir con prisa significa perderse los documentos de archivo que, en realidad, justifican el precio de la entrada.
 
 Como se trata de una parada muy conocida en la mayoría de los itinerarios por Dubái y no de un secreto local tranquilo, no esperes tener las salas para ti solo, salvo en esa franja temprana de los fines de semana. Hay visitas guiadas a horas fijas a lo largo del día; pregunta en el mostrador al llegar, ya que sumarte a una añade un contexto que difícilmente se obtiene leyendo solo los carteles.
 

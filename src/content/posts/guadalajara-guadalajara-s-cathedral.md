@@ -97,7 +97,7 @@ faq:
       and Mercado San Juan de Dios are at the far end of Plaza Tapatía.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Two yellow spires over Zona Centro
@@ -121,7 +121,7 @@ From there, the pedestrian Plaza Tapatía runs east to the Hospicio Cabañas. Or
 
 Step through the doors and the street noise drops away. The interior is lighter than the old stone facade suggests. White and gold neoclassical altars run down the side aisles, and the vaulted ceiling draws your eye along the nave toward the main altar.
 
-Look out for the glass case holding the relics of St. Innocent, the cathedral's best-known devotional object. A small cluster of worshippers usually stands in front of it.
+Look out for the glass case holding the mummified body of Santa Inocencia, a young girl. A small cluster of worshippers usually stands in front of it.
 
 Expect 20 to 30 minutes inside. Allow longer if you want to sit through part of a Mass.
 

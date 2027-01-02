@@ -87,7 +87,7 @@ Beyond the Spanish canon, the Prado's Flemish and Italian holdings (Bosch's "The
 
 The museum sits at Paseo del Prado, in the Retiro neighborhood, an easy walk from central Madrid. The closest metro stops are **Estación del Arte (Line 1)** to the south and **Banco de España (Line 2)** to the north, each about a 10-minute walk along Paseo del Prado. **Atocha (Lines 1 and Cercanías/AVE trains)** is roughly 10–15 minutes on foot to the south and convenient if arriving by train from the airport or other cities.
 
-Estación del Arte is on Metro Line 1. For Cercanías commuter trains, use Atocha. Several bus lines (9, 10, 14, 19, 27, 34, 37, 45) stop along Paseo del Prado directly outside. The main visitor entrance is the Jerónimos entrance on the east side, next to the modern glass extension designed by Rafael Moneo; the ticket offices are at the Goya entrance (Puerta de Goya), also on Calle Felipe IV.
+For Cercanías commuter trains, use Atocha. Several bus lines (9, 10, 14, 19, 27, 34, 37, 45) stop along Paseo del Prado directly outside. The main visitor entrance is the Jerónimos entrance on the east side, next to the modern glass extension designed by Rafael Moneo; the ticket offices are at the Goya entrance (Puerta de Goya), also on Calle Felipe IV.
 
 ## What to see
 

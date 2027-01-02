@@ -74,7 +74,7 @@ faq:
     a: Daisetsu Teitaro Suzuki was a Kanazawa-born scholar who introduced Zen Buddhism to Western audiences through his writing. The museum, designed by architect Yoshio Taniguchi, was built in his honor near his birthplace.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -89,7 +89,7 @@ The museum is split into three simple parts: the Learning Space, the Exhibition 
 
 The Learning Space holds a small library and video introduction to Suzuki's life and writing. The Exhibition Space displays his manuscripts, photographs, and personal items in low, even light. Neither takes long, maybe 20 minutes combined.
 
-The real destination is the Contemplative Space: a wooden platform beside the Water Mirror Garden, a still rectangular pool that reflects the sky and surrounding walls. There's a bench. People sit. Nobody talks much.
+The real destination is the Contemplative Space: a building that seems to float on the Water Mirror Garden, a shallow still pool that reflects the sky and surrounding walls. There's a bench. People sit. Nobody talks much.
 
 ## Getting there
 

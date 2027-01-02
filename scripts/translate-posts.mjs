@@ -35,7 +35,7 @@ import { faqInStep } from './lib/faq-in-step.mjs';
 import { dashBody, dashFields } from './lib/dash-prose.mjs';
 import { unstarFields } from './lib/stray-asterisks.mjs';
 import { solarEveFields } from './lib/new-years-eve.mjs';
-import { REGISTER } from './lib/register.mjs';
+import { REGISTER, wrongRegister, plainSentences } from './lib/register.mjs';
 import { localizeEnglishDates } from './lib/localize-dates.mjs';
 import { localizeClock } from './lib/localize-clock.mjs';
 import { flippedTimes } from './lib/clock-flip.mjs';
@@ -226,6 +226,7 @@ ${cityName ? `- This site calls ${data.region} "${cityName}" in ${langName}: use
 ` : ''}${data.oddLetters?.length ? `- A previous attempt wrote ${data.oddLetters.map((o) => `"${o.letter}" (in "${o.around}")`).join(', ')}, which ${langName} does not normally use. Where it is a slip for another letter, or a letter of the other script, write the right one; keep it only where it really is part of a name.
 ` : ''}${data.talkFeedback?.length ? `- A previous attempt argued with itself on the page (${data.talkFeedback.map((q) => `"${q}"`).join(', ')}). Settle it first and write only the final wording: no correction, no "the original says", no note.
 ` : ''}${data.clockFeedback?.length ? `- A previous attempt moved a clock time to the other half of the day: ${data.clockFeedback.map((f) => `"${f.said}" for "${f.english}"`).join(', ')}. "Weekend afternoons from 11am" still starts at 11 in the morning, whatever the words around it say. Write every time in the half of the day the source gives.
+` : ''}${data.toneFeedback?.length ? `- A previous attempt spoke in the plain style (${data.toneFeedback.map((q) => `"${q}"`).join(', ')}). The register named above holds for every sentence: the quick answer, the body, its bullet points and the FAQ answers.
 ` : ''}${data.ended ? `- This event has ALREADY TAKEN PLACE. The source is written as a record of what was announced; keep it that way.
   · TENSE: English can state a date without a tense ("The dates are September 3 and 4"), but Korean, Japanese and Chinese must choose one, and choosing the present makes a finished event read as upcoming. Write it as a record of what was announced, in the past — but say "scheduled" ONCE. Repeated ("was scheduled… was to be held… was planned…") it reads as a plan that fell through, and nothing says this one did.${ENDED_SCHEDULE[langName] ? `\n  · ${langName}: ${ENDED_SCHEDULE[langName]}` : ''}
   · But do NOT claim the event actually happened. "the schedule was" is right; "was held", "took place", "went ahead" are outcomes the source does not state.${data.tenseFeedback?.length ? `
@@ -587,6 +588,22 @@ async function translateOne(langCode, srcId, data, hash, attempt = 1, pre = null
       return translateOne(langCode, srcId, { ...data, clockFeedback: flipped.slice(0, 6) }, hash, attempt + 1);
     }
     console.log(`     ⚠ ${langCode}/${srcId} — clock times still read twelve hours off the English: ${list} (written)`);
+  }
+
+  // The plain style (한다체, である体). The four sister translators have refused it since
+  // 2026-12-25; this one, which writes the guides, only asked for the polite one and never
+  // looked. 113 guides of the summer stood in it until 2027-01-02, and one Japanese guide
+  // came out that way on 12-30. Asked about ONCE, by name, then kept: a guide in the wrong
+  // voice is better than an English page. A patch is not asked: it edits a page that was
+  // looked at when it was written.
+  const spoken = [out.quickAnswer, out.body, ...(Array.isArray(out.faq) ? out.faq.map((f) => f?.a) : [])].filter(Boolean).join('\n');
+  const tone = msg.patched ? null : wrongRegister(out.body, langCode) ?? wrongRegister(spoken, langCode);
+  if (tone) {
+    if (!data.toneFeedback && attempt < 3) {
+      console.log(`     ↻ ${langCode}/${srcId} — ${tone}, asking once more (attempt ${attempt + 1})`);
+      return translateOne(langCode, srcId, { ...data, toneFeedback: plainSentences(spoken, langCode).slice(0, 4) }, hash, attempt + 1);
+    }
+    console.log(`     ⚠ ${langCode}/${srcId} — still ${tone} (written)`);
   }
 
   // A ** that does not render. fixCjkBold (at write time, below) repairs the

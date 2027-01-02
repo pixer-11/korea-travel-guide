@@ -61,6 +61,11 @@ function proseLines(markdown) {
     .filter((l) => /[。.!?！？]/.test(l)); // a bullet without a full stop is a label
 }
 
+/** The plain-style sentences of a Markdown text themselves, so a retry can name them. */
+export function plainSentences(markdown, lang) {
+  return proseLines(markdown).flatMap((l) => rudeSentences(l, lang));
+}
+
 /** { plain, total, share } of a Markdown body, for Korean and Japanese; zeros for the rest. */
 export function plainShare(markdown, lang) {
   let plain = 0, total = 0;

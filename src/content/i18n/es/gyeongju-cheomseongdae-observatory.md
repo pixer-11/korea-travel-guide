@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gyeongju-cheomseongdae-observatory
-srcHash: '222e49db166a'
+srcHash: '4fb19795475b'
 title: 'Observatorio Cheomseongdae: guía de viaje de Gyeongju (4,5★)'
 description: 'El observatorio Cheomseongdae se encuentra en el distrito de Wolseong, en Gyeongju, dentro del parque llano que une el Parque Tumuli con los terrenos del Palacio Donggung y el estanque Wolji. 4,5★ (20.773 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El observatorio Cheomseongdae se encuentra en el distrito de Wolseong, en Gyeongju, dentro del parque llano que une el Parque Tumuli con los terrenos del Palacio Donggung y el estanque Wolji. Se trata de una torre de piedra baja y con forma de botella que se contempla desde fuera, sin poder subir a ella; lo mejor es verla a la apertura o justo después del atardecer, cuando se encienden los focos. Las mañanas de días laborables, entre las 9:00 y el mediodía, son el momento más tranquilo, mientras que las tardes de fin de semana a partir de la 1:00 p. m. reúnen a la mayor cantidad de gente.
@@ -20,7 +20,7 @@ faq:
 
 ## Qué se ve realmente
 
-El Cheomseongdae es una torre de piedra de poco más de nueve metros de altura, construida con unas 365 piedras apiladas en forma de botella que se va estrechando hacia una abertura cuadrada cerca de la cima. Las piedras representan los días del año. Se dice que las 27 hileras aluden a que la reina Seondeok, bajo cuyo reinado se construyó la torre en el siglo VII, fue la vigésima séptima gobernante de Silla.
+El Cheomseongdae es una torre de piedra de poco más de nueve metros de altura, construida con unas 365 piedras apiladas en forma de botella, con una abertura cuadrada en el lado sur, aproximadamente a media altura. Las piedras representan los días del año. Se dice que las 27 hileras aluden a que la reina Seondeok, bajo cuyo reinado se construyó la torre en el siglo VII, fue la vigésima séptima gobernante de Silla.
 
 Se trata de una de las estructuras astronómicas más antiguas que se conservan en Asia Oriental. No hay escalera para subir ni interior al que entrar: se contempla desde el césped que la rodea, y conviene caminar todo el perímetro para apreciar cómo la base se vuelve cuadrada antes de que se eleve el cuerpo cilíndrico.
 

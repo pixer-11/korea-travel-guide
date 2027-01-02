@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sun-moon-lake-formosan-aboriginal-culture-village
-srcHash: 'ce7693e2d8af'
+srcHash: '45c2c700593f'
 title: 'Formosan Aboriginal Culture Village: guía de viaje del Lago del Sol y la Luna'
 description: 'Formosan Aboriginal Culture Village es un parque temático en la ladera de la orilla sur del Lago del Sol y la Luna que combina un recorrido en teleférico, espectáculos de danza indígena y atracciones. 4.4★ (32,860 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Formosan Aboriginal Culture Village es un parque temático en la ladera de la orilla sur del Lago del Sol y la Luna que combina un recorrido en teleférico, espectáculos de danza indígena y atracciones. Dedícale entre 4 y 6 horas. Salvo que llegues justo a la hora de apertura o que el teleférico esté cerrado por mantenimiento, sube en el Sun Moon Lake Ropeway desde la entrada junto al lago. Consulta el horario de los espectáculos en la entrada del parque. Los días laborables son los más tranquilos; los fines de semana se llena a partir de las 11:00, así que conviene llegar a la apertura.
@@ -15,14 +15,14 @@ faq:
   - q: ¿Cuál es el horario de apertura?
     a: De 9:30 a 17:00 de lunes a viernes, y de 9:30 a 17:30 los sábados y domingos. La taquilla suele dejar de vender entradas a las 15:00 y el último acceso es a las 16:00. La víspera del Año Nuevo lunar, la venta de entradas termina a las 14:30 y el parque cierra a las 15:00. Es recomendable confirmar el horario vigente en la web oficial antes de la visita, ya que puede variar según la temporada.
   - q: ¿Qué no hay que perderse dentro del parque?
-    a: Los espectáculos de danza indígena en vivo y las nueve réplicas de viviendas tribales a lo largo del sendero son los puntos más destacados; conviene revisar el horario de los espectáculos en la entrada para no perderse ninguna función.
+    a: Los espectáculos de danza indígena en vivo y las nueve aldeas tribales reconstruidas son los puntos más destacados; conviene revisar el horario de los espectáculos en la entrada para no perderse ninguna función.
 ---
 
 ## Por qué visitarlo
 
 Al cruzar las puertas, uno se encuentra con algo más parecido a un pueblo de montaña que a un parque temático. Jardines escalonados trepan por la ladera en terrazas, fuentes de estilo europeo conviven de forma curiosa con casas tribales de techo de paja, y en algún punto por encima se desliza en silencio un teleférico que sobrevuela la copa de los árboles rumbo al lago.
 
-Es un lugar extraño y con muchas capas: mitad parque de atracciones, mitad museo vivo de los dieciséis pueblos indígenas reconocidos de Taiwán. Las atracciones mecánicas casi pasan a un segundo plano.
+Es un lugar extraño y con muchas capas: mitad parque de atracciones, mitad museo vivo de nueve de los pueblos indígenas de Taiwán. Las atracciones mecánicas casi pasan a un segundo plano.
 
 ## Cómo llegar y orientarse
 
@@ -32,12 +32,12 @@ También existe una entrada por carretera para quienes lleguen en coche o en aut
 
 ## Qué ver y hacer
 
-El parque se organiza, de forma un tanto libre, en tres zonas: el poblado cultural indígena, los jardines de estilo palacio europeo y el conjunto de atracciones mecánicas cerca de la cima.
+El parque se organiza, de forma un tanto libre, en tres zonas: el poblado cultural indígena, los jardines de estilo palacio europeo y el conjunto de atracciones mecánicas situado entre ambos.
 
 No hay que perderse los espectáculos en vivo, que son la razón por la que acude la mayoría de los visitantes. Bailarines de tribus como los ami, los paiwan y los rukai actúan con vestimenta tradicional, entre tambores, cánticos y momentos de participación del público que llenan el anfiteatro con rapidez.
 
 - Conviene revisar primero el tablón de horarios de los espectáculos, justo al entrar
-- A lo largo de un sendero se encuentran nueve réplicas a tamaño real de viviendas tribales, cada una con demostraciones de artesanía
+- En la ladera se asientan nueve aldeas tribales reconstruidas, cada una representativa de una comunidad distinta
 - La zona de atracciones cuenta con montañas rusas y una torre de caída libre, ideales para una dosis de adrenalina a media jornada
 - La fuente y las terrazas de rosas del Jardín del Palacio Europeo son un buen cierre, de ritmo más pausado
 
@@ -59,6 +59,6 @@ Se trata de una de las atracciones más visitadas de la región del Lago del Sol
 - Conviene dirigirse directamente al primer espectáculo indígena del día antes de que se llene el anfiteatro: los horarios se publican en la entrada y el espacio se ocupa rápido en cuanto llegan los autobuses turísticos
 - El pago se puede hacer con tarjeta o con las tarjetas de transporte taiwanesas EasyCard/iPass en la mayoría de los puestos, aunque llevar algo de efectivo ayuda en los puestos de comida más pequeños
 - Se recomienda calzado cerrado, no sandalias, ya que los caminos entre zonas, en plena ladera, tienen un desnivel real
-- El error más habitual entre quienes visitan el parque por primera vez es tratarlo como un simple parque de atracciones y saltarse el sendero de las casas tribales, que en realidad es su rasgo más distintivo
+- El error más habitual entre quienes visitan el parque por primera vez es tratarlo como un simple parque de atracciones y saltarse los poblados tribales, que en realidad son su rasgo más distintivo
 
 Conviene bajar en teleférico antes de que termine el servicio, a las 16:00 los días laborables o a las 16:30 los fines de semana y festivos. Es una manera más tranquila y llena de ambiente de terminar la visita, en lugar de enfrentarse a la cola de salida a la hora del cierre.

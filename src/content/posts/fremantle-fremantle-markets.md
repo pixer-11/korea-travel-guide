@@ -53,7 +53,7 @@ faq:
   - q: What days is Fremantle Markets open?
     a: It opens Friday, Saturday, Sunday and public holiday Mondays, 9am–6pm, and is closed the rest of the week. Public holidays can change the hours, so check the official site before you go.
   - q: How do I get to Fremantle Markets from Perth?
-    a: Take the Transperth Fremantle line to the end at Fremantle Station, then walk about 10 minutes down Market Street to the corner of South Terrace and Henderson Street. The free Fremantle CAT bus also runs nearby.
+    a: Take the Transperth Fremantle line to the end at Fremantle Station, then walk about 10 minutes down Market Street to the corner of South Terrace and Henderson Street.
   - q: How long should I spend at Fremantle Markets?
     a: One to two hours covers the craft hall and the produce and food stalls. Add half a day if you are also visiting Fremantle Prison and the Fishing Boat Harbour.
   - q: Do stalls at Fremantle Markets take cards?
@@ -79,7 +79,7 @@ What to look for:
 
 ## Getting to the corner of South Terrace
 
-The easiest way from Perth is the train. The Fremantle line ends at Fremantle Station, and from there you walk south along Market Street onto South Terrace in about 10 minutes. The free Fremantle CAT bus also loops past the area, which helps if you are coming back from the harbour.
+The easiest way from Perth is the train. The Fremantle line ends at Fremantle Station, and from there you walk south along Market Street onto South Terrace in about 10 minutes. The free Fremantle CAT bus you may still read about stopped running in 2023.
 
 Driving works, but Fremantle's weekend parking fills fast. Paid parking is spread across council car parks and street bays, with charges and limits posted on each meter. A ferry also runs between Perth's Barrack Street Jetty and Fremantle. Check the ferry operator's timetable before relying on it.
 

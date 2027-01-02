@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tiong-bahru-thian-hock-keng-temple
-srcHash: '78b7bac4a011'
+srcHash: '0276165f857a'
 title: 'Templo Thian Hock Keng: Guía de viaje de Tiong Bahru (4,5★)'
 description: 'El templo Thian Hock Keng se encuentra en Telok Ayer Street, a pocos minutos a pie de las estaciones de MRT Tanjong Pagar y Telok Ayer, y en realidad no está en Tiong Bahru propiamente dicho. 4,5★ (2.426 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El templo Thian Hock Keng se encuentra en Telok Ayer Street, a pocos minutos a pie de las estaciones de MRT Tanjong Pagar y Telok Ayer, y en realidad no está en Tiong Bahru propiamente dicho. Abre todos los días de 7:30 a 17:00 (última entrada a las 16:45) y la entrada es gratuita. Conviene ir un día de semana, o antes de las 9:00 los fines de semana, para ver las vigas talladas y los altares del patio sin grupos turísticos de por medio.
@@ -26,7 +26,7 @@ Esa es, precisamente, la razón de su ubicación: este trozo de tierra fue el pr
 
 El edificio actual data de la década de 1840 y sustituyó a una casa de culto más pequeña que ocupaba el mismo terreno. Los artesanos y los materiales llegaron desde el sur de China: columnas de granito, vigas de madera y tejas que viajaron como lastre en los barcos, ensamblados después por maestros albañiles y carpinteros locales sin utilizar un solo clavo.
 
-Si se mira hacia las crestas del tejado, pueden verse parejas de dragones flanqueando una perla llameante, junto con fénix y otras figuras guardianas realizadas con la técnica cerámica de fragmentos llamada jian nian. El salón principal está dedicado a Mazu, la Diosa del Mar, mientras que los salones laterales albergan a Guan Yin y a otras deidades traídas por distintos grupos de clanes.
+Si se mira hacia las crestas del tejado, pueden verse parejas de dragones flanqueando una perla llameante, junto con fénix y otras figuras guardianas realizadas con la técnica cerámica de fragmentos llamada jian nian. El salón principal está dedicado a Mazu, la Diosa del Mar; al fondo hay un santuario más pequeño dedicado a Guan Yin, y aquí también se venera a otras deidades.
 
 ## Leer el patio como si fuera un libro de cuentas
 

@@ -35,7 +35,7 @@ place:
 tags:
   - sai kung
   - museum
-quickAnswer: Sheung Yiu Folk Museum sits in Sai Kung Country Park in the New Territories, near Pak Tam Chung. It's a small, free-to-enter recreation of an 1800s Hakka walled village with original farming tools and household objects, best visited on a weekday morning when the site is nearly empty. Allow 30–45 minutes; it's closed on Tuesdays and opens 10am to 6pm from March to September and 10am to 5pm from October to February.
+quickAnswer: Sheung Yiu Folk Museum sits in Sai Kung Country Park in the New Territories, near Pak Tam Chung. It's a small, free-to-enter restored 1800s Hakka walled village with farming tools and household objects, best visited on a weekday morning when the site is nearly empty. Allow 30–45 minutes; it's closed on Tuesdays and opens 10am to 6pm from March to September and 10am to 5pm from October to February.
 faq:
   - q: Is Sheung Yiu Folk Museum on Lantau Island?
     a: No. It's in Sai Kung Country Park in the New Territories. If you specifically want Lantau, look at Tai O fishing village or the Big Buddha instead.
@@ -49,7 +49,7 @@ faq:
     a: It's generally quiet since it's not a major tourist draw, but weekday mornings right after the 10am opening are the calmest, especially compared to weekends when nearby hiking trails bring more foot traffic.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 Sheung Yiu Folk Museum is in Sai Kung Country Park, in the New Territories, near the Pak Tam Chung entrance to the park.

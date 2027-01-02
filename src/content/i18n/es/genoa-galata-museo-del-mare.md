@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: genoa-galata-museo-del-mare
-srcHash: '7d9ac424d038'
+srcHash: 'f82319d19082'
 title: 'Galata Museo del Mare: guía de viaje de Génova (4,5★)'
-description: 'El Galata Museo del Mare, en el casco antiguo del puerto de Génova, es el museo marítimo más grande de Italia: cinco plantas con galeras reconstruidas, un submarino real atracado y la historia de la emigración genovesa. 4,5★ (11.218 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'El Galata Museo del Mare, en el casco antiguo del puerto de Génova, es el museo marítimo más grande de Italia: cinco plantas con galeras reconstruidas, un submarino real atracado y la historia de la emigración genovesa. Abre a las 10:00, todos los días de abril a octubre y todos los días salvo los lunes de noviembre a marzo. Conviene reservar entre dos y tres horas para la visita e ir justo a la apertura entre semana para evitar la aglomeración de los fines de semana entre las 12:00 y las 18:00. En verano conviene reservar la entrada online, ya que recibe muchísimas visitas durante todo el año.'
+description: 'El Galata Museo del Mare, en el casco antiguo del puerto de Génova, es el museo marítimo más grande de Italia: cinco plantas con una galera reconstruida a tamaño real, un submarino real atracado y la historia de la emigración genovesa. 4,5★ (11.218 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: 'El Galata Museo del Mare, en el casco antiguo del puerto de Génova, es el museo marítimo más grande de Italia: cinco plantas con una galera reconstruida a tamaño real, un submarino real atracado y la historia de la emigración genovesa. Abre a las 10:00, todos los días de abril a octubre y todos los días salvo los lunes de noviembre a marzo. Conviene reservar entre dos y tres horas para la visita e ir justo a la apertura entre semana para evitar la aglomeración de los fines de semana entre las 12:00 y las 18:00. En verano conviene reservar la entrada online, ya que recibe muchísimas visitas durante todo el año.'
 faq:
   - q: ¿Cuánto tiempo hay que dedicar al Galata Museo del Mare?
     a: Conviene reservar dos horas solo para las plantas del museo, y cerca de tres si se añaden el submarino atracado y la exposición sobre la emigración, en la que los visitantes suelen entretenerse más.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué este museo y no otro en Génova
 
-El Galata Museo del Mare se encuentra en la Calata Ansaldo De Mari, dentro del antiguo edificio de los astilleros Galata, en el Porto Antico. Es el museo marítimo más grande del Mediterráneo, y lo demuestra con creces: galeras reconstruidas a tamaño real que se recorren de verdad, no simples maquetas tras una vitrina.
+El Galata Museo del Mare se encuentra en la Calata Ansaldo De Mari, dentro del antiguo edificio de los astilleros Galata, en el Porto Antico. Es el museo marítimo más grande del Mediterráneo, y lo demuestra con creces: una galera genovesa reconstruida a tamaño real, no simples maquetas tras una vitrina.
 
 Con la entrada combinada también se puede visitar un submarino real de la Marina italiana de la época de la Guerra Fría, el S518 Nazario Sauro, atracado en el muelle exterior. Se desciende hasta el interior del casco, pasando junto al periscopio y el compartimento de torpedos. Solo esta parte ya lleva entre 20 y 30 minutos.
 

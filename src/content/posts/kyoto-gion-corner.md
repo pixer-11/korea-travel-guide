@@ -52,7 +52,7 @@ faq:
     a: Kennin-ji temple sits at the southern end of Hanamikoji. Yasaka Shrine is at the eastern end of Shijo-dori. The Shirakawa canal and Pontocho alley are both within easy walking distance for dinner after the show.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Seven arts before dinner
@@ -95,7 +95,7 @@ The street outside is part of the evening, so it pays to arrive the way the neig
 - **Check the day and time.** Shows start at 6:00 and 7:00 PM, and seats are reserved.
 - **Leave maiko in the street alone.** Geiko and maiko walking along Hanamikoji are on their way to work. Don't block their path, touch their kimono or crowd them for photos.
 - **Stay out of private lanes.** Signs in Gion ban photography in the narrow side alleys, which are privately owned, and the district has fined people who ignore them.
-- **Ask before filming inside.** Photography rules can change between segments, so follow what the staff announce at the start.
+- **Don't film inside unless the staff say you can.** Taking photos during the show has reportedly been banned since it moved to this small theatre in 2023, so keep your phone away unless the staff say otherwise.
 
 Most of the teahouses along the street don't take walk-ins. Look at the lanterns and noren curtains from outside.
 

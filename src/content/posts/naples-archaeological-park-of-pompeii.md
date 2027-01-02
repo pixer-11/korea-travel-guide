@@ -60,7 +60,7 @@ faq:
   - q: Can I visit Pompeii and Herculaneum in one day?
     a: Yes, both are on the Circumvesuviana line, but they're each large sites. Pairing them in one day means moving briskly and possibly skipping some minor buildings at each.
 aiGenerated: true
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -85,7 +85,7 @@ The site is vast (about 66 hectares, of which roughly two-thirds have been excav
 - **Amphitheatre**: one of the oldest surviving Roman amphitheatres, older than the Colosseum, used for gladiator games.
 - **Terme Stabiane** and the **Forum Baths**: public bathing complexes showing Roman engineering for heating water and floors.
 - **Garden of the Fugitives** and the **plaster body casts**: haunting casts made from voids left by victims, showing the final positions of people caught in the eruption.
-- **Villa of the Mysteries**, just outside Porta Marina near the train stop, famous for its Dionysiac frieze.
+- **Villa of the Mysteries**, outside the Herculaneum Gate at the site's northwest edge, famous for its Dionysiac frieze.
 
 Give yourself a minimum of three to four hours; serious history travelers often spend a full day, especially if pairing a visit with the smaller sites of Herculaneum or Oplontis (Torre Annunziata), both reachable on the same Circumvesuviana line.
 

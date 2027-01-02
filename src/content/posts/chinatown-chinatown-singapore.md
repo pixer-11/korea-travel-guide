@@ -81,7 +81,7 @@ Telok Ayer MRT (Downtown Line) is the better exit if you're heading straight for
 
 This is a very popular market district, so don't expect a quiet find. Weekday mornings right after the 10am opening are calmest, before tour groups and lunch-hour office crowds arrive.
 
-Evenings bring the district's other identity: the hawker stalls along Smith Street (Chinatown Food Street) light up and the temples glow against the shophouse facades, but foot traffic peaks then too.
+Evenings bring the district's other identity: the temples glow against the shophouse facades, but foot traffic peaks then too.
 
 Weekends are busiest across the board, especially Trengganu and Pagoda Streets, where the covered market lanes narrow and fill fast.
 

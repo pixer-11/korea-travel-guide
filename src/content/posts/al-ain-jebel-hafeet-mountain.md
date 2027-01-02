@@ -55,7 +55,7 @@ updatedDate: '2027-01-02'
 
 ## Why Jebel Hafeet is worth the drive
 
-You feel it before you see it: the flat, beige sprawl of Al Ain suddenly interrupted by a limestone massif jutting more than 1,200 metres out of the desert floor. Jebel Hafeet straddles the border between the UAE and Oman, and it's one of the few places in this part of the country where the land actually goes up.
+You feel it before you see it: the flat, beige sprawl of Al Ain suddenly interrupted by a limestone massif jutting about 900 metres out of the desert floor. Jebel Hafeet straddles the border between the UAE and Oman, and it's one of the few places in this part of the country where the land actually goes up.
 
 There's no ticket booth, no turnstile. You just point your car at the mountain and start climbing.
 

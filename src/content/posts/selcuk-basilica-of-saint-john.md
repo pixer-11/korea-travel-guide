@@ -36,7 +36,7 @@ place:
 tags:
   - selcuk
   - viewpoint
-quickAnswer: The Basilica of Saint John in Selcuk sits on Ayasuluk Hill above the town center, open daily from 8am. In winter it closes at 6pm, with last entry at 5:30pm, and in summer it stays open later. Give it 45–60 minutes to walk the ruined nave and climb toward the fortress views. It pairs easily with Ephesus and the Isa Bey Mosque below, both a short walk or drive away.
+quickAnswer: The Basilica of Saint John in Selcuk sits on Ayasuluk Hill above the town center, open daily from 8am. In winter it closes at 6pm, with last entry at 5:30pm, and in summer it stays open later. Give it 45–60 minutes to walk the ruined nave and climb toward the fortress views. It pairs easily with Ephesus, a short drive away, and the Isa Bey Mosque, a short walk below.
 faq:
   - q: How much time do I need at the Basilica of Saint John?
     a: Plan on 45 to 60 minutes, or longer if you also climb to the fortress walls above the nave.

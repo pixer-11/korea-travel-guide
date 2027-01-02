@@ -42,6 +42,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-02'
+updatedDate: '2027-01-02'
 ---
 This is not a marathon you run past scenery. You run through it: past sandstone causeways, moat water, and tree roots that have been growing over stone since the 12th century, with thousands of other runners doing the same thing at dawn.
 
@@ -55,7 +56,7 @@ Organizers pitch it as a charity event, with past editions raising money for lan
 
 ## Getting to the start line
 
-Siem Reap International Airport sits a short drive from both the town center and the Angkor park entrance, and is the arrival point for nearly everyone flying in for race weekend. Most runners base themselves in Siem Reap town, then travel out to the park for the race itself.
+Siem Reap Angkor International Airport is about 50 km from town, roughly an hour by road, and it's the arrival point for nearly everyone flying in for race weekend. Most runners base themselves in Siem Reap town, then travel out to the park for the race itself.
 
 The Angkor Archaeological Park entrance is a few kilometers north of town, and race organizers typically route buses or shuttles to the start on event morning given the road closures involved. Tuk-tuks are hard to find at the last minute on race mornings, so runners staying centrally usually leave their guesthouses well before the start time.
 

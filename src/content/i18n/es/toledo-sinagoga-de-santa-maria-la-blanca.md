@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toledo-sinagoga-de-santa-maria-la-blanca
-srcHash: '062d3f34a2a3'
+srcHash: '81a457f18000'
 title: 'Sinagoga de Santa María La Blanca: Guía de viaje de Toledo'
 description: 'La Sinagoga de Santa María La Blanca se encuentra en la calle de los Reyes Católicos, en la antigua judería de Toledo, y abre a las 10:00. 4,0★ (7.449 reseñas): opiniones de los visitantes, horarios y consejos prácticos.'
 quickAnswer: La Sinagoga de Santa María La Blanca se encuentra en la calle de los Reyes Católicos, en la antigua judería de Toledo, y abre a las 10:00. Cierra a las 18:45 del 1 de marzo al 15 de octubre y a las 17:45 del 16 de octubre al 28 de febrero. Al tratarse de un monumento muy visitado, conviene ir entre las 10:00 y las 11:00, la hora más tranquila tanto entre semana como los fines de semana, y evitar las aglomeraciones de los fines de semana a partir de las 13:00. Con 20 o 30 minutos basta, ya que se trata de una sola sala y no de un complejo con múltiples estancias.
@@ -44,7 +44,7 @@ Se encuentra a poca distancia a pie de la Sinagoga del Tránsito y del museo del
 
 ## Cómo interpretar el espacio sin necesidad de guía
 
-No queda mobiliario sinagogal, ni arca ni galería de mujeres que ver: el edificio fue despojado de estos elementos y reconsagrado hace siglos, así que conviene abordarlo como una parada arquitectónica y no como un templo en activo. Por lo general se permite fotografiar el interior sin flash, aunque conviene hablar en voz baja, ya que sigue tratándose de un espacio consagrado.
+No queda mobiliario sinagogal, ni arca ni galería de mujeres que ver: el edificio fue despojado de estos elementos y reconsagrado hace siglos, así que conviene abordarlo como una parada arquitectónica y no como un templo en activo. Por lo general se permite fotografiar el interior sin flash, aunque conviene hablar en voz baja.
 
 El acceso es mediante entrada en la puerta y, dado el volumen de visitantes, llevar cambio exacto o la tarjeta a mano agiliza el trámite. Como toda la visita transcurre en una única sala abierta, no existe un recorrido fijo: conviene recorrer primero toda su longitud para hacerse una idea de las proporciones y luego volver por las naves laterales para observar de cerca las tallas de los capiteles, que varían más de lo que parece a primera vista.
 

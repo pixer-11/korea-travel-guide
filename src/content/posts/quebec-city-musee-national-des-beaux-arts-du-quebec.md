@@ -67,19 +67,19 @@ faq:
   - q: How do I get there from Old Quebec?
     a: Leave the walled city through Porte Saint-Louis and walk west along Grande Allée past the Parliament building. It takes about 20 minutes. RTC buses also run along Grande Allée and René-Lévesque Boulevard.
   - q: How long should I spend at the museum?
-    a: Two to three hours lets you cover the Lassonde, Morisset and Baillairgé pavilions, including the preserved prison cells and a major temporary exhibition.
+    a: Two to three hours lets you cover all four pavilions, including the preserved prison cells and a major temporary exhibition.
   - q: What is there to do nearby?
     a: The Plains of Abraham and a Martello tower are right behind the museum. The Jardin Jeanne-d'Arc is a few minutes' walk east, and Avenue Cartier, with its cafés and the Halles Cartier market, is a short walk north.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Four buildings, one ticket
 
 From Grande Allée, the museum looks like a stack of glass boxes. That's the Pierre Lassonde Pavilion. Behind it, set back in the park, are two much older stone buildings. Visitors often expect one building and find a small campus instead.
 
-There are three main pavilions, plus a central hall that ties them together:
+There are four pavilions, tied together by a central hall. The newest, the Espace Riopelle, opened in October 2026 and is devoted to Jean-Paul Riopelle. The other three:
 
 - **Pierre Lassonde Pavilion**: the contemporary wing on the street, opened in 2016 and designed by OMA with Provencher_Roy. Its glass volumes are stacked and cantilevered one over the next.
 - **Gérard Morisset Pavilion**: the original 1933 museum, a neoclassical stone building facing the Plains of Abraham.
@@ -89,7 +89,7 @@ Every wing is on the same visit. Plan two to three hours if you want to see all 
 
 ## The prison wing
 
-Of the three buildings, this one has the oddest backstory. The Charles Baillairgé Pavilion was Quebec City's jail for about a century before the museum took it over. A section of the old cells has been kept, so you can step out of a gallery and into a narrow cell corridor.
+Of all the buildings, this one has the oddest backstory. The Charles Baillairgé Pavilion was Quebec City's jail for about a century before the museum took it over. A section of the old cells has been kept, so you can step out of a gallery and into a narrow cell corridor.
 
 The building is named for its architect. It sits in the park beside the Morisset Pavilion, so from some of the windows you look straight out onto open lawn. The contrast between the bare corridor and the green outside is the reason to linger here.
 

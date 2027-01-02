@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: new-york-balthazar
-srcHash: '2443001d6908'
+srcHash: '107b909c95d2'
 title: 巴尔萨扎:纽约美食指南
 description: 巴尔萨扎(Balthazar)位于苏荷区(SoHo)Spring St 80号，是纽约最经典的巴黎式小酒馆——红色皮质卡座、黄铜栏杆、生蚝吧台、法式牛排薯条，还有一整天营业的面包柜台。
 quickAnswer: 巴尔萨扎(Balthazar)位于苏荷区(SoHo)Spring St 80号，是纽约最经典的巴黎式小酒馆——红色皮质卡座、黄铜栏杆、生蚝吧台、法式牛排薯条，还有一整天营业的面包柜台。工作日营业时间为早上8点到午夜(周末从早上9点开始),周末下午2点到6点是人最多的时段，想图个清静的话，不如选工作日早上或者晚些时候再去。
@@ -26,7 +26,7 @@ faq:
 
 ## 交通指南
 
-餐厅位于Spring Street 80号，正处在苏荷区(SoHo)和诺利塔(Nolita)的交界地带，离Crosby Street只有一个街区。最近的地铁站是6号线的Spring Street站，往东步行两分钟即到;N/R/W线的Prince Street站步行约六分钟，如果想顺便去百老汇(Broadway)购物区逛逛，从这一站过去更方便。
+餐厅位于苏荷区(SoHo)的Spring Street 80号，在百老汇(Broadway)和Crosby Street之间。最近的地铁站是6号线的Spring Street站，往东步行两分钟即到;N/R/W线的Prince Street站步行约六分钟，如果想顺便去百老汇(Broadway)购物区逛逛，从这一站过去更方便。
 
 铸铁建筑立面、鲍威里街(Bowery)上的新美术馆(New Museum),以及Crosby街和Elizabeth街上的精品店都在步行范围内，不必专程跑一趟，顺路把苏荷区逛个遍就行。
 

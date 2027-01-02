@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fremantle-esplanade-park
-srcHash: 'f24172fcefa1'
+srcHash: 'c554a770ded3'
 title: 'Esplanade Park: guía de viaje de Fremantle (4.5★)'
 description: 'En Marine Terrace, entre el centro de Fremantle y Fishing Boat Harbour, Esplanade Park ofrece una gran explanada de césped a la sombra de altos pinos de la isla Norfolk, además de una noria panorámica, un parque infantil y una cafetería. 4.5★ (2,729 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En Marine Terrace, entre el centro de Fremantle y Fishing Boat Harbour, Esplanade Park ofrece una gran explanada de césped a la sombra de altos pinos de la isla Norfolk, además de una noria panorámica, un parque infantil y una cafetería. El parque está abierto las 24 horas. Basta con dedicarle una hora, aunque conviene reservar más tiempo si se combina la visita con Bathers Beach y el puerto.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Dónde se encuentra exactamente Esplanade Park en Fremantle?
     a: En Marine Terrace, Fremantle WA 6160, entre el West End de la ciudad y Fishing Boat Harbour. Bathers Beach y la Round House quedan a pocos minutos a pie.
   - q: ¿Cómo se llega desde Perth?
-    a: Lo más cómodo es tomar el tren hasta la estación de Fremantle, final de la línea, y caminar hacia el sur atravesando el centro durante unos 10–15 minutos. Otra opción son los autobuses gratuitos CAT de Fremantle, que recorren el centro en circuito.
+    a: Lo más cómodo es tomar el tren hasta la estación de Fremantle, final de la línea, y caminar hacia el sur atravesando el centro durante unos 10–15 minutos.
   - q: ¿El parque abre por la noche?
     a: El parque en sí está abierto de día y de noche. La noria, la cafetería y el parque infantil tienen sus propios horarios, por lo que conviene consultarlos aparte.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -29,7 +29,6 @@ Se trata de uno de los espacios abiertos de Fremantle con más reseñas: es muy 
 El parque da a Marine Terrace, en el lado del antiguo West End de Fremantle que mira al mar.
 
 - **En tren:** desde la estación de Fremantle, final de la línea que viene de Perth, hay un paseo de unos 10–15 minutos hacia el sur cruzando el centro.
-- **En autobús gratuito:** los autobuses CAT de Fremantle recorren el centro sin coste alguno. Las rutas y paradas vigentes pueden consultarse en Transperth.
 - **En coche:** el Ayuntamiento de Fremantle gestiona aparcamiento de pago en los alrededores de Marine Terrace. Las tarifas y los límites de tiempo figuran en las señales y los parquímetros.
 - **A pie desde la zona de cafés:** el Cappuccino Strip de South Terrace queda a pocas manzanas hacia el interior.
 

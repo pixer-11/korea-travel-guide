@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-taipei-shilin-residence-park
-srcHash: '1a41bbf20dfb'
+srcHash: '9e8032a0efac'
 title: 'Parque de la Residencia de Shilin: guía de viaje de Taipéi (4.7★)'
 description: En el distrito de Shilin, en Taipéi, el Parque de la Residencia de Shilin abre todos los días de 8am a 6pm y la entrada a sus jardines es gratuita. Con una valoración de 4.7★ (1,609 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: El Parque de la Residencia de Shilin (Shilin Residence Park) se encuentra en el distrito de Shilin, en Taipéi. Abre a diario de 8am a 6pm y no se paga por entrar a los jardines. Los momentos más tranquilos son las mañanas entre semana, justo después de la apertura, antes de que lleguen los grupos turísticos y las excursiones escolares. Para recorrer con calma el jardín chino, el occidental y la antigua residencia, conviene reservar entre 45 y 90 minutos. La casa abre a las 9:30am de martes a domingo y cierra los lunes.
@@ -26,7 +26,7 @@ El recinto ofrece dos ambientes muy distintos. A un lado se extiende un jardín 
 
 ## Cómo llegar
 
-El parque está en el distrito de Shilin, al fondo de un callejón de la sección 5 de la avenida Zhongshan Norte (Zhongshan North Road Section 5), muy cerca del complejo de la Residencia Oficial de Shilin. La parada de metro más próxima es la estación Shilin, en la línea roja (Tamsui-Xinyi), y desde allí hay unos 10 minutos a pie.
+El parque es el jardín de la Residencia Oficial de Shilin, en la sección 5 de la avenida Zhongshan Norte (Zhongshan North Road Section 5), en el distrito de Shilin. La parada de metro más próxima es la estación Shilin, en la línea roja (Tamsui-Xinyi), y desde allí hay unos 10 minutos a pie.
 
 Muchos viajeros aprovechan para visitar también el cercano Museo de Bellas Artes de Taipéi (Taipei Fine Arts Museum) o el mercado nocturno de Shilin, ambos a una distancia razonable. Si viene desde el centro de Taipéi, tenga prevista la caminata o un taxi rápido desde la estación, porque las señales para peatones escasean y no conviene fiarse solo de ellas.
 

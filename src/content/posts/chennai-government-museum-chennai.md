@@ -72,14 +72,14 @@ faq:
     a: Yes, the bronze gallery alone is considered one of the best collections of Chola-era bronzes anywhere, and it pairs easily with a stop at nearby Egmore's colonial-era railway station architecture.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
 You come here for the bronzes. The Government Museum's Chola-era bronze gallery is one of the finest collections of South Indian metal casting anywhere, and the Nataraja figures alone are worth the trip.
 
-Beyond the bronzes, the complex sprawls across red-and-yellow colonial buildings dating to the 1850s, connected by covered walkways and shaded courtyards. Inside, the collections lurch from Amaravati limestone reliefs to stuffed tigers to Egyptian mummies, a genuinely odd mix that rewards slow wandering rather than a checklist visit.
+Beyond the bronzes, the complex sprawls across red-and-yellow colonial buildings, many of them added between 1864 and 1890, connected by covered walkways and shaded courtyards. Inside, the collections lurch from Amaravati limestone reliefs to stuffed tigers to Egyptian mummies, a genuinely odd mix that rewards slow wandering rather than a checklist visit.
 
 ## Getting there
 

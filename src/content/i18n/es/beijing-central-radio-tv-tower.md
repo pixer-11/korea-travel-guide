@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: beijing-central-radio-tv-tower
-srcHash: 'f3697b3ed99a'
+srcHash: '33812ca6ae0f'
 title: 'Torre Central de Radio y Televisión: guía de viaje de Pekín (4.1★)'
 description: 'En el distrito de Haidian, junto a la Tercera Ronda Oeste y frente al parque Yuyuantan, se alza la Torre Central de Radio y Televisión de Pekín. 4.1★ (129 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el distrito de Haidian, junto a la Tercera Ronda Oeste de Pekín y justo enfrente del parque Yuyuantan, se alza la Torre Central de Radio y Televisión. Cuenta con un restaurante giratorio y con un mirador al aire libre desde el que se domina toda la ciudad. Conviene subir un día despejado, a ser posible cuando el viento del norte haya limpiado el aire, y reservar entre 1.5 y 2 horas para la visita.
+quickAnswer: En el distrito de Haidian, junto a la Tercera Ronda Oeste de Pekín y justo enfrente del parque Yuyuantan, se alza la Torre Central de Radio y Televisión. Cuenta con un restaurante giratorio y con un mirador al aire libre desde el que se domina toda la ciudad. Conviene subir un día despejado, a ser posible cuando el viento del norte haya limpiado el aire, y reservar alrededor de una hora, o entre 1.5 y 2 horas si se come en el restaurante giratorio.
 faq:
   - q: ¿Cómo se llega en metro a la Torre Central de Radio y Televisión?
     a: 'Tome la línea 1 o la 10 hasta Gongzhufen. La torre está a unos 1,4 km al norte de la estación, por la Tercera Ronda Oeste: vaya a pie o en autobús hasta la parada Hangtianqiao Sur (航天桥南), cerca de la entrada. En taxi o Didi, indicando 西三环中路11号, le dejarán justo en la base.'
@@ -39,7 +39,7 @@ Incluso en verano conviene llevar algo de abrigo, porque arriba siempre hace má
 
 ## Comer mientras gira la ciudad
 
-El restaurante gira despacio, de modo que durante una comida se contempla la ciudad desde todos sus ángulos sin moverse de la silla. Es la principal razón por la que algunos visitantes se quedan más de media hora. Lo mejor es plantearlo como una comida larga y sin prisas con vistas, y contar con precios de hotel, no con un almuerzo económico.
+El restaurante gira despacio, de modo que durante una comida se contempla la ciudad desde todos sus ángulos sin moverse de la silla. Es la principal razón por la que algunos visitantes se quedan más de una hora. Lo mejor es plantearlo como una comida larga y sin prisas con vistas, y contar con precios de hotel, no con un almuerzo económico.
 
 Quien prefiera ahorrarse el restaurante tendrá de sobra con el mirador. Con restaurante, la visita lleva entre 1.5 y 2 horas; sin él, alrededor de una hora.
 

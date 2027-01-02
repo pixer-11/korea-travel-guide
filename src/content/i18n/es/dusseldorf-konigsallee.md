@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dusseldorf-konigsallee
-srcHash: 'f1373efcffcc'
+srcHash: '852b7c330dca'
 title: 'Königsallee: guía de viaje de Düsseldorf (4.6★)'
 description: La Königsallee, conocida como la «Kö», es el gran bulevar comercial del centro de Düsseldorf. Con 4.6★ (3,348 reseñas), le contamos qué opinan los visitantes, los horarios y consejos útiles.
 quickAnswer: La Königsallee, o «Kö», es el bulevar de las compras en pleno centro de Düsseldorf. Desde el Hofgarten se extiende hacia el sur, en dirección a la Graf-Adolf-Platz, a lo largo de aproximadamente un kilómetro, y la recorre por el medio un canal flanqueado de árboles. Lo más práctico es llegar en U-Bahn a Heinrich-Heine-Allee o a Steinstraße/Königsallee. Recorrer el canal de punta a punta lleva unos 30 minutos. El domingo conviene reservarlo para pasear, ya que la mayoría de las tiendas cierran.
@@ -20,7 +20,7 @@ faq:
 
 ## Dos orillas y un canal
 
-El agua divide la Kö en dos. Por el centro del bulevar discurre en línea recta el Stadtgraben, vestigio del antiguo foso que rodeaba la ciudad. Lo bordean hileras de árboles centenarios y lo atraviesan pequeños puentes de piedra.
+El agua divide la Kö en dos. Por el centro del bulevar discurre en línea recta el Stadtgraben, excavado entre 1802 y 1804 donde antes se alzaban las antiguas fortificaciones. Lo bordean hileras de árboles centenarios y lo atraviesan pequeños puentes de piedra.
 
 Cada lado tiene su propio carácter. En la orilla este se concentran las grandes casas de moda y joyería, cuyos escaparates han convertido la calle en imagen de postal. La orilla oeste, en cambio, la ocupan sobre todo bancos, oficinas y entradas de hoteles, de modo que sus aceras resultan más tranquilas.
 

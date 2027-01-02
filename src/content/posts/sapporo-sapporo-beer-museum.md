@@ -61,7 +61,7 @@ aiGenerated: true
 draft: false
 updatedDate: '2027-01-02'
 ---
-This is where Japanese beer actually started, and the building makes no attempt to hide its age. The Sapporo Beer Museum occupies a former sugar-then-beer factory dating to 1890, all dark red brick and iron trusses, on the northeast edge of central Sapporo in Higashi Ward.
+The building makes no attempt to hide its age. The Sapporo Beer Museum occupies a former sugar-then-beer factory dating to 1890, all dark red brick and iron trusses, on the northeast edge of central Sapporo in Higashi Ward.
 
 You come here for the story more than for museum-shop polish. Exhibits trace Hokkaido's German-influenced brewing history through vintage equipment, old posters, and copper kettles too large to photograph in one frame. Labels are in Japanese and English, and a self-guided ticket lets you wander at your own pace.
 

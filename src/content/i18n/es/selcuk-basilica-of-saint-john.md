@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: selcuk-basilica-of-saint-john
-srcHash: 'cc92245d704b'
+srcHash: 'd451614d0dce'
 title: 'Basílica de San Juan: Guía de Viaje de Selçuk (4,7★)'
 description: 'La Basílica de San Juan en Selçuk se alza sobre la colina de Ayasuluk, encima del centro del pueblo, y abre a diario a las 8:00. 4,7★ (3.198 reseñas): lo que dicen los visitantes, horarios y consejos prácticos.'
-quickAnswer: La Basílica de San Juan en Selçuk se alza sobre la colina de Ayasuluk, encima del centro del pueblo, y abre a diario a las 8:00. En invierno cierra a las 18:00, con última entrada a las 17:30, y en verano cierra más tarde. Conviene reservar entre 45 y 60 minutos para recorrer la nave en ruinas y subir hacia las vistas de la fortaleza. Se combina fácilmente con Éfeso y con la Mezquita de Isa Bey, ambos a poca distancia a pie o en coche.
+quickAnswer: La Basílica de San Juan en Selçuk se alza sobre la colina de Ayasuluk, encima del centro del pueblo, y abre a diario a las 8:00. En invierno cierra a las 18:00, con última entrada a las 17:30, y en verano cierra más tarde. Conviene reservar entre 45 y 60 minutos para recorrer la nave en ruinas y subir hacia las vistas de la fortaleza. Se combina fácilmente con Éfeso, a poca distancia en coche, y con la Mezquita de Isa Bey, más abajo, a un corto paseo.
 faq:
   - q: ¿Cuánto tiempo necesito para visitar la Basílica de San Juan?
     a: Calcule entre 45 y 60 minutos, o más si además sube hasta las murallas de la fortaleza sobre la nave.

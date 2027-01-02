@@ -53,7 +53,7 @@ faq:
   - q: How do I get to Shiroi Koibito Park without a car?
     a: Ride the Tozai subway line to Miyanosawa Station (its western terminus), then walk west for about 7 minutes to the park entrance.
   - q: How much time should I budget for a visit?
-    a: Plan on 1.5 to 2 hours for the museum, factory-viewing corridor, and gift shop; families doing the cookie workshop and garden train often spend closer to 3 hours.
+    a: Plan on 1.5 to 2 hours for the museum, factory-viewing corridor, and gift shop; families doing the cookie workshop often spend closer to 3 hours.
   - q: Is there an admission fee?
     a: Yes, the museum and factory tour require paid admission (the garden and shop areas are generally free to enter), but check Ishiya's official website for current prices before you go, as they change periodically.
   - q: What's the best time of year to visit?
@@ -79,9 +79,9 @@ Drivers can use the on-site parking lot, though spaces fill up on weekends and d
 
 ## What to see and do
 
-The self-guided tour winds through several themed rooms: a factory-viewing corridor where you can watch Shiroi Koibito cookies actually being wrapped and packed on the production line, a "Chocolate Academy" hall tracing cacao's journey from Mesoamerica to Europe, and rooms of European antiques Ishiya's founder collected, ornate cocoa pots, tin toys, and mechanical music boxes. Kids gravitate toward the miniature garden train that loops around the property and the hands-on cookie-decorating workshop, where visitors can pipe chocolate onto their own biscuit to take home (reservations recommended, as slots are limited).
+The self-guided tour winds through several themed rooms: a factory-viewing corridor where you can watch Shiroi Koibito cookies actually being wrapped and packed on the production line, a "Chocolate Academy" hall tracing cacao's journey from Mesoamerica to Europe, and rooms of European antiques Ishiya's founder collected, ornate cocoa pots, tin toys, and mechanical music boxes. Kids gravitate toward the hands-on cookie-decorating workshop, where visitors can pipe chocolate onto their own biscuit to take home (reservations recommended, as slots are limited).
 
-Photographers should budget time outside for the mock-Tudor clock tower and the surrounding rose garden, which is especially photogenic in June and July. Plan on 90 minutes to two hours to cover the museum, workshop and gift shop without rushing. Families with young children often stretch this to three hours given the train ride and outdoor grounds.
+Photographers should budget time outside for the mock-Tudor clock tower and the surrounding rose garden, which is especially photogenic in June and July. Plan on 90 minutes to two hours to cover the museum, workshop and gift shop without rushing. Families with young children often stretch this to three hours given the outdoor grounds.
 
 The attached café serves baked cheesecake and soft-serve made with the same white chocolate as the signature cookie, and it's worth eating there rather than saving your appetite, since the treats are made fresh on-site rather than shipped in. The gift shop sells factory-fresh Shiroi Koibito tins, along with park-exclusive flavors and seasonal packaging not sold elsewhere.
 

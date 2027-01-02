@@ -47,7 +47,7 @@ updatedDate: '2027-01-02'
 
 ## Why go
 
-The French Quarter, or "Vieux Carré," is the original footprint of New Orleans, laid out by French engineers in 1718 and rebuilt largely in Spanish colonial style after fires in 1788 and 1794, which is why the ironwork balconies and courtyards feel more Havana or Seville than Paris. It's dense with 300 years of layered history: Creole townhouses, hidden carriageway courtyards, and a street grid that still follows the original French plan.
+The French Quarter, or "Vieux Carré," is the original footprint of New Orleans, laid out by a French royal engineer in 1721 and rebuilt largely in Spanish colonial style after fires in 1788 and 1794, which is why the ironwork balconies and courtyards feel more Havana or Seville than Paris. It's dense with 300 years of layered history: Creole townhouses, hidden carriageway courtyards, and a street grid that still follows the original French plan.
 
 Most visitors only see Bourbon Street's bar strip, which is a fraction of what's here. The hidden gem angle is a few blocks in any direction from Bourbon: quiet residential lanes, working artist studios, and architecture nobody photographs for Instagram.
 

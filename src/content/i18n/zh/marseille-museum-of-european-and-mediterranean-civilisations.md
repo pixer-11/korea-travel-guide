@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: marseille-museum-of-european-and-mediterranean-civilisations
-srcHash: '8a48df89c934'
+srcHash: '04e59b09d177'
 title: 欧洲与地中海文明博物馆（MuCEM）：马赛旅行指南
 description: 从老港（Vieux-Port）一侧的入口进入J4广场，前往MuCEM（Musée des Civilisations de l'Europe et de la Méditerranée，欧洲与地中海文明博物馆），建议选在傍晚时分前往。无论平日还是周末，这都是一天中最清静的时段。评分4.4星（24,943条评论）。本文汇总游客评价、开放时间及实用建议。
 quickAnswer: 前往老港（Vieux-Port）一侧入口进入J4广场，即可抵达MuCEM（Musée des Civilisations de l'Europe et de la Méditerranée，欧洲与地中海文明博物馆）。建议把游览时间安排在傍晚时分。无论平日还是周末，这都是一天中最清静的时段。周末人流高峰集中在上午11点到下午6点，如果只能在这个时间段来，务必在开馆时刻就到场。建议预留两到三个小时，参观常设展厅，再走过步道桥前往圣让堡（Fort Saint-Jean）。
@@ -24,7 +24,7 @@ faq:
 
 ## 为什么值得一去
 
-MuCEM于2013年马赛担任欧洲文化之都那一年开馆，是法国第一座完全聚焦地中海文明的国立博物馆，视野不止于法国，而是整个地中海盆地：北非、黎凡特、南欧，三千年的贸易、迁徙、宗教与饮食都被浓缩进了这一栋建筑里。展览《*Méditerranées*》探讨了人们如何描绘和理解地中海。
+MuCEM于2013年马赛担任欧洲文化之都那一年开馆，是一座以欧洲与地中海文明为主题的法国国立博物馆。视野不止于法国，而是整个地中海盆地：北非、黎凡特和南欧，数百年的贸易、迁徙、宗教与饮食都被浓缩进了这一栋建筑里。展览《*Méditerranées*》探讨了人们如何描绘和理解地中海。
 
 楼上的临时展览通常更犀利、也更贴近当代议题，近年的主题涵盖移民、时尚以及民众起义等。
 

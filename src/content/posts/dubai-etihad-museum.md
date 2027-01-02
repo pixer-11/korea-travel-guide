@@ -69,10 +69,10 @@ faq:
     a: Yes, the Jumeirah Mosque and Jumeirah Beach are both close by, making it easy to build a half-day around this part of Jumeira. J1 Beach, a row of restaurants and beach clubs on part of the old La Mer waterfront, is also nearby.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-02'
 ---
 
-You spot the roofline before anything else. Seven curved white pillars rise out of the ground like pages caught mid-turn, each representing one of the seven emirates that signed the union in 1971. That structural gesture isn't decoration. It's the whole point of the building, and it sets the tone for what's inside.
+You spot the roofline before anything else. The building is shaped like a manuscript, and its seven columns are designed to resemble the pens used to sign the declaration of the union in 1971. That structural gesture isn't decoration. It's the whole point of the building, and it sets the tone for what's inside.
 
 ## Why this spot matters
 
@@ -107,7 +107,7 @@ Buy your ticket online in advance if you can, it saves a queue at the counter an
 
 Dress is smart-casual; there's no strict dress code enforced here the way there is at religious sites nearby, but modest clothing is still the sensible default in this part of Jumeira.
 
-The mistake most first-time visitors make is treating this as a quick 20-minute add-on to a Jumeirah Mosque visit next door. The galleries are denser than the building's sleek exterior suggests, and rushing means missing the archival documents that make the place worth the entry fee in the first place.
+The mistake most first-time visitors make is treating this as a quick 20-minute add-on to a Jumeirah Mosque visit nearby. The galleries are denser than the building's sleek exterior suggests, and rushing means missing the archival documents that make the place worth the entry fee in the first place.
 
 Since it's a well-known stop on most Dubai itineraries rather than a quiet local secret, don't expect to have galleries to yourself except in that early weekend window. Guided tours run at set times through the day. Ask at the desk when you arrive, since joining one adds context you'd otherwise miss reading labels alone.
 

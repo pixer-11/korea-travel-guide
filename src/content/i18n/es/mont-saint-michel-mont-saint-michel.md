@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: mont-saint-michel-mont-saint-michel
-srcHash: '5a54ecc730fa'
+srcHash: '1a91d79e3b98'
 title: 'Mont Saint-Michel: Guía de viaje (4.7★)'
 description: 'La abadía del Mont Saint-Michel abre de 9:30 a 18:00 de septiembre a abril y de 9:00 a 19:00 de mayo a agosto. Las mareas altas pueden impedir el acceso al pueblo. 4.7★ (124.976 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'La abadía del Mont Saint-Michel abre de 9:30 a 18:00 de septiembre a abril y de 9:00 a 19:00 de mayo a agosto. Las mareas altas pueden impedir el acceso al pueblo. Ve justo a la apertura para evitar las mayores aglomeraciones en la Grande Rue y consulta las tablas de mareas antes de ir. La última entrada a la abadía es una hora antes del cierre. Es un lugar muy popular, así que espera encontrar bastante gente durante todo el año. Reserva al menos medio día: una hora para subir a la abadía, más si te detienes en las murallas o presencias cómo sube la marea en la bahía.'
 faq:
   - q: ¿Cómo se llega al Mont Saint-Michel?
-    a: En coche o autobús hasta el aparcamiento de tierra firme, y luego en la lanzadera gratuita (unos 12 minutos) o caminando por la calzada (30-40 minutos). La estación de tren más cercana es la de Pontorson, a 9 km, desde donde salen autobuses hacia el Mont.
+    a: En coche o autobús hasta el aparcamiento de tierra firme, y luego en la lanzadera gratuita (unos 12 minutos) o caminando por el puente (30-40 minutos). La estación de tren más cercana es la de Pontorson, a 9 km, desde donde salen autobuses hacia el Mont.
   - q: ¿Cuál es el horario de apertura?
     a: La abadía abre de 9:30 a 18:00 del 1 de septiembre al 30 de abril y de 9:00 a 19:00 del 2 de mayo al 31 de agosto. La última entrada es una hora antes del cierre y la abadía cierra el 1 de enero, el 1 de mayo y el 25 de diciembre.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
@@ -26,7 +26,7 @@ La abadía que corona la isla data del siglo XI, con una estructura románica en
 
 ## Cómo llegar
 
-No se puede entrar en coche hasta el Mont. Se aparca en tierra firme, en un gran aparcamiento situado a 2,7 kilómetros, y se termina el trayecto en la lanzadera gratuita o a pie por la calzada.
+No se puede entrar en coche hasta el Mont. Se aparca en tierra firme, en un gran aparcamiento situado a 2,7 kilómetros, y se termina el trayecto en la lanzadera gratuita o a pie por el puente.
 
 El paseo desde el aparcamiento dura entre 30 y 40 minutos y ofrece la clásica revelación gradual de la isla, que va creciendo a medida que te acercas. Las lanzaderas tardan unos 12 minutos y circulan de 8:30 a 22:00 en temporada baja, de 7:30 a 23:00 en temporada media y alta y de 7:00 a 1:00 de la madrugada en julio y agosto. El transporte nocturno se solicita por teléfono. La estación de tren más cercana es la de Pontorson, a 9 km, desde donde salen autobuses hacia el Mont.
 

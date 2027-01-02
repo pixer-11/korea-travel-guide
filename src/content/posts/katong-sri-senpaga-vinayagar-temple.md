@@ -72,10 +72,10 @@ faq:
     a: Dress modestly with shoulders and knees covered, remove your shoes at the entrance, and move around the sanctum in a clockwise direction.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
-Turn off Joo Chiat Road onto Ceylon Road and the temple's tower rises above a row of low shophouses, five tiers of plaster figures stacked in bright reds, blues and golds. It looks almost too tall for the street it sits on. This is Sri Senpaga Vinayagar, a Ganesha temple that has stood on this site since the 1850s, rebuilt and repainted over generations but still following the same Chola-style layout as the original.
+Turn off Joo Chiat Road onto Ceylon Road and the temple's tower rises above a row of low shophouses, five tiers of plaster figures stacked in bright reds, blues and golds. It looks almost too tall for the street it sits on. This is Sri Senpaga Vinayagar, a Ganesha temple that has stood on this site since the 1850s, when it began as a modest attap-roofed shelter, and has been rebuilt since.
 
 ## What you're looking at
 

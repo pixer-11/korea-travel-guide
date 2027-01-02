@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: las-vegas-the-mob-museum
-srcHash: '474f77745b3e'
+srcHash: 'a9bb92b08439'
 title: 'El Mob Museum: guía de viaje de Las Vegas (4.7★)'
 description: 'El Mob Museum se encuentra en un antiguo tribunal federal de 1933 en 300 Stewart Ave, en el centro de Las Vegas, a pocos minutos a pie de Fremont Street. 4.7★ (20,541 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Mob Museum se encuentra en un antiguo tribunal federal de 1933 en 300 Stewart Ave, en el centro de Las Vegas, a pocos minutos a pie de Fremont Street. Dedícale entre dos y tres horas, llega justo cuando abren las puertas para evitar las multitudes de los autobuses turísticos, y ten en cuenta que los fines de semana se llena rápido entre las 11am y las 7pm. Es una de las atracciones mejor valoradas de la ciudad de forma constante, así que reserva las entradas con horario fijo en línea antes de tu visita.
@@ -36,7 +36,7 @@ Existe estacionamiento con parquímetro cerca, pero el garaje propio del museo, 
 
 ## Qué ver y hacer
 
-Planea al menos entre dos y tres horas; los aficionados a la historia suelen extenderlo a cuatro. No te apresures en la sección de la planta baja sobre los orígenes del crimen organizado: es el hilo conductor de todo lo que verás arriba. Busca la sala recreada de escuchas telefónicas, la propia sala de las audiencias de Kefauver, y la exhibición sobre cómo el dinero de la mafia financió y desvió silenciosamente fondos de los primeros casinos del Strip, algo que cambia la perspectiva de lo que verás esa misma noche en Fremont Street o en el Strip.
+Planea al menos entre dos y tres horas; los aficionados a la historia suelen extenderlo a cuatro. No te apresures en el tercer piso, donde empieza el recorrido. Desde ahí, la ruta va bajando al segundo piso y a la planta baja. Busca la sala recreada de escuchas telefónicas, la propia sala de las audiencias de Kefauver, y la exhibición sobre cómo el dinero de la mafia financió y desvió silenciosamente fondos de los primeros casinos del Strip, algo que cambia la perspectiva de lo que verás esa misma noche en Fremont Street o en el Strip.
 
 El Mob Bar de la azotea (abierto al público incluso sin entrada al museo) sirve cócteles al estilo de la Ley Seca y es una buena manera de relajarse después de las exhibiciones más sombrías sobre las redadas federales y la violencia mafiosa.
 

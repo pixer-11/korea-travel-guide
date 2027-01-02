@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bordeaux-miroir-d-eau
-srcHash: 'e5eebedf325f'
+srcHash: '2ea4e7024131'
 title: 'Miroir d''eau: Guía de viaje de Burdeos'
 description: El Miroir d'eau es el espejo de agua poco profundo de la Place de la Bourse, justo en el paseo del Garona en Burdeos. Es gratuito y está al aire libre. Funciona de 10:00 a 22:00, salvo durante la pausa invernal de noviembre a abril, y el mejor momento para visitarlo es alrededor de la puesta de sol.
 quickAnswer: El Miroir d'eau es el espejo de agua poco profundo de la Place de la Bourse, justo en el paseo del Garona en Burdeos. Es gratuito y está al aire libre. Funciona de 10:00 a 22:00, salvo durante la pausa invernal de noviembre a abril, y el mejor momento para visitarlo es alrededor de la puesta de sol. Calcula entre 20 y 40 minutos, ponte sandalias que no te importe mojar y combínalo con un paseo por el Quai Richelieu.
@@ -26,7 +26,7 @@ Se construyó en 2006, como parte de la remodelación más amplia del paseo fluv
 
 ## Lo que realmente verás
 
-En un día despejado, el reflejo es casi perfecto: el cielo, la fachada de piedra y quien esté de pie en el agua en ese momento, recortado contra su propia imagen duplicada. En una tarde tranquila, cuando los visitantes de un día ya se han marchado, la superficie se vuelve de un dorado fundido con la puesta de sol. Entonces comienza el ciclo de niebla: unos chorros liberan una bruma que se enrosca a la altura del tobillo, envuelve las piernas de la gente y se desplaza hacia el río antes de que el estanque se vuelva a llenar.
+En un día despejado, el reflejo es casi perfecto: el cielo, la fachada de piedra y quien esté de pie en el agua en ese momento, recortado contra su propia imagen duplicada. En una tarde tranquila, cuando los visitantes de un día ya se han marchado, la superficie se vuelve de un dorado fundido con la puesta de sol. Entonces comienza el ciclo de niebla: unos chorros liberan una bruma que puede elevarse hasta los 2 metros y se desplaza hacia el río antes de que el estanque se vuelva a llenar.
 
 Es el tipo de escena que queda muy bien en fotos porque realmente cambia en cada fase del ciclo: primero cristal, luego nube y después cristal otra vez.
 

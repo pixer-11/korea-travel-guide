@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-angeles-el-pueblo-de-los-angeles-historical-monument
-srcHash: '6d4cb292ae24'
+srcHash: 'c687ff7ee589'
 title: 'Monumento Histórico El Pueblo de Los Ángeles: Guía de viaje de Los Ángeles'
 description: El Monumento Histórico El Pueblo de Los Ángeles es el lugar de nacimiento de la ciudad, con sus 18 hectáreas ancladas por los puestos de mercado de la calle Olvera (Olvera Street), a solo unos pasos de Union Station en el centro de Los Ángeles. 4.5★ (1,536 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: El Monumento Histórico El Pueblo de Los Ángeles es el lugar de nacimiento de la ciudad, con sus 18 hectáreas ancladas por los puestos de mercado de la calle Olvera (Olvera Street), a solo unos pasos de Union Station en el centro de Los Ángeles. La calle Olvera abre todos los días, normalmente a partir de las 9am, y es gratuito recorrerla; los museos suelen tener horarios más cortos, de martes a domingo. Ve un día de semana entre las 8am y las 9am, antes de que abran la mayoría de las tiendas, para disfrutar de los caminos de ladrillo casi vacíos, y evita las multitudes de mediodía a noche los fines de semana.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Aquí es donde realmente comenzó Los Ángeles. En 1781, cuarenta y cuatro colonos fundaron un pueblo a orillas del río Los Ángeles, y la plaza que trazaron entonces sigue siendo hoy el corazón del monumento.
+Aquí es donde realmente comenzó Los Ángeles. En 1781, cuarenta y cuatro colonos fundaron aquí un pueblo junto al río Los Ángeles. Tras una inundación en 1815, se reconstruyó más lejos del río, alrededor de la plaza que sigue siendo hoy el corazón del monumento.
 
 Vienes por la historia en capas, no por una sola foto de postal. Edificios de adobe del siglo XIX conviven con un mercado mexicano, un sitio del patrimonio chino-estadounidense y un antiguo cuartel de bomberos convertido en museo, todo a pocos minutos a pie.
 
@@ -38,7 +38,7 @@ Empieza en la Old Plaza misma, un claro circular de ladrillo con sombra gracias 
 - **Avila Adobe**: la casa más antigua que sobrevive en Los Ángeles, construida en 1818, hoy un pequeño museo gratuito que se recorre en diez minutos (cerrado de 12:30pm a 1pm desde diciembre de 2026 hasta julio de 2027)
 - **Plaza Firehouse No. 1**: un cuartel de bomberos de 1884 con equipo de época en exhibición (con la misma pausa de mediodía)
 - **Museo Chino-Americano (Chinese American Museum)**: ubicado en el último edificio que queda del Chinatown original de Los Ángeles
-- **Iglesia de la Plaza (La Placita)**: una parroquia católica activa que data de 1861 y todavía celebra misa diaria
+- **Iglesia de la Plaza (La Placita)**: una parroquia católica activa fundada en 1814, en una iglesia construida en 1861, que todavía celebra misa diaria
 
 Reserva entre 90 minutos y dos horas para ver la plaza, recorrer la calle Olvera y visitar dos o tres de los pequeños museos.
 

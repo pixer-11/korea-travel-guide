@@ -63,7 +63,7 @@ faq:
   - q: How long should I spend there?
     a: Allow 1.5–2 hours for the museum. Add another 1–2 hours for the Hanging Church, Abu Serga and Ben Ezra Synagogue nearby.
   - q: What should I not miss?
-    a: The Nag Hammadi codices, the al-Mudil Psalter, the carved stone from the Bawit and Saqqara monasteries, and the woven Coptic textiles.
+    a: The al-Mudil Psalter, the carved stone from the Bawit and Saqqara monasteries, and the woven Coptic textiles.
 aiGenerated: true
 draft: false
 updatedDate: '2027-01-02'
@@ -71,7 +71,7 @@ updatedDate: '2027-01-02'
 
 ## Through the gate on Mari Gerges
 
-The museum fills a 1908 building tucked against the Roman walls of Babylon Fortress. Its founder, Marcus Simaika, gathered pieces from Coptic churches and monasteries. He also salvaged woodwork from old Cairo houses, so the building is part of the display: carved mashrabiya screens filter the light, and painted wooden ceilings run overhead.
+The museum, which opened in 1910, is tucked against the Roman walls of Babylon Fortress. Its founder, Marcus Simaika, gathered pieces from Coptic churches and monasteries. He also salvaged woodwork from old Cairo houses, so the building is part of the display: carved mashrabiya screens filter the light, and painted wooden ceilings run overhead.
 
 Between the two wings is a planted courtyard with benches. It is the obvious place to sit down halfway through. Hold onto your ticket while you are in there.
 
@@ -79,13 +79,12 @@ Between the two wings is a planted courtyard with benches. It is the obvious pla
 
 The galleries move roughly in date order, from late Roman Egypt into the Islamic period. Some stone pieces still have Pharaonic and Greek motifs, carved within a century or two of the first crosses. Pieces to find:
 
-- **Nag Hammadi codices**: leather-bound Gnostic texts found in Upper Egypt in 1945, among the museum's best-known holdings.
 - **The Psalter from al-Mudil**: a complete early book of Psalms in Coptic, found in a girl's grave.
 - **Stone friezes from Bawit and Saqqara**: carved niches and capitals from the monasteries of Apa Apollo and Apa Jeremiah.
 - **Coptic textiles**: woven tunic panels and roundels with dancers, birds and vines.
 - **Icons and carved wooden doors**: many taken from Old Cairo churches you can visit next door.
 
-The labels are in English and Arabic but brief. Background reading beforehand helps you get more from the visit.
+The museum also keeps the Nag Hammadi codices, the Gnostic texts found in Upper Egypt in 1945, but its manuscript library is open only to specialist researchers, so don't count on seeing them. The labels are in English and Arabic but brief. Background reading beforehand helps you get more from the visit.
 
 ## Timing and the walk around it
 

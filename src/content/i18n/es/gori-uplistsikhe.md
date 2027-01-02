@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gori-uplistsikhe
-srcHash: '1cbb04988d42'
+srcHash: '85f435677789'
 title: 'Uplistsije: guía de viaje desde Gori (4.7★)'
 description: 'Sobre el río Mtkvari, a unos 10–15 km al este de Gori (Georgia), se alza Uplistsije, una ciudad excavada en la roca y uno de los yacimientos arqueológicos más conocidos del país. 4.7★ (12,415 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Uplistsije es una ciudad troglodita excavada en la roca sobre el río Mtkvari, a unos 10–15 km al este de Gori (Georgia), y figura entre los yacimientos arqueológicos más conocidos del país. El organismo de patrimonio que gestiona el yacimiento publica un horario de 10am a 5pm todos los días excepto los lunes. En verano suele permanecer abierto hasta alrededor de las 7pm, así que compruebe el horario antes de planear una visita en lunes o a última hora. Calcule entre 1.5 y 2 horas de visita y procure llegar poco después de la apertura para adelantarse a las furgonetas de excursiones que vienen de Tiflis.
@@ -54,7 +54,7 @@ Se puede recorrer a pie. Es estrecho y empinado, en algunos tramos hay poca luz 
 
 ## Lo que cuenta la roca: el abandono
 
-La decadencia de Uplistsije fue gradual. Cuando el cristianismo se asentó, Mtsjeta y más tarde Tiflis asumieron su función, y la ciudad perdió su importancia religiosa. Resurgió después como parada comercial en las rutas que cruzaban el Cáucaso, hasta que las invasiones mongolas del siglo XIII la devastaron y ya nunca se recuperó.
+La decadencia de Uplistsije fue gradual. Cuando el cristianismo se asentó, Mtsjeta y más tarde Tiflis asumieron su función, y la ciudad perdió su importancia religiosa. Resurgió después como parada comercial en las rutas que cruzaban el Cáucaso, hasta que las incursiones mongolas la devastaron y ya nunca se recuperó.
 
 Los terremotos y siglos de viento hicieron el resto. Por eso tantas estancias han perdido la pared frontal y los techos parecen abiertos al cielo. Las ruinas que se ven hoy son lo que quedó tras el abandono, no el aspecto que tenía la ciudad cuando estaba habitada.
 

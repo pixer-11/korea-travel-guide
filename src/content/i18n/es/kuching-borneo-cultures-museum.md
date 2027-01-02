@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: kuching-borneo-cultures-museum
-srcHash: 'b896e6fdfa32'
+srcHash: 'b0f6d9c04fc7'
 title: 'Museo de las Culturas de Borneo: guía de viaje de Kuching (4.7★)'
-description: 'El Museo de las Culturas de Borneo, en Jalan Tun Abang Haji Openg, en el centro de Kuching, es uno de los museos mejor logrados de Malasia: cinco amplias plantas dedicadas a las culturas indígenas, la fauna y la arqueología de Sarawak. 4.7★ (4.853 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El Museo de las Culturas de Borneo, en Jalan Tun Abang Haji Openg, en el centro de Kuching, es uno de los museos mejor logrados de Malasia: cinco amplias plantas dedicadas a las culturas indígenas, la fauna y la arqueología de Sarawak. Conviene ir entre semana, entre las 9:00 y las 10:00, para evitar las aglomeraciones, y reservar al menos dos o tres horas para la visita. Abre todos los días, aunque cierra un poco antes los fines de semana (16:30 frente a las 16:45 entre semana).'
+description: 'El Museo de las Culturas de Borneo, en Jalan Tun Abang Haji Openg, en el centro de Kuching, es uno de los museos mejor logrados de Malasia: cuatro plantas de exposiciones dedicadas a las culturas indígenas, la fauna y la arqueología de Sarawak. 4.7★ (4.853 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: 'El Museo de las Culturas de Borneo, en Jalan Tun Abang Haji Openg, en el centro de Kuching, es uno de los museos mejor logrados de Malasia: cuatro plantas de exposiciones dedicadas a las culturas indígenas, la fauna y la arqueología de Sarawak. Conviene ir entre semana, entre las 9:00 y las 10:00, para evitar las aglomeraciones, y reservar al menos dos o tres horas para la visita. Abre todos los días, aunque cierra un poco antes los fines de semana (16:30 frente a las 16:45 entre semana).'
 faq:
   - q: ¿Cuánto tiempo hay que dedicar al Museo de las Culturas de Borneo?
-    a: Como mínimo, hay que reservar entre dos y tres horas. Con cinco plantas completas y exposiciones muy densas, los más entusiastas suelen pasar cuatro horas o más.
+    a: Como mínimo, hay que reservar entre dos y tres horas. Con cuatro plantas de exposiciones muy densas, los más entusiastas suelen pasar cuatro horas o más.
   - q: ¿Cuál es el momento con menos gente para visitarlo?
     a: Entre semana, de 9:00 a 10:00, justo a la apertura, es siempre el momento más tranquilo. Conviene evitar las tardes de fin de semana, de 12:00 a 16:00, que es cuando hay más afluencia.
   - q: ¿Cuál es el horario de apertura?
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué merece la pena
 
-Se entra pensando que es un museo regional más y se sale habiendo pasado media jornada dentro. El Museo de las Culturas de Borneo abrió en 2022 como buque insignia del renovado complejo museístico de Kuching, y su escala sorprende a quien lo visita por primera vez: cinco plantas que, según se dice, lo convierten en uno de los espacios museísticos más grandes de Malasia.
+Se entra pensando que es un museo regional más y se sale habiendo pasado media jornada dentro. El Museo de las Culturas de Borneo abrió en 2022 como buque insignia del renovado complejo museístico de Kuching, y su escala sorprende a quien lo visita por primera vez: cinco plantas, cuatro de ellas dedicadas a exposiciones, en uno de los museos que pasan por ser los más grandes de Malasia.
 
 El propio edificio marca el tono de la visita. Rampas amplias y atrios acristalados conectan las plantas, y desde ellos se puede ver hacia abajo, hacia las salas repletas de tallas de casas comunales (longhouses), efigies de cálao y vitrinas con herramientas prehistóricas.
 
@@ -46,7 +46,7 @@ Desde puntos más alejados, lo más sencillo es pedir un Grab (la aplicación re
 
 El museo abre de lunes a viernes de 9:00 a 16:45, y los sábados y domingos el horario es ligeramente más corto, de 9:30 a 16:30. Conviene tener presente ese cierre anticipado del fin de semana: no es buena idea llegar un sábado a las 15:30 esperando disfrutar de una visita tranquila de dos horas.
 
-Las mañanas entre semana, en concreto de 9:00 a 10:00, son con diferencia el momento más tranquilo. Si es posible elegir un día laborable en lugar del fin de semana, conviene hacerlo: el tramo de mayor afluencia son las tardes de fin de semana, entre las 12:00 y las 16:00, cuando los grupos turísticos y las familias se concentran en las salas de la planta baja y hacen cola para las entradas.
+Las mañanas entre semana, en concreto de 9:00 a 10:00, son con diferencia el momento más tranquilo. Si es posible elegir un día laborable en lugar del fin de semana, conviene hacerlo: el tramo de mayor afluencia son las tardes de fin de semana, entre las 12:00 y las 16:00, cuando los grupos turísticos y las familias se concentran en las salas inferiores y hacen cola para las entradas.
 
 Conviene reservar al menos entre dos y tres horas. Los aficionados a la historia o a los textiles pueden perder fácilmente media jornada aquí dentro.
 

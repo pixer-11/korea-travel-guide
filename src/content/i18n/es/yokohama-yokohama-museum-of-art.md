@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: yokohama-yokohama-museum-of-art
-srcHash: '393b418a30a1'
+srcHash: '9ecab3c19640'
 title: 'Museo de Arte de Yokohama: guía de viaje (4.2★)'
 description: 'A pocos minutos a pie de las estaciones de Minatomirai y Sakuragicho, el Museo de Arte de Yokohama ocupa un llamativo edificio de Kenzo Tange en el barrio de Minatomirai y reúne una colección que va de Matisse y Picasso al arte japonés contemporáneo. 4.2★ (3,277 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A pocos minutos a pie de las estaciones de Minatomirai y Sakuragicho, en pleno barrio de Minatomirai, el Museo de Arte de Yokohama combina un llamativo edificio de Kenzo Tange con una colección que abarca desde Matisse y Picasso hasta el arte japonés contemporáneo. La mayor afluencia se concentra los fines de semana entre las 11am y las 5pm. Si su agenda lo permite, vaya en la última hora antes del cierre, la franja más tranquila (5pm–6pm), para recorrerlo con calma. Reserve entre 1.5 y 2 horas para la visita. Antes de ir, compruebe el horario vigente y el precio de las entradas a las exposiciones temporales, ya que ambos cambian con cada muestra.
@@ -34,7 +34,7 @@ Los dos trayectos son llanos y fáciles de seguir aunque sea su primera visita. 
 
 Merece la pena mirar hacia arriba tanto como a las obras. El gran vestíbulo, con su lucernario abovedado y sus columnatas de piedra, crea por sí solo un ambiente de sobria solemnidad poco habitual en los museos contemporáneos. El recorrido empieza con los maestros modernos occidentales y continúa con la pintura japonesa de estilo Nihonga y Yoga para terminar en la fotografía. Esta última es uno de los puntos fuertes de la colección, ya que Yokohama fue uno de los primeros puertos de Japón abiertos al comercio exterior.
 
-Fíjese en cómo el museo aprovecha esa historia, con piezas que evocan la apertura del puerto en el siglo XIX junto a instalaciones contemporáneas mucho más recientes. Las salas de la planta baja acogen exposiciones temporales que se renuevan con frecuencia, a menudo con grandes préstamos de otras instituciones. Por eso, lo que puede verse además de la colección principal va cambiando a lo largo del año.
+Fíjese en cómo el museo aprovecha esa historia, con piezas que evocan la apertura del puerto en el siglo XIX junto a instalaciones contemporáneas mucho más recientes. Las exposiciones temporales se renuevan con frecuencia, a menudo con grandes préstamos de otras instituciones. Por eso, lo que puede verse además de la colección principal va cambiando a lo largo del año.
 
 ## Cuándo ir
 

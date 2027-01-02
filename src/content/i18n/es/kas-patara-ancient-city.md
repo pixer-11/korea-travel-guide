@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: kas-patara-ancient-city
-srcHash: 'cc18e711953d'
+srcHash: 'fc4606b4a6e0'
 title: 'Ciudad Antigua de Patara: guía de viaje de Kaş (4,6★)'
-description: 'Entre Kalkan y Kaş, en la costa licia de Turquía, la Ciudad Antigua de Patara reúne un extenso campo de ruinas de época romana y una de las playas de arena más largas del país. 4,6★ (7.873 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'Entre Kalkan y Kaş, en la costa licia de Turquía, la Ciudad Antigua de Patara reúne un extenso campo de ruinas de época romana y una de las playas de arena más largas del país. Resérvale medio día: dos o tres horas para las ruinas y luego tiempo para nadar. Lo mejor es llegar a primera hora de la mañana, ya que el sitio abre a las 8:00 y se mantiene más tranquilo durante la mañana que en la franja de mayor afluencia de los fines de semana, entre las 12:00 y las 18:00. En invierno cierra a las 17:00.'
+description: 'Al oeste de Kalkan, en la costa licia de Turquía, la Ciudad Antigua de Patara reúne un extenso campo de ruinas de época romana y una de las playas de arena más largas del país. 4,6★ (7.873 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: 'Al oeste de Kalkan, en la costa licia de Turquía, la Ciudad Antigua de Patara reúne un extenso campo de ruinas de época romana y una de las playas de arena más largas del país. Resérvale medio día: dos o tres horas para las ruinas y luego tiempo para nadar. Lo mejor es llegar a primera hora de la mañana, ya que el sitio abre a las 8:00 y se mantiene más tranquilo durante la mañana que en la franja de mayor afluencia de los fines de semana, entre las 12:00 y las 18:00. En invierno cierra a las 17:00.'
 faq:
   - q: ¿Cuánto tiempo hay que dedicarle a Patara?
     a: Calcula entre dos y tres horas solo para las ruinas. Si además vas a la playa, resérvate medio día en total.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
     a: A primera hora de la mañana, cualquier día de la semana. Los fines de semana, la mayor afluencia se concentra entre las 12:00 y las 18:00, así que lo mejor es que llegues cerca de la hora de apertura, a las 8:00.
   - q: ¿Cómo se puede llegar a Patara sin coche?
-    a: En temporada circulan dolmuş (minibuses compartidos) desde Kalkan y desde Kaş hasta el desvío de Patara, y también se puede tomar un taxi para un trayecto corto desde cualquiera de los dos pueblos.
+    a: En temporada circulan dolmuş (minibuses compartidos) desde Kalkan y desde Kaş hasta el desvío de Patara, y desde Kalkan también se puede tomar un taxi, que es un trayecto corto.
   - q: ¿Se pueden visitar las ruinas y la playa en la misma salida?
     a: 'Sí: el mismo camino con la entrada da acceso a ambas. La mayoría de los visitantes recorre primero las ruinas y luego baja a la playa para bañarse.'
   - q: ¿Qué conviene llevar?
@@ -46,7 +46,7 @@ Cerca del acceso a la playa hay un pequeño puesto de café, pero las opciones s
 
 ## Cómo llegar
 
-Patara se encuentra justo al lado de la carretera costera principal entre Kalkan y Kaş, a unos 15 minutos en coche desde cualquiera de los dos pueblos. En temporada, los dolmuş (minibuses compartidos) circulan desde Kalkan y desde Kaş y dejan a los pasajeros en el camino de acceso al yacimiento.
+Patara se encuentra justo al lado de la carretera costera principal, al oeste de Kalkan: a unos 15 minutos en coche desde Kalkan y a unos 45 desde Kaş. En temporada, los dolmuş (minibuses compartidos) circulan desde Kalkan y desde Kaş y dejan a los pasajeros en el camino de acceso al yacimiento.
 
 Quienes viajen en coche encontrarán un aparcamiento cerca de la taquilla, aunque se llena rápido los fines de semana. Para el regreso, también resulta fácil y rápido tomar un taxi desde Kalkan si no se quiere esperar al dolmuş.
 

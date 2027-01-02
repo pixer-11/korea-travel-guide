@@ -42,7 +42,7 @@ faq:
   - q: When is the quietest time to visit the WA Shipwrecks Museum?
     a: On weekdays it's quietest between 4pm and 5pm. On weekends, avoid 11am to 4pm, which is the busiest stretch. Arriving at the 9:30am opening is your best option on a Saturday or Sunday.
   - q: How do I get there from Perth?
-    a: Take the Fremantle line train to Fremantle station, then walk about 10 minutes to 47 Cliff St in the West End. The free CAT bus also runs around central Fremantle.
+    a: Take the Fremantle line train to Fremantle station, then walk about 10 minutes to 47 Cliff St in the West End.
   - q: How long should I spend inside?
     a: Allow 1.5 to 2 hours to see all the galleries properly. If you only have time for the Batavia hull and stone portico, 45 minutes is enough.
   - q: Is it open every day?
@@ -59,7 +59,7 @@ heroImage:
   focus:
     x: 50
     'y': 35
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## A convict-era store full of Dutch timber
@@ -87,7 +87,7 @@ Weekends are harder. Try not to arrive between 11am and 4pm on Saturday or Sunda
 
 ## Getting in and getting around the West End
 
-Take the Fremantle line from Perth to Fremantle station at the end of the line. From there it's roughly a 10-minute walk southwest through the West End's Victorian streetscape. The free CAT bus also loops through central Fremantle. For entry arrangements, check the WA Museum's official website before you go, not a third-party listing.
+Take the Fremantle line from Perth to Fremantle station at the end of the line. From there it's roughly a 10-minute walk southwest through the West End's Victorian streetscape. For entry arrangements, check the WA Museum's official website before you go, not a third-party listing.
 
 This is a museum where visitors read quietly, and school groups often come on weekday mornings. Photography of the displays is generally fine, but put the flash away near the conserved timbers. Pair the visit with sights close by:
 

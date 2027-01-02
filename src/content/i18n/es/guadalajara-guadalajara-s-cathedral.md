@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guadalajara-guadalajara-s-cathedral
-srcHash: '150af550ee7a'
+srcHash: 'd7839eac6c77'
 title: 'Catedral de Guadalajara: guía de viaje (4.8★)'
 description: 'En plena Av. Alcalde, dentro de la Zona Centro que forma el casco histórico de Guadalajara, la Catedral abre todos los días de 8am a 8pm. 4.8★ (49,040 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En plena Av. Alcalde, dentro de la Zona Centro que forma el casco histórico de Guadalajara, la Catedral abre todos los días de 8am a 8pm. Hay más tranquilidad entre semana de 8am a 11am y, los fines de semana, de 8am a 10am. Conviene evitar los sábados y domingos de 12pm a 8pm, que es cuando más gente acude.
@@ -39,7 +39,7 @@ Desde allí, la peatonal Plaza Tapatía avanza hacia el este hasta el Hospicio C
 
 En cuanto se cruzan las puertas, el ruido de la calle se desvanece. El interior resulta más luminoso de lo que deja adivinar la vieja fachada de piedra. A lo largo de las naves laterales se suceden altares neoclásicos en blanco y oro, mientras que la bóveda conduce la mirada por la nave central hasta el altar mayor.
 
-No se pierda la urna de cristal con las reliquias de San Inocencio, el objeto de devoción más conocido de la catedral. Casi siempre hay un pequeño grupo de fieles reunido frente a ella.
+No se pierda la urna de cristal con el cuerpo momificado de Santa Inocencia, una niña. Casi siempre hay un pequeño grupo de fieles reunido frente a ella.
 
 La visita al interior suele durar entre 20 y 30 minutos. Si desea asistir a una parte de la misa, reserve más tiempo.
 

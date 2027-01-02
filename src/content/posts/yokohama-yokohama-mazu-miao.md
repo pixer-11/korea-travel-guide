@@ -72,7 +72,7 @@ faq:
   - q: Is it worth visiting during Lunar New Year?
     a: Yes, if you don't mind crowds — Yokohama Chinatown's Lunar New Year celebrations (typically late January or February) bring lion dances and drumming right around the temple, though it's the busiest possible time to see it.
 aiGenerated: true
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 You smell the incense before you see the gate. Somewhere between the steamed-bun stalls and the souvenir shops selling plastic pandas, the street narrows and the colors shift, reds get deeper, golds get brighter, and suddenly you're standing under a towering ceremonial archway carved with dragons, phoenixes, and gilded lions that look like they've been lifted straight out of a Fujian temple courtyard and dropped into the middle of Yokohama.
 
@@ -84,7 +84,7 @@ Roof tiles curl upward in tiers. Stone lions guard the entrance. Look up at the 
 
 Mazu is the Taoist goddess of the sea, venerated for centuries by sailors and coastal communities across southern China and Taiwan as a protector against storms and shipwreck. It makes sense that a maritime port city like Yokohama, whose Chinatown grew from Qing-dynasty traders who settled here after the port opened in the 1850s, would eventually build her a proper home.
 
-The current temple, newly built on the site of the former Qing consulate and opened in 2006 with support from Yokohama's Chinese community, was constructed with materials and craftsmen brought over specifically to get the details right. Inside, the main altar holds a statue of Mazu flanked by attendant deities, with offerings, incense coils, and paper lanterns strung overhead.
+The current temple, newly built next to the site of the former Qing consulate and opened in 2006 with support from Yokohama's Chinese community, was constructed with materials and craftsmen brought over specifically to get the details right. Inside, the main altar holds a statue of Mazu flanked by attendant deities, with offerings, incense coils, and paper lanterns strung overhead.
 
 ## What you'll actually see
 

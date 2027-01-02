@@ -1,9 +1,6 @@
 ---
 title: 'Johor Zoo: Johor Bahru Travel Guide'
-description: >-
-  Johor Zoo is a small, old-school municipal animal park in Taman Istana, Johor
-  Bahru, best known for camel feeding, pony rides, and paddle boats rather than
-  modern habitats.
+description: Johor Zoo is a small, old-school animal park in Taman Istana, Johor Bahru, best known for camel feeding, pony rides, and paddle boats rather than modern habitats.
 country: Malaysia
 region: Johor Bahru
 category: attraction
@@ -52,12 +49,7 @@ place:
 tags:
   - johor bahru
   - top attraction
-quickAnswer: >-
-  Johor Zoo is a small, old-school municipal animal park in Taman Istana, Johor
-  Bahru, best known for camel feeding, pony rides, and paddle boats rather than
-  modern habitats. Go on a weekday morning right at opening to beat both the
-  heat and the weekend family crowds, budget two to three hours, and pair it
-  with the nearby Sultan Abu Bakar State Mosque and Royal Abu Bakar Museum.
+quickAnswer: Johor Zoo is a small, old-school animal park in Taman Istana, Johor Bahru, best known for camel feeding, pony rides, and paddle boats rather than modern habitats. Go on a weekday morning right at opening to beat both the heat and the weekend family crowds, budget two to three hours, and pair it with the nearby Sultan Abu Bakar State Mosque and Royal Abu Bakar Museum.
 faq:
   - q: How do I get to Johor Zoo from Singapore or JB Sentral?
     a: A Grab or taxi from JB Sentral or the CIQ checkpoint takes about 10-15 minutes depending on traffic. There's no MRT/LRT in Johor Bahru, so ride-hailing is the most practical option for visitors.
@@ -71,12 +63,12 @@ faq:
     a: The Sultan Abu Bakar State Mosque and the Royal Abu Bakar Museum are both close by in the Istana Gardens area, making it easy to combine all three into one half-day outing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-Johor Zoo isn't trying to be Singapore Zoo across the strait, and that's precisely its charm. Tucked into Taman Istana on Jalan Gertak Merah, this is a small, old-school municipal animal park, shaded, a little worn at the edges, and refreshingly unpretentious. You walk in expecting a quick loop and end up lingering by the camel pen, watching a kid feed a handful of vegetables to a Bactrian camel that's clearly done this ten thousand times before but still leans in for more.
+Johor Zoo isn't trying to be Singapore Zoo across the strait, and that's precisely its charm. Tucked into Taman Istana on Jalan Gertak Merah, this is a small, old-school animal park, shaded, a little worn at the edges, and refreshingly unpretentious. You walk in expecting a quick loop and end up lingering by the camel pen, watching a kid feed a handful of vegetables to a Bactrian camel that's clearly done this ten thousand times before but still leans in for more.
 
 With a 4.1 rating from over 9,500 reviewers, it's a well-established stop for families in Johor Bahru rather than an obscure find. Expect other visitors, especially on weekends.
 
@@ -88,7 +80,7 @@ Public buses run through central JB too, but with a mosque, museum, and zoo clus
 
 ## What to see and do
 
-Don't expect glass-walled enclosures or Instagram-engineered habitats. This is an older-style layout with fenced and caged exhibits, shaded walking paths, and a slower, more municipal pace. The headline draws are the hands-on extras: camel feeding, pony rides, and paddle-boat rides on the small lake, which is what makes this a hit with families with young kids rather than serious wildlife enthusiasts.
+Don't expect glass-walled enclosures or Instagram-engineered habitats. This is an older-style layout with fenced and caged exhibits, shaded walking paths, and a slower pace. The headline draws are the hands-on extras: camel feeding, pony rides, and paddle-boat rides on the small lake, which is what makes this a hit with families with young kids rather than serious wildlife enthusiasts.
 
 There's a playground for when the animals lose their novelty for the under-8 crowd. Expect the usual Southeast Asian zoo cast (big cats, primates, deer, reptiles, and various birds) housed in a compact footprint you can walk in two to three hours without rushing. Bring small notes of cash for feed for the camels and ponies, and for snack stalls near the entrance; card acceptance at these smaller kiosks is inconsistent.
 

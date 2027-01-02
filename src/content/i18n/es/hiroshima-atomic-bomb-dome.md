@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: hiroshima-atomic-bomb-dome
-srcHash: 'ee371f8ced5b'
+srcHash: 'dbf6ec60d347'
 title: 'Cúpula de la Bomba Atómica: Guía de viaje de Hiroshima'
-description: La Cúpula de la Bomba Atómica se encuentra a orillas del río Motoyasu, en el barrio de Naka, a dos minutos a pie del Parque Memorial de la Paz. Ve a primera hora de la mañana o justo antes del atardecer.
-quickAnswer: La Cúpula de la Bomba Atómica se encuentra a orillas del río Motoyasu (Motoyasu River), en el barrio de Naka (Naka Ward), a dos minutos a pie del Parque Memorial de la Paz (Peace Memorial Park). Ve a primera hora de la mañana o justo antes del atardecer para evitar aglomeraciones y disfrutar de mejor luz. La visita exterior es gratuita (no se puede acceder al interior), y la mayoría de los visitantes dedica entre 15 y 30 minutos a la Cúpula antes de continuar hacia el Parque y el Museo Memorial de la Paz. La parada más cercana es la de tranvía Genbaku Dome-mae, a un minuto a pie aproximadamente.
+description: La Cúpula de la Bomba Atómica se encuentra a orillas del río Motoyasu, en el barrio de Naka, justo al otro lado del río desde el Parque Memorial de la Paz. Ve a primera hora de la mañana o justo antes del atardecer.
+quickAnswer: La Cúpula de la Bomba Atómica se encuentra a orillas del río Motoyasu (Motoyasu River), en el barrio de Naka (Naka Ward), justo al otro lado del río desde el Parque Memorial de la Paz (Peace Memorial Park). Ve a primera hora de la mañana o justo antes del atardecer para evitar aglomeraciones y disfrutar de mejor luz. La visita exterior es gratuita (no se puede acceder al interior), y la mayoría de los visitantes dedica entre 15 y 30 minutos a la Cúpula antes de continuar hacia el Parque y el Museo Memorial de la Paz. La parada más cercana es la de tranvía Genbaku Dome-mae, a un minuto a pie aproximadamente.
 faq:
   - q: ¿Se puede entrar en la Cúpula de la Bomba Atómica?
     a: No. La estructura está vallada y solo puede observarse desde el camino que la rodea y desde la orilla opuesta del río; la entrada está prohibida para preservar la ruina.

@@ -66,7 +66,7 @@ faq:
     a: Arrive right at the 10am opening to miss the Tbilisi tour groups. Late afternoon also works in summer, when the site stays open longer. Avoid wet days if you can, because the polished sandstone gets slippery.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## A town carved out of the cliff
@@ -105,7 +105,7 @@ You can walk it. The passage is narrow, steep and dim in places, and the floor i
 
 ## Reading the rock: when it was abandoned
 
-Uplistsikhe's decline came in stages. Once Christianity took hold, Mtskheta and later Tbilisi took over its role, and the town lost its religious importance. It came back as a trading stop on routes across the Caucasus. Then Mongol invasions in the 13th century wrecked it, and it never recovered.
+Uplistsikhe's decline came in stages. Once Christianity took hold, Mtskheta and later Tbilisi took over its role, and the town lost its religious importance. It came back as a trading stop on routes across the Caucasus. Then Mongol raids wrecked it, and it never recovered.
 
 Earthquakes and centuries of wind have done the rest. That's why so many rooms have lost their front walls, and why the roofs look open to the sky. The ruin you see today is what was left after the town was abandoned, not what it looked like when people lived there.
 

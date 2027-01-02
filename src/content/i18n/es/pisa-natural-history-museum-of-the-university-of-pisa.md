@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pisa-natural-history-museum-of-the-university-of-pisa
-srcHash: '04b8e09971d4'
+srcHash: 'daec294d2225'
 title: 'Museo de Historia Natural de la Universidad de Pisa: guía de viaje'
 description: 'El Museo de Historia Natural de la Universidad de Pisa ocupa la antigua Certosa di Calci, un monasterio cartujo del siglo XIV situado unos 8 km al este de Pisa, abierto todos los días de 9:00 a 19:00, excepto el 25 de diciembre. 4,7★ (6.700 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Museo de Historia Natural de la Universidad de Pisa ocupa la antigua Certosa di Calci, un monasterio cartujo del siglo XIV situado unos 8 km al este de Pisa, abierto todos los días de 9:00 a 19:00, excepto el 25 de diciembre. Conviene reservar entre dos y tres horas, ya que solo la galería de los esqueletos de ballena y el resto de las colecciones requieren su tiempo, y se trata de un lugar realmente muy visitado; lo ideal es llegar un día laborable justo a la apertura si se quiere disfrutar en solitario de la galería de cetáceos. No existen datos publicados sobre afluencia, pero llegar antes que los autocares turísticos alcancen Calci sigue siendo el truco más fiable.
@@ -20,7 +20,7 @@ faq:
 
 La mayoría de los visitantes llega a Pisa por la Torre Inclinada y nunca recorre los ocho kilómetros adicionales hacia el este hasta Calci, y precisamente por eso los patios de la Certosa parecen mucho más amplios que las multitudes que los ocupan. El propio edificio es la primera sorpresa: se trata de un monasterio cartujo fundado en 1366 que los últimos monjes abandonaron en 1972. Sus claustros, celdas de monjes e iglesia con frescos se visitan a través del Museo Nacional de la Cartuja, una institución aparte, mientras que otra zona alberga una de las mayores colecciones de historia natural de Italia.
 
-Se accede a través de la gran fachada barroca del monasterio, pasando junto a un jardín de trazado geométrico con setos de boj, antes de que el recorrido conduzca por salas sucesivas de taxidermia, minerales, fósiles y esqueletos reunidos a lo largo de más de cuatro siglos por los grandes duques Medici y de Lorena.
+Se accede a través de la gran fachada barroca del monasterio, pasando junto a un jardín de trazado geométrico con setos de boj, antes de que el recorrido conduzca por salas sucesivas de taxidermia, minerales, fósiles y esqueletos.
 
 ## Los esqueletos de ballena son la razón para ir
 

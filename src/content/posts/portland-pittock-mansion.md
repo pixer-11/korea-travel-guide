@@ -63,7 +63,7 @@ faq:
     a: It works well for families with time to explore both house and grounds, but it's not ideal as a rushed photo-only stop given parking and entry lines on busy days.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -85,7 +85,7 @@ You enter through a marble-floored central hall with a sweeping staircase that c
 Look for:
 
 - The Turkish Smoking Room, with its painted ceiling
-- The kitchen and servants' quarters below, which show the working side of the estate
+- The kitchen, which shows the working side of the estate
 - The library, now used to display Pittock family photographs and papers
 
 Give yourself 45–60 minutes inside, more if you like reading the room placards.

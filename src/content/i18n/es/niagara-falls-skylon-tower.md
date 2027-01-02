@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: niagara-falls-skylon-tower
-srcHash: '4271f62e48d4'
+srcHash: '540f49397366'
 title: 'Skylon Tower: guía de viaje de Niagara Falls (4.4★)'
 description: Situada en 5200 Robinson St, en Niagara Falls (Ontario), la Skylon Tower es la torre mirador que domina el barrio de Fallsview. Desde su plataforma, en parte cubierta y en parte al aire libre, se contemplan de frente el desfiladero y las cataratas de la Herradura y Americanas. Con 4.4★ (14,766 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: La Skylon Tower se encuentra en 5200 Robinson St, en Niagara Falls (Ontario). Esta torre mirador domina el barrio de Fallsview y cuenta con una plataforma, en parte cubierta y en parte al aire libre, desde la que se ve de frente el desfiladero con las cataratas de la Herradura (Horseshoe Falls) y las cataratas Americanas (American Falls). Fuera del invierno, cualquier día de la semana suele haber menos gente de 9am a 11am. Por la noche, la franja más tranquila va de 9pm a 11pm entre semana y de 10pm a 11pm los fines de semana. En invierno el horario es más corto, así que compruebe la hora de cierre antes de planear una visita nocturna. Los fines de semana conviene evitar la franja de 12pm a 10pm, que es cuando más se alargan las colas de los ascensores.
@@ -48,7 +48,7 @@ Ir a última hora merece la pena. Todas las noches, cuando oscurece, las catarat
 
 ## Comer entre las nubes y los trucos de los vecinos
 
-Por encima de la plataforma hay dos restaurantes. El Revolving Dining Room da una vuelta completa aproximadamente cada hora, así que el paisaje va desfilando junto a su mesa mientras come con calma. Un piso más arriba se encuentra el Summit Suite, que funciona como bufé; es de temporada y en 2027 reabre a mediados de mayo. La torre tiene muchísima demanda, por lo que conviene reservar con antelación las mesas a la hora del atardecer, sobre todo los fines de semana de verano.
+Dos restaurantes comparten con la plataforma la parte más alta de la torre. El Revolving Dining Room da una vuelta completa aproximadamente cada hora, así que el paisaje va desfilando junto a su mesa mientras come con calma. Un piso más arriba se encuentra el Summit Suite, que funciona como bufé; es de temporada y en 2027 reabre a mediados de mayo. La torre tiene muchísima demanda, por lo que conviene reservar con antelación las mesas a la hora del atardecer, sobre todo los fines de semana de verano.
 
 Algunos consejos prácticos:
 

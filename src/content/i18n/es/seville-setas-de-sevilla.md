@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seville-setas-de-sevilla
-srcHash: 'c3c9ad344db4'
+srcHash: '697cf0add74d'
 title: 'Setas de Sevilla: guía de viaje de Sevilla (4.4★)'
 description: En pleno Casco Antiguo de Sevilla, las Setas forman la enorme sombrilla de madera que cubre la Plaza de la Encarnación. Con una valoración de 4.4★ (114,094 reseñas), aquí encontrará la opinión de los visitantes, el horario y consejos útiles.
 quickAnswer: Sobre la Plaza de la Encarnación, en el Casco Antiguo de Sevilla, se alza la enorme sombrilla de madera conocida como Setas de Sevilla. Bajo ella se conservan ruinas romanas y andalusíes, y en lo alto recorre la cubierta una pasarela sinuosa con vistas al casco histórico. Cualquier día de la semana, la franja más tranquila suele ser de 10am a 12pm. Conviene evitar los fines de semana de 3pm a 11pm, cuando se forman colas.
@@ -22,7 +22,7 @@ faq:
 
 Quien levante la vista desde la Calle Regina verá cómo la calle desemboca de pronto bajo un dosel. Seis gigantescas sombrillas de celosía brotan de la Plaza de la Encarnación y se unen en lo alto hasta formar una única cubierta ondulada. Están construidas con una retícula de paneles de madera laminada, de modo que el cielo se cuela a cuadros.
 
-Su nombre oficial es Metropol Parasol y lleva la firma del arquitecto alemán Jürgen Mayer H. Sin embargo, los sevillanos la llaman «las Setas», y así se ha quedado. Es una de las mayores estructuras de madera del mundo. Pocos edificios de la ciudad dividen tanto las opiniones, y eso forma parte de la gracia de plantarse debajo.
+Se proyectó como Metropol Parasol y lleva la firma del arquitecto alemán Jürgen Mayer H. Sin embargo, los sevillanos la llaman «las Setas», y así se ha quedado. Es una de las mayores estructuras de madera del mundo. Pocos edificios de la ciudad dividen tanto las opiniones, y eso forma parte de la gracia de plantarse debajo.
 
 El visitante la recorre en tres niveles:
 

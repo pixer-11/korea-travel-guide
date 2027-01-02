@@ -49,7 +49,7 @@ faq:
     a: Philae Temple on Agilkia Island, Kalabsha Temple on the west bank of Lake Nasser, the old Aswan Low Dam, the Unfinished Obelisk and the Nubian Museum in town. Abu Simbel is a long day trip south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
 
 On one side is a lake that runs south into Sudan. On the other, far below, the Nile looks narrow and almost tame. The High Dam of Aswan is a road across a wall of rock and clay, roughly 3.6 km long and over 100 m high, and standing on it explains modern Egypt better than most museums.
@@ -58,7 +58,7 @@ It is not pretty in the usual sense. It is very big. Its scale is the reason to 
 
 ## Two dams, one river
 
-Aswan has two dams, and visitors mix them up. The older Aswan Low Dam was first built by the British in 1898 and raised twice afterwards. It sits downstream, closer to town, and the road to the airport and Philae crosses it.
+Aswan has two dams, and visitors mix them up. The older Aswan Low Dam was built by the British between 1898 and 1902 and raised twice afterwards. It sits downstream, closer to town, and the road to the airport and Philae crosses it.
 
 The High Dam is the bigger one, completed in 1970 after a decade of work under President Gamal Abdel Nasser. Soviet engineers and Soviet money helped build it, after Western backers pulled out of the project. That story fed straight into the Suez Crisis of 1956.
 

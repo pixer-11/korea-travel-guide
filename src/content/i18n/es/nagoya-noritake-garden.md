@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: nagoya-noritake-garden
-srcHash: 'f45d9aa77cd0'
+srcHash: '74bfbcae637f'
 title: 'Noritake Garden: Guía de viaje de Nagoya'
 description: Noritake Garden es un antiguo terreno de fábrica de cerámica reconvertido en Nishi Ward, a unos 10 minutos a pie de la estación de Kamejima (Kamejima Station) en la línea de metro Higashiyama.
 quickAnswer: Noritake Garden es un antiguo terreno de fábrica de cerámica reconvertido en Nishi Ward, a unos 10 minutos a pie de la estación de Kamejima (Kamejima Station) en la línea de metro Higashiyama, con un pequeño museo, antiguas chimeneas de los hornos, talleres artesanales, jardines y una tienda que vende vajilla Noritake. Calcula entre 1,5 y 2 horas y ve por la mañana, de martes a viernes, para ver trabajar a los artesanos del taller sin aglomeraciones. La entrada a los jardines en sí suele ser gratuita o de bajo costo, con una pequeña tarifa aparte para el museo/centro de artesanía; confirma los precios vigentes antes de ir.
 faq:
   - q: ¿Cómo llego a Noritake Garden desde la estación de Nagoya (Nagoya Station)?
-    a: Toma la línea de metro Higashiyama una parada hasta la estación de Kamejima (Kamejima Station), y luego camina unos 10-15 minutos siguiendo la chimenea de ladrillo, visible desde lejos. También se puede llegar caminando directamente desde la estación de Nagoya en unos 20-25 minutos, o en un breve trayecto en taxi.
+    a: Toma la línea de metro Higashiyama una parada hasta la estación de Kamejima (Kamejima Station), y luego camina unos 10-15 minutos. También se puede llegar caminando directamente desde la estación de Nagoya en unos 20-25 minutos, o en un breve trayecto en taxi.
   - q: ¿Cuánto tiempo debo reservar para la visita?
     a: Entre 1,5 y 2 horas alcanzan para recorrer el museo, los jardines y la tienda a un ritmo tranquilo. Suma entre 30 y 60 minutos más si quieres probar un taller práctico de pintura o cerámica en el Craft Center. La inscripción al taller de pintura cierra a las 16:00.
   - q: ¿Hay que pagar entrada?
@@ -26,7 +26,7 @@ Es una verdadera joya escondida para quienes recorren Nagoya más allá del circ
 
 ## Cómo llegar
 
-El jardín se ubica en 3-chōme-1-36 Noritakeshinmachi, en Nishi Ward. La forma más sencilla de llegar es tomar la línea de metro Higashiyama hasta la estación de Kamejima (Kamejima Station), desde donde hay una caminata de aproximadamente 10-15 minutos siguiendo las señales hacia la chimenea de ladrillo que se ve por encima de los tejados; esa chimenea es un buen punto de referencia si te desorientas.
+El jardín se ubica en 3-chōme-1-36 Noritakeshinmachi, en Nishi Ward. La forma más sencilla de llegar es tomar la línea de metro Higashiyama hasta la estación de Kamejima (Kamejima Station), desde donde hay una caminata de aproximadamente 10-15 minutos. Las antiguas chimeneas miden ahora algo menos de 10 metros, así que no cuentes con ellas como punto de referencia.
 
 Como alternativa, la estación de Nagoya (Nagoya Station) —el principal centro de trenes JR/Meitetsu/Kintetsu— está a solo 1,5-2 km, por lo que también es viable ir en taxi o caminar unos 20-25 minutos si ya te encuentras en esa zona. El autobús turístico Meguru de Nagoya también para aquí. Tómalo en la parada 11 de la terminal de autobuses de la estación de Nagoya y bájate en Noritake Garden West, a seis minutos a pie del jardín. Si vienes del castillo o de Sakae, bájate en Noritake Garden.
 
@@ -34,7 +34,7 @@ Como alternativa, la estación de Nagoya (Nagoya Station) —el principal centro
 
 Reserva al menos 90 minutos, más si quieres probar alguna actividad artesanal. Lo más destacado incluye:
 
-- **Las seis bases de chimeneas que se conservan y los edificios de los hornos**: restos de la fábrica original de las eras Meiji y Taisho, conservados como pieza central del terreno.
+- **Las seis bases de chimeneas que se conservan y los edificios de los hornos**: restos de la antigua fábrica, conservados como pieza central del terreno.
 - **Noritake Museum**: exhibe la historia de la compañía y porcelana decorativa Old Noritake de principios de 1900 hasta la década de 1940, apreciada por los coleccionistas por sus motivos Art Déco y Art Nouveau pintados a mano.
 - **Craft Center**: áreas de taller con paredes de vidrio donde se puede observar a los artesanos pintar platos a mano y aplicar detalles en hoja de oro; varios mostradores ofrecen experiencias prácticas de pintura o decoración de cerámica por una tarifa modesta, ideales como actividad de una hora con niños o como plan para un día de lluvia.
 - **Jardines y estanques**: céspedes ajardinados, canteros de flores de temporada y pequeños estanques que conectan los edificios, agradables para un recorrido pausado incluso si te saltas las exhibiciones de pago.

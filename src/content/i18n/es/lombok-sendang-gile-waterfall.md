@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: lombok-sendang-gile-waterfall
-srcHash: 'db12cbc32bd4'
+srcHash: '747dfd281857'
 title: 'Cascada Sendang Gile: Guía de Viaje de Lombok'
 description: Sendang Gile es una cascada de dos niveles en la ladera sur del monte Rinjani, a la que se llega por un sendero corto y bien mantenido desde el pueblo de Senaru, en el norte de Lombok.
-quickAnswer: Sendang Gile es una cascada de dos niveles en la ladera sur del monte Rinjani, a la que se llega por un sendero corto y bien mantenido desde el pueblo de Senaru, en el norte de Lombok. Reserva entre 1.5 y 2 horas para ver tanto Sendang Gile como la cascada más alta de Tiu Kelep, usa sandalias con buen agarre o calzado de senderismo, y ve temprano por la mañana (antes de las 9am) para evitar los grupos turísticos y la lluvia de la tarde.
+quickAnswer: Sendang Gile es una cascada de dos niveles en la ladera sur del monte Rinjani, a la que se llega por un sendero corto y bien mantenido desde el pueblo de Senaru, en el norte de Lombok. Reserva entre 2 y 3 horas para ver tanto Sendang Gile como la cascada más alta de Tiu Kelep, usa sandalias con buen agarre o calzado de senderismo, y ve temprano por la mañana (antes de las 9am) para evitar los grupos turísticos y la lluvia de la tarde.
 faq:
   - q: ¿Cuánto tiempo se tarda en ver ambas cascadas?
     a: 'Reserva entre 2 y 3 horas para el recorrido completo: unos 20 minutos de bajada hasta Sendang Gile, y luego entre 30 y 45 minutos más por trayecto en el sendero más accidentado hacia Tiu Kelep, además del tiempo para nadar y tomar fotos.'
@@ -24,7 +24,7 @@ Sendang Gile es uno de los lugares naturales más fotografiados de Lombok, y su 
 
 ## Cómo llegar
 
-La cascada se ubica sobre el pueblo de Senaru, en el distrito de Bayan, norte de Lombok, a unas 2–2.5 horas en auto desde Senggigi o el Aeropuerto Internacional de Lombok (Praya), y a unas 3–3.5 horas desde el puerto de botes de las Islas Gili en Bangsal (bote hasta Bangsal, luego auto o moto hasta Senaru). La mayoría de los viajeros organiza un auto privado, una moto, o se une a un tour de un día por la zona de Rinjani que combina la cascada con una parada en los pueblos tradicionales sasak de Senaru.
+La cascada se ubica sobre el pueblo de Senaru, en el distrito de Bayan, norte de Lombok, a unas 2–2.5 horas en auto desde Senggigi o el Aeropuerto Internacional de Lombok (Praya), y a unos 60 km por carretera de Bangsal, el puerto de los botes que llegan de las Islas Gili. La mayoría de los viajeros organiza un auto privado, una moto, o se une a un tour de un día por la zona de Rinjani que combina la cascada con una parada en los pueblos tradicionales sasak de Senaru.
 
 No hay tren ni transporte público que llegue directamente a Senaru, así que un conductor contratado o un scooter de alquiler son la opción más práctica. La dirección del sitio (Air Terjun Sendang Gile, Jl. Pariwisata, Senaru) está bien señalizada una vez que estás en el pueblo, con estacionamiento cerca de la puerta de entrada.
 

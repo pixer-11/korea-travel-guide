@@ -75,7 +75,7 @@ faq:
     a: Ratu Boko, a hilltop palace ruin with strong sunset views, is a short drive away, and the Ramayana Ballet stage sits within walking distance of the main complex.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## Why Prambanan pulls you in
 
@@ -101,7 +101,7 @@ Head straight for the Shiva temple, the tallest structure, and climb the steep s
 
 Circle the bases of the Shiva and Brahma temples to read the Ramayana reliefs in sequence. They're meant to be read clockwise, starting from the east-facing stairs. The Vishnu temple's reliefs tell the Kresnayana, the story of Krishna. Guides stationed near the entrance can point out the sequence if the story isn't obvious.
 
-Beyond the three main temples, dozens of smaller shrines and perwara (guardian) temples fill the outer courtyards, many still in ruins from the 2006 earthquake. The scale only really lands once you're standing in the middle of them.
+Beyond the three main temples, dozens of smaller shrines and perwara (guardian) temples fill the outer courtyards, many still in ruins. The scale only really lands once you're standing in the middle of them.
 
 If you have energy left, the Ramayana Ballet stage sits within walking distance, and Ratu Boko's hilltop ruins make a good sunset add-on a short drive away.
 

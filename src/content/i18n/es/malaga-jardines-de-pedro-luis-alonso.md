@@ -18,7 +18,7 @@ faq:
     a: Sí, los caminos son de grava compacta y pavimento llano, sin escalones entre los niveles principales del jardín.
 ---
 
-## Qué vas a encontrar
+## Qué hay en el jardín
 
 Este es un jardín geométrico, no silvestre: setos de boj recortados en dibujos bajos, caminos de grava trazados en una cuadrícula simétrica y rosaledas escalonadas que ascienden hacia la ladera situada tras el edificio del Ayuntamiento.
 
@@ -42,7 +42,7 @@ Si piensas combinar la visita con la Alcazaba o el Gibralfaro, ven a primera hor
 
 Los cruceros que atracan en Málaga suelen hacerlo a media mañana, y sus grupos recorren justo este pasillo entre el puerto y la entrada de la Alcazaba. Los fines de semana suele haber menos gente en los senderos de 7:00 a 8:00 y de 13:00 a 16:00. Entre semana, evite la hora punta de 7:00 a 9:00.
 
-Se le considera uno de los rincones verdes más queridos del centro de Málaga, aunque no es ningún secreto reservado a los vecinos: cualquier tarde encontrarás una mezcla equilibrada de familias españolas y turistas.
+Se le considera uno de los rincones verdes más queridos del centro de Málaga, aunque no es ningún secreto reservado a los vecinos: cualquier tarde se ve una mezcla equilibrada de familias españolas y turistas.
 
 Al no estar vallado y ser gratuito, no hay colas, ni taquilla, ni plano impreso: basta con entrar por cualquiera de las cuatro esquinas de acceso.
 

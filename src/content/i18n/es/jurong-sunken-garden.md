@@ -1,34 +1,34 @@
 ---
 lang: es
 slug: jurong-sunken-garden
-srcHash: '443aa1c13a69'
+srcHash: '78678c2fc7f7'
 title: 'Sunken Garden: guía de viaje de Jurong'
-description: Junto al lago Jurong, en 1 Chinese Garden Rd, se encuentra el Sunken Garden, a pocos minutos a pie de la estación Chinese Garden MRT (EW25) de la línea East-West.
-quickAnswer: Junto al lago Jurong, en 1 Chinese Garden Rd, se encuentra el Sunken Garden, a pocos minutos a pie de la estación Chinese Garden MRT (EW25) de la línea East-West. Según las previsiones, los momentos más tranquilos son de 12pm a 1pm entre semana y de 10am a 2pm los fines de semana. Conviene evitar las mañanas de fin de semana de 7am a 9am y las tardes de fin de semana a partir de las 2pm, cuando se registra la mayor afluencia.
+description: El Sunken Garden es un jardín acuático con aspecto de cueva y paredes de musgo y epífitas, situado dentro del Japanese Garden de Jurong Lake Gardens, en el oeste de Singapur. La estación más cercana es Chinese Garden MRT (EW25), de la línea East-West.
+quickAnswer: El Sunken Garden es un jardín acuático con aspecto de cueva y paredes de musgo y epífitas, situado dentro del Japanese Garden de Jurong Lake Gardens, en el oeste de Singapur. La estación más cercana es Chinese Garden MRT (EW25), de la línea East-West. Según las previsiones, los momentos más tranquilos son de 12pm a 1pm entre semana y de 10am a 2pm los fines de semana. Conviene evitar las mañanas de fin de semana de 7am a 9am y las tardes de fin de semana a partir de las 2pm, cuando se registra la mayor afluencia.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Sunken Garden?
     a: Según las previsiones, entre semana la hora más tranquila es de 12pm a 1pm. Los fines de semana, la calma se concentra de 10am a 2pm. Es mejor evitar los fines de semana de 7am a 9am y de 2pm a 11pm, que son las franjas de mayor afluencia.
   - q: ¿Cuál es la estación de MRT más cercana?
-    a: La más próxima es Chinese Garden MRT (EW25), en la línea East-West. Lakeside (EW26), una parada más al oeste, es una buena alternativa si se quiere recorrer primero a pie parte del lago Jurong.
+    a: La más próxima es Chinese Garden MRT (EW25), en la línea East-West. Hay unos 5 minutos a pie hasta la entrada del Chinese Garden Bridge, y desde allí se cruza el Chinese Garden hasta el Japanese Garden. Lakeside (EW26), una parada más al oeste, es una buena alternativa si se quiere recorrer primero a pie parte del lago Jurong.
   - q: ¿Qué horario tiene?
     a: Abre todos los días de 5:30am a 12:00am. El horario puede cambiar por mantenimiento o días festivos, así que conviene consultar la web de la National Parks Board antes de ir muy temprano o muy tarde.
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Para el jardín en sí bastan 20–40 minutos. Si además se pasea junto al lago Jurong, hay que sumar una hora o más.
   - q: ¿Qué más hay en los alrededores?
-    a: El lago Jurong y sus zonas verdes están justo al lado del jardín. En Jurong East (EW24), una parada de MRT hacia el este, hay centros comerciales y puestos de comida callejera (hawker).
+    a: Los nenúfares del Japanese Garden, la mayor colección de Singapur, quedan muy cerca, y el Chinese Garden, con sus pagodas, está al otro lado del puente. El lago Jurong y sus zonas verdes rodean ambos jardines. En Jurong East (EW24), una parada de MRT hacia el este, hay centros comerciales y puestos de comida callejera (hawker).
 ---
 
-## Un jardín por debajo del paseo del lago
+## Una cueva de musgo y agua
 
-En un jardín hundido, las plantas crecen por debajo del nivel del terreno que las rodea, de modo que el visitante lo contempla desde arriba antes de bajar a recorrerlo. Este se encuentra en Chinese Garden Road, en Jurong, al lado de las zonas verdes que bordean el lago Jurong. Recibe muy pocas reseñas en comparación con los grandes atractivos de la orilla, así que es más un desvío apacible que un destino en sí mismo. Eso sí, quienes lo han reseñado le dan una valoración muy alta.
+El Sunken Garden forma parte del Japanese Garden de Jurong Lake Gardens. Su diseño se inspira en un cenote, una dolina natural llena de agua: en el centro hay un elemento acuático, rodeado de paredes de musgo y epífitas. Las epífitas son plantas que crecen sobre árboles y rocas en lugar de en el suelo, como muchas orquídeas y helechos, y aquí crecen unas 200 clases. El jardín se añadió mientras el Chinese Garden y el Japanese Garden estaban cerrados por obras de remodelación, y ambos reabrieron en septiembre de 2024. Es una parada breve más que un destino en sí mismo.
 
-El jardín se recorre en 20–40 minutos, pero si se añade un paseo junto al lago la visita puede ocupar media jornada. Lo ideal es incluirlo como una parada más en un circuito amplio por el oeste de Singapur; no merece la pena desplazarse desde el centro solo para verlo.
+El jardín se recorre en 20–40 minutos, pero si se añade un paseo junto al lago la visita puede ocupar media jornada. Lo ideal es incluirlo como una parada más en un paseo por el Japanese Garden y el Chinese Garden; no merece la pena desplazarse desde el centro solo para verlo.
 
-## Cómo llegar a Chinese Garden Road
+## Cómo llegar
 
 El metro (MRT) es la forma más sencilla de llegar.
 
-- **Chinese Garden MRT (EW25)**, línea East-West: es la estación más cercana. Desde allí, basta con dirigirse hacia el lago y Chinese Garden Road.
+- **Chinese Garden MRT (EW25)**, línea East-West: es la estación más cercana. Hay unos 5 minutos a pie hasta la entrada del Chinese Garden Bridge. Desde allí, atraviese el Chinese Garden y cruce al Japanese Garden.
 - **Lakeside MRT (EW26)**: queda una parada más al oeste. Resulta práctica si se quiere recorrer primero la orilla occidental del lago.
 - **Desde el centro**: la línea East-West sale directamente desde City Hall y Raffles Place, por lo que no es necesario hacer transbordo.
 

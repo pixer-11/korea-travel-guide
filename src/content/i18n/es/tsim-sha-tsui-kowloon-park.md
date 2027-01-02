@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tsim-sha-tsui-kowloon-park
-srcHash: '45f9e5f40165'
+srcHash: '46fc8b76cb28'
 title: 'Parque de Kowloon: guía de viaje de Tsim Sha Tsui (4,5★)'
 description: 'El parque de Kowloon (Kowloon Park), en Tsim Sha Tsui, es el respiro verde que se esconde detrás de Nathan Road, a un corto paseo de la salida A1 del metro (MTR) de Tsim Sha Tsui, abierto todos los días de 5:00 a medianoche. 4,5★ (1.933 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El parque de Kowloon, en Tsim Sha Tsui, es el respiro verde que se esconde detrás de Nathan Road, a un corto paseo de la salida A1 del metro (MTR) de Tsim Sha Tsui, y abre todos los días de 5:00 a medianoche. El momento más tranquilo es muy temprano o muy tarde (entre las 22:00 y las 23:00 los días de semana es el tramo más silencioso), mientras que los fines de semana entre las 10:00 y las 19:00 se registra la mayor afluencia. Conviene reservar entre 45 y 90 minutos para recorrer el aviario, el complejo de piscinas y el estanque de los flamencos.
@@ -34,7 +34,7 @@ Justo después aparece el estanque de los flamencos, junto a un grupo de estanqu
 
 ## Piscina del parque de Kowloon
 
-El complejo de piscinas del parque resulta poco habitual para una instalación pública: una piscina exterior de estilo lagoon con una pequeña cascada, junto a otra piscina interior más convencional. Funciona como instalación pública de ocio y no como servicio de hotel, por lo que atrae tanto a vecinos habituales como a visitantes alojados en la zona.
+El complejo de piscinas del parque resulta poco habitual para una instalación pública: piscinas recreativas al aire libre unidas por cascadas, junto a cuatro piscinas cubiertas climatizadas, entre ellas una principal de 50 metros. Funciona como instalación pública de ocio y no como servicio de hotel, por lo que atrae tanto a vecinos habituales como a visitantes alojados en la zona.
 
 Las piscinas exteriores cierran por mantenimiento del 1 de noviembre al 15 de abril, y las interiores del 16 de abril al 5 de junio. Para nadar, y no solo mirar, conviene consultar en la entrada de la piscina los horarios de sesión y las tarifas vigentes, ya que el horario de las piscinas públicas de Hong Kong es independiente del horario del propio parque, de 5:00 a medianoche.
 

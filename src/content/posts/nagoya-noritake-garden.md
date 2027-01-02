@@ -44,7 +44,7 @@ tags:
 quickAnswer: Noritake Garden is a redeveloped ceramics-factory site in Nishi Ward, about a 10-minute walk from Kamejima Station on the Higashiyama subway line, offering a small museum, old kiln chimneys, craft workshops, gardens, and a shop selling Noritake tableware. Budget about 1.5–2 hours, and go on a weekday morning from Tuesday to Friday to see the studio artisans at work without crowds. Entry to the gardens themselves is typically free or low-cost, with a separate small fee for the museum/craft center. Confirm current prices before you go.
 faq:
   - q: How do I get to Noritake Garden from Nagoya Station?
-    a: Take the Higashiyama subway line one stop to Kamejima Station, then walk about 10–15 minutes following the visible brick chimney. It's also walkable directly from Nagoya Station in about 20–25 minutes, or a short taxi ride.
+    a: Take the Higashiyama subway line one stop to Kamejima Station, then walk about 10–15 minutes. It's also walkable directly from Nagoya Station in about 20–25 minutes, or a short taxi ride.
   - q: How much time should I budget?
     a: About 1.5 to 2 hours covers the museum, gardens, and shop at a relaxed pace. Add 30–60 minutes if you want to try a hands-on painting or pottery workshop at the Craft Center. Registration for painting closes at 4pm.
   - q: Is there an entry fee?
@@ -54,7 +54,7 @@ faq:
   - q: What else is nearby worth combining with this visit?
     a: The Toyota Commemorative Museum of Industry and Technology is a short walk or taxi ride away and makes for a natural pairing on an industrial-heritage-themed half-day in Nagoya.
 aiGenerated: true
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -65,13 +65,13 @@ It's a genuine hidden-gem stop for anyone touring Nagoya beyond the usual castle
 
 ## Getting there
 
-The garden sits at 3-chōme-1-36 Noritakeshinmachi in Nishi Ward. The easiest approach is the Higashiyama subway line to Kamejima Station, from which it's roughly a 10–15 minute walk following signs toward the brick chimney visible above the rooftops. That chimney is a useful landmark if you lose your way. Alternatively, Nagoya Station (the main JR/Meitetsu/Kintetsu hub) is only about 1.5–2km away, making a taxi or a 20–25 minute walk feasible if you're already in that area. Nagoya's Meguru sightseeing bus stops here too. Board at stop 11 in Nagoya Station's bus terminal and get off at Noritake Garden West, a six-minute walk from the garden, or get off at Noritake Garden if you're coming from the castle or Sakae.
+The garden sits at 3-chōme-1-36 Noritakeshinmachi in Nishi Ward. The easiest approach is the Higashiyama subway line to Kamejima Station, from which it's roughly a 10–15 minute walk. The old chimneys now stand just under 10 metres high, so don't count on them as a landmark. Alternatively, Nagoya Station (the main JR/Meitetsu/Kintetsu hub) is only about 1.5–2km away, making a taxi or a 20–25 minute walk feasible if you're already in that area. Nagoya's Meguru sightseeing bus stops here too. Board at stop 11 in Nagoya Station's bus terminal and get off at Noritake Garden West, a six-minute walk from the garden, or get off at Noritake Garden if you're coming from the castle or Sakae.
 
 ## What to see and do
 
 Plan for at least 90 minutes, longer if you want to try a craft activity. Highlights include:
 
-- **The six preserved chimney bases and kiln buildings**, remnants of the original Meiji- and Taisho-era factory, left standing as the centrepiece of the grounds.
+- **The six preserved chimney bases and kiln buildings**, remnants of the old factory, left standing as the centrepiece of the grounds.
 - **Noritake Museum** displays the company's history and Old Noritake decorative porcelain from the early 1900s to the 1940s, prized by collectors for hand-painted Art Deco and Art Nouveau motifs.
 - **Craft Center**, glass-walled workshop areas where you can watch artisans hand-paint plates and apply gold leaf detailing; several counters offer hands-on painting or pottery-decorating experiences for a modest fee, good for an hour-long activity with kids or as a rainy-day plan.
 - **Gardens and ponds**, landscaped lawns, seasonal flower beds, and small ponds connecting the buildings, pleasant for a slow loop even if you skip the paid exhibits.

@@ -82,12 +82,12 @@ faq:
     a: Petaling Street in Chinatown is a five-minute walk southeast, the Klang River walkway is just south, and Sri Mahamariamman Temple and Masjid Jamek are both within easy walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## What you're actually walking into
 
-Central Market is primarily a crafts and souvenir market, with a dedicated food hall. It's a covered arts-and-crafts mall in a restored art deco building, painted the pale blue and salmon that's become its signature look across KL postcards.
+Central Market is primarily a crafts and souvenir market, with a dedicated food hall. It's a covered arts-and-crafts mall in a restored art deco building painted blue and white.
 
 The building dates back to the 1930s as a wet market before being converted into a cultural and retail space. Inside, the layout runs like a grid of narrow lanes lined with stalls selling batik, songket fabric, wood carvings, pewter, and printed t-shirts. An outdoor stage sits at one end, used for occasional cultural performances and busking.
 

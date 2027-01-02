@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: katong-sri-senpaga-vinayagar-temple
-srcHash: 'a2fbf4e32f98'
+srcHash: 'b8bcf999d59a'
 title: 'Templo Sri Senpaga Vinayagar: guía de viaje de Katong (4,8★)'
 description: 'El templo Sri Senpaga Vinayagar, en Katong, es un santuario hindú en activo dedicado al Señor Ganesha, situado en Ceylon Road, cerca de Joo Chiat y de las calles de shophouses de East Coast. 4,8★ (2.107 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El templo Sri Senpaga Vinayagar, en Katong, es un santuario hindú en activo dedicado al Señor Ganesha, situado en Ceylon Road, cerca de Joo Chiat y de las calles de shophouses de East Coast. Abre a diario de 6:30 a 12:00 y de 18:30 a 21:00, y el mejor momento para contemplar el gopuram tallado sin aglomeraciones es una mañana entre semana, ya que los fines de semana hay mucha afluencia a partir de las 8:00. La entrada es gratuita; conviene reservar entre 30 y 45 minutos para visitar el santuario y el patio.
@@ -18,7 +18,7 @@ faq:
     a: Hay que vestir con recato, cubriendo hombros y rodillas, quitarse el calzado en la entrada y recorrer el santuario en sentido de las agujas del reloj.
 ---
 
-Al girar desde Joo Chiat Road hacia Ceylon Road, la torre del templo se alza por encima de una hilera de shophouses bajas: cinco niveles de figuras de yeso en rojos, azules y dorados intensos. Parece casi demasiado alta para la calle en la que se encuentra. Se trata del Sri Senpaga Vinayagar, un templo dedicado a Ganesha que ocupa este mismo emplazamiento desde la década de 1850. Ha sido reconstruido y repintado a lo largo de generaciones, pero conserva la disposición de estilo chola del original.
+Al girar desde Joo Chiat Road hacia Ceylon Road, la torre del templo se alza por encima de una hilera de shophouses bajas: cinco niveles de figuras de yeso en rojos, azules y dorados intensos. Parece casi demasiado alta para la calle en la que se encuentra. Se trata del Sri Senpaga Vinayagar, un templo dedicado a Ganesha que ocupa este mismo emplazamiento desde la década de 1850. Comenzó como un modesto cobertizo con techo de attap y desde entonces ha sido reconstruido.
 
 ## Qué se puede ver
 

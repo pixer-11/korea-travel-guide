@@ -45,14 +45,14 @@ faq:
     a: The Blood Compact Shrine, Panglao Island's beaches, and the Loboc River cruise are all a short drive away, making Baclayon Church an easy add-on to a fuller Bohol countryside itinerary.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Baclayon Church matters
 
 You're looking at one of the oldest stone churches in the country, and it shows. The façade is built from massive blocks of coral stone, quarried and hauled by hand centuries ago, their surfaces pitted and honeycombed in a way no modern material replicates.
 
-Jesuit missionaries arrived in Baclayon in 1596, and the coral-stone church you see was finished in 1727. Walk up and run your eyes along the buttresses, thick, tapering, built to survive earthquakes that have leveled newer buildings around them.
+Jesuit missionaries arrived in Baclayon in 1596, and the coral-stone church you see was finished in 1727. Walk up and run your eyes along the thick, tapering buttresses. Even with them, the 2013 earthquake damaged the church badly, and it was restored between 2014 and 2018.
 
 ## Getting there
 

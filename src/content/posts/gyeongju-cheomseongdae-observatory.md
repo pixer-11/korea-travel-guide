@@ -89,12 +89,12 @@ faq:
       walking or short-ride distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## What you're actually looking at
 
-Cheomseongdae is a stone tower a little over nine metres tall, built from around 365 stones stacked into a bottle shape that narrows towards a square opening near the top. The stones represent the days in a year. The 27 rows are said to mark the fact that Queen Seondeok, under whose reign it was built in the 7th century, was the 27th ruler of Silla.
+Cheomseongdae is a stone tower a little over nine metres tall, built from around 365 stones stacked into a bottle shape, with a square opening on the south side about halfway up. The stones represent the days in a year. The 27 rows are said to mark the fact that Queen Seondeok, under whose reign it was built in the 7th century, was the 27th ruler of Silla.
 
 It's one of the oldest surviving astronomical structures in East Asia. There's no staircase you can climb and no interior to enter; you view it from the surrounding lawn, walking a full loop to see how the base squares off before the cylinder rises.
 

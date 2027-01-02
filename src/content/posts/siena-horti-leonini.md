@@ -47,7 +47,7 @@ faq:
   - q: When is it quietest?
     a: Late afternoon, after coach tours passing through San Quirico d'Orcia have moved on toward Montepulciano or Pienza.
   - q: What else is nearby?
-    a: San Quirico's town walls and collegiate church are steps away; Bagno Vignoni's thermal baths are about 4km, and Sant'Antimo Abbey around 20 minutes by car.
+    a: San Quirico's town walls and collegiate church are steps away; Bagno Vignoni's thermal baths are about 4km, and Sant'Antimo Abbey around half an hour by car.
 aiGenerated: true
 draft: false
 updatedDate: '2027-01-02'
@@ -57,7 +57,7 @@ Most people driving the SR2 between Siena and Montalcino stop in San Quirico d'O
 
 The design dates to 1580, commissioned by Diomede Leoni, a local noble with connections to Michelangelo. The lower section is pure Italian Renaissance geometry: symmetrical boxwood parterres split by gravel paths, centred on a statue of Cosimo III de' Medici. Climb the steps at the back and the garden turns informal, with holm oaks, a wooded upper terrace, and a walk along the old town walls.
 
-There's no ticket booth and no crowd control because there's rarely a queue. With a 4.4 rating, it's well liked but still under-the-radar compared to the Val d'Orcia's bigger draws like Pienza's historic centre or the abbey at Sant'Antimo, twenty minutes south.
+There's no ticket booth and no crowd control because there's rarely a queue. With a 4.4 rating, it's well liked but still under-the-radar compared to the Val d'Orcia's bigger draws like Pienza's historic centre or the abbey at Sant'Antimo, half an hour away by car.
 
 ## Walking the two levels
 

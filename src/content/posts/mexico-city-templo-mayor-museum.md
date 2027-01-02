@@ -92,7 +92,7 @@ faq:
       Secretaría de Educación Pública have more murals, all within a few blocks.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-11'
+updatedDate: '2027-01-02'
 ---
 
 ## A temple under the city's main square
@@ -105,7 +105,7 @@ That year, electricity workers digging on the corner of Guatemala and Argentina 
 
 ## Reading the ruins on the walkway
 
-The temple was rebuilt seven times, and each new version was laid over the last. That's why the site looks like nested layers rather than one building. Look for these on the route:
+The temple was rebuilt six times, and each new version was laid over the last. That's why the site looks like nested layers rather than one building. Look for these on the route:
 
 - **The early temple stage**, with the remains of the twin shrines and a painted chacmool (a reclining figure) on the Tláloc side
 - **Serpent heads** at the foot of the stairs, some still showing traces of colour

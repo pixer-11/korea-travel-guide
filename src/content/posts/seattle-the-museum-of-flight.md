@@ -70,7 +70,7 @@ faq:
     a: Yes, the flight simulators and personal courage exhibits are popular with children, and the hands-on layout works well for families.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 Ten minutes south of downtown Seattle, right at the edge of Boeing Field, a glass-walled gallery holds 39 full-size historic aircraft stacked in tiers under a six-story atrium. This is the Museum of Flight, and the scale hits you immediately, with fighter jets suspended from steel trusses overhead, a Concorde under the roof of the Aviation Pavilion, and a full-size Apollo command module sitting at floor level like it just landed.
@@ -106,7 +106,7 @@ Because it draws visitors from across the region and beyond rather than function
 
 ## Getting there and getting around
 
-The museum sits at 9404 E Marginal Way S, technically within Seattle's city limits but closer to Tukwila and Georgetown than downtown. Driving is the most straightforward option, with free on-site parking.
+The museum sits at 9404 E Marginal Way S, at the southern end of Boeing Field in the city of Tukwila, immediately south of Seattle. Driving is the most straightforward option, with free on-site parking.
 
 King County Metro buses run to the museum from downtown Seattle, and it's a reasonable stop if you're combining a visit with Boeing's Renton or Everett facilities. If you're without a car, ride-share is a practical backup since the museum isn't an easy walk from any light rail station.
 

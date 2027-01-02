@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: provence-lavender-sunflower-field
-srcHash: 'bd40de772e4c'
+srcHash: '47898efe7848'
 title: Campos de lavanda y girasoles
 description: Los campos de lavanda y girasoles en torno a Valensole, en el Plateau de Valensole (la meseta de Valensole) en Provenza, están en su mejor momento aproximadamente desde la última semana de junio hasta mediados de julio.
 quickAnswer: Los campos de lavanda y girasoles en torno a Valensole, en el Plateau de Valensole (la meseta de Valensole) en Provenza, están en su mejor momento aproximadamente desde la última semana de junio hasta mediados de julio, cuando las hileras de lavanda púrpura y los girasoles dorados florecen uno junto al otro. Instálate en el pueblo de Valensole o en la cercana Riez, sal en coche al amanecer o dos horas antes del atardecer para conseguir la mejor luz y menos aglomeraciones, y planea un circuito de medio día en coche, ya que no hay transporte público hasta los propios campos.
@@ -26,7 +26,7 @@ A diferencia de los museos de la lavanda vallados y de pago cerca de Sault o Gor
 
 ## Cómo llegar
 
-Valensole se encuentra aproximadamente a 45 minutos al noreste de Aix-en-Provence y a un corto trayecto en coche de la vecina Manosque, conectada por las carreteras departamentales D6 y D8. No hay estación de tren en Valensole ni servicio de autobús directo hasta los campos periféricos, por lo que un coche de alquiler es prácticamente indispensable; la estación de TGV de Aix-en-Provence o el aeropuerto de Marsella Provenza (Marseille Provence Airport) son los puntos de partida más prácticos, ambos a entre 1 y 1,5 horas en coche.
+Valensole se encuentra aproximadamente a una hora en coche al noreste de Aix-en-Provence y a un corto trayecto en coche de la vecina Manosque, conectada por las carreteras departamentales D6 y D8. No hay estación de tren en Valensole ni servicio de autobús directo hasta los campos periféricos, por lo que un coche de alquiler es prácticamente indispensable; la estación de TGV de Aix-en-Provence o el aeropuerto de Marsella Provenza (Marseille Provence Airport) son los puntos de partida más prácticos, ambos a entre 1 y 1,5 horas en coche.
 
 El GPS te llevará a la zona general, pero el campo exacto no está señalizado: conviene recorrer las carreteras secundarias que salen del pueblo de Valensole (en particular hacia Puimoisson y Riez) y buscar los apartaderos donde ya haya otros coches aparcados, señal fiable de una hilera accesible y fotogénica.
 

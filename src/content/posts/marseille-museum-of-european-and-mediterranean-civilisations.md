@@ -65,7 +65,7 @@ faq:
     a: The Vieux-Port is right next door with its fish market and boat trips to the Frioul islands, and the Panier district, Marseille's oldest quarter, is a short walk east.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 You see MuCEM before you reach it. The black concrete lace screen wraps the cube-shaped building like a shipping crate dipped in ironwork, and the whole thing seems to float at the edge of the J4 esplanade, sea on three sides. Walk out from the Vieux-Port and the Mediterranean just opens up in front of you, container cranes down the coast, ferries sliding toward Corsica and North Africa, the fort walls of Saint-Jean opposite.
@@ -74,7 +74,7 @@ This is Marseille's port announcing itself as a museum, and the building alone j
 
 ## Why go
 
-Opened in 2013 when Marseille was European Capital of Culture, MuCEM is the first French national museum devoted entirely to Mediterranean civilisation, not just France, but the whole basin: North Africa, the Levant, Southern Europe, three thousand years of trade, migration, religion and food pressed into one building. The exhibition *Méditerranées* explores how people have pictured and understood the Mediterranean.
+Opened in 2013 when Marseille was European Capital of Culture, MuCEM is a French national museum devoted to the civilisations of Europe and the Mediterranean. That means not just France, but the whole basin: North Africa, the Levant and Southern Europe, with centuries of trade, migration, religion and food pressed into one building. The exhibition *Méditerranées* explores how people have pictured and understood the Mediterranean.
 
 Temporary exhibitions upstairs tend to be sharper and more contemporary. Recent themes have ranged from migration to fashion to popular uprisings.
 

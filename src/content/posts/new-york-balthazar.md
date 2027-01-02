@@ -93,7 +93,7 @@ faq:
       easy to pair with a few hours of browsing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Balthazar
@@ -104,7 +104,7 @@ Since opening in 1997, Balthazar has been the reference point for "brasserie" in
 
 ## Getting there
 
-The restaurant sits at 80 Spring Street, right at the edge of SoHo and Nolita, one block from Crosby Street. The closest subway is the Spring Street station on the 6 line, a two-minute walk east; the Prince Street station on the N/R/W is about six minutes on foot and drops you closer to Broadway's shopping strip if you want to make an afternoon of it.
+The restaurant sits at 80 Spring Street in SoHo, between Broadway and Crosby Street. The closest subway is the Spring Street station on the 6 line, a two-minute walk east; the Prince Street station on the N/R/W is about six minutes on foot and drops you closer to Broadway's shopping strip if you want to make an afternoon of it.
 
 Cast-iron facades, the New Museum on Bowery, and the boutiques of Crosby and Elizabeth Streets are all within easy walking distance, so it's an easy add-on to a SoHo wander rather than a special trek.
 

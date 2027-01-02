@@ -47,7 +47,7 @@ place:
 tags:
   - "cordoba"
   - "art gallery"
-quickAnswer: Palacio de Viana is a Renaissance palace on Plaza de Don Gome in Córdoba's Santa Marina area, north of the Mezquita, and it is known for its twelve courtyards and a formal garden. Allow 1.5–2 hours. It is quietest between 10am and 11am on weekdays, so try not to arrive between 11am and 3pm on a weekend. It is closed on Mondays, and on Sundays it shuts at 3pm.
+quickAnswer: Palacio de Viana is a Renaissance palace on Plaza de Don Gome in Córdoba's Santa Marina area, north of the Mezquita, and it is known for its twelve courtyards and a formal garden. Allow about an hour for the patios, or 1.5–2 hours with the guided tour of the house. It is quietest between 10am and 11am on weekdays, so try not to arrive between 11am and 3pm on a weekend. It is closed on Mondays, and on Sundays it shuts at 3pm.
 faq:
   - q: When is the quietest time to visit Palacio de Viana?
     a: On weekdays it's usually quietest from 10am to 11am, just after opening. At weekends, try Saturday between 3pm and 4pm. Avoid 11am–3pm and 5pm–6pm on weekends, which are the busiest times. On Sunday it closes at 3pm.
@@ -61,7 +61,7 @@ faq:
     a: Plaza de Capuchinos and its Cristo de los Faroles, the Iglesia de Santa Marina and the Torre de la Malmuerta are all a short walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Twelve Courtyards Behind One Door
 

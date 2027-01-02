@@ -58,12 +58,12 @@ faq:
     a: Usually late spring, around November–December. Stay on the paths and don't walk through the flowers.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A stone chapel built for one view
 
-It's a small building with a lot of sky behind it. The Church of the Good Shepherd went up in 1935 as a memorial to the Mackenzie Country's pioneer runholders. Its walls are rough fieldstone gathered from the surrounding land, and it stands on a low rise right above the turquoise water.
+It's a small building with a lot of sky behind it. The Church of the Good Shepherd went up in 1935 as a memorial to the Mackenzie Country's pioneer runholders. Its concrete walls are faced with local stone, and it stands on a low rise right above the turquoise water.
 
 Step inside and the plan is plain: a short aisle of wooden pews leading to a clear window behind the altar. There is no stained glass. The altar window frames Lake Tekapo and the mountains beyond it, and that framed view is what everyone came to see. The chapel still holds interdenominational services.
 

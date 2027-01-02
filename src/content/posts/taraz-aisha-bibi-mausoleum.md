@@ -55,14 +55,14 @@ faq:
     a: Babaji Khatun Mausoleum stands on the same grounds. Back in Taraz you can visit the Karakhan and Dauitbek mausoleums, the ancient Taraz settlement and the Zhambyl Regional Museum.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Walls clad in carved clay
 
 Most tombs this old are plain brick. This one isn't. Every outer surface of Aisha Bibi is covered in carved terracotta tiles, fitted together so closely that the walls look stitched rather than built. Up close you can pick out dozens of separate geometric and floral motifs, each tile cut by hand.
 
-The building is small: a single chamber roughly a cube in shape, with slim corner columns. It dates to the Karakhanid period, usually placed in the 11th–12th centuries. A band of Kufic-style Arabic lettering runs through the decoration.
+The building is small: a single chamber roughly a cube in shape, with heavy columns at its four corners. It dates to the Karakhanid period, usually placed in the 11th–12th centuries. A band of Kufic-style Arabic lettering runs through the decoration.
 
 Look at the facade in low side-light. Shadows fill the recesses and the patterns stand out sharply. At midday the same wall looks flatter and more uniform in colour.
 

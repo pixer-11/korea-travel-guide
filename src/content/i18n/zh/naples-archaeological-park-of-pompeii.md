@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: naples-archaeological-park-of-pompeii
-srcHash: '87a11822544d'
+srcHash: '293d448b9045'
 title: 庞贝考古公园：那不勒斯旅行指南
 description: 庞贝考古公园是一座公元79年被维苏威火山掩埋的完整古罗马城市遗址，位于庞贝镇（Pompei），从那不勒斯乘火车约30分钟可达。
 quickAnswer: 庞贝考古公园是一座公元79年被维苏威火山掩埋的完整古罗马城市遗址，位于庞贝镇（Pompei），从那不勒斯乘火车约30分钟可达。至少要安排3-4小时（如果你是历史爱好者，可以安排一整天），从马里纳门（Porta Marina）进入，并尽量早上前往，以避开人群和夏季的酷热。请穿真正适合步行的鞋子——原始的罗马石板路凹凸不平，且几乎没有遮阴处。
@@ -38,7 +38,7 @@ faq:
 - **竞技场（Amphitheatre）**：现存最古老的罗马竞技场之一，比罗马斗兽场（Colosseum）更早建成，曾用于角斗士比赛。
 - **斯塔比亚浴场（Terme Stabiane）**和**论坛浴场（Forum Baths）**：公共浴场建筑群，展示了古罗马供暖水和地板的工程技术。
 - **逃亡者花园（Garden of the Fugitives）**和**石膏遗体铸像**：由遇难者留下的空洞制成的令人动容的石膏铸像，展示出人们在火山喷发瞬间被定住的最终姿态。
-- **神秘别墅（Villa of the Mysteries）**：就在马里纳门外、靠近火车站附近，以其狄俄尼索斯（Dionysiac）主题的壁画饰带闻名。
+- **神秘别墅（Villa of the Mysteries）**：位于遗址西北边缘的赫库兰尼姆门外，以其狄俄尼索斯（Dionysiac）主题的壁画饰带闻名。
 
 请至少留出三到四个小时；热衷历史的游客往往会安排一整天，尤其是如果同时前往规模较小的赫库兰尼姆（Herculaneum）或奥普隆蒂斯（Oplontis，位于Torre Annunziata），这两处同样可乘坐维苏威环线（Circumvesuviana）到达。
 

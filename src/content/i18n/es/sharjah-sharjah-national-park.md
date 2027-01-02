@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: sharjah-sharjah-national-park
-srcHash: '00631204775b'
+srcHash: 'b02305706a19'
 title: 'Parque Nacional de Sharjah: Guía de viaje (4.4★)'
 description: 'El Parque Nacional de Sharjah es un amplio y cuidado espacio verde situado en Al Dhaid Road (E88), en Al Qarayen, abierto todos los días de 8:00 a 22:00, con céspedes, un parque infantil, campos de fútbol y senderos sombreados. 4.4★ (9.349 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Parque Nacional de Sharjah es un amplio y cuidado espacio verde situado en Al Dhaid Road (E88), en Al Qarayen, abierto todos los días de 8:00 a 22:00, con céspedes, un parque infantil, campos de fútbol y senderos sombreados. Conviene visitarlo en las horas frescas de la mañana o después del atardecer, cuando las familias llenan el césped; si se busca tranquilidad, es mejor evitar las tardes de jueves y viernes. Basta con reservar una hora o dos, aunque la visita puede alargarse si se lleva un pícnic o los niños se entretienen en el parque infantil.
+quickAnswer: El Parque Nacional de Sharjah es un amplio y cuidado espacio verde situado en Al Dhaid Road (E88), en Al Qarayen, abierto todos los días de 8:00 a 22:00, con céspedes, un parque infantil, campos de fútbol y senderos sombreados. Conviene visitarlo en las horas frescas de la mañana o después del atardecer, cuando las familias llenan el césped; si se busca tranquilidad, es mejor evitar las tardes de viernes y sábado. Basta con reservar una hora o dos, aunque la visita puede alargarse si se lleva un pícnic o los niños se entretienen en el parque infantil.
 faq:
   - q: ¿Cuál es el horario del Parque Nacional de Sharjah?
     a: Abre todos los días de la semana de 8:00 a 22:00, sin ningún día de cierre.
   - q: ¿Hay que pagar entrada?
     a: 'No: se trata de un espacio verde público y gratuito, por lo que no hace falta ninguna entrada. Aun así, conviene llevar efectivo o tarjeta por si hay algún pequeño vendedor dentro del recinto.'
   - q: ¿Cuál es el mejor momento para visitarlo?
-    a: Las mañanas de la temporada fresca (de octubre a abril) son las más agradables para pasear, mientras que las tardes, durante todo el año, son el momento de más animación, con familias y partidos de fútbol. Si se prefiere evitar las aglomeraciones, es mejor no ir las tardes de jueves y viernes.
+    a: Las mañanas de la temporada fresca (de octubre a abril) son las más agradables para pasear, mientras que las tardes, durante todo el año, son el momento de más animación, con familias y partidos de fútbol. Si se prefiere evitar las aglomeraciones, es mejor no ir las tardes de viernes y sábado.
   - q: ¿Cómo se llega sin coche?
     a: No hay servicio directo de metro ni de tranvía, así que la opción más fiable es tomar un taxi o usar una aplicación de transporte con conductor, muy utilizadas en Sharjah. Si se va en coche, el aparcamiento en el propio parque es amplio.
   - q: ¿Cuánto tiempo conviene dedicarle?

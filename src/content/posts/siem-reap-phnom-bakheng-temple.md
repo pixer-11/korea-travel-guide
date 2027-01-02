@@ -72,10 +72,10 @@ faq:
     a: It's best known for sunset, with the sun going down in the west and Angkor Wat to the southeast, but visiting midday or even at sunrise avoids the crowds entirely while still offering the same panoramic view.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
-Every visitor to Angkor eventually ends up walking the same sandy path off the road between Angkor Wat and Angkor Thom, following signs toward a low forested hill that doesn't look like much from the base. Phnom Bakheng sits about 65 metres above the plain, and the climb is the point: this is Angkor's original state temple, built by King Yasovarman I between 889 and 910 CE, decades before Angkor Wat existed.
+Every visitor to Angkor eventually ends up walking the same sandy path off the road between Angkor Wat and Angkor Thom, following signs toward a low forested hill that doesn't look like much from the base. Phnom Bakheng sits about 65 metres above the plain, and the climb is the point: this is Angkor's original state temple, built by King Yasovarman I between 889 and 910 CE, more than two centuries before Angkor Wat existed.
 
 The temple itself is a stepped pyramid, five tiers of sandstone and laterite ringed by rows of small towers, many now collapsed into rubble piles rather than standing shrines. Originally it held 108 towers arranged around the central structure, a number tied to Hindu-Buddhist cosmology. Today the state of the ruins is part of the appeal: you're climbing something genuinely worn, not restored for photographs.
 

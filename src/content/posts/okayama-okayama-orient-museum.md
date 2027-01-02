@@ -53,7 +53,7 @@ faq:
     a: The Okayama Prefectural Museum of Art is next door, the Hayashibara Museum of Art is a short walk away, and Okayama Castle and Korakuen garden are both within walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Mesopotamia, ten minutes from the castle
@@ -64,7 +64,7 @@ It is an under-the-radar stop. The galleries tend to be calm, and you can spend 
 
 ## What's behind the glass
 
-The collection runs across several thousand years and a wide stretch of territory. It spans roughly from present-day Turkey and Syria across to Iran. Expect objects at hand scale rather than monumental sculpture, so give yourself time at each case. The material you'll typically find includes:
+The collection runs across several thousand years and a wide stretch of territory. It spans roughly from present-day Turkey and Syria across to Iran. Look for the winged Assyrian relief from the palace of Ashurnasirpal II in Nimrud, and give yourself time at each case. The material you'll typically find includes:
 
 - **Clay tablets and seals** in cuneiform, from the earliest writing cultures
 - **Ancient glass**, the thin iridescent vessels the region is known for

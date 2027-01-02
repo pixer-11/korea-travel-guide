@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: bariloche-parque-nacional-nahuel-huapi
-srcHash: '9bf24a5916e6'
+srcHash: '563dd0b27d8c'
 title: 'Parque Nacional Nahuel Huapi: guía de viaje de Bariloche (4.8★)'
 description: Bariloche está rodeada por completo por el Parque Nacional Nahuel Huapi, cuya intendencia se encuentra en Av. San Martín 24, a pocos pasos del Centro Cívico. Con 4.8★ (39,652 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
 quickAnswer: Bariloche está rodeada por completo por el Parque Nacional Nahuel Huapi, cuya intendencia se encuentra en Av. San Martín 24, a pocos pasos del Centro Cívico. Conviene dedicarle al menos tres días. El primero puede reservarse para recorrer la orilla del lago por el Circuito Chico, el segundo para una caminata desde Villa Catedral y el tercero para el largo viaje en coche hasta el cerro Tronador. Para hacer senderismo, la mejor época va de diciembre a marzo; para esquiar, de junio a septiembre.
 faq:
   - q: ¿Cómo se llega al Parque Nacional Nahuel Huapi desde Bariloche sin coche?
-    a: 'En realidad, ya está usted dentro del parque. Los autobuses urbanos, que se pagan con la tarjeta SUBE, llegan a las zonas principales: la línea 20 recorre la avenida Bustillo en dirección a Llao Llao y Puerto Pañuelo, mientras que la 55 va hasta Villa Catedral. Para ir al Tronador y a Pampa Linda, lo habitual es contratar una excursión o alquilar un coche.'
+    a: 'El parque rodea la ciudad. Los autobuses urbanos, que se pagan con la tarjeta SUBE, llegan a las zonas principales: la línea 20 recorre la avenida Bustillo en dirección a Llao Llao y Puerto Pañuelo, mientras que la 55 va hasta Villa Catedral. Para ir al Tronador y a Pampa Linda, lo habitual es contratar una excursión o alquilar un coche.'
   - q: ¿Cuál es la mejor época del año para visitarlo?
     a: Para hacer senderismo y encontrar los refugios atendidos, lo ideal es ir entre diciembre y marzo. En abril y mayo, los bosques de lenga se tiñen con los colores del otoño. La temporada de esquí en el cerro Catedral va de junio a septiembre.
   - q: ¿Cuántos días hacen falta?
@@ -20,7 +20,7 @@ faq:
 
 ## Un parque con una ciudad dentro
 
-Bariloche no está junto a este parque, sino dentro de él. Si baja usted desde el Centro Cívico y deja atrás sus arcadas de piedra gris y sus balcones de madera oscura, verá que el lago Nahuel Huapi llena el final de la calle. Sus aguas son frías y anchas, y en la orilla opuesta se suceden cerros cubiertos de bosque.
+Bariloche no está junto a este parque: el parque la rodea. Si baja usted desde el Centro Cívico y deja atrás sus arcadas de piedra gris y sus balcones de madera oscura, verá que el lago Nahuel Huapi llena el final de la calle. Sus aguas son frías y anchas, y en la orilla opuesta se suceden cerros cubiertos de bosque.
 
 Cerca de esa plaza, sobre la Av. San Martín, se levanta el edificio de la intendencia del parque. Es la primera parada recomendable para conseguir mapas e informarse sobre el estado de los senderos.
 

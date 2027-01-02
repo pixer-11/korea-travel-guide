@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taraz-aisha-bibi-mausoleum
-srcHash: '82c2f04bf776'
+srcHash: 'dab06d6c12d2'
 title: 'Mausoleo de Aisha Bibi: guía de viaje de Taraz (4.7★)'
 description: El mausoleo de Aisha Bibi se encuentra en la aldea homónima, a unos 18 km al oeste del centro de Taraz, y la forma más cómoda de llegar es en taxi. Con 4.7★ (1,300 reseñas), reunimos aquí las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: A unos 18 km al oeste del centro de Taraz, en la aldea de Aisha Bibi, se alza este mausoleo, al que se llega con mayor comodidad en taxi. Se trata de una pequeña tumba medieval de época karajánida cuyos muros exteriores están revestidos de placas de terracota tallada. Abre todos los días de 9am–6pm, y basta una hora para recorrerlo junto con el vecino mausoleo de Babaji Khatun.
@@ -22,7 +22,7 @@ faq:
 
 Las tumbas de semejante antigüedad suelen ser de ladrillo liso, pero esta es la excepción. Toda la superficie exterior de Aisha Bibi está revestida de placas de terracota tallada, encajadas con tal precisión que los muros parecen bordados más que construidos. De cerca se distinguen decenas de motivos geométricos y florales diferentes, y cada pieza fue cortada a mano.
 
-Se trata de un edificio pequeño: una única cámara de forma casi cúbica, flanqueada por esbeltas columnas en las esquinas. Data del periodo karajánida, que suele situarse entre los siglos XI y XII. Entre la decoración discurre una franja de inscripciones árabes de estilo cúfico.
+Se trata de un edificio pequeño: una única cámara de forma casi cúbica, flanqueada por gruesas columnas en las cuatro esquinas. Data del periodo karajánida, que suele situarse entre los siglos XI y XII. Entre la decoración discurre una franja de inscripciones árabes de estilo cúfico.
 
 Merece la pena contemplar la fachada cuando la luz llega baja y de lado. Las sombras rellenan los huecos y los dibujos resaltan con nitidez. A mediodía, en cambio, el mismo muro se ve más plano y de un color más uniforme.
 

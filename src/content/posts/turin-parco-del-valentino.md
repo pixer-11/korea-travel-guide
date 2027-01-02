@@ -68,7 +68,7 @@ place:
 tags:
   - turin
   - park
-quickAnswer: Parco del Valentino in Turin is the city's best-known riverside park, open 24 hours daily along the Po, and it's calmest on weekday and weekend mornings between 7am and 9am. Come for the neo-baroque Valentino Castle and the botanical rock garden, and avoid weekend afternoons from noon to 11pm when it's packed. The Borgo Medievale and its Rocca are closed for redevelopment.
+quickAnswer: Parco del Valentino in Turin is the city's best-known riverside park, open 24 hours daily along the Po, and it's calmest on weekday and weekend mornings between 7am and 9am. Come for the Baroque Valentino Castle and the botanical rock garden, and avoid weekend afternoons from noon to 11pm when it's packed. The Borgo Medievale and its Rocca are closed for redevelopment.
 faq:
   - q: How do I get to Parco del Valentino from central Turin?
     a: Walk about 15-20 minutes from Porta Nuova train station, or take tram 9 or 16 to the Pellico or Valentino stop beside the park. Marconi on metro Line 1 is about 10 minutes away on foot.

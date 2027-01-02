@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-topkapi-palace-museum
-srcHash: 'bd528461cba0'
+srcHash: '8d3c147f2a89'
 title: 'Museo del Palacio de Topkapi: guía de viaje de Estambul'
 description: El Palacio de Topkapi, sede de los sultanes otomanos durante casi 400 años, se alza en la punta de la península histórica de Sultanahmet, a poca distancia a pie de Santa Sofía.
 quickAnswer: El Palacio de Topkapi, sede de los sultanes otomanos durante casi 400 años, se alza en la punta de la península histórica de Sultanahmet, a poca distancia a pie de Santa Sofía (Hagia Sophia). Compra la entrada por internet con antelación (la entrada combinada incluye el palacio, el Harén y Hagia Irene), llega justo a la apertura y reserva al menos tres horas para recorrer los patios, el Tesoro y el Harén sin prisas.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-El Palacio de Topkapi fue el centro administrativo y residencial del Imperio otomano desde la década de 1460, cuando Mehmed II comenzó a construirlo, hasta mediados del siglo XIX, cuando los sultanes se trasladaron al más nuevo Palacio de Dolmabahçe, a orillas del Bósforo. Lo que queda no es tanto un único edificio como un complejo amurallado de patios, pabellones y quioscos con vistas a la confluencia del Cuerno de Oro, el Bósforo y el mar de Mármara.
+El Palacio de Topkapi, que Mehmed II comenzó a construir en 1459, fue el centro administrativo y residencial del Imperio otomano desde la década de 1460 hasta mediados del siglo XIX, cuando los sultanes se trasladaron al más nuevo Palacio de Dolmabahçe, a orillas del Bósforo. Lo que queda no es tanto un único edificio como un complejo amurallado de patios, pabellones y quioscos con vistas a la confluencia del Cuerno de Oro, el Bósforo y el mar de Mármara.
 
 Su valoración (4,6 sobre más de 100.000 reseñas) refleja tanto la magnitud del recinto como la densidad de lo que alberga: el Tesoro Imperial, con el puñal de Topkapi y el diamante del Cuchara de 86 quilates (Spoonmaker's Diamond), reliquias atribuidas al profeta Mahoma en la sala de las Reliquias Sagradas, y el Harén, donde realmente vivían la familia del sultán y su servidumbre.
 

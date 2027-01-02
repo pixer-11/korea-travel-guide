@@ -66,7 +66,7 @@ updatedDate: '2027-01-02'
 
 ## Why go
 
-Long before you reach the entrance, the building itself starts the show. Félix Candela and Santiago Calatrava designed it to look like the bleached skeleton of a whale, and up close the resemblance holds: white ribs of concrete arch over a glass shell, casting long slatted shadows across the plaza in the afternoon sun. Locals call the whole science-museum-plus-planetarium-plus-oceanarium complex simply "the City of Arts and Sciences," and the Príncipe Felipe is its intellectual heart, three floors of exhibits built for touching, cranking, and pressing buttons rather than reading wall text.
+Long before you reach the entrance, the building itself starts the show. Santiago Calatrava designed it to look like the bleached skeleton of a whale, and up close the resemblance holds: white ribs of concrete arch over a glass shell, casting long slatted shadows across the plaza in the afternoon sun. Locals call the whole science-museum-plus-planetarium-plus-oceanarium complex simply "the City of Arts and Sciences," and the Príncipe Felipe is its intellectual heart, three floors of exhibits built for touching, cranking, and pressing buttons rather than reading wall text.
 
 ## What to see and do
 

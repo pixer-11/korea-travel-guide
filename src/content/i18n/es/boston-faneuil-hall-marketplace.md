@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: boston-faneuil-hall-marketplace
-srcHash: '64f0d4e78666'
+srcHash: '2f292eea9643'
 title: 'Faneuil Hall Marketplace: guía de viaje de Boston (4,5★)'
 description: 'Faneuil Hall Marketplace, en el centro de Boston, reúne tres históricos edificios de granito que antaño fueron mercados junto a un paseo de adoquines al lado de Faneuil Hall. 4,5★ (49.972 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Faneuil Hall Marketplace, en el centro de Boston, reúne tres históricos edificios de granito que antaño fueron mercados junto a un paseo de adoquines al lado de Faneuil Hall. Su mercado de comida, sus tiendas y sus artistas callejeros atraen multitudes todo el año. Entre semana el ambiente es más tranquilo durante todo el horario de apertura (de 10:00 a 21:00). Los fines de semana conviene evitar la franja de 12:00 a 20:00; el momento más tranquilo es de 19:00 a 20:00, y solo se da los sábados, ya que los domingos el lugar cierra a las 19:00.
@@ -22,7 +22,7 @@ faq:
 
 Tres largos edificios de mercado se alinean uno junto a otro en dirección al puerto. El del medio, Quincy Market, luce columnas dóricas en cada extremo y está coronado por una rotonda con cúpula. A ambos lados, North Market y South Market se enfrentan entre sí a través de amplios pasillos peatonales pavimentados con ladrillo y adoquín.
 
-En el extremo occidental se alza el propio Faneuil Hall, la casa de reuniones de ladrillo construida en 1742. Una veleta dorada con forma de saltamontes gira sobre su cúpula. Entre ambos conjuntos, uno se encuentra en uno de los espacios públicos más visitados de Estados Unidos. Las valoraciones son constantemente altas, y nadie podría confundir este lugar con un rincón tranquilo.
+En el extremo occidental se alza el propio Faneuil Hall, la casa de reuniones de ladrillo inaugurada en 1742, reconstruida tras un incendio en 1761 y ampliada en 1806. Una veleta dorada con forma de saltamontes gira sobre su cúpula. Entre ambos conjuntos, uno se encuentra en uno de los espacios públicos más visitados de Estados Unidos. Las valoraciones son constantemente altas, y nadie podría confundir este lugar con un rincón tranquilo.
 
 ## Cómo encajan los tres mercados
 

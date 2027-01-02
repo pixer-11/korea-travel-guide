@@ -54,7 +54,7 @@ faq:
     a: Plaza de la Constitución and the Alcazaba fortress are both within easy walking distance, making it simple to fold the cathedral into a single morning of sightseeing in Distrito Centro.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 Locals call it La Manquita, "the one-armed woman," because the south tower stops abruptly at the roofline while the north tower rises to over 80 metres. Money meant for finishing it reportedly went to help American colonists fight the British in the 1780s, or so the popular story goes. Either way, the lopsided silhouette is now the thing people photograph from Calle Molina Lario before they've even bought a ticket.
@@ -67,7 +67,7 @@ Once you're through the entrance on Molina Lario, the scale is what registers fi
 
 The real showpiece is the choir stalls, carved in mahogany and cedar by Pedro de Mena and other 17th-century sculptors. Look for the religious figures carved into the choir stalls, including the 40 sculptures completed by Pedro de Mena.
 
-Side chapels branch off the ambulatory, each with its own retablo, painting, or tomb. The Capilla del Rosario and the Capilla de la Encarnación are worth slowing down for; both hold significant devotional art tied to the cathedral's original 16th-century commissions.
+Side chapels branch off the ambulatory, each with its own retablo, painting, or tomb. The Capilla del Rosario and the Capilla de la Encarnación are worth slowing down for; the Encarnación chapel holds a neoclassical altarpiece of 1785.
 
 ## The rooftop terraces
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-coptic-museum
-srcHash: 'f88137c34f6b'
+srcHash: '187cbc9b1c34'
 title: 'Museo Copto: guía de viaje de El Cairo (4.5★)'
 description: En la calle Mari Gerges del Cairo Viejo (el Cairo copto), a pocos pasos de la estación de metro Mar Girgis de la línea 1, se encuentra el Museo Copto. Con 4.5★ (1,707 reseñas), le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber.
 quickAnswer: 'En la calle Mari Gerges del Cairo Viejo (el Cairo copto), a pocos pasos de la estación de metro Mar Girgis de la línea 1, se encuentra el Museo Copto. Alberga la principal colección egipcia de la época cristiana: tejidos, iconos, piedra tallada y manuscritos. Para recorrerla hacen falta entre 1.5 y 2 horas. La hora más tranquila va de 9am a 10am, así que conviene llegar entonces; los fines de semana, en cambio, es mejor no ir entre las 12pm y las 3pm.'
@@ -15,12 +15,12 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: El museo requiere entre 1.5 y 2 horas. Si quiere ver también la Iglesia Colgante, Abu Serga y la Sinagoga Ben Ezra, que están muy cerca, calcule entre 1 y 2 horas más.
   - q: ¿Qué no hay que perderse?
-    a: Los códices de Nag Hammadi, el Salterio de al-Mudil, la piedra tallada de los monasterios de Bawit y Saqqara y los tejidos coptos.
+    a: El Salterio de al-Mudil, la piedra tallada de los monasterios de Bawit y Saqqara y los tejidos coptos.
 ---
 
 ## La entrada por la calle Mari Gerges
 
-El museo ocupa un edificio de 1908 encajado contra las murallas romanas de la Fortaleza de Babilonia. Su fundador, Marcus Simaika, reunió piezas procedentes de iglesias y monasterios coptos. Además rescató la carpintería de antiguas casas cairotas, de modo que el propio edificio forma parte de la exposición: la luz se tamiza a través de celosías de mashrabiya talladas y en lo alto se suceden techos de madera pintada.
+El museo, inaugurado en 1910, está encajado contra las murallas romanas de la Fortaleza de Babilonia. Su fundador, Marcus Simaika, reunió piezas procedentes de iglesias y monasterios coptos. Además rescató la carpintería de antiguas casas cairotas, de modo que el propio edificio forma parte de la exposición: la luz se tamiza a través de celosías de mashrabiya talladas y en lo alto se suceden techos de madera pintada.
 
 Entre las dos alas se abre un patio ajardinado con bancos. Es el lugar ideal para descansar a mitad de la visita. No se deshaga de la entrada mientras esté dentro.
 
@@ -28,13 +28,12 @@ Entre las dos alas se abre un patio ajardinado con bancos. Es el lugar ideal par
 
 Las salas siguen un orden más o menos cronológico que va desde el Egipto romano tardío hasta el periodo islámico. En algunas piezas de piedra todavía aparecen motivos faraónicos y griegos, tallados apenas uno o dos siglos antes que las primeras cruces. Estas son las piezas que merece la pena localizar:
 
-- **Códices de Nag Hammadi**: estos textos gnósticos encuadernados en cuero se hallaron en el Alto Egipto en 1945 y figuran entre los fondos más célebres del museo.
 - **Salterio de al-Mudil**: se trata de un antiguo libro de los Salmos en copto, completo, que apareció en la tumba de una niña.
 - **Frisos de piedra de Bawit y Saqqara**: hornacinas y capiteles tallados que proceden de los monasterios de Apa Apolo y Apa Jeremías.
 - **Tejidos coptos**: paneles de túnicas y medallones tejidos en los que se ven bailarines, aves y vides.
 - **Iconos y puertas de madera tallada**: muchos provienen de las iglesias del Cairo Viejo que pueden visitarse justo al lado.
 
-Las cartelas, en inglés y árabe, son escuetas. Para sacar más partido a la visita, conviene leer algo sobre el tema con antelación.
+El museo conserva además los códices de Nag Hammadi, los textos gnósticos hallados en el Alto Egipto en 1945, pero su biblioteca de manuscritos solo está abierta a investigadores especializados, así que no cuente con verlos. Las cartelas, en inglés y árabe, son escuetas. Para sacar más partido a la visita, conviene leer algo sobre el tema con antelación.
 
 ## Horarios y paseo por los alrededores
 

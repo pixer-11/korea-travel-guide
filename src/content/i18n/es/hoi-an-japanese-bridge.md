@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hoi-an-japanese-bridge
-srcHash: 'c4f9ec30cd9c'
+srcHash: 'f1dd284490f5'
 title: 'Puente Japonés: Guía de viaje de Hoi An'
 description: El Puente Japonés (Chùa Cầu) es el icónico puente cubierto de madera de Hoi An, construido hacia el año 1600 sobre un pequeño canal cerca de la calle Nguyễn Thị Minh Khai, en pleno corazón del Casco Antiguo.
 quickAnswer: El Puente Japonés (Chùa Cầu) es el icónico puente cubierto de madera de Hoi An, construido hacia el año 1600 sobre un pequeño canal cerca de la calle Nguyễn Thị Minh Khai, en pleno corazón del Casco Antiguo. Visítalo justo a la apertura (9am) o después del atardecer, cuando los faroles iluminan la estructura (cierra de 11am a 3pm y luego permanece abierto hasta las 10pm), y reserva entre 15 y 20 minutos para verlo junto con el pequeño santuario en su interior; la entrada requiere el ticket patrimonial del Casco Antiguo de Hoi An. Combínalo con un paseo por el malecón y las casas de comerciantes cercanas, ya que se encuentra justo en el extremo occidental del casco antiguo.
@@ -22,7 +22,7 @@ faq:
 
 Pocas construcciones concentran tanto simbolismo en 18 metros como el Puente Japonés (conocido localmente como Chùa Cầu, o "Puente Pagoda"). Construido por la comunidad de comerciantes japoneses de Hoi An a finales del siglo XVI o principios del XVII, y reconstruido varias veces desde entonces, tiene un santuario integrado directamente en su estructura.
 
-El techo curvo de tejas, la madera desgastada por el tiempo y las parejas de estatuas guardianas (monos en un extremo, perros en el otro, que se cree marcan los años en que comenzó y terminó la construcción del puente según el zodiaco vietnamita) lo convierten en el lugar más fotografiado de la ciudad; incluso aparece impreso en el billete vietnamita de 20.000 dong.
+El techo curvo de tejas y las parejas de estatuas guardianas (monos en un extremo, perros en el otro, que se cree marcan los años en que comenzó y terminó la construcción del puente según el zodiaco vietnamita) lo convierten en el lugar más fotografiado de la ciudad; incluso aparece impreso en el billete vietnamita de 20.000 dong.
 
 ## Cómo llegar
 
@@ -36,7 +36,7 @@ No hay estacionamiento propio junto al puente, así que conviene usar uno de los
 
 El puente en sí es corto —lo cruzarás en menos de un minuto—, pero los detalles premian a quien se detenga a mirar con calma. Entra al pequeño santuario del lado norte, dedicado a Bắc Đế Trấn Võ, una deidad que, según se cree, controla el clima y protege contra las inundaciones, que fueron y siguen siendo una amenaza real para esta ciudad ribereña situada en una zona baja.
 
-Fíjate en los paneles de madera tallada, en el techo ligeramente hundido tras siglos de asentamiento, y en la tablilla de piedra con una inscripción que data una renovación. Los fotógrafos suelen tomar sus fotos desde la pequeña calle lateral río abajo, que enmarca el puente junto con su reflejo en el canal.
+Fíjate en los paneles de madera tallada y en la tablilla de piedra con una inscripción que data una renovación. Los fotógrafos suelen tomar sus fotos desde la pequeña calle lateral río abajo, que enmarca el puente junto con su reflejo en el canal.
 
 La entrada al puente está incluida en el ticket patrimonial del Casco Antiguo de Hoi An, que se vende en casetas alrededor del perímetro del casco antiguo; el mismo ticket también da acceso a un puñado de casas históricas, salones de reunión y museos, así que vale la pena aprovecharlo más allá del puente. Ten en cuenta que el puente en sí es bastante pequeño y se llena rápido de gente; la mayoría pasa allí entre 15 y 20 minutos, más si la fila para las fotos es larga.
 

@@ -72,11 +72,11 @@ faq:
       15-20 minute walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
-Long before it became the place where you queue for a ferry ticket, this squat, reddish-brown sandstone ring was a fort built to keep the British out of New York Harbor. You walk up and the shape alone tells the story: thick circular walls, no sharp corners, originally ringed by water on three sides until landfill pushed the shoreline out and left it stranded on solid ground.
+Long before it became the place where you queue for a ferry ticket, this squat, reddish-brown sandstone ring was a fort built to keep the British out of New York Harbor. You walk up and the shape alone tells the story: thick circular walls, no sharp corners, originally set on an artificial island just offshore until landfill pushed the shoreline out and left it stranded on solid ground.
 
 Stand inside the open-air courtyard and you're standing in a building that has been an army fort, an entertainment hall, an aquarium, and, for nearly 35 years in the 19th century, the busiest immigrant processing station in the United States, years before Ellis Island existed. More than 8 million people passed through these walls between 1855 and 1890.
 

@@ -74,7 +74,7 @@ faq:
     a: 'Yes, it holds a different draw: the tombs of Michelangelo, Galileo, and Machiavelli, plus Giotto''s frescoes and Brunelleschi''s Pazzi Chapel, none of which overlap with those other sights.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 You feel Santa Croce before you see its famous facade. The piazza in front of it is one of Florence's largest open spaces, a flat expanse of grey stone that in the 16th century hosted calcio storico matches and public executions, and today hosts tourists photographing the church's green-and-white marble front, a 19th-century neo-Gothic addition, not original to the medieval building behind it.
 
@@ -84,13 +84,13 @@ Step through the doors and the temperature drops, the noise of the piazza falls 
 
 This isn't just a church. It's effectively Italy's pantheon. Michelangelo is buried here. So is Galileo, whose monument sits opposite, added a century after his death once the Church's objections had cooled. Machiavelli, Rossini, and the poet Ugo Foscolo are here too, along with a cenotaph for Dante, who never actually made it home from exile to be buried in his native city.
 
-Beyond the tombs, the real draw for art lovers is Giotto's fresco cycles in the Bardi and Peruzzi chapels near the altar, worn in places, but foundational to Western painting, done decades before his more famous work in Padua and Assisi.
+Beyond the tombs, the real draw for art lovers is Giotto's fresco cycles in the Bardi and Peruzzi chapels near the altar, worn in places, but foundational to Western painting.
 
 ## What to see inside
 
 Walk the nave slowly and you'll pass funerary monuments on both sides before reaching the sanctuary, where the Giotto frescoes depict scenes from the lives of St. Francis and St. John. Off the right transept, the Pazzi Chapel, reached through a tranquil cloister, is Brunelleschi's small masterpiece of Renaissance proportion: a grey-and-white geometric calm after the ornate nave.
 
-In the sacristy, don't skip Cimabue's Crucifix, badly damaged in the catastrophic 1966 Arno flood and left partially restored as a deliberate reminder of that disaster. Santa Croce, sitting in a low part of the city, took the worst of the floodwaters. Nearby, Donatello's gilded Cavalcanti Annunciation and his wooden Crucifix (the one Brunelleschi reportedly mocked as looking like a peasant on the cross) reward a slow look.
+In the sacristy, don't skip Cimabue's Crucifix, badly damaged in the catastrophic 1966 Arno flood and left partially restored as a deliberate reminder of that disaster. Santa Croce, sitting in a low part of the city, took the worst of the floodwaters. Back in the church, Donatello's gilded Cavalcanti Annunciation on the south wall and his wooden Crucifix in the Bardi di Vernio chapel (the one Brunelleschi reportedly mocked as looking like a peasant on the cross) reward a slow look.
 
 ## Getting there
 

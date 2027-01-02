@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-castle-clinton-national-monument
-srcHash: 'db24a2fb5a9f'
+srcHash: '58c90b548065'
 title: 'Castle Clinton National Monument: guía de viaje de Nueva York'
 description: Castle Clinton National Monument se encuentra en la punta sur de Battery Park, en Manhattan, justo junto al agua. 4.4★ (21,746 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: 'Castle Clinton National Monument se encuentra en la punta sur de Battery Park, en Manhattan, justo junto al agua. La entrada es gratuita y merece 20-30 minutos por tu cuenta: la mayoría de la gente pasa por aquí simplemente para comprar los billetes del ferry a la Estatua de la Libertad/Ellis Island, así que llega a primera hora de la mañana, antes de que se formen las colas del ferry, si realmente quieres recorrer el fuerte con calma.'
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Mucho antes de convertirse en el lugar donde haces cola para comprar el billete del ferry, este anillo bajo y achaparrado de piedra arenisca rojiza era un fuerte construido para mantener a los británicos fuera del puerto de Nueva York (New York Harbor). Basta con acercarse para que la propia forma cuente la historia: muros circulares gruesos, sin esquinas afiladas, originalmente rodeado de agua en tres de sus lados hasta que el relleno de terreno empujó la costa hacia fuera y lo dejó varado en tierra firme.
+Mucho antes de convertirse en el lugar donde haces cola para comprar el billete del ferry, este anillo bajo y achaparrado de piedra arenisca rojiza era un fuerte construido para mantener a los británicos fuera del puerto de Nueva York (New York Harbor). Basta con acercarse para que la propia forma cuente la historia: muros circulares gruesos, sin esquinas afiladas, originalmente asentado sobre una isla artificial frente a la costa hasta que el relleno de terreno empujó la costa hacia fuera y lo dejó varado en tierra firme.
 
 Al pararte en el patio al aire libre, estás dentro de un edificio que ha sido fuerte militar, sala de espectáculos, acuario y, durante casi 35 años en el siglo XIX, la estación de procesamiento de inmigrantes más concurrida de Estados Unidos, años antes de que existiera Ellis Island. Más de 8 millones de personas pasaron por estos muros entre 1855 y 1890.
 

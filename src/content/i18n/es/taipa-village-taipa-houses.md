@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipa-village-taipa-houses
-srcHash: 'cbe625044cc6'
+srcHash: '626f4987b408'
 title: 'Casas de Taipa: guía de viaje de Taipa Village (4.2★)'
 description: En la Avenida da Praia de la Villa de Taipa, en Macao, se alinean las Casas de Taipa, cinco viviendas coloniales de color verde menta. Con una valoración de 4.2★ (2,072 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Las Casas de Taipa (Taipa Houses) son cinco viviendas coloniales de color verde menta alineadas en la Avenida da Praia, en la Villa de Taipa (Taipa Village), en Macao. Albergan un museo vivo macaense, salas de exposiciones, una librería con galería y un restaurante macaense. La visita lleva entre 45 y 60 minutos. Vaya de martes a domingo, cuando las casas museo abren de 10am a 7pm (los lunes cierran). Merece la pena completar el recorrido con la cercana Rua do Cunha y la iglesia de Nuestra Señora del Carmen (Our Lady of Carmo Church).
@@ -20,7 +20,7 @@ faq:
 
 ## Cinco casas frente a una antigua orilla
 
-El agua que contemplaban estas casas ya casi ha desaparecido. Se levantaron en 1921 para alojar a funcionarios macaenses y a sus familias, junto al paseo que entonces bordeaba la costa de Taipa. Con el tiempo, los terrenos ganados al mar hicieron retroceder la línea de costa. Desde las galerías se divisa ahora una franja protegida de humedal y manglar y, al fondo, las torres de los casinos del Cotai Strip.
+El agua que contemplaban estas casas ya casi ha desaparecido. Se levantaron en 1921 para alojar a funcionarios macaenses y a sus familias, junto al paseo que entonces bordeaba la costa de Taipa. Con el tiempo, los terrenos ganados al mar hicieron retroceder la línea de costa. Desde las galerías se divisa ahora un pequeño humedal y, al fondo, las torres de los casinos del Cotai Strip.
 
 Pintadas de verde menta con molduras blancas, las casas se suceden una junto a otra a la sombra de unos banianos. A cada galería elevada se sube por unos escalones. Las fachadas dan a la Avenida da Praia, el paseo que se extiende al pie de la colina de la iglesia.
 

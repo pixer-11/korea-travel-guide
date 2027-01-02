@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: coloane-camoes-garden
-srcHash: 'b560ec302649'
+srcHash: '06dd04e79b2a'
 title: 'Jardín de Camões: guía de viaje de la península de Macao (4.2★)'
 description: 'En la península de Macao, junto a la Praça de Luís de Camões, se encuentra el Jardín de Camões, a unos 10 minutos a pie de las Ruinas de San Pablo. Valoración de 4.2★ (515 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Jardín de Camões se encuentra en la península de Macao, junto a la Praça de Luís de Camões, a unos 10 minutos a pie de las Ruinas de San Pablo. Abre todos los días de 6am a medianoche. Conviene ir temprano por la mañana, cuando la sombra es más fresca y se reúnen quienes acuden a hacer ejercicio. Reserve una hora para contemplar el busto de bronce de Camões y visitar también la vecina Casa Garden y el Antiguo Cementerio Protestante.
@@ -26,7 +26,7 @@ En lo alto de la Praça de Luís de Camões, dentro de la parroquia de Santo Ant
 
 Lejos de extenderse en llano, el jardín trepa por una pequeña colina. Sus senderos ascienden entre enormes bloques de granito, y por encima de los muros cuelgan las raíces aéreas de viejos baniános. Gracias a la cubierta de los árboles, casi todos los caminos permanecen a la sombra, algo muy de agradecer durante los húmedos veranos de Macao.
 
-Su origen se remonta al siglo XVIII, cuando formaba parte de la finca de un acaudalado comerciante. El nombre chino, 白鴿巢 (Pak Kap Chau, «nido de palomas blancas»), recuerda las palomas que se criaban aquí en aquella época. A finales del siglo XIX los terrenos pasaron a ser de propiedad pública. Aun así, el lugar conserva más el aire del jardín trasero de una mansión privada que el de un parque urbano.
+Su origen se remonta al siglo XVIII, cuando formaba parte de la finca de un acaudalado comerciante. El nombre chino, 白鴿巢 (Pak Kap Chau, «nido de palomas blancas»), procede de las numerosas palomas que un propietario portugués posterior criaba aquí. A finales del siglo XIX los terrenos pasaron a ser de propiedad pública. Aun así, el lugar conserva más el aire del jardín trasero de una mansión privada que el de un parque urbano.
 
 ## El poeta de la gruta
 

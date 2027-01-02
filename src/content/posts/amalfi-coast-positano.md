@@ -25,7 +25,7 @@ place:
 tags:
   - amalfi coast
   - Positano
-quickAnswer: Positano is best visited as a 1–2 night stay or a well-timed day trip from Sorrento or Amalfi, arriving by SITA bus or ferry rather than car. Spend your time walking down (not up) Via dei Mulini to Spiaggia Grande, eat by the sea on a beach-club terrace, and go in May, June or late September to skip the August crush. Budget a full day minimum — the town rewards slow wandering more than a checklist visit.
+quickAnswer: Positano is best visited as a 1–2 night stay or a well-timed day trip from Sorrento or Amalfi, arriving by SITA bus or ferry rather than car. Spend your time walking down (not up) Via dei Mulini to Spiaggia Grande, eat by the sea on a beach-club terrace, and go in May, June or late September to skip the August crush. Half a day covers the main sights, but the town rewards slow wandering, so give it a full day if you can.
 faq:
   - q: How do I get to Positano without a car?
     a: Take the SITA Sud bus along the SS163 coastal road from Sorrento, Amalfi, or Salerno, or catch a seasonal ferry/hydrofoil (roughly April–October) from those same towns plus Naples and Capri. Ferries are often faster and give better views.
@@ -39,7 +39,7 @@ faq:
     a: Spiaggia Grande is the main beach right in town, with cafés and beach clubs; Spiaggia di Fornillo, a short walk or boat ride west, is smaller and less crowded.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Positano

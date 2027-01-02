@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: suzhou-suzhou-museum
-srcHash: 'bf9a78b7f83e'
+srcHash: 'af69eb082532'
 title: 'Museo de Suzhou: Guía de viaje (4.4★)'
 description: El Museo de Suzhou, en Dongbei Jie junto al Jardín del Administrador Humilde, es una parada de medio día para quienes visitan el casco antiguo — entrada gratuita (reserva antes en línea una franja horaria; cierra los lunes salvo festivos nacionales), diseñado por I.M. Pei. 4.4★ (498 reseñas) — opiniones de los visitantes, horarios y consejos.
 quickAnswer: El Museo de Suzhou, en Dongbei Jie junto al Jardín del Administrador Humilde, es una parada de medio día para quienes visitan el casco antiguo — entrada gratuita (reserva antes en línea una franja horaria; cierra los lunes salvo festivos nacionales), diseñado por I.M. Pei, y se disfruta mejor justo al abrir en una mañana de martes a viernes, antes de que lleguen los grupos turísticos. Calcula entre 90 minutos y dos horas, más si te detienes a disfrutar del patio-jardín.
@@ -15,14 +15,14 @@ faq:
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
     a: Ve una mañana de martes a viernes lo más cerca posible de la hora de apertura. Las multitudes aumentan de forma constante a media mañana y se mantienen densas durante toda la tarde, especialmente los fines de semana y en los días festivos nacionales chinos.
   - q: ¿Qué más hay cerca?
-    a: El Jardín del Administrador Humilde (Humble Administrator's Garden) está justo al lado, la Mansión del Príncipe Zhong (Prince Zhong's Mansion) linda con el museo, y tanto las tiendas de la calle Guanqian (Guanqian Street) como las casas de té junto al canal de la calle Pingjiang (Pingjiang Road) están a un corto paseo.
+    a: El Jardín del Administrador Humilde (Humble Administrator's Garden) está justo al lado, la Mansión del Príncipe Zhong (Prince Zhong's Mansion) es el ala antigua del museo, y tanto las tiendas de la calle Guanqian (Guanqian Street) como las casas de té junto al canal de la calle Pingjiang (Pingjiang Road) están a un corto paseo.
 ---
 
 ## Por qué ir
 
 Doblas la esquina desde el Jardín del Administrador Humilde (Humble Administrator's Garden) esperando ver más muros encalados y tejas grises, y eso es exactamente lo que encuentras — solo que reinterpretado en vidrio, acero y granito pulido. I.M. Pei, de familia originaria de Suzhou y que volvió tarde en su carrera para diseñar este edificio, tomó la clásica arquitectura en blanco y negro de las dinastías Ming y Qing propia de la ciudad y la destiló en líneas geométricas nítidas y claraboyas en forma de diamante.
 
-El museo está justo al lado del Zhuozheng Yuan (Jardín del Administrador Humilde) y linda con la antigua Mansión del Príncipe Zhong (Prince Zhong's Mansion), así que el entorno ya hace la mitad del trabajo antes incluso de ver una pieza.
+El museo está justo al lado del Zhuozheng Yuan (Jardín del Administrador Humilde) e incluye la antigua Mansión del Príncipe Zhong (Prince Zhong's Mansion), así que el entorno ya hace la mitad del trabajo antes incluso de ver una pieza.
 
 ## Lo que realmente verás
 
@@ -38,7 +38,7 @@ La luz cae a través de claraboyas piramidales y aberturas en forma de diamante 
 
 ## Cómo llegar
 
-El museo se encuentra en 204 Dongbei Jie, en el distrito de Gusu (Gusu District), en el núcleo histórico al norte de la zona comercial de la calle Guanqian (Guanqian Street). Está a poca distancia a pie del casco antiguo de Suzhou, surcado de canales, y la mayoría de los visitantes lo combinan con el Jardín del Administrador Humilde y su vecino, la Mansión del Príncipe Zhong (Prince Zhong's Mansion), todo a pocos minutos a pie entre sí.
+El museo se encuentra en 204 Dongbei Jie, en el distrito de Gusu (Gusu District), en el núcleo histórico al norte de la zona comercial de la calle Guanqian (Guanqian Street). Está a poca distancia a pie del casco antiguo de Suzhou, surcado de canales, y la mayoría de los visitantes combinan el museo y su ala antigua, la Mansión del Príncipe Zhong (Prince Zhong's Mansion), con el Jardín del Administrador Humilde, justo al lado.
 
 En metro, toma la Línea 6 hasta la estación Zhuozhengyuan Subo, que debe su nombre al Jardín del Administrador Humilde y al museo y queda a pocos minutos a pie. Desde Beisita, en la Línea 4, son unos 15 minutos a pie. Si tomas un taxi o un servicio de coche compartido desde un hotel fuera del casco antiguo, el tráfico en los callejones estrechos cerca de la calle Pingjiang (Pingjiang Road) puede ralentizar el trayecto.
 

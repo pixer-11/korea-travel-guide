@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fremantle-fremantle-markets
-srcHash: 'fcc82db58f5c'
+srcHash: '9890b84448e8'
 title: 'Fremantle Markets: guía de viaje (4.4★)'
 description: En la esquina de South Terrace con Henderson Street, a 10 minutos a pie de la estación de Fremantle, el mercado Fremantle Markets ocupa una nave en pie desde 1897. Con 4.4★ (17,841 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: El mercado Fremantle Markets ocupa una nave que se mantiene en pie desde 1897, en la esquina de South Terrace con Henderson Street, en Fremantle. Desde la estación de Fremantle se llega en 10 minutos a pie. Abre de viernes a domingo y los lunes festivos, de 9am–6pm, y permanece cerrado el resto de la semana. Conviene reservarle entre una y dos horas y combinar la visita con la prisión de Fremantle (Fremantle Prison) o con los cafés de South Terrace.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Qué días abre Fremantle Markets?
     a: Abre los viernes, sábados, domingos y lunes festivos, de 9am–6pm, y cierra el resto de la semana. Como los días festivos pueden alterar el horario, consulte la web oficial antes de ir.
   - q: ¿Cómo se llega a Fremantle Markets desde Perth?
-    a: Tome la línea de Fremantle de Transperth hasta la estación de Fremantle, que es la última parada. Desde allí, camine unos 10 minutos por Market Street hasta la esquina de South Terrace con Henderson Street. El autobús gratuito Fremantle CAT también pasa cerca.
+    a: Tome la línea de Fremantle de Transperth hasta la estación de Fremantle, que es la última parada. Desde allí, camine unos 10 minutos por Market Street hasta la esquina de South Terrace con Henderson Street.
   - q: ¿Cuánto tiempo hay que dedicar a Fremantle Markets?
     a: Con una o dos horas le dará tiempo a ver la nave de artesanía y los puestos de productos frescos y comida. Si además quiere visitar la prisión de Fremantle y el puerto pesquero (Fishing Boat Harbour), sume media jornada.
   - q: ¿Se puede pagar con tarjeta en los puestos de Fremantle Markets?
@@ -32,7 +32,7 @@ Qué no debe perderse:
 
 ## Cómo llegar a la esquina de South Terrace
 
-Desde Perth, lo más cómodo es el tren. La línea de Fremantle termina en la estación de Fremantle, y desde allí basta con caminar unos 10 minutos hacia el sur por Market Street hasta desembocar en South Terrace. El autobús gratuito Fremantle CAT también pasa por la zona en su recorrido circular, algo muy práctico si vuelve del puerto.
+Desde Perth, lo más cómodo es el tren. La línea de Fremantle termina en la estación de Fremantle, y desde allí basta con caminar unos 10 minutos hacia el sur por Market Street hasta desembocar en South Terrace. El autobús gratuito Fremantle CAT, que quizá todavía vea mencionado, dejó de funcionar en 2023.
 
 También se puede ir en coche, aunque los fines de semana el aparcamiento en Fremantle se llena enseguida. Las plazas de pago se reparten entre los aparcamientos municipales y la calle, y cada parquímetro indica las tarifas y el tiempo máximo permitido. Otra opción es el ferri que une el muelle Barrack Street Jetty de Perth con Fremantle. Antes de contar con él, consulte el horario de la empresa que opera el ferri.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: naples-archaeological-park-of-pompeii
-srcHash: '87a11822544d'
+srcHash: '293d448b9045'
 title: 'Parque Arqueológico de Pompeya: Guía de viaje de Nápoles'
 description: El Parque Arqueológico de Pompeya es una ciudad romana completa sepultada por el Vesubio en el año 79 d. C., ubicada en la localidad de Pompei, a unos 30 minutos en tren de Nápoles.
 quickAnswer: 'El Parque Arqueológico de Pompeya es una ciudad romana completa sepultada por el Vesubio en el año 79 d. C., ubicada en la localidad de Pompei, a unos 30 minutos en tren de Nápoles. Calcula un mínimo de 3-4 horas (un día entero si te apasiona la historia), entra por Porta Marina y ve a primera hora de la mañana para evitar tanto las multitudes como el calor del verano. Lleva calzado cómodo de verdad: los adoquines romanos originales son irregulares y hay poca sombra.'
@@ -42,7 +42,7 @@ El yacimiento es enorme —unas 66 hectáreas, de las cuales aproximadamente dos
 - **Anfiteatro**: uno de los anfiteatros romanos más antiguos que se conservan, anterior al Coliseo, usado para los combates de gladiadores.
 - **Terme Stabiane** y las **Termas del Foro**: complejos termales públicos que muestran la ingeniería romana para calentar el agua y los suelos.
 - **Jardín de los Fugitivos** y los **moldes de yeso de los cuerpos**: inquietantes moldes creados a partir de los huecos que dejaron las víctimas, que muestran las posiciones finales de quienes quedaron atrapados en la erupción.
-- **Villa de los Misterios**, justo a las afueras de Porta Marina, cerca de la parada de tren, famosa por su friso dionisíaco.
+- **Villa de los Misterios**, fuera de la Puerta de Herculano, en el extremo noroeste del yacimiento, famosa por su friso dionisíaco.
 
 Resérvate un mínimo de tres a cuatro horas; los viajeros más apasionados por la historia suelen dedicarle un día entero, sobre todo si combinan la visita con los yacimientos más pequeños de Herculano u Oplontis (Torre Annunziata), ambos accesibles por la misma línea Circumvesuviana.
 

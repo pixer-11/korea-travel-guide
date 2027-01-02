@@ -99,7 +99,7 @@ faq:
       historical walking loop.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -118,7 +118,7 @@ There is no metro line serving the museum directly yet, so taxis, Grab motorbike
 
 Start outside: the courtyard displays captured US aircraft (including an F-5 fighter jet and a Chinook helicopter), tanks, and artillery, which kids and casual visitors often find the most approachable entry point. Inside, the ground floor typically covers the history of the conflict and international anti-war protest movements, while upper floors house the harder-hitting galleries, the Agent Orange/dioxin exhibit documenting chemical warfare's effects on Vietnamese civilians and US veterans alike, and the "Requiem" exhibition of photographs taken by journalists (from both sides) who died covering the war, curated with help from photographer Tim Page.
 
-The reconstructed guillotine and tiger cage displays, relocated from Con Dao prison, show French and South Vietnamese-era detention methods. None of this is sanitized. Expect graphic photographs of casualties and deformities from chemical exposure, so it's not recommended for young children.
+The guillotine and the reproduced tiger cages show French and South Vietnamese-era detention methods. None of this is sanitized. Expect graphic photographs of casualties and deformities from chemical exposure, so it's not recommended for young children.
 
 ## When to go
 

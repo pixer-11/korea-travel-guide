@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kobe-kobe-port-tower
-srcHash: 'e13e45d7593c'
+srcHash: '9393ce4b507a'
 title: 'Kobe Port Tower: Guía de viaje (4.2★)'
 description: 'Kobe Port Tower es el emblemático edificio rojo con forma de reloj de arena en Naka Pier, dentro del Meriken Park de Kobe, abierto todos los días de 9:00 a 23:00 con plantas de observación a partir de unos 75 m de altura y una terraza en la azotea. 4.2★ (12,343 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Kobe Port Tower es el emblemático edificio rojo con forma de reloj de arena en Naka Pier, dentro del Meriken Park de Kobe, abierto todos los días de 9:00 a 23:00 con plantas de observación a partir de unos 75 m de altura y una terraza en la azotea. Es más concurrida entre las 11:00 y las 20:00 los fines de semana, así que lo ideal es visitarla por la mañana justo tras la apertura o después del anochecer para ver el perfil urbano iluminado. Para subir se necesita una entrada con hora asignada. Dedícale entre 45 y 60 minutos, y luego camina por el paseo marítimo hasta el Kobe Maritime Museum, justo al lado.
@@ -18,7 +18,7 @@ faq:
     a: El Kobe Maritime Museum está justo al lado de la torre, y las tiendas y restaurantes de Harborland quedan a 10-15 minutos a pie hacia el oeste siguiendo el paseo marítimo.
 ---
 
-La ves antes de llegar al agua: una estructura de acero rojo estrechada en el centro como un reloj de arena, que se eleva 108 metros sobre el puerto de Kobe. Kobe Port Tower lleva anclada en el Meriken Park desde 1963, y sigue siendo la silueta que la mayoría de la gente imagina al pensar en esta ciudad.
+La ves antes de llegar al agua: una estructura de acero rojo estrechada en el centro como un reloj de arena, que se eleva 108 metros sobre el puerto de Kobe. Kobe Port Tower se alza en el muelle Naka desde 1963, y sigue siendo la silueta que la mayoría de la gente imagina al pensar en esta ciudad.
 
 De cerca, la estructura parece casi imposiblemente esbelta para su altura. El entramado de acero capta la luz de forma distinta a lo largo del día: rojo óxido apagado al mediodía, resplandor carmesí cuando cae el sol y se encienden las luces de la torre.
 

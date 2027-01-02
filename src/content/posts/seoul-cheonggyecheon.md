@@ -63,7 +63,7 @@ faq:
     a: Gwangjang Market for street food, Insadong for traditional shopping, and Dongdaemun Design Plaza further east all sit within walking distance of the path.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -72,7 +72,7 @@ You come down a short flight of steps off a six-lane road and the city noise dro
 
 ## What you're actually looking at
 
-Cheonggyecheon isn't a natural feature you're rediscovering. It's a civil engineering project dating from 2005. For decades the stream ran under an expressway. The water underneath was largely pumped in, and the 5.84 km stretch from Taepyeong-ro through Dongdaemun to Sindap Railway Bridge was restored as a linear park. Knowing that changes how you read what you see: the stone embankments, the rows of low bridges each with their own name and design, the LED-lit "Candlelight Fountain" pattern near the start, and the mosaic tile mural quoting a Joseon-era royal procession are all part of one deliberate, continuous design, not accumulated history.
+Cheonggyecheon isn't a natural feature you're rediscovering. It's a civil engineering project dating from 2005. For decades the stream ran under an expressway. Most of the water you see is pumped in, and the 5.84 km stretch from Taepyeong-ro through Dongdaemun to Sindap Railway Bridge was restored as a linear park. Knowing that changes how you read what you see: the stone embankments, the rows of low bridges each with their own name and design, the LED-lit "Candlelight Fountain" pattern near the start, and the mosaic tile mural quoting a Joseon-era royal procession are all part of one deliberate, continuous design, not accumulated history.
 
 Along the first kilometer near Gwanghwamun you'll pass sculptures, including Claes Oldenburg's spiral-shaped "Spring," before the path narrows and turns quieter, more residential, as it heads toward Dongdaemun.
 

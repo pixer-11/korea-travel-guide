@@ -86,7 +86,7 @@ faq:
     a: No, the bridge is a free public roadway open 24 hours; any cost you'll pay is for a ferry ride, rickshaw, or taxi to get there.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 You feel Howrah Bridge before you see it clearly, the low rumble of trucks, the honking, the shuffle of thousands of feet crossing steel grating that has carried Kolkata's traffic since 1943.
@@ -136,4 +136,4 @@ Since this is a very popular, heavily trafficked landmark, the real trick is avo
 - Combine your visit with Mullick Ghat flower market, which sits directly under the bridge's Kolkata end and is busiest before 8am
 - Don't stop to photograph from the bridge deck itself. It's technically discouraged and traffic doesn't slow down for you
 
-Most visitors spend 30 to 60 minutes here, longer if you add the flower market or a river crossing by boat. Either way, you leave with the sense of a city genuinely running through, not around, one 82-year-old bridge.
+Most visitors spend 30 to 60 minutes here, longer if you add the flower market or a river crossing by boat. Either way, you leave with the sense of a city genuinely running through, not around, a bridge commissioned in 1943.

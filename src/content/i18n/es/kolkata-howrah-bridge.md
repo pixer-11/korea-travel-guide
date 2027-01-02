@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kolkata-howrah-bridge
-srcHash: '49c9e836c4ea'
+srcHash: 'a3f4b65b21b5'
 title: 'Puente Howrah: Guía de viaje de Calcuta (4.6★)'
 description: 'El puente Howrah es el icónico puente cantilever de Calcuta, construido en 1943 sobre el río Hooghly, abierto las 24 horas y que se disfruta mejor al amanecer o desde un ferry fluvial que a pie entre el tráfico. 4.6★ (137,055 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El puente Howrah es el icónico puente cantilever de Calcuta, construido en 1943 sobre el río Hooghly, abierto las 24 horas y que se disfruta mejor al amanecer o desde un ferry fluvial que a pie entre el tráfico. Es un lugar sumamente visitado, así que los fines de semana durante el día (con mayor afluencia aproximadamente de 9am a 10pm) es cuando hay más gente. Dedícale entre 30 y 60 minutos, más si añades un paseo en barco o una caminata por el mercado de flores de Mullick Ghat, justo debajo del puente.
@@ -65,4 +65,4 @@ Como se trata de un lugar muy popular y con mucho tráfico, el verdadero truco e
 - Combina tu visita con el mercado de flores de Mullick Ghat, justo debajo del extremo del puente que da a Calcuta, con más actividad antes de las 8am
 - No te detengas a fotografiar desde la propia calzada del puente: técnicamente no está permitido y el tráfico no se detiene por ti
 
-La mayoría de los visitantes pasa entre 30 y 60 minutos aquí, más si se añade el mercado de flores o un cruce en barco por el río. De cualquier forma, te vas con la sensación de una ciudad que realmente atraviesa —y no simplemente rodea— este puente de 82 años.
+La mayoría de los visitantes pasa entre 30 y 60 minutos aquí, más si se añade el mercado de flores o un cruce en barco por el río. De cualquier forma, te vas con la sensación de una ciudad que realmente atraviesa —y no simplemente rodea— un puente puesto en servicio en 1943.

@@ -58,14 +58,14 @@ faq:
   - q: What are the opening hours?
     a: Xingtian Temple is open daily from 4:00 AM to 9:00 PM, with no weekly closing day.
   - q: How do I get there by MRT?
-    a: Take the Orange Line (Zhonghe-Xinlu) to Xingtian Temple Station and use Exit 3, which leads almost directly to the front gate.
+    a: Take the Orange Line (Zhonghe-Xinlu) to Xingtian Temple Station and use Exit 3, then walk a few minutes to the temple.
   - q: When is it quietest?
     a: Weekday mornings before 9am or the mid-afternoon window around 2–4pm are calmer. Weekends and the 1st/15th of the lunar month draw the biggest crowds.
   - q: How long should I plan to stay?
     a: Most visitors spend 20–30 minutes observing the main hall; add extra time if you want to try a fortune reading in the underground arcade.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -85,7 +85,7 @@ Still, the big red doors and dragon-carved pillars at the entrance are worth pau
 
 ## Getting there
 
-The temple sits right on Minquan East Road in Zhongshan District, and it's absurdly easy to reach. At Xingtian Temple Station on the Zhonghe-Xinlu line (Orange Line), take Exit 3, which puts you almost at the front gate.
+The temple sits right on Minquan East Road in Zhongshan District, and it's absurdly easy to reach. At Xingtian Temple Station on the Zhonghe-Xinlu line (Orange Line), take Exit 3; the temple is a few minutes' walk away.
 
 If you're coming from Taipei Main Station, it's a straightforward ride of around 15–20 minutes with one transfer. No need to book anything or plan ahead; this is a walk-up destination any day of the week.
 

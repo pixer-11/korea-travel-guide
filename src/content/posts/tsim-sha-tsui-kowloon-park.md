@@ -84,7 +84,7 @@ faq:
     a: The Hong Kong Science Museum and Hong Kong Museum of History are to the east in Tsim Sha Tsui East, while the Star Ferry pier and Tsim Sha Tsui Promenade are a flat walk south.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 Kowloon Park sits on land that was a British Army barracks until the 1960s, wedged between Nathan Road's shopping strip and the Kowloon Mosque. Walk in from Haiphong Road or Austin Road and the traffic noise drops away within a few steps, replaced by the low chatter of the walk-in aviary and the splash from the outdoor pool complex.
@@ -103,7 +103,7 @@ Just past it, the flamingo pond and a cluster of ponds with turtles and koi give
 
 ## Kowloon Park Swimming Pool
 
-The park's swimming pool complex is unusual for a public facility: an outdoor lagoon-style pool with a small waterfall feature alongside a more conventional indoor pool. It's run as a public leisure facility rather than a hotel amenity, which means it draws a genuine mix of neighbourhood regulars and visitors staying nearby.
+The park's swimming pool complex is unusual for a public facility: outdoor leisure pools linked by waterfalls alongside four indoor heated pools, including a 50-metre main pool. It's run as a public leisure facility rather than a hotel amenity, which means it draws a genuine mix of neighbourhood regulars and visitors staying nearby.
 
 The outdoor pools close for maintenance from 1 November to 15 April, and the indoor pools from 16 April to 5 June. If you want to swim rather than just look, check current admission and session times posted at the pool entrance, since public pool hours in Hong Kong run separately from the park's own 5am to midnight gates.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: humahuaca-serrania-de-hornocal
-srcHash: 'f4d4a9e8318b'
+srcHash: '5eafcd201ee7'
 title: 'Serranía de Hornocal: guía de viaje desde Humahuaca (4.9★)'
 description: A unos 25 km al este de Humahuaca, en la provincia argentina de Jujuy, se alza la Serranía de Hornocal, una cordillera de piedra caliza con franjas en zigzag a la que se llega por la Ruta Provincial 73, de ripio. Con 4.9★ (1,608 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: A unos 25 km al este de Humahuaca, en la provincia argentina de Jujuy, se alza la Serranía de Hornocal, una cordillera de piedra caliza con franjas en zigzag a la que se accede por la Ruta Provincial 73, de ripio. El mirador se encuentra a unos 4,350 m de altitud. Lo ideal es subir por la tarde, cuando el sol ilumina la ladera, y pasar antes un día en Humahuaca para que la altura afecte menos.
@@ -18,11 +18,11 @@ faq:
     a: 'Calcule unas tres horas desde Humahuaca: una hora de subida, aproximadamente otra en el mirador y una más de regreso. Lo mejor es pasar la mañana en el pueblo y partir a primera hora de la tarde.'
 ---
 
-## Una montaña plegada como un abanico de papel
+## Una montaña de franjas en zigzag
 
 Imagine una muralla de roca tallada en afiladas formas de V, cada una pintada de ocre, óxido, mostaza, ciruela, crema y verde. Los lugareños la llaman *Cerro de los 14 Colores*, y desde el mirador la cordillera entera se extiende de un extremo a otro de la vista, sin nada que se interponga. Hay tramos completos de la ladera que parecen impresos.
 
-Los colores proceden de capas de piedra caliza y otros sedimentos. Cada una se depositó con minerales distintos. Los zigzags parecen pliegues, pero se deben a la erosión, que corta en ángulo un conjunto de capas paralelas. En su punto más alto, la serranía alcanza los 4,761 m. Desde el mirador se ven los pliegues repetirse a lo largo de la cresta, hilera tras hilera, y por eso las fotografías rara vez logran transmitir su verdadera escala.
+Los colores proceden de capas de piedra caliza y otros sedimentos. Cada una se depositó con minerales distintos. Los zigzags parecen pliegues, pero se deben a la erosión, que corta en ángulo un conjunto de capas paralelas. En su punto más alto, la serranía alcanza los 4,761 m. Desde el mirador se ven los zigzags repetirse a lo largo de la cresta, hilera tras hilera, y por eso las fotografías rara vez logran transmitir su verdadera escala.
 
 El Hornocal es muy conocido y figura en casi todos los itinerarios por la Quebrada de Humahuaca, así que no espere encontrarlo en soledad. Lo que sí ofrece es espacio: la zona de observación es un amplio rellano abierto en la montaña donde la gente se reparte sin agobios.
 
@@ -38,7 +38,7 @@ A mitad de la subida es posible que le cobren una tasa de acceso comunitaria. La
 
 La ladera de las franjas del Hornocal mira hacia el oeste, y de ese único dato depende el horario de toda la visita.
 
-Por la mañana el sol queda detrás de la cresta, de modo que los pliegues permanecen en sombra y los colores se ven apagados, de un tono pardo grisáceo. A partir de primera hora de la tarde, la luz gira hasta dar de lleno en la ladera. Entonces las franjas se definen, los rojos se intensifican y los zigzags proyectan sombras que dan a los pliegues un aspecto tridimensional. Los chóferes de Humahuaca programan sus salidas en función de este fenómeno, y usted debería hacer lo mismo.
+Por la mañana el sol queda detrás de la cresta, de modo que los zigzags permanecen en sombra y los colores se ven apagados, de un tono pardo grisáceo. A partir de primera hora de la tarde, la luz gira hasta dar de lleno en la ladera. Entonces las franjas se definen, los rojos se intensifican y los zigzags proyectan sombras que dan a la ladera un aspecto tridimensional. Los chóferes de Humahuaca programan sus salidas en función de este fenómeno, y usted debería hacer lo mismo.
 
 Al caer la tarde los tonos son más cálidos, pero en cuanto el sol se oculta el frío llega muy deprisa. Prevea emprender el descenso antes de que anochezca, porque la RP73 no es un camino para recorrer de noche.
 

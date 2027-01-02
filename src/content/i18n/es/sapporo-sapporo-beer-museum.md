@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sapporo-sapporo-beer-museum
-srcHash: '6ecf3c7ec2b4'
+srcHash: '3aff23259a47'
 title: 'Museo de la Cerveza Sapporo: Guía de viaje (4.3★)'
 description: 'El Museo de la Cerveza Sapporo, en el distrito de Higashi Ward, en Sapporo, es el único museo de la cerveza de Japón y ocupa una fábrica de ladrillo rojo construida en 1890 dentro del Parque Sapporo Garden. 4.3★ (19.156 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: El Museo de la Cerveza Sapporo, en el distrito de Higashi Ward, en Sapporo, es el único museo de la cerveza de Japón y ocupa una fábrica de ladrillo rojo construida en 1890 dentro del Parque Sapporo Garden. El museo abre de 11:00 a 18:00, con último ingreso a las 17:30, y cierra durante las fiestas de Año Nuevo. A partir de la edad de ingreso a la secundaria, se necesita una entrada para la visita autoguiada. Es muy popular entre los grupos turísticos, así que conviene llegar justo a la apertura o a última hora de la tarde para evitar las aglomeraciones.
@@ -18,7 +18,7 @@ faq:
     a: Pida la Sapporo Classic, una cerveza más maltosa que se elabora únicamente en Hokkaido y que rara vez se encuentra en otras partes de Japón, además de cualquier edición limitada de temporada que figure en el menú.
 ---
 
-Aquí es donde realmente nació la cerveza japonesa, y el edificio no disimula su antigüedad. El Museo de la Cerveza Sapporo ocupa una antigua fábrica —primero de azúcar y luego de cerveza— que data de 1890, toda de ladrillo rojo oscuro y armazones de hierro, en el extremo noreste del centro de Sapporo, en el distrito de Higashi Ward.
+El edificio no disimula su antigüedad. El Museo de la Cerveza Sapporo ocupa una antigua fábrica —primero de azúcar y luego de cerveza— que data de 1890, toda de ladrillo rojo oscuro y armazones de hierro, en el extremo noreste del centro de Sapporo, en el distrito de Higashi Ward.
 
 Se viene aquí más por la historia que por el brillo de una tienda de museo. Las exposiciones repasan la historia cervecera de Hokkaido, marcada por la influencia alemana, a través de maquinaria de época, carteles antiguos y calderas de cobre demasiado grandes para caber en una sola foto. Los carteles están en japonés e inglés y la entrada para la visita autoguiada le permite recorrer las salas a su propio ritmo.
 

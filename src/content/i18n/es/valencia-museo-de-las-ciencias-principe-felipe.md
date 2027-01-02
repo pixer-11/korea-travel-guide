@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: valencia-museo-de-las-ciencias-principe-felipe
-srcHash: 'ba8354aa500b'
+srcHash: 'a1ca43296136'
 title: 'Museo de las Ciencias Príncipe Felipe: guía de viaje de Valencia'
 description: 'Con sus nervaduras de hormigón y su piel de cristal, el Museo de las Ciencias Príncipe Felipe es el gran museo científico de la Ciudad de las Artes y de las Ciencias de Valencia. Recorrer sus tres plantas de exposiciones interactivas lleva unas 2–3 horas. Valoración de 4.4★ (59,240 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Con sus nervaduras de hormigón y su piel de cristal, el Museo de las Ciencias Príncipe Felipe es el gran museo científico de la Ciudad de las Artes y de las Ciencias de Valencia. Calcule unas 2–3 horas para recorrer sus tres plantas de exposiciones interactivas. Entre semana hay poca gente durante todo el día. En fin de semana conviene evitar las aglomeraciones a partir de las 11am y llegar nada más abrir, entre las 10am y las 11am. Para llegar, el tranvía de la Línea 10 para a pocos minutos a pie, en Ciutat Arts i Ciències - Justícia. Desde la estación de Alameda (Líneas 3 y 5 del metro) son unos 30 minutos a pie por el parque que ocupa el antiguo cauce del Turia.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-El espectáculo empieza mucho antes de cruzar la entrada, porque el propio edificio ya lo es. Félix Candela y Santiago Calatrava lo concibieron como el esqueleto blanqueado de una ballena, y de cerca el parecido se mantiene: sobre una envoltura de cristal se arquean costillas blancas de hormigón que, con el sol de la tarde, proyectan sobre la plaza largas sombras a franjas.
+El espectáculo empieza mucho antes de cruzar la entrada, porque el propio edificio ya lo es. Santiago Calatrava lo concibió como el esqueleto blanqueado de una ballena, y de cerca el parecido se mantiene: sobre una envoltura de cristal se arquean costillas blancas de hormigón que, con el sol de la tarde, proyectan sobre la plaza largas sombras a franjas.
 
 Los valencianos llaman a todo el conjunto, que reúne museo de ciencias, planetario y oceanario, simplemente «la Ciudad de las Artes y las Ciencias». El Príncipe Felipe es su corazón intelectual: tres plantas de exposiciones pensadas para tocar, girar manivelas y pulsar botones, más que para leer carteles.
 

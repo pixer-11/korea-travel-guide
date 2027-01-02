@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kanazawa-d-t-suzuki-museum
-srcHash: 'db6a060f1619'
+srcHash: '429618ffce30'
 title: 'Museo D.T. Suzuki: Guía de viaje de Kanazawa (4,5★)'
 description: 'El Museo D.T. Suzuki, situado en el distrito de Hondamachi de Kanazawa, está dedicado al erudito budista zen D.T. Suzuki, nacido en esta ciudad. 4,5★ (2.462 reseñas): opiniones de los visitantes, horarios y consejos prácticos.'
 quickAnswer: El Museo D.T. Suzuki, en el distrito de Hondamachi de Kanazawa, está dedicado al erudito budista zen D.T. Suzuki, nacido en esta ciudad. Suele abrir de martes a domingo, de 9:30 a 17:00, y los fines de semana se mantiene concurrido de 10:00 a 17:00, así que una visita a primera hora entre semana permite disfrutar del jardín del espejo de agua en un silencio casi absoluto. Conviene reservar entre 45 y 75 minutos, y combina fácilmente con el Kenroku-en y el Parque del Castillo de Kanazawa, que están cerca.
@@ -30,7 +30,7 @@ El museo se organiza en tres espacios sencillos: el Espacio de Aprendizaje, el E
 
 El Espacio de Aprendizaje alberga una pequeña biblioteca y un vídeo introductorio sobre la vida y la obra de Suzuki. El Espacio de Exposición muestra sus manuscritos, fotografías y objetos personales bajo una luz tenue y uniforme. Ninguno de los dos requiere mucho tiempo: entre ambos, unos 20 minutos.
 
-El verdadero destino es el Espacio de Contemplación: una plataforma de madera junto al Jardín del Espejo de Agua, un estanque rectangular y quieto que refleja el cielo y los muros circundantes. Hay un banco. La gente se sienta. Casi nadie habla.
+El verdadero destino es el Espacio de Contemplación: un edificio que parece flotar sobre el Jardín del Espejo de Agua, un estanque poco profundo y quieto que refleja el cielo y los muros circundantes. Hay un banco. La gente se sienta. Casi nadie habla.
 
 ## Cómo llegar
 

@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: montreal-montreal-museum-of-fine-arts
-srcHash: '32cfad34ebb5'
+srcHash: '9716000251a5'
 title: 몬트리올 미술관 여행 가이드 (4.7★)
 description: 몬트리올 미술관은 몬트리올 골든 스퀘어 마일의 셔브룩 서가에 있습니다. 그린 라인 기콩코르디아역에서 걸어서 금방입니다. 평점 4.7★(리뷰 17,999개)이며, 방문객 후기와 운영 시간, 관람 팁을 정리했습니다.
 quickAnswer: 몬트리올 미술관(Montreal Museum of Fine Arts)은 몬트리올 골든 스퀘어 마일(Golden Square Mile)의 셔브룩 서가(Rue Sherbrooke Ouest)에 있습니다. 그린 라인 기콩코르디아(Guy-Concordia)역에서 조금만 걸으면 도착합니다. 관람 시간은 2~4시간 정도 잡으시면 됩니다. 화요일부터 금요일까지는 오전 10시~11시가 가장 한산합니다. 수요일 저녁에는 대형 특별전만 오후 9시까지 관람할 수 있습니다. 주말이라면 오후 12시~5시 사이의 입장은 피하시는 편이 좋습니다.
@@ -34,7 +34,7 @@ faq:
 - **장노엘 데마레관(Jean-Noël Desmarais Pavilion)**(사프디, 1991년): 정문이 있는 곳이며 대규모 특별전이 열립니다.
 - **클레르 앤드 마르크 부르지관(Claire and Marc Bourgie Pavilion)**: 퀘벡과 캐나다 미술을 소장하고 있습니다. 교회를 개조한 건물이라 티파니 스테인드글라스 창이 지금도 남아 있습니다. 옛 신도석에서는 부르지 홀(Bourgie Hall) 공연이 열립니다.
 - **릴리안 앤드 데이비드 M. 스튜어트관(Liliane and David M. Stewart Pavilion)**: 장식 미술과 디자인을 다룹니다.
-- **미셸 드 라 슈늘리에르 국제관(Michel de la Chenelière International Pavilion)**(2016년): 여러 층에 걸쳐 세계 각국의 미술을 선보입니다.
+- **미칼 앤드 레나타 혼스타인 평화관(Michal and Renata Hornstein Pavilion for Peace)**(2016년): 여러 층에 걸쳐 세계 각국의 미술을 선보입니다.
 
 입구에서 층별 안내도를 꼭 챙기세요. 건물마다 층의 높이가 깔끔하게 맞지 않아서, 계단을 올라가 보면 엉뚱한 시대의 전시실에 와 있기 쉽습니다.
 

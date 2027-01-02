@@ -22,7 +22,7 @@ faq:
 
 Cheng Hoon Teng no es simplemente antiguo: es el templo chino en funcionamiento más antiguo de Malasia, y data de la década de 1640. Al cruzar la puerta, el bullicio de Jonker Street desaparece por completo. Lo que queda es humo, madera y siglos de culto ininterrumpido.
 
-## Qué verás
+## Qué ver
 
 Lo primero que llama la atención es el tejado: dragones y fénix de cerámica vidriada, traídos pieza por pieza desde China, que se recortan contra el cielo. Debajo, cada viga, cada ménsula y cada panel de puerta está tallado a mano, oscurecido por el paso del tiempo y el humo del incienso.
 

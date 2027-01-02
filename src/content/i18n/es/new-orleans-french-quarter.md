@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-orleans-french-quarter
-srcHash: 'ebf094067d5d'
+srcHash: '161fbfb12bcd'
 title: 'Barrio Francés: Guía de viaje de Nueva Orleans'
 description: El Barrio Francés (French Quarter) es la cuadrícula original de Nueva Orleans del siglo XVIII, delimitada aproximadamente por Canal Street, Rampart Street, Esplanade Avenue y el río Mississippi.
 quickAnswer: 'El Barrio Francés (French Quarter) es la cuadrícula original de Nueva Orleans del siglo XVIII, delimitada aproximadamente por Canal Street, Rampart Street, Esplanade Avenue y el río Mississippi: se puede recorrer en un día, pero vale la pena quedarse dos noches por la comida y la música. Alójate cerca de Jackson Square, recórrelo todo a pie (mide unas 13 manzanas de largo por entre 7 y 9 de ancho) y visítalo temprano por la mañana o entre semana para verlo sin las multitudes de Bourbon Street.'
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué visitarlo
 
-El Barrio Francés, o "Vieux Carré", es la huella original de Nueva Orleans, trazada por ingenieros franceses en 1718 y reconstruida en gran parte en estilo colonial español tras los incendios de 1788 y 1794. Por eso los balcones de hierro forjado y los patios recuerdan más a La Habana o Sevilla que a París. Es un barrio denso con 300 años de historia superpuesta: casas urbanas criollas, patios ocultos tras entradas de carruajes y una cuadrícula de calles que aún sigue el trazado francés original.
+El Barrio Francés, o "Vieux Carré", es la huella original de Nueva Orleans, trazada por un ingeniero real francés en 1721 y reconstruida en gran parte en estilo colonial español tras los incendios de 1788 y 1794. Por eso los balcones de hierro forjado y los patios recuerdan más a La Habana o Sevilla que a París. Es un barrio denso con 300 años de historia superpuesta: casas urbanas criollas, patios ocultos tras entradas de carruajes y una cuadrícula de calles que aún sigue el trazado francés original.
 
 La mayoría de los visitantes solo ve la franja de bares de Bourbon Street, que es apenas una fracción de lo que ofrece el barrio. El verdadero tesoro escondido está a pocas manzanas en cualquier dirección desde Bourbon: callejuelas residenciales tranquilas, talleres de artistas en funcionamiento y una arquitectura que nadie fotografía para Instagram.
 

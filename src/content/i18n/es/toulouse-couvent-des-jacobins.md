@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: toulouse-couvent-des-jacobins
-srcHash: 'ed7de51d7897'
+srcHash: '50c047c916a6'
 title: 'Couvent des Jacobins: guía de viaje de Toulouse (4,6★)'
-description: El Couvent des Jacobins, en pleno centro de Toulouse y a pocos pasos de la Place du Capitole, abre los martes, miércoles, viernes, sábado y domingo de 10:00 a 18:00, y permanece cerrado los lunes y jueves. Descubre aquí su valoración de 4,6★ (7.919 reseñas), qué opinan los visitantes, los horarios y algunos consejos prácticos.
-quickAnswer: El Couvent des Jacobins, en pleno centro de Toulouse y a pocos pasos de la Place du Capitole, abre los martes, miércoles, viernes, sábado y domingo de 10:00 a 18:00, y cierra los lunes y jueves. Los fines de semana hay bastante afluencia durante todo el horario de apertura, de 10:00 a 18:00, así que la mejor opción para encontrar la nave vacía es acudir un martes, miércoles o viernes en torno a la hora de apertura. Conviene reservar entre 45 minutos y una hora para recorrer la iglesia, el claustro y el jardín.
+description: El Couvent des Jacobins, en pleno centro de Toulouse y a un corto paseo de la Place du Capitole, abre los martes, miércoles, viernes, sábado y domingo de 10:00 a 18:00, y permanece cerrado los lunes y jueves. Descubre aquí su valoración de 4,6★ (7.919 reseñas), qué opinan los visitantes, los horarios y algunos consejos prácticos.
+quickAnswer: El Couvent des Jacobins, en pleno centro de Toulouse y a un corto paseo de la Place du Capitole, abre los martes, miércoles, viernes, sábado y domingo de 10:00 a 18:00, y cierra los lunes y jueves. Los fines de semana hay bastante afluencia durante todo el horario de apertura, de 10:00 a 18:00, así que la mejor opción para encontrar la nave vacía es acudir un martes, miércoles o viernes en torno a la hora de apertura. Conviene reservar entre 45 minutos y una hora para recorrer la iglesia, el claustro y el jardín.
 faq:
   - q: ¿Cuál es el horario de apertura del Couvent des Jacobins?
     a: Abre los martes, miércoles, viernes, sábado y domingo de 10:00 a 18:00. Los lunes permanece cerrado y los jueves solo abre para grupos con reserva previa. También cierra el 1 de enero, el 1 de mayo y el 25 de diciembre, y los días 24 y 31 de diciembre cierra a las 16:00.

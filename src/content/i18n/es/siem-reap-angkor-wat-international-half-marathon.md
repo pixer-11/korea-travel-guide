@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: siem-reap-angkor-wat-international-half-marathon
-srcHash: '1826aa011e0f'
+srcHash: 'f90f5d1918d1'
 title: 'Medio Maratón Internacional de Angkor Wat: fechas, inscripciones y sede (Siem Reap)'
 description: El Medio Maratón Internacional de Angkor Wat tenía como fecha el 6 de diciembre de 2026 en Siem Reap (Camboya), con medio maratón, 10K y recorridos populares más cortos.
 quickAnswer: La fecha anunciada para la 31.ª edición del Medio Maratón Internacional de Angkor Wat era el 6 de diciembre de 2026, en Siem Reap. Además del medio maratón, el programa incluía una prueba de 10K y recorridos populares más cortos, con salida y llegada junto al Parque Arqueológico de Angkor. Las mañanas de carrera, los cortes de tráfico dentro del parque afectan a las visitas a los templos. Donde suele concentrarse más gente es en la línea de salida y en los alrededores de la calzada de Angkor Wat; la zona de meta, junto al foso, resulta más tranquila.
@@ -30,7 +30,7 @@ Los organizadores la presentan como un evento solidario: en ediciones anteriores
 
 ## Cómo llegar a la salida
 
-El Aeropuerto Internacional de Siem Reap está a poca distancia en coche tanto del centro de la ciudad como de la entrada del parque de Angkor, y es el punto de llegada de casi todos los que vuelan para el fin de semana de la carrera. La mayoría de los corredores se aloja en Siem Reap y se desplaza al parque para la prueba.
+El Aeropuerto Internacional de Siem Reap-Angkor está a unos 50 km de la ciudad, aproximadamente una hora por carretera, y es el punto de llegada de casi todos los que vuelan para el fin de semana de la carrera. La mayoría de los corredores se aloja en Siem Reap y se desplaza al parque para la prueba.
 
 La entrada del Parque Arqueológico de Angkor se encuentra unos kilómetros al norte de la ciudad. Como esa mañana hay cortes de tráfico, la organización suele habilitar autobuses o lanzaderas hasta la salida. Encontrar un tuk-tuk a última hora es difícil las mañanas de carrera, así que quienes se alojan en el centro suelen salir de sus pensiones con bastante antelación respecto a la hora de inicio.
 

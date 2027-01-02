@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lake-tekapo-the-church-of-the-good-shepherd
-srcHash: 'd49e24a3e728'
+srcHash: 'c40b21c8fc83'
 title: 'Iglesia del Buen Pastor: guía de viaje del lago Tekapo'
 description: 'A pocos pasos de los comercios de la carretera estatal 8, en Pioneer Drive y en el extremo del pueblo de Lake Tekapo, se alza la Iglesia del Buen Pastor. Valoración de 4.6★ (6,537 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En Pioneer Drive, en el extremo del pueblo de Lake Tekapo y a pocos pasos de los comercios de la carretera estatal 8 (State Highway 8), se alza la Iglesia del Buen Pastor (Church of the Good Shepherd). La franja más tranquila en el recinto exterior es la de 9am–10am. Para ver el interior, depende de los voluntarios, que, cuando pueden, abren la iglesia unas horas entre las 10am y las 3pm, de miércoles a domingo. Los fines de semana conviene evitar las horas de 11am–12pm y de 3pm–5pm, cuando se acumulan los autocares turísticos.
@@ -20,7 +20,7 @@ faq:
 
 ## Una capilla de piedra pensada para una sola vista
 
-Detrás de este pequeño edificio solo hay cielo, y mucho. La Iglesia del Buen Pastor se construyó en 1935 en memoria de los ganaderos pioneros de la región de Mackenzie (Mackenzie Country). Sus muros, de tosca piedra recogida en los campos de los alrededores, se levantan sobre una suave loma, justo por encima de las aguas color turquesa.
+Detrás de este pequeño edificio solo hay cielo, y mucho. La Iglesia del Buen Pastor se construyó en 1935 en memoria de los ganaderos pioneros de la región de Mackenzie (Mackenzie Country). Sus muros de hormigón, revestidos de piedra de la zona, se levantan sobre una suave loma, justo por encima de las aguas color turquesa.
 
 El interior es de planta sencilla: un pasillo corto flanqueado por bancos de madera conduce hasta una ventana de cristal transparente situada tras el altar. No hay vidrieras. Esa ventana enmarca el lago Tekapo y, al fondo, las montañas, y es precisamente esa estampa la que todo el mundo viene a contemplar. En la capilla se siguen celebrando oficios interconfesionales.
 

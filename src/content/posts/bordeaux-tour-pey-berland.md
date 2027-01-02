@@ -1,10 +1,6 @@
 ---
 title: 'Tour Pey Berland: Bordeaux Travel Guide'
-description: >-
-  Tour Pey Berland is the freestanding 15th-century Gothic belfry beside
-  Bordeaux Cathedral on Place Pey Berland, and the reason to come is the climb:
-  roughly 230 tight stone steps up to an open-air platform with a 360-degree
-  view over the city's terracotta rooftops and the Garonne.
+description: 'Tour Pey Berland is the freestanding 15th-century Gothic belfry beside Bordeaux Cathedral on Place Pey Berland, and the reason to come is the climb: roughly 230 tight stone steps up to an open-air platform with a 360-degree view over the city''s rooftops and the Garonne.'
 country: France
 region: Bordeaux
 category: attraction
@@ -46,7 +42,7 @@ place:
 tags:
   - bordeaux
   - top attraction
-quickAnswer: 'Tour Pey Berland is the freestanding 15th-century Gothic belfry beside Bordeaux Cathedral on Place Pey Berland, and the reason to come is the climb: roughly 230 tight stone steps up to an open-air platform with a 360-degree view over the city''s terracotta rooftops and the Garonne. Budget 30-45 minutes, go right at opening, or late in the afternoon on a weekday, to dodge tour groups, and book ahead, because the only way in is with a timed e-ticket reserved in advance. It opens every day except 1 January, 1 May and 25 December, with a midday break outside the summer.'
+quickAnswer: 'Tour Pey Berland is the freestanding 15th-century Gothic belfry beside Bordeaux Cathedral on Place Pey Berland, and the reason to come is the climb: roughly 230 tight stone steps up to an open-air platform with a 360-degree view over the city''s rooftops and the Garonne. Budget 30-45 minutes, go right at opening, or late in the afternoon on a weekday, to dodge tour groups, and book ahead, because the only way in is with a timed e-ticket reserved in advance. It opens every day except 1 January, 1 May and 25 December, with a midday break outside the summer.'
 faq:
   - q: How many steps are there and how long does the visit take?
     a: Around 230 spiral stone steps with no elevator; most visitors spend 30-45 minutes total including the climb, time on the viewing platform, and the descent.

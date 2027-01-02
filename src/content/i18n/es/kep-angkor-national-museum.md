@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kep-angkor-national-museum
-srcHash: '0f8b1d5099c6'
+srcHash: 'b1846dc76230'
 title: 'Museo Nacional de Angkor: guía de viaje de Siem Reap (4.5★)'
 description: El Museo Nacional de Angkor se encuentra en Siem Reap, en la Vithei Preah Sihanouk Ave, a un corto paseo o trayecto en tuk-tuk del centro, y abre todos los días de 8:30am–6pm. Con una valoración de 4.5★ (6,574 reseñas), aquí encontrará la opinión de los visitantes, los horarios y consejos útiles.
 quickAnswer: El Museo Nacional de Angkor se encuentra en Siem Reap, en la Vithei Preah Sihanouk Ave. Desde el centro se llega con un corto paseo o en tuk-tuk, y abre todos los días de 8:30am–6pm. El momento más tranquilo es justo después de la apertura, entre las 9am y las 10am, antes de que lleguen los autobuses de excursiones; los fines de semana conviene evitar la franja de 1pm–6pm, cuando la afluencia alcanza su punto máximo. Reserve unas dos horas y visítelo antes del Parque Arqueológico de Angkor, no después.
@@ -22,7 +22,7 @@ faq:
 
 Antes de ponerse a trepar por la arenisca, empiece por aquí. El Museo Nacional de Angkor existe precisamente para explicar lo que verá después en Angkor Wat, el Bayón y Ta Prohm, y cumple esa misión con creces.
 
-En sus salas climatizadas se exponen cientos de piezas jemeres auténticas: budas de arenisca, deidades hindúes, estelas con inscripciones y vestimentas reales. Sin este contexto, los templos no pasan de ser unos escombros impresionantes. Con él, uno empieza a saber leer los relieves.
+En sus salas climatizadas se exponen cientos de piezas jemeres auténticas: budas de arenisca, deidades hindúes y estelas con inscripciones. Sin este contexto, los templos no pasan de ser unos escombros impresionantes. Con él, uno empieza a saber leer los relieves.
 
 ## Qué verá realmente
 
@@ -30,7 +30,7 @@ El recorrido se reparte entre ocho salas temáticas que siguen, a grandes rasgos
 
 Las demás salas están dedicadas a:
 
-- La indumentaria y los tejidos jemeres, con maniquíes vestidos con trajes reales
+- La indumentaria y las joyas jemeres antiguas, mostradas a través de esculturas de dioses, diosas y apsaras
 - La escultura religiosa: Shiva, Vishnu y una iconografía hindú anterior a la etapa budista de Angkor
 - El propio Angkor Wat, con una sala dedicada a su construcción y a su simbolismo
 - La historia preangkoriana, que repasa los reinos anteriores al gran auge de la construcción de templos

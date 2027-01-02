@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: johor-bahru-johor-zoo
-srcHash: 'a5383818e682'
+srcHash: '29459ae4e2d4'
 title: 'Zoológico de Johor: Guía de viaje de Johor Bahru'
-description: El Zoológico de Johor (Johor Zoo) es un pequeño parque zoológico municipal de estilo tradicional en Taman Istana, Johor Bahru, conocido sobre todo por dar de comer a los camellos, los paseos en poni y los botes a pedales, más que por hábitats modernos.
-quickAnswer: El Zoológico de Johor (Johor Zoo) es un pequeño parque zoológico municipal de estilo tradicional en Taman Istana, Johor Bahru, conocido sobre todo por dar de comer a los camellos, los paseos en poni y los botes a pedales, más que por hábitats modernos. Ve un día de semana por la mañana, justo a la apertura, para evitar tanto el calor como las multitudes familiares del fin de semana; calcula entre dos y tres horas, y combínalo con la cercana Mezquita Estatal Sultan Abu Bakar y el Museo Real Abu Bakar.
+description: El Zoológico de Johor (Johor Zoo) es un pequeño parque zoológico de estilo tradicional en Taman Istana, Johor Bahru, conocido sobre todo por dar de comer a los camellos, los paseos en poni y los botes a pedales, más que por hábitats modernos.
+quickAnswer: El Zoológico de Johor (Johor Zoo) es un pequeño parque zoológico de estilo tradicional en Taman Istana, Johor Bahru, conocido sobre todo por dar de comer a los camellos, los paseos en poni y los botes a pedales, más que por hábitats modernos. Ve un día de semana por la mañana, justo a la apertura, para evitar tanto el calor como las multitudes familiares del fin de semana; calcula entre dos y tres horas, y combínalo con la cercana Mezquita Estatal Sultan Abu Bakar y el Museo Real Abu Bakar.
 faq:
   - q: ¿Cómo llego al Zoológico de Johor desde Singapur o JB Sentral?
     a: Un Grab o taxi desde JB Sentral o el puesto de control de CIQ tarda entre 10 y 15 minutos, dependiendo del tráfico. Johor Bahru no cuenta con MRT/LRT, así que las apps de transporte son la opción más práctica para los visitantes.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-El Zoológico de Johor (Johor Zoo) no intenta ser el Zoológico de Singapur al otro lado del estrecho, y precisamente ahí radica su encanto. Ubicado en Taman Istana, en Jalan Gertak Merah, se trata de un pequeño parque zoológico municipal de estilo tradicional: con sombra, algo desgastado en los bordes y refrescantemente sin pretensiones. Entras esperando dar una vuelta rápida y terminas quedándote junto al recinto de los camellos, viendo a un niño darle un puñado de verduras a un camello bactriano que claramente ya ha hecho esto diez mil veces, pero aún así se acerca por más.
+El Zoológico de Johor (Johor Zoo) no intenta ser el Zoológico de Singapur al otro lado del estrecho, y precisamente ahí radica su encanto. Ubicado en Taman Istana, en Jalan Gertak Merah, se trata de un pequeño parque zoológico de estilo tradicional: con sombra, algo desgastado en los bordes y refrescantemente sin pretensiones. Entras esperando dar una vuelta rápida y terminas quedándote junto al recinto de los camellos, viendo a un niño darle un puñado de verduras a un camello bactriano que claramente ya ha hecho esto diez mil veces, pero aún así se acerca por más.
 
 Con una calificación de 4.1 basada en más de 9,500 reseñas, es una parada consolidada para las familias de Johor Bahru, más que un hallazgo desconocido; espera encontrar a otros visitantes, especialmente los fines de semana.
 
@@ -32,7 +32,7 @@ También hay autobuses públicos que recorren el centro de JB, pero como la mezq
 
 ## Qué ver y hacer
 
-No esperes recintos con paredes de vidrio ni hábitats diseñados para Instagram: este es un diseño de estilo antiguo, con exhibiciones cercadas y enjauladas, senderos con sombra y un ritmo más lento y municipal. Los principales atractivos son las actividades prácticas: dar de comer a los camellos, los paseos en poni y los paseos en bote a pedales en el pequeño lago, lo que lo convierte en un éxito entre las familias con niños pequeños más que entre entusiastas serios de la fauna.
+No esperes recintos con paredes de vidrio ni hábitats diseñados para Instagram: este es un diseño de estilo antiguo, con exhibiciones cercadas y enjauladas, senderos con sombra y un ritmo más pausado. Los principales atractivos son las actividades prácticas: dar de comer a los camellos, los paseos en poni y los paseos en bote a pedales en el pequeño lago, lo que lo convierte en un éxito entre las familias con niños pequeños más que entre entusiastas serios de la fauna.
 
 Hay un área de juegos para cuando los animales dejan de ser una novedad para los menores de 8 años. Encontrarás el elenco habitual de un zoológico del sudeste asiático: felinos grandes, primates, ciervos, reptiles y varias aves, todo en un espacio compacto que se puede recorrer en dos a tres horas sin prisas. Lleva billetes pequeños en efectivo para la comida de los camellos y los ponis, y para los puestos de comida cerca de la entrada; la aceptación de tarjetas en estos pequeños kioscos es irregular.
 

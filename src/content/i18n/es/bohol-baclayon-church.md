@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bohol-baclayon-church
-srcHash: '851d9b5e4bc7'
+srcHash: '018e25016701'
 title: 'Iglesia de Baclayon: Guía de viaje de Bohol (4.4★)'
 description: 'A unos 8 km al este de Tagbilaran, la iglesia de Baclayon es una de las iglesias de piedra más antiguas de Filipinas. Los jesuitas la levantaron con bloques de coral y la terminaron en 1727. 4.4★ (2.801 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A unos 8 km al este de Tagbilaran, la iglesia de Baclayon es una de las iglesias de piedra más antiguas de Filipinas. Los jesuitas la levantaron con bloques de coral y la terminaron en 1727. Es una parroquia activa donde se celebran varias misas los domingos. El Museo de la Iglesia de Baclayon, justo al lado, alberga reliquias y vestimentas, abre por la mañana (8:30–11:30h) y por la tarde (13:30–16:30h) y cierra los martes y los domingos.
@@ -22,7 +22,7 @@ faq:
 
 Se trata de una de las iglesias de piedra más antiguas del país, y se nota a simple vista. La fachada está construida con enormes bloques de piedra coralina, extraídos y transportados a mano hace siglos, cuya superficie porosa y alveolada ningún material moderno logra reproducir.
 
-Los misioneros jesuitas llegaron a Baclayon en 1596 y la iglesia de piedra coralina que hoy puede ver se terminó en 1727. Al acercarse, vale la pena recorrer con la vista los contrafuertes: gruesos, afilados hacia arriba y construidos para resistir terremotos que han derribado edificaciones mucho más recientes a su alrededor.
+Los misioneros jesuitas llegaron a Baclayon en 1596 y la iglesia de piedra coralina que hoy puede ver se terminó en 1727. Al acercarse, vale la pena recorrer con la vista los contrafuertes, gruesos y afilados hacia arriba. Aun con ellos, el terremoto de 2013 dañó gravemente la iglesia, que se restauró entre 2014 y 2018.
 
 ## Cómo llegar
 

@@ -45,7 +45,7 @@ tags:
 quickAnswer: Museum Gardens in York is a free botanical park on Museum Street, between Lendal Bridge and the River Ouse, a 10-minute walk from York station. It holds the Roman Multangular Tower, the ruins of St Mary's Abbey and the Yorkshire Museum. The gates are open 9am to 6pm daily, except 25 and 26 December and 1 January. An hour covers the gardens; allow longer if you add the museum.
 faq:
   - q: How do I get to Museum Gardens from York station?
-    a: Walk along Station Road and cross Lendal Bridge. The main gate is on Museum Street, on your left just after the bridge. It takes about 10 minutes on flat ground. There is a second entrance on Marygate.
+    a: Walk along Station Road and cross Lendal Bridge. The main gate is on Museum Street, on your left just after the bridge. It takes about 10 minutes on flat ground. There is also an entrance on Marygate.
   - q: What are the opening hours?
     a: The gardens open 9am to 6pm every day except Christmas Day, Boxing Day and New Year's Day, when they stay closed. On Christmas Eve and New Year's Eve the gates close at 4pm. On all other days they shut at 6pm even on light summer evenings, so plan sunset views somewhere else.
   - q: Do I need a ticket?
@@ -56,7 +56,7 @@ faq:
     a: King's Manor, Exhibition Square, York Art Gallery and Bootham Bar are just beyond the abbey side. York Minster is a short walk along the city walls. The River Ouse and Lendal Bridge run along the gardens' edge.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2027-01-02'
 ---
 
 ## Ten acres between the river and the Roman wall
@@ -95,7 +95,7 @@ There's more here than the tower and the abbey. Look for:
 
 The main gate is on Museum Street, on the city side of Lendal Bridge. From York station, walk along Station Road, cross Lendal Bridge, and the gate is on your left. It takes about 10 minutes and is flat all the way.
 
-The second entrance is on Marygate, on the north side. Use it if you're coming from Bootham or walking along the river path from the Scarborough Bridge direction. Exhibition Square, York Art Gallery and Bootham Bar are just beyond the abbey side. That makes the gardens an easy link between the river and the old city walls.
+Another entrance is on Marygate, on the north side. Use it if you're coming from Bootham or walking along the river path from the Scarborough Bridge direction. Exhibition Square, York Art Gallery and Bootham Bar are just beyond the abbey side. That makes the gardens an easy link between the river and the old city walls.
 
 ## Picnics, squirrels and closing time
 

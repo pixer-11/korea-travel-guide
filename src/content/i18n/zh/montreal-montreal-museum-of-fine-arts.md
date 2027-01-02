@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: montreal-montreal-museum-of-fine-arts
-srcHash: '32cfad34ebb5'
+srcHash: '9716000251a5'
 title: 蒙特利尔美术馆旅行指南（4.7★）
 description: 蒙特利尔美术馆坐落在金色广场英里（Golden Square Mile）的舍布鲁克西街（Rue Sherbrooke Ouest）上，从地铁绿线居伊-康科迪亚站（Guy-Concordia）步行过去只需几分钟。评分4.7★（17,999条评价）。本文汇总游客评价、开放时间和参观建议。
 quickAnswer: 蒙特利尔美术馆坐落在金色广场英里（Golden Square Mile）的舍布鲁克西街（Rue Sherbrooke Ouest）上，从地铁绿线居伊-康科迪亚站（Guy-Concordia）步行过去只需几分钟。建议预留2–4小时。周二至周五上午10点–11点人最少。周三美术馆延长开放至晚上9点，但夜场只开放大型特展。周末尽量别在中午12点到下午5点之间入馆。
@@ -34,7 +34,7 @@ faq:
 - **让-诺埃尔·德马雷馆**（Jean-Noël Desmarais Pavilion，萨夫迪设计，1991年）：主入口所在，大型特展都在这里举办。
 - **克莱尔与马克·布尔吉馆**（Claire and Marc Bourgie Pavilion）：由教堂改建而成，展出魁北克与加拿大艺术作品。馆内仍保留着蒂芙尼彩绘玻璃窗，布尔吉音乐厅（Bourgie Hall）的音乐会就在昔日的教堂中殿举行。
 - **莉莲与大卫·M·斯图尔特馆**（Liliane and David M. Stewart Pavilion）：展出装饰艺术与设计作品。
-- **米歇尔·德拉谢内利埃国际馆**（Michel de la Chenelière International Pavilion，2016年）：分几层楼展出国际艺术作品。
+- **米哈尔与雷娜塔·霍恩斯坦和平馆**（Michal and Renata Hornstein Pavilion for Peace，2016年）：分几层楼展出国际艺术作品。
 
 进门时记得领一份楼层平面图。各馆的楼层并不对齐，一不留神爬上一段楼梯，眼前就换了个世纪。
 

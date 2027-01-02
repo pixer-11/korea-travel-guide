@@ -74,7 +74,7 @@ faq:
     a: Byres Road and Ashton Lane are a few minutes' walk south, with plenty of cafés and bars. Kelvingrove Art Gallery and Museum and the University of Glasgow are both within walking distance, either through the West End streets or along the River Kelvin.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Through the gates on Great Western Road
@@ -108,7 +108,7 @@ The glasshouses open from 10am to 6pm in summer and close around 4pm in winter. 
 
 ## The station under the trees
 
-The gardens hide a ghost railway. Botanic Gardens station, on the old Glasgow Central Railway, stood beside the main gate until passenger services ended in 1939. The station building burned down in 1970. The tunnels and platforms are still there, out of sight beneath the grounds.
+The gardens hide a ghost railway. Botanic Gardens station, on the old Glasgow Central Railway, stood beside the main gate until passenger services ended in 1939. The station building burned down in 1970. The tunnels and platforms are still there beneath the grounds, and you can look down on the platforms through open vents.
 
 You can't go underground. On the lower paths near the river, though, you'll come across the bricked-up tunnel mouths and old railway cuttings. Knowing they're there makes the woodland feel different.
 

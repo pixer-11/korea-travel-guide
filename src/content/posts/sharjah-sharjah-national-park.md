@@ -49,20 +49,14 @@ place:
 tags:
   - sharjah
   - park
-quickAnswer: >-
-  Sharjah National Park is a large, well-kept green space on Al Dhaid Road (E88)
-  in Al Qarayen, open daily 8am–10pm, with lawns, a playground, soccer fields
-  and shaded walking paths. It's best visited in the cool morning hours or after
-  sunset when families fill the lawns; avoid Thursday and Friday evenings if you
-  want space to yourselves. Budget an hour or two — longer if you bring a picnic
-  or the kids hit the playground.
+quickAnswer: Sharjah National Park is a large, well-kept green space on Al Dhaid Road (E88) in Al Qarayen, open daily 8am–10pm, with lawns, a playground, soccer fields and shaded walking paths. It's best visited in the cool morning hours or after sunset when families fill the lawns; avoid Friday and Saturday evenings if you want space to yourselves. Budget an hour or two — longer if you bring a picnic or the kids hit the playground.
 faq:
   - q: What are the opening hours of Sharjah National Park?
     a: It's open every day of the week from 8:00 AM to 10:00 PM, with no weekly closure day.
   - q: Is there an entrance fee?
     a: The park is a free public green space. There's no ticket needed, though bring cash or a card in case of small on-site vendors.
   - q: When is the best time to visit?
-    a: Cool-season mornings (October–April) are most comfortable for walking, while evenings year-round are liveliest with families and soccer games. Avoid Thursday and Friday evenings if you want fewer crowds.
+    a: Cool-season mornings (October–April) are most comfortable for walking, while evenings year-round are liveliest with families and soccer games. Avoid Friday and Saturday evenings if you want fewer crowds.
   - q: How do I get there without a car?
     a: There's no direct metro or tram service, so a taxi or ride-hailing app (widely used in Sharjah) is the most reliable way in. On-site parking is ample if you're driving.
   - q: How long should I plan to spend there?
@@ -111,7 +105,7 @@ Sharjah National Park is genuinely one of the busiest green spaces in the emirat
 - Go on a weekday morning if you want the lawns mostly to yourself, as weekends and evenings draw big family crowds
 - Avoid Friday and Saturday evenings, when the park is at its fullest. Sharjah's weekend runs from Friday to Sunday
 - Bring your own mat, food, and drinks for a picnic
-- Entry is free, but bring cash or a card in case you come across a small on-site vendor. It's for people who arrive prepared
+- Entry is free, but bring cash or a card in case you come across a small on-site vendor.
 - Modest dress is appreciated, as with any public park in the UAE, even though there's no formal rule enforced
 - The most common visitor mistake is treating it like a theme park and expecting attractions. Come instead for a picnic and a walk
 

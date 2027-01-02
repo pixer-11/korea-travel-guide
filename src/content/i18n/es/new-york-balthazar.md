@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-balthazar
-srcHash: '2443001d6908'
+srcHash: '107b909c95d2'
 title: 'Balthazar: dónde comer en Nueva York'
 description: 'En el 80 de Spring St, en SoHo, Balthazar es la brasserie neoyorquina de estilo parisino por excelencia: banquetas de cuero rojo, barandillas de latón, una barra de mariscos, steak frites y un mostrador de panadería abierto todo el día.'
 quickAnswer: 'En el 80 de Spring St, en SoHo, Balthazar es la brasserie neoyorquina de estilo parisino por excelencia: banquetas de cuero rojo, barandillas de latón, una barra de mariscos, steak frites y un mostrador de panadería abierto todo el día. Abre de 8 a. m. a medianoche entre semana (desde las 9 a. m. los fines de semana) y su hora más concurrida es de 2 a 6 p. m. los fines de semana, así que conviene ir una mañana de entre semana o reservar para última hora de la noche si se busca algo de tranquilidad.'
@@ -26,7 +26,7 @@ Desde su apertura en 1997, Balthazar se ha convertido en el punto de referencia 
 
 ## Cómo llegar
 
-El restaurante se encuentra en el 80 de Spring Street, justo en el límite entre SoHo y Nolita, a una cuadra de Crosby Street. La estación de metro más cercana es Spring Street, en la línea 6, a dos minutos caminando hacia el este; la estación de Prince Street, servida por las líneas N/R/W, queda a unos seis minutos a pie y deja más cerca de la zona comercial de Broadway, ideal si se quiere aprovechar la tarde para recorrerla.
+El restaurante se encuentra en el 80 de Spring Street, en SoHo, entre Broadway y Crosby Street. La estación de metro más cercana es Spring Street, en la línea 6, a dos minutos caminando hacia el este; la estación de Prince Street, servida por las líneas N/R/W, queda a unos seis minutos a pie y deja más cerca de la zona comercial de Broadway, ideal si se quiere aprovechar la tarde para recorrerla.
 
 Las fachadas de hierro fundido, el New Museum en Bowery y las boutiques de Crosby y Elizabeth Streets quedan todas a poca distancia caminando, por lo que resulta un complemento sencillo a un paseo por SoHo, más que una excursión aparte.
 

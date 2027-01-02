@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: siem-reap-phnom-bakheng-temple
-srcHash: '480fc466001c'
+srcHash: 'e4d95743105e'
 title: 'Templo de Phnom Bakheng: Guía de Viaje de Siem Reap (4,6★)'
 description: 'El templo de Phnom Bakheng es el santuario piramidal situado en lo alto de una colina dentro del Parque Arqueológico de Angkor, en Siem Reap, célebre por ser el mejor mirador de atardeceres del parque. 4,6★ (4.481 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El templo de Phnom Bakheng es el santuario piramidal situado en lo alto de una colina dentro del Parque Arqueológico de Angkor, en Siem Reap, célebre por ser el mejor mirador de atardeceres del parque. Abre todos los días de 5:00 a 19:00, y el momento más tranquilo para subir es entre la 1pm y las 2pm los días laborables; conviene evitar la avalancha de fin de semana entre las 4pm y las 7pm, salvo que no le importe compartir la cima con una multitud. Calcule entre 45 y 60 minutos para la subida y las vistas, o más si llega temprano para asegurarse un buen sitio. Los niños menores de 12 años y las embarazadas no pueden subir a lo alto de la pirámide.
@@ -18,7 +18,7 @@ faq:
     a: Es más conocido por el atardecer, con el sol poniéndose al oeste y Angkor Wat al sureste, pero visitarlo a mediodía o incluso al amanecer permite evitar por completo las multitudes sin renunciar a la misma vista panorámica.
 ---
 
-Tarde o temprano, todo visitante de Angkor termina caminando por el mismo sendero arenoso que sale de la carretera entre Angkor Wat y Angkor Thom, siguiendo las señales hacia una colina baja y boscosa que, desde abajo, no impresiona demasiado. Phnom Bakheng se alza unos 65 metros sobre la llanura, y precisamente esa subida es el atractivo: se trata del templo estatal original de Angkor, construido por el rey Yasovarman I entre los años 889 y 910 d.C., décadas antes de que existiera Angkor Wat.
+Tarde o temprano, todo visitante de Angkor termina caminando por el mismo sendero arenoso que sale de la carretera entre Angkor Wat y Angkor Thom, siguiendo las señales hacia una colina baja y boscosa que, desde abajo, no impresiona demasiado. Phnom Bakheng se alza unos 65 metros sobre la llanura, y precisamente esa subida es el atractivo: se trata del templo estatal original de Angkor, construido por el rey Yasovarman I entre los años 889 y 910 d.C., más de dos siglos antes de que existiera Angkor Wat.
 
 El templo en sí es una pirámide escalonada de cinco niveles, hecha de arenisca y laterita, rodeada de hileras de pequeñas torres, muchas de ellas hoy convertidas en montones de escombros más que en santuarios en pie. Originalmente contaba con 108 torres dispuestas alrededor de la estructura central, un número vinculado a la cosmología hindú-budista. Hoy en día, el estado ruinoso de las estructuras forma parte de su encanto: aquí se sube a algo genuinamente desgastado por el tiempo, no restaurado para la foto.
 

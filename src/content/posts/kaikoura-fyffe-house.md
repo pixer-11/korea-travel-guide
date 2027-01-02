@@ -60,14 +60,14 @@ faq:
     a: It's Kaikōura's oldest surviving building. It dates back to the Waiopuka whaling station founded in 1842, and part of it stands on piles made from whale vertebrae.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## A cottage standing on whale bones
 
 Look down before you look up. Fyffe House rests partly on piles made from whale vertebrae, the leftovers of the trade that built Kaikōura. Some of those bones can still be seen beneath the house.
 
-The cottage is small, timber and painted pink. It faces the bay at the town end of the peninsula. Behind it the Seaward Kaikōura Range rises steeply, so on a clear day you get mountains, sea and colonial carpentry in one frame.
+The cottage is small, timber and painted pink. It faces the bay at the town end of the peninsula. Across the bay rises the Seaward Kaikōura Range, so on a clear day you get mountains, sea and colonial carpentry in one frame.
 
 ## How a whaling station became a house
 

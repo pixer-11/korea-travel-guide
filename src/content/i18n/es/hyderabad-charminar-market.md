@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hyderabad-charminar-market
-srcHash: 'ffd4e2cc15c7'
+srcHash: '016cb556b28a'
 title: 'MERCADO DE CHARMINAR: guía de viaje de Hyderabad (4.2★)'
 description: 'CHARMINAR MARKET es un mercado pequeño ubicado en Charminar Kaman Rd, en Laad Bazar, la calle de las pulseras del Casco Antiguo de Hyderabad, a poca distancia a pie del monumento Charminar. 4.2★ (387 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: CHARMINAR MARKET es un mercado pequeño ubicado en Charminar Kaman Rd, en Laad Bazar, la calle de las pulseras del Casco Antiguo de Hyderabad, a poca distancia a pie del monumento Charminar. Abre todos los días de 9:00 a 22:30. Los fines de semana el momento más tranquilo es entre las 9:00 y las 19:00, así que conviene visitarlo de día y dejar las tardes-noches para el bullicio.
@@ -20,7 +20,7 @@ faq:
 
 ## Donde se encuentran los cuatro arcos
 
-La dirección ya cuenta buena parte de la historia. Charminar Kaman Rd atraviesa Char Kaman, los cuatro arcos ceremoniales que los gobernantes Qutb Shahi levantaron alrededor del Charminar a finales del siglo XVI. Laad Bazar es la calle que sale del monumento hacia el oeste y está flanqueada de tiendas de pulseras, mientras que la Mecca Masjid se alza al suroeste.
+La dirección ya cuenta buena parte de la historia. Charminar Kaman Rd atraviesa Char Kaman, los cuatro arcos ceremoniales que los gobernantes Qutb Shahi levantaron al norte del Charminar a finales del siglo XVI. Laad Bazar es la calle que sale del monumento hacia el oeste y está flanqueada de tiendas de pulseras, mientras que la Mecca Masjid se alza al suroeste.
 
 *Laad* significa laca, la resina con la que se elaboran las tradicionales pulseras de Hyderabad. Van engastadas con vidrio, piedras o fragmentos de espejo y se exhiben apiladas en vitrinas que llegan hasta el techo. El mercado de Charminar Kaman Rd se encuentra dentro de esa trama de callejones.
 

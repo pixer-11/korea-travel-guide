@@ -100,7 +100,7 @@ If arriving from central Tokyo, a taxi from Roppongi or Shimbashi takes about 10
 
 The tower has two observation levels. The Main Deck at 150 meters is the standard experience, glass floor panels for a slightly vertigo-inducing look straight down, café seating, and gift shops selling tower-shaped everything. The Top Deck at 150m-plus (topping out near 250m) requires a separate, pricier ticket and includes a short guided/digital experience before you reach the platform, with sweeping views toward Tokyo Bay, Roppongi, and on clear days, Mount Fuji to the southwest.
 
-Give yourself 60-90 minutes total; longer if you linger for photos at golden hour. At the base, FootTown houses restaurants and rotating character-collaboration attractions, including One Piece and other anime tie-ins, good options if travelling with kids or waiting out a rain delay.
+Give yourself 60-90 minutes total; longer if you linger for photos at golden hour. At the base, FootTown houses shops and restaurants, handy if you're travelling with kids or waiting out a rain delay.
 
 ## When to go
 

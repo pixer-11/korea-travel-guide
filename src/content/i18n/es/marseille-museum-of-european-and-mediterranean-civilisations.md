@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: marseille-museum-of-european-and-mediterranean-civilisations
-srcHash: '8a48df89c934'
+srcHash: '04e59b09d177'
 title: 'Museo de las Civilizaciones de Europa y del Mediterráneo: guía de viaje de Marsella'
 description: Dirígete al MuCEM (Musée des Civilisations de l'Europe et de la Méditerranée) por la entrada del Vieux-Port hacia la explanada J4, y procura ir a última hora de la tarde, el momento más tranquilo del día tanto entre semana como en fin de semana. 4,4★ (24.943 reseñas). Opiniones de los visitantes, horarios y consejos.
 quickAnswer: Dirígete al MuCEM (Musée des Civilisations de l'Europe et de la Méditerranée) por la entrada del Vieux-Port hacia la explanada J4, y procura ir a última hora de la tarde, el momento más tranquilo del día tanto entre semana como en fin de semana. Los fines de semana la afluencia es máxima entre las 11h y las 18h, así que si solo puedes ir en ese horario, llega justo a la apertura. Calcula entre dos y tres horas para recorrer las galerías permanentes y cruzar a pie la pasarela hasta el Fort Saint-Jean.
@@ -26,7 +26,7 @@ Es el puerto de Marsella anunciándose a sí mismo como museo, y el edificio, po
 
 ## Por qué ir
 
-Inaugurado en 2013, cuando Marsella fue Capital Europea de la Cultura, el MuCEM es el primer museo nacional francés dedicado enteramente a la civilización mediterránea, no solo a Francia, sino a toda la cuenca: el norte de África, el Levante, el sur de Europa, tres mil años de comercio, migración, religión y gastronomía condensados en un solo edificio. La exposición *Méditerranées* explora cómo se ha representado y entendido el Mediterráneo.
+Inaugurado en 2013, cuando Marsella fue Capital Europea de la Cultura, el MuCEM es un museo nacional francés dedicado a las civilizaciones de Europa y del Mediterráneo. Eso significa no solo Francia, sino toda la cuenca: el norte de África, el Levante y el sur de Europa, con siglos de comercio, migración, religión y gastronomía condensados en un solo edificio. La exposición *Méditerranées* explora cómo se ha representado y entendido el Mediterráneo.
 
 Las exposiciones temporales de la planta superior suelen ser más incisivas y contemporáneas; los temas recientes han abarcado desde la migración hasta la moda y los levantamientos populares.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pisac-pisac
-srcHash: '802cf9721a59'
+srcHash: '49b3191a2760'
 title: 'Mirador «pisac»: guía de viaje (4.7★)'
 description: En Pisac, el pueblo del Valle Sagrado situado a una hora en coche de Cusco, se encuentra «pisac», un pequeño mirador que recibe valoraciones excelentes de forma constante. Su horario actual es de 8am–3pm.
 quickAnswer: En Pisac, el pueblo del Valle Sagrado situado a una hora en coche de Cusco, se encuentra «pisac», un pequeño mirador que recibe valoraciones excelentes de forma constante. Su horario actual es de 8am–3pm. Conviene ir por la mañana, ya que por la tarde suelen acumularse nubes sobre el valle, sobre todo en temporada de lluvias. Para localizarlo, utilice el código plus H5J2+CQP. Con una hora de visita basta; después puede bajar caminando al pueblo para recorrer el mercado.
@@ -82,4 +82,4 @@ Algunas costumbres le serán útiles:
 
 Después de contemplar el valle desde lo alto, baje caminando hasta la plaza. El **mercado de Pisac**, con sus tejidos, cerámica y platería, tiene desde 2021 su propio centro artesanal a un paso de la plaza. El domingo es tradicionalmente uno de sus grandes días, cuando la gente de las comunidades agrícolas de los alrededores acude a comerciar. Por tradición, los martes y los jueves también hay más movimiento.
 
-En las calles que salen del mercado encontrará panaderías con hornos de barro donde se cuecen panes redondos y empanadas. Después puede tomar un colectivo de regreso a Cusco o seguir valle arriba hacia Urubamba y Ollantaytambo, que son las siguientes paradas para la mayoría de quienes van camino de Machu Picchu.
+En el pueblo encontrará panaderías con hornos de barro donde se cuecen panes redondos y empanadas. Después puede tomar un colectivo de regreso a Cusco o seguir valle arriba hacia Urubamba y Ollantaytambo, que son las siguientes paradas para la mayoría de quienes van camino de Machu Picchu.

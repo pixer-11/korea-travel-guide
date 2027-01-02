@@ -101,7 +101,7 @@ Two galleries of balconies run along the sides of the nave. At the back stands t
 
 ## Windows that tell Montreal's story, not the Bible's
 
-Most cathedrals use stained glass for scripture. The lower windows here do something different. Installed in 1929 for the parish's centenary, they show scenes from the founding and religious life of Ville-Marie, the settlement that became Montreal.
+Most cathedrals use stained glass for scripture. The lower windows here do something different. Installed in 1929, they show scenes from the founding and religious life of Ville-Marie, the settlement that became Montreal.
 
 Walk the side aisles slowly and you can trace the city's early chapters in glass:
 

@@ -58,7 +58,7 @@ faq:
     a: Bukit Timah Nature Reserve is directly across the road for a hike, and hawker stalls along Upper Bukit Timah Road cover food before or after.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## What you're looking at
@@ -69,7 +69,7 @@ The building itself is worth studying before you even walk in: long horizontal w
 
 ## Inside the galleries
 
-Exhibits move chronologically through the fall of Malaya, the surrender, and the Occupation years that followed. Expect oral history recordings, ration-era household objects, propaganda posters, and a reconstruction of the room where the surrender documents were signed. Panels lean on first-person accounts from Singaporeans who lived through 1942-45, which gives it a more personal register than a typical war-history museum.
+Exhibits move chronologically through the fall of Malaya, the surrender, and the Occupation years that followed. Expect oral history recordings, ration-era household objects, propaganda posters, and the boardroom where the surrender took place, with a replica of the original table. Panels lean on first-person accounts from Singaporeans who lived through 1942-45, which gives it a more personal register than a typical war-history museum.
 
 - Budget 45-60 minutes for a full walkthrough
 - Galleries are air-conditioned and mostly indoors, useful on a hot afternoon

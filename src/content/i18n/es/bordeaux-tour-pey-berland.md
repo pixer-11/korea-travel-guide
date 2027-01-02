@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: bordeaux-tour-pey-berland
-srcHash: 'd0808ac451e9'
+srcHash: 'f8854c7c14dc'
 title: 'Torre Pey Berland: Guía de viaje de Burdeos'
-description: 'La Torre Pey Berland (Tour Pey Berland) es el campanario gótico exento del siglo XV situado junto a la Catedral de Burdeos, en la Place Pey Berland, y el motivo para visitarla es la subida: unos 230 estrechos escalones de piedra que llevan hasta una plataforma al aire libre con vistas de 360 grados sobre los tejados de terracota de la ciudad y el río Garona.'
-quickAnswer: 'La Torre Pey Berland (Tour Pey Berland) es el campanario gótico exento del siglo XV situado junto a la Catedral de Burdeos, en la Place Pey Berland, y el motivo para visitarla es la subida: unos 230 estrechos escalones de piedra que llevan hasta una plataforma al aire libre con vistas de 360 grados sobre los tejados de terracota de la ciudad y el río Garona. Calcula entre 30 y 45 minutos, ve justo a la apertura, o a última hora de la tarde entre semana, para evitar los grupos organizados, y reserva antes de ir, porque solo se entra con una entrada electrónica con hora asignada y reservada con antelación. Abre todos los días salvo el 1 de enero, el 1 de mayo y el 25 de diciembre, y fuera del verano cierra a mediodía.'
+description: 'La Torre Pey Berland (Tour Pey Berland) es el campanario gótico exento del siglo XV situado junto a la Catedral de Burdeos, en la Place Pey Berland, y el motivo para visitarla es la subida: unos 230 estrechos escalones de piedra que llevan hasta una plataforma al aire libre con vistas de 360 grados sobre los tejados de la ciudad y el río Garona.'
+quickAnswer: 'La Torre Pey Berland (Tour Pey Berland) es el campanario gótico exento del siglo XV situado junto a la Catedral de Burdeos, en la Place Pey Berland, y el motivo para visitarla es la subida: unos 230 estrechos escalones de piedra que llevan hasta una plataforma al aire libre con vistas de 360 grados sobre los tejados de la ciudad y el río Garona. Calcula entre 30 y 45 minutos, ve justo a la apertura, o a última hora de la tarde entre semana, para evitar los grupos organizados, y reserva antes de ir, porque solo se entra con una entrada electrónica con hora asignada y reservada con antelación. Abre todos los días salvo el 1 de enero, el 1 de mayo y el 25 de diciembre, y fuera del verano cierra a mediodía.'
 faq:
   - q: ¿Cuántos escalones hay y cuánto dura la visita?
     a: Unos 230 escalones de piedra en espiral, sin ascensor; la mayoría de los visitantes dedican entre 30 y 45 minutos en total, incluyendo la subida, el tiempo en la plataforma mirador y la bajada.

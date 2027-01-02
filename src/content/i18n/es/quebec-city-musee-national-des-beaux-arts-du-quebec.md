@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: quebec-city-musee-national-des-beaux-arts-du-quebec
-srcHash: 'd371e42c5482'
+srcHash: 'ae25731ada7f'
 title: 'Musée national des beaux-arts du Québec: guía de viaje de la ciudad de Quebec'
 description: En el 179 Grande Allée Ouest de la ciudad de Quebec, junto a las Llanuras de Abraham (Plaines d'Abraham) y a unos 20 minutos a pie de las puertas del casco antiguo, se encuentra el Musée national des beaux-arts du Québec. Con una valoración de 4.6★ (4,687 reseñas), reunimos aquí las opiniones de los visitantes, los horarios y varios consejos.
 quickAnswer: En el 179 Grande Allée Ouest de la ciudad de Quebec, en el límite de las Llanuras de Abraham (Plaines d'Abraham), se alza el Musée national des beaux-arts du Québec, a unos 20 minutos a pie de las puertas del casco antiguo. Abre de martes a domingo, de 10am–5pm, y cierra los lunes. Las mañanas de entre semana, de 10am a 11am, son el momento más tranquilo; los fines de semana, de 11am a 5pm, el de mayor afluencia.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega desde el casco antiguo de Quebec?
     a: Salga del recinto amurallado por la Porte Saint-Louis y camine hacia el oeste por la Grande Allée, dejando atrás el edificio del Parlamento. El trayecto dura unos 20 minutos. También pasan autobuses de la RTC por la Grande Allée y por el bulevar René-Lévesque.
   - q: ¿Cuánto tiempo hay que dedicar al museo?
-    a: Con dos o tres horas podrá recorrer los pabellones Lassonde, Morisset y Baillairgé, incluidas las celdas conservadas de la antigua prisión y una gran exposición temporal.
+    a: Con dos o tres horas podrá recorrer los cuatro pabellones, incluidas las celdas conservadas de la antigua prisión y una gran exposición temporal.
   - q: ¿Qué se puede hacer en los alrededores?
     a: Justo detrás del museo se extienden las Llanuras de Abraham, donde también hay una torre Martello. A pocos minutos a pie hacia el este se encuentra el Jardin Jeanne-d'Arc. Hacia el norte, a un corto paseo, está la Avenue Cartier, con sus cafeterías y el mercado Halles Cartier.
 ---
@@ -22,7 +22,7 @@ faq:
 
 Vista desde la Grande Allée, la fachada del museo parece una pila de cajas de cristal. Se trata del Pabellón Pierre Lassonde. Detrás, algo apartados dentro del parque, se levantan dos edificios de piedra mucho más antiguos. Muchos visitantes llegan pensando en un único edificio y se encuentran con un pequeño conjunto de pabellones.
 
-Son tres los pabellones principales, unidos por un vestíbulo central:
+Son cuatro pabellones, unidos por un vestíbulo central. El más nuevo, el Espace Riopelle, se inauguró en octubre de 2026 y está dedicado a Jean-Paul Riopelle. Los otros tres:
 
 - **Pabellón Pierre Lassonde**: el ala contemporánea que da a la calle. Lo diseñó OMA junto con Provencher_Roy y se inauguró en 2016. Sus volúmenes de cristal se apilan unos sobre otros y sobresalen en voladizo.
 - **Pabellón Gérard Morisset**: la sede original del museo, de 1933. Es un edificio neoclásico de piedra orientado hacia las Llanuras de Abraham.
@@ -32,7 +32,7 @@ Con la misma visita se recorren todas las alas. Si quiere verlas todas sin prisa
 
 ## El ala de la prisión
 
-De los tres edificios, este es el de historia más singular. Durante cerca de un siglo, antes de pasar a manos del museo, el Pabellón Charles Baillairgé fue la cárcel de la ciudad de Quebec. Se ha conservado una parte de las antiguas celdas, de modo que basta con salir de una sala para adentrarse en un estrecho pasillo carcelario.
+De todos los edificios, este es el de historia más singular. Durante cerca de un siglo, antes de pasar a manos del museo, el Pabellón Charles Baillairgé fue la cárcel de la ciudad de Quebec. Se ha conservado una parte de las antiguas celdas, de modo que basta con salir de una sala para adentrarse en un estrecho pasillo carcelario.
 
 El nombre del edificio rinde homenaje a su arquitecto. Como se encuentra en el parque, al lado del Pabellón Morisset, algunas de sus ventanas se asoman directamente al césped abierto. Merece la pena detenerse aquí precisamente por el contraste entre la desnudez del pasillo y el verde del exterior.
 

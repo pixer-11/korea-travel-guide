@@ -64,12 +64,12 @@ faq:
     a: Most visitors spend 90 minutes to two hours covering the plaza, Olvera Street, and a couple of the small museums.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-This is where Los Angeles actually began. In 1781, forty-four settlers founded a pueblo here on the banks of the Los Angeles River, and the plaza they laid out is still the heart of the monument today.
+This is where Los Angeles actually began. In 1781, forty-four settlers founded a pueblo here by the Los Angeles River. After a flood in 1815 it was rebuilt farther from the river, around the plaza that is still the heart of the monument today.
 
 You come for the layered history, not a single postcard shot. Adobe buildings from the 1800s sit beside a Mexican marketplace, a Chinese-American heritage site, and a firehouse turned museum, all within a few minutes' walk.
 
@@ -87,7 +87,7 @@ Start at the Old Plaza itself, a circular brick clearing shaded by a huge Moreto
 - **Avila Adobe**, LA's oldest surviving house, built in 1818, now a small free museum you can walk through in ten minutes (shut from 12:30pm to 1pm from December 2026 to July 2027)
 - **Plaza Firehouse No. 1**, an 1884 firehouse with vintage equipment on display (with the same midday break)
 - **Chinese American Museum**, housed in the last remaining building of LA's original Chinatown
-- **Plaza Church (La Placita)**, an active Catholic parish dating to 1861, still holding daily Mass
+- **Plaza Church (La Placita)**, an active Catholic parish founded in 1814, in a church built in 1861, still holding daily Mass
 
 Budget 90 minutes to two hours to see the plaza, walk Olvera Street, and pop into two or three of the small museums.
 

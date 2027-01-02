@@ -31,7 +31,7 @@ place:
 tags:
   - guangzhou
   - hidden gem
-quickAnswer: Chen Clan Ancestral Hall (陈家祠, Chan Sui Chi Study Hall) in Liwan District is Guangzhou's finest surviving Qing-dynasty academic temple, built in 1894 by 72 branches of the Chen family as a clan academy and ancestral shrine. Give yourself 1.5–2 hours to wander its nine halls, six courtyards and roofline crowded with ceramic figurines, and go on a weekday morning right after opening (closed Tuesdays except public holidays) to see the carvings without a crowd blocking the shot. It sits directly above Chen Clan Academy Station on Metro Line 1, so there's no need for a taxi.
+quickAnswer: Chen Clan Ancestral Hall (陈家祠, Chan Sui Chi Study Hall) in Liwan District is Guangzhou's finest surviving Qing-dynasty academic temple, built in 1894 by 72 branches of the Chen family as a clan academy and ancestral shrine. Give yourself 1.5–2 hours to wander its nine halls, six courtyards and roofline crowded with ceramic figurines, and go on a weekday morning right after opening (closed Tuesdays except public holidays) to see the carvings without a crowd blocking the shot. It sits beside Chen Clan Academy Station on Metro Line 1, so there's no need for a taxi.
 faq:
   - q: How do I get to Chen Clan Ancestral Hall?
     a: Take Guangzhou Metro Line 1 to Chen Clan Academy Station (陈家祠站); the exit leads almost directly to the entrance, a walk of just a couple of minutes on Zhongshan Qi/Ba Road in Liwan District.
@@ -45,14 +45,14 @@ faq:
     a: Liwan District's older streets, including Enning Road and the Shangxiajiu pedestrian shopping street with its arcaded qilou buildings, are within easy reach for continuing an old-Guangzhou themed day out.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 You come up out of the metro stairwell already inside the experience, Chen Clan Academy Station's own platform is decorated with reproductions of the hall's woodcarving panels, a kind of warm-up act for what's above ground. Walk out the exit and the complex sits back from the road behind a low wall and a pond, its grey brick facade suddenly much quieter than the traffic on Zhongshan Qi Road behind you.
 
 ## Why this place, not another temple
 
-Guangzhou has plenty of temples, but the Chen Clan Ancestral Hall isn't really a temple in the worship sense. It was built in 1894 as a shuyuan, a combined ancestral shrine and academy, funded jointly by 72 branches of the Chen surname from across Guangdong so their sons would have a place to study, sit exams, and lodge while doing so.
+Guangzhou has plenty of temples, but the Chen Clan Ancestral Hall isn't really a temple in the worship sense. It was completed in 1894 as a shuyuan, a combined ancestral shrine and academy, funded jointly by 72 branches of the Chen surname from across Guangdong so their sons would have a place to lodge and prepare for the imperial examinations.
 
 That collective, clan-pooled origin is why the decoration is so dense and so competitive-feeling: each family wanted its section to outdo the next. The result, nine halls and six courtyards linked by covered corridors, is now protected as a national cultural relic and run as the Guangdong Folk Art Museum, with rotating exhibits of ivory carving, embroidery, and shadow puppetry tucked into the side halls.
 

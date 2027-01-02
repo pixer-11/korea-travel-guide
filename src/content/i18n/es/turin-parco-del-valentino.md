@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: turin-parco-del-valentino
-srcHash: 'cc7ff124b57c'
+srcHash: 'bd2638701b00'
 title: 'Parco del Valentino: guía de viaje de Turín (4,6★)'
 description: 'El Parco del Valentino es el parque ribereño más conocido de Turín, abierto las 24 horas junto al Po, y su momento más tranquilo es entre las 7 y las 9 de la mañana, tanto en días de semana como en fin de semana. 4,6★ (49.888 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Parco del Valentino es el parque ribereño más conocido de Turín, abierto las 24 horas junto al Po, y su momento más tranquilo es entre las 7 y las 9 de la mañana, tanto en días de semana como en fin de semana. Merece la pena acercarse al Castillo del Valentino de estilo neobarroco y al jardín botánico de rocas. Conviene evitar los fines de semana de mediodía a las 23:00, cuando el parque está abarrotado. El Borgo Medievale y su Rocca están cerrados por obras de remodelación.
+quickAnswer: El Parco del Valentino es el parque ribereño más conocido de Turín, abierto las 24 horas junto al Po, y su momento más tranquilo es entre las 7 y las 9 de la mañana, tanto en días de semana como en fin de semana. Merece la pena acercarse al Castillo del Valentino de estilo barroco y al jardín botánico de rocas. Conviene evitar los fines de semana de mediodía a las 23:00, cuando el parque está abarrotado. El Borgo Medievale y su Rocca están cerrados por obras de remodelación.
 faq:
   - q: ¿Cómo se llega al Parco del Valentino desde el centro de Turín?
     a: Se puede caminar unos 15-20 minutos desde la estación de trenes de Porta Nuova, o tomar el tranvía 9 o el 16 hasta la parada Pellico o Valentino, junto al parque. La estación Marconi, de la línea 1 del metro, está a unos 10 minutos a pie.

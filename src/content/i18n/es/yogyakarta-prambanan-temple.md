@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: yogyakarta-prambanan-temple
-srcHash: 'f824e60078c8'
+srcHash: 'a1b484b6bde5'
 title: 'Templo de Prambanan: guía de viaje de Yogyakarta (4.7★)'
 description: 'El templo de Prambanan, el complejo hindú del siglo IX situado a las afueras de Yogyakarta, abre a diario de 7:00 a 17:30. 4.7★ (110.977 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El templo de Prambanan, el complejo hindú del siglo IX situado a las afueras de Yogyakarta, abre a diario de 7:00 a 17:30. El momento de mayor calma es justo a la apertura, de 7:00 a 9:00 de martes a viernes o de 7:00 a 8:00 los fines de semana; conviene llegar entonces para adelantarse a las multitudes que se acumulan de 9:00 a 16:00 los fines de semana. Calcule entre dos y tres horas para recorrer el recinto principal y subir al santuario central de Shiva. Los templos de Shiva, Brahma y Vishnu cierran los lunes.
@@ -42,7 +42,7 @@ Diríjase primero al templo de Shiva, la estructura más alta, y suba por las em
 
 Rodee las bases de los templos de Shiva y Brahma para leer los relieves del Ramayana en orden. Están pensados para leerse en sentido horario, comenzando por las escaleras orientadas al este. Los relieves del templo de Vishnu narran el Kresnayana, la historia de Krishna. Cerca de la entrada hay guías que pueden señalar la secuencia si la historia no resulta evidente.
 
-Más allá de los tres templos principales, decenas de santuarios menores y templos perwara (guardianes) ocupan los patios exteriores; muchos siguen en ruinas desde el terremoto de 2006. La magnitud real del conjunto solo se aprecia al situarse en medio de ellos.
+Más allá de los tres templos principales, decenas de santuarios menores y templos perwara (guardianes) ocupan los patios exteriores; muchos siguen en ruinas. La magnitud real del conjunto solo se aprecia al situarse en medio de ellos.
 
 Si aún queda energía, el escenario del Ballet Ramayana está a poca distancia a pie, y las ruinas en lo alto de la colina de Ratu Boko son un buen complemento para ver el atardecer, a poca distancia en coche.
 

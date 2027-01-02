@@ -1,6 +1,6 @@
 ---
 title: 'Toyota Commemorative Museum of Industry and Technology: Nagoya Travel Guide'
-description: The Toyota Commemorative Museum of Industry and Technology sits in Nagoya's Nishi Ward, inside a red-brick former Toyoda spinning mill near Sako Station. 4.6★ (14,527 reviews). What visitors say, hours, and tips.
+description: The Toyota Commemorative Museum of Industry and Technology sits in Nagoya's Nishi Ward, inside a red-brick former Toyoda textile mill near Sako Station. 4.6★ (14,527 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Nagoya
 category: attraction
@@ -62,7 +62,7 @@ place:
 tags:
   - nagoya
   - museum
-quickAnswer: The Toyota Commemorative Museum of Industry and Technology sits in Nagoya's Nishi Ward, inside a red-brick former Toyoda spinning mill near Sako Station. It's normally open Tuesday to Sunday from 9:30am to 5pm, with the Monday closure moving to Tuesday when Monday is a national holiday. It gets busiest from 10am to 5pm on weekends, so aim for a weekday morning. Budget two to three hours to see the working textile looms and the origins of the car company that grew from them.
+quickAnswer: The Toyota Commemorative Museum of Industry and Technology sits in Nagoya's Nishi Ward, inside a red-brick former Toyoda textile mill near Sako Station. It's normally open Tuesday to Sunday from 9:30am to 5pm, with the Monday closure moving to Tuesday when Monday is a national holiday. It gets busiest from 10am to 5pm on weekends, so aim for a weekday morning. Budget two to three hours to see the working textile looms and the origins of the car company that grew from them.
 faq:
   - q: How do I get to the Toyota Commemorative Museum of Industry and Technology?
     a: Take the Meitetsu Nagoya Main Line to Sako Station, one stop from Meitetsu Nagoya, then walk about 5 minutes. JR trains don't stop there.

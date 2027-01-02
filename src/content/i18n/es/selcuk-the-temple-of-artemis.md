@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: selcuk-the-temple-of-artemis
-srcHash: '199f46846196'
+srcHash: '447671670ec2'
 title: 'Templo de Artemisa: guía de viaje de Selçuk (4,2★)'
 description: 'El yacimiento del Templo de Artemisa en Selçuk, un campo con una sola columna reconstruida donde se alzó una de las Siete Maravillas del Mundo Antiguo, está cerrado a los visitantes desde el 9 de diciembre de 2026. La columna todavía se ve desde la carretera. 4,2★ (6.633 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: El yacimiento del Templo de Artemisa en Selçuk, un campo con una sola columna reconstruida donde se alzó una de las Siete Maravillas del Mundo Antiguo, está cerrado a los visitantes desde el 9 de diciembre de 2026. La columna todavía se ve desde la carretera. El aviso del ministerio colocado en la valla indica que permanece cerrado hasta que terminen las obras de seguridad y conservación, y no da fecha de reapertura. Es una parada breve y sobrecogedora, no una ruina para pasar media jornada.
@@ -20,7 +20,7 @@ faq:
 
 Tras doblar una curva en Park İçi Yolu, dejando atrás una hilera de jardines de té y un nido de cigüeña en equilibrio sobre un poste, aparece de pronto: un campo bordeado de marismas con una única columna solitaria que se alza entre la hierba. Eso es el Templo de Artemisa. O lo que queda de él. Desde el 9 de diciembre de 2026 solo se puede contemplar desde la carretera, porque el yacimiento está cerrado a los visitantes hasta que terminen las obras de seguridad y conservación.
 
-Cuesta imaginar lo que antes se erguía en este lugar. Aquí se encontraba una de las Siete Maravillas del Mundo Antiguo, un templo de mármol cuatro veces más grande que el Partenón, reconstruido al menos dos veces tras incendios e inundaciones antes de hundirse finalmente en el limo del río Caístro. Hoy el sitio es un prado llano y anegado, con tambores de columnas esparcidos, algunas cigüeñas anidando en el único pilar en pie y paneles informativos en turco e inglés que se encargan de contar casi toda la historia.
+Cuesta imaginar lo que antes se erguía en este lugar. Aquí se encontraba una de las Siete Maravillas del Mundo Antiguo, un templo de mármol cuatro veces más grande que el Partenón, reconstruido al menos dos veces tras incendios e inundaciones antes de que su última versión fuera destruida en el año 262 d.C. Hoy el sitio es un prado llano y anegado, con tambores de columnas esparcidos, algunas cigüeñas anidando en el único pilar en pie y paneles informativos en turco e inglés que se encargan de contar casi toda la historia.
 
 ## Por qué merece la pena parar aquí
 

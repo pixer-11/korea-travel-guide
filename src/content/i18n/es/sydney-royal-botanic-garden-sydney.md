@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sydney-royal-botanic-garden-sydney
-srcHash: '55ca3dcffc07'
+srcHash: '147dfba2c466'
 title: 'Real Jardín Botánico: guía de viaje de Sídney (4.7★)'
 description: A orillas de Farm Cove, entre la Ópera de Sídney y Mrs Macquaries Point, en pleno centro de la ciudad, el Real Jardín Botánico de Sídney abre todos los días desde las 7am hasta cerca de la puesta de sol. Con 4.7★ (25,525 reseñas), le contamos qué opinan los visitantes, cuáles son los horarios y qué conviene saber antes de ir.
 quickAnswer: 'En pleno centro de Sídney, entre la Ópera y Mrs Macquaries Point, el Real Jardín Botánico (Royal Botanic Garden Sydney) se extiende por la orilla de Farm Cove y abre todos los días desde las 7am hasta cerca de la puesta de sol: cierra a las 8pm de noviembre a febrero y a las 5pm en junio y julio. Lo mejor es madrugar: los momentos más tranquilos van de 7am a 9am entre semana y de 7am a 10am los fines de semana. Conviene evitar las tardes del fin de semana, de 12pm a 5pm, cuando los céspedes y los paseos junto a la bahía registran la mayor afluencia.'
@@ -84,6 +84,6 @@ Si quiere tomarse un café sentado, búsquelo pronto, porque las mesas de las ca
 
 Como el jardín se encuentra entre algunos de los lugares más emblemáticos de Sídney, lo ideal es integrarlo en un paseo. Empiece en la Ópera y entre por la Puerta Reina Isabel II. Siga el malecón de Farm Cove hasta la silla de la señora Macquarie y vuelva después atravesando los parterres.
 
-Desde el lado de Woolloomooloo, The Domain lleva directamente a la Galería de Arte de Nueva Gales del Sur. La Casa de Gobierno (Government House) se alza dentro del recinto, cerca del extremo de la Ópera, y la catedral de Santa María (St Mary's Cathedral) queda a un corto paseo cuesta arriba desde la Puerta del Jardín del Palacio.
+Desde el lado de Woolloomooloo, The Domain lleva directamente a la Galería de Arte de Nueva Gales del Sur. La Casa de Gobierno (Government House) se alza junto al jardín, cerca del extremo de la Ópera, y la catedral de Santa María (St Mary's Cathedral) queda a un corto paseo cuesta arriba desde la Puerta del Jardín del Palacio.
 
 Termine en Circular Quay, de donde salen los ferris a Manly y Watsons Bay. Así, la mañana acabará junto a la misma agua que la vio empezar.

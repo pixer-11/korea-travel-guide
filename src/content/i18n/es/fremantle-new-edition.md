@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: fremantle-new-edition
-srcHash: 'f58d058944e0'
+srcHash: 'a93efa25026a'
 title: 'New Edition: guía de viaje de Fremantle (4.8★)'
 description: 'En el número 41 de High St, en el West End de Fremantle, se encuentra la librería independiente New Edition, a pocos minutos a pie de la estación de tren y de la Round House. Valoración de 4.8★ (569 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el número 41 de High St, en pleno West End de Fremantle, se encuentra New Edition, una librería independiente situada a pocos minutos a pie de la estación de tren de Fremantle y de la Round House. Abre todos los días de 9am–9pm, de modo que se puede visitar tanto de día como después de cenar. Conviene confirmar el horario antes de acudir a última hora y reservar entre 30 y 60 minutos para recorrerla con calma.
 faq:
   - q: ¿Cómo se llega a New Edition desde Perth?
-    a: Lo más sencillo es tomar el tren de la línea Fremantle hasta la última parada, la estación de Fremantle. Desde allí, en menos de 15 minutos a pie se llega al número 41 de High St, en el West End. El autobús gratuito CAT también recorre el centro de la ciudad.
+    a: Lo más sencillo es tomar el tren de la línea Fremantle hasta la última parada, la estación de Fremantle. Desde allí, en menos de 15 minutos a pie se llega al número 41 de High St, en el West End.
   - q: ¿Cuál es el horario de New Edition?
     a: Abre de lunes a domingo de 9am–9pm. Como los horarios pueden cambiar, es recomendable consultar la web de la librería antes de ir, sobre todo si se piensa visitar por la noche.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -31,7 +31,7 @@ Además, es fácil pasar de largo. Quienes recorren High Street suelen ir camino
 Desde Perth, la opción más sencilla es el tren.
 
 - **En tren:** hay que tomar la línea Fremantle hasta su última parada, la estación de Fremantle. Desde allí se llega al entramado de calles del West End con un agradable paseo de menos de 15 minutos en dirección suroeste.
-- **En autobús:** el autobús gratuito CAT de Fremantle recorre el centro y tiene parada cerca de High Street. Resulta práctico para quien llega desde South Terrace o desde la Esplanade.
+- **En autobús:** el autobús gratuito CAT de Fremantle dejó de funcionar en 2023, así que conviene consultar en Transperth las líneas regulares.
 - **En coche:** lo mejor es dejarlo en alguno de los aparcamientos de pago del centro. En el West End el estacionamiento en la calle es de corta duración y está muy controlado, así que conviene revisar las señales antes de alejarse del vehículo.
 
 A medida que se avanza hacia el oeste por High Street, la numeración aumenta en dirección al mar. Si aparecen las escaleras que suben a la Round House, es que ya se ha dejado atrás la librería y hay que dar media vuelta.

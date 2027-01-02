@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readdirSync, readFileSync } from 'node:fs';
-import { REGISTER, registerRule, rudeSentences, plainShare, wrongRegister } from './register.mjs';
+import { REGISTER, registerRule, rudeSentences, plainSentences, plainShare, wrongRegister } from './register.mjs';
 
 test('Korean: plain endings are found, polite ones and nouns pass', () => {
   for (const s of ['라이프치히 중앙역까지 약 15분이 걸린다.', '걷기 좋은 도시다', '이틀이면 충분하다. ', '성벽이 남아 있었다!', '"가 볼 만하다."']) {
@@ -62,4 +62,21 @@ test('every script that asks for a translation carries the register rule', () =>
   }
   assert.ok(seen >= 8, `only ${seen} translators found`);
   assert.deepEqual(without, []);
+});
+
+test('the plain sentences themselves can be named, from prose and from bullets', () => {
+  const md = '## 가는 법\n\n역에서 15분이 걸린다. 표는 현장에서 삽니다.\n\n- **입구**: 강 쪽에 있다.\n- 지하철 2호선';
+  assert.deepEqual(plainSentences(md, 'ko'), ['역에서 15분이 걸린다.', '입구: 강 쪽에 있다.']);
+  assert.deepEqual(plainSentences('Two days is enough.', 'es'), []);
+});
+
+// The sister translators have refused the plain style since 12-25; the one that writes the
+// guides only asked for the polite one. One Japanese guide was born in である on 12-30.
+test('the guide translator looks at the tone too, and names the sentences when it asks again', () => {
+  const src = readFileSync(new URL('../translate-posts.mjs', import.meta.url), 'utf8');
+  // The body alone as well: polite FAQ answers thin out a plain body to under a tenth.
+  assert.match(src, /const tone = msg\.patched \? null : wrongRegister\(out\.body, langCode\) \?\? wrongRegister\(spoken, langCode\)/);
+  assert.match(src, /if \(!data\.toneFeedback && attempt < 3\)/);
+  assert.match(src, /toneFeedback: plainSentences\(spoken, langCode\)\.slice\(0, 4\)/);
+  assert.match(src, /\$\{data\.toneFeedback\?\.length \?/, 'the retry names the sentences');
 });

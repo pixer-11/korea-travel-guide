@@ -58,7 +58,7 @@ faq:
     a: No, but it's a branch of it. The Potanin Regional Museum on Astana Street covers the whole history of the province and has its own mammoth skeleton. The two are only a few minutes apart on foot.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2027-01-02'
 ---
 
 ## A woolly mammoth in an old fire station
@@ -69,7 +69,7 @@ The museum opened on 21 December 2019 in a rebuilt fire and rescue station. It's
 
 ## What to look for
 
-Ten halls take you from the making of the Earth to the Middle Ages. Give the first ones the most time.
+The halls take you from the making of the Earth to the Middle Ages. Give the first ones the most time.
 
 - **The giant deer.** This four-metre skeleton is the star of the collection. It was found near the village of Zhambyl, up the Irtysh from Pavlodar. Only one rib and the tips of a few bones are missing, and the museum's researchers say no other deer skeleton this complete is on show in Kazakhstan.
 - **Semantor.** A relative of the seals, with something of the otter about it. The only one ever found came out of a river cliff in Pavlodar, and the bones are in Moscow. Here you see a reconstruction of the living animal.

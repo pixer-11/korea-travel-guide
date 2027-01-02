@@ -42,7 +42,7 @@ faq:
   - q: Where exactly is Esplanade Park in Fremantle?
     a: On Marine Terrace, Fremantle WA 6160, between the town's West End and Fishing Boat Harbour. Bathers Beach and the Round House are a short walk away.
   - q: How do I get there from Perth?
-    a: Take the train to Fremantle Station, the end of the line, then walk south through the town centre for roughly 10–15 minutes. Fremantle's free CAT buses also loop the centre.
+    a: Take the train to Fremantle Station, the end of the line, then walk south through the town centre for roughly 10–15 minutes.
   - q: Is the park open at night?
     a: The park itself is open day and night. The observation wheel, cafe and playground keep their own hours, so check those separately.
   - q: How long should I spend there?
@@ -59,7 +59,7 @@ heroImage:
   focus:
     x: 50
     'y': 50
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Lawn, pines and a wheel
@@ -73,7 +73,6 @@ The park is well known and well used, one of the most-reviewed open spaces in Fr
 The park fronts Marine Terrace, on the seaward side of Fremantle's old West End.
 
 - **By train:** From Fremantle Station, the end of the line from Perth, walk south through the town centre for roughly 10–15 minutes.
-- **By free bus:** Fremantle's free CAT buses loop the centre. Check Transperth for current routes and stops.
 - **By car:** City of Fremantle runs paid parking around Marine Terrace. Rates and time limits are on the street signs and meters.
 - **On foot from the cafe strip:** South Terrace's Cappuccino Strip is a few blocks inland.
 

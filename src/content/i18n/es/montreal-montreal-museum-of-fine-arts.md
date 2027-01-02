@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: montreal-montreal-museum-of-fine-arts
-srcHash: '32cfad34ebb5'
+srcHash: '9716000251a5'
 title: 'Museo de Bellas Artes de Montreal: guía de viaje (4.7★)'
 description: En plena Golden Square Mile de Montreal, sobre la Rue Sherbrooke Ouest, el Museo de Bellas Artes queda a pocos minutos a pie de la estación de metro Guy-Concordia, en la línea verde. Con una valoración de 4.7★ (17,999 reseñas), aquí encontrará lo que opinan los visitantes, el horario y consejos prácticos.
 quickAnswer: En plena Golden Square Mile de Montreal, sobre la Rue Sherbrooke Ouest, se encuentra el Museo de Bellas Artes, a pocos minutos a pie de la estación de metro Guy-Concordia, en la línea verde. Conviene reservarle entre 2 y 4 horas. De martes a viernes, la franja más tranquila va de 10am a 11am. Los miércoles por la tarde el museo permanece abierto hasta las 9pm, pero solo para visitar la gran exposición temporal. El fin de semana es mejor no llegar entre las 12pm y las 5pm.
@@ -34,7 +34,7 @@ A grandes rasgos, esto es lo que alberga cada edificio:
 - **Pabellón Jean-Noël Desmarais** (obra de Safdie, 1991): acoge la entrada principal y las grandes exposiciones temporales.
 - **Pabellón Claire y Marc Bourgie**: dedicado al arte quebequense y canadiense, ocupa una antigua iglesia reconvertida. Aún conserva sus vidrieras de Tiffany, y en la antigua nave se celebran los conciertos de la Sala Bourgie.
 - **Pabellón Liliane y David M. Stewart**: artes decorativas y diseño.
-- **Pabellón Internacional Michel de la Chenelière** (2016): arte internacional repartido en varias plantas.
+- **Pabellón por la Paz Michal y Renata Hornstein** (2016): arte internacional repartido en varias plantas.
 
 Al entrar, no olvide recoger un plano. Las plantas de los distintos edificios no coinciden entre sí, y es fácil subir una escalera y aparecer en el siglo equivocado.
 

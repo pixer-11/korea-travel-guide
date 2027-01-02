@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-tokyo-tower
-srcHash: '1539d571814c'
+srcHash: '7e2611f1da9f'
 title: 'Torre de Tokio: Guía de viaje'
 description: La Torre de Tokio, en el distrito de Shibakoen (Minato City), se disfruta mejor en una tarde despejada, para ver cómo el atardecer se funde con el perfil nocturno de la ciudad desde el Main Deck (150 m) o desde el más caro Top Deck (250 m).
 quickAnswer: La Torre de Tokio, en el distrito de Shibakoen (Minato City), se disfruta mejor en una tarde despejada, para ver cómo el atardecer se funde con el perfil nocturno de la ciudad desde el Main Deck (150 m) o desde el más caro Top Deck (250 m). Reserva entre 60 y 90 minutos para la visita, calcula unos 5 minutos a pie desde la estación de Akabanebashi o entre 6 y 8 minutos desde la de Onarimon y compra las entradas al Top Deck online con antelación para evitar parte de la fila. Más que por la eficiencia, vale la pena por la silueta inspirada en la Torre Eiffel y por el encanto retro y sin pretensiones que la distingue de la más moderna Tokyo Skytree.
@@ -34,7 +34,7 @@ La estación Shiba-koen (línea Toei Mita) también es una buena opción y te de
 
 La torre cuenta con dos niveles de observación. El Main Deck, a 150 metros, es la experiencia estándar: paneles de piso de cristal para una vista hacia abajo que provoca un ligero vértigo, zonas de cafetería y tiendas de regalos que venden todo tipo de artículos con forma de torre. El Top Deck, que supera los 150 metros y alcanza cerca de 250 metros, requiere una entrada aparte y más cara, e incluye una breve experiencia guiada/digital antes de llegar a la plataforma, con vistas amplias hacia la Bahía de Tokio, Roppongi y, en días despejados, el Monte Fuji al suroeste.
 
-Reserva entre 60 y 90 minutos en total; más si te quedas a hacer fotos durante la hora dorada. En la base, FootTown alberga restaurantes y atracciones temporales que van cambiando, fruto de colaboraciones con personajes de One Piece y otras series de anime, entre otros. Son buenas opciones si viajas con niños o si esperas a que pase la lluvia.
+Reserva entre 60 y 90 minutos en total; más si te quedas a hacer fotos durante la hora dorada. En la base, FootTown alberga tiendas y restaurantes, muy prácticos si viajas con niños o si esperas a que pase la lluvia.
 
 ## Cuándo ir
 

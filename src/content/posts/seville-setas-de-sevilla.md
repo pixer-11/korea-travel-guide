@@ -77,14 +77,14 @@ faq:
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-14'
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## A wooden waffle over the old town
 
 Look up from Calle Regina and the street just ends in a canopy. Six giant, lattice-like parasols rise from Plaza de la Encarnación and join overhead into one rippling roof. They are built from a grid of laminated timber panels, so the sky comes through in squares.
 
-Officially it's the Metropol Parasol, designed by the German architect Jürgen Mayer H. Sevillanos call it "las Setas", the mushrooms, and the name stuck. It's one of the largest timber structures in the world. Few buildings in the city split opinion more, which is part of the fun of standing under it.
+It was planned as the Metropol Parasol and designed by the German architect Jürgen Mayer H. Sevillanos call it "las Setas", the mushrooms, and the name stuck. It's one of the largest timber structures in the world. Few buildings in the city split opinion more, which is part of the fun of standing under it.
 
 Visitors use it on three levels:
 

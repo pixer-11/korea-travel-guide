@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-central-market
-srcHash: '6d815a6cc4bb'
+srcHash: '78fdf36cb590'
 title: 'Central Market: guía de viaje de Kuala Lumpur (4,4★)'
 description: 'El Central Market se encuentra en el límite del centro de Kuala Lumpur: un edificio art déco de dos plantas, pintado en azul pálido, que vende artesanías y recuerdos desde la década de 1980.'
 quickAnswer: 'El Central Market se encuentra en el límite del centro de Kuala Lumpur: un edificio art déco de dos plantas, pintado en azul pálido, que vende artesanías y recuerdos desde la década de 1980. Los fines de semana, entre las 12:00 y las 20:00, es cuando más gente hay, así que las visitas entre semana (a cualquier hora dentro de su horario de 10:00 a 22:00) resultan más tranquilas. Basta una hora para recorrer los puestos, o más si se come algo o se asiste a algún espectáculo en el escenario al aire libre.'
@@ -20,7 +20,7 @@ faq:
 
 ## Qué es realmente este lugar
 
-El Central Market es principalmente un mercado de artesanías y recuerdos que también cuenta con un pabellón gastronómico. Se trata de un centro cubierto de artesanías instalado en un edificio art déco restaurado, pintado en ese azul pálido y salmón que se ha convertido en su sello distintivo en las postales de Kuala Lumpur.
+El Central Market es principalmente un mercado de artesanías y recuerdos que también cuenta con un pabellón gastronómico. Se trata de un centro cubierto de artesanías instalado en un edificio art déco restaurado y pintado de azul y blanco.
 
 El edificio data de la década de 1930, cuando funcionaba como mercado húmedo, antes de convertirse en un espacio cultural y comercial. Por dentro, el trazado forma una cuadrícula de pasillos estrechos flanqueados por puestos que venden batik, tela songket, tallas en madera, peltre y camisetas estampadas. En uno de los extremos hay un escenario al aire libre, usado ocasionalmente para espectáculos culturales y actuaciones callejeras.
 

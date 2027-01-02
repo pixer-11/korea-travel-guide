@@ -55,12 +55,12 @@ faq:
     a: Our Lady of Carmo Church sits directly above the houses. The Taipa wetland boardwalk is in front of them, and the Rua do Cunha food street is a few minutes' walk away. The Cotai Strip resorts are across the wetlands.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Five houses on an old shoreline
 
-The houses face water that has mostly disappeared. They were built in 1921 for Macanese civil servants and their families, along what was then Taipa's waterfront promenade. Land reclamation pushed the sea back. Today the verandas look across a strip of protected wetland and mangrove to the casino towers of the Cotai Strip.
+The houses face water that has mostly disappeared. They were built in 1921 for Macanese civil servants and their families, along what was then Taipa's waterfront promenade. Land reclamation pushed the sea back. Today the verandas look across a small wetland to the casino towers of the Cotai Strip.
 
 The houses stand shoulder to shoulder in mint green with white trim. Each has steps up to a raised veranda, and the row is shaded by banyan trees. They face Avenida da Praia, the promenade below the church hill.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-xingtian-temple
-srcHash: '5884dce23901'
+srcHash: '34afdad4b07c'
 title: 'Templo Xingtian: guía de viaje de Taipéi (4,7★)'
 description: 'El templo Xingtian se encuentra en el número 109 de la sección 2 de Minquan E Rd, en el distrito de Zhongshan, abre a diario de 4:00 a 21:00 y la entrada es gratuita. 4,7★ (19.855 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El templo Xingtian se encuentra en el número 109 de la sección 2 de Minquan E Rd, en el distrito de Zhongshan, abre a diario de 4:00 a 21:00 y la entrada es gratuita. Está dedicado a Guan Gong, la deidad de los negocios y la lealtad, por lo que es habitual ver un flujo constante de oficinistas que buscan bendiciones para su carrera y sus finanzas. Conviene ir a primera hora de la mañana o a media tarde en un día laborable para evitar las mayores aglomeraciones.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el horario de apertura?
     a: El templo Xingtian abre todos los días de 4:00 a 21:00, sin día de cierre semanal.
   - q: ¿Cómo se llega en metro (MRT)?
-    a: Hay que tomar la Línea Naranja (Zhonghe-Xinlu) hasta la estación Xingtian Temple Station y salir por la Salida 3, que conduce casi directamente a la puerta principal.
+    a: Hay que tomar la Línea Naranja (Zhonghe-Xinlu) hasta la estación Xingtian Temple Station, salir por la Salida 3 y caminar unos minutos hasta el templo.
   - q: ¿Cuándo hay menos gente?
     a: Las mañanas de días laborables antes de las 9:00, o la franja de media tarde entre las 14:00 y las 16:00, son los momentos más tranquilos. Los fines de semana y los días 1 y 15 del calendario lunar concentran las mayores aglomeraciones.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
@@ -36,7 +36,7 @@ Aun así, merece la pena detenerse ante las grandes puertas rojas y las columnas
 
 ## Cómo llegar
 
-El templo se encuentra justo en Minquan East Road, en el distrito de Zhongshan, y llegar hasta él resulta extraordinariamente sencillo. La estación Xingtian Temple Station, en la línea Zhonghe-Xinlu (Línea Naranja), tiene una salida que lleva el nombre del propio templo: la Salida 3 deja al visitante casi frente a la puerta principal.
+El templo se encuentra justo en Minquan East Road, en el distrito de Zhongshan, y llegar hasta él resulta extraordinariamente sencillo. En la estación Xingtian Temple Station, en la línea Zhonghe-Xinlu (Línea Naranja), hay que tomar la Salida 3; el templo queda a pocos minutos a pie.
 
 Desde la estación central de Taipéi (Taipei Main Station), el trayecto es directo, dura entre 15 y 20 minutos y requiere un solo transbordo. No hace falta reservar nada ni planificar con antelación: es un destino al que se puede llegar sin más, cualquier día de la semana.
 

@@ -63,10 +63,11 @@ faq:
     a: "Torta ahogada, birria and jericalla custard. Mercado San Juan de Dios's food floor is the easiest place to find them together; bring cash in pesos."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## A cross of plazas around one cathedral
 
-The two yellow-tiled spires are your compass. They top the Catedral de Guadalajara, whose original towers fell in the 1818 earthquake and were replaced in the 1850s with the neo-Gothic points you see now. Four plazas surround the cathedral in a rough cross, so you can walk all of them without crossing a major road.
+The two yellow-tiled spires are your compass. They top the Catedral de Guadalajara, whose original towers fell in the 1818 earthquake. Another quake brought down their replacements in 1849, and the neo-Gothic points you see now were built after that. Four plazas surround the cathedral in a rough cross, so you can walk all of them without crossing a major road.
 
 - **Plaza de Armas**, south: an ornate iron bandstand shipped from France in the early 1900s.
 - **Plaza Guadalajara**, west: laurel trees and café tables facing the cathedral front.

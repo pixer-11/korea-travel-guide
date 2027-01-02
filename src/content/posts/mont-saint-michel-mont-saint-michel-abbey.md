@@ -69,7 +69,7 @@ faq:
     a: Yes, it's genuinely one of France's most significant sights, but go early or late in the day and book tickets ahead where possible to avoid the worst of the queues.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -80,7 +80,7 @@ This isn't a quiet corner of France. It's one of the country's most-photographed
 
 ## Getting there
 
-Mont Saint-Michel sits just off the Normandy coast, technically an island though a causeway now keeps it permanently connected to the mainland. There's no train station on the Mont itself.
+Mont Saint-Michel sits just off the Normandy coast, technically an island, now linked to the mainland by a bridge that opened in 2014. There's no train station on the Mont itself.
 
 Most visitors arrive by car or coach, parking on the mainland (the lot is a couple of kilometres out) and either walking in or catching the free shuttle. The nearest train hub is Pontorson or Rennes, with connecting buses to the site.
 
@@ -105,7 +105,7 @@ The abbey opens daily from 9:30am to 6pm from September to April and from 9am to
 
 Weekends get busiest between 11am and 5pm. That's the stretch to avoid if you can. Both weekday and weekend visits are calmest right at opening or, from May to August, in the hour before last admission.
 
-Arriving by 9am also means cooler air and softer light for photos, before coach groups fill the Grande Rue. Check tide times before you go, too: the bay's famous tides can flood the causeway approach and dramatically change the view.
+Arriving by 9am also means cooler air and softer light for photos, before coach groups fill the Grande Rue. Check tide times before you go, too: the bay's famous tides can dramatically change the view.
 
 ## How to visit like a local
 

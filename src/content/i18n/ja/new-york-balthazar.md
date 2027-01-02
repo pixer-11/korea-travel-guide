@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: new-york-balthazar
-srcHash: '2443001d6908'
+srcHash: '107b909c95d2'
 title: バルタザール:ニューヨークで食べるべき店
 description: ソーホー(SoHo)の80 Spring Stにあるバルタザールは、ニューヨークを代表するパリ風ブラッスリー。赤い革張りのバンケット、真鍮の手すり、生牡蠣バー、ステーキフリット、そして終日営業のベーカリーカウンターが魅力です。
 quickAnswer: ソーホー(SoHo)の80 Spring Stにあるバルタザールは、ニューヨークを代表するパリ風ブラッスリー——赤い革張りのバンケット、真鍮の手すり、生牡蠣バー、ステーキフリット、そして終日営業のベーカリーカウンターが揃います。営業時間は平日8時〜深夜0時(週末は9時から)で、週末の14時〜18時が最も混み合うため、ゆったり過ごしたいなら平日の朝か、遅めの夜の時間帯を狙うのがおすすめです。
@@ -26,7 +26,7 @@ faq:
 
 ## アクセス
 
-レストランはSoHo(ソーホー)とNolita(ノリータ)の境目、Crosby Streetから1ブロックの80 Spring Streetにあります。最寄り駅は6系統(6 line)のSpring Street駅で、東へ徒歩2分。N/R/W系統のPrince Street駅からは徒歩約6分で、Broadway(ブロードウェイ)のショッピングエリアにより近く、そのまま午後をショッピングに充てることもできます。鋳鉄造りのファサード、Bowery(バワリー)沿いのNew Museum(ニュー・ミュージアム)、そしてCrosby StreetやElizabeth Streetのブティック街もすべて徒歩圏内にあり、SoHo散策のついでに気軽に立ち寄れる立地です。
+レストランはSoHo(ソーホー)の80 Spring Street、Broadway(ブロードウェイ)とCrosby Streetの間にあります。最寄り駅は6系統(6 line)のSpring Street駅で、東へ徒歩2分。N/R/W系統のPrince Street駅からは徒歩約6分で、Broadway(ブロードウェイ)のショッピングエリアにより近く、そのまま午後をショッピングに充てることもできます。鋳鉄造りのファサード、Bowery(バワリー)沿いのNew Museum(ニュー・ミュージアム)、そしてCrosby StreetやElizabeth Streetのブティック街もすべて徒歩圏内にあり、SoHo散策のついでに気軽に立ち寄れる立地です。
 
 ## 何を食べるべきか
 

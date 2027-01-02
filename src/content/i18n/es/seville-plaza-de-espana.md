@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seville-plaza-de-espana
-srcHash: 'db290b5bc632'
+srcHash: '813e01b07411'
 title: 'Plaza de España: Guía de viaje de Sevilla'
 description: La Plaza de España se encuentra dentro del Parque de María Luisa, a 15-20 minutos a pie de la catedral o a un breve trayecto en autobús C1/C2 o en tranvía hasta Prado de San Sebastián.
 quickAnswer: La Plaza de España se encuentra dentro del Parque de María Luisa, a 15-20 minutos a pie de la catedral o a un breve trayecto en autobús C1/C2 o en tranvía hasta Prado de San Sebastián. La entrada es gratuita y está abierta todo el día, pero conviene ir justo a la apertura (alrededor de las 8-9am) o en la última hora antes del atardecer para ver los azulejos y el canal sin la avalancha de grupos turísticos. Calcula entre 45 y 90 minutos, más si te animas a remar en el canal o te detienes en cada una de las alcobas cerámicas de las provincias.
@@ -22,7 +22,7 @@ faq:
 
 Se percibe la escala antes de comprenderla del todo. La plaza se despliega en un vasto semicírculo de ladrillo y azulejo, con un canal a modo de foso que se curva frente a ella, mientras cuatro puentes que representan los reinos medievales de España cruzan el agua a intervalos. Construida para la Exposición Iberoamericana de 1929, nunca fue un palacio ni una fortaleza: fue un decorado escénico, diseñado por el arquitecto Aníbal González para lucir todo lo que podía lograr la artesanía andaluza, y sigue cumpliendo esa función a la perfección.
 
-La luz del sol recorre a lo largo del día los azulejos naranjas y amarillos de la torre central, y todo el edificio parece cambiar de color con ella. Esto no es un rincón tranquilo de Sevilla; es una de las plazas más fotografiadas de España, y se gana esa reputación con solo verla.
+La luz del sol recorre a lo largo del día los azulejos naranjas y amarillos, y todo el edificio parece cambiar de color con ella. Esto no es un rincón tranquilo de Sevilla; es una de las plazas más fotografiadas de España, y se gana esa reputación con solo verla.
 
 ## Qué ver
 

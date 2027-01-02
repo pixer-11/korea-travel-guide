@@ -53,6 +53,7 @@ faq:
     a: "Several city buses stop at Praça de Luís de Camões, right outside the gate. Check the current routes on the DSAT app or at the stop. You can also walk up from Senado Square past the Ruins of St. Paul's."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## Finding it
@@ -63,7 +64,7 @@ Camoes Garden is on the Macau Peninsula, at the top of Praça de Luís de Camõe
 
 The garden climbs a small hill rather than spreading flat. Paths go up between huge granite boulders, and old banyan trees drop aerial roots over the walls. The tree canopy keeps most of the walkways shaded, which counts for a lot in Macau's humid summers.
 
-It dates from the 18th century, when it was part of the grounds of a wealthy merchant's estate. Its Chinese name, 白鴿巢 (Pak Kap Chau, "white pigeon nest"), comes from the pigeons kept here in that era. The land passed into public hands in the late 19th century. It still feels more like a private estate's back garden than a city park.
+It dates from the 18th century, when it was part of the grounds of a wealthy merchant's estate. Its Chinese name, 白鴿巢 (Pak Kap Chau, "white pigeon nest"), comes from the many pigeons a later Portuguese owner kept here. The land passed into public hands in the late 19th century. It still feels more like a private estate's back garden than a city park.
 
 ## The poet in the grotto
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mumbai-chhatrapati-shivaji-maharaj-vastu-sangrahalaya
-srcHash: 'c34688ffb519'
+srcHash: 'f0af7240010b'
 title: 'Chhatrapati Shivaji Maharaj Vastu Sangrahalaya: guía de viaje de Bombay'
 description: En el barrio de Fort, a unos 10 minutos a pie de la estación de metro Hutatma Chowk, se alza el Chhatrapati Shivaji Maharaj Vastu Sangrahalaya (antiguo Prince of Wales Museum), instalado en un edificio de cúpula indosarraceno.
 quickAnswer: En el barrio de Fort, a unos 10 minutos a pie de la estación de metro Hutatma Chowk, se alza el Chhatrapati Shivaji Maharaj Vastu Sangrahalaya (antiguo Prince of Wales Museum), instalado en un edificio de cúpula indosarraceno. Para recorrer con calma las galerías de escultura, artes decorativas e historia natural conviene reservar entre 1,5 y 2,5 horas. Como se trata de uno de los museos más visitados de Bombay y no de un rincón escondido, lo mejor es ir un día laborable por la mañana para evitar las multitudes de los autobuses turísticos. El museo abre de 10:15 a 18:00 y la taquilla cierra a las 17:45.
@@ -18,7 +18,7 @@ faq:
     a: La Puerta de la India (Gateway of India), Colaba Causeway y el barrio artístico de Kala Ghoda quedan todos a poca distancia a pie, lo que convierte a este museo en un buen punto de partida para una caminata cultural de medio día por el sur de Bombay.
 ---
 
-Antes incluso de llegar, ya se divisa el museo: una cúpula color miel que se eleva sobre las palmeras y la piedra manchada por los monzones de Fort, con un aspecto más propio del palacio de un majarajá que de un depósito de fragmentos de cerámica y pinturas en miniatura. Y no es casualidad. El edificio se diseñó a principios del siglo XX en estilo indosarraceno, una mezcla segura y un tanto ostentosa de arcos mogoles, torreones rajputs y la grandeza cívica británica.
+Antes incluso de llegar, ya se divisa el museo: una cúpula revestida de azulejos salpicados de blanco y azul que se eleva sobre las palmeras y la piedra manchada por los monzones de Fort, con un aspecto más propio del palacio de un majarajá que de un depósito de fragmentos de cerámica y pinturas en miniatura. Y no es casualidad. El edificio se diseñó a principios del siglo XX en estilo indosarraceno, una mezcla segura y un tanto ostentosa de arcos mogoles, torreones rajputs y la grandeza cívica británica.
 
 Antes incluso de comprar la entrada, vale la pena rodear el edificio a pie: en las torres de las esquinas, las celosías jaali y la cúpula central se reconocen distintas tradiciones regionales que conviven en una misma construcción. Es casi una lección de política arquitectónica de la época colonial, y eso que todavía no se ha visto ni una sola pieza de la colección.
 

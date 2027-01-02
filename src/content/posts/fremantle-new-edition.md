@@ -44,7 +44,7 @@ tags:
 quickAnswer: New Edition is an independent bookshop at 41 High St in Fremantle's West End, a short walk from Fremantle train station and the Round House. It's open 9am–9pm every day of the week, so you can browse after dinner as well as by day. Check the hours before a late visit, and give yourself 30–60 minutes for a proper look.
 faq:
   - q: How do I get to New Edition from Perth?
-    a: Take the Fremantle line train to its last stop, Fremantle station. From there, walk under 15 minutes into the West End to 41 High St. The free CAT bus also loops the town centre.
+    a: Take the Fremantle line train to its last stop, Fremantle station. From there, walk under 15 minutes into the West End to 41 High St.
   - q: What are New Edition's opening hours?
     a: It's open 9am–9pm, Monday to Sunday. Hours can change, so check the shop's website before you go, especially for an evening visit.
   - q: How long should I spend there?
@@ -55,7 +55,7 @@ faq:
     a: Street parking in the West End is short-stay and enforced. A paid town-centre car park is usually easier. Arriving by train avoids parking altogether.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## A bookshop on Fremantle's oldest shopping street
@@ -71,7 +71,7 @@ It's also easy to walk past. Most visitors heading along High Street are aiming 
 The simplest way here from Perth is the train.
 
 - **By train:** take the Fremantle line to its last stop, Fremantle station. From the station it's an easy walk of under 15 minutes south and west into the West End grid.
-- **By bus:** Fremantle's free CAT bus loops the town centre and stops near High Street. It's handy if you're coming from South Terrace or the Esplanade.
+- **By bus:** the free Fremantle CAT bus stopped running in 2023, so check Transperth for the regular routes.
 - **By car:** drive in and use one of the paid town-centre car parks. Street parking in the West End is short-stay and closely watched, so check the signs before you leave the car.
 
 As you walk west along High Street, the numbers climb toward the ocean end. If you reach the steps up to the Round House, you've gone past it. Turn round and walk back.

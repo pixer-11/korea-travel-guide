@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kyoto-gion-corner
-srcHash: 'f7fbfff32d96'
+srcHash: 'd1e8644a4144'
 title: 'Gion Corner: Guía de viaje de Kioto (4,2★)'
 description: 'Gion Corner es un pequeño teatro en la calle Hanamikoji, en el barrio de Gion de Kioto, que reúne siete artes escénicas tradicionales japonesas —entre ellas la danza maiko, el teatro de marionetas bunraku y la comedia kyogen— en un breve programa nocturno. 4,2★ (2.853 reseñas): lo que opinan los visitantes, horarios y consejos.'
 quickAnswer: Gion Corner es un pequeño teatro en la calle Hanamikoji, en el barrio de Gion de Kioto, que reúne siete artes escénicas tradicionales japonesas —entre ellas la danza maiko, el teatro de marionetas bunraku y la comedia kyogen— en un breve programa nocturno. Las funciones empiezan a las 18:00 y a las 19:00 todos los días, pero del 1 de diciembre al 11 de marzo solo de martes a viernes y no en días festivos; el teatro está a entre 5 y 10 minutos a pie de la estación de Gion-Shijo, y conviene reservar con antelación en el sitio web oficial, donde también se publican los horarios de las funciones y los precios de las entradas.
@@ -58,7 +58,7 @@ La calle en sí forma parte de la experiencia nocturna, así que conviene llegar
 - **Compruebe el día y la hora.** Las funciones empiezan a las 18:00 y a las 19:00, y los asientos son reservados.
 - **No moleste a las maiko que camine por la calle.** Las geiko y maiko que transitan por Hanamikoji van camino al trabajo. No les bloquee el paso, no toque su kimono ni las rodee para tomar fotografías.
 - **Manténgase fuera de los callejones privados.** En Gion hay carteles que prohíben fotografiar en los estrechos callejones laterales, de propiedad privada, y el distrito ha multado a quienes los ignoran.
-- **Pregunte antes de filmar dentro del teatro.** Las normas sobre fotografía pueden cambiar entre un segmento y otro, así que siga las indicaciones que anuncie el personal al inicio.
+- **No filme dentro del teatro a menos que el personal lo permita.** Según se informa, tomar fotos durante la función está prohibido desde que el espectáculo se trasladó a este pequeño teatro en 2023, así que mantenga el teléfono guardado salvo que el personal indique lo contrario.
 
 La mayoría de las casas de té de la calle no reciben clientes sin reserva previa. Basta con admirar los farolillos y las cortinas noren desde fuera.
 

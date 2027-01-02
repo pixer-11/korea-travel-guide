@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: tsim-sha-tsui-tsim-sha-tsui-promenade
-srcHash: '5b5461f0891a'
+srcHash: '2ee50dcba3e0'
 title: 尖沙咀海滨长廊（Tsim Sha Tsui Promenade）旅行指南（4.5★）
 description: 尖沙咀海滨长廊（Tsim Sha Tsui Promenade）是沿维多利亚港（Victoria Harbour）而建的海滨步道，正对香港岛天际线——免费开放，全天24小时不打烊，清晨旅游巴士抵达前最为清静。4.5★（125条评价）。看看游客怎么说，开放时间与实用贴士。
 quickAnswer: 尖沙咀海滨长廊（Tsim Sha Tsui Promenade）是沿维多利亚港（Victoria Harbour）而建的海滨步道，正对香港岛天际线——免费开放，全天24小时不打烊，清晨旅游巴士抵达前最为清静。来这里是为了看风景、逛星光大道（Avenue of Stars），以及日落后对岸高楼亮灯的景象，但其实任何时段来散步都不错——在这座密集的城市里，清凉的空气与开阔的天空实属难得。
@@ -28,7 +28,7 @@ faq:
 
 海滨长廊沿尖沙咀东（Tsim Sha Tsui East）延伸，从多个港铁出口步行即可轻松到达。
 
-- **天星码头 / 星光大道（Star Ferry Pier / Avenue of Stars）**：于尖东站（East Tsim Sha Tsui Station，屯马线）J或L出口出站
+- **天星码头 / 星光大道（Star Ferry Pier / Avenue of Stars）**：于尖东站（East Tsim Sha Tsui Station，屯马线）J或L6出口出站
 - **靠近钟楼（Clock Tower）的中环支线一侧**：尖沙咀站（Tsim Sha Tsui Station，荃湾线）E出口，或尖东站（屯马线）L6出口
 - 也可以直接从中环（Central）搭乘天星小轮（Star Ferry）——航程约十分钟，几乎直接停靠在海滨步道旁
 

@@ -39,7 +39,7 @@ Blue siempre ha contado con un público fiel en el Sudeste Asiático, y en toda 
 
 ## El interior del Zepp KL
 
-Zepp es una cadena japonesa de salas de conciertos, y la de Kuala Lumpur sigue el modelo de la marca: un escenario amplio frente a una pista plana, una planta superior escalonada al fondo y una barra cerca de la entrada. Es una sala de tamaño medio, así que estás mucho más cerca del escenario que en un concierto en un pabellón de gran capacidad.
+Zepp es una cadena japonesa de salas de conciertos, y la de Kuala Lumpur sigue el modelo de la marca: un escenario amplio frente a una pista plana, una planta superior escalonada al fondo y una barra cerca de la entrada. Es una sala de tamaño medio, así que el público está mucho más cerca del escenario que en un concierto en un pabellón de gran capacidad.
 
 Esa escala le sienta bien a un grupo como Blue. Cuatro voces y unas armonías cerradas lucen en una sala pensada para el sonido amplificado y no para el deporte. Incluso desde el fondo se distinguen las caras de los artistas sin necesidad de las grandes pantallas de las que dependen los estadios.
 

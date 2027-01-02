@@ -51,12 +51,7 @@ place:
 tags:
   - lombok
   - top attraction
-quickAnswer: >-
-  Sendang Gile is a two-tier waterfall on the southern slope of Mount Rinjani,
-  reached via a short, well-maintained trail from Senaru village in North
-  Lombok. Budget 1.5–2 hours to see both Sendang Gile and the higher Tiu Kelep
-  falls, wear grippy sandals or trail shoes, and go early morning (before 9am)
-  to beat tour groups and afternoon rain.
+quickAnswer: Sendang Gile is a two-tier waterfall on the southern slope of Mount Rinjani, reached via a short, well-maintained trail from Senaru village in North Lombok. Budget 2–3 hours to see both Sendang Gile and the higher Tiu Kelep falls, wear grippy sandals or trail shoes, and go early morning (before 9am) to beat tour groups and afternoon rain.
 faq:
   - q: How long does it take to see both waterfalls?
     a: >-
@@ -84,7 +79,7 @@ faq:
       car or motorbike from Senggigi, the airport, or take a boat to Bangsal
       then arrange onward transport, or join an organized Rinjani-area day tour.
 aiGenerated: true
-updatedDate: '2026-12-14'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -92,7 +87,7 @@ Sendang Gile is one of Lombok's most photographed natural sites, and the rating 
 
 ## Getting there
 
-The waterfall sits above Senaru village in Bayan district, North Lombok, roughly a 2–2.5 hour drive from Senggigi or the Lombok International Airport (Praya), and about 3–3.5 hours from the Gili Islands boat harbor at Bangsal (boat to Bangsal, then car/motorbike up to Senaru). Most travelers arrange a private car, motorbike, or join a Rinjani-area day tour that pairs the falls with a stop in Senaru's traditional Sasak villages.
+The waterfall sits above Senaru village in Bayan district, North Lombok, roughly a 2–2.5 hour drive from Senggigi or the Lombok International Airport (Praya), and about 60 km by road from Bangsal, the harbor for boats from the Gili Islands. Most travelers arrange a private car, motorbike, or join a Rinjani-area day tour that pairs the falls with a stop in Senaru's traditional Sasak villages.
 
 There's no train or public transit option that reaches Senaru directly, so a hired driver or rental scooter is the practical route. The site address (Air Terjun Sendang Gile, Jl. Pariwisata, Senaru) is well signposted once you're in the village, with parking near the entrance gate.
 

@@ -74,11 +74,11 @@ faq:
     a: It's traditionally marked as his childhood home, though historians debate the exact claim; it's still the accepted local landmark next to the gate.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
-## Two towers, one surviving gate
+## Two towers, one gate
 
-Porta Soprana is what's left of Genoa's 12th-century defensive walls: a pair of tall stone towers flanking an archway on Via di Porta Soprana. It was built around 1155, part of a ring of fortifications thrown up when the maritime republic needed to protect its landward flank. The current look, crenellations and all, comes from a 19th- and 20th-century restoration rather than untouched medieval stonework, so what you see is a careful reconstruction layered over genuine foundations.
+Porta Soprana is one of the few surviving gates of Genoa's 12th-century defensive walls: a pair of tall stone towers flanking an archway on Via di Porta Soprana. It was built around 1155, part of a ring of fortifications thrown up when the maritime republic needed to protect its landward flank. The current look, crenellations and all, comes from a 19th- and 20th-century restoration rather than untouched medieval stonework, so what you see is a careful reconstruction layered over genuine foundations.
 
 The gate straddles a small rise above the old port, and the two cylindrical towers still frame the road exactly as they did for carts and merchants entering the city centuries ago. Walk through the arch itself; it costs nothing and it's the whole point of the stop.
 

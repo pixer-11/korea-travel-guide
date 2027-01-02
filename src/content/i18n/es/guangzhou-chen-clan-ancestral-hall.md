@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: guangzhou-chen-clan-ancestral-hall
-srcHash: 'd3feae160311'
+srcHash: '9f3b96360f05'
 title: 'Salón Ancestral del Clan Chen: Guía de viaje de Guangzhou'
 description: El Salón Ancestral del Clan Chen (陈家祠, Chan Sui Chi Study Hall), en el distrito de Liwan, es el templo académico de la dinastía Qing mejor conservado de Guangzhou, construido en 1894 por 72 ramas de la familia Chen como academia clánica y santuario ancestral.
-quickAnswer: El Salón Ancestral del Clan Chen (陈家祠, Chan Sui Chi Study Hall), en el distrito de Liwan, es el templo académico de la dinastía Qing mejor conservado de Guangzhou, construido en 1894 por 72 ramas de la familia Chen como academia clánica y santuario ancestral. Dedica entre 1,5 y 2 horas a recorrer sus nueve salones, seis patios y una techumbre repleta de figurillas de cerámica, y ve un día laborable a primera hora de la mañana justo después de la apertura (cierra los martes, salvo festivos) para admirar las tallas sin multitudes que arruinen la foto. Se encuentra justo encima de la estación Chen Clan Academy de la Línea 1 del metro, así que no hace falta tomar un taxi.
+quickAnswer: El Salón Ancestral del Clan Chen (陈家祠, Chan Sui Chi Study Hall), en el distrito de Liwan, es el templo académico de la dinastía Qing mejor conservado de Guangzhou, construido en 1894 por 72 ramas de la familia Chen como academia clánica y santuario ancestral. Dedica entre 1,5 y 2 horas a recorrer sus nueve salones, seis patios y una techumbre repleta de figurillas de cerámica, y ve un día laborable a primera hora de la mañana justo después de la apertura (cierra los martes, salvo festivos) para admirar las tallas sin multitudes que arruinen la foto. Se encuentra al lado de la estación Chen Clan Academy de la Línea 1 del metro, así que no hace falta tomar un taxi.
 faq:
   - q: ¿Cómo se llega al Salón Ancestral del Clan Chen?
     a: Toma la Línea 1 del metro de Guangzhou hasta la estación Chen Clan Academy (陈家祠站); la salida lleva casi directamente a la entrada, apenas un par de minutos a pie por Zhongshan Qi/Ba Road, en el distrito de Liwan.
@@ -22,7 +22,7 @@ Sales de las escaleras del metro y ya estás dentro de la experiencia: el propio
 
 ## Por qué este lugar y no otro templo
 
-Guangzhou tiene templos de sobra, pero el Salón Ancestral del Clan Chen no es realmente un templo en el sentido religioso: se construyó en 1894 como un shuyuan, una combinación de santuario ancestral y academia, financiado conjuntamente por 72 ramas del apellido Chen procedentes de todo Guangdong para que sus hijos tuvieran un lugar donde estudiar, presentarse a exámenes y alojarse mientras lo hacían.
+Guangzhou tiene templos de sobra, pero el Salón Ancestral del Clan Chen no es realmente un templo en el sentido religioso: se terminó en 1894 como un shuyuan, una combinación de santuario ancestral y academia, financiado conjuntamente por 72 ramas del apellido Chen procedentes de todo Guangdong para que sus hijos tuvieran un lugar donde alojarse y prepararse para los exámenes imperiales.
 
 Ese origen colectivo, sufragado entre clanes, explica por qué la decoración es tan densa y tiene ese aire de competencia: cada familia quería que su sección superara a las demás. El resultado, nueve salones y seis patios unidos por corredores cubiertos, está hoy protegido como reliquia cultural nacional y funciona como el Museo de Arte Popular de Guangdong, con exposiciones rotativas de talla en marfil, bordados y teatro de sombras repartidas por los salones laterales.
 
