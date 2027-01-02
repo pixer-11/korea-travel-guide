@@ -59,7 +59,7 @@ faq:
     a: The Mtatsminda Pantheon at the funicular's middle station, the Sololaki district at the bottom, Rustaveli Avenue, and the ridge with the Mother of Georgia statue across the old town by cable car. Narikala Fortress, on the same ridge, is closed for restoration.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 The city's TV tower is the landmark here. Its red-and-white lattice stands over Tbilisi from almost every street in the old town, and the amusement park spreads out along the ridge just below it. Opened in the 1930s, Mtatsminda Park is part fairground and part viewing platform. The whole valley of the Mtkvari River lies below you.
@@ -108,7 +108,7 @@ The park stays open until 11pm. Hours change with the season, though, so confirm
 Mtatsminda fits neatly into a day in central Tbilisi. Before or after, consider:
 
 - **Sololaki's streets** around the lower station, with their carved wooden balconies and painted entrance halls
-- **Rustaveli Avenue**, a short walk away, for the Georgian National Museum and the Opera
+- **Rustaveli Avenue**, about 15 minutes' walk from the lower station, for the Georgian National Museum and the Opera
 - **The Narikala ridge**, reached by the cable car from Rike Park, for a second hilltop view facing back toward Mtatsminda and a walk to the Mother of Georgia statue. The fortress is closed for restoration, with no reopening date announced as of December 2026
 
 Allow 2–3 hours on the hill if you ride a few attractions and eat. Allow an hour or so if you simply want the funicular, the Pantheon and the view.

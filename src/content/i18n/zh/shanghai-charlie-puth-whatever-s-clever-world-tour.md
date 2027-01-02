@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: shanghai-charlie-puth-whatever-s-clever-world-tour
-srcHash: '3eebbf5ac21f'
+srcHash: '3c62578fa05d'
 title: 查理·普斯“Whatever's Clever!”世界巡演上海站：日期、门票与场馆
 description: 查理·普斯“Whatever's Clever!”世界巡演上海站的日程为2026年11月1日，也是整个巡演日程上的最后一场。
 quickAnswer: 查理·普斯“Whatever's Clever!”世界巡演上海站的日程为2026年11月1日，这是巡演的收官站。中国内地大型演唱会的门票由官方授权的票务渠道发售，而且通常实行实名制，每张票都与购票人的护照或身份证件绑定。

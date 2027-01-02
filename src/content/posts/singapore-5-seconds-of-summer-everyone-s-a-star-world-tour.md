@@ -41,6 +41,7 @@ faq:
     a: Official tickets and seating plans are sold through the tour's official channels and The Star Theatre's authorised ticketing partner. Buying from social-media resellers carries a real risk of scams.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## Two nights, eight years in the making
@@ -53,7 +54,7 @@ The Everyone's A Star! World Tour plays The Star Theatre on 16 November and 3 De
 
 The four-piece formed in Sydney in 2011: Luke Hemmings, Michael Clifford, Calum Hood and Ashton Irwin. They began by posting covers online and broke through opening stadium shows for One Direction. Then they built their own following with guitar-driven pop-rock.
 
-Their catalogue covers a lot of ground. There are the early pop-punk singles, the darker and bigger sound of "Youngblood" and the heavier "Teeth". The tour's name comes from their album *Everyone's a Star!*. Nobody here has seen the setlist, so treat any song prediction as a guess.
+Their catalogue covers a lot of ground. There are the early pop-punk singles, the darker and bigger sound of "Youngblood" and the heavier "Teeth". The tour's name comes from their album *Everyone's a Star!* Nobody here has seen the setlist, so treat any song prediction as a guess.
 
 ## Inside The Star Theatre
 

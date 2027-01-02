@@ -15,6 +15,7 @@ test('live 2027-01-02: a cut-off word starts with an apostrophe', () => {
 test('live 2027-01-02: the double quote before a decade opens', () => {
   assert.equal(fixElisions('his ”90s Kids” Europe Tour brings'), 'his “90s Kids” Europe Tour brings');
   assert.equal(fixElisions('he asked for “5”, then left'), 'he asked for “5”, then left');
+  assert.equal(fixElisions('Read the ”++” on the menu.'), 'Read the “++” on the menu.');
 });
 
 test('a quotation that begins with such a word, and every other quote, stays', () => {

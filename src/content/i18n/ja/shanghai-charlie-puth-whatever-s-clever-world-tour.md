@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: shanghai-charlie-puth-whatever-s-clever-world-tour
-srcHash: '3eebbf5ac21f'
+srcHash: '3c62578fa05d'
 title: チャーリー・プース「Whatever's Clever!」ワールドツアー上海公演：日程・チケット・会場
 description: チャーリー・プースのWhatever's Clever!ワールドツアーは、2026年11月1日の上海公演がツアー日程の最終日となる予定でした。
 quickAnswer: チャーリー・プースのWhatever's Clever!ワールドツアーでは、2026年11月1日の上海公演がツアー最後の日程でした。中国本土の大規模コンサートのチケットは、正規の中国国内チケット販売チャネルで販売されます。こうした公演では通常、チケットごとに購入者のパスポートや身分証が紐づけられる実名制が採用されています。

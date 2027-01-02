@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: putrajaya-putra-mosque
-srcHash: '25c3bc65c1ab'
+srcHash: '710157401ca0'
 title: 'Mezquita Putra: Guía de Viaje de Putrajaya (4,7★)'
-description: 'La Mezquita Putra, en el Precinto 1 de Putrajaya, es el emblemático edificio de cúpula rosada situado justo al borde del lago Putrajaya. Abre a visitantes no musulmanes casi todos los días de 9:00 a 18:00 (los viernes solo de 15:00 a 18:00, ya que el mediodía es hora de oración). 4,7★ (25.153 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: La Mezquita Putra, en el Precinto 1 de Putrajaya, es el emblemático edificio de cúpula rosada situado justo al borde del lago Putrajaya. Abre a visitantes no musulmanes casi todos los días de 9:00 a 18:00 (los viernes solo de 15:00 a 18:00, ya que el mediodía es hora de oración). Es una de las paradas más populares en cualquier excursión de un día a Putrajaya, así que conviene llegar lo más cerca posible de la hora de apertura para disfrutar del patio y las vistas al lago sin la avalancha de autobuses turísticos. Los hombres deben cubrirse los hombros y las rodillas y las mujeres, los brazos, las piernas y el cabello. En la entrada hay túnicas y pañuelos para la cabeza a disposición de los visitantes.
+description: 'La Mezquita Putra, en el Precinto 1 de Putrajaya, es el emblemático edificio de cúpula rosada situado justo al borde del lago Putrajaya. Abre a visitantes no musulmanes todos los días, en horarios fijos entre las oraciones. 4,7★ (25.153 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: La Mezquita Putra, en el Precinto 1 de Putrajaya, es el emblemático edificio de cúpula rosada situado justo al borde del lago Putrajaya. Abre a visitantes no musulmanes todos los días, en horarios fijos entre las oraciones. Es una de las paradas más populares en cualquier excursión de un día a Putrajaya, así que conviene llegar lo más cerca posible de la hora de apertura para disfrutar del patio y las vistas al lago sin la avalancha de autobuses turísticos. Los hombres deben cubrirse los hombros y las rodillas y las mujeres, los brazos, las piernas y el cabello. En la entrada hay túnicas y pañuelos para la cabeza a disposición de los visitantes.
 faq:
   - q: ¿Cuál es el horario de visita de la Mezquita Putra?
-    a: De 9:00 a 18:00 de lunes a jueves y de sábado a domingo. Los viernes solo abre a visitantes de 15:00 a 18:00, ya que la mañana está reservada para la oración del viernes.
+    a: La guía de visitas de la propia mezquita fija tres franjas. De sábado a jueves son de 9:00 a 12:30, de 14:00 a 16:00 y de 17:30 a 18:30; los viernes, de 9:00 a 10:30, de 15:00 a 16:00 y de 17:30 a 18:30. La oficina de turismo de Malasia indica de 9:00 a 18:00 sin pausas, y de 15:00 a 18:00 los viernes.
   - q: ¿Es necesario vestir de una forma determinada?
     a: Sí. Los hombres deben cubrirse los hombros y las rodillas y las mujeres deben cubrirse los brazos, las piernas y el cabello. Si se llega sin la vestimenta adecuada, en la entrada se entregan gratis túnicas moradas y pañuelos para la cabeza.
   - q: ¿Cómo se llega a la Mezquita Putra sin coche?
-    a: Se puede tomar el KLIA Transit o un autobús hasta Putrajaya Sentral; desde allí es un corto paseo a pie o un breve trayecto local hasta el Precinto 1, donde se encuentra la mezquita, junto al lago.
+    a: Se puede tomar el KLIA Transit o un autobús hasta Putrajaya Sentral y, desde allí, un taxi o Grab hasta el Precinto 1, donde se encuentra la mezquita, junto al lago. Son unos 3,5 km, más de 40 minutos a pie.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Entre 45 minutos y una hora para la mezquita en sí, más tiempo adicional si se desea caminar por el paseo junto al lago o fotografiar el cercano Puente Putra.
   - q: ¿Cuándo hay menos gente?
-    a: Al ser una parada muy popular en los itinerarios por Putrajaya, los mediodías de fin de semana atraen a grupos turísticos. Llegar justo a la apertura, a las 9:00, o en las últimas horas antes del cierre a las 18:00, es la mejor opción para una visita más tranquila.
+    a: Al ser una parada muy popular en los itinerarios por Putrajaya, los mediodías de fin de semana atraen a grupos turísticos. Llegar justo a la apertura, a las 9:00, es la mejor opción para una visita más tranquila.
 ---
 
 La primera sorpresa que depara la famosa cúpula de la Mezquita Putra es que está hecha de fibra de vidrio reforzada y revestida de teselas de mosaico. Vista desde el otro lado del lago Putrajaya, con la luz de última hora de la tarde, realmente resplandece. Toda la estructura se asienta sobre una plataforma que se adentra en el agua junto al complejo administrativo Perdana Putra, de modo que la cúpula, el lago y el minarete rosado quedan alineados en casi cualquier fotografía tomada desde el paseo.
@@ -30,14 +30,16 @@ En el interior, la sala principal de oración es un espacio vastísimo y alfombr
 
 ## Cómo llegar y cuándo planear la visita
 
-La Mezquita Putra se encuentra en Persiaran Persekutuan, en el Precinto 1, a poca distancia a pie de Putrajaya Sentral, estación a la que se llega en KLIA Transit o en autobús desde el centro de Kuala Lumpur. La mayoría de los visitantes la combinan con el edificio Perdana Putra, justo al lado, y con un paseo por el malecón del lago.
+La Mezquita Putra se encuentra en Persiaran Persekutuan, en el Precinto 1, a unos 3,5 km de Putrajaya Sentral, estación a la que se llega en KLIA Transit o en autobús desde el centro de Kuala Lumpur. Desde allí conviene tomar un taxi o Grab. La mayoría de los visitantes la combinan con el edificio Perdana Putra, justo al lado, y con un paseo por el malecón del lago.
 
-Los horarios de apertura para visitantes son los siguientes:
+La guía de visitas de la mezquita encaja los horarios entre las oraciones:
 
-- Lunes a jueves, sábado y domingo: 9:00–18:00
-- Viernes: solo de 15:00 a 18:00, ya que la mezquita se usa para la oración del viernes durante toda la mañana
+- Sábado a jueves: 9:00–12:30, 14:00–16:00 y 17:30–18:30
+- Viernes: 9:00–10:30, 15:00–16:00 y 17:30–18:30
 
-Al ser uno de los lugares más visitados de Putrajaya, el mediodía de los fines de semana atrae a excursiones en autocar y grupos escolares. Llegar poco después de la apertura a las 9:00, o en las dos horas previas al cierre a las 18:00, permite disfrutar de un patio mucho más tranquilo para las fotos.
+La oficina de turismo de Malasia indica de 9:00 a 18:00 sin pausas (de 15:00 a 18:00 los viernes), así que lo más seguro es ceñirse a las franjas de la guía.
+
+Al ser uno de los lugares más visitados de Putrajaya, el mediodía de los fines de semana atrae a excursiones en autocar y grupos escolares. Llegar poco después de la apertura a las 9:00 permite disfrutar de un patio mucho más tranquilo para las fotos.
 
 ## Cómo vestir y el acceso en la entrada
 

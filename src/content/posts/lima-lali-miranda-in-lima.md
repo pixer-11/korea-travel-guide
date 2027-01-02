@@ -41,11 +41,12 @@ faq:
     a: Yes. The February 20, 2027 show at Costa 21 is the first time Lali Espósito and Miranda! perform together in Peru. It is part of their joint BOM tour.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## One Saturday, two Argentine pop acts
 
-The date is Saturday, February 20, 2027. The venue is Costa 21, the multi-space event ground in the San Miguel district of Lima, close to the Pacific. The night is a stop on BOM, the joint tour of Lali Espósito and Miranda!. It is also the first time the two acts perform together in Peru.
+The date is Saturday, February 20, 2027. The venue is Costa 21, the multi-space event ground in the San Miguel district of Lima, close to the Pacific. The night is a stop on BOM, the joint tour of Lali Espósito and Miranda! It is also the first time the two acts perform together in Peru.
 
 That last detail shapes the crowd. Both acts have played Lima before on their own, and each has a separate fanbase. This bill puts both in one field: fans who grew up on Lali's television years and fans who knew every word of Miranda!'s 2000s hits.
 

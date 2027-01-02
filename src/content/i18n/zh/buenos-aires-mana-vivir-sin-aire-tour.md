@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: buenos-aires-mana-vivir-sin-aire-tour
-srcHash: '4ba2b89c82ab'
+srcHash: '08df61ba3285'
 title: Maná“Vivir Sin Aire”巡演：日期、门票与场馆（布宜诺斯艾利斯）
 description: Maná“Vivir Sin Aire”巡演布宜诺斯艾利斯站的演出日期为2026年12月10日，地点为努涅斯区的纪念碑球场（Estadio Más Monumental）。这是这支墨西哥乐队首次登上河床俱乐部的主场。
 quickAnswer: Maná“Vivir Sin Aire”巡演布宜诺斯艾利斯站的演出日期为2026年12月10日，地点为努涅斯区（Núñez）的纪念碑球场（Estadio Más Monumental）。这是这支墨西哥乐队首次在河床俱乐部（River Plate）主场开唱。门票及入场信息以官方主办方的售票页面为准。大多数歌迷会乘米特雷线（Mitre）火车到努涅斯站，或乘地铁D线到Congreso de Tucumán站。

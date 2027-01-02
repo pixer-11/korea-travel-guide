@@ -20,7 +20,7 @@ faq:
 
 ## Por qué visitarlo
 
-Al cruzar la entrada, la temperatura desciende diez grados de golpe. La cueva absorbe el ruido del tráfico de Jalan Kuala Kangsar que queda atrás, y lo único que persiste es la piedra que gotea, el humo del incienso que se enrosca hacia un techo que apenas se distingue, y hileras de estatuas doradas de Buda que capturan la poca luz que logra filtrarse.
+Al cruzar la entrada, la temperatura desciende diez grados de golpe. La cueva absorbe el ruido del tráfico de Jalan Kuala Kangsar que queda atrás, y lo único que persiste es la piedra que gotea, el humo del incienso que se enrosca hacia un techo que apenas se distingue, e hileras de estatuas doradas de Buda que capturan la poca luz que logra filtrarse.
 
 Perak Tong, como se lo conoce localmente, no es una ruina ni una pieza de museo. Se trata de un templo budista en pleno funcionamiento, construido dentro de una colina caliza y fundado en la década de 1920 por un monje inmigrante chino. Hoy sigue cumpliendo exactamente la función para la que fue creado: un lugar de culto que envuelve una caverna natural.
 

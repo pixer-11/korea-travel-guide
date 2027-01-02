@@ -55,7 +55,7 @@ Como se trata de un monumento genuinamente popular y no de un hallazgo discreto,
 - **Cena.** Es obligatorio vestir de manera formal y las mesas se asignan por orden de llegada. Los fines de semana la espera puede ser larga.
 - **Formas de pago:** en el restaurante se aceptan ampliamente tarjetas y pagos móviles (UPI); es recomendable llevar algo de efectivo para los vendedores de la plaza exterior.
 - **Etiqueta:** la plaza que rodea la puerta es un espacio público de encuentro. Familias y parejas acuden simplemente a pasear y fotografiar el monumento, así que no hay problema en quedarse sin pedir comida.
-- **Error habitual:** presentarse a media semana por la tarde esperando ver el espectáculo de luces nocturno, o olvidar que el lugar cierra por completo los lunes y encontrarse la puerta cerrada.
+- **Error habitual:** presentarse a media semana por la tarde esperando ver el espectáculo de luces nocturno, u olvidar que el lugar cierra por completo los lunes y encontrarse la puerta cerrada.
 
 Conviene llevar un objetivo gran angular para el móvil o bien retroceder al otro lado del bulevar para captar el anillo completo. De cerca, resulta difícil reflejar su verdadera escala en una foto.
 

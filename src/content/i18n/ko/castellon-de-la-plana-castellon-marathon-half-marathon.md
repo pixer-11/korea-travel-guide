@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: castellon-de-la-plana-castellon-marathon-half-marathon
-srcHash: '21ca8121dda2'
+srcHash: '373a5e8b70f7'
 title: '카스테욘 마라톤·하프 마라톤: 일정, 참가 신청, 코스 안내 (카스테욘데라플라나)'
 description: 카스테욘 마라톤과 하프 마라톤은 카스테욘데라플라나에서 각각 다른 날 치르는 대회입니다. 하프 마라톤 일정은 2027년 1월 31일 일요일입니다. 풀코스 마라토 bp 카스텔로와 10K 팍사(FACSA)의 일정은 2027년 2월 14일 일요일입니다.
 quickAnswer: 카스테욘 마라톤과 하프 마라톤은 카스테욘데라플라나(Castellón de la Plana)에서 각각 다른 날 치르는 대회입니다. 하프 마라톤 일정은 2027년 1월 31일 일요일입니다. 풀코스 마라토 bp 카스텔로(Marató bp Castelló)와 10K 팍사(FACSA)의 일정은 2027년 2월 14일 일요일입니다. 하프 마라톤은 리발타 공원(Parque Ribalta)에서 출발해 같은 공원에서 끝나고, 풀코스는 비야레알 대로(Avenida Vila-real)에서 출발해 리발타 공원에서 끝납니다. 관람객은 티켓이 따로 필요 없습니다. 주자로 뛰려면 주최 측을 통해 참가 신청을 해야 합니다.

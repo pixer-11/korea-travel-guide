@@ -50,7 +50,7 @@ Compra una entrada con horario fijo por internet antes de llegar, en lugar de pr
 
 No se espera propina. El error más común entre los visitantes es tratarlo como una parada rápida de cinco minutos para hacer fotos y apresurar el recorrido; las instalaciones recompensan tomárselo con calma y quedarse quieto durante un ciclo completo de la animación, que suele durar unos minutos antes de repetirse. Mantén el teléfono en silencio y evita usar flash en las salas más oscuras, tanto para proteger el contraste de las proyecciones como por simple cortesía hacia otros visitantes que intentan tomar fotos de larga exposición.
 
-Si combinas la visita con la playa de Gyeongpo o Ojukheon en el mismo día, haz primero el museo: resulta menos agradable entrar en un espacio oscuro y con aire acondicionado justo después de haber estado al sol y en la arena.
+Si combinas la visita con la playa de Gyeongpo u Ojukheon en el mismo día, haz primero el museo: resulta menos agradable entrar en un espacio oscuro y con aire acondicionado justo después de haber estado al sol y en la arena.
 
 ## Paradas cercanas que vale la pena combinar
 

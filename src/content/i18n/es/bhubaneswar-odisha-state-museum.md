@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: bhubaneswar-odisha-state-museum
-srcHash: '214a19cab064'
+srcHash: 'b84cc14069c0'
 title: 'Museo Estatal de Odisha: Guía de viaje de Bhubaneswar (4.5★)'
 description: 'El Museo Estatal de Odisha, en BJB Nagar (Bhubaneswar), alberga manuscritos en hoja de palma, escultura en piedra budista y jainista, y un ala de historia natural repartidas en varias salas. 4.5★ (15.765 reseñas): opiniones de los visitantes, horarios y consejos prácticos.'
-quickAnswer: El Museo Estatal de Odisha, en BJB Nagar (Bhubaneswar), alberga manuscritos en hoja de palma, escultura en piedra budista y jainista, y un ala de historia natural repartidas en varias salas. Abre de 10:00 a 17:30 todos los días excepto los lunes, y los fines de semana se mantiene concurrido de forma continua de 10:00 a 17:00, así que una mañana entre semana es la opción más tranquila. Conviene reservar entre 90 minutos y dos horas para recorrer las salas principales sin prisas.
+quickAnswer: El Museo Estatal de Odisha, en BJB Nagar (Bhubaneswar), alberga manuscritos en hoja de palma, escultura en piedra budista y jainista, y un ala de historia natural repartidas en varias salas. Abre a las 10:00 y cierra los lunes, los festivos y, según su propia web, el segundo y el cuarto sábado de cada mes. Los fines de semana se mantiene concurrido de forma continua de 10:00 a 17:00, así que una mañana entre semana es la opción más tranquila. Conviene reservar entre 90 minutos y dos horas para recorrer las salas principales sin prisas.
 faq:
   - q: ¿Cuál es el horario de apertura?
-    a: De 10:00 a 17:30 todos los días, excepto los lunes, día en que el museo permanece cerrado por completo.
+    a: La web del propio museo indica de 10:00 a 17:30, con la taquilla abierta hasta las 16:30, y señala como días de cierre los lunes, el segundo y el cuarto sábado de cada mes y los festivos. La oficina de turismo de Odisha sitúa el cierre a las 17:00 y solo menciona los lunes y los festivos estatales.
   - q: ¿Cuándo hay menos afluencia de gente?
     a: Las mañanas entre semana son la mejor opción. Los fines de semana el museo está concurrido de 10:00 a 17:00 sin un momento claro de calma, así que conviene evitar el sábado y el domingo si se busca un ritmo relajado.
   - q: ¿Cuánto tiempo debería dedicarle a la visita?
@@ -26,7 +26,7 @@ Un ala independiente está dedicada al arte tribal de Odisha, con pinturas mural
 
 ## Cómo planear la visita según la afluencia
 
-El museo permanece cerrado todo el día los lunes, así que conviene tenerlo en cuenta al organizar un itinerario con varias paradas. Durante los fines de semana, la afluencia de visitantes es alta desde la apertura, a las 10:00, hasta el cierre, a las 17:00, sin apenas momentos de calma. Si se busca recorrer las salas con más espacio, una visita entre semana es la mejor opción, ya que en fin de semana la aglomeración se mantiene constante en lugar de concentrarse en una sola hora punta.
+El museo permanece cerrado todo el día los lunes, y su propia web añade el segundo y el cuarto sábado de cada mes y los festivos, así que conviene tenerlo en cuenta al organizar un itinerario con varias paradas. La taquilla cierra a las 16:30. Durante los fines de semana, la afluencia de visitantes es alta desde la apertura, a las 10:00, hasta las 17:00, sin apenas momentos de calma. Si se busca recorrer las salas con más espacio, una visita entre semana es la mejor opción, ya que en fin de semana la aglomeración se mantiene constante en lugar de concentrarse en una sola hora punta.
 
 Llegar cerca de la apertura, a las 10:00, en un día laborable sigue siendo la mejor manera de encontrar los pasillos vacíos, antes de que lleguen los grupos turísticos y los grupos escolares que se acumulan más avanzado el día.
 

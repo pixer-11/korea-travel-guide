@@ -1,6 +1,6 @@
 ---
 title: 'Royal Palace of Turin: Travel Guide (4.8★)'
-description: The Royal Palace of Turin (Palazzo Reale di Torino) sits on Piazzetta Reale in the heart of Turin, right next to the Cathedral and Museo Egizio. 4.8★ (12,326 reviews). What visitors say, hours, and tips.
+description: The Royal Palace of Turin (Palazzo Reale di Torino) sits on Piazzetta Reale in the heart of Turin, right next to the Cathedral and a few minutes' walk from the Museo Egizio. 4.8★ (12,326 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Turin
 category: attraction
@@ -53,7 +53,7 @@ place:
 tags:
   - turin
   - historic site
-quickAnswer: The Royal Palace of Turin (Palazzo Reale di Torino) sits on Piazzetta Reale in the heart of Turin, right next to the Cathedral and Museo Egizio. It's open daily 9am–7pm except Wednesdays, and the calmest window is 9am–10am on weekdays. Weekends stay busy from 10am straight through closing. Budget at least 90 minutes for the state apartments, armory and gardens.
+quickAnswer: The Royal Palace of Turin (Palazzo Reale di Torino) sits on Piazzetta Reale in the heart of Turin, right next to the Cathedral and a few minutes' walk from the Museo Egizio. It's open daily 9am–7pm except Wednesdays, and the calmest window is 9am–10am on weekdays. Weekends stay busy from 10am straight through closing. Budget at least 90 minutes for the state apartments, armory and gardens.
 faq:
   - q: How long should I spend at the Royal Palace of Turin?
     a: Plan for 90 minutes to two hours to cover the state apartments, armory, and Royal Gardens without rushing.
@@ -104,7 +104,7 @@ Aim for that 9am–10am weekday window if your schedule allows it. You'll often 
 
 Payment inside is by card as much as cash these days, and tipping isn't expected at a state museum like this. Dress isn't formally regulated, but bring a light layer. The marble halls run cool even in summer.
 
-The mistake most first-time visitors make is treating this as a quick photo stop before the Egyptian Museum across the square. Give the palace itself a proper 90 minutes to two hours; the armory and gardens alone reward slower pacing. If you're touring both the Cathedral and the palace, do the Cathedral first thing in the morning, then move into the palace once its 9am opening crowd has thinned slightly.
+The mistake most first-time visitors make is treating this as a quick photo stop before the Egyptian Museum a few streets away. Give the palace itself a proper 90 minutes to two hours; the armory and gardens alone reward slower pacing. If you're touring both the Cathedral and the palace, do the Cathedral first thing in the morning, then move into the palace once its 9am opening crowd has thinned slightly.
 
 Audio guides are available at the ticket desk and worth the small extra cost. The room labels alone don't explain the family history stitched into every ceiling fresco and tapestry.
 

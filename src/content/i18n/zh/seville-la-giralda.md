@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: seville-la-giralda
-srcHash: '80c0dc81f48f'
+srcHash: '94990d195190'
 title: 希拉尔达塔：塞维利亚旅行指南
 description: 希拉尔达塔（La Giralda）是塞维利亚大教堂的钟楼，矗立在旧城区（Casco Antiguo）的宪法大道（Av. de la Constitución, s/n）之上。
 quickAnswer: 希拉尔达塔是塞维利亚大教堂的钟楼，矗立在旧城区（Casco Antiguo）宪法大道（Av. de la Constitución, s/n）之上。登塔已包含在大教堂门票之内。建议一开门就前往，避开正午时分挤满坡道的旅行团人潮。周一至周六上午10:45开门（有些月份为上午11:00），7月和8月则为上午9:30。周日下午2:30开门，7月和8月则为中午12:30。登塔加赏景大约需要45到60分钟，如果打算把整座大教堂都逛完，时间还要更长。
@@ -28,7 +28,7 @@ faq:
 
 ## 交通方式
 
-塔楼坐落于旧城区宪法大道（Av. de la Constitución），紧贴塞维利亚大教堂一侧。从新广场（Plaza Nueva）或大都会阳伞（Metropol Parasol）步行过去，大约十分钟即可到达；从圣克鲁斯（Santa Cruz）和阿雷纳尔（Arenal）街区出发，步行也十分轻松。如果乘坐有轨电车，T1线在宪法大道上就有站点。附近没有专门的地铁站。塞维利亚的老城布局紧凑，适合步行游览，大多数游客都会把登塔安排在散步途中，一并游览近在咫尺的皇家城堡（Real Alcázar）以及广场对面的西印度群岛档案馆（Archivo de Indias）。
+塔楼坐落于旧城区宪法大道（Av. de la Constitución），紧贴塞维利亚大教堂一侧。从新广场（Plaza Nueva）或大都会阳伞（Metropol Parasol）步行过去，大约十分钟即可到达；从圣克鲁斯（Santa Cruz）和阿雷纳尔（Arenal）街区出发，步行也十分轻松。如果乘坐有轨电车，T1线在宪法大道上就有站点。最近的地铁站是1号线的赫雷斯门站（Puerta de Jerez），往南步行约7分钟。塞维利亚的老城布局紧凑，适合步行游览，大多数游客都会把登塔安排在散步途中，一并游览近在咫尺的皇家城堡（Real Alcázar）以及广场对面的西印度群岛档案馆（Archivo de Indias）。
 
 ## 塔内看点
 

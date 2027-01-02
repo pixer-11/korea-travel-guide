@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toulouse-museum-de-toulouse
-srcHash: '020234e02b00'
+srcHash: '2ed9450b205b'
 title: 'Muséum de Toulouse: guía de viaje (4,5★)'
 description: 'El Muséum de Toulouse da para toda una mañana o una tarde: un museo de historia natural del siglo XIX con una larga pared acristalada de esqueletos, huesos de dinosaurio y el parque Jardin des Plantes justo al lado. 4,5★ (5.165 reseñas). Lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Muséum de Toulouse da para toda una mañana o una tarde: un museo de historia natural del siglo XIX con una larga pared acristalada de esqueletos, huesos de dinosaurio y el parque Jardin des Plantes justo al lado. Abre de martes a domingo, de 10:00 a 18:00, y cierra los lunes. Los fines de semana hay mucha afluencia durante todo el día, así que si quieres tener las salas para ti solo, llega justo a la apertura.'
@@ -43,7 +43,7 @@ Los vecinos lo usan para comer al mediodía y para paseos vespertinos; está sal
 
 ## Cómo llegar
 
-El museo se encuentra en 35 Allées Jules Guesde, en el borde del centro de Toulouse, cerca de la rotonda del Grand Rond. Se llega andando sin problema desde el Canal du Midi y la zona de la Basílica de Saint-Sernin (Basilique Saint-Sernin) si ya estás recorriendo el centro.
+El museo se encuentra en 35 Allées Jules Guesde, en el borde del centro de Toulouse, cerca de la rotonda del Grand Rond. Se llega andando sin problema desde el Canal du Midi; desde la zona de la Basílica de Saint-Sernin (Basilique Saint-Sernin) hay algo más de 20 minutos a pie por el centro.
 
 En metro, la estación más cercana es Palais de Justice, en la Línea B, a unos 10 minutos a pie por las Allées. Varias líneas de autobús urbano también paran a un par de minutos de la entrada. Si vas en coche, el aparcamiento en la calle es limitado los fines de semana, así que un aparcamiento disuasorio conectado al metro es la opción más sencilla.
 

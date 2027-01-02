@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-5-seconds-of-summer-everyone-s-a-star-world-tour
-srcHash: '59915a8d55b3'
+srcHash: 'd2574d3112eb'
 title: '5 Seconds of Summer: Everyone''s A Star! World Tour en Singapur: fechas, entradas y recinto'
 description: La gira Everyone's A Star! World Tour de 5 Seconds of Summer llega el 16 de noviembre y el 3 de diciembre de 2026 a The Star Theatre, en el barrio singapurense de Buona Vista.
 quickAnswer: La gira Everyone's A Star! World Tour de 5 Seconds of Summer llega a The Star Theatre, en el barrio singapurense de Buona Vista, el 16 de noviembre y el 3 de diciembre de 2026. Con estos conciertos, la banda australiana vuelve a Singapur por primera vez en ocho años. El teatro se encuentra sobre el centro comercial The Star Vista, a pocos minutos a pie de la estación de MRT de Buona Vista, donde paran las líneas East-West y Circle.
@@ -28,7 +28,7 @@ La Everyone's A Star! World Tour llega a The Star Theatre el 16 de noviembre y e
 
 El cuarteto se formó en Sídney en 2011 y lo integran Luke Hemmings, Michael Clifford, Calum Hood y Ashton Irwin. Empezaron colgando versiones en internet y se dieron a conocer como teloneros de One Direction en sus conciertos en estadios. Después, con un pop-rock de guitarras, fueron ganándose un público propio.
 
-Su repertorio abarca estilos muy distintos: desde los primeros sencillos de pop-punk hasta el sonido más oscuro y ambicioso de "Youngblood" o la contundencia de "Teeth". El nombre de la gira procede de su álbum *Everyone's a Star!*. Nadie conoce aún el repertorio, así que cualquier pronóstico sobre las canciones es pura especulación.
+Su repertorio abarca estilos muy distintos: desde los primeros sencillos de pop-punk hasta el sonido más oscuro y ambicioso de "Youngblood" o la contundencia de "Teeth". El nombre de la gira procede de su álbum *Everyone's a Star!* Nadie conoce aún el repertorio, así que cualquier pronóstico sobre las canciones es pura especulación.
 
 ## Así es The Star Theatre
 

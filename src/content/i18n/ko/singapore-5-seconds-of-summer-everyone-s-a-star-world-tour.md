@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: singapore-5-seconds-of-summer-everyone-s-a-star-world-tour
-srcHash: '59915a8d55b3'
+srcHash: 'd2574d3112eb'
 title: '파이브 세컨즈 오브 서머 에브리원즈 어 스타! 월드 투어 싱가포르 공연: 일정·티켓·공연장 정보'
 description: 파이브 세컨즈 오브 서머의 에브리원즈 어 스타! 월드 투어 싱가포르 공연 일정은 2026년 11월 16일과 12월 3일, 장소는 부오나 비스타의 더 스타 시어터였습니다.
 quickAnswer: 파이브 세컨즈 오브 서머(5 Seconds of Summer)의 에브리원즈 어 스타! 월드 투어(Everyone's A Star! World Tour) 싱가포르 공연 일정은 2026년 11월 16일과 12월 3일, 장소는 부오나 비스타(Buona Vista)의 더 스타 시어터(The Star Theatre)였습니다. 호주 출신인 이 밴드가 8년 만에 싱가포르를 찾는 무대였습니다. 공연장은 더 스타 비스타(The Star Vista) 쇼핑몰 위층에 있으며, 동서선과 서클선이 지나는 부오나 비스타 MRT역에서 걸어서 금방입니다.

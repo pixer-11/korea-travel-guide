@@ -36,7 +36,7 @@ El Etihad Arena se encuentra en Yas Island, dentro del desarrollo de Yas Bay Wat
 
 El Etihad Arena es un recinto cubierto y moderno construido precisamente para este tipo de conciertos a gran escala, con buena visibilidad desde todos los ángulos, gradas escalonadas y un aforo pensado para albergar con comodidad grandes producciones itinerantes.
 
-Dado el enfoque de "30 años", se esperaba que el repertorio se centrara en los grandes éxitos de toda su carrera en lugar de promocionar un único álbum. Sonu Nigam es conocido por llenar sus espectáculos con una mezcla de baladas románticas, temas bailables y improvisación vocal en directo, un sello distintivo de sus conciertos.
+Dado el enfoque de "30 años", se esperaba que el repertorio se centrara en los grandes éxitos de toda su carrera en lugar de promocionar un único álbum. Sonu Nigam es conocido por llenar sus espectáculos con una mezcla de baladas románticas, temas bailables e improvisación vocal en directo, un sello distintivo de sus conciertos.
 
 El repertorio exacto, los teloneros y la duración del espectáculo no se especificaron en el anuncio.
 

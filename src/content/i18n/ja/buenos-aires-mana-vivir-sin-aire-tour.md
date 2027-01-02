@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: buenos-aires-mana-vivir-sin-aire-tour
-srcHash: '4ba2b89c82ab'
+srcHash: '08df61ba3285'
 title: マナ「Vivir Sin Aire Tour」ブエノスアイレス公演：日程・チケット・会場ガイド
 description: マナ「Vivir Sin Aire Tour」のブエノスアイレス公演は2026年12月10日、会場はヌニェス地区のエスタディオ・マス・モヌメンタルです。メキシコ出身のこのバンドにとって、リーベル・プレートの本拠地での初ステージです。
 quickAnswer: マナ「Vivir Sin Aire Tour」のブエノスアイレス公演は2026年12月10日、会場はヌニェス（Núñez）地区のエスタディオ・マス・モヌメンタル（Estadio Más Monumental）です。メキシコ出身のこのバンドがリーベル・プレートのスタジアムに立つのは、これが初めてです。チケットや入場ゲートの詳細は、公式プロモーターのチケット案内に掲載されています。ファンの多くは、ミトレ線でヌニェス駅へ向かうか、スブテ（地下鉄）D線でコングレソ・デ・トゥクマン駅へ向かいます。

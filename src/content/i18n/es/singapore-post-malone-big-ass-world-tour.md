@@ -22,7 +22,7 @@ faq:
 
 Post Malone ya había tocado antes en Singapur, pero solo como invitado sorpresa durante la serie de conciertos del fin de semana del Gran Premio de Singapur de Fórmula 1 de 2023. La fecha de la BIG ASS World Tour del 25 de septiembre de 2026 era distinta: se anunciaba como su primer concierto propiamente dicho en solitario y como cabeza de cartel en la ciudad, esta vez en el Estadio Nacional, con capacidad para 55.000 personas, y no en un escenario de festival.
 
-Don Toliver, colaborador habitual y compañero de sello discográfico dentro de la escena del hip-hop y R&B de Houston, fue anunciado como telonero. El cartel combinaba el catálogo de Post, que mezcla géneros entre pop, hip-hop y incursiones en el country-rock, con el sonido melódico de trap de Toliver.
+Don Toliver, colaborador habitual y compañero de sello discográfico dentro de la escena del hip-hop y R&B de Houston, fue anunciado como telonero. El cartel combinaba el catálogo de Post, que mezcla géneros entre pop, hip-hop e incursiones en el country-rock, con el sonido melódico de trap de Toliver.
 
 ## Cómo llegar al Estadio Nacional
 

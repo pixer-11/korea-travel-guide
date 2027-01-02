@@ -24,7 +24,7 @@ faq:
 
 街道没有关闭时间，但店铺、摊档和寺庙各有自己的营业时间：例如马里安曼兴都庙的开放时间为上午6:00至中午12:00和下午6:00至晚上9:00（周五到晚上9:15）。宝塔街两旁的摊档在带顶棚的走廊下售卖扇子、丝绸、灯笼和纪念T恤，就算下雨也不耽误逛街购物。
 
-几个必去的地标包括：位于桥南路（South Bridge Road）的佛牙寺龙华院（Buddha Tooth Relic Temple）、同一条街上的马里安曼兴都庙（Sri Mariamman Temple，新加坡最古老的印度庙）,以及位于直落亚逸街（Telok Ayer Street）、作为本地最古老福建庙宇之一的天福宫（Thian Hock Keng）。
+几个必去的地标包括：位于桥南路（South Bridge Road）的佛牙寺龙华院（Buddha Tooth Relic Temple）、同一条街上的马里安曼兴都庙（Sri Mariamman Temple，新加坡最古老的印度庙），以及位于直落亚逸街（Telok Ayer Street）、作为本地最古老福建庙宇之一的天福宫（Thian Hock Keng）。
 
 ## 从滨海湾怎么过去
 

@@ -46,13 +46,14 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-02'
+updatedDate: '2027-01-02'
 ---
 
 ## Maná in River Plate's house
 
 Maná plays Estadio Más Monumental on December 10, 2026. It is the first time the Guadalajara band has headlined River Plate's home ground. Locals still call it simply "el Monumental".
 
-The tour takes its name from "Vivir Sin Aire," the ballad from the 1992 album *¿Dónde Jugarán los Niños?*. Argentine audiences sing it word for word. The same goes for the rest of the catalogue Fher Olvera's band has built over three decades:
+The tour takes its name from "Vivir Sin Aire," the ballad from the 1992 album *¿Dónde Jugarán los Niños?* Argentine audiences sing it word for word. The same goes for the rest of the catalogue Fher Olvera's band has built over three decades:
 
 - "Rayando el Sol"
 - "Clavado en un Bar"

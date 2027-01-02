@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kyoto-kyoto-national-museum
-srcHash: '9c2d263abb0e'
+srcHash: '5f2e595bdf37'
 title: 'Museo Nacional de Kioto: guía de viaje (4.2★)'
 description: 'A pocos pasos de Sanjusangendo y del santuario Toyokuni, en el distrito de Higashiyama, el Museo Nacional de Kioto guarda una de las grandes colecciones japonesas de escultura budista, caligrafía y orfebrería. 4.2★ (8,526 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A pocos pasos de Sanjusangendo y del santuario Toyokuni, en el distrito de Higashiyama, el Museo Nacional de Kioto guarda una de las grandes colecciones japonesas de escultura budista, caligrafía y orfebrería. Las exposiciones de la colección se pueden visitar de 9:30 a. m. a 5 p. m. y los viernes hasta las 8 p. m. La última entrada es media hora antes del cierre. El horario de las exposiciones temporales varía y los días en que solo se abren los jardines el horario es de 9:30 a. m. a 5 p. m. El museo suele cerrar los lunes y la mayor afluencia se registra los fines de semana entre las 10 a. m. y las 5 p. m., así que, cuando se exponga la colección, procure ir un viernes de 5 p. m. a 6 p. m. Reserve entre dos y tres horas para ver la colección o una exposición temporal.

@@ -109,10 +109,10 @@ for (const lang of ['en', 'ko', 'ja', 'es', 'zh']) {
     if (tp === 'emergency') {
       const sms = await pg.$$eval('a[href^="sms:"]', (els) => els.map((e) => e.getAttribute('href')));
       const badTel = await pg.$$eval('a[href="tel:992"], a[href="tel:70999"], a[href="tel:16"]', (els) => els.length);
-      // The refresh of 2027-01-01 folded Singapore's line into the note of 999. Either form
-      // must hold the number (in a card that may be folded away), and neither may call it.
-      const held = await pg.$eval('main', (e) => e.textContent);
-      ok(sms.includes('sms:992') && (sms.includes('sms:70999') || held.includes('70999')) && badTel === 0, `${path} sms-only lines as sms: (${sms})`);
+      ok(sms.includes('sms:992') && sms.includes('sms:70999') && badTel === 0, `${path} sms-only lines as sms: (${sms})`);
+      // "118 또는 119" dialled 118119 from 2026-12-02 on: what is dialled is what is printed.
+      const odd = await pg.$$eval('a.tph-num[href^="tel:"] strong, a.tph-tel[href^="tel:"]', (els) => els.map((e) => [e.textContent.trim(), e.closest('a').getAttribute('href')]).filter(([t, h]) => /\p{L}/u.test(t) || t.replace(/[^\d+]/g, '') !== h.slice(4)));
+      ok(odd.length === 0, `${path} every call link dials the number it prints (${odd.slice(0, 3).map((x) => x.join(' → ')).join(', ')})`);
     }
   }
 }

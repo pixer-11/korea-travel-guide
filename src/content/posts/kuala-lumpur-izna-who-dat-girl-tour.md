@@ -30,7 +30,7 @@ tags:
 quickAnswer: 'izna WHO DAT GIRL? Tour plays Zepp Kuala Lumpur on December 5, 2026: the K-pop girl group''s Malaysian debut and the Kuala Lumpur date on their first concert tour. Tickets and seating zones are listed on the show''s page in Zepp Kuala Lumpur''s events calendar.'
 faq:
   - q: When and where is the izna WHO DAT GIRL? Tour in Kuala Lumpur?
-    a: izna plays Zepp Kuala Lumpur on December 5, 2026. It is the group's first show in Malaysia and part of their first concert tour, WHO DAT GIRL?.
+    a: izna plays Zepp Kuala Lumpur on December 5, 2026. It is the group's first show in Malaysia and part of their first concert tour, WHO DAT GIRL?
   - q: Where are tickets for izna at Zepp Kuala Lumpur sold?
     a: Zepp Kuala Lumpur's events calendar has a page for the show that names its ticketing partner and the seating or standing zones. Unofficial resale is risky, and fake tickets do circulate around popular K-pop dates.
   - q: What kind of venue is Zepp Kuala Lumpur?
@@ -42,7 +42,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-02'
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## A question mark on the poster

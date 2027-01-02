@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seville-catedral-de-sevilla
-srcHash: '019229f11c55'
+srcHash: '3b4f48073201'
 title: 'Catedral de Sevilla: guía de viaje de Sevilla'
 description: La Catedral de Sevilla, construida sobre la antigua mezquita almohade, es la catedral gótica más grande del mundo y merece que le dediques un par de horas. Sube a la Giralda para contemplar los tejados y la ciudad, y luego busca la tumba de Colón, sostenida en alto por cuatro reyes de bronce.
 quickAnswer: 'La Catedral de Sevilla, construida sobre la antigua mezquita almohade, es la catedral gótica más grande del mundo y merece que le dediques un par de horas. Sube a la Giralda para contemplar los tejados y la ciudad, y luego busca la tumba de Colón, sostenida en alto por cuatro reyes de bronce. Reserva online una entrada con hora asignada con antelación: es uno de los lugares más visitados de Sevilla, así que llegar justo a la apertura o en las últimas dos horas antes del cierre marca una diferencia real.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Necesito reservar entradas con antelación?
     a: Se recomienda encarecidamente. Comprar online una entrada con hora asignada permite evitar la cola en taquilla, y esta es una de las atracciones más visitadas de España.
   - q: ¿Qué más hay cerca?
-    a: El Real Alcázar, el Archivo de Indias y la Plaza de España están todos a poca distancia a pie, lo que convierte esta zona en un itinerario natural para todo un día.
+    a: El Real Alcázar y el Archivo de Indias están justo al lado, y la Plaza de España, a unos 20 minutos a pie, lo que convierte esta zona en un itinerario natural para todo un día.
 ---
 
 Se percibe la escala del edificio antes de entenderla del todo. Al bajar por la Avenida de la Constitución, los arbotantes y pináculos de la catedral se alzan sobre los naranjos del Patio de los Naranjos, y la enorme superficie del edificio —oficialmente la catedral gótica más grande del mundo por volumen— hace que la plaza que la rodea parezca pequeña.
@@ -36,7 +36,7 @@ Calcula unos 30–45 minutos solo para la subida a la torre si te entretienes ar
 
 ## Cómo llegar
 
-La catedral se encuentra en el Casco Antiguo, justo al lado del Real Alcázar y a poca distancia a pie de la Plaza de España y el Archivo de Indias, por lo que la mayoría de los visitantes combinan los tres en un solo día en esta zona de la ciudad. No hay ninguna parada de metro justo debajo, pero el tranvía T1 para en Archivo de Indias, justo al lado de la catedral.
+La catedral se encuentra en el Casco Antiguo, justo al lado del Real Alcázar y del Archivo de Indias, y a unos 20 minutos a pie de la Plaza de España, por lo que la mayoría de los visitantes combinan los tres en un solo día en esta zona de la ciudad. No hay ninguna parada de metro justo debajo, pero el tranvía T1 para en Archivo de Indias, justo al lado de la catedral.
 
 Si llegas en tren regional o de alta velocidad, la estación de Santa Justa está a unos 25 minutos a pie o a un breve trayecto en taxi.
 
@@ -52,4 +52,4 @@ Compra tu entrada con hora asignada online con antelación en lugar de hacer col
 
 Viste con los hombros y las rodillas cubiertos, ya que sigue siendo una iglesia en activo, y habla en voz baja: aquí todavía se celebran misas y oraciones con regularidad, y algunas capillas cierran al turismo durante las funciones religiosas. Hoy en día el pago de las entradas se hace tanto con tarjeta como en efectivo, y no se espera propina en el interior.
 
-El error más común de los visitantes es tratar la Giralda y la catedral como una parada rápida de 20 minutos: solo la subida por la rampa ya lleva su tiempo, y ir con prisas significa perderse la sillería del coro, las pinturas de Murillo y Zurbarán en la sacristía, y el tesoro; reserva al menos noventa minutos sin agobios para todo el conjunto.
+El error más común de los visitantes es tratar la Giralda y la catedral como una parada rápida de 20 minutos: solo la subida por la rampa ya lleva su tiempo, e ir con prisas significa perderse la sillería del coro, las pinturas de Murillo y Zurbarán en la sacristía, y el tesoro; reserva al menos noventa minutos sin agobios para todo el conjunto.

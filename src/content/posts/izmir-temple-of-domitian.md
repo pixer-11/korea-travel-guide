@@ -51,7 +51,7 @@ faq:
     a: The Temple of Hadrian, the Terrace Houses (separate ticket), and the Ephesus Museum in Selçuk, which displays artifacts found at the temple site.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why it's worth the detour
@@ -64,7 +64,7 @@ This was one of the first monumental structures built to honor a living Roman em
 
 The temple itself has mostly vanished. What survives is the substructure: a vaulted terrace of arched chambers that once supported the temple platform above, still visible as you walk up from the Fountain of Pollio.
 
-A colossal head and forearm found by the temple are now in the Ephesus Museum in Selçuk. They're enormous, giving you a real sense
+A colossal head and forearm found by the temple are now in the Ephesus Museum in Selçuk. They're enormous, and they give you a real sense of the scale at which Romans built when they wanted to flatter their rulers.
 
 The temple's altar was decorated with reliefs of weapons and armor.
 

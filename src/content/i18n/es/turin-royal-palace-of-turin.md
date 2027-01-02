@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: turin-royal-palace-of-turin
-srcHash: 'e21ed381bb45'
+srcHash: '327cc81c41a8'
 title: 'Palacio Real de Turín: Guía de Viaje (4,8★)'
-description: 'El Palacio Real de Turín (Palazzo Reale di Torino) se encuentra en la Piazzetta Reale, en pleno centro de Turín, justo al lado de la Catedral y del Museo Egipcio. 4,8★ (12.326 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Palacio Real de Turín (Palazzo Reale di Torino) se encuentra en la Piazzetta Reale, en pleno centro de Turín, justo al lado de la Catedral y del Museo Egipcio. Abre todos los días de 9:00 a 19:00, salvo los miércoles, y el momento más tranquilo para visitarlo es entre las 9:00 y las 10:00 de la mañana en días de semana, ya que los fines de semana el flujo de gente se mantiene constante desde las 10:00 hasta el cierre. Conviene reservar al menos 90 minutos para recorrer los apartamentos reales, la armería y los jardines.
+description: 'El Palacio Real de Turín (Palazzo Reale di Torino) se encuentra en la Piazzetta Reale, en pleno centro de Turín, justo al lado de la Catedral y a pocos minutos a pie del Museo Egipcio. 4,8★ (12.326 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Palacio Real de Turín (Palazzo Reale di Torino) se encuentra en la Piazzetta Reale, en pleno centro de Turín, justo al lado de la Catedral y a pocos minutos a pie del Museo Egipcio. Abre todos los días de 9:00 a 19:00, salvo los miércoles, y el momento más tranquilo para visitarlo es entre las 9:00 y las 10:00 de la mañana en días de semana, ya que los fines de semana el flujo de gente se mantiene constante desde las 10:00 hasta el cierre. Conviene reservar al menos 90 minutos para recorrer los apartamentos reales, la armería y los jardines.
 faq:
   - q: ¿Cuánto tiempo hay que dedicar al Palacio Real de Turín?
     a: Conviene reservar entre 90 minutos y dos horas para recorrer sin prisas los apartamentos reales, la armería y los Jardines Reales.
@@ -52,6 +52,6 @@ Si el horario lo permite, conviene apuntar a la franja de 9:00 a 10:00 en días 
 
 Hoy en día se puede pagar tanto con tarjeta como en efectivo dentro del palacio, y no se espera propina en un museo estatal como este. No hay un código de vestimenta formal, pero conviene llevar una capa ligera, ya que los salones de mármol se mantienen frescos incluso en verano.
 
-El error más común entre quienes visitan el palacio por primera vez es tratarlo como una parada rápida para tomar fotos antes de ir al Museo Egipcio, al otro lado de la plaza. Vale la pena dedicarle entre 90 minutos y dos horas al propio palacio, ya que tanto la armería como los jardines recompensan un ritmo más pausado. Para quienes visiten también la Catedral, conviene hacerlo a primera hora de la mañana y entrar después al palacio, una vez que el gentío de la apertura de las 9:00 haya disminuido un poco.
+El error más común entre quienes visitan el palacio por primera vez es tratarlo como una parada rápida para tomar fotos antes de ir al Museo Egipcio, a unas calles de allí. Vale la pena dedicarle entre 90 minutos y dos horas al propio palacio, ya que tanto la armería como los jardines recompensan un ritmo más pausado. Para quienes visiten también la Catedral, conviene hacerlo a primera hora de la mañana y entrar después al palacio, una vez que el gentío de la apertura de las 9:00 haya disminuido un poco.
 
 En la taquilla se pueden alquilar audioguías, y merece la pena el pequeño costo adicional: los simples carteles de las salas no bastan para explicar la historia familiar tejida en cada fresco del techo y en cada tapiz.

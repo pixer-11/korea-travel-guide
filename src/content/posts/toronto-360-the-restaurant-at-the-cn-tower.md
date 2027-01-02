@@ -1,6 +1,6 @@
 ---
 title: "360 The Restaurant at the CN Tower: Toronto Travel Guide"
-description: 360 The Restaurant at the CN Tower is a revolving restaurant 351 metres above downtown Toronto, at 290 Bremner Blvd next to Union Station. 4.1★ (9,022 reviews). What visitors say, hours, and tips.
+description: 360 The Restaurant at the CN Tower is a revolving restaurant 351 metres above downtown Toronto, at 290 Bremner Blvd, about 10 minutes' walk from Union Station. 4.1★ (9,022 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Toronto"
 category: "attraction"
@@ -52,7 +52,7 @@ place:
 tags:
   - "toronto"
   - "CN Tower"
-quickAnswer: 360 The Restaurant at the CN Tower is a revolving restaurant 351 metres above downtown Toronto, at 290 Bremner Blvd next to Union Station. It serves regional Canadian food, with lunch from 11:30am to 2:45pm and dinner from 4:30pm to 9:45pm. Book ahead, and pick a weekday lunch from noon if you want the quietest room.
+quickAnswer: 360 The Restaurant at the CN Tower is a revolving restaurant 351 metres above downtown Toronto, at 290 Bremner Blvd, about 10 minutes' walk from Union Station. It serves regional Canadian food, with lunch from 11:30am to 2:45pm and dinner from 4:30pm to 9:45pm. Book ahead, and pick a weekday lunch from noon if you want the quietest room.
 faq:
   - q: When is the quietest time to visit 360 The Restaurant?
     a: Weekday lunches from noon are the calmest. Try not to book on weekends between 5pm and 9:45pm, which is the busiest window.
@@ -66,7 +66,7 @@ faq:
     a: Allow two to three hours. That covers security screening, a full rotation of the restaurant (about 72 minutes) and time on the LookOut and Glass Floor.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## A dining room that moves

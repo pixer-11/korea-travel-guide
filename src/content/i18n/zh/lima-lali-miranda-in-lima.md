@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: lima-lali-miranda-in-lima
-srcHash: '7f3915474701'
+srcHash: '23d0340f0d75'
 title: Lali + Miranda! 利马演唱会：日期、门票与场地（利马）
 description: Lali + Miranda! 利马演唱会的日期为2027年2月20日（星期六），场地为利马圣米格尔区的Costa 21（Multiespacio Costa 21）。
 quickAnswer: Lali + Miranda! 利马演唱会的日期为2027年2月20日（星期六），场地为利马圣米格尔区的Costa 21（Multiespacio Costa 21）。这场2027年演出的门票在Teleticket发售，网址为teleticket.com.pe。作为两组艺人联合巡演BOM中的一站，这也是拉莉·埃斯波西托（Lali Espósito）与Miranda!首次在秘鲁同台。

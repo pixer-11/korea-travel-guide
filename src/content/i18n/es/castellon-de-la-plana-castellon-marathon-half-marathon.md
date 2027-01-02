@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: castellon-de-la-plana-castellon-marathon-half-marathon
-srcHash: '21ca8121dda2'
+srcHash: '373a5e8b70f7'
 title: 'Maratón y Medio Maratón de Castellón: fechas, inscripciones y recorrido (Castellón de la Plana)'
 description: En Castellón de la Plana, el Maratón y el Medio Maratón se disputan en dos jornadas distintas. El Medio Maratón es el domingo 31 de enero de 2027, y la Marató bp Castelló, junto con el 10K FACSA, el domingo 14 de febrero de 2027.
 quickAnswer: En Castellón de la Plana, el Maratón y el Medio Maratón se disputan en dos jornadas distintas. El Medio Maratón es el domingo 31 de enero de 2027, y la Marató bp Castelló, junto con el 10K FACSA, el domingo 14 de febrero de 2027. El Medio Maratón sale del Parque Ribalta y el Maratón, de la Avenida Vila-real, con meta en el parque en ambos casos. El público no necesita entrada, mientras que los corredores deben inscribirse a través de la organización.

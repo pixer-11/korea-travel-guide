@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: toulouse-museum-de-toulouse
-srcHash: '020234e02b00'
+srcHash: '2ed9450b205b'
 title: 图卢兹自然历史博物馆（Muséum de Toulouse）旅行指南（4.5★）
 description: 图卢兹自然历史博物馆是一座19世纪的自然历史博物馆，馆内有一面陈列骨架的长玻璃墙和恐龙骨骼，旁边就是Jardin des Plantes公园，足以让人度过一整个上午或下午。4.5星（5,165条评价）。看看游客怎么说，附开放时间和实用建议。
 quickAnswer: 图卢兹自然历史博物馆是一座19世纪的自然历史博物馆，馆内有一面陈列骨架的长玻璃墙，还有恐龙骨骼，旁边紧邻Jardin des Plantes公园，足以让人度过一整个上午或下午。开放时间为周二至周日上午10点至晚上6点，周一闭馆。周末全天都比较拥挤，如果想独享展厅，建议一开门就到。
@@ -43,7 +43,7 @@ faq:
 
 ## 交通方式
 
-博物馆地址为35 Allées Jules Guesde，位于图卢兹市中心边缘，靠近大环岛（Grand Rond）。如果你已经在市中心游览，从米迪运河（Canal du Midi）和圣塞尔南大教堂（Basilique Saint-Sernin）一带步行过来也很方便。
+博物馆地址为35 Allées Jules Guesde，位于图卢兹市中心边缘，靠近大环岛（Grand Rond）。从米迪运河（Canal du Midi）步行过来很方便；从圣塞尔南大教堂（Basilique Saint-Sernin）一带穿过市中心走过来，则需要20多分钟。
 
 乘地铁前往，最近的车站是B线的Palais de Justice站，沿Allées步行约10分钟即可到达。此外，多条市内公交线路的站点也在博物馆入口附近，步行仅需几分钟。如果自驾前往，周末附近的路边停车位比较有限，建议改乘停车换乘（park-and-ride）系统转地铁前往，会更省心。
 

@@ -47,27 +47,15 @@ tags:
 quickAnswer: Lilau Square in Barra, Macau is a small, open-all-hours plaza named after the old Lilau spring, part of the UNESCO-listed Historic Centre of Macao. Plan on 15 to 30 minutes and pair it with the Mandarin's House next door (closed Wednesdays) and A-Ma Temple a short walk downhill.
 faq:
   - q: How do I get to Lilau Square?
-    a: >-
-      From Senado Square, walk about 20 minutes south through the old lanes past
-      St. Lawrence's Church. From Taipa, take the LRT to Barra Station beside
-      A-Ma Temple and walk a few minutes uphill.
+    a: From Senado Square, walk about 20 minutes south through the old lanes past St. Lawrence's Church. From Taipa, take the LRT to Barra Station beside A-Ma Temple and walk about 10 minutes uphill.
   - q: Is Lilau Square open at night?
-    a: >-
-      Yes. It's a public plaza open 24 hours. It's a residential area, though,
-      so keep the noise down in the evening.
+    a: Yes. It's a public plaza open 24 hours. It's a residential area, though, so keep the noise down in the evening.
   - q: How long should I spend there?
-    a: >-
-      15 to 30 minutes for the square itself. Add about 45 minutes if you visit
-      the Mandarin's House next door, plus time for A-Ma Temple.
+    a: 15 to 30 minutes for the square itself. Add about 45 minutes if you visit the Mandarin's House next door, plus time for A-Ma Temple.
   - q: Can I drink from the Lilau spring?
-    a: >-
-      No. Treat it as a historic fountain. The local rhyme says whoever drinks
-      Lilau water never forgets Macau, but enjoy the saying rather than the
-      water.
+    a: No. Treat it as a historic fountain. The local rhyme says whoever drinks Lilau water never forgets Macau, but enjoy the saying rather than the water.
   - q: What else is nearby?
-    a: >-
-      The Mandarin's House is around the corner. The Moorish Barracks and A-Ma
-      Temple are a short walk downhill, and St. Lawrence's Church is uphill.
+    a: The Mandarin's House is around the corner. The Moorish Barracks and A-Ma Temple are a short walk downhill, and St. Lawrence's Church is uphill.
 aiGenerated: true
 draft: false
 updatedDate: '2027-01-02'

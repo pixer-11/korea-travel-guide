@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: florence-galleria-dell-accademia-di-firenze
-srcHash: 'f07aa0202d55'
+srcHash: '4dc8de32c607'
 title: 'Galleria dell''Accademia de Florencia: Guía de Viaje'
 description: 'El gran atractivo de la Accademia es el David de Miguel Ángel, situado al final de una larga galería flanqueada por sus inacabados "Prisioneros"; la visita completa dura entre 60 y 90 minutos. 4,6★ (59.814 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El gran atractivo de la Accademia es el David de Miguel Ángel, situado al final de una larga galería flanqueada por sus inacabados "Prisioneros"; la visita completa dura entre 60 y 90 minutos. Conviene reservar con antelación una entrada con horario fijo por internet para evitar la temida cola sin reserva en Via Ricasoli, y si va a visitarla en fin de semana, lo mejor es apuntar a la franja de apertura de 8:15 a 9:00, ya que la afluencia aumenta sin parar desde las 10:00 hasta las 18:00.
@@ -36,7 +36,7 @@ Más allá del David, el museo alberga una notable colección de pinturas sobre 
 
 La Accademia se encuentra en Via Ricasoli 58/60, en el barrio universitario, a pocos minutos a pie al norte del Duomo. Basta con seguir Via Ricasoli en línea recta desde la catedral para llegar a la entrada en unos ocho minutos caminando. Se combina fácilmente con la Piazza San Marco (con los frescos de Fra Angelico en el Museo di San Marco) y con el complejo del Duomo en la misma mañana, ya que los tres puntos se encuentran dentro de un radio compacto a pie.
 
-En el centro de Florencia no hay metro, así que la mayoría de los visitantes llega caminando desde su alojamiento, o bien en uno de los autobuses urbanos de Autolinee Toscane que paran cerca de la Piazza San Marco.
+En el centro de Florencia no hay metro, así que la mayoría de los visitantes llega caminando desde su alojamiento, o bien en uno de los autobuses urbanos de Autolinee Toscane que paran cerca de la Piazza San Marco. Desde enero de 2025, el tranvía (línea T2) también llega hasta la plaza.
 
 ## Cuándo ir
 

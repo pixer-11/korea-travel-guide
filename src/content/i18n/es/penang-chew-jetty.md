@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: penang-chew-jetty
-srcHash: '871020629614'
+srcHash: '317a49920fe0'
 title: 'Chew Jetty: Guía de viaje de Penang'
 description: Chew Jetty es un asentamiento de casas sobre pilotes del siglo XIX, construido sobre el agua en Georgetown, Penang, y uno de los muelles de clanes (clan jetties) abiertos a los visitantes.
 quickAnswer: 'Chew Jetty es un asentamiento de casas sobre pilotes del siglo XIX construido sobre el agua en Georgetown, Penang, y uno de los muelles de clanes (clan jetties) abiertos a los visitantes: espera encontrar multitudes, así que procura ir antes de las 10am, o entre semana después de las 5pm, cuando disminuyen los autobuses de excursiones de un día. Caminar por el lugar es gratis, toma entre 30 y 45 minutos, y se encuentra a solo 10 minutos a pie al sur del núcleo UNESCO de Georgetown.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Cualquier día antes de las 10am, o entre semana después de las 5pm, cuando disminuyen los grupos de tours de un día y las multitudes de trishaws. El mediodía es el momento más caluroso, con poca sombra sobre el agua, y los fines de semana hay mucha gente desde la 1pm hasta el cierre.
   - q: ¿Cómo llego a Chew Jetty desde el centro de Georgetown?
-    a: Está a unos 10 minutos a pie desde Fort Cornwallis, siguiendo el paseo marítimo por Pengkalan Weld. Los autobuses de Rapid Penang que circulan por el paseo marítimo paran cerca, y está justo al lado de la terminal de ferris de Weld Quay.
+    a: Está a unos 15 minutos a pie desde Fort Cornwallis, siguiendo el paseo marítimo por Pengkalan Weld. Los autobuses de Rapid Penang que circulan por el paseo marítimo paran cerca, y la terminal de ferris de Weld Quay queda a menos de 10 minutos a pie.
   - q: ¿Qué hay cerca que valga la pena combinar con la visita?
     a: El arte callejero de Armenian Street y sus casas-tienda patrimoniales, Fort Cornwallis y el ferry de Weld Quay hacia Butterworth están todos a poca distancia a pie.
 ---
@@ -28,7 +28,7 @@ Con aproximadamente 4.1 estrellas en más de 10,000 reseñas, queda claro que es
 
 ## Cómo llegar
 
-Chew Jetty se encuentra en el extremo sur del núcleo del Patrimonio Mundial de la UNESCO de Georgetown, al pie de Pengkalan Weld, junto al paseo marítimo, a solo 10 minutos a pie de Fort Cornwallis o del primo más famoso de los Clan Jetties, la rotonda del reloj (clock tower). Si vienes desde más lejos, los autobuses de Rapid Penang que circulan por el paseo marítimo (rutas que llegan a Weld Quay) paran a pocos minutos a pie, y la terminal de ferris de Weld Quay para el ferry Penang–Butterworth está justo al lado, así que combina bien con un paseo en ferry.
+Chew Jetty se encuentra en el extremo sur del núcleo del Patrimonio Mundial de la UNESCO de Georgetown, al pie de Pengkalan Weld, junto al paseo marítimo, a unos 15 minutos a pie de Fort Cornwallis y de la rotonda del reloj (clock tower), junto al fuerte. Si vienes desde más lejos, los autobuses de Rapid Penang que circulan por el paseo marítimo (rutas que llegan a Weld Quay) paran a pocos minutos a pie, y la terminal de ferris de Weld Quay para el ferry Penang–Butterworth está a menos de 10 minutos a pie, así que combina bien con un paseo en ferry.
 
 Los conductores de Grab o taxi lo conocen todos por su nombre. No hay portón de entrada ni taquilla: simplemente se entra caminando desde la calle.
 

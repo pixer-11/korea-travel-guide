@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: singapore-5-seconds-of-summer-everyone-s-a-star-world-tour
-srcHash: '59915a8d55b3'
+srcHash: 'd2574d3112eb'
 title: 五秒盛夏“Everyone's A Star!”世界巡演新加坡站：日期、门票与场馆
 description: 五秒盛夏“Everyone's A Star!”世界巡演新加坡站的演出日期为2026年11月16日和12月3日，场地是位于波那维斯达（Buona Vista）的星宇剧院（The Star Theatre）。
 quickAnswer: 五秒盛夏（5 Seconds of Summer）“Everyone's A Star!”世界巡演新加坡站的演出日期为2026年11月16日和12月3日，场地是波那维斯达（Buona Vista）的星宇剧院（The Star Theatre）。这支澳大利亚乐队上一次来新加坡开唱，已是八年前的事。剧院坐落在星宇坊（The Star Vista）商场楼上，从东西线和环线交汇的波那维斯达地铁站步行过去只需几分钟。

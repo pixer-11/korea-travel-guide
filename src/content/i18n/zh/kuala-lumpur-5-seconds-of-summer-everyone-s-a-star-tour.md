@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kuala-lumpur-5-seconds-of-summer-everyone-s-a-star-tour
-srcHash: '51987e175ed0'
+srcHash: '6dae7ecc4103'
 title: 5 Seconds of Summer「Everyone's a Star!」巡演吉隆坡站：日期、门票与场馆
 description: 5 Seconds of Summer「Everyone's a Star!」巡演吉隆坡站的日程为2026年11月17日（星期二），地点为吉隆坡武吉加里尔（Bukit Jalil）的Unifi Arena。
 quickAnswer: 5 Seconds of Summer「Everyone's a Star!」巡演吉隆坡站的日程为2026年11月17日（星期二），地点为吉隆坡武吉加里尔（Bukit Jalil）的Unifi Arena。这座场馆是武吉加里尔国家体育中心（Bukit Jalil National Sports Complex）的室内馆，从大城堡线（Sri Petaling Line）武吉加里尔轻轨站步行过去只需几分钟。这里的工作日晚场演出，大多数歌迷都选择坐轻轨前往，免得在晚高峰的车流里干耗。

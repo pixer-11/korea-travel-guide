@@ -1,6 +1,6 @@
 ---
 title: 'Taipei Botanical Garden: Travel Guide (4.6★)'
-description: Taipei Botanical Garden is a free, open-air escape in Zhongzheng District, best entered near Xiaonanmen Station (MRT Songshan-Xindian Line) and open daily 5:30am–9pm. 4.6★ (12,224 reviews). What visitors say, hours, and tips.
+description: Taipei Botanical Garden is a free, open-air escape in Zhongzheng District, best entered near Xiaonanmen Station (MRT Songshan-Xindian Line) and open daily 5:30am–8pm. 4.6★ (12,224 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Taipei
 category: attraction
@@ -18,35 +18,18 @@ heroImage:
 place:
   id: ChIJe1ASN0-pQjQRIeghXqXkkAg
   name: Taipei Botanical Garden
-  address: >-
-    No. 53號, Nanhai Rd, Nanmen Village, Zhongzheng District, Taipei City, Taiwan
-    100
+  address: No. 53號, Nanhai Rd, Nanmen Village, Zhongzheng District, Taipei City, Taiwan 100
   rating: 4.6
   userRatingsTotal: 12224
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=617244547849775137&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=617244547849775137&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 25.031851099999997
   lng: 121.50945929999999
   phone: +886 2 2303 9978
-  openingHours:
-    - 'Monday: 5:30 AM – 9:00 PM'
-    - 'Tuesday: 5:30 AM – 9:00 PM'
-    - 'Wednesday: 5:30 AM – 9:00 PM'
-    - 'Thursday: 5:30 AM – 9:00 PM'
-    - 'Friday: 5:30 AM – 9:00 PM'
-    - 'Saturday: 5:30 AM – 9:00 PM'
-    - 'Sunday: 5:30 AM – 9:00 PM'
   busyness:
     updated: 2026-08-21T00:00:00.000Z
-    weekdayQuiet:
-      - 18
-      - 19
-      - 20
-    weekendQuiet:
-      - 7
-      - 19
-      - 20
+    weekdayQuiet: [18, 19]
+    weekendQuiet: [7, 19]
     weekendBusy:
       - 9
       - 10
@@ -58,30 +41,33 @@ place:
       - 16
       - 17
     venueId: ven_67416b6b5871586867654952516a51702d304e534131654a496843
+  openingHours:
+    - 'Monday: 5:30 AM – 8:00 PM'
+    - 'Tuesday: 5:30 AM – 8:00 PM'
+    - 'Wednesday: 5:30 AM – 8:00 PM'
+    - 'Thursday: 5:30 AM – 8:00 PM'
+    - 'Friday: 5:30 AM – 8:00 PM'
+    - 'Saturday: 5:30 AM – 8:00 PM'
+    - 'Sunday: 5:30 AM – 8:00 PM'
+  hoursSource: https://tpbg.tfri.gov.tw/information.php
 tags:
   - taipei
   - park
-quickAnswer: >-
-  Taipei Botanical Garden is a free, open-air escape in Zhongzheng District,
-  best entered near Xiaonanmen Station (MRT Songshan-Xindian Line) and open
-  daily 5:30am–9pm. Weekdays after 6pm are the calmest window; on weekends
-  9am–6pm stays busy, so aim for the earliest hour. Give it 45–90 minutes to
-  loop the lotus ponds and Herb Garden before or after visiting the National
-  Museum of History next door.
+quickAnswer: Taipei Botanical Garden is a free, open-air escape in Zhongzheng District, best entered near Xiaonanmen Station (MRT Songshan-Xindian Line) and open daily 5:30am–8pm. Weekdays after 6pm are the calmest window; on weekends 9am–6pm stays busy, so aim for the earliest hour. Give it 45–90 minutes to loop the lotus ponds and Herb Garden before or after visiting the National Museum of History next door.
 faq:
   - q: How do I get to Taipei Botanical Garden?
     a: Take the MRT to Xiaonanmen Station (Songshan–Xindian Line) and walk about 5 minutes; it's right next to the National Museum of History in Zhongzheng District.
   - q: Is there an entrance fee?
     a: No, entry is free and there's no ticket booth — you walk straight in during opening hours.
   - q: When is the quietest time to visit?
-    a: Weekdays between 6pm and 9pm are calmest. On weekends the whole day stays busy from 9am to 6pm, so arrive right at 7am if you want space to yourself.
+    a: Weekdays from 6pm to closing are calmest. On weekends the whole day stays busy from 9am to 6pm, so arrive right at 7am if you want space to yourself.
   - q: How long should I spend there?
     a: Most visitors spend 45 minutes to an hour and a half, enough time to loop the lotus pond, Fern Garden, and Herb Garden.
   - q: What's nearby?
     a: The National Museum of History sits right next to the garden, so the two are easy to combine, and Nanmen Park is a short walk east.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -108,7 +94,7 @@ Birdwatchers linger near the water's edge at dawn, egrets, herons, and the occas
 
 ## When to go
 
-The garden opens early, 5:30am, and stays open until 9pm every day of the week, plenty of room to fit around a Taipei itinerary. Weekdays between 6pm and 9pm are the quietest stretch, when the day-trippers have gone and the light turns gold through the trees.
+The garden opens early, 5:30am, and stays open until 8pm every day of the week, plenty of room to fit around a Taipei itinerary. Weekdays from 6pm to closing are the quietest stretch, when the day-trippers have gone and the light turns gold through the trees.
 
 Weekends are a different story: crowds build steadily from 9am and stay heavy right through to 6pm. If you're visiting on a Saturday or Sunday, get there as close to 7am as you can, that early slot is the only real breathing room before the paths fill in.
 

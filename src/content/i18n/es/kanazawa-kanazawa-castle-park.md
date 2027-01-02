@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: kanazawa-kanazawa-castle-park
-srcHash: 'c2349fc311ef'
+srcHash: '5c17b6f3a20b'
 title: 'Parque del Castillo de Kanazawa: Guía de Viaje (4.3★)'
 description: 'El Parque del Castillo de Kanazawa está justo al lado del Jardín Kenrokuen, en pleno centro de Kanazawa, y abre todos los días. 4.3★ (12.183 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque del Castillo de Kanazawa está justo al lado del Jardín Kenrokuen, en pleno centro de Kanazawa, y abre todos los días. El horario habitual es de 7:00 a 18:00 del 1 de marzo al 15 de octubre y de 8:00 a 17:00 del 16 de octubre a finales de febrero. Se trata de un castillo reconstruido del siglo XVI muy visitado, así que conviene llegar a la hora de apertura o, en los meses de horario ampliado, después de las 16:00 para evitar las aglomeraciones de los fines de semana entre las 11:00 y las 16:00. Calcule entre 60 y 90 minutos para recorrer los terrenos y las torretas, y más tiempo si visita el interior (de 9:00 a 16:30, último acceso a las 16:00).
 faq:
   - q: ¿Cómo se llega al Parque del Castillo de Kanazawa?
-    a: Se puede llegar caminando poco desde la Estación de Kanazawa o tomando el autobús circular Kanazawa Loop Bus; hay que bajarse en la parada Kenrokuen-shita/Kanazawa Castle y cruzar el puente para entrar al parque.
+    a: Desde la Estación de Kanazawa hay una media hora a pie, o un trayecto corto en el autobús circular Kanazawa Loop Bus; hay que bajarse en la parada Kenrokuen-shita/Kanazawa Castle y cruzar el puente para entrar al parque.
   - q: ¿Cuál es el horario de apertura?
     a: El parque abre todos los días de 7:00 a 18:00 del 1 de marzo al 15 de octubre y de 8:00 a 17:00 del 16 de octubre a finales de febrero.
   - q: ¿Cuándo hay menos aglomeración?

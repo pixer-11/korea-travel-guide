@@ -53,7 +53,7 @@ Si puedes, compra la entrada por internet con antelación: te ahorras la cola en
 
 El código de vestimenta es informal-elegante; aquí no se aplica el mismo criterio estricto que en los lugares religiosos cercanos, pero la ropa recatada sigue siendo la opción más sensata en esta zona de Jumeira.
 
-El error más habitual entre quienes visitan el museo por primera vez es tratarlo como un complemento rápido de 20 minutos a la visita de la cercana Mezquita de Jumeirah. Las salas son más densas de lo que sugiere el aspecto elegante del edificio, y ir con prisa significa perderse los documentos de archivo que, en realidad, justifican el precio de la entrada.
+El error más habitual entre quienes visitan el museo por primera vez es tratarlo como un complemento rápido de 20 minutos a la visita de la cercana Mezquita de Jumeirah. Las salas son más densas de lo que sugiere el aspecto elegante del edificio, e ir con prisa significa perderse los documentos de archivo que, en realidad, justifican el precio de la entrada.
 
 Como se trata de una parada muy conocida en la mayoría de los itinerarios por Dubái y no de un secreto local tranquilo, no esperes tener las salas para ti solo, salvo en esa franja temprana de los fines de semana. Hay visitas guiadas a horas fijas a lo largo del día; pregunta en el mostrador al llegar, ya que sumarte a una añade un contexto que difícilmente se obtiene leyendo solo los carteles.
 

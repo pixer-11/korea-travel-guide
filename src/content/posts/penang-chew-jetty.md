@@ -52,7 +52,7 @@ faq:
   - q: When is the quietest time to visit?
     a: Before 10am on any day, or after 5pm on a weekday, when day-tour groups and trishaw crowds have thinned out. Midday is hottest, with little shade over the water, and weekends are busy from 1pm until closing.
   - q: How do I get to Chew Jetty from central Georgetown?
-    a: It's about a 10-minute walk from Fort Cornwallis along the waterfront on Pengkalan Weld. Rapid Penang buses along the waterfront stop nearby, and it's right next to the Weld Quay ferry terminal.
+    a: It's about a 15-minute walk from Fort Cornwallis along the waterfront on Pengkalan Weld. Rapid Penang buses along the waterfront stop nearby, and the Weld Quay ferry terminal is under 10 minutes away on foot.
   - q: What's nearby worth combining with a visit?
     a: Armenian Street's street art and heritage shophouses, Fort Cornwallis, and the Weld Quay ferry to Butterworth are all within a short walk.
 aiGenerated: true
@@ -70,7 +70,7 @@ What makes it worth the visit anyway is that people still actually live here, la
 
 ## Getting there
 
-Chew Jetty sits at the southern edge of Georgetown's UNESCO World Heritage core, at the foot of Pengkalan Weld along the waterfront, an easy 10-minute walk from Fort Cornwallis or the Clan Jetties' more famous cousin, the clock tower roundabout. If you're coming from further out, Rapid Penang buses running along the waterfront (routes serving Weld Quay) stop within a few minutes' walk, and the Weld Quay ferry terminal for the Penang–Butterworth ferry is right next door, so it pairs naturally with a ferry ride.
+Chew Jetty sits at the southern edge of Georgetown's UNESCO World Heritage core, at the foot of Pengkalan Weld along the waterfront, about 15 minutes' walk from Fort Cornwallis and the clock tower roundabout beside it. If you're coming from further out, Rapid Penang buses running along the waterfront (routes serving Weld Quay) stop within a few minutes' walk, and the Weld Quay ferry terminal for the Penang–Butterworth ferry is under 10 minutes away on foot, so it pairs naturally with a ferry ride.
 
 Grab or taxi drivers all know it by name. There's no admission gate and no ticket booth, you simply walk in from the street.
 

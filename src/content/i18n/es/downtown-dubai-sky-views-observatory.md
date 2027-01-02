@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: downtown-dubai-sky-views-observatory
-srcHash: '1813df8d3190'
+srcHash: '8269d930ed6d'
 title: 'Mirador Sky Views: guía de viaje de Downtown Dubai (4.5★)'
 description: En lo alto de las torres Address Sky View de Downtown Dubai, a pocos pasos del Dubai Mall y de la estación de metro Burj Khalifa/Dubai Mall (línea Roja), se encuentra el mirador Sky Views. Con 4.5★ (3,951 reseñas), aquí tiene las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: El mirador Sky Views ocupa la parte más alta de las torres Address Sky View, en Downtown Dubai, a poca distancia a pie del Dubai Mall y de la estación de metro Burj Khalifa/Dubai Mall, en la línea Roja. Los momentos más tranquilos son de 10am a 11am entre semana y de 10am a 2pm los fines de semana. Conviene evitar los fines de semana entre las 4pm y las 8pm, cuando hay más afluencia.
@@ -36,7 +36,7 @@ En el interior, la plataforma está rodeada de cristaleras que van del suelo al 
 
 ## El tobogán y el Edge Walk
 
-Esto es lo que distingue a Sky Views de sus vecinos. Un tobogán en forma de tubo, íntegramente de cristal, le lleva de un nivel del mirador al inmediatamente inferior. Como discurre por el exterior del edificio, durante el descenso verá la calle muy por debajo de usted. Para utilizarlo debe medir entre 120 cm y 200 cm. Cada entrada da derecho a un solo descenso y, en momentos de gran afluencia, la espera puede llegar a los 30 minutos.
+Esto es lo que distingue a Sky Views de sus vecinos. Un tobogán en forma de tubo, íntegramente de cristal, le lleva de un nivel del mirador al inmediatamente inferior. Como discurre por el exterior del edificio, durante el descenso verá la calle muy por debajo de usted. Para utilizarlo debe medir entre 120 cm y 200 cm. Cada entrada da derecho a un solo descenso y, en momentos de gran afluencia, la espera puede llegar a los 30 minutos. Lleve pantalón y calzado plano: no se permiten faldas, vestidos ni tacones altos en el tobogán.
 
 El Edge Walk exige bastante más valor. Sujeto con un arnés enganchado a un raíl situado sobre la cabeza, recorrerá una cornisa por el exterior de la torre sin ningún cristal que le separe del vacío.
 

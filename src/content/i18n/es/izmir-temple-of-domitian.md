@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: izmir-temple-of-domitian
-srcHash: 'f0322e6f71a6'
+srcHash: '537c081b445c'
 title: 'Templo de Domiciano: Guía de viaje de Selçuk'
 description: El Templo de Domiciano se alza en lo alto de la calle Curetes, en la antigua ciudad de Éfeso, cerca de Selçuk, en la región de Esmirna (Izmir).
 quickAnswer: El Templo de Domiciano se alza en lo alto de la calle Curetes, en la antigua ciudad de Éfeso, cerca de Selçuk, en la región de Esmirna (Izmir). Se trata de una ruina pequeña y fácil de pasar por alto, formada por cámaras abovedadas de la subestructura y un podio, que conviene combinar con el recorrido principal por Éfeso. Una cabeza y un antebrazo colosales hallados aquí se encuentran en el Museo de Éfeso, en Selçuk. Conviene ir temprano, antes de que los autobuses turísticos procedentes de Kuşadası llenen la calle Curetes.

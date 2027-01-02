@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: toronto-360-the-restaurant-at-the-cn-tower
-srcHash: '75c52324f95b'
+srcHash: '142d6ceca50f'
 title: '360 The Restaurant, en la Torre CN: guía de viaje de Toronto'
-description: 'A 351 metros sobre el centro de Toronto gira 360 The Restaurant, en la Torre CN (290 Bremner Blvd), junto a Union Station. Valoración de 4.1★ (9,022 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: A 351 metros sobre el centro de Toronto, en lo alto de la Torre CN (290 Bremner Blvd, junto a Union Station), se encuentra 360 The Restaurant, un restaurante giratorio de cocina regional canadiense. El almuerzo se sirve de 11:30am a 2:45pm y la cena de 4:30pm a 9:45pm. Reserve con antelación. Si busca el ambiente más tranquilo, elija un almuerzo en día laborable a partir de las 12pm.
+description: 'A 351 metros sobre el centro de Toronto gira 360 The Restaurant, en la Torre CN (290 Bremner Blvd), a unos 10 minutos a pie de Union Station. Valoración de 4.1★ (9,022 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: A 351 metros sobre el centro de Toronto, en lo alto de la Torre CN (290 Bremner Blvd, a unos 10 minutos a pie de Union Station), se encuentra 360 The Restaurant, un restaurante giratorio de cocina regional canadiense. El almuerzo se sirve de 11:30am a 2:45pm y la cena de 4:30pm a 9:45pm. Reserve con antelación. Si busca el ambiente más tranquilo, elija un almuerzo en día laborable a partir de las 12pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar 360 The Restaurant?
     a: El momento más tranquilo es el almuerzo de los días laborables a partir de las 12pm. Procure no reservar los fines de semana entre las 5pm y las 9:45pm, la franja de mayor afluencia.

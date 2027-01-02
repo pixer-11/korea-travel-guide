@@ -20,7 +20,7 @@ faq:
 
 ## Por qué visitarlo
 
-Al cruzar la entrada porticada, lo primero que llama la atención es la escala del conjunto: techos abovedados, suelos de mármol y hileras de estatuas de piedra que antaño presidieron templos javaneses, todo dispuesto en un patio bañado por una luz tamizada.
+Al cruzar la entrada porticada, lo primero que llama la atención es la escala del conjunto: techos abovedados, suelos de mármol e hileras de estatuas de piedra que antaño presidieron templos javaneses, todo dispuesto en un patio bañado por una luz tamizada.
 
 Se trata del museo más antiguo y más grande de Indonesia, fundado en 1778. Su colección abarca desde herramientas prehistóricas hasta bronces hindú-budistas, pasando por siglos de cerámica que circuló por las rutas comerciales del archipiélago. Los habitantes de Yakarta lo llaman Museo Gajah por la estatua de elefante de bronce —un regalo del rey Chulalongkorn de Tailandia— que monta guardia en el patio delantero.
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: chiayi-wenhua-road-night-market
-srcHash: '589feb568b72'
+srcHash: 'b8463ad48f3c'
 title: 'Mercado nocturno de Wenhua Road: guía de viaje de Chiayi (4,2★)'
-description: 'El mercado nocturno de Wenhua Road es una franja de puestos de comida al aire libre de 500 metros en el distrito West de Chiayi, abierta todos los días de 15:30 a 23:00 (23:30 los miércoles y sábados). Valoración de 4,2★ (33.027 opiniones): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El mercado nocturno de Wenhua Road es una franja de puestos de comida al aire libre de 500 metros en el distrito West de Chiayi, abierta todos los días de 15:30 a 23:00 (23:30 los miércoles y sábados). Si puedes, ve un día de semana, ya que entre las 16:00 y las 23:00 hay menos ambiente que los fines de semana. Evita los fines de semana entre las 17:00 y las 23:00, cuando la afluencia es máxima.
+description: 'El mercado nocturno de Wenhua Road es una franja de puestos de comida al aire libre de 500 metros en el distrito West de Chiayi, animada todas las noches hasta las 23:00 aproximadamente, con puestos callejeros desde las 17:00. Valoración de 4,2★ (33.027 opiniones): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El mercado nocturno de Wenhua Road es una franja de puestos de comida al aire libre de 500 metros en el distrito West de Chiayi, animada todas las noches hasta las 23:00 aproximadamente, con puestos callejeros desde las 17:00. Si puedes, ve un día de semana, ya que entre las 16:00 y las 23:00 hay menos ambiente que los fines de semana. Evita los fines de semana entre las 17:00 y las 23:00, cuando la afluencia es máxima.
 faq:
   - q: ¿Cuál es el mejor momento para visitar el mercado nocturno de Wenhua Road sin aglomeraciones?
-    a: Los días de semana hay menos gente durante toda la tarde y noche, de 16:00 a 23:00. Evita los fines de semana entre las 17:00 y las 23:00, que es el momento de más afluencia. Si solo puedes ir en fin de semana, llega justo a la apertura, a las 15:30.
+    a: Los días de semana hay menos gente durante toda la tarde y noche, de 16:00 a 23:00. Evita los fines de semana entre las 17:00 y las 23:00, que es el momento de más afluencia. Si solo puedes ir en fin de semana, llega a las 17:00, cuando se montan los puestos.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días a las 15:30. Cierra a las 23:00 los lunes, martes, jueves, viernes y domingos, y a las 23:30 los miércoles y sábados.
+    a: Es una calle corriente, sin puerta, así que no hay una hora fija de apertura. El ayuntamiento permite montar los puestos a partir de las 17:00 y la mayoría recoge hacia las 23:00, o a las 23:30 los miércoles y sábados.
   - q: ¿Cómo se llega desde la estación de Chiayi?
     a: Camina hacia el este desde la estación de Chiayi de la TRA (TRA Chiayi Station) en dirección a la glorieta de la Fuente Central (Central Fountain), un trayecto de unos 15 a 20 minutos. Si llegas a la estación de alta velocidad THSR Chiayi Station, en Taibao, toma primero el autobús lanzadera BRT hacia el centro de la ciudad.
   - q: ¿Qué debería probar primero?
@@ -20,7 +20,7 @@ faq:
 
 ## Medio kilómetro de cocinas a pie de calle
 
-Wenhua Road no tiene entrada ni techo. Es una calle corriente del distrito West de Chiayi, flanqueada por locales permanentes. Desde media tarde, los puestos avanzan hacia el bordillo y la acera se convierte en un único y largo mostrador.
+Wenhua Road no tiene entrada ni techo. Es una calle corriente del distrito West de Chiayi, flanqueada por locales permanentes. Desde las 17:00, los puestos avanzan hacia el bordillo y la acera se convierte en un único y largo mostrador.
 
 En total, el recorrido mide unos 500 metros, así que se puede caminar de punta a punta en pocos minutos. Sin embargo, nadie lo hace así. Uno se detiene cada pocos pasos, porque cada pocos pasos aparece una vaporera, una plancha o una pila de cajas para llevar esperando al visitante.
 
@@ -44,7 +44,7 @@ Fíjate en los puestos que tienen una fila constante de personas con el casco de
 
 Aquí el horario importa más que en un mercado más tranquilo. Entre semana hay menos ambiente durante toda la tarde y noche, de 16:00 a 23:00. Una visita en lunes o martes es la opción más sencilla.
 
-Conviene evitar llegar en fin de semana entre las 17:00 y las 23:00, que es el tramo de mayor afluencia: las colas en los puestos más populares se alargan y la acera queda hombro con hombro. Si el fin de semana es tu única opción, llega justo a la apertura, a las 15:30, y así comerás antes de que se forme el gentío de la noche.
+Conviene evitar llegar en fin de semana entre las 17:00 y las 23:00, que es el tramo de mayor afluencia: las colas en los puestos más populares se alargan y la acera queda hombro con hombro. Si el fin de semana es tu única opción, llega a las 17:00, cuando se montan los puestos, y así comerás antes de que se forme el gentío de la noche.
 
 La mayoría de las noches, los puestos recogen a las 23:00. Los miércoles y sábados se quedan hasta las 23:30, lo que viene bien para una cena tardía tras una excursión de un día a Alishan.
 

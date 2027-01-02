@@ -57,7 +57,7 @@ tags:
 quickAnswer: Kanazawa Castle Park sits right next to Kenrokuen Garden in central Kanazawa, open daily. Regular hours are 7am to 6pm from 1 March to 15 October and 8am to 5pm from 16 October to the end of February. It's a very popular reconstructed 16th-century castle site, so aim for opening time or, during the longer hours, after 4pm to dodge the 11am–4pm weekend crush. Budget 60–90 minutes for the grounds and turrets, longer if you tour the interior (9am to 4:30pm, last entry 4pm).
 faq:
   - q: How do I get to Kanazawa Castle Park?
-    a: It's a short walk or Kanazawa Loop Bus ride from Kanazawa Station; get off at the Kenrokuen-shita/Kanazawa Castle stop and walk across the bridge into the park.
+    a: It's about half an hour on foot from Kanazawa Station, or a short ride on the Kanazawa Loop Bus; get off at the Kenrokuen-shita/Kanazawa Castle stop and walk across the bridge into the park.
   - q: What are the opening hours?
     a: The park opens daily from 7am to 6pm from 1 March to 15 October and from 8am to 5pm from 16 October to the end of February.
   - q: When is it least crowded?

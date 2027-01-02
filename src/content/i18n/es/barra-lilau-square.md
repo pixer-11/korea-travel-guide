@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: barra-lilau-square
-srcHash: '054d5a749038'
+srcHash: '6d2405a03e88'
 title: 'Plaza de Lilau: guía de viaje de Barra (4.2★)'
 description: 'En el barrio de Barra, en Macao, la Plaza de Lilau es una pequeña plaza abierta a todas horas que toma su nombre del antiguo manantial de Lilau y forma parte del Centro Histórico de Macao, declarado Patrimonio de la Humanidad por la UNESCO. 4.2★ (177 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el barrio de Barra, en Macao, la Plaza de Lilau es una pequeña plaza abierta a todas horas. Toma su nombre del antiguo manantial de Lilau y pertenece al Centro Histórico de Macao, declarado Patrimonio de la Humanidad por la UNESCO. Con 15 a 30 minutos basta para recorrerla. Puede combinar la visita con la Casa del Mandarín, que está al lado (cierra los miércoles), y con el Templo de A-Ma, a un breve paseo cuesta abajo.
 faq:
   - q: ¿Cómo se llega a la Plaza de Lilau?
-    a: Desde la Plaza del Senado hay unos 20 minutos a pie hacia el sur por las callejuelas antiguas, pasando junto a la Iglesia de San Lorenzo. Si viene de Taipa, tome el metro ligero (LRT) hasta la estación de Barra, junto al Templo de A-Ma, y suba unos minutos a pie.
+    a: Desde la Plaza del Senado hay unos 20 minutos a pie hacia el sur por las callejuelas antiguas, pasando junto a la Iglesia de San Lorenzo. Si viene de Taipa, tome el metro ligero (LRT) hasta la estación de Barra, junto al Templo de A-Ma, y suba unos 10 minutos a pie.
   - q: ¿La Plaza de Lilau está abierta por la noche?
     a: Sí. Al tratarse de una plaza pública, está abierta las 24 horas. Eso sí, la zona es residencial, así que conviene no hacer ruido por la noche.
   - q: ¿Cuánto tiempo hay que dedicarle?

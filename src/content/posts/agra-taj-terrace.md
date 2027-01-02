@@ -1,6 +1,6 @@
 ---
 title: 'Taj Terrace: Where to Eat in Agra'
-description: Taj Terrace is a rooftop restaurant at Hotel Taj Resorts, right by the Eastern Gate of the Taj Mahal in Tajganj, Agra. Go for the candlelit tables, live music, and a straight-on view of the marble dome at sunset or after dark.
+description: Taj Terrace is a rooftop restaurant at Hotel Taj Resorts in Tajganj, Agra, 10 to 15 minutes' walk from the Eastern Gate of the Taj Mahal. Go for the candlelit tables, live music, and a straight-on view of the marble dome at sunset or after dark.
 country: India
 region: Agra
 category: restaurant
@@ -44,10 +44,10 @@ place:
 tags:
   - agra
   - local restaurant
-quickAnswer: Taj Terrace is a rooftop restaurant at Hotel Taj Resorts, right by the Eastern Gate of the Taj Mahal in Tajganj, Agra. Go for the candlelit tables, live music, and a straight-on view of the marble dome at sunset or after dark. It's a fine-dining spot (rated 4.8 from over 1,150 reviews) that stays relatively calm even though it sits steps from Agra's biggest monument, so book an evening table and arrive around sunset for the view.
+quickAnswer: Taj Terrace is a rooftop restaurant at Hotel Taj Resorts in Tajganj, Agra, 10 to 15 minutes' walk from the Eastern Gate of the Taj Mahal. Go for the candlelit tables, live music, and a straight-on view of the marble dome at sunset or after dark. It's a fine-dining spot (rated 4.8 from over 1,150 reviews) that stays relatively calm even though Agra's biggest monument is so close, so book an evening table and arrive around sunset for the view.
 faq:
   - q: How do I get to Taj Terrace from the Taj Mahal?
-    a: It's a short walk from the Eastern Gate of the Taj Mahal, near the Shilpgram crafts village in Tajganj — most visitors walk over after their monument visit or take a quick auto-rickshaw if coming from further in the city.
+    a: It's 10 to 15 minutes on foot from the Eastern Gate of the Taj Mahal, near the Shilpgram crafts village in Tajganj — most visitors walk over after their monument visit or take a quick auto-rickshaw if coming from further in the city.
   - q: Do I need a reservation?
     a: It's a fine-dining rooftop restaurant with live music, so booking ahead (directly or through your hotel) is recommended, especially for sunset and evening tables with a Taj Mahal view.
   - q: What kind of food does Taj Terrace serve?
@@ -55,12 +55,12 @@ faq:
   - q: When is the best time to visit?
     a: Early evening around sunset, for the light and view. The restaurant itself is fullest around 9pm, and from 8pm on weekends, so come before that for a calmer table.
   - q: Is Taj Terrace easy to combine with a Taj Mahal visit?
-    a: Yes, its location right by the Eastern Gate makes it a natural stop for dinner right after touring the Taj Mahal, without needing to travel elsewhere in Agra.
+    a: Yes, its location a walk of 10 to 15 minutes from the Eastern Gate makes it a natural stop for dinner right after touring the Taj Mahal, without needing to travel elsewhere in Agra.
 aiGenerated: true
 draft: false
 updatedDate: '2027-01-02'
 ---
-You come out of the crush of the Eastern Gate (the ticket queues, the touts selling marble elephants, the cycle-rickshaws jostling for space), and within a few minutes' walk you're climbing a staircase into something entirely different: a rooftop lit by candles, white tablecloths catching the flicker, and somewhere off to the side, a musician working through a set of instrumental ragas on a sitar or harmonium.
+You come out of the crush of the Eastern Gate (the ticket queues, the touts selling marble elephants, the cycle-rickshaws jostling for space), and after a walk of 10 to 15 minutes you're climbing a staircase into something entirely different: a rooftop lit by candles, white tablecloths catching the flicker, and somewhere off to the side, a musician working through a set of instrumental ragas on a sitar or harmonium.
 
 Taj Terrace sits atop Hotel Taj Resorts in Tajganj, the old pilgrim-and-artisan quarter that grew up around the monument centuries ago, and on a clear night you can see the minarets and the curve of the dome from your table.
 

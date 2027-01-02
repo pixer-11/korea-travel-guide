@@ -38,6 +38,7 @@ faq:
     a: 'It''s autumn: generally mild days and cooler evenings, with much less humidity than in summer. A light jacket is useful for queuing outside and the trip home.'
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## The Last Stop on the Map
 
@@ -113,4 +114,4 @@ The standard toolkit for a concert trip to China:
 - Screenshots of the ticket confirmation and venue details, in case the connection drops.
 - The venue's name in Chinese characters, to show taxi drivers.
 
-The fixed fact is simple: Shanghai, November 1, 2026, was set as the last night of Whatever's Clever!.
+The fixed fact is simple: Shanghai, November 1, 2026, was set as the last night of Whatever's Clever!

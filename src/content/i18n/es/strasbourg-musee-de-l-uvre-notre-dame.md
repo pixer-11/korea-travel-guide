@@ -30,7 +30,7 @@ Súmale a eso luminosas vidrieras de los siglos XII y XIII, una sala de retablos
 
 ## El edificio en sí
 
-Parte de la experiencia es arquitectónica. El museo ocupa una hilera de casas medievales y renacentistas comunicadas entre sí: la auténtica y histórica "Œuvre Notre-Dame", la fundación que gestiona el mantenimiento y las finanzas de la catedral desde el siglo XIII y que aún existe hoy en día. Recorres salas de techos bajos, un patio gótico, escaleras de madera que crujen y pequeñas ventanas con parteluz que proyectan una luz oblicua sobre las tallas de piedra.
+Parte de la experiencia es arquitectónica. El museo ocupa una hilera de casas medievales y renacentistas comunicadas entre sí: la auténtica e histórica "Œuvre Notre-Dame", la fundación que gestiona el mantenimiento y las finanzas de la catedral desde el siglo XIII y que aún existe hoy en día. Recorres salas de techos bajos, un patio gótico, escaleras de madera que crujen y pequeñas ventanas con parteluz que proyectan una luz oblicua sobre las tallas de piedra.
 
 No se siente como un museo construido con ese propósito, y ese es precisamente el atractivo: estás dentro de una pieza viva de la propia historia de la catedral.
 

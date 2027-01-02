@@ -46,7 +46,7 @@ faq:
 세트리스트는 공연 당일이 되어야 알 수 있습니다. 그래도 오랜 팬들이 즐겨 이야기하는 곡들은 있습니다.
 
 - *Bug* 수록곡 가운데 가장 사랑받는 'Freak Scene'
-- 1990년대 라디오에서 자주 흘러나온 'Feel the Pain'과 'Start Choppin''
+- 1990년대 라디오에서 자주 흘러나온 "Feel the Pain"과 "Start Choppin'"
 - 더 큐어(The Cure)의 곡을 리메이크한 'Just Like Heaven'
 - 음반 버전보다 훨씬 길게 이어지는 기타 솔로
 

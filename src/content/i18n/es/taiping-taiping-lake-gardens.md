@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: taiping-taiping-lake-gardens
-srcHash: '03a3b18b189c'
+srcHash: '3519759df599'
 title: 'Taiping Lake Gardens: Guía de viaje (4.6★)'
-description: Taiping Lake Gardens es el parque público más antiguo de Malasia, una antigua mina de estaño convertida en amplios césped, árboles de lluvia y ocho lagos conectados, abierto todos los días de 8am a 10pm. 4.6★ (10,425 reseñas). Qué dicen los visitantes, horarios y consejos.
-quickAnswer: 'Taiping Lake Gardens es el parque público más antiguo de Malasia, una antigua mina de estaño convertida en amplios césped, árboles de lluvia y ocho lagos conectados, abierto todos los días de 8am a 10pm. Dedícale de dos a tres horas: camina o pedalea por la carretera perimetral, visita el Museo de Perak y el antiguo cementerio de guerra contiguo, y ve temprano por la mañana para ver la niebla sobre el agua y disfrutar del aire más fresco. Los fines de semana después de las 4pm atraen a las mayores multitudes, así que procura ir en día de semana si puedes.'
+description: Taiping Lake Gardens es el parque público más antiguo de Malasia, una antigua mina de estaño convertida en amplias praderas de césped, árboles de lluvia y ocho lagos conectados, abierto las 24 horas. 4.6★ (10,425 reseñas). Qué dicen los visitantes, horarios y consejos.
+quickAnswer: 'Taiping Lake Gardens es el parque público más antiguo de Malasia, una antigua mina de estaño convertida en amplias praderas de césped, árboles de lluvia y ocho lagos conectados, abierto las 24 horas. Dedícale de dos a tres horas: camina o pedalea por la carretera perimetral, visita el Museo de Perak y el antiguo cementerio de guerra contiguo, y ve temprano por la mañana para ver la niebla sobre el agua y disfrutar del aire más fresco. Los fines de semana después de las 4pm atraen a las mayores multitudes, así que procura ir en día de semana si puedes.'
 faq:
   - q: ¿Cuánto tiempo debería pasar en Taiping Lake Gardens?
     a: De dos a tres horas son suficientes para dar una vuelta relajada por los lagos y hacer una parada en el Museo de Perak o el cementerio de guerra cercano. Añade más tiempo si quieres pedalear o alquilar un bote de pedales.
   - q: ¿Hay tarifa de entrada?
-    a: No, el parque tiene entrada gratuita y está abierto todos los días de 8am a 10pm. Solo pagarás por extras como el alquiler de botes de pedales o los tentempiés de los vendedores.
+    a: No, el parque tiene entrada gratuita y está abierto las 24 horas. Solo pagarás por extras como el alquiler de botes de pedales o los tentempiés de los vendedores.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Las mañanas de días de semana, poco después de la apertura a las 8am, son las más tranquilas. Los fines de semana, especialmente desde media tarde en adelante, atraen a las mayores multitudes locales.
+    a: Las mañanas de días de semana son las más tranquilas. Los fines de semana, especialmente desde media tarde en adelante, atraen a las mayores multitudes locales.
   - q: ¿Cómo llego a Taiping Lake Gardens sin coche?
     a: Ve en tren o autobús hasta Taiping y desde allí toma un taxi para el corto trayecto hasta el parque. Si te alojas en el casco antiguo, puedes ir a pie. Los trenes ETS de la línea entre Kuala Lumpur y Butterworth paran en la estación de Taiping.
   - q: ¿Qué otros lugares cercanos vale la pena combinar con la visita?
@@ -44,9 +44,9 @@ Normalmente hay botes de pedales disponibles en el lago principal si prefieres s
 
 ## Cuándo ir
 
-Procura ir temprano por la mañana, justo después de la apertura a las 8am, cuando la luz es suave y aún no se ha acumulado la humedad. Taiping se encuentra al pie de la cordillera Bintang y recibe algunas de las lluvias más intensas de la Malasia Peninsular, así que los chubascos por la tarde son frecuentes; lleva una chaqueta ligera para la lluvia incluso en la temporada "seca".
+Procura ir temprano por la mañana, cuando la luz es suave y aún no se ha acumulado la humedad. Taiping se encuentra al pie de la cordillera Bintang y recibe algunas de las lluvias más intensas de la Malasia Peninsular, así que los chubascos por la tarde son frecuentes; lleva una chaqueta ligera para la lluvia incluso en la temporada "seca".
 
-El parque permanece abierto hasta las 10pm todos los días, y las tardes traen un ambiente distinto: familias haciendo picnic en el césped, los árboles iluminados por lámparas dispersas y una brisa más fresca proveniente del agua.
+El parque no tiene hora de cierre, y las tardes traen un ambiente distinto: familias haciendo picnic en el césped, los árboles iluminados por lámparas dispersas y una brisa más fresca proveniente del agua.
 
 ## Cómo visitarlo como un local
 
@@ -54,7 +54,7 @@ Este es un parque muy querido, no uno escondido: atrae grandes multitudes los fi
 
 - La entrada es gratuita y no hay caseta de boletos que planificar, así que no hay fila que esquivar, solo hay que elegir bien el horario para evitar multitudes
 - El pago solo entra en juego si alquilas un bote de pedales o compras en algún puesto de comida; el efectivo es la opción más segura en estos pequeños vendedores
-- Los locales usan el circuito para caminar, correr y pedalear antes de que llegue el calor, así que únete a ellos poco después de la apertura a las 8am
+- Los locales usan el circuito para caminar, correr y pedalear antes de que llegue el calor, así que únete a ellos a primera hora de la mañana
 - El hábito turístico que hay que evitar es tratarlo como una parada rápida de 20 minutos para fotos; los jardines son lo bastante grandes como para que apresurarse te haga perder el sentido de la visita
 - Si vas en coche, estaciona cerca del Lake Club o del zoológico y recorre el circuito a pie en lugar de intentar conducir de mirador en mirador
 

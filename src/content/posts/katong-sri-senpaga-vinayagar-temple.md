@@ -67,7 +67,7 @@ faq:
   - q: What's the quietest time to visit?
     a: Weekday mornings are calmer. Weekends are busy from around 8am until noon and again during evening opening hours, so go before 8am for a quieter look at the sanctum.
   - q: How do I get to the temple?
-    a: It's on Ceylon Road, a short walk from Eunos MRT station on the East-West Line, with several bus stops along Joo Chiat Road and East Coast Road also nearby.
+    a: It's on Ceylon Road, under 10 minutes' walk from Marine Parade MRT station on the Thomson-East Coast Line, with several bus stops along Joo Chiat Road and East Coast Road also nearby.
   - q: What should I wear or do before entering?
     a: Dress modestly with shoulders and knees covered, remove your shoes at the entrance, and move around the sanctum in a clockwise direction.
 aiGenerated: true
@@ -85,7 +85,7 @@ Look closer and the carvings resolve into individual scenes: Ganesha with his mo
 
 ## Getting there
 
-The temple is a short walk from Eunos MRT station (East-West Line) or a slightly longer one from Paya Lebar. Buses along Joo Chiat Road and East Coast Road also stop within a few minutes' walk.
+The temple is under 10 minutes' walk from Marine Parade MRT station (Thomson-East Coast Line). From Eunos or Paya Lebar on the East-West Line, allow closer to half an hour on foot. Buses along Joo Chiat Road and East Coast Road also stop within a few minutes' walk.
 
 Katong's shophouse blocks make this an easy add-on to a wider walk. Joo Chiat's Peranakan facades, the East Coast Road food stretch and Roxy Square are all close enough to visit after a morning at the temple.
 

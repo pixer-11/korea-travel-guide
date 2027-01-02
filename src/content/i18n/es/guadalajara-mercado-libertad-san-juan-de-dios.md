@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: guadalajara-mercado-libertad-san-juan-de-dios
-srcHash: '412afd7d8957'
+srcHash: 'e2104f322f06'
 title: 'Mercado Libertad - San Juan de Dios: guía de viaje de Guadalajara'
-description: 'En el barrio de San Juan de Dios, al extremo oriente de la Plaza Tapatía, se levanta el Mercado Libertad - San Juan de Dios: un enorme mercado cubierto de tres niveles que abre todos los días de 8am a 8pm. Con 4.4★ (92,935 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.'
-quickAnswer: En el barrio de San Juan de Dios, al extremo oriente de la Plaza Tapatía, se encuentra el Mercado Libertad - San Juan de Dios, el enorme mercado cubierto de tres niveles de Guadalajara, abierto a diario de 8am a 8pm. Suba primero al nivel de comida para probar la birria y las tortas ahogadas; después recorra con calma los puestos de frutas y verduras, dulces y artesanías. Reserve entre dos y tres horas para la visita y, si prefiere evitar las multitudes del fin de semana, vaya una mañana entre semana.
+description: 'En el barrio de San Juan de Dios, al extremo oriente de la Plaza Tapatía, se levanta el Mercado Libertad - San Juan de Dios: un enorme mercado cubierto de tres niveles que abre todos los días de 10am a 8pm. Con 4.4★ (92,935 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.'
+quickAnswer: En el barrio de San Juan de Dios, al extremo oriente de la Plaza Tapatía, se encuentra el Mercado Libertad - San Juan de Dios, el enorme mercado cubierto de tres niveles de Guadalajara, abierto a diario de 10am a 8pm. Suba primero al nivel de comida para probar la birria y las tortas ahogadas; después recorra con calma los puestos de frutas y verduras, dulces y artesanías. Reserve entre dos y tres horas para la visita y, si prefiere evitar las multitudes del fin de semana, vaya una mañana entre semana.
 faq:
   - q: ¿Cuál es el horario del Mercado Libertad?
-    a: Abre todos los días de la semana de 8am a 8pm. Sin embargo, al tratarse de un mercado en plena actividad, algunos puestos cierran antes que las puertas. Si piensa hacer compras, llegue con suficiente antelación, mucho antes de que caiga la tarde.
+    a: Abre todos los días de la semana de 10am a 8pm. Sin embargo, al tratarse de un mercado en plena actividad, algunos puestos cierran antes que las puertas. Si piensa hacer compras, llegue con suficiente antelación, mucho antes de que caiga la tarde.
   - q: ¿Cómo se llega al Mercado San Juan de Dios?
     a: Tome la Línea 2 del metro hasta la estación San Juan de Dios, que queda a poca distancia a pie. También puede salir de la Catedral, cerca de la estación Guadalajara Centro de la Línea 3, y caminar hacia el oriente por la Plaza Tapatía. El mercado se encuentra al final, junto a la Calzada Independencia.
   - q: ¿Qué conviene comer en el mercado?
@@ -62,7 +62,7 @@ La forma de regatear varía según lo que vaya a comprar:
 
 En cada puesto de comida le dirán «¡Pásele!». Con una sonrisa y un «gracias» podrá seguir su camino. En los pasillos más concurridos, guarde el teléfono y la cartera en un bolsillo delantero y lleve la mochila por delante.
 
-Las puertas abren de 8am a 8pm todos los días. Aun así, es un mercado en plena actividad y algunos puestos empiezan a recoger antes del cierre. El nivel de comida luce mejor desde media mañana hasta la tarde. Las tardes de fin de semana atraen a la mayoría de las familias locales, por lo que una mañana entre semana suele garantizar pasillos más tranquilos.
+Las puertas abren de 10am a 8pm todos los días. Aun así, es un mercado en plena actividad y algunos puestos empiezan a recoger antes del cierre. El nivel de comida luce mejor desde media mañana hasta la tarde. Las tardes de fin de semana atraen a la mayoría de las familias locales, por lo que una mañana entre semana suele garantizar pasillos más tranquilos.
 
 ## Cómo llegar por la Plaza Tapatía
 

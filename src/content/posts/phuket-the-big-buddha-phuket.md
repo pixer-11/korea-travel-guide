@@ -59,7 +59,7 @@ faq:
     a: Opening time at 9am and the late afternoon before the 6pm close offer the clearest air, cooler temperatures, and best light for photos over Kata, Karon, and Chalong Bay.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -84,7 +84,7 @@ Shoes come off before stepping onto the main statue platform, so flip-flops or s
 
 Opening time at 9am or the couple of hours before the 6pm close are the best windows. The heat on the exposed hilltop plaza can be intense by midday, and tour buses tend to arrive mid-morning through early afternoon. Late afternoon visits are popular for the light over Kata and Karon, but expect more crowds and a slower drive back down.
 
-The dry season, roughly November through April, offers the clearest skies and best visibility for the panoramic views; during the rainy season (May-October), haze or cloud cover can obscure the vistas, though the site remains open. The Big Buddha is open daily from 9am to 6pm. Donations cover operating costs and site maintenance only.
+The dry season, roughly November through April, offers the clearest skies and best visibility for the panoramic views; during the rainy season (May-October), haze or cloud cover can obscure the vistas, though the site remains open. The Big Buddha is open daily from 9am to 6pm.
 
 ## Nearby & tips
 

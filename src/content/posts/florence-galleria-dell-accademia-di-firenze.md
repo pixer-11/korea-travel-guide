@@ -93,7 +93,7 @@ faq:
       Via Ricasoli.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-29'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -111,7 +111,7 @@ Beyond David, the museum holds a strong collection of Florentine Gothic and earl
 
 The Accademia sits at Via Ricasoli 58/60, in the university quarter a few minutes' walk north of the Duomo, follow Via Ricasoli straight up from the cathedral and you'll hit the entrance in about eight minutes on foot. It's easily combined with Piazza San Marco (with its Fra Angelico frescoes at the Museo di San Marco) and the Duomo complex on the same morning, since all three sit within a compact walking radius.
 
-There's no dedicated metro in central Florence, so most visitors arrive on foot from wherever they're staying, or via one of the Autolinee Toscane city buses that stop near Piazza San Marco.
+There's no metro in central Florence, so most visitors arrive on foot from wherever they're staying, or via one of the Autolinee Toscane city buses that stop near Piazza San Marco. Trams have also run to the square since January 2025 (line T2).
 
 ## When to go
 

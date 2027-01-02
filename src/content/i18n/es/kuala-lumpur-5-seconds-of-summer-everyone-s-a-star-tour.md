@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-5-seconds-of-summer-everyone-s-a-star-tour
-srcHash: '51987e175ed0'
+srcHash: '6dae7ecc4103'
 title: '5 Seconds of Summer en Kuala Lumpur: fechas, entradas y recinto de la gira Everyone''s a Star!'
 description: La gira Everyone's a Star! de 5 Seconds of Summer tenía fecha en el Unifi Arena de Bukit Jalil, en Kuala Lumpur, el martes 17 de noviembre de 2026.
 quickAnswer: El martes 17 de noviembre de 2026 era la fecha prevista para que 5 Seconds of Summer llevara su gira Everyone's a Star! al Unifi Arena de Bukit Jalil, en Kuala Lumpur. Este pabellón cubierto forma parte del Complejo Deportivo Nacional de Bukit Jalil (Bukit Jalil National Sports Complex) y queda a poca distancia a pie de la estación de LRT Bukit Jalil, en la línea Sri Petaling. Cuando los conciertos caen entre semana, la mayoría del público prefiere el tren a los atascos de la tarde.
@@ -28,7 +28,7 @@ Para el público local, un concierto entre semana trastoca la jornada. Muchos ll
 
 El grupo nació en Sídney en 2011 y su formación no ha variado desde entonces: Luke Hemmings, Michael Clifford, Calum Hood y Ashton Irwin. Empezaron subiendo versiones a internet, recorrieron estadios como teloneros de One Direction y acabaron encabezando sus propias giras por grandes pabellones.
 
-La gira debía su nombre al álbum *Everyone's a Star!*. Las canciones que el público más asocia con la banda son de sobra conocidas:
+La gira debía su nombre al álbum *Everyone's a Star!* Las canciones que el público más asocia con la banda son de sobra conocidas:
 
 - "She Looks So Perfect", el gran éxito que los lanzó en 2014
 - "Amnesia" y "Good Girls", de la etapa de su primer disco

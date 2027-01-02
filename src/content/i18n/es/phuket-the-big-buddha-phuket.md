@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phuket-the-big-buddha-phuket
-srcHash: 'ce9d52fd6b3f'
+srcHash: '58740d5a6ac2'
 title: 'El Buda Grande de Phuket: guía de viaje'
 description: El Buda Grande (Phra Puttamingmongkol Akenakkiri) se alza sobre la colina Nakkerd, entre Chalong y Kata, a unos 30-45 minutos en coche desde Patong o Phuket Town.
 quickAnswer: El Buda Grande (Phra Puttamingmongkol Akenakkiri) se alza sobre la colina Nakkerd, entre Chalong y Kata, a unos 30-45 minutos en coche desde Patong o Phuket Town. Abre todos los días de 9:00 a 18:00 y conviene reservar entre 1 y 1,5 horas para la subida, las fotos y las vistas de 360 grados. Lo mejor es ir a la hora de apertura o a última hora de la tarde, cuando la luz es mejor y las temperaturas son más frescas.
@@ -44,7 +44,7 @@ Antes de pisar la plataforma principal de la estatua hay que descalzarse, así q
 
 Los mejores momentos para ir son la hora de apertura, a las 9:00, o las dos horas previas al cierre, a las 18:00. El calor en la explanada de la cima, totalmente expuesta al sol, puede volverse intenso a mediodía, y los autobuses turísticos suelen llegar entre media mañana y primera hora de la tarde. Las visitas a última hora de la tarde son populares por la luz que baña Kata y Karon, aunque hay que contar con más aglomeraciones y una bajada en coche más lenta.
 
-La estación seca, aproximadamente de noviembre a abril, ofrece los cielos más despejados y la mejor visibilidad para disfrutar de las vistas panorámicas; durante la temporada de lluvias (mayo-octubre), la neblina o las nubes pueden difuminar el paisaje, aunque el lugar permanece abierto. El Buda Grande abre todos los días de 9:00 a 18:00. Las donaciones cubren exclusivamente los gastos de funcionamiento y mantenimiento del recinto.
+La estación seca, aproximadamente de noviembre a abril, ofrece los cielos más despejados y la mejor visibilidad para disfrutar de las vistas panorámicas; durante la temporada de lluvias (mayo-octubre), la neblina o las nubes pueden difuminar el paisaje, aunque el lugar permanece abierto. El Buda Grande abre todos los días de 9:00 a 18:00.
 
 ## Alrededores y consejos
 

@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: lima-lali-miranda-in-lima
-srcHash: '7f3915474701'
+srcHash: '23d0340f0d75'
 title: '리마 랄리 + 미란다! 공연: 일정, 티켓, 공연장 안내 (리마)'
 description: 리마에서 펼쳐지는 랄리 + 미란다! 공연의 일정은 2027년 2월 20일 토요일이며, 장소는 리마 산미겔 지구의 코스타 21(Multiespacio Costa 21)입니다.
 quickAnswer: 리마에서 펼쳐지는 랄리 + 미란다! 공연의 일정은 2027년 2월 20일 토요일이며, 장소는 리마 산미겔 지구의 코스타 21(Multiespacio Costa 21)입니다. 2027년 공연 티켓은 텔레티켓(teleticket.com.pe)에서 판매합니다. 랄리 에스포시토와 미란다!가 함께하는 BOM 투어의 일정 가운데 하나로, 두 팀이 페루에서 처음으로 한 무대에 서는 공연입니다.

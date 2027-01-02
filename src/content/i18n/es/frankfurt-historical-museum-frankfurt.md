@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el horario del museo?
     a: Abre de martes a domingo de 11am a 6pm, salvo los jueves, cuando cierra a las 9pm. Los lunes permanece cerrado. Como el horario puede variar en días festivos y según la temporada, conviene consultar la web oficial antes de la visita. El 24 y el 31 de diciembre cierra, y el 1 de enero abre.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
-    a: Las exposiciones principales requieren 2–3 horas. Si solo dispone de 90 minutos, céntrese en las maquetas del casco antiguo y en las salas de Frankfurt Einst?.
+    a: Las exposiciones principales requieren 2–3 horas. Si solo dispone de 90 minutos, céntrese en las maquetas del casco antiguo y en las salas de Frankfurt Einst?
   - q: ¿Cómo se pueden evitar las aglomeraciones?
     a: El museo está en el concurrido Römerberg, de modo que suele recibir a parte de los grupos organizados que visitan la plaza. Para adelantarse a ellos, lo mejor es llegar a la apertura de las 11am o ir un jueves por la tarde.
   - q: ¿Qué hay cerca?
@@ -34,7 +34,7 @@ La colección es tan extensa que conviene elegir bien las plantas. Estas son las
 - **Coleccionistas y colecciones**: esta sección, situada en el ala del Saalhof, gira en torno a las colecciones privadas a partir de las cuales nació el museo.
 - **Junges Museum**: dentro del mismo conjunto hay un museo infantil independiente, muy recomendable para quienes viajan con niños.
 
-La mayoría de los visitantes pasa aquí 2–3 horas. Con solo 90 minutos, lo mejor es limitarse a las maquetas y a Frankfurt Einst?.
+La mayoría de los visitantes pasa aquí 2–3 horas. Con solo 90 minutos, lo mejor es limitarse a las maquetas y a Frankfurt Einst?
 
 ## Cómo llegar a Saalhof 1
 

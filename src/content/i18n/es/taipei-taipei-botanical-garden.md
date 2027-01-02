@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: taipei-taipei-botanical-garden
-srcHash: '0066b4443ffa'
+srcHash: '3a11b99c6aa7'
 title: 'Jardín Botánico de Taipéi: Guía de viaje (4,6★)'
-description: 'El Jardín Botánico de Taipéi es un refugio al aire libre y gratuito en el distrito de Zhongzheng, cuyo acceso principal está cerca de la estación de Xiaonanmen (línea Songshan-Xindian del metro) y que abre todos los días de 5:30 a 21:00. 4,6★ (12.224 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Jardín Botánico de Taipéi es un refugio al aire libre y gratuito en el distrito de Zhongzheng. Conviene entrar por la zona cercana a la estación de Xiaonanmen (línea Songshan-Xindian del metro) y abre todos los días de 5:30 a 21:00. Entre semana, después de las 18:00, es el momento más tranquilo; los fines de semana el ajetreo se mantiene de 9:00 a 18:00, así que conviene ir a primera hora. Basta con 45 a 90 minutos para recorrer los estanques de lotos y el Jardín de Hierbas, ya sea antes o después de visitar el Museo Nacional de Historia, que está justo al lado.
+description: 'El Jardín Botánico de Taipéi es un refugio al aire libre y gratuito en el distrito de Zhongzheng, cuyo acceso principal está cerca de la estación de Xiaonanmen (línea Songshan-Xindian del metro) y que abre todos los días de 5:30 a 20:00. 4,6★ (12.224 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Jardín Botánico de Taipéi es un refugio al aire libre y gratuito en el distrito de Zhongzheng. Conviene entrar por la zona cercana a la estación de Xiaonanmen (línea Songshan-Xindian del metro) y abre todos los días de 5:30 a 20:00. Entre semana, después de las 18:00, es el momento más tranquilo; los fines de semana el ajetreo se mantiene de 9:00 a 18:00, así que conviene ir a primera hora. Basta con 45 a 90 minutos para recorrer los estanques de lotos y el Jardín de Hierbas, ya sea antes o después de visitar el Museo Nacional de Historia, que está justo al lado.
 faq:
   - q: ¿Cómo se llega al Jardín Botánico de Taipéi?
     a: Hay que tomar el metro hasta la estación de Xiaonanmen (línea Songshan-Xindian) y caminar unos 5 minutos; queda justo al lado del Museo Nacional de Historia, en el distrito de Zhongzheng.
   - q: ¿Se paga entrada?
     a: 'No, la entrada es gratuita y no hay taquilla: se accede directamente durante el horario de apertura.'
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
-    a: Entre semana, de 18:00 a 21:00, es cuando hay más calma. Los fines de semana la afluencia se mantiene alta todo el día, de 9:00 a 18:00, así que conviene llegar justo a las 7:00 si se quiere tener espacio para uno mismo.
+    a: Entre semana, de 18:00 al cierre, es cuando hay más calma. Los fines de semana la afluencia se mantiene alta todo el día, de 9:00 a 18:00, así que conviene llegar justo a las 7:00 si se quiere tener espacio para uno mismo.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: La mayoría de los visitantes pasa entre 45 minutos y una hora y media, tiempo suficiente para recorrer el estanque de lotos, el Jardín de Helechos y el Jardín de Hierbas.
   - q: ¿Qué hay cerca?
@@ -43,7 +43,7 @@ Al amanecer, los aficionados a la observación de aves se quedan junto al agua: 
 
 ## Cuándo ir
 
-El jardín abre temprano, a las 5:30, y permanece abierto hasta las 21:00 todos los días de la semana, lo que da mucho margen para incluirlo en un itinerario por Taipéi. Entre semana, el tramo entre las 18:00 y las 21:00 es el más tranquilo, cuando ya se han ido los visitantes de un día y la luz se vuelve dorada entre los árboles.
+El jardín abre temprano, a las 5:30, y permanece abierto hasta las 20:00 todos los días de la semana, lo que da mucho margen para incluirlo en un itinerario por Taipéi. Entre semana, el tramo desde las 18:00 hasta el cierre es el más tranquilo, cuando ya se han ido los visitantes de un día y la luz se vuelve dorada entre los árboles.
 
 Los fines de semana son otra historia: la afluencia crece de forma constante desde las 9:00 y se mantiene alta hasta las 18:00. Quien visite el jardín en sábado o domingo debería llegar lo más cerca posible de las 7:00, ya que esa primera franja es el único momento con verdadero espacio antes de que los senderos se llenen.
 

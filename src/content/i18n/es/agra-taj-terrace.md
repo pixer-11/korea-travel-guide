@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: agra-taj-terrace
-srcHash: '0a1785b590d9'
+srcHash: 'c9e72df81057'
 title: 'Taj Terrace: dónde comer en Agra'
-description: Taj Terrace es un restaurante en la azotea del Hotel Taj Resorts, justo junto a la Puerta Este del Taj Mahal en Tajganj, Agra — ideal por sus mesas a la luz de las velas, la música en vivo y una vista directa de la cúpula de mármol al atardecer o de noche.
-quickAnswer: Taj Terrace es un restaurante en la azotea del Hotel Taj Resorts, justo junto a la Puerta Este del Taj Mahal en Tajganj, Agra — ideal por sus mesas a la luz de las velas, la música en vivo y una vista directa de la cúpula de mármol al atardecer o de noche. Es un local de alta cocina (valorado con 4.8 sobre más de 1,150 reseñas) que se mantiene relativamente tranquilo pese a estar a pocos pasos del monumento más grande de Agra, así que conviene reservar una mesa para la noche y llegar hacia la puesta de sol para disfrutar de la vista.
+description: Taj Terrace es un restaurante en la azotea del Hotel Taj Resorts, en Tajganj, Agra, a entre 10 y 15 minutos a pie de la Puerta Este del Taj Mahal — ideal por sus mesas a la luz de las velas, la música en vivo y una vista directa de la cúpula de mármol al atardecer o de noche.
+quickAnswer: Taj Terrace es un restaurante en la azotea del Hotel Taj Resorts, en Tajganj, Agra, a entre 10 y 15 minutos a pie de la Puerta Este del Taj Mahal — ideal por sus mesas a la luz de las velas, la música en vivo y una vista directa de la cúpula de mármol al atardecer o de noche. Es un local de alta cocina (valorado con 4.8 sobre más de 1,150 reseñas) que se mantiene relativamente tranquilo pese a tener tan cerca el monumento más grande de Agra, así que conviene reservar una mesa para la noche y llegar hacia la puesta de sol para disfrutar de la vista.
 faq:
   - q: ¿Cómo llego a Taj Terrace desde el Taj Mahal?
-    a: 'Está a un corto paseo desde la Puerta Este del Taj Mahal, cerca de la aldea de artesanos de Shilpgram, en Tajganj: la mayoría de los visitantes camina hasta allí después de visitar el monumento, o toma un auto-rickshaw rápido si viene desde una zona más alejada de la ciudad.'
+    a: 'Está a entre 10 y 15 minutos a pie de la Puerta Este del Taj Mahal, cerca de la aldea de artesanos de Shilpgram, en Tajganj: la mayoría de los visitantes camina hasta allí después de visitar el monumento, o toma un auto-rickshaw rápido si viene desde una zona más alejada de la ciudad.'
   - q: ¿Necesito reservar?
     a: Es un restaurante de alta cocina en una azotea con música en vivo, así que se recomienda reservar con antelación (directamente o a través del hotel) sobre todo para las mesas del atardecer y la noche con vista al Taj Mahal.
   - q: ¿Qué tipo de comida sirve Taj Terrace?
@@ -15,10 +15,10 @@ faq:
   - q: ¿Cuál es el mejor momento para ir?
     a: A primera hora de la noche, hacia el atardecer, por la luz y la vista. El restaurante se llena sobre todo hacia las 21:00, y desde las 20:00 los fines de semana, así que conviene llegar antes si se prefiere una mesa más tranquila.
   - q: ¿Es fácil combinar Taj Terrace con una visita al Taj Mahal?
-    a: Sí, su ubicación justo junto a la Puerta Este lo convierte en una parada natural para cenar justo después de recorrer el Taj Mahal, sin necesidad de desplazarse a otra zona de Agra.
+    a: Sí, su ubicación a entre 10 y 15 minutos a pie de la Puerta Este lo convierte en una parada natural para cenar justo después de recorrer el Taj Mahal, sin necesidad de desplazarse a otra zona de Agra.
 ---
 
-Sales del bullicio de la Puerta Este —las colas para las entradas, los vendedores ambulantes de elefantes de mármol, los ciclo-rickshaws disputándose el espacio— y, tras unos minutos caminando, subes una escalera hacia algo completamente distinto: una azotea iluminada con velas, manteles blancos que capturan el parpadeo de la luz y, en algún rincón, un músico interpretando un set de ragas instrumentales con sitar o armonio.
+Sales del bullicio de la Puerta Este —las colas para las entradas, los vendedores ambulantes de elefantes de mármol, los ciclo-rickshaws disputándose el espacio— y, tras caminar entre 10 y 15 minutos, subes una escalera hacia algo completamente distinto: una azotea iluminada con velas, manteles blancos que capturan el parpadeo de la luz y, en algún rincón, un músico interpretando un set de ragas instrumentales con sitar o armonio.
 
 Taj Terrace se encuentra en lo alto del Hotel Taj Resorts, en Tajganj, el antiguo barrio de peregrinos y artesanos que creció alrededor del monumento hace siglos, y en una noche despejada se pueden ver los minaretes y la curva de la cúpula desde la mesa.
 

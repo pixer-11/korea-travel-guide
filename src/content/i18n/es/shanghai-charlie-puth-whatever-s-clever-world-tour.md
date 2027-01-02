@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: shanghai-charlie-puth-whatever-s-clever-world-tour
-srcHash: '3eebbf5ac21f'
+srcHash: '3c62578fa05d'
 title: 'Charlie Puth - Whatever''s Clever! World Tour: fechas, entradas y recinto (Shanghái)'
 description: La gira Whatever's Clever! World Tour de Charlie Puth tenía programada su última fecha en Shanghái, el 1 de noviembre de 2026.
 quickAnswer: 'La gira Whatever''s Clever! World Tour de Charlie Puth tenía prevista su última parada en Shanghái, el 1 de noviembre de 2026. En China continental, las entradas para los grandes conciertos se venden a través de canales chinos autorizados. Lo habitual en estos eventos es la venta nominativa: cada entrada queda vinculada al pasaporte o documento de identidad de quien la compra.'
@@ -92,4 +92,4 @@ El equipo básico para un viaje así a China:
 - Capturas de pantalla de la confirmación de la entrada y de los datos del recinto, por si se cae la conexión.
 - El nombre del recinto en caracteres chinos, para enseñárselo a los taxistas.
 
-El dato fijo era sencillo: Shanghái, 1 de noviembre de 2026, la última noche de Whatever's Clever!.
+El dato fijo era sencillo: Shanghái, 1 de noviembre de 2026, la última noche de Whatever's Clever!

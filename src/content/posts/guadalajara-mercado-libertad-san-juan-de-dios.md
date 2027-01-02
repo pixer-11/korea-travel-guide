@@ -1,10 +1,6 @@
 ---
 title: 'Mercado Libertad - San Juan de Dios: Guadalajara Travel Guide'
-description: >-
-  Mercado Libertad - San Juan de Dios is Guadalajara's huge three-level indoor
-  market in the San Juan de Dios neighbourhood, at the east end of Plaza
-  Tapatía, open daily from 8am to 8pm. 4.4★ (92,935 reviews). What visitors say,
-  hours, and tips.
+description: Mercado Libertad - San Juan de Dios is Guadalajara's huge three-level indoor market in the San Juan de Dios neighbourhood, at the east end of Plaza Tapatía, open daily from 10am to 8pm. 4.4★ (92,935 reviews). What visitors say, hours, and tips.
 country: Mexico
 region: Guadalajara
 category: hidden-gem
@@ -30,62 +26,40 @@ gallery:
 place:
   id: ChIJFVwZ-ICxKIQRAzVGpT436bM
   name: Mercado Libertad - San Juan de Dios
-  address: 'C. Dionisio Rodríguez 52, San Juan de Dios, 44360 Guadalajara, Jal., Mexico'
+  address: C. Dionisio Rodríguez 52, San Juan de Dios, 44360 Guadalajara, Jal., Mexico
   rating: 4.4
   userRatingsTotal: 92935
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=12963953744563025155&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=12963953744563025155&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 20.6755148
   lng: -103.3398522
   openingHours:
-    - 'Monday: 8:00 AM – 8:00 PM'
-    - 'Tuesday: 8:00 AM – 8:00 PM'
-    - 'Wednesday: 8:00 AM – 8:00 PM'
-    - 'Thursday: 8:00 AM – 8:00 PM'
-    - 'Friday: 8:00 AM – 8:00 PM'
-    - 'Saturday: 8:00 AM – 8:00 PM'
-    - 'Sunday: 8:00 AM – 8:00 PM'
+    - 'Monday: 10:00 AM – 8:00 PM'
+    - 'Tuesday: 10:00 AM – 8:00 PM'
+    - 'Wednesday: 10:00 AM – 8:00 PM'
+    - 'Thursday: 10:00 AM – 8:00 PM'
+    - 'Friday: 10:00 AM – 8:00 PM'
+    - 'Saturday: 10:00 AM – 8:00 PM'
+    - 'Sunday: 10:00 AM – 8:00 PM'
+  hoursSource: https://turismo.guadalajara.gob.mx/lugares/mercado-san-juan-de-dios
 tags:
   - guadalajara
   - local market
-quickAnswer: >-
-  Mercado Libertad - San Juan de Dios is Guadalajara's huge three-level indoor
-  market in the San Juan de Dios neighbourhood, at the east end of Plaza
-  Tapatía, open daily from 8am to 8pm. Go up to the food level for birria and
-  tortas ahogadas, then browse the produce, sweets and crafts. Allow two to
-  three hours, and try a weekday morning if you'd rather skip the weekend
-  crowds.
+quickAnswer: Mercado Libertad - San Juan de Dios is Guadalajara's huge three-level indoor market in the San Juan de Dios neighbourhood, at the east end of Plaza Tapatía, open daily from 10am to 8pm. Go up to the food level for birria and tortas ahogadas, then browse the produce, sweets and crafts. Allow two to three hours, and try a weekday morning if you'd rather skip the weekend crowds.
 faq:
   - q: What are Mercado Libertad's opening hours?
-    a: >-
-      The market is open from 8am to 8pm every day of the week. It's a working
-      market, though, and some stalls close before the doors do. If you're
-      coming to shop, arrive well before evening.
+    a: The market is open from 10am to 8pm every day of the week. It's a working market, though, and some stalls close before the doors do. If you're coming to shop, arrive well before evening.
   - q: How do I get to Mercado San Juan de Dios?
-    a: >-
-      Take Line 2 of the metro to San Juan de Dios station, which is a short
-      walk away. From the Cathedral (near Guadalajara Centro station on Line 3),
-      you can walk east along Plaza Tapatía. The market is at the far end,
-      beside Calzada Independencia.
+    a: Take Line 2 of the metro to San Juan de Dios station, which is a short walk away. From the Cathedral (near Guadalajara Centro station on Line 3), you can walk east along Plaza Tapatía. The market is at the far end, beside Calzada Independencia.
   - q: What should I eat at the market?
-    a: >-
-      Go up to the middle floor, where the fondas are. Order birria with
-      consomé, a torta ahogada or pozole, and finish with jericalla. To drink,
-      try a cold tejuino or a fresh juice.
+    a: Go up to the middle floor, where the fondas are. Order birria with consomé, a torta ahogada or pozole, and finish with jericalla. To drink, try a cold tejuino or a fresh juice.
   - q: How long should I spend there?
-    a: >-
-      Allow two to three hours if you want to eat and walk all three floors. Add
-      another hour or two to see Hospicio Cabañas nearby, and stop at Plaza de
-      los Mariachis on the way out.
-  - q: 'Can I pay by card, and is bargaining OK?'
-    a: >-
-      Bring cash in pesos, including small bills and coins, because only some
-      stalls take cards. Polite bargaining is normal for crafts, leather and
-      clothing. Don't bargain at food stalls or for produce.
+    a: Allow two to three hours if you want to eat and walk all three floors. Add another hour or two to see Hospicio Cabañas nearby, and stop at Plaza de los Mariachis on the way out.
+  - q: Can I pay by card, and is bargaining OK?
+    a: Bring cash in pesos, including small bills and coins, because only some stalls take cards. Polite bargaining is normal for crafts, leather and clothing. Don't bargain at food stalls or for produce.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Three Floors Under a Concrete Roof
@@ -132,7 +106,7 @@ How you bargain depends on what you're buying:
 
 You'll hear "¡Pásele!" ("come in!") at every food stall. A smile and a "gracias" lets you keep walking. In the crowded aisles, keep your phone and wallet in a front pocket, and wear your backpack on your front.
 
-The doors are open 8am to 8pm every day. It's very much a working market, though, and some stalls start packing up before closing. The food level is at its best from late morning through the afternoon. Weekend afternoons draw the most local families, so a weekday morning usually means calmer aisles.
+The doors are open 10am to 8pm every day. It's very much a working market, though, and some stalls start packing up before closing. The food level is at its best from late morning through the afternoon. Weekend afternoons draw the most local families, so a weekday morning usually means calmer aisles.
 
 ## Getting There Along Plaza Tapatía
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: katong-sri-senpaga-vinayagar-temple
-srcHash: 'b8bcf999d59a'
+srcHash: 'd213037c63d8'
 title: 'Templo Sri Senpaga Vinayagar: guía de viaje de Katong (4,8★)'
 description: 'El templo Sri Senpaga Vinayagar, en Katong, es un santuario hindú en activo dedicado al Señor Ganesha, situado en Ceylon Road, cerca de Joo Chiat y de las calles de shophouses de East Coast. 4,8★ (2.107 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El templo Sri Senpaga Vinayagar, en Katong, es un santuario hindú en activo dedicado al Señor Ganesha, situado en Ceylon Road, cerca de Joo Chiat y de las calles de shophouses de East Coast. Abre a diario de 6:30 a 12:00 y de 18:30 a 21:00, y el mejor momento para contemplar el gopuram tallado sin aglomeraciones es una mañana entre semana, ya que los fines de semana hay mucha afluencia a partir de las 8:00. La entrada es gratuita; conviene reservar entre 30 y 45 minutos para visitar el santuario y el patio.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para ir?
     a: Las mañanas entre semana son más tranquilas. Los fines de semana hay mucha afluencia desde las 8:00 aproximadamente hasta el mediodía y de nuevo durante el horario de apertura de la tarde, así que conviene ir antes de las 8:00 para ver el santuario con más calma.
   - q: ¿Cómo se llega al templo?
-    a: Se encuentra en Ceylon Road, a poca distancia a pie de la estación de metro Eunos (MRT), en la línea East-West, y también hay varias paradas de autobús cerca, sobre Joo Chiat Road y East Coast Road.
+    a: Se encuentra en Ceylon Road, a menos de 10 minutos a pie de la estación de metro Marine Parade (MRT), en la línea Thomson-East Coast, y también hay varias paradas de autobús cerca, sobre Joo Chiat Road y East Coast Road.
   - q: ¿Qué hay que llevar puesto o hacer antes de entrar?
     a: Hay que vestir con recato, cubriendo hombros y rodillas, quitarse el calzado en la entrada y recorrer el santuario en sentido de las agujas del reloj.
 ---
@@ -28,7 +28,7 @@ Si se observan de cerca, las tallas se distinguen como escenas propias: Ganesha 
 
 ## Cómo llegar
 
-El templo está a poca distancia a pie de la estación de metro Eunos (línea East-West) y algo más lejos de Paya Lebar. También hay paradas de autobús a pocos minutos, sobre Joo Chiat Road y East Coast Road.
+El templo está a menos de 10 minutos a pie de la estación de metro Marine Parade (línea Thomson-East Coast). Desde Eunos o Paya Lebar, en la línea East-West, hay cerca de media hora a pie. También hay paradas de autobús a pocos minutos, sobre Joo Chiat Road y East Coast Road.
 
 Las manzanas de shophouses de Katong permiten sumar fácilmente esta visita a un paseo más amplio. Las fachadas peranakan de Joo Chiat, la zona gastronómica de East Coast Road y Roxy Square están lo bastante cerca como para visitarlas después de pasar la mañana en el templo.
 

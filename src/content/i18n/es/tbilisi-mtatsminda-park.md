@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-mtatsminda-park
-srcHash: '52f8136d239f'
+srcHash: 'af341bb2e4b9'
 title: 'Parque Mtatsminda: guía de viaje de Tiflis (4.6★)'
 description: En lo alto del monte Mtatsminda, por encima de los barrios de Sololaki y del casco antiguo de Tiflis, se encuentra el parque Mtatsminda, al que tradicionalmente se sube en el funicular que parte de la calle Daniel Chonkadze. Con una valoración de 4.6★ (26,740 reseñas), le contamos qué opinan los visitantes, cuál es el horario y algunos consejos útiles.
 quickAnswer: El parque Mtatsminda ocupa la cumbre del monte del mismo nombre, por encima de Sololaki y del casco antiguo de Tiflis, y la forma clásica de subir es el funicular que sale de la calle Daniel Chonkadze. Abre todos los días de 11:30am a 11pm. Como el horario varía a lo largo del año, conviene consultar la web oficial antes de ir. Cuente con 2–3 horas para subir, montar en algunas atracciones y disfrutar de las vistas.
@@ -64,7 +64,7 @@ El parque permanece abierto hasta las 11pm. No obstante, el horario cambia segú
 Mtatsminda encaja a la perfección en una jornada por el centro de Tiflis. Antes o después de la visita, puede plantearse:
 
 - **Las calles de Sololaki**, en los alrededores de la estación inferior, con sus balcones de madera tallada y sus portales pintados
-- **La avenida Rustaveli**, a poca distancia a pie, donde se encuentran el Museo Nacional de Georgia y la Ópera
+- **La avenida Rustaveli**, a unos 15 minutos a pie de la estación inferior, donde se encuentran el Museo Nacional de Georgia y la Ópera
 - **La cresta de Narikala**, a la que se sube en el teleférico que sale del parque Rike, para disfrutar de otra vista en altura, esta vez con Mtatsminda enfrente, y caminar hasta la estatua de la Madre de Georgia. La fortaleza está cerrada por restauración, sin fecha de reapertura anunciada a diciembre de 2026
 
 Si piensa montar en varias atracciones y comer, reserve 2–3 horas para la colina. Si solo le interesan el funicular, el Panteón y las vistas, le bastará con una hora aproximadamente.

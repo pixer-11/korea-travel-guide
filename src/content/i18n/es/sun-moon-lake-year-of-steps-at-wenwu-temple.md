@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo debería reservar para la visita?
     a: La mayoría de los visitantes dedica entre 45 minutos y una hora a subir la escalinata y recorrer los salones y las terrazas; más tiempo si te detienes con frecuencia para disfrutar de las vistas del lago.
   - q: ¿Qué más hay cerca?
-    a: El templo está justo sobre el circuito de bicicletas y la ruta del autobús lanzadera del lago, cerca de los restaurantes de la aldea de Shuishe y de los embarcaderos que se usan para cruzar el lago hacia el Templo Xuanguang y Ita Thao.
+    a: El templo está justo sobre el circuito de bicicletas y la ruta del autobús lanzadera del lago, cerca de los restaurantes de la aldea de Shuishe y de los embarcaderos que se usan para cruzar el lago hacia el Templo Xuanguang e Ita Thao.
 ---
 
 ## Por qué vale la pena subir hasta el Templo Wenwu

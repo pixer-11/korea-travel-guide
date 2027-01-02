@@ -3,7 +3,7 @@
 //
 // smartypants takes the mark in Touch 'n Go, Expo '92 and Summer of '69 for the start of
 // a quotation and curls it ‘. It also turns the opening double quote before a decade
-// into a closing one (the ”90s Kids” Europe Tour). Measured 2027-01-02 over every public
+// into a closing one (the ”90s Kids” Europe Tour), and before a sign (the ”++” on a menu). Measured 2027-01-02 over every public
 // body: some 160 places in English and Spanish, nearly all of them the Malaysian travel
 // card Touch ’n Go, and as many again in the other languages.
 //
@@ -29,7 +29,7 @@ export function fixElisions(text) {
   return text
     .replace(AND, '$1’')
     .replace(CUT, (whole, before, at) => (closesLater(text.slice(at + whole.length)) ? whole : `${before}’`))
-    .replace(/(^|[\s([（「『《])”(?=\d)/g, '$1“');
+    .replace(/(^|[\s([（「『《])”(?=[\d+$€£#%@])/g, '$1“');
 }
 
 export default function rehypeElisions() {

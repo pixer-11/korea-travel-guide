@@ -62,11 +62,11 @@ faq:
     a: It's a short drive from the Onion Creek greenbelt and South Austin's Slaughter Lane retail corridor; downtown Austin attractions are close enough to pair with an afternoon visit here.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 Most Austin attractions lean on the city's music or barbecue reputation. This one is built around soil, seed banks, and 284 acres of land, at a center that Lady Bird Johnson and Helen Hayes founded in 1982 to protect North America's native plants.
 
-That mission still shapes everything on site. The Wildflower Center isn't a manicured European-style garden with clipped hedges; it's an working research institution attached to the University of Texas, and the plantings are organized by what actually grows in this part of the state without irrigation.
+That mission still shapes everything on site. The Wildflower Center isn't a manicured European-style garden with clipped hedges; it's a working research institution attached to the University of Texas, and the plantings are organized by what actually grows in this part of the state without irrigation.
 
 ## Getting oriented at the entrance
 

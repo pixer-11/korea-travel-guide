@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuala-lumpur-izna-who-dat-girl-tour
-srcHash: '859d943d3c76'
+srcHash: '69eef70ffe33'
 title: 'Gira WHO DAT GIRL? de izna en Kuala Lumpur: fecha, entradas y recinto'
 description: La gira WHO DAT GIRL? de izna llega a Zepp Kuala Lumpur el 5 de diciembre de 2026. Es el debut en Malasia del grupo femenino de K-pop y la parada de Kuala Lumpur en su primera gira de conciertos.
 quickAnswer: La gira WHO DAT GIRL? de izna llega a Zepp Kuala Lumpur el 5 de diciembre de 2026. Con este concierto, el grupo femenino de K-pop debuta en Malasia, y es la fecha de Kuala Lumpur dentro de su primera gira. Las entradas y las zonas del recinto figuran en la página del concierto, dentro del calendario de eventos de Zepp Kuala Lumpur.

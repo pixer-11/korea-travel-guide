@@ -67,7 +67,7 @@ faq:
     a: No, the Jardin des Plantes behind the museum is a public park and free to enter on its own, separate from the museum's paid galleries. The museum's own botanical garden, the Jardin botanique Henri Gaussen, is inside the museum grounds.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -95,7 +95,7 @@ Locals use it for lunch breaks and afternoon walks, dotted with statues, ponds, 
 
 ## Getting there
 
-The museum sits at 35 Allées Jules Guesde, on the edge of central Toulouse near the Grand Rond roundabout. It's an easy walk from the Canal du Midi and the Basilique Saint-Sernin area if you're already sightseeing downtown.
+The museum sits at 35 Allées Jules Guesde, on the edge of central Toulouse near the Grand Rond roundabout. It's an easy walk from the Canal du Midi; from the Basilique Saint-Sernin area, allow a little over 20 minutes on foot through the centre.
 
 By metro, the closest station is Palais de Justice on Line B, about a 10-minute walk along the Allées. Several city bus lines also stop within a couple of minutes of the entrance. If you're driving, street parking nearby is limited on weekends, so a park-and-ride into the metro system is the easier bet.
 

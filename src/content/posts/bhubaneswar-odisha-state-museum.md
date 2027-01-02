@@ -23,22 +23,13 @@ gallery:
 place:
   id: ChIJk2xMtjenGToRLL1qb6ks-xU
   name: Odisha State Museum
-  address: 'Kalpana Square, BJB Nagar, Bhubaneswar, Odisha 751014, India'
+  address: Kalpana Square, BJB Nagar, Bhubaneswar, Odisha 751014, India
   rating: 4.5
   userRatingsTotal: 15765
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=1583908800181222700&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=1583908800181222700&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 20.256244199999998
   lng: 85.8409178
-  openingHours:
-    - 'Monday: Closed'
-    - 'Tuesday: 10:00 AM – 5:30 PM'
-    - 'Wednesday: 10:00 AM – 5:30 PM'
-    - 'Thursday: 10:00 AM – 5:30 PM'
-    - 'Friday: 10:00 AM – 5:30 PM'
-    - 'Saturday: 10:00 AM – 5:30 PM'
-    - 'Sunday: 10:00 AM – 5:30 PM'
   busyness:
     updated: 2026-09-10T00:00:00.000Z
     weekdayBusy:
@@ -58,43 +49,25 @@ place:
       - 15
       - 16
     venueId: ven_55782d736b366271314c4c526f54476e656a744d78326b4a496843
+  hoursOmitted: Published hours differ, see the guide
 tags:
   - bhubaneswar
   - museum
-quickAnswer: >-
-  Odisha State Museum in BJB Nagar, Bhubaneswar, holds palm-leaf manuscripts,
-  Buddhist and Jain stone sculpture, and a natural history wing across several
-  galleries. It's open 10am–5:30pm every day except Monday, and weekends run
-  busy from 10am to 5pm straight through, so a weekday morning is the calmer
-  choice. Budget 90 minutes to two hours to cover the main galleries without
-  rushing.
+quickAnswer: Odisha State Museum in BJB Nagar, Bhubaneswar, holds palm-leaf manuscripts, Buddhist and Jain stone sculpture, and a natural history wing across several galleries. It opens at 10am and closes on Mondays, on public holidays and, according to its own site, on the second and fourth Saturdays of the month. Weekends run busy from 10am to 5pm straight through, so a weekday morning is the calmer choice. Budget 90 minutes to two hours to cover the main galleries without rushing.
 faq:
   - q: What are the opening hours?
-    a: >-
-      10:00 AM to 5:30 PM every day except Monday, when the museum is closed
-      entirely.
+    a: The museum's own site gives 10:00 AM to 5:30 PM, with the ticket counter closing at 4:30 PM. It names Mondays, the second and fourth Saturdays of the month and public holidays as closing days. Odisha Tourism lists a 5:00 PM close and only Mondays and state holidays.
   - q: When is it least crowded?
-    a: >-
-      Weekday mornings are your best bet. Weekends are busy from 10am to 5pm
-      with no clear quiet window, so avoid Saturday and Sunday if you want a
-      relaxed pace.
+    a: Weekday mornings are your best bet. Weekends are busy from 10am to 5pm with no clear quiet window, so avoid Saturday and Sunday if you want a relaxed pace.
   - q: How long should I plan to spend inside?
-    a: >-
-      Around 90 minutes to two hours covers the archaeology, manuscript,
-      sculpture, and natural history sections without rushing.
+    a: Around 90 minutes to two hours covers the archaeology, manuscript, sculpture, and natural history sections without rushing.
   - q: How do I get there?
-    a: >-
-      The museum is at Kalpana Square in BJB Nagar. Autos from Bhubaneswar
-      railway station or the Old Town temple area are the simplest way in; it's
-      not directly on a major metro or rail line.
+    a: The museum is at Kalpana Square in BJB Nagar. Autos from Bhubaneswar railway station or the Old Town temple area are the simplest way in; it's not directly on a major metro or rail line.
   - q: Is it worth visiting if I'm short on time?
-    a: >-
-      Yes, especially for the palm-leaf manuscript gallery and Buddhist/Jain
-      stone sculpture, which are the strongest sections and don't take long to
-      see even on a tight schedule.
+    a: Yes, especially for the palm-leaf manuscript gallery and Buddhist/Jain stone sculpture, which are the strongest sections and don't take long to see even on a tight schedule.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-15'
+updatedDate: '2027-01-02'
 ---
 
 ## What's actually inside
@@ -105,7 +78,7 @@ A separate wing covers Odisha's tribal art, including Saura wall paintings and d
 
 ## Timing your visit around the crowds
 
-The museum is closed all day Monday, so plan around that if you're building a multi-stop itinerary. On weekends, foot traffic runs heavy from opening at 10am straight through to 5pm, with no real lull. If you want breathing room in the galleries, a weekday visit is the better bet since the weekend crush is consistent rather than concentrated at one peak hour.
+The museum is closed all day Monday, and its own site also names the second and fourth Saturdays of the month and public holidays, so plan around those if you're building a multi-stop itinerary. The ticket counter closes at 4:30pm. On weekends, foot traffic runs heavy from opening at 10am straight through to 5pm, with no real lull. If you want breathing room in the galleries, a weekday visit is the better bet since the weekend crush is consistent rather than concentrated at one peak hour.
 
 Arriving close to the 10am opening on a weekday still gives you the best shot at empty corridors before tour groups and student batches build up later in the day.
 

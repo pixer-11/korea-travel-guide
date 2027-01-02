@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: castellon-de-la-plana-castellon-marathon-half-marathon
-srcHash: '21ca8121dda2'
+srcHash: '373a5e8b70f7'
 title: 卡斯特利翁马拉松及半程马拉松：比赛日期、报名与赛道地点（卡斯特利翁德拉普拉纳）
 description: 卡斯特利翁马拉松与半程马拉松在卡斯特利翁德拉普拉纳分两个比赛日举行：半程马拉松的比赛日期为2027年1月31日（星期日），全程马拉松（Marató bp Castelló）与FACSA 10公里赛的比赛日期为2027年2月14日（星期日）。
 quickAnswer: 卡斯特利翁马拉松与半程马拉松在卡斯特利翁德拉普拉纳（Castellón de la Plana）分两个比赛日举行：半程马拉松的比赛日期为2027年1月31日（星期日），全程马拉松（Marató bp Castelló）与FACSA 10公里赛的比赛日期为2027年2月14日（星期日）。半程马拉松从里瓦尔塔公园（Parque Ribalta）出发，全程马拉松从比利亚雷亚尔大道（Avenida Vila-real）出发，两场比赛的终点都在里瓦尔塔公园。观众观赛无需门票，跑者须通过主办方报名参赛。

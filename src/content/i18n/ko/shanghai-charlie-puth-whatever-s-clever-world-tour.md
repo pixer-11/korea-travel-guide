@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: shanghai-charlie-puth-whatever-s-clever-world-tour
-srcHash: '3eebbf5ac21f'
+srcHash: '3c62578fa05d'
 title: '찰리 푸스 Whatever''s Clever! 월드 투어 상하이 공연: 일정·티켓·공연장 정보'
 description: 찰리 푸스의 Whatever's Clever! 월드 투어 상하이 공연 일정은 2026년 11월 1일이었으며, 이는 투어 전체의 마지막 날짜였습니다.
 quickAnswer: 찰리 푸스의 Whatever's Clever! 월드 투어는 2026년 11월 1일 상하이 공연을 마지막 일정으로 잡아 두었습니다. 중국 본토의 대형 콘서트 티켓은 공인된 중국 티켓 판매처를 통해 판매됩니다. 이런 공연은 대개 실명제로 운영되며, 티켓 한 장마다 구매자의 여권이나 신분증 정보가 연결됩니다.

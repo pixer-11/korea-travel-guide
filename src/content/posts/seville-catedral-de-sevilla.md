@@ -60,10 +60,10 @@ faq:
   - q: Do I need to book tickets in advance?
     a: It's strongly recommended. A timed-entry ticket bought online lets you skip the walk-up line, and this is one of Spain's most-visited attractions.
   - q: What else is nearby?
-    a: The Real Alcázar, Archivo de Indias, and Plaza de España are all within easy walking distance, making this area a natural full-day itinerary.
+    a: The Real Alcázar and the Archivo de Indias are right next door, and Plaza de España is about 20 minutes away on foot, which makes a natural full-day itinerary.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 You feel the scale before you understand it. Walking down Avenida de la Constitución, the cathedral's flying buttresses and pinnacles rise over the orange trees of the Patio de los Naranjos, and the sheer footprint of the building, officially the largest Gothic cathedral in the world by volume, makes the surrounding plaza feel small. Locals still call the bell tower "la Giralda," a name that gives away the building's real history: this was the minaret of the Almohad mosque that stood here before the Christian reconquest, and the cathedral that replaced it in the 15th century was built specifically, according to the chapter's own founding statement, so grand that "those who see it built will think we were mad."
 
@@ -79,7 +79,7 @@ Instead of stairs, the tower has a ramp, sloped switchbacks originally built so 
 
 ## Getting there
 
-The cathedral sits in the Casco Antiguo, right next to the Real Alcázar and a short walk from Plaza de España and the Archivo de Indias, so most visitors fold all three into one day in this part of the city. There's no metro stop directly beneath it, but the T1 tram stops at Archivo de Indias, right by the cathedral.
+The cathedral sits in the Casco Antiguo, right next to the Real Alcázar and the Archivo de Indias and about 20 minutes' walk from Plaza de España, so most visitors fold all three into one day in this part of the city. There's no metro stop directly beneath it, but the T1 tram stops at Archivo de Indias, right by the cathedral.
 
 If you're coming by regional or high-speed train, Santa Justa station is about a 25-minute walk or a short taxi ride.
 

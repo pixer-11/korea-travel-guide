@@ -119,7 +119,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/agra-taj-terrace": {
-  "hash": "c4f96fa14755",
+  "hash": "61679db8d584",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -5460,7 +5460,7 @@
   "at": "2026-08-15T03:32:34.975Z"
  },
  "es/penang-chew-jetty": {
-  "hash": "b318e87d19f4",
+  "hash": "b29075ee6abe",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -5579,7 +5579,7 @@
   "at": "2026-08-15T03:32:49.703Z"
  },
  "es/phuket-the-big-buddha-phuket": {
-  "hash": "916e3d653bc9",
+  "hash": "40c44ff599d8",
   "score": 1,
   "registerBreak": false,
   "worst": "aunque el lugar permanece abierto. La entrada suele ser gratuita, si bien las urnas de donación...",
@@ -6790,7 +6790,7 @@
   "at": "2026-08-15T03:38:03.266Z"
  },
  "es/taiping-taiping-lake-gardens": {
-  "hash": "b2ca80a9afc8",
+  "hash": "f730eccee2cc",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -12579,7 +12579,7 @@
   "at": "2026-08-15T03:03:52.925Z"
  },
  "ja/penang-chew-jetty": {
-  "hash": "5bc6a3427664",
+  "hash": "30566136059f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -13860,7 +13860,7 @@
   "at": "2026-08-15T03:10:29.878Z"
  },
  "ja/taiping-taiping-lake-gardens": {
-  "hash": "4280b7a8cf75",
+  "hash": "c6412797f8f0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -14504,7 +14504,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/agra-taj-terrace": {
-  "hash": "ab4a11e49f4b",
+  "hash": "860d692797c9",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -19733,7 +19733,7 @@
   "at": "2026-08-15T02:31:41.818Z"
  },
  "ko/penang-chew-jetty": {
-  "hash": "4ffb527341df",
+  "hash": "8b815adcfede",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -19859,7 +19859,7 @@
   "at": "2026-08-15T02:32:09.254Z"
  },
  "ko/phuket-the-big-buddha-phuket": {
-  "hash": "b4fed55a3912",
+  "hash": "c7df4f9adca5",
   "score": 1,
   "registerBreak": false,
   "worst": "공식 주소상 빅 부다는 무앙 푸켓 지구 카론에 속하지만, 실제로는 찰롱과 카타·카론 사이 언덕에 위치한 곳으로 생각하는 편이 더 이해하기 쉽습니다.",
@@ -20965,7 +20965,7 @@
   "at": "2026-08-15T02:39:41.572Z"
  },
  "ko/taiping-taiping-lake-gardens": {
-  "hash": "449705d0f281",
+  "hash": "6fb7c3c71a10",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -21525,7 +21525,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/aberdeen-aberdeen-promenade": {
-  "hash": "de1c50f1538a",
+  "hash": "6c9b719da0af",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -21616,7 +21616,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/agra-taj-terrace": {
-  "hash": "d51098f945e0",
+  "hash": "89ff80186812",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -21644,7 +21644,7 @@
   "at": "2026-11-25T08:09:18.210Z"
  },
  "zh/al-ain-al-ain-oasis": {
-  "hash": "d33eb1fed441",
+  "hash": "5dc1a43b0592",
   "score": 1,
   "registerBreak": false,
   "worst": "绿洲本身免费入场,但这是一处只能观赏、不能触碰的活跃农田,请务必沿标示步道行走",
@@ -21735,21 +21735,21 @@
   "at": "2026-08-15T03:41:32.106Z"
  },
  "zh/amalfi-coast-positano": {
-  "hash": "02c82d6e1516",
+  "hash": "b935568ae3d0",
   "score": 1,
   "registerBreak": false,
   "worst": "因此虽然物价较低,却并非首次到访的理想季节。",
   "at": "2026-08-15T03:41:35.941Z"
  },
  "zh/amalfi-coast-valle-delle-ferriere": {
-  "hash": "f1a012b3f907",
+  "hash": "8b067764bfb7",
   "score": 1,
   "registerBreak": false,
   "worst": "这是一种奇特而富有氛围感的组合——工业考古遗迹与丛林交织在一起：正是这种微气候带来的湿度",
   "at": "2026-11-29T07:55:47.158Z"
  },
  "zh/amalfi-coast-villa-rufolo": {
-  "hash": "93c1fb90706f",
+  "hash": "2870a27054dd",
   "score": 1,
   "registerBreak": false,
   "worst": "根据实际游客数据统计,无论工作日还是周末,上午9点到晚上8点之间通常是漫步花园最为清静的时段",
@@ -21805,7 +21805,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/ankara-ankara-castle": {
-  "hash": "1eb0fdee3390",
+  "hash": "ae90e4ba0f74",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -21826,7 +21826,7 @@
   "at": "2026-08-24T08:34:32.590Z"
  },
  "zh/ankara-trilye-restaurant": {
-  "hash": "c6c97877fed7",
+  "hash": "484db1449dc7",
   "score": 1,
   "registerBreak": false,
   "worst": "这里在超过3,000条评论中获得了4.5分的评分,显然不是什么新发现的小众餐厅",
@@ -21896,7 +21896,7 @@
   "at": "2026-09-13T08:25:11.344Z"
  },
  "zh/austin-museum-of-the-weird": {
-  "hash": "2873baf0fc4c",
+  "hash": "aa8e9a4bc274",
   "score": 1,
   "registerBreak": false,
   "worst": "这里一半是复古嘉年华怪咖秀，一半是猎奇珍藏柜，而它自己心知肚明，从不掩饰这一点。",
@@ -22043,7 +22043,7 @@
   "at": "2026-08-15T03:42:12.816Z"
  },
  "zh/bali-chai-of-the-tiger-indian-street-food": {
-  "hash": "02efea73320a",
+  "hash": "7656d8a776ad",
   "score": 1,
   "registerBreak": false,
   "worst": "凭借近800条评价获得的4.6分好评,它已经积累了一批忠实食客,却仍未像乌布那些名气更大的餐厅一样被过度追捧",
@@ -22085,7 +22085,7 @@
   "at": "2026-12-27T17:55:10.193Z"
  },
  "zh/bali-this-is-bali-balinese-food-desserts": {
-  "hash": "67cf7546219e",
+  "hash": "c16df88cba3f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -22141,7 +22141,7 @@
   "at": "2026-12-27T14:16:54.841Z"
  },
  "zh/bangkok-earth-house-restaurant-wine-bar": {
-  "hash": "6021dc65d24c",
+  "hash": "f5d264f10c26",
   "score": 1,
   "registerBreak": false,
   "worst": "而 Earth House 就藏身其中,仿佛一栋决定改行做餐厅的老宅。",
@@ -22169,7 +22169,7 @@
   "at": "2026-12-27T20:22:30.269Z"
  },
  "zh/bangkok-national-museum-bangkok": {
-  "hash": "e9d52ef05d0a",
+  "hash": "b8fcad97c661",
   "score": 1,
   "registerBreak": false,
   "worst": "由于各展馆分布在露天庭院之间,阴天上午或正午酷热稍退后前往会比旱季正午时段舒适得多。",
@@ -22239,7 +22239,7 @@
   "at": "2026-08-15T03:43:23.797Z"
  },
  "zh/bangkok-wat-arun-ratchawararam-ratchawaramahawihan": {
-  "hash": "2a4e96d80f48",
+  "hash": "0e3c5d7741aa",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -22288,14 +22288,14 @@
   "at": "2026-12-27T20:22:30.269Z"
  },
  "zh/barcelona-la-pedrera-casa-mila": {
-  "hash": "69139ac802fc",
+  "hash": "ab08069e82d0",
   "score": 1,
   "registerBreak": false,
   "worst": "人流数据显示，这些时段明显比正午清静许多",
   "at": "2026-11-02T17:39:50.801Z"
  },
  "zh/barcelona-la-rambla": {
-  "hash": "845f72e80432",
+  "hash": "2493753b020b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -22393,7 +22393,7 @@
   "at": "2026-08-16T11:04:50.590Z"
  },
  "zh/beijing-summer-palace": {
-  "hash": "3e1f1af6583e",
+  "hash": "225928115b02",
   "score": 1,
   "registerBreak": false,
   "worst": "这里是清代皇室以极大手笔打造的\"避世之地\"。",
@@ -22407,7 +22407,7 @@
   "at": "2026-08-15T03:44:56.085Z"
  },
  "zh/bengaluru-aquarium-paradise": {
-  "hash": "0a8360bde35e",
+  "hash": "a5528331652e",
   "score": 1,
   "registerBreak": false,
   "worst": "没有售票窗口，也没有精心设计的展览说明牌。它本质上是一家零售水族店——你在这里既是在挑选活体和器材，也是在欣赏它们",
@@ -22421,7 +22421,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/bengaluru-bengaluru-palace": {
-  "hash": "bda170dfd088",
+  "hash": "b1bfc35e3bc2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -22463,7 +22463,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/bhubaneswar-regional-museum-of-natural-history": {
-  "hash": "3337ca6fa7a1",
+  "hash": "2040a7e75ee4",
   "score": 1,
   "registerBreak": false,
   "worst": "布巴内斯瓦尔(Bhubaneswar)是一座建在寺庙之上的城市——林伽拉杰神庙...天际线——所以在寺庙巡礼的行程中安排一座自然历史博物馆",
@@ -22484,14 +22484,14 @@
   "at": "2026-08-15T03:45:01.278Z"
  },
  "zh/bilbao-guggenheim-museum-bilbao": {
-  "hash": "cdbc92cbcacd",
+  "hash": "bef8277f0278",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T05:01:38.088Z"
  },
  "zh/bilbao-itsasmuseum-bilbao": {
-  "hash": "1a984823f6ee",
+  "hash": "4c20d135a50e",
   "score": 1,
   "registerBreak": false,
   "worst": "人流规律显示,周末从开馆到闭馆的整个时段都很繁忙,如果你选择在周六或周日前往,不要期待傍晚人会变少。",
@@ -22512,7 +22512,7 @@
   "at": "2026-12-28T11:50:30.718Z"
  },
  "zh/bodrum-mausoleum-at-halicarnassus": {
-  "hash": "0cc76b064016",
+  "hash": "605b2c23e464",
   "score": 1,
   "registerBreak": false,
   "worst": "游客最容易犯的一个错误，就是抱着来看一座帕特农神庙规模的复原建筑的期待——不如带着...印象...来这里",
@@ -22568,7 +22568,7 @@
   "at": "2026-08-15T03:45:13.574Z"
  },
  "zh/boracay-willy-s-rock": {
-  "hash": "1f5cb632931e",
+  "hash": "1a975c8a3a86",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -22589,7 +22589,7 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/bordeaux-miroir-d-eau": {
-  "hash": "df3e28f37ad1",
+  "hash": "5f6ea45be80a",
   "score": 1,
   "registerBreak": false,
   "worst": "由于这里是露天公共场所且完全免费,没有门票,也没有关闭的闸门,但不同时段前来,体验会大不相同。",
@@ -22603,7 +22603,7 @@
   "at": "2026-08-15T10:42:42.602Z"
  },
  "zh/bordeaux-tour-pey-berland": {
-  "hash": "597ea8ac03c1",
+  "hash": "ff20af6d6536",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -22631,7 +22631,7 @@
   "at": "2026-08-15T03:45:33.570Z"
  },
  "zh/boston-boston-tea-party-ships-museum": {
-  "hash": "692658911592",
+  "hash": "8cd322adf176",
   "score": 1,
   "registerBreak": false,
   "worst": "由编辑审核、AI辅助完成。事实信息来自Google Places实时数据；图片均已获得授权或属公共领域。",
@@ -22645,7 +22645,7 @@
   "at": "2026-09-11T07:57:17.613Z"
  },
  "zh/bugis-bugis-street": {
-  "hash": "060020487430",
+  "hash": "57ebef15db2e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -22659,7 +22659,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/bukhara-ark-of-bukhara": {
-  "hash": "af07be751b28",
+  "hash": "a5dc4d5fa4be",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -22722,7 +22722,7 @@
   "at": "2026-08-15T03:45:56.633Z"
  },
  "zh/bursa-tophane-clock-tower": {
-  "hash": "49866bb2f20b",
+  "hash": "48a4433e34ce",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -22750,14 +22750,14 @@
   "at": "2026-08-15T03:45:57.252Z"
  },
  "zh/busan-gukje-market": {
-  "hash": "86c20e856bc8",
+  "hash": "5f99720a7e30",
   "score": 1,
   "registerBreak": false,
   "worst": "至少预留90分钟，若喜欢慢慢逛可再多留些时间。市场大致按区域分成几个板块",
   "at": "2026-08-15T03:46:11.117Z"
  },
  "zh/busan-haedong-yonggungsa-temple": {
-  "hash": "1ba90926add1",
+  "hash": "95358cd39e3b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -22820,21 +22820,21 @@
   "at": "2026-12-27T20:22:30.269Z"
  },
  "zh/cameron-highlands-cactus-valley": {
-  "hash": "c2ef2d005b55",
+  "hash": "fae7c42a5be0",
   "score": 1,
   "registerBreak": false,
   "worst": "给自己留出大约45分钟到1小时的时间，才能好好逛一遍。",
   "at": "2027-01-02T07:28:29.044Z"
  },
  "zh/cameron-highlands-mossy-forest": {
-  "hash": "0df28ac014ac",
+  "hash": "95e8a90d94fd",
   "score": 1,
   "registerBreak": false,
   "worst": "由于这里知名度高、游客量稳定,避开人群的实用方法不是找什么冷门时段,而是把握好时间。",
   "at": "2026-08-15T03:46:27.434Z"
  },
  "zh/can-tho-cai-rang-floating-market": {
-  "hash": "fa85c5fe3dd1",
+  "hash": "24a10f080c70",
   "score": 1,
   "registerBreak": false,
   "worst": "这其实是在\"人少\"和\"看到真实交易\"之间做取舍。",
@@ -22848,7 +22848,7 @@
   "at": "2026-08-15T03:46:25.466Z"
  },
  "zh/cannes-vue-depuis-le-suquet": {
-  "hash": "74e9a6698bee",
+  "hash": "c542873854e4",
   "score": 1,
   "registerBreak": false,
   "worst": "苏凯的景色则不同——你是在*俯视*整座城市——从老城区最高点出发,越过...望向海湾对面的莱兰群岛",
@@ -22862,7 +22862,7 @@
   "at": "2026-08-15T03:46:29.610Z"
  },
  "zh/cappadocia-pigeon-valley": {
-  "hash": "77b2b656782a",
+  "hash": "73971d317c1b",
   "score": 1,
   "registerBreak": false,
   "worst": "这里在近19,500条点评中获得4.6分的评分,早已是热门游览路线",
@@ -22897,14 +22897,14 @@
   "at": "2026-08-15T03:46:34.950Z"
  },
  "zh/cebu-fort-san-pedro": {
-  "hash": "679952eaf29e",
+  "hash": "a5f15e5caf97",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T11:46:09.737Z"
  },
  "zh/cebu-sirao-garden": {
-  "hash": "ec075b872ce0",
+  "hash": "3ac0c6dc8adf",
   "score": 1,
   "registerBreak": false,
   "worst": "这里之所以得名\"小阿姆斯特丹\",是因为一垄垄鸡冠花、万寿菊和向日葵沿着山坡的地势蜿蜒铺开",
@@ -22967,14 +22967,14 @@
   "at": "2026-08-16T11:05:00.869Z"
  },
  "zh/chennai-government-museum-chennai": {
-  "hash": "c2db5637ce85",
+  "hash": "1821a02a9dc5",
   "score": 1,
   "registerBreak": false,
   "worst": "这里并非小众冷门景点,应该做好与人流共处的心理准备,而非指望完全避开。",
   "at": "2026-08-15T03:46:58.750Z"
  },
  "zh/chennai-snow-kingdom": {
-  "hash": "cb43c103e5ac",
+  "hash": "a156b7ac784f",
   "score": 1,
   "registerBreak": false,
   "worst": "考虑到它多年来在数以千计游客中始终保持的良好口碑,值得把它当作东海岸路一日游中的真正亮点",
@@ -22995,7 +22995,7 @@
   "at": "2026-08-15T03:46:51.826Z"
  },
  "zh/chiang-mai-garden-to-table-chiangmai": {
-  "hash": "20fe1af4b21d",
+  "hash": "656da5f3f482",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -23030,7 +23030,7 @@
   "at": "2026-08-15T06:48:14.573Z"
  },
  "zh/chiang-mai-wat-phra-singh-woramahawihan": {
-  "hash": "0263370406e9",
+  "hash": "281623ef54d3",
   "score": 1,
   "registerBreak": false,
   "worst": "由于这里确实人气很高,而非鲜为人知的清静之地,一开门就前来是让你独享庭院静谧的最佳办法。",
@@ -23121,7 +23121,7 @@
   "at": "2026-09-16T12:39:33.013Z"
  },
  "zh/chicago-360-chicago": {
-  "hash": "22a2373e1643",
+  "hash": "e1d1e08e4d40",
   "score": 1,
   "registerBreak": false,
   "worst": "一趟快速加压的攀升,还没等你完全反应过来已经离开了地面,就已置身94层",
@@ -23135,7 +23135,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/chicago-cloud-gate": {
-  "hash": "0817f511e509",
+  "hash": "12760773d55a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -23177,7 +23177,7 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "zh/chinatown-chinatown-heritage-centre": {
-  "hash": "8886cac616d9",
+  "hash": "571103c96798",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -23261,7 +23261,7 @@
   "at": "2026-08-26T08:30:35.958Z"
  },
  "zh/colmar-la-petite-venise": {
-  "hash": "9507ab62abca",
+  "hash": "8aa91b16e98a",
   "score": 1,
   "registerBreak": false,
   "worst": "眼前的景致让人明白,为何19世纪的画家、乃至后来的迪士尼动画师,都被传说曾从科尔马老城汲取灵感。",
@@ -23338,14 +23338,14 @@
   "at": "2026-08-15T03:48:50.066Z"
  },
  "zh/damyang-dodamsambong-peaks": {
-  "hash": "8edd79e3ce3f",
+  "hash": "2c0b0dc1afe6",
   "score": 1,
   "registerBreak": false,
   "worst": "景点每天开放,时间为上午9点至下午6点,根据公示信息,一周内没有变化。",
   "at": "2026-08-15T03:48:51.668Z"
  },
  "zh/damyang-juknokwon": {
-  "hash": "cf82130c14c4",
+  "hash": "f352ae3a3245",
   "score": 1,
   "registerBreak": false,
   "worst": "银行卡和移动支付(像T-money这类韩式交通卡在潭阳的景点都被广泛接受)都可以正常使用",
@@ -23422,7 +23422,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/dubai-marina-dubai-marina-walk": {
-  "hash": "6098bd7e1f8f",
+  "hash": "ffce1513ab36",
   "score": 1,
   "registerBreak": false,
   "worst": "亲身站在码头区(Marina),你会先感受到它的规模，之后才慢慢理解它。",
@@ -23478,14 +23478,14 @@
   "at": "2026-08-15T03:50:16.139Z"
  },
  "zh/florence-basilica-of-santa-croce-in-florence": {
-  "hash": "f680c1cc79d3",
+  "hash": "29f1f80ec62f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T20:22:30.269Z"
  },
  "zh/florence-cathedral-of-santa-maria-del-fiore": {
-  "hash": "fca4c7e22836",
+  "hash": "36729bd5ebf3",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -23499,14 +23499,14 @@
   "at": "2026-12-27T20:22:30.269Z"
  },
  "zh/florence-palazzo-vecchio": {
-  "hash": "7c19cbce4a05",
+  "hash": "a74981471862",
   "score": 1,
   "registerBreak": false,
   "worst": "塔身偏离中轴、并不对称——这在现代建筑师眼中绝不会被允许。",
   "at": "2026-08-15T03:50:37.431Z"
  },
  "zh/florence-uffizi-galleries": {
-  "hash": "b64d1ec906d4",
+  "hash": "f81a3a23062a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -23534,7 +23534,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/fukuoka-dazaifu-tenmangu-shrine": {
-  "hash": "5ce3daef583f",
+  "hash": "22034489b179",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -23548,7 +23548,7 @@
   "at": "2026-08-15T03:50:22.001Z"
  },
  "zh/fukuoka-ohori-park": {
-  "hash": "a79a192db61f",
+  "hash": "52af0439c537",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -23632,7 +23632,7 @@
   "at": "2026-08-15T10:45:03.647Z"
  },
  "zh/genoa-royal-palace-museum": {
-  "hash": "0063fbc8fb48",
+  "hash": "195a265c1427",
   "score": 1,
   "registerBreak": false,
   "worst": "天花板上绘满了寓意画,厚重得几乎要坠落;门框上雕满了忍冬叶纹饰,层层叠叠。",
@@ -23667,14 +23667,14 @@
   "at": "2026-09-19T07:57:34.446Z"
  },
  "zh/goa-fort-aguada": {
-  "hash": "cfa26b8f915f",
+  "hash": "38369aa35a0b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T11:50:30.718Z"
  },
  "zh/goa-naval-aviation-museum": {
-  "hash": "2257ca2e81e6",
+  "hash": "747ae91363b6",
   "score": 1,
   "registerBreak": false,
   "worst": "不妨把这里和瓦斯科达伽马或达布利姆一带的行程结合起来,而不是单独从北果阿出发,安排成一次半日游。",
@@ -23695,7 +23695,7 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/granada-alhambra": {
-  "hash": "f142190d1eab",
+  "hash": "f6b6dcd1e70d",
   "score": 1,
   "registerBreak": false,
   "worst": "入场时间严格按照票上印制的半小时时段执行,守卫会认真核实。",
@@ -23730,7 +23730,7 @@
   "at": "2026-08-15T12:03:22.763Z"
  },
  "zh/guangzhou-chen-clan-ancestral-hall": {
-  "hash": "9812ead205f0",
+  "hash": "9cf24538ea82",
   "score": 1,
   "registerBreak": false,
   "worst": "不至于等到日头升高、光线变得又高又平。",
@@ -23744,7 +23744,7 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "zh/guangzhou-guangzhou-restaurant": {
-  "hash": "1173e4687e10",
+  "hash": "27076a404768",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -23758,7 +23758,7 @@
   "at": "2026-08-15T03:51:53.068Z"
  },
  "zh/guilin-reed-flute-cave": {
-  "hash": "b44531cf7152",
+  "hash": "2eff3c89199f",
   "score": 1,
   "registerBreak": false,
   "worst": "由于这里纯粹是观光景点而非当地人的日常去处,本地人并不常来,但相比桂林的漓江游船和几个热门观景点...",
@@ -23779,7 +23779,7 @@
   "at": "2026-12-28T11:46:09.737Z"
  },
  "zh/gyeongju-history": {
-  "hash": "4814cea0bd43",
+  "hash": "348672446f9c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -23835,7 +23835,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/hangzhou-leifeng-pagoda": {
-  "hash": "938cf3004a2d",
+  "hash": "5474ccf6c874",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -23856,14 +23856,14 @@
   "at": "2026-12-28T07:51:21.174Z"
  },
  "zh/hangzhou-xixi-national-wetland-park": {
-  "hash": "b4b0b18d7e49",
+  "hash": "2d2f6373ad67",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/hangzhou-zhejiang-art-museum": {
-  "hash": "6664781b3cf4",
+  "hash": "0931cc2a5673",
   "score": 0,
   "registerBreak": false,
   "worst": "",
@@ -23898,7 +23898,7 @@
   "at": "2026-12-28T07:40:28.727Z"
  },
  "zh/harbin-jile-temple": {
-  "hash": "433e7fbb67e8",
+  "hash": "8cd4860914b5",
   "score": 1,
   "registerBreak": false,
   "worst": "由于极乐寺在哈尔滨的景点中属于较为小众的存在，即便是正午时分，你也很少会遇到人潮拥挤的情况。",
@@ -23926,7 +23926,7 @@
   "at": "2026-12-27T03:14:35.601Z"
  },
  "zh/hiroshima-itsukushima-jinja": {
-  "hash": "631c867411c6",
+  "hash": "689150c38058",
   "score": 1,
   "registerBreak": false,
   "worst": "这两种景象都值得一看,而且看起来完全是两个不同的地方。",
@@ -23940,7 +23940,7 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/hiroshima-peace-memorial-park-hiroshima": {
-  "hash": "4b72b56cb6b4",
+  "hash": "2e8fb1ab3ab8",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -23982,7 +23982,7 @@
   "at": "2026-08-15T10:46:01.789Z"
  },
  "zh/ho-chi-minh-city-war-remnants-museum": {
-  "hash": "3648739ea450",
+  "hash": "81d33022796c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -23996,14 +23996,14 @@
   "at": "2026-12-27T02:50:00.336Z"
  },
  "zh/hoi-an-hoi-an-night-market": {
-  "hash": "bcbfc5c13330",
+  "hash": "0d380564d0db",
   "score": 1,
   "registerBreak": false,
   "worst": "至于会安招牌的姜黄面——高楼面(cao lầu,配猪肉和酥脆面包丁),更多是在市场旁边的坐堂小店里才能吃到",
   "at": "2026-08-15T03:53:43.627Z"
  },
  "zh/hoi-an-japanese-bridge": {
-  "hash": "294e07d19652",
+  "hash": "41ef1f1670d2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -24052,21 +24052,21 @@
   "at": "2026-08-15T03:54:04.850Z"
  },
  "zh/hong-kong-hong-kong-park": {
-  "hash": "7093140c8e17",
+  "hash": "68efa8fefd26",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T20:22:30.269Z"
  },
  "zh/hong-kong-nan-lian-garden": {
-  "hash": "a62c9a8df893",
+  "hash": "a2595702b753",
   "score": 1,
   "registerBreak": false,
   "worst": "10am–6pm这段时间是人最多的时候。",
   "at": "2026-08-15T03:54:06.461Z"
  },
  "zh/hong-kong-po-lin-monastery": {
-  "hash": "2519663c3c5e",
+  "hash": "1ae6614f71a0",
   "score": 1,
   "registerBreak": false,
   "worst": "鉴于这里游客众多,与其奢望找到一处并不存在的清静角落,不如把重点放在时间安排上,这才是更明智的做法。",
@@ -24108,14 +24108,14 @@
   "at": "2026-08-15T03:54:44.929Z"
  },
  "zh/hua-hin-khao-hin-lek-fai": {
-  "hash": "e3993e6aa970",
+  "hash": "cedc4ec0b9e2",
   "score": 1,
   "registerBreak": false,
   "worst": "据了解没有门票,也不用应付售票窗口——你只需驾车、骑行或步行上去,找个属于自己的位置。",
   "at": "2026-08-15T03:54:49.998Z"
  },
  "zh/hualien-hualien-cultural-and-creative-industries-park": {
-  "hash": "dc8b27db57a5",
+  "hash": "616a7b470aac",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -24143,7 +24143,7 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "zh/hue-phinholic": {
-  "hash": "5a90ab3e3b87",
+  "hash": "e7aa812485c3",
   "score": 1,
   "registerBreak": false,
   "worst": "这类饮品是此类咖啡馆的典型代表，值得点名尝试。",
@@ -24171,7 +24171,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/hyderabad-golconda-fort": {
-  "hash": "7df246b0b251",
+  "hash": "22086b34f9d5",
   "score": 1,
   "registerBreak": false,
   "worst": "由于这些王陵正是该王朝历代君主的安葬之所,非常适合与戈尔康达堡一同游览。",
@@ -24185,7 +24185,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/ibiza-cova-de-can-marca": {
-  "hash": "31686e06e7bd",
+  "hash": "943f2f723522",
   "score": 1,
   "registerBreak": false,
   "worst": "这里并非那种打磨得过于精致、人工感十足的观光洞穴,而是一处真正意义上的昔日走私者藏身之所",
@@ -24248,7 +24248,7 @@
   "at": "2026-08-15T03:55:37.455Z"
  },
  "zh/incheon-songdo-central-park": {
-  "hash": "b2b61bf2127b",
+  "hash": "4d37e91e81dd",
   "score": 1,
   "registerBreak": false,
   "worst": "鉴于该公园在超过6000条点评中获得4.5星的好评,最好将其作为松岛半日游的核心景点,搭配更广泛的松岛行程",
@@ -24290,7 +24290,7 @@
   "at": "2026-08-15T09:17:37.261Z"
  },
  "zh/istanbul-grand-bazaar": {
-  "hash": "06fce6a240d3",
+  "hash": "1644ac2dd05d",
   "score": 1,
   "registerBreak": false,
   "worst": "游客最容易犯的一个错误,就是试图一次性逛完整个大巴扎;当地人更把它当作一个街区,而非景点",
@@ -24311,7 +24311,7 @@
   "at": "2026-08-15T10:47:03.981Z"
  },
  "zh/istanbul-topkapi-palace-museum": {
-  "hash": "5b530aeeb9da",
+  "hash": "84eff2746897",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -24332,14 +24332,14 @@
   "at": "2026-08-15T03:56:28.671Z"
  },
  "zh/izmir-clock-tower-of-izmir": {
-  "hash": "e9bf21d7bc7c",
+  "hash": "40e6198c22b2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T11:46:09.737Z"
  },
  "zh/jaipur-albert-hall-museum": {
-  "hash": "2574b68b3d41",
+  "hash": "13fb47b66932",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -24402,7 +24402,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/jeju-hallim-park": {
-  "hash": "8193cdab62f5",
+  "hash": "0f4c433a1f67",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -24423,7 +24423,7 @@
   "at": "2026-08-15T06:54:55.304Z"
  },
  "zh/jeju-seongsan-ilchulbong": {
-  "hash": "9b266e5a8d4b",
+  "hash": "6990bdc673ce",
   "score": 1,
   "registerBreak": false,
   "worst": "由于岛屿东部这一带景点密集,彼此车程仅需15-20分钟,许多游客会选择租车,把整个东海岸串联成一日游行程。",
@@ -24458,7 +24458,7 @@
   "at": "2026-08-15T12:04:56.899Z"
  },
  "zh/jeonju-jeonju-hanok-village-restaurant-jeonju-is-jeonju": {
-  "hash": "a07ae2fd4cb3",
+  "hash": "d2eed9bf1b11",
   "score": 1,
   "registerBreak": false,
   "worst": "村内的餐厅都在极力强化这种身份认同,而这正是游客所期望的——你不用四处寻找\"地道\",因为你已经被地道所包围。",
@@ -24500,14 +24500,14 @@
   "at": "2026-09-18T08:05:01.287Z"
  },
  "zh/jiufen-jiufen-old-street": {
-  "hash": "2e75cdd4f856",
+  "hash": "c2fb518bb368",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T11:46:09.737Z"
  },
  "zh/johor-bahru-johor-zoo": {
-  "hash": "0a1f47b479e2",
+  "hash": "32c1e6b1d0a6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -24577,14 +24577,14 @@
   "at": "2026-08-15T03:58:36.199Z"
  },
  "zh/kampong-glam-kampong-glam-cafe": {
-  "hash": "0067b0c96754",
+  "hash": "43c10e5e40e6",
   "score": 1,
   "registerBreak": false,
   "worst": "新加坡属热带气候,正午时段(大约上午11点到下午3点)天气炎热,户外座位可能会比较闷热,如果咖啡馆设有露天座位,建议将这一点纳入行程安排考虑。",
   "at": "2026-08-15T03:58:34.330Z"
  },
  "zh/kampong-glam-sultan-mosque": {
-  "hash": "beaa26d94d4b",
+  "hash": "ddfdb9157ba4",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -24633,7 +24633,7 @@
   "at": "2026-08-15T03:58:59.560Z"
  },
  "zh/kaohsiung-kaohsiung-central-park": {
-  "hash": "d3f1da902f65",
+  "hash": "724f6d0be40c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -24829,7 +24829,7 @@
   "at": "2026-08-15T03:59:46.042Z"
  },
  "zh/kota-kinabalu-tanjung-aru-beach": {
-  "hash": "869c3f5b4fac",
+  "hash": "b171ef35febb",
   "score": 1,
   "registerBreak": false,
   "worst": "因此非常适合作为往返机场途中的顺路一站。",
@@ -24843,28 +24843,28 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "zh/krabi-kodam-kitchen-branch-1": {
-  "hash": "6c02920b652a",
+  "hash": "e8435ccdf0a2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:41:24.773Z"
  },
  "zh/krabi-railay-beach": {
-  "hash": "6f6f2eb69e4e",
+  "hash": "57a06230ce87",
   "score": 1,
   "registerBreak": false,
   "worst": "凭借近5000条评论中4.4分的评分,这里是甲米府内评价最为稳定优异的景点之一",
   "at": "2026-08-15T03:59:56.557Z"
  },
  "zh/krabi-wat-kaew-korawaram": {
-  "hash": "f9ee5cba6ec8",
+  "hash": "b6911c95e13b",
   "score": 1,
   "registerBreak": false,
   "worst": "游客最常犯的错误,就是只把山顶的佛像当作拍照背景,却忽略了戒堂本身——殿内的壁画以及这座仍在使用中的宗教场所所散发的氛围",
   "at": "2026-08-15T03:59:58.053Z"
  },
  "zh/krabi-wat-tham-suea": {
-  "hash": "ffe5e974a3be",
+  "hash": "6190b59bff1e",
   "score": 1,
   "registerBreak": false,
   "worst": "凭借近14,000条评论中4.6分的高评价,这里已牢牢确立为该地区必游景点之一",
@@ -24913,7 +24913,7 @@
   "at": "2026-08-15T06:56:01.253Z"
  },
  "zh/kuching-kubah-national-park": {
-  "hash": "8a6b660882cb",
+  "hash": "8ea238210e2f",
   "score": 1,
   "registerBreak": false,
   "worst": "由于这里并非当地人日常光顾的场所,更像是一处知名的一日游目的地,你不会看到常客成群",
@@ -24927,21 +24927,21 @@
   "at": "2026-08-15T04:00:34.172Z"
  },
  "zh/kumamoto-kato-shrine": {
-  "hash": "90c588b04c65",
+  "hash": "66a4c7c11136",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/kyoto-arashiyama-bamboo-forest": {
-  "hash": "71a8180bcd36",
+  "hash": "051c47d510fe",
   "score": 1,
   "registerBreak": false,
   "worst": "它的评分高达4.4分,评价数超过23,000条,这既反映了它的视觉冲击力,也说明即便人多拥挤,它依然能持续带来良好的体验。",
   "at": "2026-08-15T04:00:34.487Z"
  },
  "zh/kyoto-fushimi-inari-taisha": {
-  "hash": "fba356c54360",
+  "hash": "0724f8e80c92",
   "score": 1,
   "registerBreak": false,
   "worst": "吸引每年近9万条评论及数百万游客的,不仅仅是它的历史,更是千本鸟居——数千座朱红色鸟居沿山坡紧密排列而成的长廊,极具视觉冲击力。",
@@ -24962,7 +24962,7 @@
   "at": "2026-08-15T12:05:17.672Z"
  },
  "zh/kyoto-kinkaku-ji": {
-  "hash": "2d2d10268265",
+  "hash": "880ef2328052",
   "score": 1,
   "registerBreak": false,
   "worst": "票券采用木质护身符的形式,兼具纪念品功能——以往一般无需提前在线预订",
@@ -25053,7 +25053,7 @@
   "at": "2026-08-15T04:00:52.104Z"
  },
  "zh/las-vegas-the-mob-museum": {
-  "hash": "e315be612d70",
+  "hash": "139a68553348",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25081,14 +25081,14 @@
   "at": "2026-08-15T04:01:24.759Z"
  },
  "zh/little-india-veera-flavours": {
-  "hash": "70c4c6ec79d4",
+  "hash": "6a988350bfcb",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:41:24.773Z"
  },
  "zh/lombok-bukit-merese": {
-  "hash": "650ba1b24224",
+  "hash": "2fafc6d3b729",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25102,7 +25102,7 @@
   "at": "2026-08-15T06:57:06.532Z"
  },
  "zh/lombok-sendang-gile-waterfall": {
-  "hash": "3db57b30b125",
+  "hash": "02fc46de6009",
   "score": 1,
   "registerBreak": false,
   "worst": "从售票口出发,一段铺设石阶但坡度较陡的步道会向下延伸约15-20分钟,穿过丛林抵达仙当吉勒瀑布",
@@ -25221,14 +25221,14 @@
   "at": "2026-08-15T10:49:27.561Z"
  },
  "zh/los-angeles-urth-caffe": {
-  "hash": "5433365350bd",
+  "hash": "8f53fca54b16",
   "score": 1,
   "registerBreak": false,
   "worst": "是那种照片拍出来比实物还美、可实际吃起来又同样出色的地方",
   "at": "2026-08-15T09:19:58.947Z"
  },
  "zh/los-angeles-wilmington-waterfront-park": {
-  "hash": "556bb69d6e1b",
+  "hash": "912844f75999",
   "score": 1,
   "registerBreak": false,
   "worst": "结果既奇特又确实值得一看:修剪整齐的草坪、一座弯曲的人行天桥,背景却是地平线上的油罐和起重机。",
@@ -25256,14 +25256,14 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/lyon-carmelo": {
-  "hash": "fc9f44a4daaa",
+  "hash": "6c0098947b87",
   "score": 1,
   "registerBreak": false,
   "worst": "游客最常犯的一个错误,就是把这里当成穿梭于旧里昂和Presqu'île半岛购物区之间时随便吃一口的地方",
   "at": "2026-08-15T04:02:11.763Z"
  },
  "zh/lyon-jardin-des-curiosites": {
-  "hash": "e70fbd3ee25d",
+  "hash": "73d15d70901b",
   "score": 1,
   "registerBreak": false,
   "worst": "如果想让花园显得更清静一些，建议选工作日的上午前来。",
@@ -25326,14 +25326,14 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/lyon-temple-du-change": {
-  "hash": "770ec4d873e6",
+  "hash": "f4d55e48c16c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/lyon-vieux-lyon": {
-  "hash": "cc9196c0e04b",
+  "hash": "934ffed52c19",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25424,7 +25424,7 @@
   "at": "2026-12-28T11:50:30.718Z"
  },
  "zh/malaga-jardin-botanico-historico-la-concepcion": {
-  "hash": "2e660a271224",
+  "hash": "608f0f98ceba",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25452,7 +25452,7 @@
   "at": "2026-08-16T11:06:23.952Z"
  },
  "zh/manila-fort-santiago": {
-  "hash": "897824e37d28",
+  "hash": "b94108252db0",
   "score": 1,
   "registerBreak": false,
   "worst": "这一简单却真正动人的细节,让抽象的历史课变成了你可以亲自用脚步追寻的实在体验。",
@@ -25529,7 +25529,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/medan-tjong-a-fie-mansion": {
-  "hash": "7f04ca28b2c9",
+  "hash": "588672828144",
   "score": 1,
   "registerBreak": false,
   "worst": "尤其是在早下午时段前往,正好能避开大宅参观的高峰时段。",
@@ -25662,14 +25662,14 @@
   "at": "2026-08-16T11:06:49.886Z"
  },
  "zh/mount-bromo-bromo-tengger-semeru-national-park": {
-  "hash": "c9dc188441b1",
+  "hash": "2a7afce0eda9",
   "score": 1,
   "registerBreak": false,
   "worst": "入园靠的是门票,而不是一道定时开关的大门:国家公园门票会在通往景区的道路检查站核验",
   "at": "2026-08-15T04:04:39.025Z"
  },
  "zh/mount-bromo-sea-of-sand-bromo": {
-  "hash": "d9c2faeb4329",
+  "hash": "d99064aeb722",
   "score": 1,
   "registerBreak": false,
   "worst": "从观景台、穿越沙地到攀登火山口，整个行程从民宿出发再返回，通常需要4到6个小时。",
@@ -25711,7 +25711,7 @@
   "at": "2026-08-16T11:06:54.586Z"
  },
  "zh/mumbai-leopold-cafe": {
-  "hash": "6a723e08d30c",
+  "hash": "42f03a6cf9c5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25788,7 +25788,7 @@
   "at": "2026-08-15T04:05:32.140Z"
  },
  "zh/naples-museo-archeologico-nazionale-di-napoli": {
-  "hash": "18e50f3a05a9",
+  "hash": "82a168542259",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25830,14 +25830,14 @@
   "at": "2026-08-15T10:51:25.606Z"
  },
  "zh/nara-todai-ji": {
-  "hash": "3290bf313a31",
+  "hash": "643796df2fbc",
   "score": 1,
   "registerBreak": false,
   "worst": "这项工程壮举据说曾使当时日本的经济承受巨大压力。",
   "at": "2026-08-15T04:05:39.925Z"
  },
  "zh/nara-yoshikien-garden": {
-  "hash": "191c42c65e8c",
+  "hash": "90a763f5ef50",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25865,7 +25865,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/new-delhi-india-gate": {
-  "hash": "5851ae329b67",
+  "hash": "39f63200bb66",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25893,7 +25893,7 @@
   "at": "2026-08-15T07:00:01.389Z"
  },
  "zh/new-orleans-cafe-du-monde": {
-  "hash": "e25281cce79b",
+  "hash": "a79d8a2bd351",
   "score": 1,
   "registerBreak": false,
   "worst": "最聪明的做法是把排队等待也当作体验的一部分,而不是想办法避开它",
@@ -25928,14 +25928,14 @@
   "at": "2026-08-15T04:06:12.904Z"
  },
  "zh/new-orleans-longue-vue-house-and-gardens": {
-  "hash": "b86bc9554213",
+  "hash": "48bbd7404613",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/new-orleans-mardi-gras-world": {
-  "hash": "9e21c25badbf",
+  "hash": "c601d8f38092",
   "score": 1,
   "registerBreak": false,
   "worst": "你不必非得在嘉年华(Carnival)季节到访新奥尔良,才能真正理解狂欢节(Mardi Gras)是什么样子——只要走进",
@@ -26012,14 +26012,14 @@
   "at": "2026-08-15T04:06:54.636Z"
  },
  "zh/new-york-american-museum-of-natural-history": {
-  "hash": "0a024caae43b",
+  "hash": "49ee7741c459",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/new-york-balthazar": {
-  "hash": "21568bef5bdf",
+  "hash": "65ead354c3af",
   "score": 1,
   "registerBreak": false,
   "worst": "如果穿着运动短裤和球鞋出现在皮质卡座和烛光映衬下,难免会显得格格不入",
@@ -26040,7 +26040,7 @@
   "at": "2026-08-15T10:51:45.675Z"
  },
  "zh/new-york-chelsea-market": {
-  "hash": "ebc9fc4642f1",
+  "hash": "27dc72df4575",
   "score": 1,
   "registerBreak": false,
   "worst": "由于一周内各天的人流规律相当稳定,真正的变量不在于星期几,而在于具体时段。",
@@ -26110,7 +26110,7 @@
   "at": "2026-12-27T20:22:30.269Z"
  },
  "zh/new-york-the-metropolitan-museum-of-art": {
-  "hash": "6fb8a3d39843",
+  "hash": "0f7c38351289",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -26145,7 +26145,7 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "zh/nice-cascade-du-chateau": {
-  "hash": "63a1bfb36046",
+  "hash": "51d6898ca0b8",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -26159,14 +26159,14 @@
   "at": "2026-09-04T10:57:03.515Z"
  },
  "zh/nice-parc-ph-nix": {
-  "hash": "f7b84cf15c6c",
+  "hash": "fc834e52894a",
   "score": 1,
   "registerBreak": false,
   "worst": "大多数第一次来的游客常犯的错误,是把这里单纯当作沙滩时光之间的\"快速动物园打卡点\"",
   "at": "2026-08-15T04:08:05.807Z"
  },
  "zh/nice-place-massena": {
-  "hash": "c802f8227ea2",
+  "hash": "9fd40ef632dd",
   "score": 1,
   "registerBreak": false,
   "worst": "如果你想拍到没有一百个路人入镜的照片,清晨咖啡时段前来要比傍晚散步更合适。",
@@ -26180,21 +26180,21 @@
   "at": "2026-08-15T04:08:13.354Z"
  },
  "zh/nice-promenade-du-paillon": {
-  "hash": "e2e42f3f13c7",
+  "hash": "2b0e4910643b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T11:46:09.737Z"
  },
  "zh/nikko-nikko-toshogu": {
-  "hash": "0b752542fbee",
+  "hash": "c2f0d6aa956f",
   "score": 1,
   "registerBreak": false,
   "worst": "他的后人从不讲究含蓄,这里的每一块雕板都是为了宣示那份永恒不可撼动的权力而建。",
   "at": "2026-08-16T11:07:04.911Z"
  },
  "zh/ninh-binh-tam-coc-bich-dong": {
-  "hash": "c10ba94e2e34",
+  "hash": "aa1e7c058e6f",
   "score": 1,
   "registerBreak": false,
   "worst": "这就是宁平的明信片式画面——一位头戴斗笠的船夫独自在群山之间划船而过。",
@@ -26229,7 +26229,7 @@
   "at": "2026-12-27T20:22:30.269Z"
  },
  "zh/okinawa-chatan-steam-seafood": {
-  "hash": "32401be8ef45",
+  "hash": "cc152e65c9ed",
   "score": 1,
   "registerBreak": false,
   "worst": "这并不是一个适合独自快速解决的午餐地点,而是一场值得细细品味、亲自动手的悠闲海鲜盛宴。",
@@ -26243,7 +26243,7 @@
   "at": "2026-08-15T04:08:32.495Z"
  },
  "zh/okinawa-southeast-botanical-gardens": {
-  "hash": "cd98be2f4496",
+  "hash": "b650decd3c8f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -26257,14 +26257,14 @@
   "at": "2026-08-15T04:08:36.514Z"
  },
  "zh/orchard-road-din-tai-fung": {
-  "hash": "cccf506ecc95",
+  "hash": "7de7a80f27fd",
   "score": 1,
   "registerBreak": false,
   "worst": "速度快得仿佛每分钟都在成倍增加",
   "at": "2026-08-15T04:08:38.641Z"
  },
  "zh/orchard-road-ion-sky": {
-  "hash": "40eb061b7a98",
+  "hash": "318244d7063d",
   "score": 1,
   "registerBreak": false,
   "worst": "历史上入场方式多与在 ION Orchard 消费达到一定金额、或前往客户服务柜台兑换有关，而非简单的售票窗口",
@@ -26327,7 +26327,7 @@
   "at": "2026-08-15T04:08:59.112Z"
  },
  "zh/palermo-mercato-ballaro": {
-  "hash": "56b6c5cd459d",
+  "hash": "69767fe0ab71",
   "score": 1,
   "registerBreak": false,
   "worst": "到了下午初,周末的人潮会稍微缓和一些。",
@@ -26362,7 +26362,7 @@
   "at": "2026-12-28T12:02:23.442Z"
  },
  "zh/pamukkale-hierapolis-archaeological-museum": {
-  "hash": "0512ccaaf3e4",
+  "hash": "7d67e67defc6",
   "score": 1,
   "registerBreak": false,
   "worst": "大多数游客常犯的一个错误,是把所有精力都花在台地拍照上,干脆跳过博物馆",
@@ -26376,7 +26376,7 @@
   "at": "2026-08-15T04:09:27.775Z"
  },
  "zh/paris-basilique-du-sacre-c-ur-de-montmartre": {
-  "hash": "f8b0b6463076",
+  "hash": "c718114ce5f7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -26390,7 +26390,7 @@
   "at": "2026-09-24T12:50:15.950Z"
  },
  "zh/paris-les-deux-magots": {
-  "hash": "53d3c1b7984b",
+  "hash": "2b4b25efc98a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -26411,7 +26411,7 @@
   "at": "2026-12-27T21:26:47.833Z"
  },
  "zh/paris-palace-of-versailles": {
-  "hash": "120ee565b865",
+  "hash": "05b3401d3829",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -26439,7 +26439,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/pattaya-mamamia-pattaya-street-noodles": {
-  "hash": "ecb2dc5bc2cc",
+  "hash": "7328cafb8991",
   "score": 1,
   "registerBreak": false,
   "worst": "对于想在海滩时光和夜生活之间,吃上一顿地道又不讲究排场的当地美食的游客来说,这里正是本地人真正愿意排队等候的那种小店",
@@ -26467,7 +26467,7 @@
   "at": "2026-12-27T14:16:54.841Z"
  },
  "zh/pattaya-the-sanctuary-of-truth-museum": {
-  "hash": "039ba6b05cb7",
+  "hash": "3ba269be5173",
   "score": 1,
   "registerBreak": false,
   "worst": "鉴于其庞大的评价数量所暗示的游客规模,这里并非什么无人知晓的秘境,但相较于芭提雅夜生活通常吸引的关注度而言,它仍然是一处被低估的真正宝藏。",
@@ -26593,7 +26593,7 @@
   "at": "2026-08-15T07:02:25.047Z"
  },
  "zh/phuket-the-big-buddha-phuket": {
-  "hash": "2ef37b65649c",
+  "hash": "88c99c5d9c97",
   "score": 1,
   "registerBreak": false,
   "worst": "由于遮阴处有限，从停车场步行过去还需爬几段台阶，请务必携带饮用水。",
@@ -26614,7 +26614,7 @@
   "at": "2026-08-15T07:03:03.161Z"
  },
  "zh/pisa-piazza-dei-cavalieri": {
-  "hash": "0179f8d24fe6",
+  "hash": "143615386dd0",
   "score": 1,
   "registerBreak": false,
   "worst": "在比萨,几乎所有人都直奔斜塔而去,从不回头看看别处——这正是你该来这里的理由。",
@@ -26628,14 +26628,14 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/pohang-homigot": {
-  "hash": "ad36306af38c",
+  "hash": "4f9af81fd80a",
   "score": 1,
   "registerBreak": false,
   "worst": "这不仅仅是一座供人走过的纪念雕塑,更是一场真正令人惊叹、极具画面感的视觉体验。",
   "at": "2026-08-15T04:10:48.122Z"
  },
  "zh/portland-pittock-mansion": {
-  "hash": "0acc8c0a8b6a",
+  "hash": "d8459a73cf2e",
   "score": 1,
   "registerBreak": false,
   "worst": "建筑外观是法式文艺复兴复兴风格，内部装饰却混搭了土耳其、法国和英式风格，一间房一个样，组合起来颇有意思。",
@@ -26649,14 +26649,14 @@
   "at": "2026-09-10T12:16:53.282Z"
  },
  "zh/provence-abbaye-notre-dame-de-senanque": {
-  "hash": "e4656d5b3e48",
+  "hash": "ee902552eb02",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T20:22:30.269Z"
  },
  "zh/provence-lavender-fields": {
-  "hash": "376f8a43f027",
+  "hash": "4bdfefd5c65b",
   "score": 1,
   "registerBreak": false,
   "worst": "普罗旺斯的薰衣草花田是欧洲少数几个即便拍成照片也显得如梦似幻、亲眼所见依然不失所望的自然景观之一",
@@ -26698,7 +26698,7 @@
   "at": "2026-08-15T04:10:57.457Z"
  },
  "zh/putrajaya-taman-saujana-hijau-putrajaya": {
-  "hash": "70f94017a1bf",
+  "hash": "134fb89862b1",
   "score": 1,
   "registerBreak": false,
   "worst": "由于公园附近没有直达的地铁或轻轨站,大多数游客都是自驾或搭Grab前往",
@@ -26712,7 +26712,7 @@
   "at": "2026-09-04T10:57:05.840Z"
  },
  "zh/qingdao-zhanqiao-pier": {
-  "hash": "2ca855a107d7",
+  "hash": "6d34115e184b",
   "score": 1,
   "registerBreak": false,
   "worst": "到了尽头,回澜阁其实不大——五分钟就能绕完一圈——但它翘起的檐角以及将开阔海面框入其中的姿态,使这里成为理所当然的拍照点",
@@ -26754,7 +26754,7 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/rome-saint-peter-s-basilica": {
-  "hash": "f1990d4652e9",
+  "hash": "ffa0fda62d44",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -26768,7 +26768,7 @@
   "at": "2026-12-28T07:29:14.683Z"
  },
  "zh/rome-trevi-fountain": {
-  "hash": "71584510d297",
+  "hash": "a0f445e56aaf",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -26817,7 +26817,7 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/san-diego-balboa-park": {
-  "hash": "bf4d7ee1697e",
+  "hash": "b18b752ac67c",
   "score": 1,
   "registerBreak": false,
   "worst": "沿着普拉多大道(El Prado)转过一道弯,穆穹顶率先映入眼帘——赭石色的石墙、贴瓷砖的圆顶、雕花的立面",
@@ -26845,7 +26845,7 @@
   "at": "2026-08-15T07:03:44.568Z"
  },
  "zh/san-francisco-golden-gate-bridge": {
-  "hash": "9dddf353a4fa",
+  "hash": "0ef58ea23bae",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -26908,14 +26908,14 @@
   "at": "2026-12-28T11:46:09.737Z"
  },
  "zh/santiago-de-compostela-portico-da-gloria": {
-  "hash": "cf2113e32ba3",
+  "hash": "0b1ff8791733",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/sanya-luhuitou-park": {
-  "hash": "831387f7d9ed",
+  "hash": "2b6afe291f0e",
   "score": 1,
   "registerBreak": false,
   "worst": "乘坐索道或观光车在这里是很正常、不必觉得别扭的选择,并不是什么\"游客才会走的捷径\"。",
@@ -26943,7 +26943,7 @@
   "at": "2026-08-16T11:07:12.003Z"
  },
  "zh/sapporo-sapporo-tv-tower": {
-  "hash": "2c01a82095d2",
+  "hash": "cc85cdbdcdc7",
   "score": 1,
   "registerBreak": false,
   "worst": "从塔顶望去,视线沿着大通公园的花坛与喷泉一路延伸,直抵札幌市政府大楼及远处的群山",
@@ -26985,7 +26985,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/seattle-the-gum-wall": {
-  "hash": "edc5d1c98b03",
+  "hash": "f7de1edb1fbf",
   "score": 1,
   "registerBreak": false,
   "worst": "没有人会专程为了一面贴满旧口香糖的墙来安排行程,可你现在却站在这里,举着手机,又想笑又觉得有点恶心",
@@ -27139,7 +27139,7 @@
   "at": "2026-08-15T04:12:52.381Z"
  },
  "zh/seoul-sanchon": {
-  "hash": "556d434d1644",
+  "hash": "305006d69593",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -27188,7 +27188,7 @@
   "at": "2026-08-15T09:24:04.529Z"
  },
  "zh/seville-parque-de-maria-luisa": {
-  "hash": "3337e77f2682",
+  "hash": "8702504e80ff",
   "score": 1,
   "registerBreak": false,
   "worst": "夏季清晨则是当地人惯用的取舍之道:趁着安达卢西亚的烈日尚未在正午变得毒辣之前抵达。",
@@ -27216,7 +27216,7 @@
   "at": "2026-08-15T04:13:36.109Z"
  },
  "zh/sha-tin-ten-thousand-buddhas-monastery": {
-  "hash": "7758e86cae0d",
+  "hash": "c28ea641056b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -27279,14 +27279,14 @@
   "at": "2026-12-27T02:50:00.336Z"
  },
  "zh/shanghai-yu-garden": {
-  "hash": "07a138644ff9",
+  "hash": "6650b8dee3e6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/sharjah-al-noor-island": {
-  "hash": "4e7cc278be37",
+  "hash": "3e54fef8c52b",
   "score": 1,
   "registerBreak": false,
   "worst": "由于沙迦的公交网络没有直达入口天桥的线路,乘坐出租车或叫车软件是最简便的到达方式。",
@@ -27405,7 +27405,7 @@
   "at": "2026-08-15T04:14:24.500Z"
  },
  "zh/singapore-cloud-forest": {
-  "hash": "b5094ea29a78",
+  "hash": "1bacde3a9abf",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -27468,21 +27468,21 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/strasbourg-cathedrale-notre-dame-de-strasbourg": {
-  "hash": "e2b1235dbe19",
+  "hash": "3614c3edeefc",
   "score": 1,
   "registerBreak": false,
   "worst": "据实测人流数据显示,工作日和周六最安静的时段是上午8:30到10点,也就是刚开门的那段时间",
   "at": "2026-08-15T09:24:40.862Z"
  },
  "zh/strasbourg-christmas-in-alsace": {
-  "hash": "f6c05877c356",
+  "hash": "6705c4da3de4",
   "score": 1,
   "registerBreak": false,
   "worst": "评分很高(538条评论,4.4星),如果你想带一件实实在在的阿尔萨斯圣诞工艺纪念品回家",
   "at": "2026-08-15T04:15:12.087Z"
  },
  "zh/strasbourg-musee-de-l-uvre-notre-dame": {
-  "hash": "bf167232b9b3",
+  "hash": "5d0836e0bf66",
   "score": 1,
   "registerBreak": false,
   "worst": "经编辑审核,并借助AI辅助生成。内容资料来自Google Places实时数据,图片均为授权使用或来自公共领域。",
@@ -27496,14 +27496,14 @@
   "at": "2026-08-15T04:15:15.111Z"
  },
  "zh/sukhothai-sukhothai-buddha-park": {
-  "hash": "8e11fa3ac989",
+  "hash": "05aa383602f6",
   "score": 1,
   "registerBreak": false,
   "worst": "找一段矮墙坐下，让几分钟静静流逝，不必挪动，你会发现这个地方以一种走马观花永远体会不到的方式，慢慢向你敞开",
   "at": "2026-08-15T10:53:58.642Z"
  },
  "zh/sun-moon-lake-year-of-steps-at-wenwu-temple": {
-  "hash": "1e2d228b1f0e",
+  "hash": "6062f69625cc",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -27587,21 +27587,21 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/suzhou-humble-administrator-s-garden": {
-  "hash": "ebd508f1a634",
+  "hash": "6cfdf678dfed",
   "score": 1,
   "registerBreak": false,
   "worst": "这里有远香堂、横跨荷花池的小飞虹桥,以及沿水面蜿蜒曲折的长廊,每走一步景致都不重复。",
   "at": "2026-08-15T07:05:36.330Z"
  },
  "zh/suzhou-lion-grove-garden": {
-  "hash": "7f2f0a9d59f8",
+  "hash": "5bd2e3d33809",
   "score": 1,
   "registerBreak": false,
   "worst": "这正是这座园林存在的全部理由:一座元代假山迷宫,由僧人在14世纪堆叠而成",
   "at": "2026-08-15T04:15:58.326Z"
  },
  "zh/suzhou-master-of-the-nets-garden": {
-  "hash": "b2d490f0435f",
+  "hash": "f7295ba1a8c6",
   "score": 1,
   "registerBreak": false,
   "worst": "网师园却是行家们最先私下推荐的那一座。",
@@ -27629,7 +27629,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/taichung-dakeng-scenic-area": {
-  "hash": "f6acac09ce41",
+  "hash": "0ee830a08adc",
   "score": 1,
   "registerBreak": false,
   "worst": "新手常犯的错误是不清楚4号步道的体能要求就直接选它——入口处的路标会标示难度",
@@ -27671,7 +27671,7 @@
   "at": "2026-08-15T10:54:10.363Z"
  },
  "zh/taipei-elephant-mountain": {
-  "hash": "98de64ed60e6",
+  "hash": "9d022d31ef8e",
   "score": 1,
   "registerBreak": false,
   "worst": "若目标是日落美景,建议至少提前30-45分钟抵达,留出时间攀爬、稍作喘息,并在巨石被占满之前抢占位置。",
@@ -27685,14 +27685,14 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "zh/taiping-bukit-larut": {
-  "hash": "427ad33a40df",
+  "hash": "1790174eb416",
   "score": 1,
   "registerBreak": false,
   "worst": "由于发车依赖拼车时间表,如果只逛了二十分钟就急着下山,往往意味着要为下一趟有空位的班车长时间等候。",
   "at": "2026-08-15T09:25:39.536Z"
  },
  "zh/taiping-taiping-lake-gardens": {
-  "hash": "0d03d2d3216b",
+  "hash": "37cd288e5c6c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -27741,7 +27741,7 @@
   "at": "2026-08-15T04:17:45.522Z"
  },
  "zh/tioman-tioman-island": {
-  "hash": "fbdc0e0e8a4f",
+  "hash": "ca082ca427f0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -27783,7 +27783,7 @@
   "at": "2026-08-15T09:25:42.621Z"
  },
  "zh/tokyo-meiji-jingu": {
-  "hash": "3611be3b52b6",
+  "hash": "ff90de837f80",
   "score": 1,
   "registerBreak": false,
   "worst": "每逢周日,靠近原宿一侧的公园入口附近还常有业余音乐人和摇滚客风舞者表演。",
@@ -27846,7 +27846,7 @@
   "at": "2026-08-15T10:55:09.385Z"
  },
  "zh/toledo-monasterio-de-san-juan-de-los-reyes": {
-  "hash": "41f3aeb4b279",
+  "hash": "727ab32b7bea",
   "score": 1,
   "registerBreak": false,
   "worst": "能拍到教堂矗立于峡谷之上的经典明信片式画面,是结束此行的绝佳方式",
@@ -27902,7 +27902,7 @@
   "at": "2026-08-15T04:18:20.665Z"
  },
  "zh/turin-baratti-milano": {
-  "hash": "6ca2732fff04",
+  "hash": "671440cd2503",
   "score": 1,
   "registerBreak": false,
   "worst": "据实测客流数据显示,工作日上午9点至10点、也就是刚开门的这段时间人最少——如果你想不排队就有座位,这就是最佳时段。",
@@ -27916,21 +27916,21 @@
   "at": "2026-08-15T07:07:03.358Z"
  },
  "zh/turin-mole-antonelliana": {
-  "hash": "fb058da9da05",
+  "hash": "74606190ca3f",
   "score": 1,
   "registerBreak": false,
   "worst": "作为都灵游客最多的景点之一而非小众秘境,聪明的做法是设法避开人流高峰，而不是指望完全不见人潮。",
   "at": "2026-08-15T10:54:59.564Z"
  },
  "zh/turin-museo-egizio": {
-  "hash": "89851127a08e",
+  "hash": "baa66f65c94a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T11:46:09.737Z"
  },
  "zh/ubud-campuhan-ridge-walk": {
-  "hash": "1799affb96bc",
+  "hash": "00e8aced6bb7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -27951,21 +27951,21 @@
   "at": "2026-08-16T11:21:42.261Z"
  },
  "zh/udaipur-maharana-pratap-museum": {
-  "hash": "ff785b025ee7",
+  "hash": "6ee92e873cf5",
   "score": 1,
   "registerBreak": false,
   "worst": "馆内展品也因此多了一层别处没有的分量",
   "at": "2026-08-16T11:07:37.629Z"
  },
  "zh/udaipur-saheliyon-ki-bari": {
-  "hash": "5252dd48816e",
+  "hash": "6d672a42fff5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:26:55.270Z"
  },
  "zh/valencia-ciudad-de-las-artes-y-las-ciencias": {
-  "hash": "6ff8f8995760",
+  "hash": "da9707ca976b",
   "score": 1,
   "registerBreak": false,
   "worst": "最方便的公共交通方式是乘坐地铁9号线,在Alameda站或Jesús站下车,然后沿河床公园步行约10-15分钟即可抵达。",
@@ -27986,7 +27986,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/valencia-tapas-boatella": {
-  "hash": "dd3092ef0d20",
+  "hash": "f000c2a31ba2",
   "score": 1,
   "registerBreak": false,
   "worst": "户外座位排起候补名单、吧台却还有空位的情况也不奇怪",
@@ -28000,14 +28000,14 @@
   "at": "2026-12-27T20:22:30.269Z"
  },
  "zh/varanasi-chet-singh-ghat-varanasi": {
-  "hash": "9983e4c3153c",
+  "hash": "9419df1f85cd",
   "score": 1,
   "registerBreak": false,
   "worst": "他趁夜从城堡墙上用绳索逃脱——这段河岸上的每一位船夫似乎都能讲出这个故事的某个版本。",
   "at": "2026-08-15T04:18:44.299Z"
  },
  "zh/varanasi-shri-kashi-vishwanath-temple": {
-  "hash": "756a032a0fe9",
+  "hash": "0592f53cdd1c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -28112,7 +28112,7 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/washington-dc-unconventional-diner": {
-  "hash": "f5c4282a3657",
+  "hash": "44fd2d32033b",
   "score": 1,
   "registerBreak": false,
   "worst": "由编辑审核、AI辅助完成。所有信息均来自Google Places实时数据;图片均已获得授权或属于公共领域。",
@@ -28133,7 +28133,7 @@
   "at": "2026-08-15T07:08:08.110Z"
  },
  "zh/xi-an-tang-paradise": {
-  "hash": "af7f2ffe3825",
+  "hash": "4b8ab93ce436",
   "score": 1,
   "registerBreak": false,
   "worst": "如果你已经去过兵马俑和城墙,这里正好能把西安唐代盛世的辉煌以全彩画面呈现出来,不再只是脑海中的想象。",
@@ -28175,7 +28175,7 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "zh/yogyakarta-taman-sari-tourist-village": {
-  "hash": "b7ace05a4bb9",
+  "hash": "b99787c89167",
   "score": 1,
   "registerBreak": false,
   "worst": "整体呈现出爪哇、葡萄牙和中国建筑风格交融的独特面貌——这也提醒着人们,当年欧洲和中国工匠也曾参与了它的最初建造。",
@@ -28196,7 +28196,7 @@
   "at": "2026-08-15T04:20:14.581Z"
  },
  "zh/yokohama-yokohama-mazu-miao": {
-  "hash": "17c4269959ff",
+  "hash": "a9aae3215128",
   "score": 1,
   "registerBreak": false,
   "worst": "最终为妈祖建一座正式庙宇,也就顺理成章了。",
@@ -28210,14 +28210,14 @@
   "at": "2026-08-15T04:20:17.824Z"
  },
  "zh/zhangjiajie-zhangjiajie-glass-bridge": {
-  "hash": "b78da83cb237",
+  "hash": "1ba7437f4a2e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/zhangjiajie-zhangjiajie-national-forest-park": {
-  "hash": "982cc6f7abe0",
+  "hash": "7105ea434fc5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -34314,7 +34314,7 @@
   "at": "2026-10-12T16:52:10.431Z"
  },
  "ko/katong-sri-senpaga-vinayagar-temple": {
-  "hash": "ac0904972824",
+  "hash": "f9ad19ba59b4",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -40705,7 +40705,7 @@
   "at": "2026-11-23T07:44:30.790Z"
  },
  "ko/buenos-aires-mana-vivir-sin-aire-tour": {
-  "hash": "839f3041f5b3",
+  "hash": "08dba26c7398",
   "score": 1,
   "registerBreak": false,
   "worst": "마나의 에스타디오 마스 모누멘탈 공연 일정은 2026년 12월 10일입니다.",
@@ -43043,7 +43043,7 @@
   "at": "2026-12-12T23:21:29.821Z"
  },
  "es/downtown-dubai-sky-views-observatory": {
-  "hash": "d009770db7bf",
+  "hash": "eea0ff3df829",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -43064,7 +43064,7 @@
   "at": "2026-12-13T07:43:18.071Z"
  },
  "ja/downtown-dubai-sky-views-observatory": {
-  "hash": "6fe76a73a61b",
+  "hash": "1951180e2d66",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -43085,7 +43085,7 @@
   "at": "2026-12-13T07:43:20.205Z"
  },
  "ko/downtown-dubai-sky-views-observatory": {
-  "hash": "3c3007bf5285",
+  "hash": "0d297c79d5b5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -43106,7 +43106,7 @@
   "at": "2026-12-13T07:43:28.279Z"
  },
  "zh/downtown-dubai-sky-views-observatory": {
-  "hash": "b31bc0070251",
+  "hash": "cf81cf2f6db6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -48230,21 +48230,21 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/katong-sri-senpaga-vinayagar-temple": {
-  "hash": "0de788983b6c",
+  "hash": "26be3a988537",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/katong-sri-senpaga-vinayagar-temple": {
-  "hash": "5d8e18efebab",
+  "hash": "79e0ad95b1b0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/katong-sri-senpaga-vinayagar-temple": {
-  "hash": "4bf7bd716fa8",
+  "hash": "d95ca9b81f7e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -48951,21 +48951,21 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/putrajaya-putra-mosque": {
-  "hash": "7597f80c063d",
+  "hash": "409fded0b92c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/putrajaya-putra-mosque": {
-  "hash": "356478dc68aa",
+  "hash": "8afb53894495",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/putrajaya-putra-mosque": {
-  "hash": "cc276d0326fd",
+  "hash": "82aa50211efd",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -48979,28 +48979,28 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/qingdao-zhanshan-temple": {
-  "hash": "2e49df097238",
+  "hash": "f42814cdc54e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/qingdao-zhanshan-temple": {
-  "hash": "630217c9a2a4",
+  "hash": "af6b33788209",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/qingdao-zhanshan-temple": {
-  "hash": "785c723382b6",
+  "hash": "d027200f97d7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/qingdao-zhanshan-temple": {
-  "hash": "739035102fbc",
+  "hash": "7f82d945ba89",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -56392,7 +56392,7 @@
   "at": "2026-12-27T20:22:30.269Z"
  },
  "zh/barcelona-park-guell": {
-  "hash": "8a5e74ce477b",
+  "hash": "c9ce78ed6acb",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -59640,7 +59640,7 @@
   "at": "2026-12-28T11:46:09.737Z"
  },
  "ja/agra-taj-terrace": {
-  "hash": "27478e6251cd",
+  "hash": "9da84a3ff01a",
   "score": 1,
   "registerBreak": false,
   "worst": "",

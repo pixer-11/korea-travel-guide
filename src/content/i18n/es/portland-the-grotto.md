@@ -30,7 +30,7 @@ Entrar a la plaza inferior y a la cueva no tiene costo. El nivel superior, con l
 
 ## La plaza inferior: el punto de partida de todos
 
-Esta es la parte compacta y de mayor afluencia de la visita. Una plaza de piedra se abre frente al acantilado, con la Piedad tallada en su base y hileras de velas votivas que titilan cerca, a cualquier hora del día. En un área de altar al aire libre se celebran misas y oficios con regularidad, por lo que es posible encontrar parte de la plaza en uso activo para el culto y no disponible para fotografías.
+Esta es la parte compacta y de mayor afluencia de la visita. Una plaza de piedra se abre frente al acantilado, con la Piedad tallada en su base e hileras de velas votivas que titilan cerca, a cualquier hora del día. En un área de altar al aire libre se celebran misas y oficios con regularidad, por lo que es posible encontrar parte de la plaza en uso activo para el culto y no disponible para fotografías.
 
 La tienda de regalos y el centro de visitantes están justo al lado de la plaza y venden artículos religiosos, libros y pequeños recuerdos. Allí mismo se compran también los boletos del ascensor para quienes suben a los jardines.
 

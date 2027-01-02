@@ -50,7 +50,7 @@ faq:
     a: The Real Alcázar and Archivo de Indias sit right across the same square, and the Barrio Santa Cruz is a short walk away, easy to combine into one half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -61,7 +61,7 @@ Few structures in Spain compress that much layered history into one silhouette: 
 
 ## Getting there
 
-The tower sits on Av. de la Constitución in the Casco Antiguo, wedged against the flank of Seville Cathedral. It's a ten-minute walk from Plaza Nueva or the Metropol Parasol, and easily reached on foot from the Santa Cruz and Arenal neighborhoods. If you're coming by tram, the T1 line stops right at Av. de la Constitución. There's no dedicated metro station nearby. Seville's compact old town is built for walking, and most visitors fold the climb into a stroll that also takes in the Real Alcázar next door and Archivo de Indias across the square.
+The tower sits on Av. de la Constitución in the Casco Antiguo, wedged against the flank of Seville Cathedral. It's a ten-minute walk from Plaza Nueva or the Metropol Parasol, and easily reached on foot from the Santa Cruz and Arenal neighborhoods. If you're coming by tram, the T1 line stops right at Av. de la Constitución. The nearest metro station is Puerta de Jerez on Line 1, about 7 minutes' walk to the south. Seville's compact old town is built for walking, and most visitors fold the climb into a stroll that also takes in the Real Alcázar next door and Archivo de Indias across the square.
 
 ## What to see inside
 

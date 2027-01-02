@@ -63,7 +63,7 @@ faq:
     a: Sanjusangendo, with its hall of a thousand Kannon statues, is directly across the street. Kiyomizu-dera is a further uphill walk through the Higashiyama district if you have a full day.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 Cross the Shichijo-dori intersection in Higashiyama and the museum announces itself with the red-brick facade of the Meiji Kotokan from 1895, standing beside the newer Heisei Chishinkan Wing where the permanent collection actually lives. The Meiji Kotokan has been closed since 2015 in preparation for seismic upgrades. The contrast is the first thing worth noticing: French Renaissance-style brick on one side, a low glass-and-stone Yoshio Taniguchi building on the other.
@@ -78,7 +78,9 @@ This museum exists partly because of its neighbour. Sanjusangendo, the long hall
 
 ## What's actually on display
 
-The permanent collection rotates more than a typical Western museum, partly because paper, silk and lacquer works are fragile and can't stay lit indefinitely. What to look for during collection exhibitions
+The permanent collection rotates more than a typical Western museum, partly because paper, silk and lacquer works are fragile and can't stay lit indefinitely.
+
+What to look for during collection exhibitions:
 
 - Buddhist sculpture, mostly wood, from the Heian and Kamakura periods
 - Calligraphy and hand scrolls, some tied to specific temples in Kyoto

@@ -50,6 +50,6 @@ La primavera y el otoño ofrecen un clima cómodo para el paseo junto al río de
 
 Compra la entrada general y, si quieres el planetario, la entrada con hora para una sesión al mismo tiempo, en lugar de hacer dos colas: las sesiones individuales del planetario se agotan más rápido de lo que se llenan las galerías principales. La mayoría de las familias granadinas lo viven como una salida completa y no como una parada rápida, llegando con comida para picar o aprovechando la cafetería del recinto, así que no esperes recorrerlo todo en menos de una hora.
 
-El pago se hace con tarjeta o efectivo en la taquilla, como es habitual; no existe cultura de propinas en los museos españoles. El error que más cometen los visitantes es tratarlo como un añadido rápido entre la Alhambra y la comida: el complejo es realmente grande, distribuido en varios edificios y espacios exteriores, y ir con prisas significa arriesgarse a perderse por completo el mariposario o la torre.
+El pago se hace con tarjeta o efectivo en la taquilla, como es habitual; no existe cultura de propinas en los museos españoles. El error que más cometen los visitantes es tratarlo como un añadido rápido entre la Alhambra y la comida: el complejo es realmente grande, distribuido en varios edificios y espacios exteriores, e ir con prisas significa arriesgarse a perderse por completo el mariposario o la torre.
 
 El parque cierra el 1 y el 6 de enero, el 1 de mayo y el 25 de diciembre. Confirma el horario de apertura y la programación del planetario en la web oficial antes de ir.

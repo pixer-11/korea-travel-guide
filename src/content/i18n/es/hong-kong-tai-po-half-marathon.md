@@ -73,7 +73,7 @@ Los corredores de aquí suelen simplificar al máximo la mañana de la prueba:
 - **Guardarropa:** muchos corredores locales prescinden de él y llegan ya equipados, con solo el móvil y la tarjeta Octopus
 - **Apoyo familiar:** los acompañantes suelen reunirse cerca de la meta, más que a lo largo del recorrido
 
-En los cha chaan teng y en los puestos de comida no se espera propina. Los restaurantes con servicio de mesa suelen añadir a la cuenta un recargo del 10% por servicio. Los pequeños locales familiares y los puestos de mercado a menudo prefieren efectivo o Octopus, así que llevar ambos evita algún apuro a la hora de pagar.
+En los cha chaan teng y en los puestos de comida no se espera propina. Los restaurantes con servicio de mesa suelen añadir a la cuenta un recargo del 10% por servicio. Los pequeños locales familiares y los puestos de mercado a menudo prefieren efectivo u Octopus, así que llevar ambos evita algún apuro a la hora de pagar.
 
 En chino, el topónimo se escribe 大埔 y en cantonés se pronuncia aproximadamente «dai-bo». Significa «gran puerto», algo que cobra sentido en cuanto se ve la bahía.
 

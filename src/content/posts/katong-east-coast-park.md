@@ -53,7 +53,7 @@ tags:
 quickAnswer: East Coast Park is a long, open-24-hours strip of reclaimed beachfront on Singapore's southeast coast, best reached via Katong/Marine Parade and best enjoyed by bike, on skates, or over a plate of chilli crab. Weekends from noon to 11pm are the crush to avoid. Aim for a weekday morning or a weeknight instead. Budget half a day for the beach and bike path, longer if you're settling in at one of the seafood restaurants.
 faq:
   - q: How do I get to East Coast Park from Katong?
-    a: It's a short taxi, bus, or bike ride from Katong along Marine Parade Road. There's no MRT station right at the park, so most visitors combine a bus with a walk or grab a bike at the park entrance.
+    a: It's a short taxi, bus, or bike ride from Katong along Marine Parade Road. By MRT, Marine Parade and Marine Terrace stations on the Thomson-East Coast Line are each about 10 minutes' walk from the park.
   - q: What's the best time to visit to avoid crowds?
     a: Weekday mornings before 10am are calmest. Avoid Saturday and Sunday between 12pm and 11pm, which is consistently the busiest stretch.
   - q: How long should I spend at East Coast Park?
@@ -64,7 +64,7 @@ faq:
     a: Yes, East Coast Park is open 24 hours every day, and evenings are actually one of the more comfortable times to visit thanks to cooler air and sunset views. Parts of the beachfront are closed from November 2026 through October 2027 in Area C and through March 2027 in Area F. A section of the Area D footpath is closed from 10 December 2026 to 4 February 2027.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -75,11 +75,11 @@ You come here for the openness the rest of the city rarely offers. Container shi
 
 ## Getting there
 
-The park sits just south of Katong and Marine Parade and is most easily reached by bike, taxi or bus. No MRT line runs directly along the coast here.
+The park sits just south of Katong and Marine Parade and is easy to reach by bike, taxi, bus or MRT. The Thomson-East Coast Line runs a few streets inland: Marine Parade and Marine Terrace stations are each about 10 minutes' walk from the park, and Siglap is about 15 minutes from East Coast Lagoon Food Village.
 
 From Katong, it's a short ride down Marine Parade Road or through the East Coast Park Service Road. Many visitors rent bikes at Bedok Jetty or the East Coast Recreation Centre and pedal a stretch instead of walking it.
 
-If you're coming from the city, grab a bus toward Marine Parade and walk down through one of the pedestrian bridges crossing the East Coast Parkway.
+If you're coming from the city, take the Thomson-East Coast Line to Marine Parade or Marine Terrace and walk down through one of the pedestrian underpasses beneath the East Coast Parkway.
 
 ## What to see and do
 

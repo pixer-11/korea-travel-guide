@@ -27,7 +27,7 @@
 //     separator. Converting those would have rewritten every Japanese title
 //     and moved a suffix that eventName.mjs and topic-key.mjs both parse.
 //
-//  3. Frontmatter takes the comma ONLY. The colon there is that same title
+//  3. Frontmatter takes every mark but the COLON. The colon there is that same title
 //     convention in Chinese ("3Fils 阿布扎比店:旅行指南"), load-bearing for the
 //     same two modules. In the BODY a colon is ordinary prose ("双重身份:一半
 //     是艺术画廊") and is converted.

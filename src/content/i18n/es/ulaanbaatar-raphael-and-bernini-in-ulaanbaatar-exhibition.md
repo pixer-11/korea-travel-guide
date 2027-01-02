@@ -20,7 +20,7 @@ faq:
 
 En el mismo edificio, a pocas plantas del oro xiongnu y de las armaduras del Imperio mongol, iban a exponerse dos piezas de la Roma renacentista y barroca. En ese contraste residía el sentido de la muestra. El plan consistía en que un retrato atribuido a Rafael y el bronce *Neptuno y Tritón* de Bernini salieran durante un mes de la Galería Borghese para viajar hasta el Museo Nacional Gengis Kan de Ulán Bator.
 
-Las fechas anunciadas eran del 1 de octubre al 1 de noviembre de 2026. Según la presentación, sería la primera vez que estas obras se mostraran en algún lugar de Asia.
+La exposición tenía fechas del 1 de octubre al 1 de noviembre de 2026. Según la presentación, sería la primera vez que estas obras se mostraran en algún lugar de Asia.
 
 ## El viento del océano, explicado
 

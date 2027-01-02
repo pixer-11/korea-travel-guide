@@ -37,7 +37,7 @@ faq:
     a: Most come by train to Castelló de la Plana station, about an hour from Valencia on regional services. Valencia Airport is the usual international arrival point.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Two Sundays, three distances
@@ -65,7 +65,7 @@ Runners commonly stay one or two nights in the centre so they can walk to the st
 
 ## Race-day manners on the Castellón course
 
-Spectating costs nothing, and supporters can watch the half marathon start in Parque Ribalta or the full marathon start on Avenida Vila-real before gathering along the park railings for the finish. Spanish crowds shout *¡Ánimo!*. In Valencian it is *Vinga!* or *Som-hi!*, and runners notice when you use it.
+Spectating costs nothing, and supporters can watch the half marathon start in Parque Ribalta or the full marathon start on Avenida Vila-real before gathering along the park railings for the finish. Spanish crowds shout *¡Ánimo!* In Valencian it is *Vinga!* or *Som-hi!*, and runners notice when you use it.
 
 How the weekend usually works:
 - **Entry:** runners register as participants, not ticket-holders. Unió Atlètica de Castelló runs the half marathon, and cut-off rules sit on each race's official registration page. Full-marathon runners must turn 18 before February 14, 2027.

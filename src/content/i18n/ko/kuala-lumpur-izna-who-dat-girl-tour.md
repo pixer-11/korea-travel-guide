@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: kuala-lumpur-izna-who-dat-girl-tour
-srcHash: '859d943d3c76'
+srcHash: '69eef70ffe33'
 title: '이즈나(izna) ‘WHO DAT GIRL?’ 투어 쿠알라룸푸르 공연: 일정, 티켓, 공연장 안내'
 description: 이즈나(izna)의 ‘WHO DAT GIRL?’ 투어 쿠알라룸푸르 공연은 2026년 12월 5일, 장소는 Zepp 쿠알라룸푸르(Zepp Kuala Lumpur)입니다. 이 K팝 걸그룹의 말레이시아 첫 무대이자 첫 콘서트 투어의 쿠알라룸푸르 일정입니다.
 quickAnswer: 이즈나(izna)의 ‘WHO DAT GIRL?’ 투어 쿠알라룸푸르 공연은 2026년 12월 5일, 장소는 Zepp 쿠알라룸푸르(Zepp Kuala Lumpur)입니다. 이 K팝 걸그룹이 말레이시아에서 처음 갖는 무대이며, 첫 콘서트 투어의 쿠알라룸푸르 일정이기도 합니다. 티켓과 좌석 구역 정보는 Zepp 쿠알라룸푸르 이벤트 캘린더의 공연 페이지에 나와 있습니다.

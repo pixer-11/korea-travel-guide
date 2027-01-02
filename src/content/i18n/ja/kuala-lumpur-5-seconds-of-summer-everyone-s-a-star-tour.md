@@ -1,7 +1,7 @@
 ---
 lang: ja
 slug: kuala-lumpur-5-seconds-of-summer-everyone-s-a-star-tour
-srcHash: '51987e175ed0'
+srcHash: '6dae7ecc4103'
 title: 5セカンズ・オブ・サマー「Everyone's a Star!」ツアー クアラルンプール公演：日程・チケット・会場
 description: 5セカンズ・オブ・サマーの「Everyone's a Star!」ツアーは、2026年11月17日（火）にクアラルンプール・ブキット・ジャリルのユニファイ・アリーナで公演予定でした。
 quickAnswer: 5セカンズ・オブ・サマーの「Everyone's a Star!」ツアーは、公演日が2026年11月17日（火）、会場がクアラルンプール・ブキット・ジャリル（Bukit Jalil）のユニファイ・アリーナ（Unifi Arena）でした。このアリーナはブキット・ジャリル国立スポーツコンプレックス内の屋内ホールで、LRTスリ・プタリン線のブキット・ジャリル駅から歩いてすぐの場所にあります。平日夜の公演では、夕方の渋滞を避けて電車で向かうファンがほとんどです。

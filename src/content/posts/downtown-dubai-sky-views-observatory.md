@@ -72,7 +72,7 @@ faq:
     a: Allow 45 minutes to an hour for the deck and glass slide, plus extra time if you book the Edge Walk. It fits easily alongside Dubai Mall and the Dubai Fountain in half a day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 Most observation decks in Downtown Dubai put you on top of the Burj Khalifa. Sky Views turns you around to look at it. From high up on the Address Sky View towers, the world's tallest building fills the window in front of you. The Dubai Fountain lake and the low roofs of the Old Town sit at its foot.
@@ -93,7 +93,7 @@ Inside, floor-to-ceiling glass wraps the deck. Glass panels set into the floor l
 
 ## The slide and the Edge Walk
 
-This is what separates Sky Views from its neighbours. A fully glass tube slide drops you from one level of the observatory to the one below. It runs along the outside of the building, so you see the street far beneath you as you go down. You need to be between 120 cm and 200 cm tall, each ticket is good for one slide, and at busy times the wait can reach 30 minutes.
+This is what separates Sky Views from its neighbours. A fully glass tube slide drops you from one level of the observatory to the one below. It runs along the outside of the building, so you see the street far beneath you as you go down. You need to be between 120 cm and 200 cm tall, each ticket is good for one slide, and at busy times the wait can reach 30 minutes. Wear trousers and flat shoes: skirts, dresses and high heels aren't allowed on the slide.
 
 The Edge Walk is the bigger commitment. Wearing a harness clipped to an overhead rail, you walk around a ledge on the outside of the tower with no glass between you and the drop.
 

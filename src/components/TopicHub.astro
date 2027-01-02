@@ -17,6 +17,7 @@ import countriesData from '../../data/countries.json';
 import esimFacts from '../../data/esim-facts.json';
 import seasonRegions from '../../data/season-regions.json';
 import { RS_CITIES, radicalStorageUrl } from '../lib/radical-storage.mjs';
+import { dialable, emergencyLines } from '../lib/emergency-lines.mjs';
 
 // Shared essentials-topic page (visa / transport / luggage storage / money /
 // best time / emergency) for the English route and /[lang]/essentials/<topic>.
@@ -106,7 +107,7 @@ const rows = guides.map((g) => {
   const busy = new Set<number>(useRows.flatMap((r: any) => r.busy ?? []));
   const avoid = new Set<number>(useRows.flatMap((r: any) => r.avoid ?? []));
   const monthOf = (m: number) => (best.has(m) ? 'best' : busy.has(m) ? 'busy' : avoid.has(m) ? 'avoid' : '');
-  const nums = (F.emergency?.numbers ?? []).map((n: any, i: number) => ({ ...n, en: String(E?.emergency?.numbers?.[i]?.label ?? '') }));
+  const nums = emergencyLines((F.emergency?.numbers ?? []).map((n: any, i: number) => ({ ...n, en: String(E?.emergency?.numbers?.[i]?.label ?? ''), enNote: String(E?.emergency?.numbers?.[i]?.note ?? '') })));
   // Sorted by the ENGLISH label. A unified number (Australia's Triple Zero, the
   // UK's 999, the US 911, Spain's 112 "General emergency") answers for police
   // and ambulance both; a backup / SMS / tourist / advice line is "other" —
@@ -235,7 +236,7 @@ const external = (href: string) => /^https?:/.test(href);
 const related = tabs.filter((x) => x.id !== topic.id).map((x) => ({ ...x, blurb: s(`rel${x.k}` as EssTopicKey) }));
 // Only a dialable number becomes a tel: link — the Philippines lists "VHF
 // Channel 16", which would have dialled 16.
-const telOf = (n: string) => (/[a-z]/i.test(String(n)) ? undefined : `tel:${String(n).replace(/[^\d+]/g, '')}`);
+const telOf = (n: string) => { const digits = dialable(n); return digits ? `tel:${digits}` : undefined; };
 // An SMS-only line (Hong Kong 992, Singapore 70999) opens the messages app, not
 // the dialer — someone who cannot speak is exactly who uses it (Codex review).
 const isSms = (n: any) => /sms/i.test(String(n.en ?? ''));

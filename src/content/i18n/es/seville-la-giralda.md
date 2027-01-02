@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seville-la-giralda
-srcHash: '80c0dc81f48f'
+srcHash: '94990d195190'
 title: 'La Giralda: Guía de viaje de Sevilla'
 description: La Giralda es la torre campanario de la Catedral de Sevilla, que se alza sobre el Casco Antiguo en la Av. de la Constitución, s/n.
 quickAnswer: La Giralda es la torre campanario de la Catedral de Sevilla, que se alza sobre el Casco Antiguo en la Av. de la Constitución, s/n. Sube a ella como parte de tu entrada a la catedral. Ve justo a la apertura para evitar la avalancha de grupos turísticos que llena las rampas hacia el mediodía. De lunes a sábado, las puertas abren a las 10:45 (a las 11:00 en algunos meses), salvo en julio y agosto, cuando abren a las 9:30. Los domingos abren a las 14:30, o a las 12:30 en julio y agosto. Reserva entre 45 y 60 minutos para la subida y las vistas, más si vas a recorrer toda la catedral.
@@ -28,7 +28,7 @@ Cuando la catedral gótica de Sevilla engulló la mezquita en el siglo XV, la to
 
 La torre se encuentra en la Av. de la Constitución, en el Casco Antiguo, pegada al flanco de la Catedral de Sevilla. Está a diez minutos a pie de la Plaza Nueva o del Metropol Parasol, y se llega fácilmente andando desde los barrios de Santa Cruz y El Arenal. Si vienes en tranvía, la línea T1 tiene parada justo en la Av. de la Constitución.
 
-No hay ninguna estación de metro específica para la torre en las inmediaciones. El compacto casco antiguo de Sevilla está pensado para recorrerlo a pie, y la mayoría de los visitantes incluyen la subida en un paseo que también abarca el Real Alcázar, justo al lado, y el Archivo de Indias, al otro lado de la plaza.
+La estación de metro más cercana es Puerta de Jerez, en la línea 1, a unos 7 minutos a pie hacia el sur. El compacto casco antiguo de Sevilla está pensado para recorrerlo a pie, y la mayoría de los visitantes incluyen la subida en un paseo que también abarca el Real Alcázar, justo al lado, y el Archivo de Indias, al otro lado de la plaza.
 
 ## Qué ver por dentro
 

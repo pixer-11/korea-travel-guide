@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: seville-la-giralda
-srcHash: '80c0dc81f48f'
+srcHash: '94990d195190'
 title: '라 히랄다: 세비야 여행 가이드'
 description: 라 히랄다는 세비야 대성당(Seville Cathedral)의 종탑으로, 카스코 안티구오(Casco Antiguo) 지구의 Av. de la Constitución, s/n에 우뚝 서 있습니다.
 quickAnswer: 라 히랄다는 세비야 대성당(Seville Cathedral)의 종탑으로, 카스코 안티구오(Casco Antiguo) 지구의 Av. de la Constitución, s/n에 우뚝 서 있습니다. 탑 관람은 대성당 입장권에 포함되어 있습니다. 정오 무렵이면 경사로가 단체 관광객으로 가득 차니 개장 직후에 방문하시기 바랍니다. 월요일부터 토요일까지는 오전 10시 45분(달에 따라 오전 11시), 7월과 8월에는 오전 9시 30분에 문을 엽니다. 일요일 개장 시각은 오후 2시 30분이며, 7월과 8월에는 낮 12시 30분입니다. 오르는 데는 45~60분 정도를 잡아두고, 대성당 전체를 둘러볼 계획이라면 시간을 더 여유 있게 잡으세요.
@@ -24,7 +24,7 @@ faq:
 
 ## 가는 방법
 
-이 탑은 카스코 안티구오(Casco Antiguo) 지구의 Av. de la Constitución에 위치하며, 세비야 대성당(Seville Cathedral) 옆면에 바짝 붙어 있습니다. 플라자 누에바(Plaza Nueva)나 메트로폴 파라솔(Metropol Parasol)에서 도보로 10분 거리이며, 산타 크루스(Santa Cruz)와 아레날(Arenal) 지구에서도 걸어서 쉽게 갈 수 있습니다. 트램을 이용한다면 T1 노선이 Av. de la Constitución에 바로 정차합니다. 근처에 별도의 지하철역은 없습니다. 세비야의 아담한 구시가지는 걸어 다니기에 안성맞춤이며, 대부분의 방문객은 산책 삼아 탑에 오르고 바로 옆 레알 알카사르(Real Alcázar)와 광장 건너편 인디아스 고문서관(Archivo de Indias)까지 함께 둘러봅니다.
+이 탑은 카스코 안티구오(Casco Antiguo) 지구의 Av. de la Constitución에 위치하며, 세비야 대성당(Seville Cathedral) 옆면에 바짝 붙어 있습니다. 플라자 누에바(Plaza Nueva)나 메트로폴 파라솔(Metropol Parasol)에서 도보로 10분 거리이며, 산타 크루스(Santa Cruz)와 아레날(Arenal) 지구에서도 걸어서 쉽게 갈 수 있습니다. 트램을 이용한다면 T1 노선이 Av. de la Constitución에 바로 정차합니다. 가장 가까운 지하철역은 1호선 푸에르타 데 헤레스(Puerta de Jerez)역으로, 남쪽으로 걸어서 7분쯤 걸립니다. 세비야의 아담한 구시가지는 걸어 다니기에 안성맞춤이며, 대부분의 방문객은 산책 삼아 탑에 오르고 바로 옆 레알 알카사르(Real Alcázar)와 광장 건너편 인디아스 고문서관(Archivo de Indias)까지 함께 둘러봅니다.
 
 ## 내부에서 볼거리
 

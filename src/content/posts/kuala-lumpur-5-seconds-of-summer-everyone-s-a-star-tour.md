@@ -57,7 +57,7 @@ A weeknight show changes the day for local fans. Many come straight from work or
 
 The band formed in Sydney in 2011. The line-up is Luke Hemmings, Michael Clifford, Calum Hood and Ashton Irwin, and it hasn't changed since. They began by posting covers online, then toured stadiums as One Direction's support act before headlining arenas themselves.
 
-The tour took its name from their album *Everyone's a Star!*. The songs fans most associate with the band are well known:
+The tour took its name from their album *Everyone's a Star!* The songs fans most associate with the band are well known:
 
 - "She Looks So Perfect", the 2014 breakthrough
 - "Amnesia" and "Good Girls" from the debut era

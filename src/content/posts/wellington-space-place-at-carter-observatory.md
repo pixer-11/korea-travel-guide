@@ -19,26 +19,18 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/4bc8ff273740b71314ef5d65"
 place:
-  id: "ChIJQTEYkiywOG0RdXyQvBsQqt0"
-  name: "Space Place at Carter Observatory"
-  address: "40 Salamanca Road, Kelburn, Wellington 6012, New Zealand"
+  id: ChIJQTEYkiywOG0RdXyQvBsQqt0
+  name: Space Place at Carter Observatory
+  address: 40 Salamanca Road, Kelburn, Wellington 6012, New Zealand
   rating: 4.6
   userRatingsTotal: 1720
-  googleMapsUrl: "https://maps.google.com/?cid=15972596739736632437&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=15972596739736632437&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -41.2842603
   lng: 174.7670304
-  phone: "+64 4 910 3140"
-  openingHours:
-    - "Monday: Closed"
-    - "Tuesday: 5:00 – 10:30 PM"
-    - "Wednesday: 5:00 – 10:30 PM"
-    - "Thursday: 10:00 AM – 10:30 PM"
-    - "Friday: 10:00 AM – 11:00 PM"
-    - "Saturday: 10:00 AM – 11:00 PM"
-    - "Sunday: 10:00 AM – 5:00 PM"
+  phone: +64 4 910 3140
   busyness:
-    updated: 2026-10-21
+    updated: 2026-10-21T00:00:00.000Z
     weekdayBusy:
       - 18
     weekendQuiet:
@@ -54,7 +46,8 @@ place:
       - 17
       - 18
       - 19
-    venueId: "ven_30747151734276517958645230474f7779696b594554514a496843"
+    venueId: ven_30747151734276517958645230474f7779696b594554514a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - "wellington"
   - "museum"
@@ -65,7 +58,7 @@ faq:
   - q: When is it busiest?
     a: Weekends between 10am and 8pm are the busiest period. A Tuesday, Wednesday or Thursday evening is a better bet for a less crowded visit.
   - q: Is it open in the evenings?
-    a: It opens until 10:30pm Tuesday to Thursday and 11pm on Friday and Saturday. It closes at 5pm on Sunday and is closed Monday. Hours change seasonally, so check the official site.
+    a: It opens until 10:30pm Tuesday to Thursday and 11pm on Friday and Saturday. It closes at 5pm on Sunday and is closed Monday, except in the school holidays, when Monday hours are 10am–5pm.
   - q: How long should I spend there?
     a: Allow 1.5–2 hours to see the exhibits, catch one planetarium show and, on a clear night, look through the Thomas Cooke telescope.
   - q: Do I need to book?
@@ -93,7 +86,7 @@ The exhibit floor has interactive displays on the solar system, space travel and
 
 ## Timing your night under the southern sky
 
-Evenings are the point here. Space Place opens 5pm–10:30pm on Tuesday and Wednesday, 10am–10:30pm on Thursday, and 10am–11pm on Friday and Saturday. Sunday it closes earlier, at 5pm, so there is no night viewing. It is closed on Monday. Museum hours shift through the year and on holidays, so check the official site for this month's times.
+Evenings are the point here. In term time Space Place opens 5pm–10:30pm on Tuesday and Wednesday, 10am–10:30pm on Thursday, and 10am–11pm on Friday and Saturday. Sunday it closes earlier, at 5pm, so there is no night viewing. It is closed on Monday. In the school holidays (the longest run from mid-December to early February) it opens every day from 10am, closing at 5pm on Sunday and Monday. Museum hours shift through the year and on holidays, so check the official site for this month's times.
 
 Typical foot traffic shows weekends are busiest from 10am to 8pm. Try not to arrive then if you want unhurried time at the exhibits. A weekday evening gets you both the dark and the telescope.
 

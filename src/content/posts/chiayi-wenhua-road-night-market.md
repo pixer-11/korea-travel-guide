@@ -1,6 +1,6 @@
 ---
 title: 'Wenhua Road Night Market: Chiayi Travel Guide (4.2★)'
-description: Wenhua Road Night Market is a 500-metre open-air street-food strip in Chiayi's West District, open daily from 3:30pm to 11pm (11:30pm on Wednesdays and Saturdays). 4.2★ (33,027 reviews). What visitors say, hours, and tips.
+description: Wenhua Road Night Market is a 500-metre open-air street-food strip in Chiayi's West District, open every evening until about 11pm, with street stalls setting up from 5pm. 4.2★ (33,027 reviews). What visitors say, hours, and tips.
 country: Taiwan
 region: Chiayi
 category: hidden-gem
@@ -19,23 +19,14 @@ gallery: []
 place:
   id: ChIJOb9FZtKVbjQR_BRx7_pZiVU
   name: Wenhua Road Night Market
-  address: 'Wenhua Rd, West District, Chiayi City, Taiwan 600'
+  address: Wenhua Rd, West District, Chiayi City, Taiwan 600
   rating: 4.2
   userRatingsTotal: 33027
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=6163556499327096060&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=6163556499327096060&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 23.4796013
   lng: 120.44968399999999
   phone: +886 5 225 4321
-  openingHours:
-    - 'Monday: 3:30 – 11:00 PM'
-    - 'Tuesday: 3:30 – 11:00 PM'
-    - 'Wednesday: 3:30 – 11:30 PM'
-    - 'Thursday: 3:30 – 11:00 PM'
-    - 'Friday: 3:30 – 11:00 PM'
-    - 'Saturday: 3:30 – 11:30 PM'
-    - 'Sunday: 3:30 – 11:00 PM'
   busyness:
     updated: 2026-09-25T00:00:00.000Z
     weekdayQuiet:
@@ -49,47 +40,30 @@ place:
       - 21
       - 22
     venueId: ven_5556695a705f377852425f52516a62564b745a4639624f4a496843
+  hoursOmitted: Published hours differ, see the guide
 tags:
   - chiayi
   - local market
-quickAnswer: >-
-  Wenhua Road Night Market is a 500-metre open-air street-food strip in Chiayi's
-  West District, open daily from 3:30pm to 11pm (11:30pm on Wednesdays and
-  Saturdays). Go on a weekday if you can, since weekdays are calmer from 4pm to
-  11pm. Avoid weekends from 5pm to 11pm, when it is at its most crowded.
+quickAnswer: Wenhua Road Night Market is a 500-metre open-air street-food strip in Chiayi's West District, open every evening until about 11pm, with street stalls setting up from 5pm. Go on a weekday if you can, since weekdays are calmer from 4pm to 11pm. Avoid weekends from 5pm to 11pm, when it is at its most crowded.
 faq:
   - q: When is the quietest time to visit Wenhua Road Night Market?
-    a: >-
-      Weekdays are calmer all evening, from 4pm to 11pm. Avoid weekends from 5pm
-      to 11pm, which is the busiest period. If you can only go on a weekend,
-      arrive at the 3:30pm opening.
+    a: Weekdays are calmer all evening, from 4pm to 11pm. Avoid weekends from 5pm to 11pm, which is the busiest period. If you can only go on a weekend, come at the very start, when the stalls set up at 5pm.
   - q: What are the opening hours?
-    a: >-
-      It opens at 3:30pm every day. It closes at 11pm on Monday, Tuesday,
-      Thursday, Friday and Sunday, and at 11:30pm on Wednesday and Saturday.
+    a: It's an ordinary street with no gate, so there is no fixed opening time. The city lets street stalls set up from 5pm, and most pack up around 11pm, or 11:30pm on Wednesday and Saturday.
   - q: How do I get there from Chiayi Station?
-    a: >-
-      Walk east from the TRA Chiayi Station towards the Central Fountain
-      roundabout, which takes about 15 to 20 minutes. From THSR Chiayi Station
-      in Taibao, take the BRT shuttle bus into the city first.
+    a: Walk east from the TRA Chiayi Station towards the Central Fountain roundabout, which takes about 15 to 20 minutes. From THSR Chiayi Station in Taibao, take the BRT shuttle bus into the city first.
   - q: What should I eat first?
-    a: >-
-      Start with Chiayi turkey rice (huǒjī ròu fàn), the city's signature dish.
-      After that, try stinky tofu, oyster omelette, grilled skewers and shaved
-      ice or douhua.
+    a: Start with Chiayi turkey rice (huǒjī ròu fàn), the city's signature dish. After that, try stinky tofu, oyster omelette, grilled skewers and shaved ice or douhua.
   - q: How long should I spend there?
-    a: >-
-      An hour to 90 minutes is enough to walk the 500-metre stretch and eat
-      several dishes. Pair it with Hinoki Village or Chiayi Park earlier in the
-      afternoon.
+    a: An hour to 90 minutes is enough to walk the 500-metre stretch and eat several dishes. Pair it with Hinoki Village or Chiayi Park earlier in the afternoon.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Half a kilometre of kerbside kitchens
 
-Wenhua Road has no gate and no roof. It's an ordinary city street in Chiayi's West District, lined with permanent shopfronts. From mid-afternoon, stalls push out towards the kerb and the pavement turns into one long counter.
+Wenhua Road has no gate and no roof. It's an ordinary city street in Chiayi's West District, lined with permanent shopfronts. From 5pm, stalls push out towards the kerb and the pavement turns into one long counter.
 
 The whole thing runs about 500 metres, so you can walk it end to end in minutes. Nobody does that, though. You stop every few steps, because every few steps there's a steamer, a griddle or a stack of takeaway boxes waiting for you.
 
@@ -113,7 +87,7 @@ Look for the stalls with a steady line of people holding scooter helmets. That's
 
 Timing matters more here than at a quieter market. On weekdays it's calmer across the whole evening, from 4pm to 11pm. A Monday or Tuesday visit is the easy version.
 
-Try not to arrive on a weekend between 5pm and 11pm; that's the busiest stretch. Queues at the popular stalls get long, and the pavement becomes shoulder to shoulder. If a weekend is your only option, come right at the 3:30pm opening. You'll eat before the evening crowd builds.
+Try not to arrive on a weekend between 5pm and 11pm; that's the busiest stretch. Queues at the popular stalls get long, and the pavement becomes shoulder to shoulder. If a weekend is your only option, come at the very start, when the stalls set up at 5pm. You'll eat before the evening crowd builds.
 
 Stalls pack up at 11pm on most nights. On Wednesdays and Saturdays they stay until 11:30pm, which suits a late dinner after a day trip up to Alishan.
 

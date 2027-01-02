@@ -57,6 +57,22 @@ const ABBR = new RegExp(
 const INITIAL = /(?:^|[\s(.])\p{Script=Latin}\.$/u;
 const UNIT_OR_CLOCK = /(?:\d\s?[a-z]|\b[ap]\. m)\.$/;
 
+// A full stop inside a bracket or a quotation is not a place to cut. Two Japanese guides
+// had 「…チョアヨ？ | （…）」 and a （…） of four sentences cut in two (2027-01-02). Only a
+// bracket that closes later counts, so a stray one cannot hold the rest together.
+const PAIRS = [['(（', ')）'], ['[', ']'], ['「', '」'], ['『', '』'], ['《', '》'], ['【', '】'], ['“', '”'], ['«', '»']];
+function insideBrackets(text, at) {
+  const open = PAIRS.some(([opens, closes]) => {
+    let depth = 0;
+    for (let i = 0; i < at; i++) {
+      if (opens.includes(text[i])) depth++;
+      else if (depth && closes.includes(text[i])) depth--;
+    }
+    return depth > 0 && [...text.slice(at)].some((ch) => closes.includes(ch));
+  });
+  return open || ((text.slice(0, at).split('"').length - 1) % 2 === 1 && text.includes('"', at));
+}
+
 /**
  * Split prose into sentences. Returns the sentences WITH their trailing space,
  * so joining the array reproduces the input byte for byte.
@@ -82,6 +98,7 @@ export function sentences(text) {
     const candidate = text.slice(last, m.index + mark.length);
     // A digit before the period is usually a number or a date, not an end.
     if (!isCjk && (ABBR.test(candidate) || (INITIAL.test(candidate) && !UNIT_OR_CLOCK.test(candidate)) || /\b\d\.$/.test(candidate))) continue;
+    if (insideBrackets(text, m.index + mark.length)) continue;
     out.push(candidate + gap);
     last = m.index + mark.length + gap.length;
   }

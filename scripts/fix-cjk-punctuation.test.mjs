@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { fixPunctuation } from './lib/cjk-punctuation.mjs';
+import { fixPunctuation, FRONTMATTER_MARKS } from './lib/cjk-punctuation.mjs';
 
 const fix = (s, marks) => fixPunctuation(s, marks).text;
 
@@ -59,8 +59,8 @@ test('hangul does not count as CJK for this rule', () => {
 
 // ── the frontmatter boundary ──────────────────────────────────────────────
 // The colon in a Chinese title is the site's own "名前:旅行指南" separator,
-// which eventName.mjs and topic-key.mjs both parse. Frontmatter is passed the
-// comma-only mark list precisely so this cannot move.
+// which eventName.mjs and topic-key.mjs both parse. Frontmatter is passed a mark
+// list without it precisely so this cannot move.
 test('frontmatter mark list converts the comma but leaves the title colon', () => {
   assert.equal(fix('3Fils 阿布扎比店:旅行指南,精选', [',']), '3Fils 阿布扎比店:旅行指南，精选');
 });
@@ -93,4 +93,23 @@ test('edited frontmatter goes back in through a function, never a "$"-reading st
     assert.ok(swaps.length, `${f}: found the frontmatter swap`);
     for (const [, , rep] of swaps) assert.match(rep.trim(), /^\(\)\s*=>/, `${f}: ${rep.trim()}`);
   }
+});
+
+// Verbatim from live Chinese guides on 2027-01-02.
+test('a question ends full-width, in the question list too, and the title colon still stays', () => {
+  assert.equal(fix('  - q: 参观阿尔艾因绿洲需要多少费用?\n    a: 走完一段步道环线;如果打算租车', FRONTMATTER_MARKS), '  - q: 参观阿尔艾因绿洲需要多少费用？\n    a: 走完一段步道环线；如果打算租车');
+  assert.equal(fix("  - q: '塔楼有多少级台阶?游览要多久?'", FRONTMATTER_MARKS), "  - q: '塔楼有多少级台阶？游览要多久？'");
+  assert.equal(fix('title: 太宰府天满宫:福冈旅行指南', FRONTMATTER_MARKS), 'title: 太宰府天满宫:福冈旅行指南');
+});
+
+test('bold and a closing bracket do not hide the mark', () => {
+  assert.equal(fix('随身携带**小面额现金**,用于支付门票'), '随身携带**小面额现金**，用于支付门票');
+  assert.equal(fix('两条主要的"街道",其实都是阶梯'), '两条主要的"街道"，其实都是阶梯');
+  assert.equal(fix('"Hanok Stay",那里'), '"Hanok Stay",那里');
+  assert.equal(fix('安国站（Anguk Station）,从6号出口出站'), '安国站（Anguk Station），从6号出口出站');
+  assert.equal(fix('（Jogyesa Temple）,可以帮助你'), '（Jogyesa Temple），可以帮助你');
+});
+
+test('Latin names that end in a mark keep it', () => {
+  for (const same of ['Yahoo! 总部', '演唱会Who Is The Sky?', '价格（约50,000越南盾）']) assert.equal(fix(same), same);
 });

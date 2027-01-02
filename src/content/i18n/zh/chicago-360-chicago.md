@@ -7,14 +7,14 @@ description: 360 CHICAGO 位于约翰·汉考克大厦(John Hancock building)94�
 quickAnswer: 360 CHICAGO 位于约翰·汉考克大厦(John Hancock building)94层，地址875 N Michigan Ave,每天9:00–23:00开放，最后入场时间为22:00。它人气很旺，并不是什么小众秘境，所以最好选在周末一开门就去(9:00–11:00是最清静的时段),平日则几乎任何时间都不错。建议预留大约一小时，如果要排队体验TILT——那个悬空探出密歇根大道(Michigan Avenue)上方的玻璃观景台——则需要更久。
 faq:
   - q: 怎么去360 CHICAGO?
-    a: 它位于约翰·汉考克中心(John Hancock Center)内，地址875 N Michigan Ave。最近的CTA站是红线(Red Line)的Chicago Avenue站，往东步行约10分钟;棕线/紫线(Brown/Purple Line)的Chicago Avenue站稍远一些，在西侧。从市中心沿密歇根大道走过来也很方便。
-  - q: 什么时段人最少?
+    a: 它位于约翰·汉考克中心(John Hancock Center)内，地址875 N Michigan Ave。最近的CTA站是红线(Red Line)的Chicago Avenue站，往东步行约10分钟；棕线/紫线(Brown/Purple Line)的Chicago Avenue站稍远一些，在西侧。从市中心沿密歇根大道走过来也很方便。
+  - q: 什么时段人最少？
     a: 平日从开门(9点)到打烊(23点),客流量都比较平稳，所以平日任何时间去都可以。周末的话，最清静的时段是刚开门的9:00–11:00;要避开周六、周日下午2点到晚上10点这段最繁忙的时间。
-  - q: 应该预留多长时间游览?
-    a: 如果只是看观景台，预留45分钟即可;如果还想体验TILT并在同层的酒吧小酌，建议留60–90分钟。
-  - q: TILT值得体验吗?需要额外付费吗?
+  - q: 应该预留多长时间游览？
+    a: 如果只是看观景台，预留45分钟即可；如果还想体验TILT并在同层的酒吧小酌，建议留60–90分钟。
+  - q: TILT值得体验吗？需要额外付费吗？
     a: TILT是一个会向外倾斜、探出建筑边缘的玻璃平台，是单独计时体验，需要另外排队。这是此行最刺激的招牌项目——最好趁排队人少时尽早体验。具体价格请在预订时确认，通常是在普通门票基础上另外加购的项目。
-  - q: 如果想安排一整天行程，附近有什么好去处?
+  - q: 如果想安排一整天行程，附近有什么好去处？
     a: 从这里步行几步就能到达著名的“华丽一英里”(Magnificent Mile)购物街、箭牌大厦(Wrigley Building)、论坛报大厦(Tribune Tower),以及密歇根湖(Lake Michigan)畔的橡树街海滩(Oak Street Beach),很适合和登楼观景安排在同一天前后进行。
 ---
 

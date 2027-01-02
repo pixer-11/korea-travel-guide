@@ -191,6 +191,19 @@ t('한국어 긴 문단이 나뉘고 글자는 그대로다', () => {
   return norm(out.join(' ')) === norm(ko) ? null : '글자가 바뀌었다';
 });
 
+t('괄호나 따옴표 안의 문장 끝에서는 자르지 않는다 (일본어 글 두 편, 2027-01-02)', () => {
+  const same = (src, want) => (JSON.stringify(sentences(src)) === JSON.stringify(want) ? null : JSON.stringify(sentences(src)));
+  return same('店員さんに「オヌル ムォガ チョアヨ？（今日は何がおいしいですか？）」と尋ねます。人気はスープです。', ['店員さんに「オヌル ムォガ チョアヨ？（今日は何がおいしいですか？）」と尋ねます。', '人気はスープです。'])
+    ?? same('独り占めは無理です（狙い目は平日です。午前10時前です）。歩いて訪れます。', ['独り占めは無理です（狙い目は平日です。午前10時前です）。', '歩いて訪れます。'])
+    ?? same('Ask "Is it open? We are four." at the gate. Then wait.', ['Ask "Is it open? We are four." at the gate. ', 'Then wait.']);
+});
+
+t('닫히지 않은 괄호나 인치 표시 하나가 나머지를 묶어 두지 않는다', () => {
+  const same = (src, want) => (JSON.stringify(sentences(src)) === JSON.stringify(want) ? null : JSON.stringify(sentences(src)));
+  return same('案内は（入口にあります。中は静かです。', ['案内は（入口にあります。', '中は静かです。'])
+    ?? same('The screen is 65" wide. It hangs by the door. Ask there.', ['The screen is 65" wide. ', 'It hangs by the door. ', 'Ask there.']);
+});
+
 let fail = 0;
 for (const [name, fn] of cases) {
   let err;

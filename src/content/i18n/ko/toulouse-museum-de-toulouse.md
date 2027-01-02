@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: toulouse-museum-de-toulouse
-srcHash: '020234e02b00'
+srcHash: '2ed9450b205b'
 title: 툴루즈 자연사박물관(Muséum de Toulouse) 여행 가이드 (4.5★)
 description: 툴루즈 자연사박물관(Muséum de Toulouse)은 반나절이나 하루를 통째로 보낼 만한 곳으로, 골격 표본이 늘어선 긴 유리벽과 공룡 화석을 갖춘 19세기 자연사박물관이며, 바로 옆에는 자르댕 데 플랑트(Jardin des Plantes) 공원이 자리하고 있습니다. 4.5★(리뷰 5,165개). 방문객 후기, 운영시간, 팁을 확인하세요.
 quickAnswer: 툴루즈 자연사박물관(Muséum de Toulouse)은 반나절이나 하루를 통째로 보낼 만한 곳으로, 골격 표본이 늘어선 긴 유리벽과 공룡 화석을 갖춘 19세기 자연사박물관이며, 바로 옆에는 자르댕 데 플랑트(Jardin des Plantes) 공원이 자리하고 있습니다. 화요일부터 일요일까지 오전 10시~오후 6시에 운영하며, 월요일은 휴관입니다. 주말에는 하루 종일 붐비므로 전시실을 한적하게 둘러보고 싶다면 개관 시간에 맞춰 도착하는 것이 좋습니다.
@@ -43,7 +43,7 @@ faq:
 
 ## 찾아가는 법
 
-박물관은 툴루즈 중심가 외곽, 그랑 롱(Grand Rond) 로터리 근처인 35 Allées Jules Guesde에 위치해 있습니다. 이미 시내를 관광 중이라면 미디 운하(Canal du Midi)와 생세르냉 대성당(Basilique Saint-Sernin) 일대에서 걸어서 쉽게 갈 수 있습니다.
+박물관은 툴루즈 중심가 외곽, 그랑 롱(Grand Rond) 로터리 근처인 35 Allées Jules Guesde에 위치해 있습니다. 미디 운하(Canal du Midi)에서는 걸어서 쉽게 갈 수 있고, 생세르냉 대성당(Basilique Saint-Sernin) 일대에서는 시내를 가로질러 20분 남짓 걸립니다.
 
 지하철로는 B호선(Line B) 팔레 드 쥐스티스(Palais de Justice)역이 가장 가까우며, 알레(Allées)를 따라 도보로 약 10분 거리입니다. 여러 시내버스 노선도 입구에서 몇 분 거리에 정차합니다. 자가용을 이용한다면 주말에는 근처 노상 주차 공간이 부족하니, 파크 앤 라이드로 지하철을 이용하는 편이 더 편리합니다.
 

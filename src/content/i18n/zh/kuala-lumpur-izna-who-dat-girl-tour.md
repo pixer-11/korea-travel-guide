@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kuala-lumpur-izna-who-dat-girl-tour
-srcHash: '859d943d3c76'
+srcHash: '69eef70ffe33'
 title: izna「WHO DAT GIRL?」巡演吉隆坡站：日期、门票与场馆
 description: izna「WHO DAT GIRL?」巡演吉隆坡站的日期为2026年12月5日，场地为Zepp吉隆坡（Zepp Kuala Lumpur）。这是这支K-pop女团首次在马来西亚登台，也是她们首轮巡演中的吉隆坡一站。
 quickAnswer: izna「WHO DAT GIRL?」巡演吉隆坡站的日期为2026年12月5日，场地为Zepp吉隆坡（Zepp Kuala Lumpur）。这是这支K-pop女团首次在马来西亚登台，也是她们首轮巡演中的吉隆坡一站。Zepp吉隆坡的演出日历里设有本场专页，列出了票务信息和座位分区。

@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto cuesta una comida?
     a: Es un hawker centre económico (nivel de precio bajo), con la mayoría de los platos y pinchos a precios muy asequibles y pagados en efectivo; espera pagar por plato en el mostrador del puesto en lugar de recibir una cuenta en la mesa.
   - q: ¿Qué más puedo hacer cerca?
-    a: Changi Beach Park está a poca distancia caminando, y la terminal de ferris hacia Pulau Ubin, una isla más tranquila y ideal para andar en bicicleta, también queda cerca; ambas combinan de forma natural con una comida aquí.
+    a: Changi Beach Park está a poca distancia caminando, y la terminal de ferris hacia Pulau Ubin, una isla más tranquila e ideal para andar en bicicleta, también queda cerca; ambas combinan de forma natural con una comida aquí.
 ---
 
 Lo hueles antes de ver las mesas: el humo de carbón que se eleva de las parrillas de satay, el aroma dulce y salado del pandan y la leche de coco que sale de los puestos de nasi lemak. Changi Village Hawker Centre se encuentra en el extremo noreste de Singapur, un edificio de una sola planta al aire libre con techo de chapa ondulada, ventiladores de techo que zumban sin parar, y filas de mesas comunales de fórmica que claramente han visto décadas de codos apoyados y salsa de chile derramada.

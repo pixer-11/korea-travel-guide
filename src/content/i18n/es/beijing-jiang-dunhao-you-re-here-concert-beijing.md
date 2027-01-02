@@ -26,7 +26,7 @@ Al ser un sábado por la tarde, quienes vienen de fuera disponen de todo el día
 
 ## Qué significa en realidad «你来啦»
 
-«You're Here», el título en inglés, es una traducción aceptable, pero pierde parte de la calidez del original. 你来啦 es lo que dice un amigo al abrirle la puerta: *¡ah, ya has llegado!*. El 啦 final suaviza la frase y la convierte en un saludo más que en una simple constatación.
+«You're Here», el título en inglés, es una traducción aceptable, pero pierde parte de la calidez del original. 你来啦 es lo que dice un amigo al abrirle la puerta: *¡ah, ya has llegado!* El 啦 final suaviza la frase y la convierte en un saludo más que en una simple constatación.
 
 Ese tono encaja con un concierto de Jiang Dunhao, cantautor chino con un público muy fiel, porque el título se lee como una bienvenida del artista a sus seguidores. En las redes sociales chinas es habitual ver cómo los fans le devuelven la misma frase. Nadie puede garantizar de antemano el repertorio, así que cualquier lista que circule por internet debe tomarse como una mera suposición.
 

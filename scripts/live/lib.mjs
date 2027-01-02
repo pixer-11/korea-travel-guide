@@ -217,7 +217,10 @@ export const sticksOut = (page) => page.evaluate(() => {
 
 export async function launch() {
   const channel = process.env.PW_CHANNEL || (process.platform === 'win32' ? 'msedge' : 'chrome');
-  const b = await chromium.launch({ channel });
+  // On Windows over HTTP/2: from that PC's line HTTP/3 to our own site breaks off (ERR_QUIC_PROTOCOL_ERROR,
+  // pictures that never arrive), and two checks went red on 2027-01-02 while curl and the same pages without
+  // HTTP/3 were fine. The checks are about the page, not about that line.
+  const b = await chromium.launch({ channel, args: process.platform === 'win32' ? ['--disable-quic'] : [] });
   const newContext = b.newContext.bind(b);
   // A reader's browser, not "HeadlessChrome". Since 10-14 Travelpayouts'
   // widget host (tpemd.com) answers a HeadlessChrome UA with 403 text/plain,

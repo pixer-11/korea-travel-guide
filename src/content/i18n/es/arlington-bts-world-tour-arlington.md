@@ -15,7 +15,7 @@ faq:
   - q: ¿Tenía el AT&T Stadium alguna norma sobre bolsos?
     a: Sí. El AT&T Stadium aplica tanto en conciertos como en partidos de fútbol americano una política de bolsas transparentes al estilo de la NFL, y quienes llevaban una bolsa transparente pequeña pasaban el control de seguridad con mayor rapidez.
   - q: ¿Qué zona resultaba más práctica para alojarse durante las dos noches de conciertos?
-    a: Lo más cómodo eran los hoteles del distrito de ocio de Arlington (Entertainment District), a los que se podía ir a pie desde el estadio y desde Texas Live!. Desde Dallas o Fort Worth, el tráfico de la I-30 alargaba el trayecto tanto antes como después del concierto.
+    a: Lo más cómodo eran los hoteles del distrito de ocio de Arlington (Entertainment District), a los que se podía ir a pie desde el estadio y desde Texas Live! Desde Dallas o Fort Worth, el tráfico de la I-30 alargaba el trayecto tanto antes como después del concierto.
 ---
 
 ## Por qué este concierto era especial

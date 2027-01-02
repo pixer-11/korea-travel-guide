@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: katong-east-coast-park
-srcHash: 'a8c15244cd35'
+srcHash: '64594f8fe14d'
 title: 'East Coast Park: Guía de viaje de Katong (4.6★)'
 description: 'East Coast Park es una larga franja de playa ganada al mar, abierta las 24 horas, en la costa sureste de Singapur; se llega mejor desde Katong/Marine Parade y se disfruta mejor en bicicleta, patines o con un plato de cangrejo con chili. 4.6★ (32,358 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: East Coast Park es una larga franja de playa ganada al mar, abierta las 24 horas, en la costa sureste de Singapur; se llega mejor desde Katong/Marine Parade y se disfruta mejor en bicicleta, patines o con un plato de cangrejo con chili. Los fines de semana de mediodía a las 11pm son la hora punta que hay que evitar; mejor ir un día entre semana por la mañana o una noche de semana. Reserva medio día para la playa y el camino de bicicletas, o más si vas a quedarte en uno de los restaurantes de mariscos.
 faq:
   - q: ¿Cómo llego a East Coast Park desde Katong?
-    a: Es un trayecto corto en taxi, autobús o bicicleta desde Katong por Marine Parade Road; no hay una estación de MRT justo en el parque, así que la mayoría de los visitantes combina el autobús con una caminata o alquila una bicicleta en la entrada del parque.
+    a: Es un trayecto corto en taxi, autobús o bicicleta desde Katong por Marine Parade Road. En metro (MRT), las estaciones Marine Parade y Marine Terrace, de la línea Thomson-East Coast, quedan a unos 10 minutos a pie del parque.
   - q: ¿Cuál es el mejor momento para visitar y evitar las multitudes?
     a: Las mañanas entre semana antes de las 10am son las más tranquilas. Evita el sábado y el domingo entre las 12pm y las 11pm, que es consistentemente el tramo más concurrido.
   - q: ¿Cuánto tiempo debería pasar en East Coast Park?
@@ -26,11 +26,11 @@ Aquí se viene por la amplitud que el resto de la ciudad rara vez ofrece. Los bu
 
 ## Cómo llegar
 
-El parque se encuentra justo al sur de Katong y Marine Parade, y lo más fácil es llegar en bicicleta, taxi o autobús. Ninguna línea de MRT recorre directamente esta franja de la costa.
+El parque se encuentra justo al sur de Katong y Marine Parade, y se llega fácilmente en bicicleta, taxi, autobús o MRT. La línea Thomson-East Coast pasa unas calles tierra adentro: desde las estaciones Marine Parade y Marine Terrace hay unos 10 minutos a pie hasta el parque, y desde Siglap, unos 15 minutos hasta East Coast Lagoon Food Village.
 
 Desde Katong, es un breve trayecto por Marine Parade Road o a través de East Coast Park Service Road. Muchos visitantes alquilan bicicletas en Bedok Jetty o en el East Coast Recreation Centre y recorren un tramo pedaleando en lugar de caminarlo.
 
-Si vienes desde el centro de la ciudad, toma un autobús en dirección a Marine Parade y baja caminando por uno de los puentes peatonales que cruzan la East Coast Parkway.
+Si vienes desde el centro de la ciudad, toma la línea Thomson-East Coast hasta Marine Parade o Marine Terrace y baja caminando por uno de los pasos subterráneos que cruzan bajo la East Coast Parkway.
 
 ## Qué ver y hacer
 
