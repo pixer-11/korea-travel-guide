@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nice-promenade-des-anglais
-srcHash: '90a260bfa9d4'
+srcHash: '5eed75a76a5c'
 title: 'Promenade des Anglais: Guía de viaje de Niza'
 description: La Promenade des Anglais es el icónico paseo marítimo de Niza, bordeado de palmeras a lo largo de 7 km, que se extiende desde la zona del aeropuerto hasta el Casco Antiguo (Old Town).
 quickAnswer: La Promenade des Anglais es el icónico paseo marítimo de Niza, bordeado de palmeras a lo largo de 7 km, que se extiende desde la zona del aeropuerto hasta el Casco Antiguo (Old Town). Se disfruta mejor a pie o en bicicleta de alquiler, temprano por la mañana o al atardecer. Es gratuito, está abierto las 24 horas y se llega fácilmente en el tranvía T1 (parada de Masséna) o caminando un poco desde el Casco Antiguo. Calcula entre 1 y 2 horas para recorrer a pie un tramo central con buenas vistas, o medio día si alquilas una bicicleta y recorres todo su trayecto.
@@ -38,7 +38,7 @@ Ir en coche es posible, pero el estacionamiento en la calle a lo largo del paseo
 
 ## Qué ver y hacer
 
-Comienza en el extremo este, cerca del Casco Antiguo y la Colline du Château, donde el paseo se encuentra con el Quai des États-Unis; este tramo ofrece la vista clásica hacia los tejados de cúpulas rojas de Vieux Nice y las ruinas del castillo en la colina. Caminando o pedaleando hacia el oeste, pasarás por el Hôtel Negresco con su cúpula rosa de estilo Belle Époque (monumento histórico protegido), el Museo Masséna, instalado en una villa de estilo italiano, y las amplias playas públicas de arena y guijarros que bordean el mar, cada una con clubes de playa de temporada que ofrecen tumbonas y sombrillas mediante una tarifa diaria.
+Comienza en el extremo este, cerca del Casco Antiguo y la Colline du Château, donde el paseo se encuentra con el Quai des États-Unis; este tramo ofrece la vista clásica hacia los tejados rojos de Vieux Nice y las ruinas del castillo en la colina. Caminando o pedaleando hacia el oeste, pasarás por el Hôtel Negresco con su cúpula rosa de estilo Belle Époque (monumento histórico protegido), el Museo Masséna, instalado en una villa de estilo italiano, y las amplias playas públicas de arena y guijarros que bordean el mar, cada una con clubes de playa de temporada que ofrecen tumbonas y sombrillas mediante una tarifa diaria.
 
 Las famosas sillas azules, colocadas cada pocos metros, son gratuitas y están reservadas precisamente para eso: contemplar el Mediterráneo.
 

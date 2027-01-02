@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hsinchu-hsinchu-zoo
-srcHash: '910f7d1fbded'
+srcHash: 'c5129779c587'
 title: 'Zoológico de Hsinchu: Guía de viaje (4.1★)'
 description: 'Dentro del Parque Hsinchu, en el Distrito Este, el Zoológico de Hsinchu es el más antiguo de Taiwán y se recorre en solo 90 minutos a 2 horas. 4.1★ (20.073 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Dentro del Parque Hsinchu, en el Distrito Este, el Zoológico de Hsinchu es el más antiguo de Taiwán y se recorre en solo 90 minutos a 2 horas. Normalmente abre de 9:00 a 17:00 de martes a domingo y los fines de semana, entre las 10:00 y las 17:00, es cuando más gente hay, así que lo más tranquilo es visitarlo temprano un martes o miércoles por la mañana. Combínalo con el vecino Parque Hsinchu y la Galería de Cristal para completar una media jornada de paseo.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo se llega al Zoológico de Hsinchu sin coche?
     a: Desde la Estación de Tren de Hsinchu (Hsinchu Railway Station) hay unos 20 minutos caminando, o entre 10 y 15 minutos en taxi o autobús hasta el Parque Hsinchu, donde se encuentra el zoológico.
   - q: ¿Hay algo más que ver cerca?
-    a: 'Sí: el Parque Hsinchu rodea el zoológico, con estanques, una torre del reloj de la era japonesa y céspedes con sombra, ideales para combinar en una visita de media jornada.'
+    a: 'Sí: el Parque Hsinchu rodea el zoológico, con estanques, edificios de madera de la era japonesa y céspedes con sombra, ideales para combinar en una visita de media jornada.'
 ---
 
 ## Por qué ir
@@ -46,7 +46,7 @@ Lo más destacado:
 - **Casa de mamíferos pequeños** – un refugio fresco y en penumbra para las tardes calurosas
 - **Terrarios de reptiles** – serpientes y lagartos propios de las selvas de la región
 
-Calcula entre 90 minutos y dos horas para verlo con calma, sin prisas. Como todo está muy junto, es fácil combinarlo con un paseo por el propio Parque Hsinchu, que tiene estanques, una antigua torre del reloj de la era japonesa y céspedes con sombra que merecen una vuelta tranquila.
+Calcula entre 90 minutos y dos horas para verlo con calma, sin prisas. Como todo está muy junto, es fácil combinarlo con un paseo por el propio Parque Hsinchu, que tiene estanques, antiguos edificios de madera de la era japonesa y céspedes con sombra que merecen una vuelta tranquila.
 
 ## Cuándo ir
 
@@ -65,6 +65,6 @@ Esta es una atracción muy visitada y querida por la ciudad, no un hallazgo esco
 - **Llega a la apertura (9:00)** los fines de semana para adelantarte a la avalancha de 10:00 a 17:00; entre semana todo está más tranquilo en general.
 - **Paga con tarjeta o móvil siempre que puedas**: la mayoría de atracciones taiwanesas ya aceptan EasyCard o billeteras móviles habituales además de efectivo, aunque sigue siendo buena idea llevar algo de dinero en efectivo pequeño para tentempiés o vendedores del parque.
 - **No hace falta reservar con antelación**: no es una atracción solo por reserva, así que basta con presentarse dentro del horario de apertura.
-- **Combínalo con el Parque Hsinchu** en lugar de tratar el zoológico como una salida aparte; los locales suelen pasear por los estanques y la torre del reloj del parque antes o después de la visita.
+- **Combínalo con el Parque Hsinchu** en lugar de tratar el zoológico como una salida aparte; los locales suelen pasear junto a los estanques del parque antes o después de la visita.
 - **Ten en cuenta el cierre de los lunes al planificar tu visita.** El zoológico solo abre los lunes que forman parte de una serie de días festivos consecutivos, y pasar por alto este detalle es el error más común entre los visitantes.
 - Mantén la voz baja cerca de los recintos de los osos malayos y los macacos. Estos animales reaccionan al ruido, y observarlos en silencio permite verlos mejor y durante más tiempo con su comportamiento natural.

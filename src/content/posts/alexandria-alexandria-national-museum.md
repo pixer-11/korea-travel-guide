@@ -77,12 +77,12 @@ faq:
     a: The Roman theatre at Kom el-Dikka is a short walk away. The Bibliotheca Alexandrina and the Corniche are a short taxi ride north, and Raml Station's old cafés are close enough for lunch.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-03'
 ---
 
 ## A palace you read from the bottom up
 
-The building came first. Before it held artefacts, this cream-coloured Italianate villa on Tariq al-Horreya was a private mansion built for a wealthy Alexandrian merchant in the 1920s. Later it served as a consulate, and today it is one of the city's main museums. A small walled garden separates it from the traffic.
+The building came first. Before it held artefacts, this white Italianate villa on Tariq al-Horreya was a private mansion built for a wealthy Alexandrian merchant in the 1920s. Later it served as a consulate, and today it is one of the city's main museums. A small walled garden separates it from the traffic.
 
 Inside, the floors run in historical order. The basement holds the Pharaonic period, the ground floor the Graeco-Roman city, and the upper floor the Coptic, Islamic and modern eras. Walk down first and climb as you go, and you move forward through several thousand years of the same coastline.
 

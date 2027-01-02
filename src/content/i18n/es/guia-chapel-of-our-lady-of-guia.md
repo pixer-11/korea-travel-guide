@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guia-chapel-of-our-lady-of-guia
-srcHash: '4d01032fd979'
+srcHash: 'ac7c91743e48'
 title: 'Capilla de Nuestra Señora de la Guía: guía de viaje'
 description: En lo alto de la Colina de la Guía, el punto más elevado de la península de Macao, la Capilla de Nuestra Señora de la Guía se alza dentro de la Fortaleza de la Guía, junto al faro de 1865.
 quickAnswer: Dentro de la Fortaleza de la Guía, en la colina del mismo nombre, se encuentra la Capilla de Nuestra Señora de la Guía. La colina es el punto más elevado de la península de Macao, y la capilla comparte recinto con el Faro de la Guía, de 1865. Abre todos los días de 10am a 5pm. Lo más cómodo es subir en el breve trayecto del Teleférico de la Guía, que sale del Jardín de Flora. Entre 45 y 60 minutos bastan para ver la capilla, sus frescos y las murallas de la fortaleza.
@@ -20,7 +20,7 @@ faq:
 
 ## Una sala encalada en la cima de Macao
 
-Ningún otro punto de la península de Macao supera en altura a la Colina de la Guía. Cerca de la cumbre, tras las murallas de piedra de una fortaleza del siglo XVII, se levantan una pequeña capilla de gruesos muros blancos y sencillo campanario y, a su lado, un faro. Desde aquí arriba se divisan a sus pies las torres de los casinos y, a lo lejos, los puentes que se adentran en el estuario del río de las Perlas.
+Ningún otro punto de la península de Macao supera en altura a la Colina de la Guía. Cerca de la cumbre, tras las murallas de piedra de una fortaleza del siglo XVII, se levantan una pequeña capilla de gruesos muros blancos con ribetes amarillos y, a su lado, un faro. Desde aquí arriba se divisan a sus pies las torres de los casinos y, a lo lejos, los puentes que se adentran en el estuario del río de las Perlas.
 
 Los soldados portugueses construyeron la fortaleza entre 1622 y 1638. La capilla de su interior data de alrededor de 1622 y fue fundada originalmente por monjas clarisas. En 2005 pasó a integrarse en el Centro Histórico de Macao, declarado Patrimonio Mundial por la UNESCO. Como la mayoría de quienes visitan Macao nunca suben a la colina, la capilla suele ser un rincón tranquilo, muy lejos de las multitudes que se agolpan en las Ruinas de San Pablo.
 

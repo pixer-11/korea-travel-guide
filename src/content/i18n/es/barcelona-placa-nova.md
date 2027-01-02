@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: barcelona-placa-nova
-srcHash: '947291fad72a'
+srcHash: 'ec5d933e9039'
 title: 'Plaça Nova: Guía de viaje de Barcelona'
-description: Plaça Nova es la pequeña plaza bordeada de palmeras justo donde una puerta romana de Barcelona da paso al Barrio Gótico, encajada entre la Catedral y la Carrer del Bisbe.
-quickAnswer: Plaça Nova es la pequeña plaza bordeada de palmeras justo donde una puerta romana de Barcelona da paso al Barrio Gótico, encajada entre la Catedral y la Carrer del Bisbe. Se puede ver fácilmente en 15-20 minutos, es mejor visitarla a primera hora de la mañana antes de que la Catedral se llene de gente, y merece la pena combinarla con un paseo por la Carrer del Bisbe hasta la Plaça Sant Jaume.
+description: Plaça Nova es la pequeña plaza pavimentada en piedra, justo donde una puerta romana de Barcelona da paso al Barrio Gótico, encajada entre la Catedral y la Carrer del Bisbe.
+quickAnswer: Plaça Nova es la pequeña plaza pavimentada en piedra, justo donde una puerta romana de Barcelona da paso al Barrio Gótico, encajada entre la Catedral y la Carrer del Bisbe. Se puede ver fácilmente en 15-20 minutos, es mejor visitarla a primera hora de la mañana antes de que la Catedral se llene de gente, y merece la pena combinarla con un paseo por la Carrer del Bisbe hasta la Plaça Sant Jaume.
 faq:
   - q: ¿Cómo se llega a Plaça Nova?
     a: Toma la Línea 4 de metro hasta Jaume I (unos 5 minutos a pie) o la Línea 3 hasta Liceu (8-10 minutos a pie). Una vez que llegas, todo es peatonal, justo frente a la Catedral de Barcelona.

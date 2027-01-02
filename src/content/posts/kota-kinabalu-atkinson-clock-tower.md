@@ -87,11 +87,11 @@ faq:
     a: The Signal Hill Observatory Platform is a few minutes further uphill, and Gaya Street's market area is an easy walk away — both pair well with a clock tower visit.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-02'
+updatedDate: '2027-01-03'
 ---
 ## Why it's worth the short detour
 
-You'll spot it before you reach it: a squat, white-painted wooden tower barely taller than the shophouses around it. This is Kota Kinabalu's oldest standing structure, built in 1905, and it looks almost modest next to the mirrored high-rises of modern KK.
+You'll spot it before you reach it: a slim, white-painted wooden tower standing on a low hillside above the shophouses. This is Kota Kinabalu's oldest standing structure, built in 1905, and it looks almost modest next to the mirrored high-rises of modern KK.
 
 That contrast is the point. Named after Francis George Atkinson, the city's first district officer, who died of malaria at 28, the tower is his memorial: his mother gave the clock, and his friends paid for the tower. It's survived earthquakes, Japanese occupation, and Allied bombing raids in WWII that flattened most of the old town around it.
 

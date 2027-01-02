@@ -1,6 +1,6 @@
 ---
 title: 'Les Ventres Jaunes: Where to Eat in Lyon (4.6★)'
-description: Les Ventres Jaunes is a "bouchon"-style restaurant on Place Neuve Saint-Jean in Vieux Lyon, serving generous homestyle French cooking (quenelles, andouillette, gratins) in a rustic yellow-toned dining room with exposed rafters. 4.6★ (4,151 reviews). What visitors say, hours, and tips.
+description: Les Ventres Jaunes is a "bouchon"-style restaurant on Place Neuve Saint-Jean in Vieux Lyon, serving generous homestyle French cooking (quenelles, andouillette, gratins) in the middle of the old town. 4.6★ (4,151 reviews). What visitors say, hours, and tips.
 country: France
 region: Lyon
 category: restaurant
@@ -52,7 +52,7 @@ place:
 tags:
   - lyon
   - street food
-quickAnswer: Les Ventres Jaunes is a "bouchon"-style restaurant on Place Neuve Saint-Jean in Vieux Lyon, serving generous homestyle French cooking (quenelles, andouillette, gratins) in a rustic yellow-toned dining room with exposed rafters. It's open daily 11:30am–2:30pm and 6:30–10pm, is well-known and consistently full, so book ahead or arrive right at opening for lunch or dinner. Budget mid-range prices and expect a full house all weekend, from noon straight through to 10pm.
+quickAnswer: Les Ventres Jaunes is a "bouchon"-style restaurant on Place Neuve Saint-Jean in Vieux Lyon, serving generous homestyle French cooking (quenelles, andouillette, gratins) in the middle of the old town. It's open daily 11:30am–2:30pm and 6:30–10pm, is well-known and consistently full, so book ahead or arrive right at opening for lunch or dinner. Budget mid-range prices and expect a full house all weekend, from noon straight through to 10pm.
 faq:
   - q: Do I need a reservation?
     a: It's not strictly required but strongly recommended, especially for dinner and weekends. This is a well-known spot in Vieux Lyon and tables fill fast.
@@ -66,14 +66,14 @@ faq:
     a: The quenelle de brochet in nantua sauce and the andouillette are the signature choices.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-02'
+updatedDate: '2027-01-03'
 ---
 
 ## First impressions
 
-You spot it before you reach it, the mustard-yellow façade glowing against the grey stone of Place Neuve Saint-Jean, tucked into the tangle of Renaissance lanes that make up Vieux Lyon. Step through the door and the room folds around you: low beams, exposed rafters darkened by decades of use, walls the color of egg yolk, tables pushed close enough that you'll hear your neighbors debating whether to order the quenelle or the andouillette.
+Les Ventres Jaunes stands on Place Neuve Saint-Jean, a small square tucked into the tangle of Renaissance lanes that make up Vieux Lyon. Expect a full, talkative room where you'll hear your neighbors debating whether to order the quenelle or the andouillette.
 
-It's the kind of interior that doesn't perform "rustic", it simply is, worn in by years of service rather than styled to look that way.
+Guests praise the warm welcome and the generous plates.
 
 ## What's on the plate
 

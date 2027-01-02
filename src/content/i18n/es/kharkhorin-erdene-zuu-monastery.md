@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kharkhorin-erdene-zuu-monastery
-srcHash: '875a48963a85'
+srcHash: '5b0d5358d22f'
 title: 'Monasterio de Erdene Zuu: guía de viaje de Kharkhorin (4.5★)'
 description: A las afueras de Kharkhorin, en la provincia de Övörkhangai, se alza el monasterio de Erdene Zuu, valorado con 4.5★ (1,190 reseñas). Opiniones de los visitantes, horarios y consejos.
 quickAnswer: 'A las afueras de Kharkhorin, en la provincia de Övörkhangai, se encuentra el monasterio de Erdene Zuu, el monasterio budista más antiguo que se conserva en Mongolia. Lo rodea una larga muralla blanca jalonada de estupas. Conviene llegar a las 9:00: la franja más tranquila, todos los días, es de 9:00 a 10:00, y los fines de semana es mejor evitar el intervalo de 11:00 a 14:00.'
@@ -30,7 +30,7 @@ Tómese la visita con calma. Los interiores son reducidos, pero los desplazamien
 
 - **Los tres templos Zuu** (Baruun Zuu, Gol Zuu, Zuun Zuu): salas de estilo chino con tejados de teja verde que albergan estatuas de Buda en distintas edades, además de thangkas y máscaras.
 - **Lavrin Süm**: en este templo encalado de estilo tibetano los monjes siguen oficiando sus ceremonias.
-- **La Estupa Dorada**: la gran estupa dorada que preside el centro del recinto.
+- **La Estupa Dorada**: la gran estupa de remate dorado que preside el centro del recinto.
 - **Las puertas y la muralla**: recorra un tramo del perímetro para comprobar hasta dónde llega la hilera de estupas.
 
 Reserve entre 1.5 y 2 horas. Si además quiere conocer el Museo de Karakórum (Kharakhorum Museum), situado a un corto paseo hacia el sur, añada otra hora: sus piezas procedentes de excavaciones narran la historia de la antigua capital. Justo fuera de la muralla, sobre una pequeña loma, descansa una de las tortugas de piedra de Karakórum.

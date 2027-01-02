@@ -56,7 +56,7 @@ faq:
     a: Bordeaux Cathedral (Cathédrale Saint-André) is right across the square, and it's a short walk to the Grand Théâtre, Place Gambetta, and the shopping street Rue Sainte-Catherine.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-02'
+updatedDate: '2027-01-03'
 ---
 
 ## Why this tower, and why alone
@@ -69,7 +69,7 @@ It's a small footprint of a monument, but it's dense with the kind of layered hi
 
 You enter at the base into a cool stone stairwell, and almost immediately the staircase narrows into a tight spiral, worn, uneven steps that curve up through the tower's thick medieval walls. There's no elevator, and there isn't much room to pass someone coming down, so the ascent has a rhythm of its own: shuffle up, pause at a slit window for a shaft of light and a breath, keep going.
 
-It's around 230 steps depending on where you're counting from, and by the last stretch your legs know it. Then the stairwell opens onto the open-air viewing gallery, and the payoff is immediate, the whole historic center spreads out in a patchwork of honey-colored limestone facades and steep grey-black roofs, with the twin spires of the cathedral close enough to feel like you could touch them, and the Garonne River glinting beyond the rooftops toward the Pont de Pierre.
+It's around 230 steps depending on where you're counting from, and by the last stretch your legs know it. Then the stairwell opens onto the open-air viewing gallery, and the payoff is immediate, the whole historic center spreads out in a patchwork of honey-colored limestone facades and tiled roofs, with the twin spires of the cathedral close enough to feel like you could touch them, and the Garonne River glinting beyond the rooftops toward the Pont de Pierre.
 
 ## What to look for from the top
 

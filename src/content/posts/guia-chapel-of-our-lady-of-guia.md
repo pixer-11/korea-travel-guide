@@ -55,12 +55,12 @@ faq:
     a: The lighthouse interior is generally not open to the public. You can see the 1865 tower up close from the fortress grounds next to the chapel.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-02'
+updatedDate: '2027-01-03'
 ---
 
 ## A whitewashed room at the top of Macau
 
-Guia Hill is the highest ground on the Macau peninsula. Near its summit sits a small chapel with thick white walls and a plain bell tower. Next to it stands a lighthouse, all inside the stone walls of a 17th-century fortress. From up here you can see the casino towers below and the bridges heading out over the Pearl River estuary.
+Guia Hill is the highest ground on the Macau peninsula. Near its summit sits a small chapel with thick white walls and yellow trim. Next to it stands a lighthouse, all inside the stone walls of a 17th-century fortress. From up here you can see the casino towers below and the bridges heading out over the Pearl River estuary.
 
 Portuguese soldiers built the fortress between 1622 and 1638. The chapel inside dates from around 1622 and was originally established by Clarist nuns. Since 2005 it has been part of the Historic Centre of Macao UNESCO World Heritage Site. Most visitors to Macau never come up the hill, so the chapel is usually a quiet stop compared with the crowds at the Ruins of St. Paul's.
 

@@ -48,7 +48,7 @@ faq:
     a: Chiba Shrine is about a kilometre to the southeast. Chiba Zoological Park is a separate trip by monorail, about 12 minutes from Chiba Station to Dobutsu-koen.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-03'
 heroImage:
   url: >-
     https://upload.wikimedia.org/wikipedia/commons/b/b7/Watauchi-ike_of_Chiba_Park_20110412a.jpg
@@ -74,7 +74,7 @@ Chiba Monorail also has a stop, Chiba Koen, that puts you right at the park's ed
 
 ## What to see and do
 
-The centerpiece is the large pond, where from March to November (not Mondays or rainy days) you can rent a rowboat or a swan-shaped pedal boat and drift past the lotus leaves, a simple, unhurried way to spend twenty or thirty minutes. Ringing the water are cherry trees that draw hanami crowds with picnic blankets and convenience-store bento in late March and early April; come at a different time of year and the same spot is just a quiet stretch of grass.
+The centerpiece is the large pond, where from March to November (not Mondays or rainy days) you can rent a rowboat or a swan-shaped pedal boat, a simple, unhurried way to spend twenty or thirty minutes. Ringing the water are cherry trees that draw hanami crowds with picnic blankets and convenience-store bento in late March and early April; come at a different time of year and the same spot is just a quiet stretch of grass.
 
 The park also has sports facilities, including tennis courts and an athletic field, so you'll see as many people in workout clothes as tourists with cameras. Chiba Shrine is about a kilometre away, a detour if you want a stop at a working Shinto shrine before or after your walk. Chiba Zoological Park is not beside the park, but if you're traveling with kids, a monorail ride to it makes for a fuller day.
 

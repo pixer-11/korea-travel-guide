@@ -57,10 +57,10 @@ faq:
   - q: How do I get to Hsinchu Zoo without a car?
     a: From Hsinchu Railway Station it's about a 20-minute walk or a 10–15 minute taxi/bus ride into Hsinchu Park, where the zoo is located.
   - q: Is there anything else to see nearby?
-    a: Yes, Hsinchu Park surrounds the zoo, with ponds, a Japanese-era clock tower, and shaded lawns worth combining into a half-day visit.
+    a: Yes, Hsinchu Park surrounds the zoo, with ponds, Japanese-era wooden buildings, and shaded lawns worth combining into a half-day visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-03'
 ---
 ## Why go
 
@@ -90,7 +90,7 @@ Highlights to look for:
 - **Small mammal house** – a cool, dim retreat on hot afternoons
 - **Reptile displays** – snakes and lizards native to the region's rainforests
 
-Budget 90 minutes to two hours to see it properly without rushing. Because everything sits close together, it's an easy add-on to a walk through Hsinchu Park itself, which has ponds, an old Japanese-era clock tower, and shaded lawns worth a slow lap.
+Budget 90 minutes to two hours to see it properly without rushing. Because everything sits close together, it's an easy add-on to a walk through Hsinchu Park itself, which has ponds, old Japanese-era wooden buildings, and shaded lawns worth a slow lap.
 
 ## When to go
 
@@ -109,6 +109,6 @@ This is a well-visited, well-loved city attraction, not a hidden find, so timing
 - **Arrive at opening (9am)** on weekends to beat the 10am–5pm rush; weekdays are calmer all around.
 - **Pay by card or mobile payment** where possible. Most Taiwanese attractions now accept EasyCard or common mobile wallets alongside cash, though carrying some small notes is still sensible for snacks or park vendors.
 - **No advance booking needed**. This isn't a reservation-only attraction, so just show up within opening hours.
-- **Combine it with Hsinchu Park** rather than treating the zoo as a standalone trip; locals typically stroll the park's ponds and clock tower before or after.
+- **Combine it with Hsinchu Park** rather than treating the zoo as a standalone trip; locals typically stroll around the park's ponds before or after.
 - **Plan around Monday closures.** The zoo only opens on Mondays that fall within a run of consecutive public holidays, and this trips up more visitors than any other mistake.
 - Keep voices low near the sun bear and macaque enclosures. These animals react to noise, and quieter viewing gets you better, longer looks at natural behavior.

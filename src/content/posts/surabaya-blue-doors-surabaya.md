@@ -1,10 +1,6 @@
 ---
 title: 'Blue Doors: Surabaya Travel Guide'
-description: >-
-  Blue Doors Surabaya is a photogenic coffee shop on Jl. Imam Bonjol in
-  Tegalsari, a short taxi or ride-hail trip from Surabaya's city center, best
-  visited on a weekday morning or mid-afternoon to enjoy its blue-and-white
-  facade and shaded courtyard without a crowd.
+description: Blue Doors Surabaya is a photogenic coffee shop on Jl. Imam Bonjol in Tegalsari, a short taxi or ride-hail trip from Surabaya's city center, best visited on a weekday morning or mid-afternoon to enjoy the old house and its plant-filled courtyard without a crowd.
 country: Indonesia
 region: Surabaya
 category: trendy
@@ -62,13 +58,7 @@ place:
 tags:
   - surabaya
   - trendy cafe
-quickAnswer: >-
-  Blue Doors Surabaya is a photogenic coffee shop on Jl. Imam Bonjol in
-  Tegalsari, a short taxi or ride-hail trip from Surabaya's city center, best
-  visited on a weekday morning or mid-afternoon to enjoy its blue-and-white
-  facade and shaded courtyard without a crowd. Budget an hour or two for coffee,
-  brunch, and photos. It's an easy pairing with a walk around the DR.
-  Soetomo/Darmo area's colonial-era streets.
+quickAnswer: Blue Doors Surabaya is a photogenic coffee shop on Jl. Imam Bonjol in Tegalsari, a short taxi or ride-hail trip from Surabaya's city center, best visited on a weekday morning or mid-afternoon to enjoy the old house and its plant-filled courtyard without a crowd. Budget an hour or two for coffee, brunch, and photos. It's an easy pairing with a walk around the DR. Soetomo/Darmo area's colonial-era streets.
 faq:
   - q: How do I get to Blue Doors Surabaya without a car?
     a: Use Gojek or Grab (Indonesia's main ride-hailing apps) to Jl. Imam Bonjol No. 21 in Tegalsari — it's a well-known street, so drivers recognize it easily. A metered taxi works just as well.
@@ -79,15 +69,15 @@ faq:
   - q: How long should I plan to stay?
     a: About 60–90 minutes for coffee and photos, or up to two hours if you're having brunch or working from a table.
   - q: Is Blue Doors good for photos?
-    a: Yes, its blue-shuttered white facade and plant-filled courtyard are the main draw, with a 4.7 rating from nearly 1,200 reviewers reflecting its popularity as a photogenic café.
+    a: Yes, the restored colonial-era house and its plant-filled courtyard are the main draw, with a 4.7 rating from nearly 1,200 reviewers reflecting its popularity as a photogenic café.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-18'
+updatedDate: '2027-01-03'
 ---
 
 ## Why go
 
-Surabaya's café scene has exploded over the past decade, but Blue Doors stands out for its look before its menu: whitewashed walls, cobalt-blue shutters and doors, and greenery spilling over a courtyard that feels more Mediterranean than East Java. With a 4.7 rating across nearly 1,200 reviews, it has built a loyal following among people chasing a good flat white and an even better photo backdrop, without becoming an overrun tourist stop.
+Surabaya's café scene has exploded over the past decade, but Blue Doors stands out for its look before its menu: a restored colonial-era house with its old mouldings and stained glass, and a courtyard filled with greenery. With a 4.7 rating across nearly 1,200 reviews, it has built a loyal following among people chasing a good flat white and an even better photo backdrop, without becoming an overrun tourist stop.
 
 This is a trendy, design-forward hangout rather than a heritage landmark, which is exactly its appeal, a calm, aesthetic pocket in a busy commercial pocket of the city.
 
@@ -99,11 +89,11 @@ Blue Doors sits on Jl. Imam Bonjol No. 21, in the DR. Soetomo area of Tegalsari 
 - **Taxi:** widely available and metered; give the driver the Jl. Imam Bonjol address directly, as it's a known street rather than an obscure lane.
 - **Self-drive/rental car:** parking on Jl. Imam Bonjol is street-side and limited, so arriving before midday or after the lunch rush makes finding a spot easier.
 
-The street itself is lined with clinics, schools, and older Dutch-era houses, so the café's bright blue facade is easy to spot once you're on the block.
+The street itself is lined with clinics, schools, and older Dutch-era houses, so the café's old house fits right in.
 
 ## What to see and order
 
-The main draw is the building itself, a converted house with tall white walls, blue-framed windows and doors, and enough climbing plants and potted greenery to make almost any corner photogenic. The courtyard and interior are arranged in distinct nooks, so it doesn't feel like one big dining room; expect a mix of indoor air-conditioned seating and open-air garden tables.
+The main draw is the building itself, a converted house with stained glass in its doors and windows, and enough climbing plants and potted greenery to make almost any corner photogenic. The courtyard and interior are arranged in distinct nooks, so it doesn't feel like one big dining room; expect a mix of indoor air-conditioned seating and open-air garden tables.
 
 On the menu, expect a standard specialty-coffee lineup (espresso-based drinks, manual brews, and often a matcha or non-coffee option) alongside an all-day brunch menu of Western-leaning dishes (think eggs, toast, pasta, and rice bowls) that Surabaya's café crowd favors. Portions and exact prices shift over time, so treat any number you see online as approximate and check the current menu on arrival.
 

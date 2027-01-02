@@ -84,24 +84,24 @@ faq:
   - q: Is there an entrance fee?
     a: No, entry to the park is free.
   - q: How long should I plan to spend here?
-    a: Most visitors spend 45 minutes to an hour walking the paths, viewing the pagoda, and sitting by the lake. Joggers and families with kids often stay longer.
+    a: Most visitors spend 45 minutes to an hour walking the paths, looking at the Zheng He statue, and sitting by the lake. Joggers and families with kids often stay longer.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-03'
 ---
 ## Why go
 
 You come here for the lake, not the monuments. Malaysia-China Friendship Park sits around a lake in Tabuan Heights, a few kilometres from the city center, and its whole appeal is the open sky over the water.
 
-The park was built to mark the bilateral ties between Malaysia and China, and you'll notice the design cues immediately. Paved courtyards, a pagoda-style structure, and manicured hedges give it a formal, symmetrical feel that's different from riverside stretches like the waterfront downtown.
+The park was built to mark the bilateral ties between Malaysia and China, and you'll notice the design cues immediately. Paved courtyards, a Chinese gateway with sweeping tiled roofs, and manicured hedges give it a formal feel that's different from riverside stretches like the waterfront downtown.
 
 ## What you'll actually see
 
-The centerpiece is a multi-tiered pagoda near the water, its red-and-gold trim catching the light in late afternoon. Wide paved paths loop around lawns and flowerbeds, shaded by young trees that haven't yet grown tall enough to block the sun at midday.
+The centerpiece is the lake, with a tall statue of the Ming admiral Zheng He at one end, standing on a stone platform shaped like a junk. A tea pavilion stands over the water. Wide paved paths loop around lawns and flowerbeds, shaded by young trees that haven't yet grown tall enough to block the sun at midday.
 
 Benches face the lake, and locals use them exactly as you'd expect: reading, napping, watching the fish. There's a children's play area on one side, and joggers use the perimeter path as a loop.
 
-- The pagoda and its viewing platform by the lake
+- The Zheng He statue on its junk-shaped platform
 - Lakeside benches and open lawns for sitting or picnicking
 - A playground for kids
 - Wide paved paths good for strollers, wheelchairs, or a slow bike ride
@@ -110,15 +110,15 @@ Benches face the lake, and locals use them exactly as you'd expect: reading, nap
 
 The park is open every day from 5am to 10pm, which gives you a wide window to work with. Weekdays between 7am and 3pm are consistently the calmest stretch, with plenty of open bench space and clear paths.
 
-On weekends, arrive early, 7am to 11am is your quiet window before families and groups start showing up. Try to avoid weekend afternoons and evenings, roughly 4pm to 10pm, when the paths and pagoda area get genuinely crowded.
+On weekends, arrive early, 7am to 11am is your quiet window before families and groups start showing up. Try to avoid weekend afternoons and evenings, roughly 4pm to 10pm, when the paths and the lakeside get genuinely crowded.
 
-Early morning also happens to be the most comfortable time weather-wise, before Kuching's midday humidity sets in. Sunset is the other sweet spot: the pagoda glows, and the lake turns copper, though you'll be sharing the view with more people by then.
+Early morning also happens to be the most comfortable time weather-wise, before Kuching's midday humidity sets in. Sunset is the other sweet spot: the lake turns copper, though you'll be sharing the view with more people by then.
 
 ## Getting there
 
-The park sits on Jalan Song in Tabuan Heights, on the opposite bank from central Kuching's main waterfront. Most visitors arrive by car, taxi, or ride-hailing app, since there's no direct rail link in Kuching and public bus routes here are limited and infrequent.
+The park sits on Jalan Song in Tabuan Heights, about 5 km south-east of central Kuching's main waterfront, on the same side of the river. Most visitors arrive by car, taxi, or ride-hailing app, since there's no direct rail link in Kuching and public bus routes here are limited and infrequent.
 
-If you're staying near the main Kuching Waterfront or the Old Courthouse area, expect roughly a 10-15 minute drive depending on traffic and bridge crossings. Parking is available on-site and is generally straightforward outside peak weekend hours.
+If you're staying near the main Kuching Waterfront or the Old Courthouse area, expect roughly a 10-15 minute drive depending on traffic. Parking is available on-site and is generally straightforward outside peak weekend hours.
 
 Some visitors combine a stop here with a visit to the Sarawak River waterfront before or after.
 
@@ -130,7 +130,7 @@ Locals treat this as a place to exercise, not just sightsee. Come for an early j
 - **Avoid**: weekend afternoons and evenings (4pm–10pm), when crowds peak
 - **Cost**: entry is free
 - **Etiquette**: keep noise down near benches where people nap or read; it's a shared public space, not a tourist site with staff managing flow
-- **Photos**: shoot the pagoda from the lower platform near the water for the classic water-and-roofline angle
+- **Photos**: shoot across the lake, with the Zheng He statue or the tea pavilion on the far bank
 
 The most common visitor mistake is arriving at sunset on a Saturday expecting a peaceful photo. That's exactly when it's busiest. Shift your visit a few hours earlier and you'll get the same view with a fraction of the people.
 

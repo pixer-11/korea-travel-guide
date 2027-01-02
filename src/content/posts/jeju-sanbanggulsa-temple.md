@@ -41,7 +41,7 @@ faq:
     a: Yongmeori Coast's volcanic rock shelf sits right below the temple, and Sagye Beach and Songaksan are both a short drive away for a longer coastal loop.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-02'
+updatedDate: '2027-01-03'
 ---
 
 ## Why go
@@ -76,7 +76,7 @@ Because Sanbanggulsa is under the radar compared to Jeju's headline sights, you'
 
 ## How to visit like a local
 
-Wear shoes with real grip. The stone steps get slick when wet, and there's no railing for most of the climb. Budget 45 minutes to an hour total, a bit longer if you're walking the Yongmeori shoreline afterward.
+Wear shoes with real grip. The stone steps get slick when wet. Budget 45 minutes to an hour total, a bit longer if you're walking the Yongmeori shoreline afterward.
 
 Entry involves a small admission fee, with a combined ticket for both the temple and the coastal path, paid by cash or card at the ticket booth, confirm current pricing before you go since it does shift.
 

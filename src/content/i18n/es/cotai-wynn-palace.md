@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cotai-wynn-palace
-srcHash: '6264bbc6235a'
+srcHash: 'c02a5c1f5243'
 title: 'Wynn Palace: guía de viaje de Cotai (4.6★)'
 description: El Wynn Palace es un complejo hotelero con casino situado en la Avenida da Nave Desportiva, en Cotai (Macao). Cuenta con 4.6★ (9,207 reseñas). Le contamos qué opinan los visitantes, cuál es su horario y algunos consejos útiles.
 quickAnswer: El Wynn Palace es un complejo hotelero con casino situado en la Avenida da Nave Desportiva, en Cotai (Macao). La visita típica incluye el trayecto gratuito en la góndola SkyCab sobre el Performance Lake, el espectáculo de fuentes, los arreglos florales del vestíbulo y una cena en alguno de sus restaurantes. Como abre las 24 horas, conviene organizarse en función de los espectáculos nocturnos de las fuentes y reservar entre dos y tres horas.
@@ -22,7 +22,7 @@ faq:
 
 En la mayoría de los complejos se entra a pie. En el Wynn Palace, en cambio, puede llegar a bordo del SkyCab, una góndola gratuita que sobrevuela el Performance Lake hasta la entrada del hotel. Desde la cabina acristalada se ven abajo los chorros de las fuentes y, a lo lejos, el resto del Cotai Strip.
 
-El edificio, una torre curva en rojo y dorado, se alza en la Avenida da Nave Desportiva. Se inauguró en 2016 como el segundo complejo de Wynn en Macao y desde entonces figura entre los establecimientos con más reseñas de la zona. Recibe visitantes a cualquier hora, así que no espere encontrarlo vacío.
+El edificio, una torre curva de cristal oscuro con ribetes dorados, se alza en la Avenida da Nave Desportiva. Se inauguró en 2016 como el segundo complejo de Wynn en Macao y desde entonces figura entre los establecimientos con más reseñas de la zona. Recibe visitantes a cualquier hora, así que no espere encontrarlo vacío.
 
 ## Qué ver sin gastar
 

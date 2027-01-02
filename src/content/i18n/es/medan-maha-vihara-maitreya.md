@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: medan-maha-vihara-maitreya
-srcHash: 'a100f797bd80'
+srcHash: '1b0cfc15a45d'
 title: 'Maha Vihara Maitreya: Guía de viaje de Medan (4,7★)'
 description: 'El Maha Vihara Maitreya se encuentra en la urbanización Cemara Asri, al noreste de Medan, a unos 20-30 minutos del centro en coche o app de transporte. 4,7★ (4.582 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: El Maha Vihara Maitreya se encuentra en la urbanización Cemara Asri, al noreste de Medan, a unos 20-30 minutos del centro en coche o app de transporte. Abre todos los días de 6:00 a 20:00, y el momento más tranquilo es de 7:00 a 11:00 entre semana o de 7:00 a 9:00 los fines de semana, antes de que se llene de gente entre las 9:00 y las 20:00 los fines de semana. Calcule una hora para recorrer el recinto y el patio, más si además come en la cafetería vegetariana.
@@ -20,7 +20,7 @@ faq:
 
 ## Qué es este lugar
 
-El Maha Vihara Maitreya es uno de los complejos de templos budistas más grandes de Indonesia, construido en un estilo arquitectónico chino en lugar de las formas javanesas o balinesas que la mayoría de los visitantes esperan encontrar. El salón principal luce el tejado escalonado, los pilares rojos y los adornos dorados típicos del diseño de los templos chinos, todo ello a una escala que lo convierte en un punto de referencia dentro de la urbanización Cemara Asri.
+El Maha Vihara Maitreya es uno de los complejos de templos budistas más grandes de Indonesia, construido en un estilo arquitectónico chino en lugar de las formas javanesas o balinesas que la mayoría de los visitantes esperan encontrar. El salón principal luce los tejados escalonados y curvos de color naranja típicos del diseño de los templos chinos, todo ello a una escala que lo convierte en un punto de referencia dentro de la urbanización Cemara Asri.
 
 Amplios patios y jardines cuidados rodean el salón, con estatuas y pabellones repartidos por todo el recinto en lugar de concentrarse en un solo edificio. Reúne cerca de 4.600 reseñas en línea con una puntuación de 4,7, lo que lo convierte en uno de los lugares mejor valorados del distrito de Deli Serdang.
 

@@ -51,7 +51,7 @@ faq:
     a: The other Taipa Houses-Museum buildings share the same promenade. The 1885 Church of Our Lady of Carmel sits up the steps behind them, and the Rua do Cunha food lane, with its pork chop buns, almond cookies and serradura, is a few minutes' walk inland.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-03'
 ---
 
 ## A green house facing the old shoreline
@@ -112,7 +112,7 @@ Many visitors stop at the facades and never go inside. If you do the same, you'l
 
 The house is the start of a loop through the village, not the whole day.
 
-Right above the houses, up a flight of stone steps, stands the **Church of Our Lady of Carmel**, a pale yellow church from 1885. Its small garden looks down over the green roofs, and couples use it as a backdrop for wedding photos. Walk inland and you reach **Rua do Cunha**, a narrow pedestrian lane of bakeries and snack counters.
+Right above the houses, up a flight of stone steps, stands the **Church of Our Lady of Carmel**, a pale yellow church from 1885. Its small garden looks down over the green houses, and couples use it as a backdrop for wedding photos. Walk inland and you reach **Rua do Cunha**, a narrow pedestrian lane of bakeries and snack counters.
 
 What to look out for along the lane:
 

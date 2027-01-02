@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bordeaux-tour-pey-berland
-srcHash: 'f8854c7c14dc'
+srcHash: 'de11eef9076d'
 title: 'Torre Pey Berland: Guía de viaje de Burdeos'
 description: 'La Torre Pey Berland (Tour Pey Berland) es el campanario gótico exento del siglo XV situado junto a la Catedral de Burdeos, en la Place Pey Berland, y el motivo para visitarla es la subida: unos 230 estrechos escalones de piedra que llevan hasta una plataforma al aire libre con vistas de 360 grados sobre los tejados de la ciudad y el río Garona.'
 quickAnswer: 'La Torre Pey Berland (Tour Pey Berland) es el campanario gótico exento del siglo XV situado junto a la Catedral de Burdeos, en la Place Pey Berland, y el motivo para visitarla es la subida: unos 230 estrechos escalones de piedra que llevan hasta una plataforma al aire libre con vistas de 360 grados sobre los tejados de la ciudad y el río Garona. Calcula entre 30 y 45 minutos, ve justo a la apertura, o a última hora de la tarde entre semana, para evitar los grupos organizados, y reserva antes de ir, porque solo se entra con una entrada electrónica con hora asignada y reservada con antelación. Abre todos los días salvo el 1 de enero, el 1 de mayo y el 25 de diciembre, y fuera del verano cierra a mediodía.'
@@ -28,7 +28,7 @@ Lo que se ve hoy es una esbelta torre gótica flamígera, terminada hacia el añ
 
 Se entra por la base a un fresco hueco de escalera de piedra, y casi de inmediato la escalera se estrecha en una espiral apretada: escalones desgastados e irregulares que ascienden serpenteando entre los gruesos muros medievales de la torre. No hay ascensor, y apenas hay espacio para cruzarse con alguien que baja, así que la subida tiene un ritmo propio: avanzar, detenerse junto a una tronera para un rayo de luz y un respiro, y seguir subiendo.
 
-Son unos 230 escalones, según desde dónde se cuenten, y en el último tramo las piernas ya lo notan. Después, la escalera desemboca en la galería mirador al aire libre, y la recompensa es inmediata: todo el centro histórico se despliega en un mosaico de fachadas de piedra caliza color miel y tejados grises casi negros muy inclinados, con las dos agujas de la catedral tan cerca que parece que se pudieran tocar, y el río Garona brillando más allá de los tejados en dirección al Pont de Pierre.
+Son unos 230 escalones, según desde dónde se cuenten, y en el último tramo las piernas ya lo notan. Después, la escalera desemboca en la galería mirador al aire libre, y la recompensa es inmediata: todo el centro histórico se despliega en un mosaico de fachadas de piedra caliza color miel y tejados de teja, con las dos agujas de la catedral tan cerca que parece que se pudieran tocar, y el río Garona brillando más allá de los tejados en dirección al Pont de Pierre.
 
 ## Qué observar desde arriba
 

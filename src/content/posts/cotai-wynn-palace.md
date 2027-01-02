@@ -54,12 +54,13 @@ faq:
     a: "Children are welcome in the lobby, the shops and the lake area. The casino floor is for adults 21 and over only, and ID is checked at the door."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-03'
 ---
 ## Riding In Over the Water
 
 Most resorts make you walk in. At Wynn Palace you can ride in on the SkyCab, a free gondola that carries you over Performance Lake to the hotel's entrance. Through the glass you look down on the fountain jets and over to the rest of the Cotai Strip.
 
-The building is the red-and-gold curved tower on Avenida da Nave Desportiva. It opened in 2016 as Wynn's second Macau resort and has stayed one of the most-reviewed properties on the strip. It is well-visited at every hour, so expect company.
+The building is the curved tower of dark glass and pale-gold trim on Avenida da Nave Desportiva. It opened in 2016 as Wynn's second Macau resort and has stayed one of the most-reviewed properties on the strip. It is well-visited at every hour, so expect company.
 
 ## What to See Without Spending
 

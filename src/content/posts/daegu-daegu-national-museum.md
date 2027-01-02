@@ -1,6 +1,6 @@
 ---
 title: 'Daegu National Museum: Travel Guide (4.4★)'
-description: Daegu National Museum, in Suseong District, is a free heritage museum covering ancient Korean history, Buddhist stone pagodas, and traditional dome-shaped houses from the region. 4.4★ (1,710 reviews). What visitors say, hours, and tips.
+description: Daegu National Museum, in Suseong District, is a free heritage museum covering ancient Korean history, Buddhist stone pagodas, and a Bronze Age pit dwelling excavated in Daegu. 4.4★ (1,710 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Daegu
 category: attraction
@@ -57,7 +57,7 @@ place:
 tags:
   - daegu
   - museum
-quickAnswer: Daegu National Museum, in Suseong District, is a free heritage museum covering ancient Korean history, Buddhist stone pagodas, and traditional dome-shaped houses from the region. It's open Tuesday–Sunday, 9am to 6pm (closed Monday). On weekends the quietest time is right at the 9am opening, before the 10am–6pm crowd surge hits.
+quickAnswer: Daegu National Museum, in Suseong District, is a free heritage museum covering ancient Korean history, Buddhist stone pagodas, and a Bronze Age pit dwelling excavated in Daegu. It's open Tuesday–Sunday, 9am to 6pm (closed Monday). On weekends the quietest time is right at the 9am opening, before the 10am–6pm crowd surge hits.
 faq:
   - q: What are the opening hours for Daegu National Museum?
     a: Tuesday to Sunday it's open 9am–6pm. It's closed Mondays (the next day if Monday is a holiday), 1 January and the days of Seollal and Chuseok.
@@ -68,10 +68,10 @@ faq:
   - q: How do I get to the museum without a car?
     a: It's not directly on the subway line, so most visitors take a bus that stops near the grounds or a taxi from downtown Daegu, about 15–20 minutes from areas like Dongseongno.
   - q: How long should I plan for a visit?
-    a: Around 90 minutes covers the main galleries; allow up to two hours if you want to explore the outdoor stone pagoda garden and dome-house reconstructions thoroughly.
+    a: Around 90 minutes covers the main galleries; allow up to two hours if you want to explore the outdoor stone pagoda garden and the pit dwelling thoroughly.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-03'
 ---
 ## Why go
 
@@ -83,7 +83,7 @@ It's not a flashy, crowd-magnet museum like some in Seoul. It's quieter, more co
 
 The permanent collection is split across galleries covering prehistoric to Joseon-era Korea, with a strong regional focus on Daegu and Gyeongsang. Look for:
 
-- Reconstructed dome-shaped pit houses, built to show how early Yeongnam communities actually lived
+- A Bronze Age pit dwelling excavated in Daegu and moved to the museum grounds: nearly circular, a little over 4 metres across, with walls of river pebbles
 - A courtyard of stone pagodas and Buddhist relics, some centuries old, displayed outdoors
 - Textile and folk-life exhibits highlighting Daegu's historic role as a silk and hanbok-weaving center
 - Rotating special exhibitions, often tied to archaeological finds from nearby sites
@@ -106,12 +106,11 @@ Weekdays are generally easier throughout, since the museum is well-known locally
 
 ## How to visit like a local
 
-Arrive early. On weekends, come at the 9am opening and you'll have the dome-house replicas and pagoda courtyard largely to yourself before the 10am rush.
+Arrive early. On weekends, come at the 9am opening and you'll have the pit dwelling and pagoda courtyard largely to yourself before the 10am rush.
 
 - Admission to the permanent galleries is typically free, though special exhibitions sometimes carry a small fee, confirm current pricing at the entrance.
 - Payment for the café or gift shop is mostly card-based; cash isn't essential but doesn't hurt to have a little on hand.
 - No advance booking is generally needed for regular admission, just walk in during opening hours.
-- Wear shoes you don't mind taking off if you visit the traditional house reconstructions, some of which involve stepping onto raised floors.
 - The biggest mistake visitors make is rushing the outdoor pagoda garden. Slow down here. The stonework spans different centuries and is easy to miss if you just skim past.
 
 Combine your visit with nearby Suseong Lake, a short ride away, for a walk around the water afterward. Locals often treat the museum as a quiet cultural stop before an evening at the lake's restaurants and cafés.
@@ -120,4 +119,4 @@ Combine your visit with nearby Suseong Lake, a short ride away, for a walk aroun
 
 Start with the prehistoric and Bronze Age galleries first, they set context for everything that follows. Save the outdoor stone pagoda courtyard for last, ideally in decent daylight, since natural light changes how the carved reliefs read.
 
-If you're traveling with kids, the dome-house reconstructions tend to be the most memorable exhibit. They're walk-through scale models rather than glass-case displays. English-language signage is present throughout, though not as extensive as at Korea's largest national museums, so a little pre-reading on Silla and Gaya history helps deepen the visit.
+If you're traveling with kids, the outdoor display tends to be the most memorable part: an ancient house floor, old kilns and stone pagodas, all seen up close rather than behind glass. English-language signage is present throughout, though not as extensive as at Korea's largest national museums, so a little pre-reading on Silla and Gaya history helps deepen the visit.

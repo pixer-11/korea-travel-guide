@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sha-tin-ten-thousand-buddhas-monastery
-srcHash: '848e0c772f2b'
+srcHash: '5de67d98a595'
 title: 'Monasterio de los Diez Mil Budas: Guía de viaje de Sha Tin (4.5★)'
 description: El Monasterio de los Diez Mil Budas se alza en una colina sobre Sha Tin, al que se llega tras una empinada subida de 15 a 20 minutos bordeada por cientos de estatuas doradas de Buda. 4.5★ (2,694 reseñas). Opiniones de los visitantes, horarios y consejos.
 quickAnswer: El Monasterio de los Diez Mil Budas se alza en una colina sobre Sha Tin, al que se llega tras una empinada subida de 15 a 20 minutos bordeada por cientos de estatuas doradas de Buda. Abre todos los días de 9am a 5pm; ve un día entre semana por la mañana para tener la escalera y los pabellones prácticamente para ti solo. Calcula entre 1.5 y 2 horas para la visita completa, y usa calzado con buen agarre.
@@ -38,7 +38,7 @@ Aquí no hay teleférico ni atajos. El tramo final es una escalera empinada e ir
 
 El salón principal del templo alberga alrededor de 12,800 figuras de Buda en miniatura, dispuestas del suelo al techo en estanterías con frente de vidrio, de donde proviene precisamente el nombre "Diez Mil Budas". Las figuras doradas reflejan la luz que se filtra por las ventanas del salón, y el aire huele levemente a incienso y madera antigua.
 
-Más allá del salón principal, una pagoda rosa de nueve pisos se eleva sobre el complejo: es un punto fotográfico favorito y una de las pocas estructuras que se pueden ver desde el propio pueblo de Sha Tin. Más arriba en la colina hay santuarios más pequeños, un pabellón dedicado al fundador del templo y vistas hacia los tejados de los Nuevos Territorios (New Territories) y el río Shing Mun.
+Más allá del salón principal, una pagoda roja de nueve pisos se eleva sobre el complejo: es un punto fotográfico favorito y una de las pocas estructuras que se pueden ver desde el propio pueblo de Sha Tin. Más arriba en la colina hay santuarios más pequeños, un pabellón dedicado al fundador del templo y vistas hacia los tejados de los Nuevos Territorios (New Territories) y el río Shing Mun.
 
 Date una hora completa una vez que llegues arriba para recorrer bien las terrazas, sin contar la subida y la bajada.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: malaga-mercado-de-salamanca
-srcHash: '9eac3697ace6'
+srcHash: 'b003f56b8f04'
 title: 'Mercado de Salamanca: Guía de Viaje de Málaga (4,2★)'
 description: 'El Mercado de Salamanca es un mercado de barrio situado en la calle San Bartolomé 1, en el distrito malagueño de El Molinillo, a unos 15 minutos a pie al norte del casco antiguo. 4,2★ (2.407 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Mercado de Salamanca es un mercado de barrio situado en la calle San Bartolomé 1, en el distrito malagueño de El Molinillo, a unos 15 minutos a pie al norte del casco antiguo. Sus puestos de fruta, verdura y carne se reparten dentro de una nave neoárabe construida en los años veinte. Abre de lunes a sábado de 8:00 a 15:00 y permanece cerrado los domingos. Los sábados es cuando más gente hay, de 10:00 a 15:00, así que conviene ir a las 8:00 o entre semana.
@@ -36,7 +36,7 @@ Las calles de esta zona son más estrechas y residenciales que las del entorno d
 
 ## Qué hay bajo los arcos
 
-Por dentro, la distribución es la de un mercado cubierto tradicional: los puestos se disponen enfrentados a lo largo de pasillos, bajo un techo abovedado. La fruta y la verdura se apilan en la parte delantera de los mostradores, mientras los carniceros trabajan tras vitrinas de cristal con los distintos cortes. Los puestos cambian con los años, así que cualquier listado que haya visto en internet debe tomarse como una fotografía del momento, no como una promesa.
+Por dentro, la distribución es la de un mercado cubierto tradicional: los puestos se disponen enfrentados a lo largo de pasillos, bajo un tejado metálico a dos aguas. La fruta y la verdura se apilan en la parte delantera de los mostradores, mientras los carniceros trabajan tras vitrinas de cristal con los distintos cortes. Los puestos cambian con los años, así que cualquier listado que haya visto en internet debe tomarse como una fotografía del momento, no como una promesa.
 
 Conviene mirar también hacia arriba, no solo a los mostradores: el azulejo y los vanos en arco continúan en el interior y le dan a la nave un aire solemne que contrasta con las cajas de plástico y los carteles de precios escritos a mano. Para los fotógrafos, la fachada suele ofrecer la mejor imagen, sobre todo por la mañana, cuando los puestos están montando el género.
 

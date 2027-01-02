@@ -1,6 +1,6 @@
 ---
 title: 'Riverwalk Outlets: New Orleans Travel Guide (4.4★)'
-description: Riverwalk Outlets is a half-mile-long, glass-covered outlet mall hugging the Mississippi River, steps from the Ernest N. Morial Convention Center. 4.4★ (9,587 reviews). What visitors say, hours, and tips.
+description: Riverwalk Outlets is a half-mile-long, covered outlet mall hugging the Mississippi River, steps from the Ernest N. Morial Convention Center. 4.4★ (9,587 reviews). What visitors say, hours, and tips.
 country: United States
 region: New Orleans
 category: attraction
@@ -36,7 +36,7 @@ place:
 tags:
   - new orleans
   - waterfront
-quickAnswer: Riverwalk Outlets is a half-mile-long, glass-covered outlet mall hugging the Mississippi River, steps from the Ernest N. Morial Convention Center. It's an easy walk or streetcar ride from the French Quarter. It's open 10am–7pm daily (10am–6pm Sunday). Budget one to two hours, more if you want to linger on the riverfront boardwalk outside.
+quickAnswer: Riverwalk Outlets is a half-mile-long, covered outlet mall hugging the Mississippi River, steps from the Ernest N. Morial Convention Center. It's an easy walk or streetcar ride from the French Quarter. It's open 10am–7pm daily (10am–6pm Sunday). Budget one to two hours, more if you want to linger on the riverfront boardwalk outside.
 faq:
   - q: What are the opening hours?
     a: 10am–7pm Monday through Saturday, and 10am–6pm on Sunday. Double-check ahead of major holidays or convention weeks, since Convention Center events can affect traffic.
@@ -50,7 +50,7 @@ faq:
     a: Not really. It's a national outlet mall with a river view rather than a local cultural stop. Great for discount shopping and a scenic break, but save deeper local flavor for the French Quarter or Garden District.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-03'
 ---
 ## Why go
 

@@ -58,10 +58,10 @@ faq:
     a: Weekday mornings tend to be quieter, since the museum is well-known locally and sometimes hosts school groups; Saturdays can bring more visitors.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-03'
 ---
 
-Balla Lompoa means "big house" in Makassarese, and that's exactly what greets you: a raised wooden palace on stilts, painted pale yellow, with a steep tiered roof that marks it as Bugis-Makassar royal architecture rather than a purpose-built museum box. It was the residence of the last kings and queens of Gowa before it was converted into a museum, and the building itself is as much the exhibit as anything inside the cases.
+Balla Lompoa means "big house" in Makassarese, and that's exactly what greets you: a raised palace of dark timber on stilts, with a steep tiered roof that marks it as Bugis-Makassar royal architecture rather than a purpose-built museum box. It was the residence of the last kings and queens of Gowa before it was converted into a museum, and the building itself is as much the exhibit as anything inside the cases.
 
 You reach it by climbing a wide central staircase to the main floor, the traditional way a guest would have entered the royal household. Underneath, the open stilt space stays shaded and breezy, a reminder that this was a working home, not a monument built for display.
 

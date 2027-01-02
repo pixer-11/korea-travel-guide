@@ -46,7 +46,7 @@ faq:
     a: Yes, Jodipan rainbow village is just across the Brantas River, while the Alun-Alun Malang square and the colonial buildings on Jalan Ijen are a short ride away, making it easy to build a half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-02'
+updatedDate: '2027-01-03'
 ---
 You smell the difference before you see it, cooking oil and clove cigarettes drifting from open kitchen doors as you duck off the main Klojen street into an alley barely wide enough for two people to pass.
 
@@ -67,7 +67,7 @@ Look out for:
 - Staircases painted in gradient blues leading up to family homes
 - Football murals and Arema FC crests on gable walls
 - Laundry lines and potted plants against the cobalt backdrop, proof people genuinely live here
-- Small blue-painted shrines and doorways locals still use daily
+- Blue-painted doorways locals still use daily
 
 Bring a wide-angle lens if you shoot on a phone. The alleys are tight enough that full walls are hard to frame otherwise.
 

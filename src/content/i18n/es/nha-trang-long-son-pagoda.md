@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nha-trang-long-son-pagoda
-srcHash: '6800f9e9c65b'
+srcHash: 'd7e473aef101'
 title: 'Pagoda Long Son: Guía de Viaje de Nha Trang (4.3★)'
 description: 'La Pagoda Long Son en Nha Trang está ubicada en Đ. 23 Tháng 10, en la zona de Tây Nha Trang, a poca distancia en taxi o bicicleta al oeste del centro de la ciudad. 4.3★ (15.590 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Pagoda Long Son en Nha Trang está ubicada en Đ. 23 Tháng 10, en la zona de Tây Nha Trang, a poca distancia en taxi o bicicleta al oeste del centro de la ciudad. Abre todos los días de 7 a.m. a 5:30 p.m. Los fines de semana se llena a partir de las 8 a.m., así que si buscas tranquilidad en el recinto, ve a la hora de apertura. Calcula entre 45 y 60 minutos, más si subes hasta arriba para disfrutar de la vista.
@@ -56,6 +56,6 @@ No se cobra entrada, aunque hay urnas de donativos cerca del acceso principal y 
 
 ## Alrededores y cómo llegar
 
-Desde los hoteles frente a la playa del centro de Nha Trang, el trayecto en taxi o Grab hasta la Pagoda Long Son es corto y económico. Muchos visitantes la combinan con la Catedral de Nha Trang, la iglesia de piedra rosada situada a unos diez minutos, o con las Torres Cham de Po Nagar, al otro lado del río Cai.
+Desde los hoteles frente a la playa del centro de Nha Trang, el trayecto en taxi o Grab hasta la Pagoda Long Son es corto y económico. Muchos visitantes la combinan con la Catedral de Nha Trang, la iglesia de piedra gris situada a unos diez minutos, o con las Torres Cham de Po Nagar, al otro lado del río Cai.
 
 Cerca de la entrada hay estacionamiento para motocicletas por una tarifa reducida; si se viaja en una scooter alquilada, esta parada se integra fácilmente en un recorrido de medio día por los puntos de interés del interior de la ciudad, antes de regresar a la costa para ver el atardecer.

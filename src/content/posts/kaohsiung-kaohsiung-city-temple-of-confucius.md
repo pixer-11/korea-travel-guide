@@ -61,7 +61,7 @@ place:
 tags:
   - kaohsiung
   - historic site
-quickAnswer: The Kaohsiung City Temple of Confucius sits beside Lotus Lake in Zuoying District, open Tuesday to Sunday 9am–5pm and closed Mondays. Plan on 45–60 minutes to walk the courtyards, bronze reliefs, and Song-style rooflines, then combine it with the Dragon and Tiger Pagodas a short walk around the lake. Weekends run busy all day (9am–5pm), so a weekday morning is your best bet for a quieter visit.
+quickAnswer: The Kaohsiung City Temple of Confucius sits beside Lotus Lake in Zuoying District, open Tuesday to Sunday 9am–5pm and closed Mondays. Plan on 45–60 minutes to walk the courtyards, bronze reliefs, and palace-style rooflines, then combine it with the Dragon and Tiger Pagodas a short walk around the lake. Weekends run busy all day (9am–5pm), so a weekday morning is your best bet for a quieter visit.
 faq:
   - q: What are the opening hours?
     a: >-
@@ -88,7 +88,7 @@ faq:
       easy combined half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-02'
+updatedDate: '2027-01-03'
 ---
 
 ## Why go
@@ -107,9 +107,9 @@ Buses running along Zuoying's lakeside routes also stop within a few minutes' wa
 
 Start at the Lingxing Gate, the temple's ceremonial front entrance, its name referring to a heavenly star associated with talent and learning. Walk through in a straight line if you can, tradition holds this gate is reserved for scholars and officials, so many visitors step slightly to the side out of respect.
 
-Inside, the Dacheng Hall (Hall of Great Accomplishment) is the visual anchor: double-eaved roofline, carved stone dragon pillars, and a dim interior lit mostly by the doorway. Look for the bronze relief along the walls depicting scenes from Confucius's life. It's one of the temple's most distinctive features and easy to miss if you rush through.
+Inside, the Dacheng Hall (Hall of Great Accomplishment) is the visual anchor: a double-eaved roof of orange tiles, rows of red columns, and a dim interior lit mostly by the doorway. Outside, beside the arched bridge on the square, look for the long bronze relief with scenes from Confucius's life. It's one of the temple's most distinctive features and easy to miss if you rush through.
 
-- Dacheng Hall, the main worship hall, framed by dragon-carved columns
+- Dacheng Hall, the main worship hall, framed by red columns and white stone balustrades
 - Bronze relief panels, a sequential telling of Confucius's biography
 - East and West side halls, quieter side courtyards, good for a slower pace
 - Lingxing Gate, the formal southern entrance, worth photographing from outside first

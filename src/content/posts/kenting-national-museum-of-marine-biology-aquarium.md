@@ -67,12 +67,12 @@ faq:
     a: It sits about 20 minutes north of Kenting town along the coast road, so many visitors pair it with a beach stop or continue on to Kenting's main strip afterward.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-02'
+updatedDate: '2027-01-03'
 ---
 
 ## Why this place, not just another aquarium
 
-You notice the scale before anything else. This isn't a mall aquarium bolted onto a shopping complex. It's a national research institution with its own campus of pavilions facing the Taiwan Strait, and the building itself, with its sail-like white roofline, is visible from the coast road well before you arrive.
+You notice the scale before anything else. This isn't a mall aquarium bolted onto a shopping complex. It's a national research institution with its own campus of pavilions facing the Taiwan Strait, and its halls, with long curved roofs, stand right beside the sea.
 
 Inside, the ambition shows. Three separate main halls cover Waters of Taiwan, the Coral Kingdom, and Waters of the World, each with its own mood, lighting, and soundtrack of pumps and filtered daylight.
 

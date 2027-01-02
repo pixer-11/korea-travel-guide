@@ -46,10 +46,10 @@ faq:
     a: "The Annunciation Cathedral, the Irtysh embankment and the Potanin Regional Museum are all in central Pavlodar. Bayanaul National Park makes a day trip to the southwest."
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-03'
 ---
 
-A blue dome rises over a city of wide Soviet avenues and low apartment blocks, with white minarets on either side. In Pavlodar, a steppe city on the Irtysh River in northeastern Kazakhstan, nothing else on the skyline looks like it. That contrast is the reason to come.
+A blue dome rises over a city of wide Soviet avenues and low apartment blocks, with four tall sand-coloured minarets around it. In Pavlodar, a steppe city on the Irtysh River in northeastern Kazakhstan, nothing else on the skyline looks like it. That contrast is the reason to come.
 
 Mashkhur Zhusup Mosque is one of the largest mosques in Kazakhstan. It is also one of the most consistently well-reviewed sights in the region. It isn't a quiet secret: it's the building on postcards and wedding photos, so plan around the crowds rather than hoping to have it to yourself.
 

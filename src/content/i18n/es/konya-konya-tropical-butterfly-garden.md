@@ -1,32 +1,32 @@
 ---
 lang: es
 slug: konya-konya-tropical-butterfly-garden
-srcHash: '29ec3d89a6a1'
+srcHash: 'df965398dec2'
 title: 'Jardín Tropical de Mariposas de Konya: Guía de Viaje (4,6★)'
-description: 'El Jardín Tropical de Mariposas de Konya (Konya Tropical Butterfly Garden, en Selçuklu, en el extremo norte de Konya) es un parque tropical de cúpula de cristal donde miles de mariposas vuelan libremente entre aire húmedo y una vegetación densa, junto a un museo de insectos. 4,6★ (30.634 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: El Jardín Tropical de Mariposas de Konya (en Selçuklu, en el extremo norte de Konya) es un parque tropical de cúpula de cristal donde miles de mariposas vuelan libremente entre aire húmedo y una vegetación densa, junto a un museo de insectos. Abre de martes a domingo de 9:00 a 17:00 y cierra los lunes. Prepárate para grandes aglomeraciones los fines de semana entre las 10:00 y las 17:00. Calcula entre 1,5 y 2 horas, y ve justo a la apertura en día de semana para la visita más tranquila.
+description: 'El Jardín Tropical de Mariposas de Konya (Konya Tropical Butterfly Garden, en Selçuklu, en el extremo norte de Konya) es un parque tropical en un invernadero de cristal con forma de mariposa, donde miles de mariposas vuelan libremente entre aire húmedo y una vegetación densa, junto a un museo de insectos. 4,6★ (30.634 reseñas): qué dicen los visitantes, horarios y consejos.'
+quickAnswer: El Jardín Tropical de Mariposas de Konya (en Selçuklu, en el extremo norte de Konya) es un parque tropical en un invernadero de cristal con forma de mariposa, donde miles de mariposas vuelan libremente entre aire húmedo y una vegetación densa, junto a un museo de insectos. Abre de martes a domingo de 9:00 a 17:00 y cierra los lunes. Prepárate para grandes aglomeraciones los fines de semana entre las 10:00 y las 17:00. Calcula entre 1,5 y 2 horas, y ve justo a la apertura en día de semana para la visita más tranquila.
 faq:
   - q: ¿Cuál es el horario de apertura?
     a: De martes a domingo de 9:00 a 17:00. El jardín permanece cerrado todo el día los lunes.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Entre semana, el momento más tranquilo suele ser justo cuando abre el jardín, a las 9:00. Los fines de semana hay mucha afluencia durante toda la franja de 10:00 a 17:00, así que evita esas horas si puedes.
   - q: ¿Cuánto tiempo debería planear pasar allí?
-    a: La mayoría de los visitantes pasa entre 1,5 y 2 horas recorriendo la cúpula, el museo de insectos y el área infantil sin prisas.
+    a: La mayoría de los visitantes pasa entre 1,5 y 2 horas recorriendo el invernadero, el museo de insectos y el área infantil sin prisas.
   - q: ¿Cómo llego desde el centro de Konya?
     a: Son aproximadamente 20-25 minutos en taxi o coche hasta Parsana, en Selçuklu. Hay aparcamiento en el recinto; también hay autobuses públicos que sirven la zona, pero conviene confirmar la ruta actual localmente antes de depender de uno.
   - q: ¿Es adecuado para niños pequeños?
-    a: 'Sí: hay un área de actividades infantiles dedicada y programas educativos sobre la metamorfosis, además de la cúpula principal de mariposas y el museo de insectos.'
+    a: 'Sí: hay un área de actividades infantiles dedicada y programas educativos sobre la metamorfosis, además del invernadero principal de mariposas y el museo de insectos.'
 ---
 
 ## Por qué ir
 
 Atraviesas unas puertas dobles y lo primero que cambia es el aire: cálido, húmedo, cargado del olor a tierra mojada y néctar. En segundos, una mariposa del tamaño de tu palma cruza tu campo de visión, tan cerca que te sobresaltas. Ese es todo el atractivo del lugar: no observar la naturaleza detrás de un cristal, sino caminar directamente dentro de ella.
 
-El jardín ocupa una gran cúpula de invernadero sobre el tramo de İsmail Kaya Cd., en Selçuklu, el distrito norte de Konya. Dentro, hojas de plátano, orquídeas e hibiscos forman un dosel tropical denso, completamente opuesto a la árida meseta de Anatolia que queda fuera. Miles de mariposas —de decenas de especies— se mueven libremente por el espacio en lugar de estar fijadas detrás de paneles.
+El jardín ocupa un gran invernadero con forma de mariposa en el tramo de İsmail Kaya Cd., en Selçuklu, el distrito norte de Konya. Dentro, hojas de plátano, orquídeas e hibiscos forman un dosel tropical denso, completamente opuesto a la árida meseta de Anatolia que queda fuera. Miles de mariposas —de decenas de especies— se mueven libremente por el espacio en lugar de estar fijadas detrás de paneles.
 
 ## Qué ver y hacer
 
-La cúpula principal es, en realidad, una experiencia para recorrer con calma. Los senderos bordean pequeños estanques, cascadas y arbustos con flores elegidos específicamente porque las mariposas se alimentan y se posan en ellos.
+El invernadero principal es, en realidad, una experiencia para recorrer con calma. Los senderos bordean pequeños estanques, cascadas y arbustos con flores elegidos específicamente porque las mariposas se alimentan y se posan en ellos.
 
 Fíjate en esto durante el recorrido:
 
@@ -58,7 +58,7 @@ Esta es una de las atracciones familiares más visitadas de Konya, no un rincón
 Algunas notas prácticas:
 
 - Llega a la apertura en día de semana si puedes: los fines de semana hay aglomeraciones constantes durante todo el día, de 10:00 a 17:00
-- Usa ropa transpirable; la cúpula se mantiene cálida y húmeda todo el año
+- Usa ropa transpirable; el invernadero se mantiene cálido y húmedo todo el año
 - Muévete despacio y evita rozar las hojas: las mariposas se asustan con facilidad, y los locales que visitan con niños suelen bajar la voz cerca de las estaciones de alimentación
 - Las cámaras y los teléfonos son bienvenidos, pero evita el flash, que agita a los insectos
 - El pago con tarjeta es habitual en atracciones turcas como esta, aunque es prudente llevar algo de efectivo como respaldo

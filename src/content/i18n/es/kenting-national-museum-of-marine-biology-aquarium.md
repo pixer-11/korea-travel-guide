@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kenting-national-museum-of-marine-biology-aquarium
-srcHash: '4c088176ce8e'
+srcHash: '7746eb40904d'
 title: 'Museo Nacional de Biología Marina y Acuario: guía de viaje de Kenting'
 description: 'El Museo Nacional de Biología Marina y Acuario se encuentra en el distrito de Checheng, a unos 20 minutos en coche al norte de la localidad de Kenting. Normalmente abre de 9:00 a 17:00 y cierra la mayoría de los martes. 4,6★ (46.166 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo Nacional de Biología Marina y Acuario se encuentra en el distrito de Checheng, a unos 20 minutos en coche al norte de la localidad de Kenting. Normalmente abre de 9:00 a 17:00 y cierra la mayoría de los martes. Conviene reservar medio día para ver con calma el tanque de arrecife de coral, el túnel transitable y las exhibiciones polares con pingüinos. Para evitar lo peor de la aglomeración de fin de semana, que alcanza su punto máximo entre las 11:00 y las 17:00, lo mejor es llegar justo a las 9:00.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué este lugar es más que un acuario cualquiera
 
-Lo primero que llama la atención es la escala. No se trata de un acuario de centro comercial, sino de una institución de investigación nacional con su propio campus de pabellones frente al estrecho de Taiwán; el edificio, con su perfil blanco en forma de vela, se distingue desde la carretera costera mucho antes de llegar.
+Lo primero que llama la atención es la escala. No se trata de un acuario de centro comercial, sino de una institución de investigación nacional con su propio campus de pabellones frente al estrecho de Taiwán; sus salas, de largos tejados curvos, se levantan justo al lado del mar.
 
 Por dentro, la ambición se nota enseguida. Tres pabellones principales —Aguas de Taiwán, Reino de Coral y Aguas del Mundo— tienen cada uno su propia atmósfera, con iluminación y un fondo sonoro propios de bombas de agua y luz natural filtrada.
 

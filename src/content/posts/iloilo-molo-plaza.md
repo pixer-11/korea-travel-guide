@@ -1,6 +1,6 @@
 ---
 title: 'Molo Plaza: Iloilo Travel Guide (4.5★)'
-description: Molo Plaza is a small, marble-paved park in Iloilo City's Molo district, built around a neoclassical rotunda and facing the striking twin-spired Molo Church. 4.5★ (1,204 reviews). What visitors say, hours, and tips.
+description: Molo Plaza is a small, paved park in Iloilo City's Molo district, built around a neoclassical rotunda and facing the striking twin-spired Molo Church. 4.5★ (1,204 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Iloilo
 category: attraction
@@ -60,13 +60,7 @@ place:
 tags:
   - iloilo
   - park
-quickAnswer: >-
-  Molo Plaza is a small, marble-paved park in Iloilo City's Molo district, built
-  around a neoclassical rotunda and facing the striking twin-spired Molo Church.
-  It's open 24 hours and free to visit, best enjoyed in the cooler early morning
-  or after sunset when the plaza lights up. Weekends get busiest from 4pm to
-  10pm, so aim for a quieter morning visit if you want the place mostly to
-  yourself.
+quickAnswer: Molo Plaza is a small, paved park in Iloilo City's Molo district, built around a neoclassical rotunda and facing the striking twin-spired Molo Church. It's open 24 hours and free to visit, best enjoyed in the cooler early morning or after sunset when the plaza lights up. Weekends get busiest from 4pm to 10pm, so aim for a quieter morning visit if you want the place mostly to yourself.
 faq:
   - q: How do I get to Molo Plaza from downtown Iloilo City?
     a: >-
@@ -93,9 +87,9 @@ faq:
       plaza and church.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-02'
+updatedDate: '2027-01-03'
 ---
-You feel Molo before you see it, the traffic noise of the Molo-Arevalo road thins out, and the street opens onto a square of pale marble and old acacia trees. At the center sits a domed rotunda, its columns and balustrades gone slightly gray with age, ringed by benches where old men read newspapers and vendors push carts of taho and boiled peanuts.
+You feel Molo before you see it, the traffic noise of the Molo-Arevalo road thins out, and the street opens onto a paved square shaded by big old trees. At the center sits a domed white rotunda, its columns topped by a ring of statues, with benches around it where old men read newspapers and vendors push carts of taho and boiled peanuts.
 
 Across the square rises Molo Church, officially St. Anne Parish, its coral-stone facade and twin neo-Gothic spires. Locals call it the "Women's Church" because its interior columns are lined with statues of female saints, a rare arrangement in Philippine church architecture. The pairing of formal European-park geometry with this church makes Molo Plaza feel unlike any other public square in Iloilo City.
 
@@ -105,7 +99,7 @@ This isn't a headline attraction like Iloilo's riverside esplanade. It's smaller
 
 That's exactly its appeal. Molo Plaza still runs on neighborhood rhythm: kids on bikes circling the rotunda, jeepneys idling at the corner, the smell of grilled corn drifting from a cart near the church steps.
 
-The plaza and church together form one of the more photogenic corners of Iloilo, especially with the rotunda's ironwork and marble floor catching low afternoon light.
+The plaza and church together form one of the more photogenic corners of Iloilo, especially with the white rotunda catching the low afternoon light.
 
 ## Getting there
 
@@ -121,7 +115,7 @@ The plaza sits right on San Pedro Street, impossible to miss once you spot the c
 
 Give yourself 30 to 45 minutes here, more if you linger over food.
 
-- Walk the full rotunda loop. The marble balustrade and iron lamps are worth a slow circuit
+- Walk the full rotunda loop. The statues above the columns are worth a slow circuit
 - Step inside Molo Church to see the row of women-saint statues lining the nave
 - Watch the plaza's resident population of pigeons scatter and resettle around the fountain area
 - Sit on a bench with street food from one of the carts that rings the square in late afternoon

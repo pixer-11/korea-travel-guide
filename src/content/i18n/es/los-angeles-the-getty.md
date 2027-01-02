@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-angeles-the-getty
-srcHash: '32df252aa397'
+srcHash: '54f1d8c98c30'
 title: 'The Getty: guía de viaje de Los Ángeles (4,8★)'
 description: El Getty Center es gratuito con reserva de hora (solo se paga el estacionamiento) y cierra cerca de un año desde el 15 de marzo de 2027. 4,8★ (38.003 reseñas).
 quickAnswer: La entrada al Getty Center, en Brentwood, es gratuita (solo se paga el estacionamiento), pero hace falta reservar una hora de entrada. Abre de martes a domingo y conviene reservarle entre medio día y un día completo. Cierra al público el 15 de marzo de 2027 durante cerca de un año por obras, y varias salas ya están cerradas. Suba en el tranvía automático que lleva hasta la colina y comience por los jardines antes de que aumente la afluencia. Los fines de semana, la mayor afluencia se da entre las 11:00 y las 19:00. Los sábados abre hasta las 21:00, y la última hora es la más tranquila.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Lo sientes antes de ver un solo cuadro: el tranvía arranca desde el estacionamiento de Sepulveda Boulevard y sube despacio entre laderas cubiertas de chaparral, mientras la autopista 405 se va empequeñeciendo abajo, hasta que las torres blancas de travertino del edificio de Richard Meier aparecen en lo alto. El Getty no es solo un museo de arte: es una pieza de arquitectura, un jardín y una de las mejores vistas gratuitas de Los Ángeles, todo reunido en un campus sobre una colina.
+Lo sientes antes de ver un solo cuadro: el tranvía arranca desde el estacionamiento de Sepulveda Boulevard y sube despacio entre laderas cubiertas de chaparral, mientras la autopista 405 se va empequeñeciendo abajo, hasta que los muros de travertino claro de los edificios de Richard Meier aparecen en lo alto. El Getty no es solo un museo de arte: es una pieza de arquitectura, un jardín y una de las mejores vistas gratuitas de Los Ángeles, todo reunido en un campus sobre una colina.
 
 En el interior, la colección abarca desde manuscritos iluminados medievales hasta "Los lirios" de Van Gogh, aunque muchos visitantes acuden solo por la luz, los patios y la manera en que la neblina del Pacífico se posa sobre la ciudad en una tarde despejada.
 

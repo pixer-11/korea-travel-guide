@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chiba-chiba-park
-srcHash: '6fa3a6532f1d'
+srcHash: 'f486d6565b74'
 title: 'Parque de Chiba: Guía de viaje'
 description: El Parque de Chiba es una amplia y tranquila zona verde en pleno centro de la ciudad de Chiba, célebre por sus cerezos en flor a finales de marzo y principios de abril, y por su estanque de lotos, que alcanza su mejor momento de mediados de junio a principios de julio.
 quickAnswer: El Parque de Chiba es una amplia y tranquila zona verde en pleno centro de la ciudad de Chiba, célebre por sus cerezos en flor a finales de marzo y principios de abril, y por su estanque de lotos, que alcanza su mejor momento de mediados de junio a principios de julio. Conviene reservar una hora o dos para la visita, más si se alquila una barca de remos. Al estar a poca distancia a pie de la estación de Chiba, funciona mejor como una escapada de medio día que como destino en sí mismo.
@@ -32,7 +32,7 @@ El Monorriel de Chiba (Chiba Monorail) también tiene una parada, Chiba Koen, qu
 
 ## Qué ver y hacer
 
-El gran estanque es el punto central del parque: de marzo a noviembre (salvo lunes y días de lluvia) se puede alquilar una barca de remos o un bote a pedales con forma de cisne para deslizarse entre las hojas de loto, una manera sencilla y sin prisas de pasar veinte o treinta minutos. Alrededor del agua se alinean cerezos que, a finales de marzo y principios de abril, atraen a multitudes de hanami con mantas de picnic y bentos de tienda de conveniencia; en cualquier otra época del año, ese mismo lugar es solo un tramo tranquilo de césped.
+El gran estanque es el punto central del parque: de marzo a noviembre (salvo lunes y días de lluvia) se puede alquilar una barca de remos o un bote a pedales con forma de cisne, una manera sencilla y sin prisas de pasar veinte o treinta minutos. Alrededor del agua se alinean cerezos que, a finales de marzo y principios de abril, atraen a multitudes de hanami con mantas de picnic y bentos de tienda de conveniencia; en cualquier otra época del año, ese mismo lugar es solo un tramo tranquilo de césped.
 
 El parque cuenta además con instalaciones deportivas, entre ellas pistas de tenis y un campo de atletismo, por lo que se ve tanta gente en ropa de ejercicio como turistas con cámara en mano. El Santuario de Chiba (Chiba Shrine) está a aproximadamente un kilómetro, un desvío para quienes quieran hacer una parada en un santuario sintoísta en pleno funcionamiento antes o después del paseo.
 

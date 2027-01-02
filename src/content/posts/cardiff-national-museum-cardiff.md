@@ -54,10 +54,10 @@ faq:
     a: City Hall and the Gorsedd Gardens are next door, the Welsh National War Memorial is in Alexandra Gardens behind them, and Cardiff Castle and Bute Park are a short walk south.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-02'
+updatedDate: '2027-01-03'
 ---
 
-Cross the lawns in front of City Hall and the museum is on its right, both in pale Portland stone. It has a columned portico and a copper-green dome. The two buildings were designed to read as a pair. Together they make up the Edwardian civic centre Cardiff built when it was at its richest.
+Cross the lawns in front of City Hall and the museum is on its right, both in pale Portland stone. It has a columned portico and a grey dome. The two buildings were designed to read as a pair. Together they make up the Edwardian civic centre Cardiff built when it was at its richest.
 
 ## A palace for Wales on Cathays Park
 

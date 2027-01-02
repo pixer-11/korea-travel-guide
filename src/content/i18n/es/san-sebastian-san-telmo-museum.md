@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-sebastian-san-telmo-museum
-srcHash: 'dfcbd9d4e801'
+srcHash: 'ef1f4c5ed423'
 title: 'Museo San Telmo: guía de viaje de San Sebastián (4,5★)'
 description: 'El Museo San Telmo se encuentra en la Parte Vieja de San Sebastián, en la Plaza Zuloaga, y reúne historia, etnografía, arte y arqueología vascas dentro de un antiguo monasterio del siglo XVI. 4,5★ (4.278 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Museo San Telmo se encuentra en la Parte Vieja de San Sebastián, en la Plaza Zuloaga, y reúne historia, etnografía, arte y arqueología vascas dentro de un antiguo monasterio del siglo XVI. Abre de martes a domingo, de 10:00 a 20:00 de abril a octubre y de 10:00 a 19:00 de noviembre a marzo, y cierra los lunes salvo que sean festivos. Las mañanas de fin de semana entre las 10:00 y las 11:00 son el momento más tranquilo; conviene evitar llegar después del mediodía los sábados y domingos si se prefiere esquivar las aglomeraciones.
@@ -18,7 +18,7 @@ faq:
     a: Los bares de pintxos de la Parte Vieja quedan a un paso, las sendas del Monte Urgull y el Castillo de la Mota están a una breve subida desde la plaza, y la playa de La Concha se alcanza dando un simple paseo, ideal para después.
 ---
 
-En una esquina de la Plaza Zuloaga, el Museo San Telmo ocupa un antiguo monasterio dominico que data del siglo XVI. Su claustro se conserva intacto, aunque hoy queda medio absorbido por una afilada ampliación moderna revestida de vegetación. Ese contraste entre la piedra centenaria y el muro metálico verde es la primera señal de que no se trata de un museo regional al uso.
+En una esquina de la Plaza Zuloaga, el Museo San Telmo ocupa un antiguo monasterio dominico que data del siglo XVI. Su claustro se conserva intacto, y a su lado se levanta una afilada ampliación moderna revestida de paneles de aluminio perforado. Ese contraste entre la piedra centenaria y el muro metálico gris es la primera señal de que no se trata de un museo regional al uso.
 
 En el interior, la colección recorre la etnografía y la vida rural vasca hasta llegar al arte contemporáneo y la fotografía, sin olvidar los hallazgos arqueológicos tanto de Gipuzkoa como de otras procedencias. Una antigua iglesia, con sus paredes cubiertas por grandes murales pintados en la década de 1930 por José María Sert que representan la historia y las leyendas vascas, ha quedado integrada en el museo y sigue siendo una de las salas más impactantes de San Sebastián.
 

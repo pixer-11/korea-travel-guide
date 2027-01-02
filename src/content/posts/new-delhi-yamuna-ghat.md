@@ -79,7 +79,7 @@ faq:
     a: No, this stretch of the Yamuna is heavily polluted. Visitors come for the seagull spectacle and religious ceremonies, not for the water quality.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-22'
+updatedDate: '2027-01-03'
 ---
 ## Why go
 
@@ -101,7 +101,7 @@ Traffic near Kashmere Gate's ISBT bus terminal can be dense, so budget extra tim
 
 The main draw is the seagull spectacle, best from a low viewing angle right at the water's edge.
 
-Bring your own bread or buy it from the stalls that line the approach, vendors also rent binoculars and offer short boat rides for a closer look at the flocks. Beyond the birds:
+Bring your own bread or buy it from the stalls that line the approach, vendors also offer short boat rides for a closer look at the flocks. Beyond the birds:
 
 - Watch the aarti ceremonies performed by priests along the steps
 - Observe (respectfully, from a distance) religious rituals and cremation-adjacent rites that take place here

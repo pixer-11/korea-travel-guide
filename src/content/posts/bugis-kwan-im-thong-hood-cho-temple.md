@@ -78,11 +78,11 @@ faq:
     a: Twenty to thirty minutes covers the main hall and courtyard. Add time if you want a fortune-stick reading or want to browse the Waterloo Street stalls. Fortune-stick readings are unavailable on the first and fifteenth days of each lunar month, Chinese New Year, Vesak Day and the nineteenth days of the second, sixth and ninth lunar months.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-03'
 ---
 ## Waterloo Street's main draw
 
-This is the temple locals and tourists both call "the Kuan Im temple," a Chinese Buddhist site on Waterloo Street with a sloped tiled roof and gilded, elevated Buddha statue over the entrance. It's dedicated to Guan Yin, the bodhisattva of mercy, and pulls one of the busiest crowds of any temple in Singapore. Expect company even outside the busiest hours.
+This is the temple locals and tourists both call "the Kuan Im temple," a Chinese Buddhist site on Waterloo Street with green-tiled roofs and a pair of dragons on the ridge above the entrance. It's dedicated to Guan Yin, the bodhisattva of mercy, and pulls one of the busiest crowds of any temple in Singapore. Expect company even outside the busiest hours.
 
 The pedestrianised stretch of Waterloo Street outside functions as an extension of the temple itself. Flower and joss-stick stalls line the pavement, and fortune-tellers set up folding tables along the wall facing the Sri Krishnan Hindu temple next door. That Hindu-Buddhist proximity is itself a small Singapore landmark worth noticing.
 

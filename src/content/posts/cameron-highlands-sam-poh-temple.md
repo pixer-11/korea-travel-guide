@@ -74,11 +74,11 @@ faq:
     a: 45 minutes to an hour is enough to see the gate, courtyards, main hall and upper terrace without rushing.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-03'
 ---
 ## Why go
 
-Sam Poh Temple sits on a hillside just outside Brinchang, and you smell it before you see it, incense smoke drifting through the pines. The complex unfolds in tiers up the slope: a candy-striped gate, a courtyard of stone lanterns, and a hall where a huge gilded Buddha catches whatever light gets through the highland mist.
+Sam Poh Temple sits on a hillside just outside Brinchang, and you smell it before you see it, incense smoke drifting through the pines. The complex unfolds in tiers up the slope: a red-and-cream front, tall golden guardian statues, and a hall where a huge gilded Buddha catches whatever light gets through the highland mist.
 
 It's not subtle. The gate alone is painted in reds, yellows and greens bright enough to stop traffic, and that's the point. It announces one of the largest Buddhist temple complexes in Malaysia's hill-station belt.
 
@@ -89,8 +89,8 @@ Climb the steps and the layout reveals itself in stages. There's a lower courtya
 Inside the main hall, look for:
 
 - The large gilded Buddha statue flanked by smaller relics
-- Prayer wheels along the side walls, give them a spin as you pass
-- The bell tower, if it's open, for a view over the tea-country ridgelines
+- Walls covered in small tiles, each with a seated Buddha
+- The guardian statues, one with a lute and one with an umbrella
 
 Photographers linger longest at the gate itself. Its tiled roofline and dragon motifs make it the most photographed corner of the whole site.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuching-kuching-waterfront
-srcHash: '305a6f01a52a'
+srcHash: '4bb6406bea06'
 title: 'Kuching Waterfront: Guía de Viaje (4,7★)'
 description: 'El Kuching Waterfront es el paseo de un kilómetro que bordea el río Sarawak en pleno centro de la ciudad; lo mejor es recorrerlo a última hora de la tarde, cuando la luz se vuelve dorada y el astana y el fuerte brillan al otro lado del agua. 4,7★ (2.784 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Kuching Waterfront es el paseo de un kilómetro que bordea el río Sarawak en pleno centro de la ciudad; lo mejor es recorrerlo a última hora de la tarde, cuando la luz se vuelve dorada y el astana y el fuerte brillan al otro lado del agua. Está abierto las 24 horas y pasear por él es gratis; cuenta con puestos de comida, paseos en barca por el río y vistas del edificio de la asamblea legislativa estatal, que se ilumina al caer la noche. Como es un lugar muy conocido y concurrido, conviene ir a primera hora de la mañana o después de las 21:00 si se quiere tener el paseo para uno mismo.
@@ -20,11 +20,11 @@ faq:
 
 ## Por qué ir
 
-Este es el porche delantero de Kuching, el lugar hacia el que mira toda la ciudad. Un paseo pavimentado recorre cerca de un kilómetro a lo largo del río Sarawak, desde el extremo del Hilton, cerca de la antigua Square Tower, hasta la zona de Riverside, próxima al Grand Margherita. En una orilla se asienta el casco antiguo de época colonial; en la otra, al otro lado del agua, el Astana y el Fuerte Margherita reciben los últimos rayos de sol del día.
+Este es el porche delantero de Kuching, el lugar hacia el que mira toda la ciudad. Un paseo pavimentado recorre cerca de un kilómetro a lo largo del río Sarawak, desde la antigua Square Tower, junto al puente Darul Hana, pasando por el Hilton, hasta la zona de Riverside, próxima al Grand Margherita. En una orilla se asienta el casco antiguo de época colonial; en la otra, al otro lado del agua, el Astana y el Fuerte Margherita reciben los últimos rayos de sol del día.
 
 ## Qué se ve por el camino
 
-El paseo fluvial no es una sola atracción, sino una sucesión de pequeños hitos. Por el camino se pasa junto al Museo de Historia China, la ornamentada Round Tower y la "fuente de los gatos", cerca de la antigua Square Tower, un guiño al propio nombre de Kuching, que en malayo significa "gato".
+El paseo fluvial no es una sola atracción, sino una sucesión de pequeños hitos. Por el camino se pasa junto a la antigua Square Tower y el Museo de Historia China, con la Round Tower a una manzana tierra adentro. En el extremo del Grand Margherita hay estatuas de gatos, un guiño al propio nombre de Kuching, que en malayo significa "gato".
 
 Si se mira hacia la otra orilla, se distinguen:
 

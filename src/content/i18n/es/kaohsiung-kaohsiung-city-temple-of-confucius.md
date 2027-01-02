@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kaohsiung-kaohsiung-city-temple-of-confucius
-srcHash: '856abd12eb77'
+srcHash: 'a79d65afa842'
 title: 'Templo de Confucio de Kaohsiung: guía de viaje (4,3★)'
 description: 'El Templo de Confucio de la ciudad de Kaohsiung se encuentra junto al Lago del Loto (Lotus Lake), en el distrito de Zuoying, y abre de martes a domingo de 9:00 a 17:00, con los lunes cerrado. 4,3★ (2.340 reseñas): esto es lo que opinan los visitantes, además de horarios y consejos.'
-quickAnswer: El Templo de Confucio de la ciudad de Kaohsiung se encuentra junto al Lago del Loto, en el distrito de Zuoying, y abre de martes a domingo de 9:00 a 17:00, con los lunes cerrado. Calcule entre 45 y 60 minutos para recorrer sus patios, los relieves de bronce y los tejados de estilo Song, y combine la visita con las Pagodas del Dragón y el Tigre, que quedan a poca distancia caminando alrededor del lago. Los fines de semana hay bastante afluencia durante todo el horario (9:00 a 17:00), así que una mañana de entre semana es la mejor opción para una visita más tranquila.
+quickAnswer: El Templo de Confucio de la ciudad de Kaohsiung se encuentra junto al Lago del Loto, en el distrito de Zuoying, y abre de martes a domingo de 9:00 a 17:00, con los lunes cerrado. Calcule entre 45 y 60 minutos para recorrer sus patios, los relieves de bronce y los tejados de estilo palaciego, y combine la visita con las Pagodas del Dragón y el Tigre, que quedan a poca distancia caminando alrededor del lago. Los fines de semana hay bastante afluencia durante todo el horario (9:00 a 17:00), así que una mañana de entre semana es la mejor opción para una visita más tranquila.
 faq:
   - q: ¿Cuál es el horario de apertura?
     a: De martes a domingo, de 9:00 a 17:00. El templo permanece cerrado todo el día los lunes, así que conviene evitar esa fecha al planificar la visita.
@@ -34,9 +34,9 @@ Los autobuses que circulan por las rutas junto al lago en Zuoying también paran
 
 Comience por la Puerta Lingxing, la entrada ceremonial principal del templo, cuyo nombre alude a una estrella celestial asociada con el talento y el aprendizaje. Si puede, atraviésela en línea recta; según la tradición, este paso está reservado a eruditos y funcionarios, por lo que muchos visitantes se desplazan levemente hacia un lado en señal de respeto.
 
-En el interior, el Salón Dacheng (Salón del Gran Logro) constituye el punto focal: un tejado de doble alero, columnas de piedra talladas con dragones y un interior en penumbra iluminado casi solo por la puerta. No deje de observar el relieve de bronce que recorre las paredes con escenas de la vida de Confucio; es uno de los rasgos más distintivos del templo y pasa fácilmente inadvertido si se recorre con prisa.
+En el interior, el Salón Dacheng (Salón del Gran Logro) constituye el punto focal: un tejado de doble alero con tejas de color naranja, hileras de columnas rojas y un interior en penumbra iluminado casi solo por la puerta. Fuera, junto al puente de arcos de la plaza, no deje de observar el largo relieve de bronce con escenas de la vida de Confucio; es uno de los rasgos más distintivos del templo y pasa fácilmente inadvertido si se recorre con prisa.
 
-- Salón Dacheng: el salón principal de culto, enmarcado por columnas talladas con dragones
+- Salón Dacheng: el salón principal de culto, enmarcado por columnas rojas y balaustradas de piedra blanca
 - Paneles de relieve de bronce: un relato secuencial de la biografía de Confucio
 - Salones laterales este y oeste: patios secundarios más tranquilos, ideales para un ritmo pausado
 - Puerta Lingxing: la entrada formal por el sur, que merece una fotografía desde el exterior antes de entrar

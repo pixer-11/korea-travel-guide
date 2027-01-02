@@ -61,10 +61,10 @@ place:
 tags:
   - taroko gorge
   - historic site
-quickAnswer: Xiangde Temple stands above Tianxiang in Taroko Gorge and can be visited, but the road there runs on a timetable. As of December 2026, Highway 8 up to Tianxiang opens only at five set times a day and is closed from 6:30pm to 6:30am, so check the national park's road notice on the day you go. From the red suspension bridge it's a steep 15-20 minute climb. The temple is open daily 8am-4pm; allow 45 minutes to an hour for the round trip.
+quickAnswer: Xiangde Temple stands above Tianxiang in Taroko Gorge and can be visited, but the road there runs on a timetable. As of December 2026, Highway 8 up to Tianxiang opens only at five set times a day and is closed from 6:30pm to 6:30am, so check the national park's road notice on the day you go. From the suspension bridge it's a steep 15-20 minute climb. The temple is open daily 8am-4pm; allow 45 minutes to an hour for the round trip.
 faq:
   - q: How do I get to Xiangde Temple?
-    a: Get to Tianxiang first. Highway 8 from the Taroko entrance opens five times a day (6:30-8am, 10:00-10:05am, 12-1pm, 3:00-3:05pm and 5-6pm), and bus 1141 makes two round trips a day from Hualien Bus Station, booked online. From the village, cross the red suspension bridge near the Catholic hostel and bus stop, then climb the stone staircase for 15-20 minutes. There's no vehicle access to the temple itself.
+    a: Get to Tianxiang first. Highway 8 from the Taroko entrance opens five times a day (6:30-8am, 10:00-10:05am, 12-1pm, 3:00-3:05pm and 5-6pm), and bus 1141 makes two round trips a day from Hualien Bus Station, booked online. From the village, cross the suspension bridge near the Catholic hostel and bus stop, then climb the stone staircase for 15-20 minutes. There's no vehicle access to the temple itself.
   - q: What are the opening hours?
     a: Xiangde Temple is open daily, 8am to 4pm, with no listed closing day. Aim to finish your visit well before 4pm to allow time for the descent.
   - q: When is it quietest?
@@ -75,16 +75,16 @@ faq:
     a: The Tabido Trail starts beside Tianxiang Christian Church, takes about 50 minutes and is fully open. The Tianxiang visitor center has displays and an indoor space where you can eat. Swallow Grotto, the Eternal Spring Shrine and the Baiyang Trail were still closed on December 23, 2026.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-03'
 ---
 
 You can visit Xiangde Temple, but since the earthquake of April 3, 2024 the gorge road runs on a timetable. As of December 2026, Highway 8 between the Taroko entrance and Tianxiang opens at 6:30-8am, 10:00-10:05am, 12-1pm, 3:00-3:05pm and 5-6pm.
 
 From 6 to 6:30pm cars may only leave, and after that the road is shut until 6:30am. The times are set month by month and can change with the weather, so read the national park's Roads and Trails page before you set out.
 
-The temple hangs on a hillside above Tianxiang, the small village that marks the western end of most Taroko Gorge day routes. It's not a roadside stop. You reach it by crossing a red suspension bridge over the Liwu River, then climbing a stone staircase cut into the slope for about 15-20 minutes.
+The temple hangs on a hillside above Tianxiang, the small village that marks the western end of most Taroko Gorge day routes. It's not a roadside stop. You reach it by crossing a suspension bridge over the Liwu River, then climbing a stone staircase cut into the slope for about 15-20 minutes.
 
-The payoff is the vantage point, not just the shrine. From the temple terrace you look straight down into the gorge, marble cliffs on both sides, the river a pale green thread far below. A white multi-tiered pagoda stands beside the main hall, visible from the valley floor and often used as the reference point hikers aim for.
+The payoff is the vantage point, not just the shrine. From the temple terrace you look straight down into the gorge, marble cliffs on both sides, the river a pale green thread far below. A multi-tiered pagoda stands beside the main hall, visible from the valley floor and often used as the reference point hikers aim for.
 
 ## Climbing to the temple
 
@@ -96,7 +96,7 @@ Wear real shoes. Sandals struggle on the worn stone steps, especially descending
 
 The temple itself is modest in footprint but dense in detail. Buddhist and local folk-religion elements sit side by side, which is typical of Hualien County temples built in the mid-20th century.
 
-- A seven-story white pagoda, climbable partway for a higher view over Tianxiang
+- A seven-story pagoda you can climb for a higher view over Tianxiang
 - The main shrine hall, with incense burners at the entrance
 - A bell that visitors are permitted to ring once
 - Terrace railings framing the gorge below, the best photo spot on site

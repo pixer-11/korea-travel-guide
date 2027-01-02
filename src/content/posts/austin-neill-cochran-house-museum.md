@@ -55,12 +55,12 @@ faq:
     a: The UT campus is a few blocks east, with the Harry Ransom Center on its near side at 21st Street and the Blanton Museum of Art on Martin Luther King Jr. Boulevard. Pease Park is to the west, and the Governor's Mansion is downtown near the Capitol.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-03'
 ---
 
 ## A Portico Among the Apartment Blocks
 
-West Campus is mostly student housing. Much of it is new mid-rise, with bikes chained to every railing and scooters parked across the sidewalks. Then, on San Gabriel Street, a white Greek Revival house appears, set back on its lawn behind a row of columns. It looks like it wandered in from another century, and it did.
+West Campus is mostly student housing. Much of it is new mid-rise, with bikes chained to every railing and scooters parked across the sidewalks. Then, on San Gabriel Street, a limestone Greek Revival house appears, set back on its lawn behind a row of tall white columns. It looks like it wandered in from another century, and it did.
 
 The house went up in 1855. Its architect was Abner Cook, the builder behind many of Austin's antebellum landmarks. The portico and the balustrade running above it are his trademarks, the same ones you'll see on his better-known work downtown. Here you can walk up to them, stand under them and look at how the columns are put together.
 

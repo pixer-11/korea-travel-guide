@@ -1,10 +1,10 @@
 ---
 lang: ko
 slug: barcelona-placa-nova
-srcHash: '947291fad72a'
+srcHash: 'ec5d933e9039'
 title: '플라사 노바(Plaça Nova): 바르셀로나 여행 가이드'
-description: 플라사 노바(Plaça Nova)는 바르셀로나의 로마 시대 성문이 고딕 지구(Gothic Quarter)로 이어지는 지점에 자리한 작고 야자수가 늘어선 광장으로, 대성당(Cathedral)과 비스베 거리(Carrer del Bisbe) 사이에 끼어 있습니다.
-quickAnswer: 플라사 노바(Plaça Nova)는 바르셀로나의 로마 시대 성문이 고딕 지구(Gothic Quarter)로 이어지는 지점에 자리한 작고 야자수가 늘어선 광장으로, 대성당(Cathedral)과 비스베 거리(Carrer del Bisbe) 사이에 끼어 있습니다. 15~20분이면 충분히 둘러볼 수 있으며, 대성당 앞으로 인파가 몰리기 전인 이른 아침이 가장 좋고, 비스베 거리를 따라 산 자우메 광장(Plaça Sant Jaume) 쪽으로 걸어보는 코스와 함께하면 좋습니다.
+description: 플라사 노바(Plaça Nova)는 바르셀로나의 로마 시대 성문이 고딕 지구(Gothic Quarter)로 이어지는 지점에 자리한, 돌이 깔린 작은 광장으로, 대성당(Cathedral)과 비스베 거리(Carrer del Bisbe) 사이에 끼어 있습니다.
+quickAnswer: 플라사 노바(Plaça Nova)는 바르셀로나의 로마 시대 성문이 고딕 지구(Gothic Quarter)로 이어지는 지점에 자리한, 돌이 깔린 작은 광장으로, 대성당(Cathedral)과 비스베 거리(Carrer del Bisbe) 사이에 끼어 있습니다. 15~20분이면 충분히 둘러볼 수 있으며, 대성당 앞으로 인파가 몰리기 전인 이른 아침이 가장 좋고, 비스베 거리를 따라 산 자우메 광장(Plaça Sant Jaume) 쪽으로 걸어보는 코스와 함께하면 좋습니다.
 faq:
   - q: 플라사 노바(Plaça Nova)에는 어떻게 가나요?
     a: 지하철 4호선을 타고 자우메 1세(Jaume I) 역에서 내리면 도보로 약 5분 걸리고, 3호선 리세우(Liceu) 역에서는 도보로 8~10분 정도 걸립니다. 도착하면 완전히 보행자 전용 구역이며, 바르셀로나 대성당 바로 앞입니다.

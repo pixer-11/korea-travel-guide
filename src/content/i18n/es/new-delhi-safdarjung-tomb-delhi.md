@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-delhi-safdarjung-tomb-delhi
-srcHash: '6d198286a03e'
+srcHash: 'c0fc88bc9665'
 title: 'Tumba de Safdarjung, Delhi: guía de viaje de Nueva Delhi (4.4★)'
 description: 'La Tumba de Safdarjung es un mausoleo ajardinado de la época mogol situado en el centro-sur de Delhi, que normalmente abre todos los días desde el amanecer hasta la puesta del sol. Valoración de 4.4★ (16.691 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Tumba de Safdarjung es un mausoleo ajardinado de la época mogol situado en el centro-sur de Delhi, que normalmente abre todos los días desde el amanecer hasta la puesta del sol. Conviene ir entre semana, de 9:00 a 11:00, para disfrutar casi en soledad de la tumba de arenisca y mármol y de sus jardines charbagh, ya que las tardes de fin de semana a partir de las 16:00 son cuando más gente se reúne. Calcule entre 45 y 60 minutos de visita, más si sube a las terrazas para ver los jardines desde arriba.
@@ -22,7 +22,7 @@ faq:
 
 La Tumba de Safdarjung es el último gran mausoleo-jardín mogol construido en Delhi, levantado en la década de 1750 para Safdarjung, el poderoso virrey de Awadh. Es más pequeña y mucho menos concurrida que la Tumba de Humayun, pero conserva la misma idea arquitectónica de fondo: un jardín charbagh dividido en cuatro cuadrantes, canales de agua y un mausoleo abovedado sobre una plataforma elevada.
 
-En cuanto se cruza la puerta principal, el ruido del tráfico circundante desaparece casi por completo. Hileras de palmeras y árboles de ashoka bordean los senderos, y la fachada de arenisca en tonos ocres y cremas adquiere un brillo cálido con la luz de primera hora de la mañana.
+En cuanto se cruza la puerta principal, el ruido del tráfico circundante desaparece casi por completo. Hileras de palmeras y árboles de ashoka bordean los senderos, y la fachada de arenisca roja y beis adquiere un brillo cálido con la luz de primera hora de la mañana.
 
 ## Qué se puede ver
 

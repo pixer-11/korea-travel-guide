@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: austin-neill-cochran-house-museum
-srcHash: '823431b13908'
+srcHash: '5ea57e71f7e6'
 title: 'Museo Casa Neill-Cochran: guía de viaje de Austin (4.6★)'
 description: En el barrio de West Campus de Austin, a pocas cuadras al oeste de la Universidad de Texas, se alza el Museo Casa Neill-Cochran (Neill-Cochran House Museum), una mansión neogriega de 1855 situada en 2310 San Gabriel St. Tiene una valoración de 4.6★ (238 reseñas). Aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.
 quickAnswer: El Museo Casa Neill-Cochran (Neill-Cochran House Museum) ocupa una mansión neogriega de 1855 en 2310 San Gabriel St, dentro del barrio de West Campus de Austin y a pocas cuadras al oeste de la Universidad de Texas. Abre de miércoles a domingo, de 11am a 4pm, y cierra los lunes y los martes. La visita dura aproximadamente una hora. Antes de ir, consulte en el sitio web oficial del museo la información sobre visitas guiadas y entradas.
@@ -20,7 +20,7 @@ faq:
 
 ## Un pórtico entre bloques de apartamentos
 
-West Campus es, sobre todo, un barrio de residencias estudiantiles. Abundan los edificios nuevos de altura media, con bicicletas amarradas a todas las barandillas y patinetes atravesados en las aceras. De pronto, en San Gabriel Street, surge una casa blanca de estilo neogriego que se retira sobre su césped tras una hilera de columnas. Parece llegada de otro siglo, y así es.
+West Campus es, sobre todo, un barrio de residencias estudiantiles. Abundan los edificios nuevos de altura media, con bicicletas amarradas a todas las barandillas y patinetes atravesados en las aceras. De pronto, en San Gabriel Street, surge una casa de piedra caliza de estilo neogriego que se retira sobre su césped tras una hilera de columnas blancas. Parece llegada de otro siglo, y así es.
 
 La casa se construyó en 1855 según el proyecto de Abner Cook, autor de muchos de los edificios emblemáticos que Austin levantó antes de la Guerra de Secesión. El pórtico y la balaustrada que lo corona son su sello personal, idéntico al de sus obras más conocidas del centro. La diferencia es que aquí uno puede acercarse, situarse bajo ellos y observar cómo están ensambladas las columnas.
 

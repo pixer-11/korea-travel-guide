@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jordan-yaumatei-tin-hau-temple
-srcHash: 'ed82930ea828'
+srcHash: 'a2cea1576293'
 title: 'Templo de Tin Hau de Yaumatei: Guía de Viaje de Jordan (4.2★)'
 description: El Templo de Tin Hau de Yaumatei es un conjunto de cinco salas conectadas entre sí sobre una plaza elevada justo al lado de Temple Street, en Jordan, dedicado principalmente a la diosa del mar Tin Hau. 4.2★ (1,839 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: El Templo de Tin Hau de Yaumatei es un conjunto de cinco salas conectadas entre sí sobre una plaza elevada justo al lado de Temple Street, en Jordan, dedicado principalmente a la diosa del mar Tin Hau. Abre de 8am a 5pm todos los días, la entrada es gratuita y vale la pena dedicarle entre 20 y 30 minutos de camino al mercado nocturno de Temple Street. Ve por la mañana para disfrutar de las salas tranquilas iluminadas por incienso y de mejor luz para las fotos.
@@ -22,7 +22,7 @@ faq:
 
 Vienes aquí por el contraste. Sales del tráfico estruendoso de Nathan Road y subes a esta plataforma de piedra elevada, y el ruido de Kowloon se queda atrás.
 
-Cinco salas del templo se alzan una junto a otra bajo techos curvos de tejas grises, con sus crestas decoradas con figuras de cerámica y dragones. La sala principal está dedicada a Tin Hau, protectora de pescadores y marineros, pero las salas contiguas albergan también a otras deidades, incluida una dedicada a Shing Wong, el dios de la ciudad. Juntas forman una de las últimas plazas de templos que sobreviven del antiguo Yau Ma Tei.
+Cinco salas del templo se alzan una junto a otra bajo techos curvos de tejas verdes, con sus crestas decoradas con figuras de cerámica y dragones. La sala principal está dedicada a Tin Hau, protectora de pescadores y marineros, pero las salas contiguas albergan también a otras deidades, incluida una dedicada a Shing Wong, el dios de la ciudad. Juntas forman una de las últimas plazas de templos que sobreviven del antiguo Yau Ma Tei.
 
 ## Cómo llegar
 

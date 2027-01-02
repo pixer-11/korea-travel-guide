@@ -97,7 +97,7 @@ faq:
       walk away in the centre.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-04'
+updatedDate: '2027-01-03'
 ---
 ## A miner with a torch over the city
 
@@ -117,7 +117,7 @@ The terrace behind the statue looks straight down into the ravine the city is bu
 
 - **Basílica de Nuestra Señora de Guanajuato**: the yellow and red church on Plaza de la Paz
 - **Universidad de Guanajuato**: a white building with a long flight of steps
-- **Teatro Juárez**: a green-bronze roof with statues of the muses
+- **Teatro Juárez**: a columned front with statues of the muses along the roofline
 - **Templo de San Diego**: beside Jardín de la Unión
 - The colour-washed houses stacked up the opposite hillsides
 

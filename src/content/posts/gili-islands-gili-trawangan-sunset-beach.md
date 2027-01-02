@@ -77,7 +77,7 @@ faq:
       take cards. Carry rupiah since harbour ATMs can run dry on busy weekends.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-02'
+updatedDate: '2027-01-03'
 ---
 
 Gili Trawangan has no cars, no motorbikes, only bicycles and horse carts, so reaching this stretch of west-coast sand already feels unhurried. The beach faces directly toward Bali's Mount Agung across the strait, which is what makes it the island's default sunset point.
@@ -108,6 +108,6 @@ Payment on Gili Trawangan leans cash-first at smaller stalls; card machines are 
 
 ## Timing the rest of your visit
 
-Pair sunset here with an earlier snorkel: the island's house reef and turtle-spotting sites lie just offshore, best visited by boat or a short swim from the north end of the beach. Because there's no closing time, you can also return after dark for a quieter walk, lit mostly by strings of bar lights rather than streetlamps, since the island runs on limited electricity after midnight in parts.
+Pair sunset here with an earlier snorkel: the island's house reef and turtle-spotting sites lie just offshore, best visited by boat or a short swim from the north end of the beach. Because there's no closing time, you can also return after dark for a quieter walk, lit mostly by strings of bar lights rather than streetlamps.
 
 Give the beach itself an hour around dusk; give the wider walk, including a stop at a nearby warung, two hours total.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: goa-shri-nageshi-temple
-srcHash: '465f87aa795d'
+srcHash: 'a97a107ecb6f'
 title: 'Templo Shri Nageshi: Guía de Viaje de Goa (4.8★)'
 description: 'En el pueblo de Bandiwade, cerca de Ponda, se encuentra el templo Shri Nageshi, uno de los templos hindúes más antiguos y mejor conservados de Goa, dedicado a Nageshi (una forma de Shiva como señor de las serpientes). 4.8★ (3.124 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el pueblo de Bandiwade, cerca de Ponda, se encuentra el templo Shri Nageshi, uno de los templos hindúes más antiguos y mejor conservados de Goa, dedicado a Nageshi (una forma de Shiva como señor de las serpientes). Para una visita tranquila, conviene ir un día entre semana de 7 a 9 de la mañana, ya que los fines de semana el templo se llena entre el mediodía y las 8 de la tarde. Abre todos los días de 6:00 a 20:30 (los lunes hasta las 22:00), y con una hora es más que suficiente para recorrer el santuario y pasear por su antiguo patio de piedra.
@@ -22,7 +22,7 @@ faq:
 
 El templo Shri Nageshi no es una ruina que se observa detrás de una cuerda: es un santuario en pleno funcionamiento que lleva en uso ininterrumpido desde mucho antes de la llegada de los portugueses a Goa. Una inscripción sitúa el templo aquí ya en 1413, y fue reconstruido en 1780. No lo alcanzó la persecución religiosa portuguesa que destruyó lugares hindúes a lo largo de la costa.
 
-Aquí se viene tanto por la atmósfera como por la arquitectura: un santuario bajo de techo de tejas, rodeado por un deepstambha de piedra (torre de lámparas) cuyo remate de bronce refleja la luz, todo ello en un patio tranquilo con sombra de frangipani y baniano.
+Aquí se viene tanto por la atmósfera como por la arquitectura: un templo bajo de techo de tejas, con un deepstambha (torre de lámparas) de cinco pisos delante, en un patio tranquilo junto a un gran estanque que refleja el santuario.
 
 ## Qué vas a ver
 
@@ -30,10 +30,9 @@ El templo está dedicado a Nageshi, una forma serpentina de Shiva, y cuenta adem
 
 Al entrar, presta atención a la arquitectura:
 
-- Un deepstambha de piedra de estilo Kashi, de pie en el patio delantero
-- Paneles de madera tallada en el techo del mandapa (sala de asambleas), entre los ejemplos de talla decorativa más antiguos que se conservan en Goa
+- El deepstambha de cinco pisos del patio delantero
+- Una galería de tallas de madera en el sabhamandap (sala de asambleas): escenas del Ramayana a un lado, y los Ashtadikpal y los Gandharvas al otro
 - Un estanque (tirtha) frente al templo, usado para baños rituales
-- Campanas de bronce colgadas de las vigas del mandapa, dejadas por los devotos como ofrendas
 
 Durante el día, los sacerdotes realizan pujas, y con frecuencia se escucha el ritmo pausado de campanas y una caracola durante los aartis de la mañana y la tarde.
 

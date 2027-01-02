@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jeju-sanbanggulsa-temple
-srcHash: '4c5a91a93f47'
+srcHash: 'ed02b2429d10'
 title: 'Templo Sanbanggulsa: Guía de viaje de Jeju (4.2★)'
 description: Sanbanggulsa es un pequeño templo-gruta excavado en un acantilado volcánico en la costa suroeste de Jeju, justo al lado de la costa de Yongmeori, en Sagye-ri. 4.2★ (191 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: Sanbanggulsa es un pequeño templo-gruta excavado en un acantilado volcánico en la costa suroeste de Jeju, justo al lado de la costa de Yongmeori, en Sagye-ri. Calcula entre 45 minutos y una hora, incluyendo la breve subida hasta el santuario de la cueva; ve a primera hora de la mañana o a última de la tarde para evitar las multitudes de autobuses turísticos y disfrutar de la luz costera. Combina de forma natural con un paseo por la plataforma rocosa tallada por las olas de Yongmeori.
@@ -50,7 +50,7 @@ Como Sanbanggulsa pasa bastante desapercibido frente a los grandes atractivos de
 
 ## Cómo visitarlo como un local
 
-Usa calzado con buen agarre: los escalones de piedra se vuelven resbaladizos cuando están húmedos, y no hay pasamanos en la mayor parte de la subida. Calcula entre 45 minutos y una hora en total, un poco más si luego caminas por la orilla de Yongmeori.
+Usa calzado con buen agarre: los escalones de piedra se vuelven resbaladizos cuando están húmedos. Calcula entre 45 minutos y una hora en total, un poco más si luego caminas por la orilla de Yongmeori.
 
 El acceso tiene una pequeña tarifa de admisión, con una entrada combinada para el templo y el sendero costero, pagadera en efectivo o con tarjeta en la taquilla; confirma el precio actual antes de ir, ya que puede variar.
 

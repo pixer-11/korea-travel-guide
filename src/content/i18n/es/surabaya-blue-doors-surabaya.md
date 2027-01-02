@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: surabaya-blue-doors-surabaya
-srcHash: '439ae46f0270'
+srcHash: 'ac89ed08ea59'
 title: 'Blue Doors: Guía de Viaje de Surabaya'
 description: Blue Doors Surabaya es una cafetería muy fotogénica en Jl. Imam Bonjol, en Tegalsari, a un corto trayecto en taxi o app de transporte desde el centro de Surabaya.
-quickAnswer: Blue Doors Surabaya es una cafetería muy fotogénica en Jl. Imam Bonjol, en Tegalsari, a un corto trayecto en taxi o app de transporte desde el centro de Surabaya. Lo mejor es visitarla un día laborable por la mañana o a media tarde, para disfrutar de su fachada azul y blanca y su patio con sombra sin aglomeraciones. Calcula una o dos horas para tomar un café, desayunar/almorzar (brunch) y hacer fotos. Combina fácilmente con un paseo por las calles de época colonial de la zona de DR. Soetomo/Darmo.
+quickAnswer: Blue Doors Surabaya es una cafetería muy fotogénica en Jl. Imam Bonjol, en Tegalsari, a un corto trayecto en taxi o app de transporte desde el centro de Surabaya. Lo mejor es visitarla un día laborable por la mañana o a media tarde, para disfrutar de la casa antigua y su patio lleno de plantas sin aglomeraciones. Calcula una o dos horas para tomar un café, desayunar/almorzar (brunch) y hacer fotos. Combina fácilmente con un paseo por las calles de época colonial de la zona de DR. Soetomo/Darmo.
 faq:
   - q: ¿Cómo llego a Blue Doors Surabaya sin coche?
     a: Usa Gojek o Grab (las principales apps de transporte con conductor en Indonesia) hasta Jl. Imam Bonjol No. 21, en Tegalsari; es una calle conocida, así que los conductores la reconocen con facilidad. Un taxi con taxímetro también funciona igual de bien.
@@ -15,12 +15,12 @@ faq:
   - q: ¿Cuánto tiempo debería planear quedarme?
     a: Unos 60–90 minutos para tomar un café y hacer fotos, o hasta dos horas si vas a desayunar/almorzar (brunch) o a trabajar desde una mesa.
   - q: ¿Es Blue Doors bueno para hacer fotos?
-    a: 'Sí: su fachada blanca con persianas azules y su patio lleno de plantas son el principal atractivo, con una calificación de 4.7 de casi 1,200 reseñas que reflejan su popularidad como cafetería fotogénica.'
+    a: 'Sí: la casa restaurada de la época colonial y su patio lleno de plantas son el principal atractivo, con una calificación de 4.7 de casi 1,200 reseñas que reflejan su popularidad como cafetería fotogénica.'
 ---
 
 ## Por qué ir
 
-La escena de cafeterías de Surabaya ha explotado en la última década, pero Blue Doors destaca por su aspecto antes que por su menú: paredes encaladas, persianas y puertas de un azul cobalto, y vegetación que se derrama sobre un patio que se siente más mediterráneo que del este de Java. Con una calificación de 4.7 en casi 1,200 reseñas, se ha ganado un público fiel entre quienes buscan un buen flat white y un telón de fondo fotográfico aún mejor, sin llegar a convertirse en una parada turística abarrotada.
+La escena de cafeterías de Surabaya ha explotado en la última década, pero Blue Doors destaca por su aspecto antes que por su menú: una casa restaurada de la época colonial, con sus molduras antiguas y vidrieras, y un patio lleno de vegetación. Con una calificación de 4.7 en casi 1,200 reseñas, se ha ganado un público fiel entre quienes buscan un buen flat white y un telón de fondo fotográfico aún mejor, sin llegar a convertirse en una parada turística abarrotada.
 
 Se trata de un lugar de encuentro moderno y con diseño cuidado, más que de un hito patrimonial, y precisamente ahí radica su atractivo: un rincón tranquilo y estético en una zona comercial bulliciosa de la ciudad.
 
@@ -32,11 +32,11 @@ Blue Doors se encuentra en Jl. Imam Bonjol No. 21, en la zona de DR. Soetomo, de
 - **Taxi:** ampliamente disponible y con taxímetro; dale al conductor directamente la dirección de Jl. Imam Bonjol, ya que es una calle conocida y no un callejón oscuro.
 - **Conducir por tu cuenta/coche de alquiler:** el estacionamiento en Jl. Imam Bonjol es en la calle y limitado, así que llegar antes del mediodía o después del ajetreo del almuerzo facilita encontrar un lugar.
 
-La propia calle está bordeada de clínicas, escuelas y antiguas casas de la época holandesa, por lo que la vistosa fachada azul de la cafetería es fácil de localizar en cuanto llegas a la cuadra.
+La propia calle está bordeada de clínicas, escuelas y antiguas casas de la época holandesa, así que la casa antigua de la cafetería encaja muy bien en la calle.
 
 ## Qué ver y qué pedir
 
-El principal atractivo es el edificio en sí: una casa reconvertida con altas paredes blancas, ventanas y puertas enmarcadas en azul, y suficientes plantas trepadoras y macetas como para que casi cualquier rincón resulte fotogénico. El patio y el interior están organizados en rincones diferenciados, por lo que no se siente como un único comedor grande; se puede esperar una combinación de asientos interiores con aire acondicionado y mesas al aire libre en el jardín.
+El principal atractivo es el edificio en sí: una casa reconvertida con vidrieras en puertas y ventanas, y suficientes plantas trepadoras y macetas como para que casi cualquier rincón resulte fotogénico. El patio y el interior están organizados en rincones diferenciados, por lo que no se siente como un único comedor grande; se puede esperar una combinación de asientos interiores con aire acondicionado y mesas al aire libre en el jardín.
 
 En el menú se puede esperar una oferta estándar de café de especialidad: bebidas a base de espresso, métodos de preparación manual y, a menudo, una opción de matcha o sin café, junto con un menú de brunch disponible todo el día con platos de estilo occidental (piensa en huevos, tostadas, pasta y bowls de arroz) que son los favoritos del público cafetero de Surabaya.
 

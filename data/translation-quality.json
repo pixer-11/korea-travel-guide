@@ -910,7 +910,7 @@
   "at": "2026-12-27T20:22:30.269Z"
  },
  "es/barcelona-placa-nova": {
-  "hash": "bbf44c095dfd",
+  "hash": "ddb82b5d9723",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -1239,7 +1239,7 @@
   "at": "2026-08-15T03:16:32.388Z"
  },
  "es/bordeaux-tour-pey-berland": {
-  "hash": "17de2c981fce",
+  "hash": "53b3cae4ede5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -3304,7 +3304,7 @@
   "at": "2026-08-15T03:23:53.385Z"
  },
  "es/jeju-yongyeon-suspension-bridge": {
-  "hash": "1739859a9984",
+  "hash": "1460ec39dd10",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -3689,7 +3689,7 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "es/konya-konya-tropical-butterfly-garden": {
-  "hash": "b9d9be771bc9",
+  "hash": "c5cb7f10ef82",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -4116,7 +4116,7 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "es/los-angeles-the-getty": {
-  "hash": "98f252fd8af3",
+  "hash": "aa734abe9dba",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -4340,7 +4340,7 @@
   "at": "2026-12-28T11:46:09.737Z"
  },
  "es/malacca-menara-taming-sari": {
-  "hash": "07c1b4e163db",
+  "hash": "74d0af8fdd09",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -4907,7 +4907,7 @@
   "at": "2026-08-15T10:39:37.688Z"
  },
  "es/new-orleans-riverwalk-outlets": {
-  "hash": "4db4a75b4b3b",
+  "hash": "46a2cf31259a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -6251,7 +6251,7 @@
   "at": "2026-08-15T03:35:24.078Z"
  },
  "es/sha-tin-ten-thousand-buddhas-monastery": {
-  "hash": "c45d6c4cab2b",
+  "hash": "ccbb462173ab",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -6342,7 +6342,7 @@
   "at": "2026-08-15T10:40:15.718Z"
  },
  "es/sheung-wan-hollywood-road-park": {
-  "hash": "33b6a736679b",
+  "hash": "4eabbeb73822",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -8218,7 +8218,7 @@
   "at": "2026-12-27T20:22:30.269Z"
  },
  "ja/barcelona-placa-nova": {
-  "hash": "316e5a0e99d4",
+  "hash": "6c5751c4732e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -8519,7 +8519,7 @@
   "at": "2026-08-15T02:47:17.994Z"
  },
  "ja/bordeaux-tour-pey-berland": {
-  "hash": "d0e6f0e1f8fb",
+  "hash": "de2380b2b5af",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -10521,7 +10521,7 @@
   "at": "2026-08-15T02:55:34.869Z"
  },
  "ja/jeju-yongyeon-suspension-bridge": {
-  "hash": "a4e3bd8b07f3",
+  "hash": "0186728bfcb9",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -10906,7 +10906,7 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/konya-konya-tropical-butterfly-garden": {
-  "hash": "dc9d0dd1cb27",
+  "hash": "63a42a2ca10e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -11305,7 +11305,7 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "ja/los-angeles-the-getty": {
-  "hash": "8fa7f5d56b29",
+  "hash": "24092218ed5d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -11515,7 +11515,7 @@
   "at": "2026-12-28T11:46:09.737Z"
  },
  "ja/malacca-menara-taming-sari": {
-  "hash": "47f117bad2ef",
+  "hash": "6bd8b2a45783",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -12047,7 +12047,7 @@
   "at": "2026-08-15T03:02:16.669Z"
  },
  "ja/new-orleans-riverwalk-outlets": {
-  "hash": "72f13cab49a9",
+  "hash": "e9fc5fa22e3b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -13433,7 +13433,7 @@
   "at": "2026-08-15T10:37:29.618Z"
  },
  "ja/sheung-wan-hollywood-road-park": {
-  "hash": "6386da396fa2",
+  "hash": "736d38305a50",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -15372,7 +15372,7 @@
   "at": "2026-12-27T20:22:30.269Z"
  },
  "ko/barcelona-placa-nova": {
-  "hash": "e8dcff8dbf3f",
+  "hash": "68c5dedc3328",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -15673,7 +15673,7 @@
   "at": "2026-11-30T20:39:28.839Z"
  },
  "ko/bordeaux-tour-pey-berland": {
-  "hash": "65e1d53b9074",
+  "hash": "1c7a36d2e6c8",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -15988,7 +15988,7 @@
   "at": "2026-09-21T04:21:06.466Z"
  },
  "ko/cameron-highlands-sam-poh-temple": {
-  "hash": "1a38726c1e88",
+  "hash": "343e4befb3f0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -17150,7 +17150,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ko/hangzhou-leifeng-pagoda": {
-  "hash": "8fa7d3fb5e17",
+  "hash": "63adc00ccb3f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -17668,7 +17668,7 @@
   "at": "2026-10-12T12:40:15.422Z"
  },
  "ko/jeju-yongyeon-suspension-bridge": {
-  "hash": "1d3a9c6a78eb",
+  "hash": "7c164966edec",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -18417,7 +18417,7 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "ko/los-angeles-the-getty": {
-  "hash": "89409729d478",
+  "hash": "978ccde4beaf",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -18627,7 +18627,7 @@
   "at": "2026-12-28T11:46:09.737Z"
  },
  "ko/malacca-menara-taming-sari": {
-  "hash": "0c0cff5f2be1",
+  "hash": "9dce908c4ae9",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -19201,7 +19201,7 @@
   "at": "2026-08-15T02:28:59.495Z"
  },
  "ko/new-orleans-riverwalk-outlets": {
-  "hash": "085b0cb97900",
+  "hash": "075192ecfcbe",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -20482,7 +20482,7 @@
   "at": "2026-08-15T02:35:55.452Z"
  },
  "ko/sha-tin-ten-thousand-buddhas-monastery": {
-  "hash": "a6ab81f58ad3",
+  "hash": "d22d055af4a3",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -20559,7 +20559,7 @@
   "at": "2026-08-15T10:34:26.428Z"
  },
  "ko/sheung-wan-hollywood-road-park": {
-  "hash": "d19d128ddb6d",
+  "hash": "22f98e78b60f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -22330,7 +22330,7 @@
   "at": "2026-08-15T03:44:22.005Z"
  },
  "zh/barcelona-placa-nova": {
-  "hash": "1d3b6c100ded",
+  "hash": "a6d7706e9d9f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -24430,7 +24430,7 @@
   "at": "2026-08-15T03:57:41.412Z"
  },
  "zh/jeju-yongyeon-suspension-bridge": {
-  "hash": "3f5734768878",
+  "hash": "d622255e304d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -24815,7 +24815,7 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/konya-konya-tropical-butterfly-garden": {
-  "hash": "d43ca9b6ad26",
+  "hash": "205b39befdd6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25207,7 +25207,7 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "zh/los-angeles-the-getty": {
-  "hash": "b667fff4d938",
+  "hash": "49cc41ac632a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25410,7 +25410,7 @@
   "at": "2026-12-28T11:46:09.737Z"
  },
  "zh/malacca-menara-taming-sari": {
-  "hash": "25a05e65e032",
+  "hash": "562c34fbc268",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25984,7 +25984,7 @@
   "at": "2026-08-15T04:07:16.436Z"
  },
  "zh/new-orleans-riverwalk-outlets": {
-  "hash": "58eba2e246b4",
+  "hash": "3fa27f38b34f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -32613,7 +32613,7 @@
   "at": "2026-10-12T04:18:12.806Z"
  },
  "ko/guangzhou-temple-of-the-six-banyan-trees": {
-  "hash": "beb11c7c3c48",
+  "hash": "a17462807146",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -34237,7 +34237,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/kaohsiung-kaohsiung-city-temple-of-confucius": {
-  "hash": "f6c94997350d",
+  "hash": "033c62365d91",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -35308,7 +35308,7 @@
   "at": "2026-11-23T19:43:26.497Z"
  },
  "ko/dresden-dresdner-striezelmarkt": {
-  "hash": "c7f51d836e3d",
+  "hash": "df35dbe0b3c0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -47677,7 +47677,7 @@
   "at": "2026-12-27T09:00:58.104Z"
  },
  "es/cameron-highlands-sam-poh-temple": {
-  "hash": "e6f43c322588",
+  "hash": "98f7d7084d31",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -48251,28 +48251,28 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/kenting-national-museum-of-marine-biology-aquarium": {
-  "hash": "4527ef6a7dec",
+  "hash": "9aab0a64f58d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/kenting-national-museum-of-marine-biology-aquarium": {
-  "hash": "4e2dcde8fadf",
+  "hash": "f81a034d0934",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/kenting-national-museum-of-marine-biology-aquarium": {
-  "hash": "7db67202d154",
+  "hash": "8eeb76840b12",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/kenting-national-museum-of-marine-biology-aquarium": {
-  "hash": "d54db569423b",
+  "hash": "8748a8a6d2ba",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -48335,35 +48335,35 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/konya-konya-tropical-butterfly-garden": {
-  "hash": "8812db35b604",
+  "hash": "6f7379560097",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/kota-kinabalu-atkinson-clock-tower": {
-  "hash": "45a287c27e06",
+  "hash": "0a79bf8c9533",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/kota-kinabalu-atkinson-clock-tower": {
-  "hash": "3bab2caae0cf",
+  "hash": "2ac9cc26b9bb",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/kota-kinabalu-atkinson-clock-tower": {
-  "hash": "5ca0c5a8376a",
+  "hash": "5693d624a180",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/kota-kinabalu-atkinson-clock-tower": {
-  "hash": "169c9af6be7f",
+  "hash": "9d860d899133",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -49378,28 +49378,28 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/taroko-gorge-xiangde-temple": {
-  "hash": "0c9e0537d396",
+  "hash": "6059a751002c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/taroko-gorge-xiangde-temple": {
-  "hash": "7e4df2305994",
+  "hash": "5dad5088f82d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/taroko-gorge-xiangde-temple": {
-  "hash": "2660ef43f6b2",
+  "hash": "2375f8ab9fe9",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/taroko-gorge-xiangde-temple": {
-  "hash": "8711b06008f9",
+  "hash": "55815281d27f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -51387,28 +51387,28 @@
   "at": "2026-12-27T09:57:11.674Z"
  },
  "ko/pavlodar-mashkhur-zhusup-mosque": {
-  "hash": "b1a3dab32f9e",
+  "hash": "f9e8011ad7fd",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T09:57:11.674Z"
  },
  "ja/pavlodar-mashkhur-zhusup-mosque": {
-  "hash": "3fd28fc6e25e",
+  "hash": "5d18fab66bd6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T09:57:11.674Z"
  },
  "es/pavlodar-mashkhur-zhusup-mosque": {
-  "hash": "2c52b6ac15cb",
+  "hash": "3c6c25b523c4",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T09:57:11.674Z"
  },
  "zh/pavlodar-mashkhur-zhusup-mosque": {
-  "hash": "39505ad95d21",
+  "hash": "86bed0df5bde",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -53165,21 +53165,21 @@
   "at": "2026-12-28T07:33:37.319Z"
  },
  "ja/guangzhou-temple-of-the-six-banyan-trees": {
-  "hash": "f71283555817",
+  "hash": "976d3bc6630f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:00:47.783Z"
  },
  "es/guangzhou-temple-of-the-six-banyan-trees": {
-  "hash": "4716611eff7e",
+  "hash": "4a8313ac971f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/guangzhou-temple-of-the-six-banyan-trees": {
-  "hash": "64d71ea5afec",
+  "hash": "258ac386d23a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -54936,21 +54936,21 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ja/dresden-dresdner-striezelmarkt": {
-  "hash": "b58b20de759e",
+  "hash": "63b6f10e7675",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "es/dresden-dresdner-striezelmarkt": {
-  "hash": "bb05be6d012d",
+  "hash": "35c7ae5f5952",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/dresden-dresdner-striezelmarkt": {
-  "hash": "92d0f94004fa",
+  "hash": "a4626da5084f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -55307,21 +55307,21 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ja/mexico-city-coyoacan-market": {
-  "hash": "535918f34abb",
+  "hash": "b538c101eede",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "es/mexico-city-coyoacan-market": {
-  "hash": "d9841eb42e32",
+  "hash": "22946f9e93d5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/mexico-city-coyoacan-market": {
-  "hash": "58bdde1102b3",
+  "hash": "2d970e671bbc",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -55720,7 +55720,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ja/sha-tin-ten-thousand-buddhas-monastery": {
-  "hash": "05ea4e21d8a1",
+  "hash": "b3ff6ffb23e5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -56476,21 +56476,21 @@
   "at": "2026-12-27T20:22:30.269Z"
  },
  "ko/new-delhi-safdarjung-tomb-delhi": {
-  "hash": "e1a1c8d3953c",
+  "hash": "b7d490347b3a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T20:22:30.269Z"
  },
  "ja/new-delhi-safdarjung-tomb-delhi": {
-  "hash": "cfeff275b907",
+  "hash": "0a20322992e8",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T20:22:30.269Z"
  },
  "es/new-delhi-safdarjung-tomb-delhi": {
-  "hash": "48cdfcf14cd8",
+  "hash": "e1560469ede8",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -59136,21 +59136,21 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "ja/kaohsiung-kaohsiung-city-temple-of-confucius": {
-  "hash": "eacbe660dc97",
+  "hash": "4fb82cdba2b1",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:26:55.270Z"
  },
  "es/kaohsiung-kaohsiung-city-temple-of-confucius": {
-  "hash": "235449975935",
+  "hash": "5a90fbd18cee",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:26:55.270Z"
  },
  "zh/kaohsiung-kaohsiung-city-temple-of-confucius": {
-  "hash": "6f5ae3dd252b",
+  "hash": "cfa316acedb9",
   "score": 1,
   "registerBreak": false,
   "worst": "",

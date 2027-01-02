@@ -97,11 +97,11 @@ faq:
       collection.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-03'
 ---
 ## What you're looking at
 
-The building itself is the first exhibit: a sweeping black-gold-blue roofline meant to evoke calligraphy brushstrokes. It sits on reclaimed wetland in Taibao City, Chiayi County, ringed by a constructed lake and terraced gardens.
+The building itself is the first exhibit: a sweeping, ink-dark form drawn from three brush techniques of Chinese calligraphy: thick ink, half-dry strokes and smeared ink. It sits among rice and sugar cane fields in Taibao City, Chiayi County, beside a lake crossed by the curving Zhimei Bridge (至美橋).
 
 Inside, the focus is pan-Asian rather than purely Chinese. Permanent galleries rotate through Buddhist sculpture, Ming and Qing ceramics, Tibetan Buddhist art, tea culture, and textiles from India, Persia and Southeast Asia. This is the sister site to Taipei's National Palace Museum, built to spread visitors and artifacts outside the capital.
 
@@ -127,7 +127,7 @@ Drivers will find parking on site; the museum's grounds were built with car and 
 
 ## Making the most of the grounds
 
-This isn't a building to duck into and out of. The surrounding Story Land wetland park and lake paths are landscaped for a slow loop, and locals and visitors alike use them for photos of the roofline reflected in the water.
+This isn't a building to duck into and out of. The lakeside path and the Zhimei Bridge make for a slow loop, and locals and visitors alike use them for photos of the building reflected in the water.
 
 Because the site draws heavy weekend footfall, treat lunch strategically: the on-site restaurant and nearby vendor areas get busy in the same 11am–6pm window as the galleries. Eating slightly earlier or later smooths that out.
 

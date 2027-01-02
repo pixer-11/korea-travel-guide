@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: suwon-hwaseong-haenggung
-srcHash: '0782e6e014bd'
+srcHash: 'a73ce39b926c'
 title: 'Hwaseong Haenggung: Guía de viaje de Suwon (4,5★)'
 description: 'El Hwaseong Haenggung de Suwon es el más grande de los palacios reales temporales de Corea, reconstruido después de 1996 a partir del original de 1789 dentro de las murallas de la Fortaleza de Hwaseong. 4,5★ (12.883 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Hwaseong Haenggung de Suwon es el más grande de los palacios reales temporales de Corea, reconstruido después de 1996 a partir del original de 1789 dentro de las murallas de la Fortaleza de Hwaseong. Abre todos los días de 9:00 a 18:00, con último acceso a las 17:00. La visita dura entre 45 y 90 minutos y los días de semana son más tranquilos que los fines de semana, cuando la afluencia aumenta de forma constante a partir de las 11:00. Vale la pena acudir para presenciar la ceremonia del cambio de guardia, que solo se celebra en determinadas épocas del año, o el espectáculo de artes marciales que se ofrece de martes a domingo en la puerta de Sinpungnu.
@@ -20,7 +20,7 @@ faq:
 
 El Hwaseong Haenggung se encuentra en el número 825 de Jeongjo-ro, en el distrito de Paldal-gu, el corazón palpitante del viejo Suwon. Este fue el palacio temporal del rey Jeongjo, construido en 1789 para que pudiera permanecer cerca de la tumba de su padre y supervisar la nueva ciudad amurallada. Se trata del haenggung más grande jamás construido en Corea, y la mayor parte de lo que hoy puede verse es una cuidadosa reconstrucción posterior a 1996, realizada después de que las autoridades coloniales japonesas demolieran el original.
 
-Se entra por la puerta de Sinpungnu, una casa-puerta de madera de dos plantas que da paso a un amplio patio de grava. Allí tiene lugar la ceremonia del cambio de guardia junto con las demostraciones de artes marciales tradicionales: primero suenan los tambores, y después llega el choque de la esgrima coreografiada. Más allá de la puerta, pabellones bajos con tejas de terracota se despliegan alrededor de patios interiores, cada uno más silencioso y umbrío que el anterior.
+Se entra por la puerta de Sinpungnu, una casa-puerta de madera de dos plantas que da paso a un amplio patio de grava. Allí tiene lugar la ceremonia del cambio de guardia junto con las demostraciones de artes marciales tradicionales: primero suenan los tambores, y después llega el choque de la esgrima coreografiada. Más allá de la puerta, pabellones bajos con tejas de color gris oscuro se despliegan alrededor de patios interiores, cada uno más silencioso y umbrío que el anterior.
 
 En la parte trasera, el pabellón de Boknaedang albergaba los aposentos del palacio. En las salas de exposiciones cercanas se muestran vestimenta cortesana, armamento y maquetas que explican la ingeniería de la fortaleza, reconocida por la UNESCO. Un pequeño teatro proyecta cortometrajes sobre la historia del lugar. El centro de visitantes, cerca de la entrada, vende las entradas al palacio. No necesita entrada para recorrer después las murallas.
 

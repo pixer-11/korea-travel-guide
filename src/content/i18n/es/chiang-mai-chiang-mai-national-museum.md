@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chiang-mai-chiang-mai-national-museum
-srcHash: '3f8123f2f7be'
+srcHash: '1b1ada24ce57'
 title: 'Museo Nacional de Chiang Mai: Guía de viaje (4.2★)'
 description: El Museo Nacional de Chiang Mai (Chiang Mai National Museum), en la Superhighway, al noroeste de la ciudad antigua y cerca de Wat Jet Yot, es la mejor parada única para comprender la historia lanna, el arte budista y la cultura del norte de Tailandia antes o después de explorar los templos. 4.2★ (989 reseñas). Qué dicen los visitantes, horarios y consejos.
 quickAnswer: El Museo Nacional de Chiang Mai (Chiang Mai National Museum), en la Superhighway, al noroeste de la ciudad antigua y cerca de Wat Jet Yot, es la mejor parada única para comprender la historia lanna, el arte budista y la cultura del norte de Tailandia antes o después de explorar los templos. Calcula entre 1.5 y 2 horas, ve en las horas más frescas de la mañana para recorrer el terreno cómodamente, y combínalo con el vecino Wat Jet Yot para una excursión de medio día. Verifica el horario de apertura actual y cualquier tarifa de entrada antes de ir, ya que pueden cambiar.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-No vienes al Museo Nacional de Chiang Mai (Chiang Mai National Museum) para una foto rápida, sino para entender realmente todo lo que has estado viendo por la ciudad antigua: los remates en forma de naga, los brotes de loto en estuco de los frontones de los templos, los budas sentados con esa curva característica lanna en los hombros. El propio edificio anuncia esta intención antes de que entres: una fachada blanca de tejados escalonados en el estilo tradicional del norte de Tailandia, construida deliberadamente para reflejar la arquitectura de los templos de la región en lugar de parecer un salón de artefactos de la era colonial.
+No vienes al Museo Nacional de Chiang Mai (Chiang Mai National Museum) para una foto rápida, sino para entender realmente todo lo que has estado viendo por la ciudad antigua: los remates en forma de naga, los brotes de loto en estuco de los frontones de los templos, los budas sentados con esa curva característica lanna en los hombros. El propio edificio anuncia esta intención antes de que entres: un conjunto de tejados escalonados en el estilo tradicional del norte de Tailandia, construido deliberadamente para reflejar la arquitectura de los templos de la región en lugar de parecer un salón de artefactos de la era colonial.
 
 En el interior, la colección avanza cronológicamente a través del arte, la historia y la cultura del norte de Tailandia, y para cuando salgas reconocerás a simple vista la imaginería budista de estilo lanna durante el resto de tu viaje.
 

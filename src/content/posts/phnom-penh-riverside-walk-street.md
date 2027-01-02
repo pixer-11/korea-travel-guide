@@ -46,7 +46,7 @@ faq:
     a: No, it's currently a quieter, under-the-radar stretch of garden compared to the busier restaurant-and-bar section of Sisowath Quay, though weekend evenings do bring local families and walkers.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-03'
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Riverside_Park%2C_Phnom_Penh_3.jpg/3840px-Riverside_Park%2C_Phnom_Penh_3.jpg
   credit: 'Photo: Christophe95 / Wikimedia Commons (CC BY-SA 4.0)'
@@ -73,7 +73,7 @@ If you show up on a Tuesday expecting a car-free stroll, you'll find an ordinary
 
 The stretch is classified as a garden, and that's the visual anchor: landscaped green space running parallel to the river rather than a paved plaza. Benches and trees break up the concrete embankment that lines much of the rest of the riverfront.
 
-Across the water you get the flat expanse where the Tonle Sap and Mekong rivers meet, and where the Tonle Sap reverses its flow each year, one of the more distinctive hydrological quirks in the region. At this confluence point, boats cross the water in both directions, and the far bank stays mostly dark and undeveloped, a contrast to the lit embankment you're standing on.
+Across the water you get the flat expanse where the Tonle Sap and Mekong rivers meet, and where the Tonle Sap reverses its flow each year, one of the more distinctive hydrological quirks in the region. At this confluence point, boats cross the water in both directions, and across the river you see the Chroy Changvar peninsula, with the large Sokha hotel near its tip.
 
 Because it's a garden strip rather than a food market or a strip of bars, it's a calmer stop than the more built-up sections of riverfront closer to Sisowath Quay's restaurant row. That's a genuine point in its favor if you've already done the busier stretch and want a slower half hour.
 

@@ -60,7 +60,7 @@ faq:
     a: Yes. Monks hold services in Lavrin Süm. Walk clockwise, dress modestly and ask before taking photos inside.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-02'
+updatedDate: '2027-01-03'
 ---
 ## Inside the stupa wall
 
@@ -74,7 +74,7 @@ Pace yourself. The interiors are compact, but the walking between them takes tim
 
 - **The three Zuu temples** (Baruun Zuu, Gol Zuu, Zuun Zuu): Chinese-style halls with green-tiled roofs, holding statues of the Buddha at different ages, plus thangkas and masks.
 - **Lavrin Süm**: a whitewashed Tibetan-style temple where monks still hold services.
-- **The Golden Stupa**: the large gilded stupa in the middle of the grounds.
+- **The Golden Stupa**: the large gold-topped stupa in the middle of the grounds.
 - **The gates and wall**: walk part of the circuit to see how far the stupas run.
 
 Give yourself 1.5–2 hours. Add another hour if you also visit the Kharakhorum Museum, a short walk south, which covers the old capital through excavated finds. One of Karakorum's stone turtles sits on a low rise just outside the wall.

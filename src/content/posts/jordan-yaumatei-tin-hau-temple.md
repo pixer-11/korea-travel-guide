@@ -50,14 +50,14 @@ faq:
     a: Yes, it sits right beside Temple Street night market, close to the Jade Market and the old shophouses along Shanghai Street, so it fits naturally into a Yau Ma Tei walking route.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-03'
 ---
 
 ## Why go
 
 You come here for the contrast. Step off the roaring traffic of Nathan Road and up onto this raised stone platform, and Kowloon's noise drops away behind you.
 
-Five temple halls stand shoulder to shoulder under curved grey-tiled roofs, their ridges lined with ceramic figures and dragons. The main hall is dedicated to Tin Hau, protector of fishermen and sailors, but the adjoining halls hold other deities too, including one to Shing Wong, the city god. Together they form one of the last surviving temple squares of old Yau Ma Tei.
+Five temple halls stand shoulder to shoulder under curved green-tiled roofs, their ridges lined with ceramic figures and dragons. The main hall is dedicated to Tin Hau, protector of fishermen and sailors, but the adjoining halls hold other deities too, including one to Shing Wong, the city god. Together they form one of the last surviving temple squares of old Yau Ma Tei.
 
 ## Getting there
 

@@ -56,12 +56,12 @@ faq:
     a: Gori Fortress sits on the hill above town. The cave town of Uplistsikhe is about 10 km east, and most visitors combine the two in one day trip from Tbilisi.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-03'
 ---
 
 ## A palace built for one man
 
-Gori kept its most famous son on its main street. The museum's sandstone hall, completed in 1957 in the grand Stalinist style, faces Stalin Avenue with a clock tower and arched loggias. It reads more like a ministry than a museum, and that is deliberate.
+Gori kept its most famous son on its main street. The museum's sandstone hall, completed in 1957 in the grand Stalinist style, faces Stalin Avenue with a square tower and arched loggias. It reads more like a ministry than a museum, and that is deliberate.
 
 In front, a columned stone pavilion shelters the small brick house where Ioseb Jughashvili was born in 1878. His family rented one room here. The canopy turns a cobbler's lodging into a shrine, and the contrast sets the tone for everything inside.
 

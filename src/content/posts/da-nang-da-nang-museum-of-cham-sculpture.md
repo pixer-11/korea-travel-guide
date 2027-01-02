@@ -69,13 +69,13 @@ faq:
     a: 'The Tra Kieu Altar and the Thap Mam guardian figures are the standout pieces. The famous Dong Duong bronze Buddha isn''t here: it''s in the Museum of History in Ho Chi Minh City.'
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-02'
+updatedDate: '2027-01-03'
 ---
 ## Why go
 
 You come here to see faces carved a thousand years ago still looking back at you. This is the world's largest collection of Cham sculpture, the art of the Hindu-Buddhist kingdom that ruled central Vietnam for over a millennium. The French-built galleries hold sandstone deities, dancers, and lingas pulled from temple sites like My Son, Dong Duong, and Tra Kieu.
 
-Walk in and the first thing you notice is the quiet. Warm terracotta-toned walls, high ceilings, and diffused daylight fall across weathered stone that's older than most European cathedrals. Nothing here is behind glass in the older wings, you get close enough to see chisel marks and centuries of erosion.
+Walk in and the first thing you notice is the quiet. White walls, high ceilings, and diffused daylight fall across weathered stone that's older than most European cathedrals. Nothing here is behind glass in the older wings, you get close enough to see chisel marks and centuries of erosion.
 
 ## Getting there
 

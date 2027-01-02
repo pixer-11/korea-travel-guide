@@ -1,9 +1,6 @@
 ---
 title: 'Leifeng Pagoda: Hangzhou Travel Guide'
-description: >-
-  Leifeng Pagoda sits on Sunset Hill at the southern edge of West Lake, at 15
-  Nan Shan Lu — the golden five-story tower you see gleaming across the water in
-  every classic Hangzhou postcard.
+description: Leifeng Pagoda sits on Sunset Hill at the southern edge of West Lake, at 15 Nan Shan Lu — the five-story tower with a golden spire that you see across the water in every classic Hangzhou postcard.
 country: China
 region: Hangzhou
 category: attraction
@@ -54,7 +51,7 @@ place:
 tags:
   - hangzhou
   - top attraction
-quickAnswer: 'Leifeng Pagoda sits on Sunset Hill at the southern edge of West Lake, at 15 Nan Shan Lu — the golden five-story tower you see gleaming across the water in every classic Hangzhou postcard. Budget 1.5–2 hours: ride the escalator up to the base, look at the excavated ruins of the original 975 AD pagoda, then take the elevator up the modern tower for a panorama over West Lake. Go between 8am and 10am to avoid tour groups; from 3pm the pagoda is at its busiest.'
+quickAnswer: 'Leifeng Pagoda sits on Sunset Hill at the southern edge of West Lake, at 15 Nan Shan Lu — the five-story tower with a golden spire that you see across the water in every classic Hangzhou postcard. Budget 1.5–2 hours: ride the escalator up to the base, look at the excavated ruins of the original 975 AD pagoda, then take the elevator up the modern tower for a panorama over West Lake. Go between 8am and 10am to avoid tour groups; from 3pm the pagoda is at its busiest.'
 faq:
   - q: How do I get to Leifeng Pagoda without a car?
     a: Cross over from Jingci Temple, walk along the southern shore of West Lake from Su Causeway (about 20–25 minutes), or take bus routes like Y2 or K4 to the nearby stop. There's no direct metro station at the entrance.
@@ -68,7 +65,7 @@ faq:
     a: Jingci Temple is right by the pagoda, and the Su Causeway across West Lake makes a natural next stop.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-02'
+updatedDate: '2027-01-03'
 ---
 
 ## Why go

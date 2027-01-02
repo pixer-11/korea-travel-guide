@@ -51,11 +51,11 @@ faq:
     a: 45-60 minutes for a walk through the main gardens; add extra time if you're visiting the Bird Park, library or toy train.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-03'
 ---
 ## What Gulab Bagh actually is
 
-Gulab Bagh is Udaipur's largest garden, laid out by Maharana Sajjan Singh on a hillside near the City Palace. The name means "rose garden," though today it's shaded more by old banyan and mango trees than roses. Paths wind past fountains, lawns and outdoor gym stations used by joggers and yoga groups each morning.
+Gulab Bagh is Udaipur's largest garden, laid out by Maharana Sajjan Singh on the flat ground below the City Palace. The name means "rose garden," though today it's shaded more by old banyan and mango trees than roses. Paths wind past fountains, lawns and outdoor gym stations used by joggers and yoga groups each morning.
 
 The complex also holds the Saraswati Bhawan library, a bird park that replaced the old zoo, and a toy train that runs loops for kids on weekends. None of these are the main draw; the draw is the walk itself, under a canopy that keeps the whole place several degrees cooler than the streets outside.
 

@@ -1,10 +1,6 @@
 ---
 title: 'Zhanqiao Pier: Qingdao Travel Guide'
-description: >-
-  Zhanqiao Pier is Qingdao's oldest waterfront landmark — a 440-meter
-  stone-and-timber pier in Shinan District ending at the double-eaved Huilan Ge
-  pavilion, the same octagonal building you've likely seen on Tsingtao Beer
-  labels.
+description: Zhanqiao Pier is Qingdao's oldest waterfront landmark — a 440-meter stone-and-concrete pier in Shinan District ending at the double-eaved Huilan Ge pavilion, the same octagonal building you've likely seen on Tsingtao Beer labels.
 country: China
 region: Qingdao
 category: attraction
@@ -36,7 +32,7 @@ place:
 tags:
   - qingdao
   - top attraction
-quickAnswer: Zhanqiao Pier is Qingdao's oldest waterfront landmark — a 440-meter stone-and-timber pier in Shinan District ending at the double-eaved Huilan Ge pavilion, the same octagonal building you've likely seen on Tsingtao Beer labels. It's free, open all day, and best walked at sunrise or just before sunset when the light off Qingdao Bay turns the water copper. Give it 30-45 minutes, then continue on foot to Zhongshan Road or by taxi to Badaguan.
+quickAnswer: Zhanqiao Pier is Qingdao's oldest waterfront landmark — a 440-meter stone-and-concrete pier in Shinan District ending at the double-eaved Huilan Ge pavilion, the same octagonal building you've likely seen on Tsingtao Beer labels. It's free, open all day, and best walked at sunrise or just before sunset when the light off Qingdao Bay turns the water copper. Give it 30-45 minutes, then continue on foot to Zhongshan Road or by taxi to Badaguan.
 faq:
   - q: How much does it cost to visit Zhanqiao Pier?
     a: Walking the pier and reaching Huilan Ge pavilion is free. Confirm current details locally, as small seasonal changes to access can occur.
@@ -50,7 +46,7 @@ faq:
     a: Zhongshan Road's historic shopping street, Xiaoyushan Park, and Qingdao Railway Station's German-style clock tower are all within a 10-20 minute walk; Badaguan is a short taxi ride away.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-03'
 ---
 
 ## Why Zhanqiao Pier matters

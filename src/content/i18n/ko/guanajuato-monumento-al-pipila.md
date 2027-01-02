@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: guanajuato-monumento-al-pipila
-srcHash: 'e7e74463c367'
+srcHash: '9c7de7603933'
 title: 과나후아토 피필라 기념비(Monumento Al Pipila) 여행 가이드 (4.7★)
 description: 과나후아토 도심을 내려다보는 산미겔 언덕 위의 피필라 기념비는 이 도시를 대표하는 전망 명소입니다. 후아레스 극장 뒤편에서 푸니쿨라를 타거나 돌골목 비탈길을 15~20분 걸어 오르면 닿습니다. 리뷰 39,146개, 평점 4.7★의 방문객 평가와 운영 시간, 여행 팁을 모았습니다.
 quickAnswer: 피필라 기념비(Monumento Al Pipila)는 과나후아토 도심 위로 솟은 산미겔 언덕(Cerro de San Miguel)에 서 있으며, 도시 전체가 한눈에 들어오는 대표 전망 명소입니다. 후아레스 극장(Teatro Juárez) 뒤편에서 푸니쿨라를 타거나, 가파른 돌골목을 15~20분 걸어 올라가면 됩니다. 24시간 개방합니다. 평일은 오전 7시~10시, 주말은 오전 7시~9시에 가장 한산합니다. 가장 붐비는 주말 오전 11시~오후 11시는 피하는 것이 좋습니다.
@@ -36,7 +36,7 @@ faq:
 
 - **과나후아토 성모 대성당(Basílica de Nuestra Señora de Guanajuato)**: 평화 광장(Plaza de la Paz)에 선 노란색과 붉은색의 성당
 - **과나후아토 대학교(Universidad de Guanajuato)**: 긴 계단이 이어진 하얀 건물
-- **후아레스 극장**: 청동빛 녹색 지붕 위에 뮤즈 여신상들이 서 있는 극장
+- **후아레스 극장**: 기둥이 늘어선 정면 위로 뮤즈 여신상들이 서 있는 극장
 - **산디에고 성당(Templo de San Diego)**: 우니온 정원(Jardín de la Unión) 바로 옆
 - 맞은편 언덕을 따라 층층이 들어선 형형색색의 집들
 

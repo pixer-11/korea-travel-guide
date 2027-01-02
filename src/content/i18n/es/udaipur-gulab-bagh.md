@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: udaipur-gulab-bagh
-srcHash: 'e635d793a0c7'
+srcHash: 'c39dfb80d8f1'
 title: 'Gulab Bagh: guía de viaje de Udaipur (4,4★)'
 description: 'Gulab Bagh, en Udaipur, es un extenso jardín del siglo XIX situado junto a Gulab Bagh Road, a poca distancia a pie del City Palace, abierto todos los días de 5:00 a 20:00. 4,4★ (5.660 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Gulab Bagh, en Udaipur, es un extenso jardín del siglo XIX situado junto a Gulab Bagh Road, a poca distancia a pie del City Palace, abierto todos los días de 5:00 a 20:00. Es un lugar muy frecuentado para un paseo matutino, con senderos arbolados, fuentes, aparatos de gimnasia al aire libre y, dentro del recinto, un parque de aves y una biblioteca. Conviene ir temprano entre semana para evitar los grupos escolares y las aglomeraciones de fin de semana, que llenan los céspedes principales hacia media mañana.
@@ -20,7 +20,7 @@ faq:
 
 ## Qué es realmente Gulab Bagh
 
-Gulab Bagh es el jardín más grande de Udaipur, trazado por el maharaná Sajjan Singh en una ladera cercana al City Palace. Su nombre significa "jardín de rosas", aunque hoy en día la sombra la dan más los viejos baniano y mango que los rosales. Los senderos serpentean entre fuentes, céspedes y estaciones de gimnasia al aire libre que cada mañana usan corredores y grupos de yoga.
+Gulab Bagh es el jardín más grande de Udaipur, trazado por el maharaná Sajjan Singh en el terreno llano situado al pie del City Palace. Su nombre significa "jardín de rosas", aunque hoy en día la sombra la dan más los viejos baniano y mango que los rosales. Los senderos serpentean entre fuentes, céspedes y estaciones de gimnasia al aire libre que cada mañana usan corredores y grupos de yoga.
 
 El recinto alberga además la biblioteca Saraswati Bhawan, un parque de aves que sustituyó al antiguo zoológico y un tren de juguete que da vueltas para los niños los fines de semana. Nada de esto es el verdadero atractivo: lo que atrae es el paseo en sí, bajo una copa de árboles que mantiene todo el lugar varios grados más fresco que las calles de fuera.
 

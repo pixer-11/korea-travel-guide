@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guangzhou-temple-of-the-six-banyan-trees
-srcHash: '89cfd3933a63'
+srcHash: 'b775b8c3e4ad'
 title: 'Templo de los Seis Árboles de Banyán: Guía de viaje de Guangzhou'
 description: 'El Templo de los Seis Árboles de Banyán es un templo budista en activo en el centro de Guangzhou, célebre por su Pagoda de las Flores (Hua Ta), una torre de nueve pisos con forma floral. 4.6★ (875 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Templo de los Seis Árboles de Banyán es un templo budista en activo en el centro de Guangzhou, célebre por su Pagoda de las Flores (Hua Ta), una torre de nueve pisos con forma floral. Abre todos los días de 8:00 a 16:30 y, como recibe muchos menos visitantes extranjeros que el Salón Ancestral del Clan Chen o el Templo Guangxiao, normalmente se pueden recorrer sus patios sin aglomeraciones. Para una visita tranquila y contemplativa, lo mejor es llegar un día laborable por la mañana.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el horario de apertura?
     a: El templo abre todos los días de 8:00 a 16:30, sin día de cierre semanal.
   - q: ¿Cómo se llega en metro?
-    a: Hay que tomar la Línea 1 hasta la estación Ximenkou y caminar unos 10 minutos hacia el este por Liurong Lu hasta el muro exterior blanco del templo.
+    a: Hay que tomar la Línea 1 hasta la estación Ximenkou y caminar unos 10 minutos hacia el este por Liurong Lu hasta el muro exterior del templo.
   - q: ¿Es un lugar poco conocido o un sitio turístico abarrotado?
     a: Se considera un lugar poco frecuentado en comparación con sitios como el Salón Ancestral del Clan Chen, por lo que suele estar mucho más tranquilo, incluso los fines de semana.
   - q: ¿Qué hay cerca para combinar con esta visita?
@@ -28,7 +28,7 @@ Su elemento central es la Pagoda de las Flores, una torre octogonal de nueve pis
 
 El templo se encuentra en el número 87 de Liu Rong Lu, en el distrito de Yuexiu, el casco histórico de Guangzhou. La estación de metro más cercana es Ximenkou, en la Línea 1, a unos 10 minutos a pie al oeste del templo.
 
-Desde allí, hay que seguir por Liurong Lu y estar atento al muro exterior blanco del templo y a la aguja de la pagoda, que asoma por encima de los tejados. Es una parada fácil de sumar a una mañana que también incluya el Templo Guangxiao y el Salón Ancestral del Clan Chen, ambos a un corto trayecto en taxi.
+Desde allí, hay que seguir por Liurong Lu y estar atento al muro exterior del templo y a la aguja de la pagoda, que asoma por encima de los tejados. Es una parada fácil de sumar a una mañana que también incluya el Templo Guangxiao y el Salón Ancestral del Clan Chen, ambos a un corto trayecto en taxi.
 
 ## Qué ver
 

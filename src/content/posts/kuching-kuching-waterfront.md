@@ -59,7 +59,7 @@ faq:
       near the food court at the Hilton end of the promenade.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-03'
 heroImage:
   url: >-
     https://fastly.4sqi.net/img/general/original/12075878_ftQHAwVazgrxDhwPRTIcG7b7Xu8YIncG9fPNQQ8yDik.jpg
@@ -72,11 +72,11 @@ heroImage:
 ---
 ## Why go
 
-This is Kuching's front porch, the place the whole city turns to face the river. A paved boardwalk runs about a kilometre along the Sarawak River, from the Hilton end near the old Square Tower to the Riverside area near the Grand Margherita. On one bank sits the old colonial town; across the water, the Astana and Fort Margherita catch the last sun of the day.
+This is Kuching's front porch, the place the whole city turns to face the river. A paved boardwalk runs about a kilometre along the Sarawak River, from the old Square Tower by the Darul Hana Bridge, past the Hilton, to the Riverside area near the Grand Margherita. On one bank sits the old colonial town; across the water, the Astana and Fort Margherita catch the last sun of the day.
 
 ## What you'll see along the way
 
-The waterfront isn't one attraction but a string of small ones. You'll pass the Chinese History Museum, the ornate Round Tower, and the ‘cat fountain' near the old Square Tower, a nod to Kuching's name, which means "cat" in Malay.
+The waterfront isn't one attraction but a string of small ones. You'll pass the old Square Tower and the Chinese History Museum, with the Round Tower a block inland. Near the Grand Margherita end stand cat statues, a nod to Kuching's name, which means "cat" in Malay.
 
 Look across the river and you'll spot:
 

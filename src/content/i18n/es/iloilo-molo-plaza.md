@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: iloilo-molo-plaza
-srcHash: '34b2a2979b96'
+srcHash: '690798325fbc'
 title: 'Plaza de Molo: Guía de viaje de Iloilo (4,5★)'
-description: 'La Plaza de Molo es un pequeño parque pavimentado en mármol en el distrito de Molo, en la ciudad de Iloilo, construido alrededor de una rotonda neoclásica y frente a la llamativa Iglesia de Molo, de dos torres. 4,5★ (1.204 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La Plaza de Molo es un pequeño parque pavimentado en mármol en el distrito de Molo, en la ciudad de Iloilo, construido alrededor de una rotonda neoclásica y frente a la llamativa Iglesia de Molo, de dos torres. Se puede visitar las 24 horas y de forma gratuita; lo mejor es disfrutarla en las horas frescas de la mañana o después del atardecer, cuando la plaza se ilumina. Los fines de semana, de 4 a 10 de la noche, es cuando hay más gente, así que si prefiere tener el lugar casi para usted solo, conviene visitarlo por la mañana, cuando hay más tranquilidad.
+description: 'La Plaza de Molo es un pequeño parque pavimentado en el distrito de Molo, en la ciudad de Iloilo, construido alrededor de una rotonda neoclásica y frente a la llamativa Iglesia de Molo, de dos torres. 4,5★ (1.204 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: La Plaza de Molo es un pequeño parque pavimentado en el distrito de Molo, en la ciudad de Iloilo, construido alrededor de una rotonda neoclásica y frente a la llamativa Iglesia de Molo, de dos torres. Se puede visitar las 24 horas y de forma gratuita; lo mejor es disfrutarla en las horas frescas de la mañana o después del atardecer, cuando la plaza se ilumina. Los fines de semana, de 4 a 10 de la noche, es cuando hay más gente, así que si prefiere tener el lugar casi para usted solo, conviene visitarlo por la mañana, cuando hay más tranquilidad.
 faq:
   - q: ¿Cómo llego a la Plaza de Molo desde el centro de Iloilo?
     a: Puede tomar un jeepney con el cartel 'Molo' desde el centro de la ciudad (unos 15-20 minutos) o hacer un trayecto corto en taxi o en una aplicación de transporte. La plaza está en la calle San Pedro, justo al lado de la Iglesia de Molo.
@@ -18,7 +18,7 @@ faq:
     a: Las antiguas calles residenciales de época española de Molo y el mercado público local están a poca distancia a pie, lo que permite conocer mejor el distrito más allá de la plaza y la iglesia.
 ---
 
-Uno percibe la Plaza de Molo antes de verla: el ruido del tráfico de la carretera Molo-Arévalo se va apagando y, de pronto, la calle se abre a una plaza de mármol pálido y viejos árboles de acacia. En el centro se alza una rotonda con cúpula, cuyas columnas y balaustradas han adquirido un tono grisáceo con los años, rodeada de bancos donde los ancianos leen el periódico mientras los vendedores empujan carritos de taho y maní hervido.
+Uno percibe la Plaza de Molo antes de verla: el ruido del tráfico de la carretera Molo-Arévalo se va apagando y, de pronto, la calle se abre a una plaza pavimentada a la sombra de grandes árboles viejos. En el centro se alza una rotonda blanca con cúpula, con un anillo de estatuas sobre las columnas y bancos alrededor, donde los ancianos leen el periódico mientras los vendedores empujan carritos de taho y maní hervido.
 
 Al otro lado de la plaza se levanta la Iglesia de Molo, oficialmente la Parroquia de Santa Ana, con su fachada de piedra coralina y sus dos torres neogóticas. Los lugareños la llaman la "Iglesia de las Mujeres", porque las columnas de su interior están flanqueadas por estatuas de santas, una disposición poco habitual en la arquitectura religiosa filipina.
 
@@ -30,7 +30,7 @@ No es una atracción de primer orden como el paseo fluvial de Iloilo: es más pe
 
 Y precisamente ahí radica su encanto. La Plaza de Molo sigue el ritmo del barrio: niños en bicicleta dando vueltas alrededor de la rotonda, jeepneys esperando en la esquina con el motor encendido, el aroma a maíz asado que llega desde un carrito cerca de las escalinatas de la iglesia.
 
-Juntas, la plaza y la iglesia forman uno de los rincones más fotogénicos de Iloilo, sobre todo cuando la luz baja de la tarde ilumina la herrería de la rotonda y el suelo de mármol.
+Juntas, la plaza y la iglesia forman uno de los rincones más fotogénicos de Iloilo, sobre todo cuando la luz baja de la tarde ilumina la rotonda blanca.
 
 ## Cómo llegar
 
@@ -46,7 +46,7 @@ La plaza está en plena calle San Pedro, imposible de pasar por alto en cuanto s
 
 Conviene reservar entre 30 y 45 minutos, más si se quiere disfrutar con calma de la comida callejera.
 
-- Recorrer toda la rotonda: la balaustrada de mármol y las farolas de hierro merecen un paseo pausado
+- Recorrer toda la rotonda: las estatuas que coronan las columnas merecen un paseo pausado
 - Entrar en la Iglesia de Molo para ver la fila de estatuas de santas que recorre la nave
 - Observar cómo las palomas que habitan la plaza se dispersan y vuelven a posarse alrededor de la fuente
 - Sentarse en un banco a media tarde con algo de comida callejera de alguno de los puestos que rodean la plaza

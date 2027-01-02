@@ -78,11 +78,11 @@ faq:
     a: Yes, the temple has its own vegetarian cafe on the grounds, useful since options directly outside the gates are limited.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-02'
+updatedDate: '2027-01-03'
 ---
 ## What you're looking at
 
-Maha Vihara Maitreya is one of the largest Buddhist temple complexes in Indonesia, built in a Chinese architectural style rather than the Javanese or Balinese forms most visitors expect. The main hall carries the tiered roofline, red pillars and gold trim typical of Chinese temple design, scaled up to a size that makes it a landmark inside the Cemara Asri estate.
+Maha Vihara Maitreya is one of the largest Buddhist temple complexes in Indonesia, built in a Chinese architectural style rather than the Javanese or Balinese forms most visitors expect. The main hall carries the tiered, sweeping orange roofs typical of Chinese temple design, scaled up to a size that makes it a landmark inside the Cemara Asri estate.
 
 Wide courtyards and manicured gardens surround the hall, with statuary and pavilions spread across the grounds rather than crammed into one building. It draws close to 4,600 reviews online at a 4.7 rating, making it one of the better-regarded sights in Deli Serdang district.
 

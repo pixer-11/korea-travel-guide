@@ -1,10 +1,6 @@
 ---
 title: 'Agora of Smyrna: Izmir Travel Guide'
-description: >-
-  The Agora of Smyrna, tucked into Izmir's Namazgah district in Konak, is the
-  excavated marketplace of the Roman city rebuilt after a 178 AD earthquake,
-  with a triple-arched basilica, a colonnaded courtyard, and vaulted cisterns
-  you can still walk beneath.
+description: The Agora of Smyrna, tucked into Izmir's Namazgah district in Konak, is the excavated marketplace of the Roman city rebuilt after a 178 AD earthquake, with a row of standing columns, the remains of a large basilica, and vaulted basement galleries you can still walk through.
 country: Turkey
 region: Izmir
 category: hidden-gem
@@ -38,7 +34,7 @@ place:
 tags:
   - izmir
   - hidden gem
-quickAnswer: The Agora of Smyrna, tucked into Izmir's Namazgah district in Konak, is the excavated marketplace of the Roman city rebuilt after a 178 AD earthquake, with a triple-arched basilica, a colonnaded courtyard, and vaulted cisterns you can still walk beneath. It opens at 8:30am every day and closes at 7pm from April to September and at 5:30pm from October to March. Give it 45–75 minutes, go in the morning before the sun climbs over the open courtyard, and pair it with the nearby Kemeraltı Bazaar and Kadifekale for a full half-day loop through old Izmir.
+quickAnswer: The Agora of Smyrna, tucked into Izmir's Namazgah district in Konak, is the excavated marketplace of the Roman city rebuilt after a 178 AD earthquake, with a row of standing columns, the remains of a large basilica, and vaulted basement galleries you can still walk through. It opens at 8:30am every day and closes at 7pm from April to September and at 5:30pm from October to March. Give it 45–75 minutes, go in the morning before the sun climbs over the open courtyard, and pair it with the nearby Kemeraltı Bazaar and Kadifekale for a full half-day loop through old Izmir.
 faq:
   - q: How do I get to the Agora of Smyrna without a car?
     a: Take the metro to Konak station, then walk about 15–20 minutes uphill through the edge of Kemeraltı Bazaar toward Namazgah; taxis and dolmuş minibuses also serve the area if you'd rather skip the walk.
@@ -52,7 +48,7 @@ faq:
     a: Kemeraltı Bazaar is a short walk downhill for shopping and tea, and Kadifekale fortress overlooks the city from the hill above, so both fit into a half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-02'
+updatedDate: '2027-01-03'
 ---
 You come down off the busy Anafartalar Caddesi traffic, cut through a gap between low apartment blocks, and the ground just drops away, a sunken rectangle of grey-white stone, columns standing at odd heights, and suddenly the city noise thins out. That's the Agora of Smyrna, the Roman-era marketplace of ancient Smyrna, sitting several meters below the modern street grade of Konak because two thousand years of rebuilding simply buried it in place.
 
@@ -60,7 +56,7 @@ You come down off the busy Anafartalar Caddesi traffic, cut through a gap betwee
 
 What survives isn't a reconstruction guess. It's the actual commercial and civic heart of the city, rebuilt by Emperor Marcus Aurelius after an earthquake flattened the earlier agora in 178 AD. You walk the western portico and its columns, and duck into the vaulted basement galleries that supported the upper courtyard: cool, dim brick-vaulted corridors that feel more like a cistern than a marketplace, with water channels still visible in the floor.
 
-Above ground, a triple-arched basilica facade is the single most photographed feature: three tall stone arches framing nothing but sky, with Roman inscriptions still legible on scattered fragments and column drums lying where they fell.
+Above ground, the row of standing columns along the courtyard is the feature everyone photographs, with the arches of the basement galleries open below. Roman inscriptions are still legible on blocks and altars set out on the grass.
 
 ## Getting there
 
@@ -68,7 +64,7 @@ The site sits in Namazgah, Konak, at Tarik Sarı Sokağı No:29, an easy walk fr
 
 ## What to see once inside
 
-Budget 45 minutes to an hour, more if you like reading site placards closely. Start at the basilica arches on the north side, then work along the western stoa and its columns. Descend into the underground vaults. Bring a phone flashlight, as lighting is minimal and the brickwork textures are worth a slow look.
+Budget 45 minutes to an hour, more if you like reading site placards closely. Start at the basilica on the north side, then work along the western stoa and its columns. Descend into the underground vaults. Bring a phone flashlight, as lighting is minimal and the brickwork textures are worth a slow look.
 
 Look for the carved marble fragments and inscribed blocks gathered along the walls; many were found in situ and simply left in place rather than moved to a museum case. The site connects historically (though not by a direct walking path) to Kadifekale, the hilltop fortress above the city.
 
@@ -80,6 +76,6 @@ This is an open-air site with almost no shade, so mornings, roughly 9–11am, ar
 
 Buy your ticket at the entrance gate rather than expecting extensive online booking options. This is a municipal/state-run archaeological site, not a business with a reservation system, so there's rarely a meaningful queue outside peak midday hours. Carry small cash for the entrance fee alongside a card, since payment setups at heritage sites in Turkey can vary day to day.
 
-Wear shoes with grip: the ancient paving is uneven, polished by foot traffic in places, and the underground vault floors can be damp. The single biggest visitor mistake is treating this as a quick photo-stop at the basilica arches and skipping the underground vaulted galleries entirely. They're the most atmospheric part of the site and far less crowded than the open courtyard above.
+Wear shoes with grip: the ancient paving is uneven, polished by foot traffic in places, and the underground vault floors can be damp. The single biggest visitor mistake is treating this as a quick photo-stop at the columns and skipping the underground vaulted galleries entirely. They're the most atmospheric part of the site and far less crowded than the open courtyard above.
 
-Given its rating of 4.5 from nearly 3,700 reviews, this is a well-known stop on Izmir itineraries rather than a hidden gem, so don't expect to have it to yourself around midday; the quieter early-morning window is your best move for unobstructed photos of the arches. Afterward, walk the ten minutes back down into Kemeraltı Bazaar for a glass of tea at one of the historic hans, or continue to the waterfront Kordon promenade to end the day looking out over the Gulf of Izmir.
+Given its rating of 4.5 from nearly 3,700 reviews, this is a well-known stop on Izmir itineraries rather than a hidden gem, so don't expect to have it to yourself around midday; the quieter early-morning window is your best move for unobstructed photos of the columns. Afterward, walk the ten minutes back down into Kemeraltı Bazaar for a glass of tea at one of the historic hans, or continue to the waterfront Kordon promenade to end the day looking out over the Gulf of Izmir.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mexico-city-coyoacan-market
-srcHash: 'e7b6cf77d419'
+srcHash: 'ec351f32496e'
 title: 'Mercado de Coyoacán: guía de viaje de Ciudad de México (4.5★)'
 description: 'El Mercado de Coyoacán es un mercado cubierto situado en la calle Ignacio Allende, en Coyoacán (Ciudad de México), a unas tres cuadras del Museo Frida Kahlo. 4.5★ (56,210 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Mercado de Coyoacán es un mercado cubierto. Se encuentra en la calle Ignacio Allende, en Coyoacán (Ciudad de México), a unas tres cuadras del Museo Frida Kahlo. Abrió sus puertas en 1921. Su fama se debe sobre todo a los puestos de tostadas, rodeados de otros de frutas y verduras, artesanía y recuerdos. Abre a las 7am. Si quiere asegurarse un banco antes de que llegue la multitud del fin de semana, su mejor opción es ir una mañana entre semana.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el horario?
     a: La alcaldía indica un horario de 7am a 6pm entre semana. No publica el de fin de semana, así que los sábados y domingos es mejor ir durante el día. Los puestos pequeños suelen recoger antes del cierre oficial.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Para una parada rápida a comer tostadas bastan unos 30 minutos. Si además quiere recorrer los puestos de frutas y verduras, artesanía y recuerdos de ambas plantas, calcule una hora o más.
+    a: Para una parada rápida a comer tostadas bastan unos 30 minutos. Si además quiere recorrer los puestos de frutas y verduras, artesanía y recuerdos, calcule una hora o más.
   - q: ¿Qué más hay cerca del Mercado de Coyoacán?
     a: El Museo Frida Kahlo (Casa Azul) está tres cuadras al norte. El Jardín Centenario, la Plaza Hidalgo y la Parroquia de San Juan Bautista quedan a un corto paseo hacia el sur. El Museo Casa de León Trotsky requiere una caminata más larga.
 ---

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: almaty-independence-monument-golden-warrior-monument
-srcHash: '10cec025a3dc'
+srcHash: '2fd1d966f7ea'
 title: 'Monumento a la Independencia (Monumento del Guerrero Dorado): guía de viaje de Almaty'
 description: En plena Plaza de la República, sobre la calle Satpaev del centro de Almaty, se alza el Monumento a la Independencia (Monumento del Guerrero Dorado), al que puede acercarse a cualquier hora. 4.6★ (2,807 reseñas). Opiniones de los visitantes, horarios y consejos.
 quickAnswer: En plena Plaza de la República, sobre la calle Satpaev del centro de Almaty, se alza el Monumento a la Independencia (Monumento del Guerrero Dorado), al que puede acercarse a cualquier hora. Si va en fin de semana, encontrará la plaza casi vacía entre las 7am y las 11am; conviene evitar la franja de 1pm–5pm, la de mayor afluencia. Con media hora le basta para ver la columna, los relieves de la base y la perspectiva de la plaza.
@@ -20,7 +20,7 @@ faq:
 
 ## Un jinete dorado sobre la Plaza de la República
 
-En el centro de la Plaza de la República se levanta una esbelta columna blanca. La corona el Guerrero Dorado, una figura con armadura de oro montada sobre un leopardo de las nieves alado. Se erigió en 1996 con motivo del quinto aniversario de la independencia de Kazajistán y sigue siendo la imagen que casi todo el mundo asocia con la plaza.
+En el centro de la Plaza de la República se levanta una esbelta columna de piedra oscura. La corona el Guerrero Dorado, una figura con armadura de oro montada sobre un leopardo de las nieves alado. Se erigió en 1996 con motivo del quinto aniversario de la independencia de Kazajistán y sigue siendo la imagen que casi todo el mundo asocia con la plaza.
 
 El guerrero se inspira en el «Hombre de Oro», un enterramiento de la época saka que se excavó en 1969 en el kurgán de Issyk. Miles de pequeñas placas de oro cubrían la armadura original. El leopardo alado que lo sostiene es un símbolo nacional: se trata del leopardo de las nieves del Tian Shan, la cordillera que se alza detrás de la ciudad.
 

@@ -81,12 +81,12 @@ faq:
     a: "The Central State Museum of Kazakhstan is a short walk away. Its Saka-era displays explain the Golden Man find that the warrior on the column is based on."
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2027-01-03'
 ---
 
 ## A gold rider above Republic Square
 
-A tall white column rises from the middle of Republic Square. On top stands the Golden Warrior, a figure in gold armour riding a winged snow leopard. It was raised in 1996 for the fifth anniversary of Kazakhstan's independence, and it is still the image most people link with the square.
+A tall, dark stone column rises from the middle of Republic Square. On top stands the Golden Warrior, a figure in gold armour riding a winged snow leopard. It was raised in 1996 for the fifth anniversary of Kazakhstan's independence, and it is still the image most people link with the square.
 
 The warrior is based on the "Golden Man", a Saka-era burial find dug from the Issyk kurgan in 1969. The original's armour was covered in thousands of small gold plates. The winged leopard below him is a national symbol: the snow leopard of the Tian Shan mountains that rise behind the city.
 

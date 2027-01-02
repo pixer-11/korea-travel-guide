@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chiayi-southern-branch-of-the-national-palace-museum
-srcHash: '907bbf4e1b23'
+srcHash: '0e94ebedb2a4'
 title: 'Sede Sur del Museo del Palacio Nacional: guía de viaje de Chiayi'
 description: 'La Sede Sur del Museo del Palacio Nacional se encuentra en la ciudad de Taibao, condado de Chiayi, a unos 15 minutos en coche o en el transporte gratuito desde la Estación de Alta Velocidad de Chiayi. 4.3★ (42.622 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Sede Sur del Museo del Palacio Nacional se encuentra en la ciudad de Taibao, condado de Chiayi, a unos 15 minutos en coche o en el transporte gratuito desde la Estación de Alta Velocidad de Chiayi. Abre de martes a domingo (cerrado los lunes), con horario ampliado de 9:00 a 18:00 los fines de semana. La mayor afluencia de público los fines de semana se concentra entre las 11:00 y las 18:00, así que conviene llegar justo a la apertura para disfrutar de las salas con menos gente. La Col de Jadeíta, la pieza más conocida de la colección de Taipéi, se exhibe aquí del 8 de diciembre de 2026 al 7 de marzo de 2027.
@@ -20,7 +20,7 @@ faq:
 
 ## Qué vas a encontrar
 
-El propio edificio ya es la primera pieza que se exhibe: una silueta de tejado en negro, dorado y azul que se despliega evocando trazos de caligrafía. Se alza sobre un humedal ganado al terreno en la ciudad de Taibao, condado de Chiayi, rodeado por un lago artificial y jardines escalonados.
+El propio edificio ya es la primera pieza que se exhibe: una forma fluida del color de la tinta, inspirada en tres trazos de la caligrafía china: tinta espesa, pincel medio seco y tinta corrida. Se alza entre arrozales y campos de caña de azúcar en la ciudad de Taibao, condado de Chiayi, junto a un lago que cruza el curvo puente Zhimei (至美橋).
 
 En el interior, el enfoque abarca todo el continente asiático y no se limita a lo chino. Las salas permanentes van rotando entre escultura budista, cerámica de las dinastías Ming y Qing, arte budista tibetano, cultura del té y textiles procedentes de la India, Persia y el Sudeste Asiático. Esta es la sede hermana del Museo del Palacio Nacional de Taipéi, creada para repartir tanto a los visitantes como a las piezas fuera de la capital.
 
@@ -46,7 +46,7 @@ Quienes viajen en coche encontrarán aparcamiento en el propio recinto, ya que l
 
 ## Cómo aprovechar al máximo el recinto
 
-No es un lugar para entrar y salir corriendo. El parque humedal Story Land que rodea el museo, junto con los senderos junto al lago, está diseñado para un paseo pausado, y tanto lugareños como visitantes lo aprovechan para fotografiar el reflejo del tejado en el agua.
+No es un lugar para entrar y salir corriendo. El sendero junto al lago y el puente Zhimei invitan a un paseo pausado, y tanto lugareños como visitantes lo aprovechan para fotografiar el reflejo del edificio en el agua.
 
 Como el lugar recibe mucha afluencia los fines de semana, conviene planear el almuerzo con cierta estrategia: el restaurante del propio museo y las zonas de puestos cercanas se llenan en la misma franja de 11:00 a 18:00 que las salas de exposición. Comer un poco antes o un poco después ayuda a evitar las aglomeraciones.
 

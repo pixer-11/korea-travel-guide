@@ -1,6 +1,6 @@
 ---
 title: 'Konya Tropical Butterfly Garden: Travel Guide (4.6★)'
-description: Konya Tropical Butterfly Garden (in Selçuklu, on the northern edge of Konya) is a glass-domed tropical park where thousands of free-flying butterflies drift through humid, plant-choked air alongside an insect museum. 4.6★ (30,634 reviews). What visitors say, hours, and tips.
+description: Konya Tropical Butterfly Garden (in Selçuklu, on the northern edge of Konya) is a tropical park in a butterfly-shaped glasshouse where thousands of free-flying butterflies drift through humid, plant-choked air alongside an insect museum. 4.6★ (30,634 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Konya
 category: hidden-gem
@@ -47,32 +47,32 @@ place:
 tags:
   - konya
   - hidden gem
-quickAnswer: Konya Tropical Butterfly Garden (in Selçuklu, on the northern edge of Konya) is a glass-domed tropical park where thousands of free-flying butterflies drift through humid, plant-choked air alongside an insect museum. It's open Tuesday to Sunday from 9am to 5pm and closed Mondays. Expect real crowds on weekends between 10am and 5pm. Budget 1.5–2 hours, go right at opening on a weekday for the calmest visit.
+quickAnswer: Konya Tropical Butterfly Garden (in Selçuklu, on the northern edge of Konya) is a tropical park in a butterfly-shaped glasshouse where thousands of free-flying butterflies drift through humid, plant-choked air alongside an insect museum. It's open Tuesday to Sunday from 9am to 5pm and closed Mondays. Expect real crowds on weekends between 10am and 5pm. Budget 1.5–2 hours, go right at opening on a weekday for the calmest visit.
 faq:
   - q: What are the opening hours?
     a: Tuesday to Sunday from 9am to 5pm. The garden is closed all day Monday.
   - q: When is the quietest time to visit?
     a: Weekday mornings right at the 9am opening tend to be calmest. Weekends are busy throughout the full 10am–5pm window, so avoid those hours if you can.
   - q: How long should I plan to spend there?
-    a: Most visitors spend 1.5 to 2 hours walking the dome, insect museum and children's area at an unhurried pace.
+    a: Most visitors spend 1.5 to 2 hours walking the glasshouse, insect museum and children's area at an unhurried pace.
   - q: How do I get there from central Konya?
     a: It's about a 20–25 minute taxi or drive to Parsana in Selçuklu. On-site parking is available; public buses also serve the area, but confirm the current route locally before relying on one.
   - q: Is it good for young children?
-    a: Yes, there's a dedicated children's activity area and educational programs on metamorphosis alongside the main butterfly dome and insect museum.
+    a: Yes, there's a dedicated children's activity area and educational programs on metamorphosis alongside the main butterfly house and insect museum.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-02'
+updatedDate: '2027-01-03'
 ---
 
 ## Why go
 
 You step through a set of double doors and the air changes first, warm, wet, thick with the smell of wet soil and nectar. Within seconds a butterfly the size of your palm crosses your eyeline, close enough that you flinch. That's the whole appeal here: not looking at nature behind glass, but walking straight into it.
 
-The garden occupies a large greenhouse dome on the İsmail Kaya Cd. stretch of Selçuklu, Konya's northern district. Inside, banana leaves, orchids and hibiscus form a dense tropical canopy completely at odds with the dry Anatolian plateau outside. Thousands of butterflies, dozens of species, move freely through the space rather than sitting pinned behind panels.
+The garden occupies a large glasshouse in the shape of a butterfly on the İsmail Kaya Cd. stretch of Selçuklu, Konya's northern district. Inside, banana leaves, orchids and hibiscus form a dense tropical canopy completely at odds with the dry Anatolian plateau outside. Thousands of butterflies, dozens of species, move freely through the space rather than sitting pinned behind panels.
 
 ## What to see and do
 
-The main dome is really a slow-walk experience. Paths wind past small ponds, waterfalls and flowering shrubs chosen specifically because butterflies feed and land on them.
+The main glasshouse is really a slow-walk experience. Paths wind past small ponds, waterfalls and flowering shrubs chosen specifically because butterflies feed and land on them.
 
 Look for these as you go:
 
@@ -104,7 +104,7 @@ This is one of Konya's most-visited family attractions, not a quiet back-lane di
 A few practical notes:
 
 - Arrive at opening on a weekday if you can, weekends see steady crowds all day from 10am to 5pm
-- Wear breathable clothing; the dome is kept warm and humid year-round
+- Wear breathable clothing; the glasshouse is kept warm and humid year-round
 - Move slowly and avoid brushing against leaves, butterflies startle easily and locals visiting with kids tend to keep voices low near feeding stations
 - Cameras and phones are welcome, but avoid flash photography, which agitates the insects
 - Card payment is standard at Turkish attractions like this one, though it's sensible to carry some cash as backup

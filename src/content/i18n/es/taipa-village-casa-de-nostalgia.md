@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipa-village-casa-de-nostalgia
-srcHash: 'f35f7e7b1771'
+srcHash: '7d6633a74417'
 title: 'Casa de Nostalgia: guía de viaje de Taipa Village'
 description: En la hilera de casas coloniales de color verde menta que bordea la Avenida da Praia, en el pueblo de Taipa (Taipa Village), en Macao, se encuentra la Casa de Nostalgia, una de sus pequeñas casas-museo.
 quickAnswer: En la hilera de casas coloniales de color verde menta de la Avenida da Praia, en el pueblo de Taipa (Taipa Village), en Macao, se encuentra la Casa de Nostalgia, una de sus pequeñas casas-museo. Abre de martes a domingo, de 10am a 7pm, y cierra los lunes. La visita a la casa lleva entre 20 y 40 minutos. Después puede completarse con el resto de las Casas-Museo de Taipa, la iglesia de Nuestra Señora del Carmen y las tiendas de tentempiés de la Rua do Cunha.
@@ -76,7 +76,7 @@ Muchos visitantes se quedan en las fachadas y nunca llegan a entrar. Si hace lo 
 
 La casa no ocupa el día entero: es el punto de partida de un circuito por el pueblo.
 
-Justo encima de las casas, al final de una escalinata de piedra, se alza la **iglesia de Nuestra Señora del Carmen**, un templo de color amarillo pálido construido en 1885. Desde su pequeño jardín se dominan los tejados verdes, y las parejas lo eligen como telón de fondo para sus fotos de boda. Caminando hacia el interior se llega a la **Rua do Cunha**, una estrecha calle peatonal repleta de panaderías y puestos de tentempiés.
+Justo encima de las casas, al final de una escalinata de piedra, se alza la **iglesia de Nuestra Señora del Carmen**, un templo de color amarillo pálido construido en 1885. Desde su pequeño jardín se dominan las casas verdes, y las parejas lo eligen como telón de fondo para sus fotos de boda. Caminando hacia el interior se llega a la **Rua do Cunha**, una estrecha calle peatonal repleta de panaderías y puestos de tentempiés.
 
 Qué buscar en esta calle:
 

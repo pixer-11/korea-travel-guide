@@ -89,7 +89,7 @@ faq:
       building is quite different from Atarazanas.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-03'
 ---
 
 ## A market hall dressed as a small palace
@@ -110,7 +110,7 @@ The streets up here are narrower and more residential than the cathedral quarter
 
 ## What's under the arches
 
-Inside, the layout is a traditional covered market. Stalls face each other along aisles under the vaulted roof. Fruit and vegetables are stacked at the front of the counters, and butchers work behind glass cases of cuts. Stalls change over the years, so treat any list you've read online as a snapshot, not a promise.
+Inside, the layout is a traditional covered market. Stalls face each other along aisles under a pitched metal roof. Fruit and vegetables are stacked at the front of the counters, and butchers work behind glass cases of cuts. Stalls change over the years, so treat any list you've read online as a snapshot, not a promise.
 
 Look up as well as along the counters. The tilework and arched openings carry on inside, and they give the hall a formal look that the plastic crates and hand-written price cards don't. For photographers, the facade is usually the better shot, especially in the morning when the stalls are setting out.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gili-islands-gili-trawangan-sunset-beach
-srcHash: '1876d7697c48'
+srcHash: 'fdc62b5ac51c'
 title: 'Playa del Atardecer de Gili Trawangan: Guía de Viaje a las Islas Gili'
 description: 'La Playa del Atardecer de Gili Trawangan se extiende por la costa oeste de Gili Trawangan, la mayor de las islas Gili de Indonesia, y permanece abierta las 24 horas, sin puertas ni entradas. 4.7★ (619 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Playa del Atardecer de Gili Trawangan se extiende por la costa oeste de Gili Trawangan, la mayor de las islas Gili de Indonesia, y permanece abierta las 24 horas, sin puertas ni entradas. El mejor momento para visitarla es la hora previa a la puesta de sol, cuando el cielo sobre el monte Agung, en Bali, recorta la silueta de los barcos pesqueros que se ven en el horizonte. Es más tranquila que la franja del puerto de la isla, así que conviene llegar temprano y elegir un lugar en la arena en lugar de un puf frente a algún bar.
@@ -46,6 +46,6 @@ En Gili Trawangan, los puestos más pequeños suelen funcionar principalmente co
 
 ## Cómo organizar el resto de la visita
 
-Una buena opción es combinar el atardecer con una sesión de esnórquel más temprano, ya que el arrecife de la isla y los puntos donde suelen verse tortugas están justo frente a la costa, accesibles en barco o con un corto tramo a nado desde el extremo norte de la playa. Como no existe un horario de cierre, también se puede volver después de que oscurezca para dar un paseo más tranquilo, iluminado sobre todo por las luces de los bares en lugar de farolas, ya que en algunas zonas de la isla la electricidad es limitada después de la medianoche.
+Una buena opción es combinar el atardecer con una sesión de esnórquel más temprano, ya que el arrecife de la isla y los puntos donde suelen verse tortugas están justo frente a la costa, accesibles en barco o con un corto tramo a nado desde el extremo norte de la playa. Como no existe un horario de cierre, también se puede volver después de que oscurezca para dar un paseo más tranquilo, iluminado sobre todo por las luces de los bares en lugar de farolas.
 
 Conviene reservar una hora para la playa en sí alrededor del atardecer, y calcular unas dos horas en total si se incluye el paseo más amplio, con una parada en algún warung cercano.

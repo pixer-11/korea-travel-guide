@@ -76,11 +76,11 @@ faq:
     a: Yes, the changing-of-the-guard ceremony at Sinpungnu Gate is seasonal. Traditional martial arts demonstrations usually run at 11am from Tuesday to Friday and at 11am and 2pm on weekends, subject to weather and seasonal breaks.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-03'
 ---
 Hwaseong Haenggung sits at 825 Jeongjo-ro in Paldal-gu, the beating heart of old Suwon. This was King Jeongjo's temporary palace, built in 1789 so he could stay near his father's tomb and oversee the new fortress town. It's the largest haenggung ever built in Korea, and most of what you see today is a careful post-1996 reconstruction after Japanese colonial authorities demolished the original.
 
-You enter through Sinpungnu Gate, a two-story wooden gatehouse that opens onto a wide gravel courtyard. This is where the guard-changing ceremony and traditional martial arts demonstrations play out, drums first, then the clash of choreographed swordwork. Beyond the gate, low-slung halls with terracotta roof tiles fan out around inner courtyards, each one quieter and more shaded than the last.
+You enter through Sinpungnu Gate, a two-story wooden gatehouse that opens onto a wide gravel courtyard. This is where the guard-changing ceremony and traditional martial arts demonstrations play out, drums first, then the clash of choreographed swordwork. Beyond the gate, low-slung halls with dark-grey roof tiles fan out around inner courtyards, each one quieter and more shaded than the last.
 
 Boknaedang Hall at the rear held the palace's living quarters. Nearby exhibition rooms display court dress, weaponry and models explaining the fortress's UNESCO-listed engineering. A small theater runs short films on the site's history. The visitor center near the entrance sells tickets to the palace. You don't need a ticket to walk the ramparts afterward.
 

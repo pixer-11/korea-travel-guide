@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: saadiyat-island-manarat-al-saadiyat
-srcHash: '7afbd0d831dc'
+srcHash: 'c47bd9491004'
 title: 'Manarat Al Saadiyat: guía de viaje de la isla de Saadiyat (4.6★)'
 description: 'Manarat Al Saadiyat es el centro cultural del Distrito Cultural de la isla de Saadiyat, abierto todos los días de 10:00 a 20:00, con exposiciones de arte rotativas, un teatro y un auditorio, y estudios de arte y fotografía. 4.6★ (3,531 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: Manarat Al Saadiyat es el centro cultural del Distrito Cultural de la isla de Saadiyat, abierto todos los días de 10:00 a 20:00, con exposiciones de arte rotativas, un teatro y un auditorio, y estudios de arte y fotografía. Calcula entre 1 y 1.5 horas, más si hay alguna exposición importante en curso. Las mañanas de fin de semana entre las 10:00 y las 13:00 son las más tranquilas; evita la avalancha de las 16:00 a las 20:00, cuando llegan familias y aficionados a las galerías.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué Manarat Al Saadiyat es importante
 
-Antes incluso de llegar al Louvre Abu Dabi (Louvre Abu Dhabi), este edificio bajo y blanco acoge buena parte de la cambiante programación artística de la isla. "Manarat" significa "lugar de luz" en árabe, y el nombre le queda perfecto: las galerías están bañadas por ese tipo de luz diurna uniforme y difusa alrededor de la cual los arquitectos diseñan edificios enteros.
+Antes incluso de llegar al Louvre Abu Dabi (Louvre Abu Dhabi), este edificio bajo acoge buena parte de la cambiante programación artística de la isla. "Manarat" significa "lugar de luz" en árabe, y el nombre le queda perfecto: las galerías están bañadas por ese tipo de luz diurna uniforme y difusa alrededor de la cual los arquitectos diseñan edificios enteros.
 
 Es menos un museo en sí que un centro de exposiciones y de arte para la comunidad. Al entrar encontrarás la exposición que esté en cartel en sus galerías.
 

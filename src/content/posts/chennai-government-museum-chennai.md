@@ -72,7 +72,7 @@ faq:
     a: Yes, the bronze gallery alone is considered one of the best collections of Chola-era bronzes anywhere, and it pairs easily with a stop at nearby Egmore's colonial-era railway station architecture.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-02'
+updatedDate: '2027-01-03'
 ---
 
 ## Why go
@@ -95,7 +95,7 @@ Prioritize:
 
 - The **Bronze Gallery**, Chola, Pallava and Vijayanagara-era bronzes, including several Nataraja and Ardhanarishvara castings
 - The **Sculpture Gallery**, with the Amaravati limestone reliefs and early Buddhist stonework
-- The **National Art Gallery** building next door, Mughal miniatures and Tanjore paintings, housed in a striking Indo-Saracenic red building with a tiled dome
+- The **National Art Gallery** building next door, Mughal miniatures and Tanjore paintings, housed in a striking Indo-Saracenic building of red stone
 - The **numismatics gallery**, the museum's coin collection
 
 The museum's website lists the anthropology, zoology, botany, geology, contemporary art and children's galleries as temporarily closed for renovation, so check it before you bring kids for them.

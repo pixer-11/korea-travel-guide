@@ -1,6 +1,6 @@
 ---
 title: 'Yongyeon Suspension Bridge: Jeju Travel Guide'
-description: Yongyeon Suspension Bridge is a small red footbridge over a narrow, cliff-lined inlet in Jeju City. It has been closed to walkers since 2 December 2026 for repairs, so see it from the banks, best at dusk when the cliffs are lit.
+description: Yongyeon Suspension Bridge is a small footbridge over a narrow, cliff-lined inlet in Jeju City. It has been closed to walkers since 2 December 2026 for repairs, so see it from the banks, best at dusk when the cliffs are lit.
 country: South Korea
 region: Jeju
 category: hidden-gem
@@ -31,7 +31,7 @@ place:
 tags:
   - jeju
   - hidden gem
-quickAnswer: Yongyeon Suspension Bridge is a small red arched footbridge over a narrow, cliff-lined inlet in Yongdam-dong, Jeju City. It was closed to walkers on 2 December 2026 after a railing support came loose, and no reopening date had been announced by late December. You can still see the bridge and the lit-up cliffs from the banks at dusk. Budget 20 to 30 minutes and pair it with Yongduam Rock, a 10-minute walk away.
+quickAnswer: Yongyeon Suspension Bridge is a small footbridge over a narrow, cliff-lined inlet in Yongdam-dong, Jeju City. It was closed to walkers on 2 December 2026 after a railing support came loose, and no reopening date had been announced by late December. You can still see the bridge and the lit-up cliffs from the banks at dusk. Budget 20 to 30 minutes and pair it with Yongduam Rock, a 10-minute walk away.
 faq:
   - q: How do I get to Yongyeon Suspension Bridge from Jeju Airport?
     a: It's about a 10–15 minute taxi ride from Jeju International Airport, or a similar drive/bus ride if arriving from downtown Jeju City. Tell your driver "Yongyeon" (용연) to avoid confusion with the nearby Yongduam Rock.
@@ -44,12 +44,12 @@ faq:
   - q: What else is nearby?
     a: Yongduam (Dragon Head) Rock is a 10-minute walk along the coast, and central Jeju City with Dongmun Market is about a 10 to 15 minute drive.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-03'
 ---
 
 ## Why go
 
-Yongyeon ("Dragon Pool") is a short, deep inlet where a freshwater stream meets the sea, hemmed in by wooded basalt cliffs that curve like a natural amphitheater. A single red suspension bridge and a traditional-style pavilion span the narrowest point, and the whole scene is compact enough to feel intimate rather than monumental. With a 4.2 rating from over 2,600 reviews, it has a loyal following, but it's still the kind of stop many visitors to Jeju City skip in favor of bigger-name sights, which keeps it comparatively unhurried, especially outside of sunset hours.
+Yongyeon ("Dragon Pool") is a short, deep inlet where a freshwater stream meets the sea, hemmed in by wooded basalt cliffs that curve like a natural amphitheater. A single suspension bridge spans the narrowest point, with a red traditional-style pavilion beside it, and the whole scene is compact enough to feel intimate rather than monumental. With a 4.2 rating from over 2,600 reviews, it has a loyal following, but it's still the kind of stop many visitors to Jeju City skip in favor of bigger-name sights, which keeps it comparatively unhurried, especially outside of sunset hours.
 
 ## Getting there
 
@@ -59,7 +59,7 @@ If you're driving, street parking in the neighborhood is limited and tight, so m
 
 ## What to see and do
 
-The main draw is the bridge itself: a slim, arched suspension footbridge painted in traditional red-and-white dancheong colors, crossing the inlet at a point where the cliffs pinch together and the water below turns a deep jade-green in daylight. The bridge was closed to walkers on 2 December 2026 after a cable railing support came loose, and no reopening date had been announced by late December. While it stays shut, the small pavilion and the viewing platforms built into the rock still give the classic postcard angle on the bridge with the cliff walls framing it.
+The main draw is the bridge itself: a slim suspension footbridge with a wooden deck, crossing the inlet at a point where the cliffs pinch together and the water below turns a deep jade-green in daylight. The bridge was closed to walkers on 2 December 2026 after a cable railing support came loose, and no reopening date had been announced by late December. While it stays shut, the small pavilion and the viewing platforms built into the rock still give the classic postcard angle on the bridge with the cliff walls framing it.
 
 The inlet itself is Yongyeon proper, a tidal pool said in local lore to be where dragons once bathed, which is where the name comes from. Plan for 20 to 30 minutes to take photos of the inlet and read the small on-site information signs. From here it's an easy 10-minute walk west along the coast to Yongduam ("Dragon Head") Rock, a wave-eroded basalt formation resembling a dragon's head, and the paved Dragon Head Coastal Road connecting the two makes for a pleasant combined stroll of under an hour.
 

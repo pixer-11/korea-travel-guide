@@ -72,14 +72,14 @@ faq:
     a: No entry fee is charged, though small cash donations are customary if you join a puja or receive prasad.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-03'
 ---
 
 ## Why go
 
 Shri Nageshi Temple isn't a ruin you view from behind a rope. It's a working shrine that has been in continuous use since well before the Portuguese arrived in Goa. An inscription places the temple here by 1413, and it was rebuilt in 1780. It was untouched by the Portuguese religious persecution that destroyed Hindu sites along the coast.
 
-You come here for the atmosphere as much as the architecture: a squat, tiled-roof sanctum ringed by a stone deepstambha (lamp tower), its brass finial catching the light, set in a quiet courtyard shaded by frangipani and banyan.
+You come here for the atmosphere as much as the architecture: a low, tiled-roof temple with a five-storey deepstambha (lamp tower) at its front, set in a quiet courtyard beside a large tank that mirrors the shrine.
 
 ## What you'll see
 
@@ -87,10 +87,9 @@ The temple is dedicated to Nageshi, a serpent form of Shiva, with a subsidiary s
 
 Notice the architecture as you walk in:
 
-- A Kashi-style stone deepstambha standing in the front courtyard
-- Wood-carved ceiling panels inside the mandapa (assembly hall), some of the oldest decorative woodwork surviving in Goa
+- The five-storey deepstambha standing in the front courtyard
+- A gallery of wood carvings in the sabhamandap (assembly hall), with scenes from the Ramayana on one side and the Ashtadikpal and Gandharvas on the other
 - A tank (tirtha) in front of the temple, used for ritual bathing
-- Brass bells hung along the mandapa's beams, left by devotees as offerings
 
 Priests conduct pujas through the day, and you'll often hear the low rhythm of bells and a conch during the morning and evening aartis.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bugis-kwan-im-thong-hood-cho-temple
-srcHash: 'fb2ca8e5c081'
+srcHash: 'aa4f7796f550'
 title: 'Templo Kwan Im Thong Hood Cho: guía de viaje por Bugis (4,7★)'
 description: 'El templo Kwan Im Thong Hood Cho está en Waterloo Street, en Bugis, abierto todos los días de 7:00 a 18:30. 4,7★ (8.390 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El templo Kwan Im Thong Hood Cho está en Waterloo Street, en Bugis, abierto todos los días de 7:00 a 18:30. Se trata de un templo budista chino muy visitado, así que los fines de semana entre las 10:00 y las 17:00 concentran las mayores multitudes; si se llega entre las 7:00 y las 8:00 un fin de semana, o prácticamente cualquier día entre semana, se encuentra tranquilo. La estación Bugis MRT queda a unos siete minutos a pie por la salida C.
@@ -20,7 +20,7 @@ faq:
 
 ## El gran atractivo de Waterloo Street
 
-Vecinos y turistas por igual lo llaman "el templo de Kuan Im": un recinto budista chino en Waterloo Street, reconocible por su techo inclinado de tejas y por la estatua dorada de Buda elevada sobre la entrada. Está dedicado a Guan Yin, la bodhisattva de la misericordia, y atrae a una de las multitudes más numerosas entre todos los templos de Singapur. Hay que contar con compañía incluso fuera de las horas de mayor afluencia.
+Vecinos y turistas por igual lo llaman "el templo de Kuan Im": un recinto budista chino en Waterloo Street, reconocible por sus tejados de tejas verdes y por los dos dragones que adornan la cumbrera sobre la entrada. Está dedicado a Guan Yin, la bodhisattva de la misericordia, y atrae a una de las multitudes más numerosas entre todos los templos de Singapur. Hay que contar con compañía incluso fuera de las horas de mayor afluencia.
 
 El tramo peatonal de Waterloo Street que queda frente al templo funciona casi como una extensión de este. Puestos de flores y varillas de incienso bordean la acera, y los adivinos instalan sus mesas plegables junto al muro que da al templo hindú Sri Krishnan, vecino inmediato. Esa cercanía entre lo hindú y lo budista es, en sí misma, un pequeño emblema de Singapur que vale la pena observar.
 

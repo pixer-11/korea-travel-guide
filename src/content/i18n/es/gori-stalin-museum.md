@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gori-stalin-museum
-srcHash: '2ae93ca22759'
+srcHash: '3979373f54ce'
 title: 'Museo de Stalin: guía de viaje de Gori (4.1★)'
 description: En el número 32 de la avenida Stalin de Gori (Georgia), a una hora al oeste de Tiflis, el Museo de Stalin repasa la vida del dictador con fotografías, obras de arte y objetos personales. En el exterior se conservan su casa natal y su vagón blindado. Con una valoración de 4.1★ (7,951 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En el número 32 de la avenida Stalin de Gori (Georgia), a una hora al oeste de Tiflis, el Museo de Stalin repasa la vida del dictador con fotografías, obras de arte y objetos personales. En el exterior pueden verse también su casa natal y su vagón de tren blindado. Calcule entre 1.5 y 2 horas para la visita. Abre todos los días de 10:00 a 18:00 y de noviembre a marzo cierra una hora antes.
@@ -20,7 +20,7 @@ faq:
 
 ## Un palacio para un solo hombre
 
-Gori quiso reservar a su hijo más célebre un lugar en la calle principal. Terminado en 1957 en pleno estilo estalinista, el edificio de arenisca del museo se asoma a la avenida Stalin con su torre del reloj y sus logias porticadas. Parece más un ministerio que un museo, y no por casualidad.
+Gori quiso reservar a su hijo más célebre un lugar en la calle principal. Terminado en 1957 en pleno estilo estalinista, el edificio de arenisca del museo se asoma a la avenida Stalin con su torre cuadrada y sus logias porticadas. Parece más un ministerio que un museo, y no por casualidad.
 
 Delante se alza un pabellón de piedra con columnas que protege la modesta casa de ladrillo donde nació Ioseb Dzhugashvili en 1878. Su familia alquilaba aquí una sola habitación. Bajo ese baldaquino, la vivienda de un zapatero se convierte en santuario, y ese contraste marca el tono de todo lo que se ve en el interior.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cameron-highlands-sam-poh-temple
-srcHash: '3ba443bdc060'
+srcHash: 'b8cb5eda2d58'
 title: 'Templo Sam Poh: Guía de Viaje de Cameron Highlands (4.4★)'
 description: 'El Templo Sam Poh es un gran complejo budista de colores vivos situado a las afueras de Brinchang, abierto todos los días de 8:00 a 17:00 con entrada gratuita. 4.4★ (1.410 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Templo Sam Poh es un gran complejo budista de colores vivos situado a las afueras de Brinchang, abierto todos los días de 8:00 a 17:00 con entrada gratuita. El ambiente es más tranquilo entre semana o justo a las 8:00 los fines de semana; conviene evitar el tramo de 10:00 a 16:00 los sábados y domingos, cuando llegan los grupos turísticos. Calcule entre 45 minutos y una hora para la visita, y combínela con la cercana granja de fresas o la plantación de té Boh, que cierra los lunes excepto durante las vacaciones escolares y los días festivos.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué visitarlo
 
-El Templo Sam Poh se alza en una ladera a las afueras de Brinchang (Brinchang), y su presencia se percibe antes incluso de verlo: el aroma del incienso se cuela entre los pinos. El complejo se despliega en terrazas que ascienden por la pendiente: una puerta de rayas multicolores, un patio con faroles de piedra y un salón donde un enorme Buda dorado recoge la poca luz que logra filtrarse entre la neblina de las tierras altas.
+El Templo Sam Poh se alza en una ladera a las afueras de Brinchang (Brinchang), y su presencia se percibe antes incluso de verlo: el aroma del incienso se cuela entre los pinos. El complejo se despliega en terrazas que ascienden por la pendiente: una fachada roja y crema, altas estatuas doradas de guardianes y un salón donde un enorme Buda dorado recoge la poca luz que logra filtrarse entre la neblina de las tierras altas.
 
 Nada aquí pasa desapercibido. Solo la puerta ya está pintada en rojos, amarillos y verdes lo bastante intensos como para detener el tráfico, y ese es precisamente el efecto buscado: anunciarse como uno de los mayores complejos de templos budistas de la franja de estaciones de montaña de Malasia.
 
@@ -31,8 +31,8 @@ Al subir los escalones, la disposición del templo se revela por etapas. Hay un 
 Dentro del salón principal, conviene fijarse en:
 
 - La gran estatua de Buda dorado, flanqueada por reliquias más pequeñas
-- Las ruedas de oración a lo largo de los muros laterales, que conviene hacer girar al pasar
-- La torre de la campana, si está abierta, desde donde se divisan las crestas de las plantaciones de té
+- Los muros cubiertos de pequeños azulejos, cada uno con un Buda sentado
+- Las estatuas de los guardianes, una con un laúd y otra con un paraguas
 
 Los fotógrafos suelen detenerse más tiempo junto a la puerta, cuyo tejado de azulejos y motivos de dragones son el rincón más fotografiado de todo el recinto.
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: jeju-yongyeon-suspension-bridge
-srcHash: '3038ccf30221'
+srcHash: '7e759955488f'
 title: 'Puente colgante de Yongyeon: guía de viaje de Jeju'
-description: El puente colgante de Yongyeon es un pequeño puente peatonal rojo que cruza una angosta ensenada bordeada de acantilados en Jeju City. Está cerrado al paso de peatones por obras de reparación desde el 2 de diciembre de 2026, así que contémplalo desde las orillas, preferiblemente al atardecer, cuando se iluminan los acantilados.
-quickAnswer: El puente colgante de Yongyeon es un pequeño puente peatonal en arco de color rojo que cruza una angosta ensenada bordeada de acantilados en Yongdam-dong, Jeju City. El 2 de diciembre de 2026 se cerró al paso de peatones tras aflojarse uno de los soportes de la baranda, y a finales de diciembre aún no se había anunciado una fecha de reapertura. Al atardecer todavía puedes ver el puente y los acantilados iluminados desde las orillas. Calcula entre 20 y 30 minutos y combina la visita con la Roca Yongduam, a 10 minutos a pie.
+description: El puente colgante de Yongyeon es un pequeño puente peatonal que cruza una angosta ensenada bordeada de acantilados en Jeju City. Está cerrado al paso de peatones por obras de reparación desde el 2 de diciembre de 2026, así que contémplalo desde las orillas, preferiblemente al atardecer, cuando se iluminan los acantilados.
+quickAnswer: El puente colgante de Yongyeon es un pequeño puente peatonal que cruza una angosta ensenada bordeada de acantilados en Yongdam-dong, Jeju City. El 2 de diciembre de 2026 se cerró al paso de peatones tras aflojarse uno de los soportes de la baranda, y a finales de diciembre aún no se había anunciado una fecha de reapertura. Al atardecer todavía puedes ver el puente y los acantilados iluminados desde las orillas. Calcula entre 20 y 30 minutos y combina la visita con la Roca Yongduam, a 10 minutos a pie.
 faq:
   - q: ¿Cómo llego al puente colgante de Yongyeon desde el aeropuerto de Jeju?
     a: Es un trayecto en taxi de unos 10 a 15 minutos desde el Aeropuerto Internacional de Jeju, o un tiempo similar en coche o autobús si vienes desde el centro de Jeju City. Dile a tu conductor "Yongyeon" (용연) para evitar confusiones con la cercana Roca Yongduam.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Yongyeon ("Estanque del Dragón") es una ensenada corta y profunda donde un arroyo de agua dulce se encuentra con el mar, rodeada de acantilados de basalto cubiertos de vegetación que se curvan como un anfiteatro natural. Un único puente colgante rojo y un pabellón de estilo tradicional cruzan el punto más estrecho, y todo el conjunto es lo bastante compacto como para sentirse íntimo en lugar de monumental.
+Yongyeon ("Estanque del Dragón") es una ensenada corta y profunda donde un arroyo de agua dulce se encuentra con el mar, rodeada de acantilados de basalto cubiertos de vegetación que se curvan como un anfiteatro natural. Un único puente colgante cruza el punto más estrecho, con un pabellón rojo de estilo tradicional al lado, y todo el conjunto es lo bastante compacto como para sentirse íntimo en lugar de monumental.
 
 Con una calificación de 4.2 basada en más de 2,600 reseñas, tiene seguidores fieles, pero sigue siendo el tipo de parada que muchos visitantes de Jeju City se saltan a favor de atracciones más conocidas, lo cual lo mantiene relativamente tranquilo, especialmente fuera del horario del atardecer.
 
@@ -32,7 +32,7 @@ La isla no cuenta con tren ni metro, así que las opciones son taxi, coche de al
 
 ## Qué ver y hacer
 
-El principal atractivo es el propio puente: un esbelto puente colgante en arco pintado con los tradicionales colores dancheong en rojo y blanco, que cruza la ensenada en el punto donde los acantilados se estrechan y el agua de abajo adquiere un profundo tono verde jade a la luz del día. El 2 de diciembre de 2026 se cerró el puente al paso de peatones tras aflojarse uno de los soportes de la baranda de cables, y a finales de diciembre aún no se había anunciado una fecha de reapertura. Mientras siga cerrado, desde el pequeño pabellón y las plataformas de observación construidas en la roca aún puedes disfrutar de la clásica vista de postal del puente enmarcado por los acantilados.
+El principal atractivo es el propio puente: un esbelto puente colgante con suelo de madera que cruza la ensenada en el punto donde los acantilados se estrechan y el agua de abajo adquiere un profundo tono verde jade a la luz del día. El 2 de diciembre de 2026 se cerró el puente al paso de peatones tras aflojarse uno de los soportes de la baranda de cables, y a finales de diciembre aún no se había anunciado una fecha de reapertura. Mientras siga cerrado, desde el pequeño pabellón y las plataformas de observación construidas en la roca aún puedes disfrutar de la clásica vista de postal del puente enmarcado por los acantilados.
 
 La ensenada en sí es el propio Yongyeon, una poza de marea que, según la tradición local, era donde antaño se bañaban los dragones, de ahí viene el nombre. Calcula entre 20 y 30 minutos para tomar fotos de la ensenada y leer los pequeños carteles informativos del lugar. Desde aquí, es un sencillo paseo de 10 minutos hacia el oeste por la costa hasta la Roca Yongduam ("Cabeza de Dragón"), una formación de basalto erosionada por las olas que recuerda a la cabeza de un dragón, y la pavimentada Carretera Costera Dragon Head que conecta ambos puntos hace de este un agradable paseo combinado de menos de una hora.
 

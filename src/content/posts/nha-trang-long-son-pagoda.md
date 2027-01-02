@@ -61,7 +61,7 @@ faq:
     a: Nha Trang Cathedral and the Po Nagar Cham Towers are both a short ride away and pair well with Long Son Pagoda for a half-day of inland sightseeing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-03'
 ---
 Long Son Pagoda doesn't try to be subtle. From the road on Đ. 23 Tháng 10, the first thing you register is scale: a dragon-flanked staircase climbing a hillside behind the temple roofs, leading your eye up to a huge white concrete Buddha seated against the sky.
 
@@ -101,6 +101,6 @@ There's no admission fee, though donation boxes sit near the main entrance and a
 
 ## Nearby and getting there
 
-Long Son Pagoda is a short, inexpensive taxi or Grab ride from the beachfront hotels in central Nha Trang. Many visitors combine it with Nha Trang Cathedral, the pink stone church about ten minutes away, or the Po Nagar Cham Towers on the other side of the Cai River.
+Long Son Pagoda is a short, inexpensive taxi or Grab ride from the beachfront hotels in central Nha Trang. Many visitors combine it with Nha Trang Cathedral, the grey stone church about ten minutes away, or the Po Nagar Cham Towers on the other side of the Cai River.
 
 Parking for motorbikes is available near the entrance for a small fee; if you're on a rented scooter, this is an easy stop to fold into a half-day loop of the city's inland sights before heading back to the coast for sunset.

@@ -49,7 +49,7 @@ faq:
     a: Pair it with Vieux Nice and the Cours Saleya market at the eastern end, or walk inland via the Promenade du Paillon gardens toward the Musée Matisse in Cimiez.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-03'
 ---
 
 ## Why go
@@ -68,7 +68,7 @@ Driving is possible but street parking along the promenade is scarce and metered
 
 ## What to see and do
 
-Start at the eastern end near the Old Town and the Colline du Château, where the promenade meets Quai des États-Unis, this stretch offers the classic view back toward the red-domed roofs of Vieux Nice and the hillside castle ruins. Walking or cycling west, you'll pass the Hôtel Negresco with its pink Belle Époque dome (a protected historic monument), the Masséna Museum in its Italian-villa setting, and the wide pebble public beaches that line the water side, each with seasonal beach clubs offering loungers and umbrellas for a daily fee.
+Start at the eastern end near the Old Town and the Colline du Château, where the promenade meets Quai des États-Unis, this stretch offers the classic view back toward the red-tiled roofs of Vieux Nice and the hillside castle ruins. Walking or cycling west, you'll pass the Hôtel Negresco with its pink Belle Époque dome (a protected historic monument), the Masséna Museum in its Italian-villa setting, and the wide pebble public beaches that line the water side, each with seasonal beach clubs offering loungers and umbrellas for a daily fee.
 
 The famous blue chairs positioned every few meters are free to sit in and reserved for exactly this, watching the Mediterranean.
 

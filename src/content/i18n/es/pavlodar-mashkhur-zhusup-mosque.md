@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pavlodar-mashkhur-zhusup-mosque
-srcHash: 'f1c3164fe722'
+srcHash: '9b37bd3f5fbc'
 title: 'Mezquita Mashkhur Zhusup: guía de viaje de Pavlodar (4.9★)'
 description: La mezquita Mashkhur Zhusup es la principal de Pavlodar y el monumento más conocido de la ciudad. Se encuentra en Makhmet Qayyrbayev St 107, en pleno centro, a poca distancia a pie o en coche del malecón del Irtish. Tiene una valoración de 4.9★ (1,923 reseñas). Aquí encontrará las opiniones de los visitantes, información sobre horarios y consejos prácticos.
 quickAnswer: La mezquita Mashkhur Zhusup es la principal de Pavlodar y el monumento más conocido de la ciudad. Está en Makhmet Qayyrbayev St 107, en pleno centro, a poca distancia a pie o en coche del malecón del Irtish. Por lo general se admiten visitantes fuera de las horas de oración. Conviene vestir con recato, las mujeres deben llevar pañuelo para la cabeza y, si quiere recorrerla con calma, es mejor evitar la oración del mediodía del viernes. Calcule entre 45 minutos y una hora para la visita y consulte los horarios en el lugar antes de ir.
@@ -18,7 +18,7 @@ faq:
     a: En el centro de Pavlodar se encuentran también la catedral de la Anunciación, el malecón del Irtish y el Museo Regional Potanin. Al suroeste, el Parque Nacional de Bayanaul es una buena excursión de un día.
 ---
 
-Entre anchas avenidas soviéticas y bloques de viviendas de poca altura se alza una cúpula azul, flanqueada por dos minaretes blancos. Pavlodar es una ciudad de la estepa a orillas del río Irtish, en el noreste de Kazajistán, y en su horizonte no hay nada que se le parezca. Ese contraste es precisamente lo que justifica la visita.
+Entre anchas avenidas soviéticas y bloques de viviendas de poca altura se alza una cúpula azul, rodeada de cuatro altos minaretes de color arena. Pavlodar es una ciudad de la estepa a orillas del río Irtish, en el noreste de Kazajistán, y en su horizonte no hay nada que se le parezca. Ese contraste es precisamente lo que justifica la visita.
 
 La mezquita Mashkhur Zhusup figura entre las más grandes de Kazajistán y es uno de los lugares de la región que mejores opiniones reciben de forma constante. No es, desde luego, un rincón secreto. Es el edificio que aparece en las postales y en las fotos de boda, así que más vale organizarse en función de la afluencia de gente que confiar en tenerla para usted solo.
 

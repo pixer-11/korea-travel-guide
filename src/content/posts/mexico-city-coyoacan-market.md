@@ -44,12 +44,12 @@ faq:
   - q: What are the opening hours?
     a: The borough lists hours of 7am to 6pm for weekdays. It gives none for the weekend, so on a Saturday or Sunday go in the daytime. Smaller stalls often pack up before the official close.
   - q: How long should I spend there?
-    a: Allow about 30 minutes for a tostada stop. Allow an hour or more to also browse the produce, craft and souvenir stalls across both floors.
+    a: Allow about 30 minutes for a tostada stop. Allow an hour or more to also browse the produce, craft and souvenir stalls.
   - q: What else is near Coyoacan Market?
     a: The Museo Frida Kahlo (Casa Azul) is three blocks north. The Jardín Centenario, Plaza Hidalgo and the Parroquia de San Juan Bautista are a short walk south. The Museo Casa de León Trotsky is a longer walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-02'
+updatedDate: '2027-01-03'
 ---
 
 Calle Ignacio Allende narrows as it runs south from the Frida Kahlo Museum, and the market fills most of a block along it. Step under the roof and the light drops. Aisles run in a grid, stalls are packed shoulder to shoulder, and painted signs hang above each counter. The place has been trading since 1921. It feels like a working neighbourhood market that also happens to feed a lot of visitors, not like a tourist attraction.

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: new-orleans-riverwalk-outlets
-srcHash: 'e457be71537a'
+srcHash: '77a8f5f85fad'
 title: 'Riverwalk Outlets: guía de viaje de Nueva Orleans (4,4★)'
-description: 'Riverwalk Outlets es un centro comercial de descuento con techo de cristal que se extiende unos 800 metros junto al río Misisipi, a pocos pasos del Ernest N. Morial Convention Center. 4,4★ (9.587 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Riverwalk Outlets es un centro comercial de descuento con techo de cristal que bordea el río Misisipi a lo largo de unos 800 metros, a pocos pasos del Ernest N. Morial Convention Center y a un breve paseo (o trayecto en tranvía) del Barrio Francés (French Quarter). Abre todos los días de 10:00 a 19:00 (domingos de 10:00 a 18:00). Calcule entre una y dos horas, más tiempo si quiere disfrutar del paseo junto al río en el exterior.
+description: 'Riverwalk Outlets es un centro comercial de descuento cubierto que se extiende unos 800 metros junto al río Misisipi, a pocos pasos del Ernest N. Morial Convention Center. 4,4★ (9.587 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Riverwalk Outlets es un centro comercial de descuento cubierto que bordea el río Misisipi a lo largo de unos 800 metros, a pocos pasos del Ernest N. Morial Convention Center y a un breve paseo (o trayecto en tranvía) del Barrio Francés (French Quarter). Abre todos los días de 10:00 a 19:00 (domingos de 10:00 a 18:00). Calcule entre una y dos horas, más tiempo si quiere disfrutar del paseo junto al río en el exterior.
 faq:
   - q: ¿Cuál es el horario de apertura?
     a: De 10:00 a 19:00 de lunes a sábado, y de 10:00 a 18:00 los domingos. Conviene confirmarlo antes de ir en fechas cercanas a grandes festivos o semanas de convenciones, ya que los eventos del Convention Center pueden afectar al tráfico.

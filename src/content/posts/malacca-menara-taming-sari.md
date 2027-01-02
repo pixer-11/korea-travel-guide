@@ -63,14 +63,14 @@ faq:
     a: A Famosa, the Stadthuys, Christ Church, St Paul's Hill and the Melaka River cruise jetties are all within walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-02'
+updatedDate: '2027-01-03'
 ---
 
 ## Why go
 
 You spot it long before you reach it, a slim white mast poking above the shophouse roofs of Banda Hilir, with a glass capsule ring slowly rotating around the top. Menara Taming Sari isn't a viewing platform you climb; it's a gyro tower, meaning the entire circular cabin rises up the mast while rotating a full 360 degrees, so you never have to jostle for a window seat.
 
-At 80 metres up, the historic core of Malacca flattens out into red-tiled roofs, the green dome of the Masjid Selat, the Melaka River snaking toward the Straits, and the container cranes of the port working in the haze. It's touristy, unapologetically so, but the view is the real thing.
+At 80 metres up, the historic core of Malacca flattens out into red-tiled roofs, the golden dome of the Masjid Selat, the Melaka River snaking toward the Straits, and the container cranes of the port working in the haze. It's touristy, unapologetically so, but the view is the real thing.
 
 ## Getting there
 

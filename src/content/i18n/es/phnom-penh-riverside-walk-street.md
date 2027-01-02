@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phnom-penh-riverside-walk-street
-srcHash: '9142e318ed5d'
+srcHash: 'a909629dc6f1'
 title: 'Riverside Walk Street: guía de viaje de Phnom Penh'
 description: Riverside Walk Street es el paseo peatonal de Phnom Penh junto a la confluencia del Tonle Sap y el Mekong, cerca del Palacio Real, y solo funciona como calle peatonal los sábados y domingos, durante 24 horas esos dos días.
 quickAnswer: 'Riverside Walk Street es el paseo peatonal de Phnom Penh junto a la confluencia del Tonle Sap y el Mekong, cerca del Palacio Real, y solo funciona como calle peatonal los sábados y domingos, durante 24 horas esos dos días. El mejor momento para visitarla es a primera hora de la noche: antes de que oscurezca para disfrutar de la luz del atardecer sobre el río, y después de oscurecer para disfrutar de los puestos iluminados y del aire más fresco. Sigue siendo un tramo más tranquilo que el paseo principal del río, así que las noches de fin de semana son animadas pero rara vez agobiantes.'
@@ -34,7 +34,7 @@ Si uno se presenta un martes esperando un paseo sin coches, se encontrará con u
 
 El tramo está clasificado como jardín, y ese es precisamente su rasgo visual: una zona verde ajardinada que corre en paralelo al río, en lugar de una plaza pavimentada. Bancos y árboles rompen la monotonía del malecón de hormigón que recorre buena parte del resto del paseo fluvial.
 
-Al otro lado del agua se extiende la superficie plana donde el Tonle Sap se encuentra con el Mekong y donde el Tonle Sap invierte su curso cada año, una de las curiosidades hidrológicas más llamativas de la región. En este punto de confluencia, las embarcaciones cruzan el agua en ambas direcciones, y la orilla opuesta permanece en buena parte oscura y sin urbanizar, en marcado contraste con el malecón iluminado desde el que se observa.
+Al otro lado del agua se extiende la superficie plana donde el Tonle Sap se encuentra con el Mekong y donde el Tonle Sap invierte su curso cada año, una de las curiosidades hidrológicas más llamativas de la región. En este punto de confluencia, las embarcaciones cruzan el agua en ambas direcciones, y al otro lado se ve la península de Chroy Changvar, con el gran hotel Sokha cerca de la punta.
 
 Al tratarse de una franja de jardín y no de un mercado de comida ni de una calle de bares, resulta una parada más tranquila que los tramos más urbanizados del paseo fluvial, cerca de la hilera de restaurantes de Sisowath Quay. Esto es, de hecho, un punto a su favor para quien ya haya recorrido el tramo más animado y busque media hora de calma.
 

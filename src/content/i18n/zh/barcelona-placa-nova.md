@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: barcelona-placa-nova
-srcHash: '947291fad72a'
+srcHash: 'ec5d933e9039'
 title: 新广场（Plaça Nova）：巴塞罗那旅行指南
-description: 新广场（Plaça Nova）是一座点缀着棕榈树的小广场，正好位于巴塞罗那一座古罗马城门通入哥特区（Gothic Quarter）的地方，夹在大教堂与主教桥街（Carrer del Bisbe）之间。
-quickAnswer: 新广场（Plaça Nova）是一座点缀着棕榈树的小广场，正好位于巴塞罗那一座古罗马城门通入哥特区（Gothic Quarter）的地方，夹在大教堂与主教桥街（Carrer del Bisbe）之间。这里15–20分钟就能逛完，最佳时段是清晨、趁大教堂人潮尚未涌出之前前往，也很适合顺路沿主教桥街走到圣哈梅广场（Plaça Sant Jaume）。
+description: 新广场（Plaça Nova）是一座铺着石板的小广场，正好位于巴塞罗那一座古罗马城门通入哥特区（Gothic Quarter）的地方，夹在大教堂与主教桥街（Carrer del Bisbe）之间。
+quickAnswer: 新广场（Plaça Nova）是一座铺着石板的小广场，正好位于巴塞罗那一座古罗马城门通入哥特区（Gothic Quarter）的地方，夹在大教堂与主教桥街（Carrer del Bisbe）之间。这里15–20分钟就能逛完，最佳时段是清晨、趁大教堂人潮尚未涌出之前前往，也很适合顺路沿主教桥街走到圣哈梅广场（Plaça Sant Jaume）。
 faq:
   - q: 如何前往新广场（Plaça Nova）？
     a: 乘坐地铁4号线到雅梅一世站（Jaume I，约步行5分钟），或乘3号线到利塞乌站（Liceu，步行8–10分钟）。到达后全程为步行区，广场就在巴塞罗那大教堂正前方。

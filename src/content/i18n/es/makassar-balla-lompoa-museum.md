@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: makassar-balla-lompoa-museum
-srcHash: '69b844667383'
+srcHash: '0b06725f2fd7'
 title: 'Museo Balla Lompoa: guía de viaje de Makassar (4.5★)'
 description: 'El Museo Balla Lompoa se encuentra en Sungguminasa, a unos 30-40 minutos al sur del centro de Makassar, en el regencia de Gowa, y abre de lunes a jueves de 8:00 a 13:00, con horario reducido los viernes y sábados, y cierra los domingos. 4.5★ (2,324 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Museo Balla Lompoa se encuentra en Sungguminasa, a unos 30-40 minutos al sur del centro de Makassar, en el regencia de Gowa, y abre de lunes a jueves de 8:00 a 13:00, con horario reducido los viernes y sábados, y cierra los domingos. Conviene reservar una hora para ver las regalías reales de Gowa y el propio palacio de estilo bugis-makassar, construido sobre pilotes. Si prefiere tener las salas para usted solo, vaya un día laborable por la mañana. Puede combinarlo con el cercano cementerio real de Gowa para completar una salida de medio día fuera de la ciudad.
@@ -18,7 +18,7 @@ faq:
     a: Las mañanas entre semana suelen ser más tranquilas, ya que el museo es bastante conocido localmente y a veces recibe grupos escolares; los sábados pueden traer más visitantes.
 ---
 
-Balla Lompoa significa "casa grande" en makasar, y eso es precisamente lo que uno encuentra al llegar: un palacio de madera elevado sobre pilotes, pintado de amarillo pálido, coronado por un tejado escalonado y pronunciado que delata su origen como arquitectura real bugis-makassar, y no como una construcción pensada de origen para ser museo. Fue la residencia de los últimos reyes y reinas de Gowa antes de convertirse en museo, y el propio edificio constituye una pieza tan importante como cualquiera de las que se exhiben en las vitrinas.
+Balla Lompoa significa "casa grande" en makasar, y eso es precisamente lo que uno encuentra al llegar: un palacio de madera oscura elevado sobre pilotes, coronado por un tejado escalonado y pronunciado que delata su origen como arquitectura real bugis-makassar, y no como una construcción pensada de origen para ser museo. Fue la residencia de los últimos reyes y reinas de Gowa antes de convertirse en museo, y el propio edificio constituye una pieza tan importante como cualquiera de las que se exhiben en las vitrinas.
 
 Se accede a la planta principal subiendo una amplia escalinata central, tal como lo haría tradicionalmente un invitado de la casa real. Debajo, el espacio abierto entre los pilotes se mantiene fresco y ventilado, recordando que se trataba de un hogar en pleno funcionamiento y no de un monumento concebido para ser exhibido.
 

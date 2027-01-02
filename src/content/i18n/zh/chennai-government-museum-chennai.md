@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: chennai-government-museum-chennai
-srcHash: 'ca559e6e8ceb'
+srcHash: '9f12e96b3975'
 title: 金奈政府博物馆旅行指南(4.3★)
 description: 埃格莫尔(Egmore)的政府博物馆是金奈收藏朱罗青铜器与石雕藏品最丰富的地方，通常除周五外，开放时间为10:30–18:30。4.3★(20,375条评价)。游客怎么说、开放时间与实用建议。
 quickAnswer: 埃格莫尔(Egmore)的政府博物馆是金奈收藏朱罗青铜器与石雕藏品最丰富的地方，通常除周五外，开放时间为10:30–18:30。建议选在17:00–18:00前往，这时人最少。周末从11点到17点都很拥挤。参观青铜器馆、潘西恩路(Pantheon Road)园区内的主要青铜/雕塑馆以及旁边的国家美术馆，建议预留两到三个小时。
@@ -38,7 +38,7 @@ faq:
 
 - **青铜器馆(Bronze Gallery)**：朱罗(Chola)、帕拉瓦(Pallava)和维查耶纳伽尔(Vijayanagara)时期的青铜器，包括多尊湿婆王(Nataraja)和阿尔达纳里希瓦拉(Ardhanarishvara)造像
 - **雕塑馆(Sculpture Gallery)**：阿马拉瓦蒂(Amaravati)石灰岩浮雕及早期佛教石刻
-- 旁边的**国家美术馆**(National Art Gallery)建筑——莫卧儿细密画与坦贾武尔(Tanjore)绘画，收藏于一栋印度-撒拉逊风格(Indo-Saracenic)的红色建筑内，顶部为瓷砖圆顶，十分醒目
+- 旁边的**国家美术馆**(National Art Gallery)建筑——莫卧儿细密画与坦贾武尔(Tanjore)绘画，收藏于一栋印度-撒拉逊风格(Indo-Saracenic)的红石建筑内，十分醒目
 - **钱币展区**：博物馆的钱币收藏
 
 博物馆官网显示，人类学、动物学、植物学、地质学、当代艺术和儿童展馆因整修暂时关闭，若打算带孩子去看这些展馆，请先查看官网。

@@ -56,7 +56,7 @@ faq:
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-01'
-updatedDate: '2027-01-02'
+updatedDate: '2027-01-03'
 ---
 
 A horse and rider in dark bronze stand at the centre of the cobbles. Behind them rises a town hall with stepped gables and a slim tower. That pairing of Jan Wellem and the Rathaus is the Marktplatz, and it has been Düsseldorf's civic front room for more than four centuries.
@@ -98,7 +98,7 @@ The square is open around the clock, but the market runs on its own seasonal sch
 
 There's no gate and no ticket. The square is public space, so you can cross it at midnight or at dawn. What you do around it is what marks you out.
 
-- **Order Altbier, not "a beer."** The dark, top-fermented local beer comes in small, straight glasses called Stangen. The brewery taverns Füchschen, Schlüssel, Schumacher and Uerige are all within walking distance.
+- **Order Altbier, not "a beer."** The dark, top-fermented local beer comes in small, straight glasses. The brewery taverns Füchschen, Schlüssel, Schumacher and Uerige are all within walking distance.
 - **Let the Köbes work.** The blue-aproned waiters in the old brewhouses swap your empty glass for a full one without asking. To stop, put your beer mat on top of the glass.
 - **Don't order Kölsch.** The rivalry with Cologne is mostly good-humoured, but asking for Cologne's beer in Düsseldorf gets you a look.
 - **Mind the cobbles.** They are uneven and slick when wet, which matters for wheels and heels.

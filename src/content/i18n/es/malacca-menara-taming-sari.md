@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: malacca-menara-taming-sari
-srcHash: 'fd0e57cfbad7'
+srcHash: '11b7b7b45b2c'
 title: 'Menara Taming Sari: Guía de Viaje de Malaca'
 description: Menara Taming Sari es la torre giratoria de Jalan Merdeka, en Banda Hilir, que sube hasta los 80 metros, justo al lado de la desembocadura del río Malaca y a 5 minutos a pie de A Famosa.
 quickAnswer: Menara Taming Sari es la torre giratoria (gyro tower) de Jalan Merdeka, en Banda Hilir, que sube hasta los 80 metros, justo al lado de la desembocadura del río Malaca y a 5 minutos a pie de A Famosa y del Stadthuys. El recorrido dura unos 7 minutos, mientras la cápsula cerrada gira lentamente hacia arriba y vuelve a bajar, ofreciendo una vista de 360 grados sobre el casco antiguo, el estrecho de Malaca y las grúas del puerto a lo lejos. Es extremadamente popular, así que conviene ir en la primera hora tras la apertura, o justo antes del atardecer entre semana, para evitar las peores colas.
@@ -22,7 +22,7 @@ faq:
 
 La distingues mucho antes de llegar: un esbelto mástil blanco que sobresale por encima de los tejados de las casas-tienda de Banda Hilir, con un anillo de cápsulas de cristal que gira lentamente en la parte superior. Menara Taming Sari no es una plataforma de observación a la que se sube; es una torre giratoria (gyro tower), lo que significa que toda la cabina circular asciende por el mástil mientras rota 360 grados completos, así que nunca tienes que pelear por un asiento junto a la ventana.
 
-A 80 metros de altura, el núcleo histórico de Malaca se aplana en tejados de tejas rojas, la cúpula verde de la Masjid Selat, el río Melaka serpenteando hacia el estrecho, y las grúas contenedoras del puerto trabajando entre la bruma. Es turística, sin disculparse por ello, pero la vista es auténtica.
+A 80 metros de altura, el núcleo histórico de Malaca se aplana en tejados de tejas rojas, la cúpula dorada de la Masjid Selat, el río Melaka serpenteando hacia el estrecho, y las grúas contenedoras del puerto trabajando entre la bruma. Es turística, sin disculparse por ello, pero la vista es auténtica.
 
 ## Cómo llegar
 

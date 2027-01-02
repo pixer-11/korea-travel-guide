@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kota-kinabalu-atkinson-clock-tower
-srcHash: '5dd052f0616d'
+srcHash: '49d642988ab6'
 title: 'Torre del Reloj Atkinson: guía de viaje de Kota Kinabalu (4,3★)'
 description: 'La Torre del Reloj Atkinson es un pequeño hito de madera de 1905 situado en Signal Hill Road, en pleno centro de Kota Kinabalu, y merece una parada de 10 a 15 minutos camino de la plataforma de observación de Signal Hill. 4,3★ (1.660 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Torre del Reloj Atkinson es un pequeño hito de madera de 1905 situado en Signal Hill Road, en pleno centro de Kota Kinabalu, y merece una parada de 10 a 15 minutos camino de la plataforma de observación de Signal Hill. Abre todos los días de 7:00 a 19:00 y se puede ver desde fuera de forma gratuita. Lo mejor es ir a mediodía entre semana (el momento más tranquilo es de 12:00 a 13:00) o en cualquier hora del fin de semana, ya que los datos de afluencia muestran que los sábados y domingos se mantiene la calma durante todo el día.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué merece la pena el pequeño desvío
 
-La verá antes de llegar hasta ella: una torre de madera pintada de blanco, baja y achaparrada, apenas más alta que las casas-tienda que la rodean. Se trata de la estructura en pie más antigua de Kota Kinabalu, construida en 1905, y resulta casi modesta junto a los edificios acristalados de la ciudad moderna.
+La verá antes de llegar hasta ella: una esbelta torre de madera pintada de blanco, en una ladera baja por encima de las casas-tienda. Se trata de la estructura en pie más antigua de Kota Kinabalu, construida en 1905, y resulta casi modesta junto a los edificios acristalados de la ciudad moderna.
 
 Ese contraste es precisamente lo interesante. La torre lleva el nombre de Francis George Atkinson, primer oficial de distrito de la ciudad, fallecido de malaria a los 28 años, y es un monumento en su memoria: su madre donó el reloj y sus amigos pagaron la torre. Ha resistido terremotos, la ocupación japonesa y los bombardeos aliados de la Segunda Guerra Mundial que arrasaron gran parte del casco antiguo a su alrededor.
 

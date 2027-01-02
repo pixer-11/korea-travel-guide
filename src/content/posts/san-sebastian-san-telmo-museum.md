@@ -68,9 +68,9 @@ faq:
     a: The old town's pintxos bars are steps away, Monte Urgull's trails and the Castillo de la Mota are a short climb from the plaza, and La Concha beach is an easy walk for afterward.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-03'
 ---
-Tucked into the corner of Plaza Zuloaga, San Telmo Museum occupies a former Dominican monastery dating to the 1500s, its cloister still intact and now half-swallowed by a sharp modern extension clad in vegetation. That contrast, centuries-old stone against a green metal wall, is the first clue that this isn't a stuffy regional museum.
+Tucked into the corner of Plaza Zuloaga, San Telmo Museum occupies a former Dominican monastery dating to the 1500s, its cloister still intact, with a sharp modern extension beside it faced in perforated aluminium panels. That contrast, centuries-old stone against a grey metal wall, is the first clue that this isn't a stuffy regional museum.
 
 Inside, the collection moves from Basque ethnography and rural life through to contemporary art and photography, plus archaeological finds from both Gipuzkoa and further afield. A former church, its walls covered in large 1930s murals by José María Sert depicting Basque history and legend, has been folded into the museum and remains one of the more striking rooms in San Sebastian.
 

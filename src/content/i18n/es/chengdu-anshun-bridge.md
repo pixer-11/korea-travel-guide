@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: chengdu-anshun-bridge
-srcHash: '6d84bc6b0f16'
+srcHash: '00cc8dcb2764'
 title: 'Puente Anshun: Guía de viaje de Chengdu (4.6★)'
-description: 'El puente Anshun cruza el río Jin en el distrito de Jin Jiang: un puente cubierto de madera, reconstruido al estilo tradicional, con un restaurante de categoría en su interior. 4.6★ (572 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'El puente Anshun cruza el río Jin en el distrito de Jin Jiang: es un puente cubierto de madera, reconstruido al estilo tradicional, con un restaurante de categoría en su interior. Conviene ir al atardecer para disfrutar primero de la vista diurna del río y quedarse después a ver cómo se encienden los faroles y las luces junto al agua. Es una parada sencilla de 20 a 30 minutos, ideal para combinar con un paseo por el malecón.'
+description: 'El puente Anshun cruza el río Jin en el distrito de Jin Jiang: un puente cubierto, reconstruido al estilo tradicional, con un restaurante de categoría en su interior. 4.6★ (572 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: 'El puente Anshun cruza el río Jin en el distrito de Jin Jiang: es un puente cubierto, reconstruido al estilo tradicional, con un restaurante de categoría en su interior. Conviene ir al atardecer para disfrutar primero de la vista diurna del río y quedarse después a ver cómo se encienden los faroles y las luces junto al agua. Es una parada sencilla de 20 a 30 minutos, ideal para combinar con un paseo por el malecón.'
 faq:
   - q: ¿Se paga entrada para visitar el puente Anshun?
     a: No, es un puente y paso público sin costo de entrada. Solo hay que pagar si se decide comer en el restaurante del interior.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-El puente Anshun es de esas paradas que premian la calma más que la foto rápida. Se trata de un puente cubierto, con techo estilo pagoda, que cruza el río Jin; fue reconstruido siguiendo el estilo de su predecesor centenario, con vigas de madera oscura y aleros curvos que se recortan contra el agua.
+El puente Anshun es de esas paradas que premian la calma más que la foto rápida. Se trata de un puente cubierto, con techo estilo pagoda, que cruza el río Jin; fue reconstruido siguiendo el estilo de su predecesor centenario, con hileras de columnas de color rojo oscuro y aleros curvos que se recortan contra el agua.
 
 De día es un cruce tranquilo por el que pasan los vecinos que van de un lado a otro del río. De noche se transforma: hilos de luz recorren el contorno del tejado y el reflejo duplica toda la estructura sobre la superficie del río.
 
@@ -28,9 +28,9 @@ De día es un cruce tranquilo por el que pasan los vecinos que van de un lado a 
 
 El puente en sí es pequeño, pero está pensado para quedarse, no solo para cruzar. En su interior hay un restaurante de categoría cuyas ventanas enmarcan el río a ambos lados, de modo que los comensales disfrutan de la vista sin moverse de la mesa.
 
-Al recorrerlo de punta a punta se nota el trabajo de ensamblaje: soportes de madera macizos, tejado de tejas, columnas lacadas en rojo. Son detalles que piden un paso lento en lugar de un simple cruce apresurado. Al salir al paseo junto al río se consigue la foto clásica: la silueta del puente contra el agua, con el perfil bajo de la ciudad de fondo.
+Al recorrerlo de punta a punta se aprecian los detalles: el tejado de tejas, los aleros curvos, las columnas de color rojo oscuro. Son detalles que piden un paso lento en lugar de un simple cruce apresurado. Al salir al paseo junto al río se consigue la foto clásica: la silueta del puente contra el agua, con las torres de la ciudad de fondo.
 
-- La propia estructura del puente cubierto de madera, inspirada en su homónimo histórico
+- El propio puente cubierto, inspirado en su homónimo histórico
 - El restaurante del interior, que vale la pena si se busca comer con vista al río
 - El malecón a ambas orillas, ideal para un paseo tranquilo antes o después de la visita
 - La iluminación nocturna, cuando se encienden tanto el puente como su reflejo

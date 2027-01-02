@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: hangzhou-leifeng-pagoda
-srcHash: '03ef0f404497'
+srcHash: 'f9db32ecc1eb'
 title: 'Pagoda de Leifeng: guía de viaje de Hangzhou'
-description: 'La Pagoda de Leifeng se alza en Sunset Hill, en el extremo sur del Lago del Oeste (West Lake), en el número 15 de Nan Shan Lu: la torre dorada de cinco pisos que brilla al otro lado del agua en todas las postales clásicas de Hangzhou.'
-quickAnswer: 'La Pagoda de Leifeng se alza en Sunset Hill, en el extremo sur del Lago del Oeste (West Lake), en el número 15 de Nan Shan Lu: la torre dorada de cinco pisos que brilla al otro lado del agua en todas las postales clásicas de Hangzhou. Calcula entre 1,5 y 2 horas: sube en la escalera mecánica hasta la base, contempla las ruinas excavadas de la pagoda original del año 975 d. C. y luego toma el ascensor de la torre moderna para disfrutar de una vista panorámica del Lago del Oeste. Ve entre las 8:00 y las 10:00 para evitar los grupos turísticos; la mayor afluencia se da a partir de las 15:00.'
+description: 'La Pagoda de Leifeng se alza en Sunset Hill, en el extremo sur del Lago del Oeste (West Lake), en el número 15 de Nan Shan Lu: la torre de cinco pisos con remate dorado que se ve al otro lado del agua en todas las postales clásicas de Hangzhou.'
+quickAnswer: 'La Pagoda de Leifeng se alza en Sunset Hill, en el extremo sur del Lago del Oeste (West Lake), en el número 15 de Nan Shan Lu: la torre de cinco pisos con remate dorado que se ve al otro lado del agua en todas las postales clásicas de Hangzhou. Calcula entre 1,5 y 2 horas: sube en la escalera mecánica hasta la base, contempla las ruinas excavadas de la pagoda original del año 975 d. C. y luego toma el ascensor de la torre moderna para disfrutar de una vista panorámica del Lago del Oeste. Ve entre las 8:00 y las 10:00 para evitar los grupos turísticos; la mayor afluencia se da a partir de las 15:00.'
 faq:
   - q: ¿Cómo llego a la Pagoda de Leifeng sin coche?
     a: Cruza desde el Templo Jingci, camina por la orilla sur del Lago del Oeste desde la Calzada de Su (Su Causeway) (unos 20-25 minutos), o toma autobuses como el Y2 o el K4 hasta la parada cercana. No hay una estación de metro directa en la entrada.

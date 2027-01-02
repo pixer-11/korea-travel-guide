@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dresden-dresdner-striezelmarkt
-srcHash: '5d5a8fc9fa06'
+srcHash: '73e84b61e827'
 title: 'Dresdner Striezelmarkt: guía de viaje de Dresde (4.7★)'
 description: Cada Adviento, el Dresdner Striezelmarkt llena la plaza del Altmarkt, en el casco antiguo de Dresde. Con 4.7★ (4,701 reseñas), reunimos aquí las opiniones de los visitantes, los horarios y algunos consejos prácticos.
 quickAnswer: Todos los años, durante el Adviento, el Dresdner Striezelmarkt ocupa la plaza del Altmarkt, en pleno casco antiguo de Dresde. Documentado por primera vez en 1434, figura entre los mercados navideños más antiguos de Alemania. Es el sitio ideal para comprar el Dresdner Stollen y la artesanía en madera de los Montes Metálicos (Erzgebirge), y también para tomar vino caliente. A la plaza se puede entrar a cualquier hora, pero los puestos solo funcionan durante el Adviento. Está previsto que la próxima edición se celebre del 24 de noviembre al 24 de diciembre de 2027, y en la web oficial de la ciudad figuran los horarios de apertura de cada día.
@@ -18,7 +18,7 @@ faq:
     a: Con la primera bebida se cobra una fianza (Pfand). Si devuelve la taza en un puesto adherido, se la reintegran, aunque también puede quedársela como recuerdo. Cada puesto indica sus precios.
 ---
 
-Sobre el Altmarkt gira lentamente una pirámide de madera más alta que los edificios que la rodean. En cada uno de sus pisos desfilan figuras talladas, y todo el conjunto se mueve gracias al aire caliente que sube de las velas, como manda la vieja tradición de los Montes Metálicos (Erzgebirge). A sus pies, la plaza se llena de hileras de casetas de madera con tejado a dos aguas. Es el Dresdner Striezelmarkt, que se celebra en este lugar desde 1434.
+Sobre el Altmarkt gira lentamente una pirámide de madera de más de 14 metros de altura. En cada uno de sus pisos desfilan figuras talladas, como en las pequeñas pirámides de velas de los Montes Metálicos (Erzgebirge) que le sirven de modelo. A sus pies, la plaza se llena de hileras de casetas de madera con tejado a dos aguas. Es el Dresdner Striezelmarkt, que se celebra en este lugar desde 1434.
 
 ## Un mercado que debe su nombre a un pan
 

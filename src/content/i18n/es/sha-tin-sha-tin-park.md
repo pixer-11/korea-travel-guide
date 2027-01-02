@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: sha-tin-sha-tin-park
-srcHash: '974b3d103b4c'
+srcHash: '1d06cbbb09ef'
 title: 'Parque Sha Tin: Guía de viaje (4,2★)'
-description: El parque Sha Tin, en Sha Tin, Nuevos Territorios, es una franja de jardines, cascadas y estanques de tortugas junto al río, abierta todos los días de 6:30 a 23:00. Descubre qué opinan los visitantes, el horario y algunos consejos (4,2★, 2.157 reseñas).
-quickAnswer: El parque Sha Tin, en Sha Tin, Nuevos Territorios, es una franja de jardines, cascadas y estanques de tortugas junto al río, abierta todos los días de 6:30 a 23:00. La mejor hora para visitarlo es temprano por la mañana o después de las 19:00, cuando baja el calor y los vecinos salen a practicar tai chi o a pasear al atardecer. Calcula entre 45 minutos y una hora, más si vas con niños y piensas usar los parques infantiles.
+description: El parque Sha Tin, en Sha Tin, Nuevos Territorios, es una franja de jardines, cascadas y estanques junto al río, abierta todos los días de 6:30 a 23:00. Descubre qué opinan los visitantes, el horario y algunos consejos (4,2★, 2.157 reseñas).
+quickAnswer: El parque Sha Tin, en Sha Tin, Nuevos Territorios, es una franja de jardines, cascadas y estanques junto al río, abierta todos los días de 6:30 a 23:00. La mejor hora para visitarlo es temprano por la mañana o después de las 19:00, cuando baja el calor y los vecinos salen a practicar tai chi o a pasear al atardecer. Calcula entre 45 minutos y una hora, más si vas con niños y piensas usar los parques infantiles.
 faq:
   - q: ¿Cómo se llega al parque Sha Tin?
     a: Camina entre 10 y 15 minutos desde la estación de metro Sha Tin (MTR), en la línea East Rail, pasando junto a New Town Plaza hasta llegar al paseo junto al río, en el número 2 de Yuen Wo Rd.
   - q: ¿Cuál es el horario de apertura?
     a: El parque Sha Tin abre todos los días de 6:30 a 23:00, así que hay flexibilidad para visitarlo temprano por la mañana o por la noche.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Calcula entre 45 minutos y una hora para recorrerlo por completo, incluyendo la cascada, el jardín de flores y los estanques de tortugas; más tiempo si los niños quieren usar los parques infantiles.
+    a: Calcula entre 45 minutos y una hora para recorrerlo por completo, incluyendo la cascada, los jardines temáticos y los estanques; más tiempo si los niños quieren usar los parques infantiles.
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
     a: Las horas más tranquilas son temprano por la mañana, antes de las 9:00, o por la noche, después de las 19:00. Las tardes de fin de semana, sobre todo cerca de la cascada y los parques infantiles, son las más concurridas.
   - q: ¿Hay dónde comer cerca?
@@ -28,9 +28,9 @@ No es un escape a la naturaleza salvaje, sino un parque de barrio, muy transitad
 
 El parque se organiza en secciones temáticas en lugar de un único césped continuo, así que conviene recorrerlo con calma en vez de ir en línea recta de un extremo a otro.
 
-- **El jardín de flores**, con parterres que cambian según la temporada y un pequeño laberinto de setos recortados
+- **Los jardines temáticos**: uno de azaleas, otro aromático con magnolias y osmantos, y un paseo de palmeras
 - **Una cascada escalonada y una rocalla**, el rincón más fotografiado del parque
-- **Estanques de tortugas y peces**, donde verás a familias alimentando a sus habitantes
+- **Los estanques**, con bancos cerca del agua
 - **Zonas de juegos infantiles**, repartidas en un par de sectores, ideales si viajas con niños pequeños
 - **Un quiosco de aperitivos** para tomar una bebida fría o un helado cuando aprieta la humedad
 
@@ -57,7 +57,6 @@ Se trata de un parque muy conocido, no de un descubrimiento oculto, así que los
 - **Ve temprano o ve tarde.** Antes de las 9:00 o después de las 19:00 evitarás tanto el calor como las aglomeraciones del fin de semana.
 - **Lleva cambio en efectivo**, no tarjeta, para el quiosco de aperitivos; el efectivo sigue siendo aquí la opción más práctica.
 - **No recorras el parque con prisa.** Los vecinos lo usan como un lugar para sentarse, no solo para pasar por él; los bancos cerca de los estanques se llenan las mañanas de fin de semana.
-- **Alimenta a las tortugas y a los peces con respeto**, solo si ves que otras personas cercanas también lo hacen, y evita darles aperitivos procesados.
 - **Combínalo con una visita a New Town Plaza** o con un paseo por el malecón del río Shing Mun en dirección a Tai Wai; el parque funciona mejor como una parada dentro de un recorrido más largo junto al río que como destino único.
 
-El error más habitual entre los visitantes es tratarlo como una parada rápida de cinco minutos para hacer una foto. El recorrido es largo y está dividido en secciones, así que si solo te asomas por la primera entrada te perderás la cascada y los estanques de tortugas que están más adelante. Si quieres ver todo el recorrido, calcula cerca de una hora, y lleva calzado que no te importe mojar un poco cerca del rociado de la rocalla.
+El error más habitual entre los visitantes es tratarlo como una parada rápida de cinco minutos para hacer una foto. El recorrido es largo y está dividido en secciones, así que si solo te asomas por la primera entrada te perderás la cascada y los estanques que están más adelante. Si quieres ver todo el recorrido, calcula cerca de una hora, y lleva calzado que no te importe mojar un poco cerca del rociado de la rocalla.

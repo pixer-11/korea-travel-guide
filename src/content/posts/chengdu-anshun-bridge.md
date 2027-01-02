@@ -1,6 +1,6 @@
 ---
 title: 'Anshun Bridge: Chengdu Travel Guide (4.6★)'
-description: Anshun Bridge spans the Jin River in Jin Jiang district, a covered wooden bridge rebuilt in traditional style with an upscale restaurant inside. 4.6★ (572 reviews). What visitors say, hours, and tips.
+description: Anshun Bridge spans the Jin River in Jin Jiang district, a covered bridge rebuilt in traditional style with an upscale restaurant inside. 4.6★ (572 reviews). What visitors say, hours, and tips.
 country: China
 region: Chengdu
 category: attraction
@@ -32,12 +32,7 @@ place:
 tags:
   - chengdu
   - night view
-quickAnswer: >-
-  Anshun Bridge spans the Jin River in Jin Jiang district, a covered wooden
-  bridge rebuilt in traditional style with an upscale restaurant inside. Go at
-  dusk so you catch the daylight view of the river and stick around as the
-  lanterns and river lights switch on. It's an easy 20–30 minute stop, best
-  paired with a stroll along the riverside promenade.
+quickAnswer: Anshun Bridge spans the Jin River in Jin Jiang district, a covered bridge rebuilt in traditional style with an upscale restaurant inside. Go at dusk so you catch the daylight view of the river and stick around as the lanterns and river lights switch on. It's an easy 20–30 minute stop, best paired with a stroll along the riverside promenade.
 faq:
   - q: Is there an entrance fee for Anshun Bridge?
     a: >-
@@ -61,12 +56,12 @@ faq:
       bridge is popular, especially for evening dining.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-30'
+updatedDate: '2027-01-03'
 ---
 
 ## Why go
 
-Anshun Bridge is the kind of stop that rewards patience rather than a rushed photo. It's a covered, pagoda-roofed bridge over the Jin River, rebuilt in a style that echoes its centuries-old predecessor, with dark timber beams and upturned eaves silhouetted against the water.
+Anshun Bridge is the kind of stop that rewards patience rather than a rushed photo. It's a covered, pagoda-roofed bridge over the Jin River, rebuilt in a style that echoes its centuries-old predecessor, with rows of dark-red columns and upturned eaves silhouetted against the water.
 
 By day it's a quiet crossing point for locals cutting between riverside paths. By night it transforms, strings of light trace the roofline, and the reflection doubles the whole structure on the surface of the river.
 
@@ -74,9 +69,9 @@ By day it's a quiet crossing point for locals cutting between riverside paths. B
 
 The bridge itself is compact, but it's built for lingering, not just crossing. Inside sits an upscale restaurant, its windows framing the river on both sides, so diners get the view without leaving their seats.
 
-Walk the length of it and you'll notice the joinery (heavy wooden brackets, tiled roofline, red lacquered columns) details that reward a slow pace rather than a quick walk-through. Step outside onto the riverside walkway and you get the classic shot: the bridge's silhouette against the water, with the city's low-rise skyline behind it.
+Walk the length of it and you'll notice details (the tiled roofline, the upturned eaves, the dark-red columns) that reward a slow pace rather than a quick walk-through. Step outside onto the riverside walkway and you get the classic shot: the bridge's silhouette against the water, with the city's towers behind it.
 
-- The covered wooden bridge structure itself, styled after its historic namesake
+- The covered bridge itself, styled after its historic namesake
 - The restaurant inside, worth a stop if you want a meal with a river view
 - The riverside promenade on either bank, good for a slow walk before or after
 - The night illumination, when the bridge and its reflection both light up

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dusseldorf-marktplatz
-srcHash: '78297120736f'
+srcHash: '76e053e1b7dc'
 title: 'Marktplatz de Düsseldorf: guía de viaje (4.6★)'
 description: En pleno casco antiguo (Altstadt) de Düsseldorf, la vieja plaza del mercado reúne el ayuntamiento renacentista y la estatua ecuestre de bronce del príncipe elector Jan Wellem. Con una valoración de 4.6★ (1,690 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: La Marktplatz es la antigua plaza del mercado del casco antiguo (Altstadt) de Düsseldorf. La presiden el ayuntamiento renacentista y la estatua ecuestre de bronce del príncipe elector Jan Wellem. Al tratarse de una plaza pública, se puede entrar a cualquier hora, y queda a pocos minutos a pie tanto de la estación de U-Bahn Heinrich-Heine-Allee como del paseo junto al Rin. Para recorrer la plaza bastan 20–30 minutos, aunque conviene reservar más tiempo si coincide con el mercado navideño o con el carnaval.
@@ -57,7 +57,7 @@ Aunque la plaza permanece abierta a todas horas, el mercado sigue su propio cale
 
 No hay puertas ni entradas. Al ser un espacio público, puede cruzarla tanto a medianoche como al amanecer. Lo que delata al forastero es lo que hace a su alrededor.
 
-- **Pida Altbier, no «una cerveza».** Esta cerveza local oscura, de fermentación alta, se sirve en vasos rectos y pequeños llamados Stangen. Las cervecerías tradicionales Füchschen, Schlüssel, Schumacher y Uerige están a un paseo de distancia.
+- **Pida Altbier, no «una cerveza».** Esta cerveza local oscura, de fermentación alta, se sirve en vasos rectos y pequeños. Las cervecerías tradicionales Füchschen, Schlüssel, Schumacher y Uerige están a un paseo de distancia.
 - **Deje trabajar al Köbes.** En las antiguas cervecerías, los camareros de delantal azul cambian el vaso vacío por uno lleno sin preguntar. Para que dejen de servirle, coloque el posavasos encima del vaso.
 - **No pida Kölsch.** La rivalidad con Colonia suele tomarse con humor, pero pedir la cerveza de Colonia en Düsseldorf le valdrá alguna mirada.
 - **Cuidado con el empedrado.** Es irregular y resbala cuando está mojado, algo que deben tener en cuenta quienes vayan con ruedas o con tacones.

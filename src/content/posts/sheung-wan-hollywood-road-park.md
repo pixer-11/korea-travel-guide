@@ -81,7 +81,7 @@ faq:
     a: Man Mo Temple is further along Hollywood Road, and the street's antique shops, Ladder Street, and PMQ are all within a 10-15 minute walk.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-03'
 ---
 
 ## Why go
@@ -102,7 +102,7 @@ Because it's terraced, expect stairs. It's manageable but not flat, so factor th
 
 ## What to see
 
-The pavilion is the park's centerpiece, a red-and-gold structure with upturned eaves, usually occupied by a few people resting mid-walk. Nearby, the ponds are the main draw for a slow look rather than a quick photo.
+The pavilion is the park's centerpiece, a red-columned structure with upturned, green-tiled eaves, usually occupied by a few people resting mid-walk. Nearby, the ponds are the main draw for a slow look rather than a quick photo.
 
 Look for:
 

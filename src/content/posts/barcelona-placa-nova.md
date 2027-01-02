@@ -1,6 +1,6 @@
 ---
 title: 'Plaça Nova: Barcelona Travel Guide'
-description: Plaça Nova is the small, palm-fringed square right where a Roman gateway of Barcelona leads into the Gothic Quarter, wedged between the Cathedral and Carrer del Bisbe.
+description: Plaça Nova is the small, stone-paved square right where a Roman gateway of Barcelona leads into the Gothic Quarter, wedged between the Cathedral and Carrer del Bisbe.
 country: Spain
 region: Barcelona
 category: hidden-gem
@@ -26,7 +26,7 @@ place:
 tags:
   - barcelona
   - old quarter
-quickAnswer: Plaça Nova is the small, palm-fringed square right where a Roman gateway of Barcelona leads into the Gothic Quarter, wedged between the Cathedral and Carrer del Bisbe. It's easy to see in 15–20 minutes, best in early morning before the Cathedral crowds spill out, and worth pairing with a walk down Carrer del Bisbe toward Plaça Sant Jaume.
+quickAnswer: Plaça Nova is the small, stone-paved square right where a Roman gateway of Barcelona leads into the Gothic Quarter, wedged between the Cathedral and Carrer del Bisbe. It's easy to see in 15–20 minutes, best in early morning before the Cathedral crowds spill out, and worth pairing with a walk down Carrer del Bisbe toward Plaça Sant Jaume.
 faq:
   - q: How do I get to Plaça Nova?
     a: Take Metro Line 4 to Jaume I (about a 5-minute walk) or Line 3 to Liceu (8–10 minutes on foot). It's fully pedestrian once you arrive, right in front of Barcelona Cathedral.
@@ -40,7 +40,7 @@ faq:
     a: Walk down Carrer del Bisbe toward Plaça Sant Jaume for more Gothic Quarter architecture, or step into Barcelona Cathedral, whose main entrance is close by on Pla de la Seu.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-02'
+updatedDate: '2027-01-03'
 ---
 ## Why Plaça Nova is worth a detour
 

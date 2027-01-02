@@ -64,12 +64,12 @@ faq:
   - q: What's nearby if I want to combine a visit?
     a: The Getty Center sits in Brentwood near the 405 Freeway, making it easy to pair with stops in Westwood or Santa Monica on the same day.
 aiGenerated: true
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-03'
 ---
 
 ## Why go
 
-You feel it before you see a single painting: the tram pulls away from the parking garage on Sepulveda Boulevard and climbs slowly through chaparral-covered hillside, the 405 freeway shrinking below, until the white travertine towers of Richard Meier's building crest into view. The Getty isn't just an art museum. It's a piece of architecture, a garden, and one of the best free views in Los Angeles rolled into one hilltop campus.
+You feel it before you see a single painting: the tram pulls away from the parking garage on Sepulveda Boulevard and climbs slowly through chaparral-covered hillside, the 405 freeway shrinking below, until the pale travertine walls of Richard Meier's buildings come into view. The Getty isn't just an art museum. It's a piece of architecture, a garden, and one of the best free views in Los Angeles rolled into one hilltop campus.
 
 Inside, the collection runs from medieval illuminated manuscripts to Van Gogh's "Irises," but plenty of visitors come just for the light, the courtyards, and the way the Pacific haze sits over the city on a clear afternoon.
 

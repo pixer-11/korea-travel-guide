@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: guanajuato-monumento-al-pipila
-srcHash: 'e7e74463c367'
+srcHash: '9c7de7603933'
 title: 皮皮拉纪念碑（Monumento Al Pipila）：瓜纳华托旅行指南（4.7★）
 description: 皮皮拉纪念碑矗立在瓜纳华托老城上方的圣米格尔山（Cerro de San Miguel）上，是全城最主要的观景台。可从华雷斯剧院后方乘缆索铁路上山，也可沿石板小巷步行15到20分钟爬上去。4.7★（39,146条评价），游客口碑、开放时间和实用贴士都在这里。
 quickAnswer: 皮皮拉纪念碑矗立在瓜纳华托老城上方的圣米格尔山（Cerro de San Miguel）上，是全城最主要的观景台。上山有两种办法：从华雷斯剧院（Teatro Juárez）后方乘缆索铁路，或者沿陡峭的石板小巷步行15到20分钟。景点24小时开放。工作日早上7点至10点、周末早上7点至9点人最少；周末上午11点至晚上11点是高峰时段，最好错开。
@@ -36,7 +36,7 @@ faq:
 
 - **瓜纳华托圣母大教堂（Basílica de Nuestra Señora de Guanajuato）**：和平广场（Plaza de la Paz）上那座黄红相间的教堂
 - **瓜纳华托大学（Universidad de Guanajuato）**：带长长台阶的白色建筑
-- **华雷斯剧院**：青铜绿色的屋顶上立着缪斯女神像
+- **华雷斯剧院**：柱廊正面的屋檐上立着缪斯女神像
 - **圣迭戈教堂（Templo de San Diego）**：紧挨着联合花园（Jardín de la Unión）
 - 对面山坡上层层叠叠、色彩斑斓的民居
 

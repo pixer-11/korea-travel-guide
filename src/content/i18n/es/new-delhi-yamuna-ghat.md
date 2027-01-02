@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-delhi-yamuna-ghat
-srcHash: '66a0ccb0501f'
+srcHash: '2a0450bd3c18'
 title: 'Yamuna Ghat: guía de viaje de Nueva Delhi (4,1★)'
 description: 'Cerca de Kashmere Gate, el Yamuna Ghat es la escalinata junto al río donde Delhi acude al amanecer a dar de comer a miles de gaviotas migratorias y donde los sacerdotes oficial a diario el aarti. 4,1★ (6.027 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'Cerca de Kashmere Gate, el Yamuna Ghat es la escalinata junto al río donde Delhi acude al amanecer a dar de comer a miles de gaviotas migratorias y donde los sacerdotes oficial a diario el aarti. Conviene ir justo después del amanecer (aproximadamente entre las 7 y las 9 de la mañana; los meses de invierno son los mejores para ver a las gaviotas) y evitar la avalancha del fin de semana, de 7 a 22h, si se busca algo de tranquilidad: la previsión no marca ninguna franja tranquila el fin de semana. Lleve pan o arroz inflado para las aves y tenga en cuenta que encontrará multitudes, vendedores insistentes de paseos en barca y un tramo del río Yamuna nada glamuroso.'
@@ -38,7 +38,7 @@ El tráfico cerca de la terminal de autobuses ISBT de Kashmere Gate puede ser de
 
 El gran atractivo es el espectáculo de las gaviotas, que se disfruta mejor desde un ángulo bajo, justo a la orilla del agua.
 
-Puede traer su propio pan o comprarlo en los puestos que bordean el acceso; los vendedores también alquilan prismáticos y ofrecen breves paseos en barca para ver las bandadas más de cerca. Más allá de las aves:
+Puede traer su propio pan o comprarlo en los puestos que bordean el acceso; los vendedores también ofrecen breves paseos en barca para ver las bandadas más de cerca. Más allá de las aves:
 
 - Observe las ceremonias de aarti que oficial los sacerdotes en los escalones
 - Contemple con respeto y a cierta distancia los rituales religiosos y los ritos vinculados a cremaciones que tienen lugar aquí

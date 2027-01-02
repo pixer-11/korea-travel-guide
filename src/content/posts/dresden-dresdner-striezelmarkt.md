@@ -48,10 +48,10 @@ faq:
     a: A deposit (Pfand) is added to your first drink. Return the mug to a participating stall to get it back, or keep it as a souvenir. Prices are posted on each stall.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-03'
 ---
 
-A wooden pyramid taller than the houses around it turns slowly over the Altmarkt. Carved figures ride each tier, and the whole thing is driven by the rising warmth of candles, in the old Erzgebirge style. Below it, rows of timber huts with pitched roofs fill the square. This is the Dresdner Striezelmarkt, and it has been held here since 1434.
+A wooden step pyramid more than 14 metres tall turns slowly over the Altmarkt. Carved figures ride each tier, as on the small candle-driven pyramids of the Erzgebirge it is modelled on. Below it, rows of timber huts with pitched roofs fill the square. This is the Dresdner Striezelmarkt, and it has been held here since 1434.
 
 ## A market named after a loaf
 

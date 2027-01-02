@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cardiff-national-museum-cardiff
-srcHash: '7c9f3191a1bc'
+srcHash: '0b47444471b6'
 title: 'Museo Nacional de Cardiff: guía de viaje (4.6★)'
 description: El Museo Nacional de Cardiff (National Museum Cardiff) se levanta en Cathays Park, el centro cívico de la ciudad, junto al Ayuntamiento y a pocos pasos al norte del castillo de Cardiff. La entrada general es gratuita. Con una valoración de 4.6★ (10,810 reseñas), reunimos aquí opiniones de los visitantes, horarios y consejos.
 quickAnswer: 'El Museo Nacional de Cardiff (National Museum Cardiff) se levanta en Cathays Park, el centro cívico de la ciudad, junto al Ayuntamiento y a pocos pasos al norte del castillo de Cardiff. La entrada general es gratuita. Conviene reservarle entre dos y tres horas: en la planta superior aguardan los cuadros impresionistas y, en la inferior, las salas de historia natural de la Evolución de Gales. Abre de martes a domingo a las 10am y cierra a las 5pm, o a las 4pm en invierno. Cierra los lunes, salvo los festivos oficiales.'
@@ -18,7 +18,7 @@ faq:
     a: Justo al lado están el Ayuntamiento y los jardines Gorsedd. Detrás, en los jardines Alexandra, se alza el Monumento Nacional a los Caídos de Gales, y a poca distancia hacia el sur se encuentran el castillo de Cardiff y el parque Bute.
 ---
 
-Al cruzar el césped que hay frente al Ayuntamiento (City Hall), verá el museo a la derecha del Ayuntamiento. Ambos edificios comparten la misma piedra clara de Portland. El museo luce un pórtico de columnas y una cúpula de cobre verdoso. Los dos se concibieron para formar pareja, y juntos componen el centro cívico eduardiano que Cardiff levantó en su época de mayor riqueza.
+Al cruzar el césped que hay frente al Ayuntamiento (City Hall), verá el museo a la derecha del Ayuntamiento. Ambos edificios comparten la misma piedra clara de Portland. El museo luce un pórtico de columnas y una cúpula gris. Los dos se concibieron para formar pareja, y juntos componen el centro cívico eduardiano que Cardiff levantó en su época de mayor riqueza.
 
 ## Un palacio para Gales en Cathays Park
 

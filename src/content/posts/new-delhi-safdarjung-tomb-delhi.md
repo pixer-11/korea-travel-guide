@@ -63,14 +63,14 @@ faq:
     a: Lodhi Garden and Humayun's Tomb are both a short drive away and pair well with a visit here.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-03'
 ---
 
 ## Why go
 
 Safdarjung Tomb is the last great Mughal garden-tomb built in Delhi, raised in the 1750s for Safdarjung, the powerful viceroy of Awadh. It's smaller and far less crowded than Humayun's Tomb, but the bones of the same architectural idea are here: a charbagh garden split into four quarters, water channels, and a domed mausoleum on a raised platform.
 
-Walk through the main gateway and the noise of the surrounding traffic drops away almost immediately. Rows of palm and ashoka trees line the paths, and the ochre-and-cream sandstone facade catches a warm glow in the early morning light.
+Walk through the main gateway and the noise of the surrounding traffic drops away almost immediately. Rows of palm and ashoka trees line the paths, and the red-and-buff sandstone facade catches a warm glow in the early morning light.
 
 ## What you'll see
 

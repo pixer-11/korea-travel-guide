@@ -63,12 +63,12 @@ faq:
     a: Louvre Abu Dhabi is a few minutes away by road and pairs naturally with a Manarat visit, as does Saadiyat's public beach for afterward.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-03'
 ---
 
 ## Why Manarat Al Saadiyat matters
 
-Before you even reach Louvre Abu Dhabi, this low white building hosts much of the island's changing arts programme. "Manarat" means "place of light" in Arabic, and the name fits. The galleries are washed in the kind of even, diffused daylight architects design entire buildings around.
+Before you even reach Louvre Abu Dhabi, this low building hosts much of the island's changing arts programme. "Manarat" means "place of light" in Arabic, and the name fits. The galleries are washed in the kind of even, diffused daylight architects design entire buildings around.
 
 It's less a single museum than an exhibition and community arts centre. Walk in and you'll find whatever exhibition happens to be running in its galleries.
 

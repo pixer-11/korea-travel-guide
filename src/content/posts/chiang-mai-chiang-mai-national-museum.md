@@ -51,12 +51,12 @@ faq:
     a: No, it's not typically busy enough to require booking. Bring cash for the entrance fee and check current hours and pricing before you go, as these can change.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-03'
 ---
 
 ## Why go
 
-You come to the Chiang Mai National Museum not for a quick photo but to actually understand what you've been looking at all over the old city, the naga finials, the stucco lotus buds on temple gables, the seated Buddhas with that distinctive Lanna curve to the shoulders. The building itself signals this intent before you're even through the door: a white, multi-tiered roofline in traditional northern Thai style, deliberately built to echo the region's temple architecture rather than look like a colonial-era hall of artifacts.
+You come to the Chiang Mai National Museum not for a quick photo but to actually understand what you've been looking at all over the old city, the naga finials, the stucco lotus buds on temple gables, the seated Buddhas with that distinctive Lanna curve to the shoulders. The building itself signals this intent before you're even through the door: a multi-tiered roof in traditional northern Thai style, deliberately built to echo the region's temple architecture rather than look like a colonial-era hall of artifacts.
 
 Inside, the collection moves chronologically through the art, history, and culture of northern Thailand, and by the time you exit you'll recognize Lanna-style Buddha imagery on sight for the rest of your trip.
 

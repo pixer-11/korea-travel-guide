@@ -46,14 +46,14 @@ faq:
   - q: What are the opening hours?
     a: The temple is open daily from 8am to 4:30pm, with no weekly closing day.
   - q: How do I get there by metro?
-    a: Take Line 1 to Ximenkou Station, then walk about 10 minutes east along Liurong Lu to the temple's white outer wall.
+    a: Take Line 1 to Ximenkou Station, then walk about 10 minutes east along Liurong Lu to the temple's outer wall.
   - q: Is this a hidden gem or crowded tourist spot?
     a: It's considered under-the-radar compared to sights like Chen Clan Ancestral Hall, so it's usually much quieter, even on weekends.
   - q: What's nearby to combine with this visit?
     a: Guangxiao Temple is a 10-15 minute walk away, and the Chen Clan Ancestral Hall is a short taxi ride further west.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-02'
+updatedDate: '2027-01-03'
 ---
 
 ## Why go
@@ -66,7 +66,7 @@ The centerpiece is the Flower Pagoda, a nine-story octagonal tower that actually
 
 The temple sits at 87 Liu Rong Lu in Yuexiu District, Guangzhou's old core. The nearest metro stop is Ximenkou Station on Line 1, about a 10-minute walk west of the temple.
 
-From there, follow Liurong Lu and watch for the temple's white outer wall and the pagoda's spire poking above the rooftops. It's an easy add-on to a morning that also takes in Guangxiao Temple and the Chen Clan Ancestral Hall, both within a short taxi ride.
+From there, follow Liurong Lu and watch for the temple's outer wall and the pagoda's spire poking above the rooftops. It's an easy add-on to a morning that also takes in Guangxiao Temple and the Chen Clan Ancestral Hall, both within a short taxi ride.
 
 ## What to see
 

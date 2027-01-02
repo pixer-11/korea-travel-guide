@@ -76,7 +76,7 @@ faq:
     a: The staircase is steep and uneven with no shortcut, so wear shoes with good grip and bring water, especially in warmer months.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-03'
 ---
 
 ## Why go
@@ -99,7 +99,7 @@ There's no cable car or shortcut here. The final approach is a steep, uneven sta
 
 The main temple hall houses around 12,800 miniature Buddha figures stacked floor to ceiling in glass-fronted shelves, which is where the "Ten Thousand Buddhas" name actually comes from. The gilded figures catch whatever light filters through the hall's windows, and the air smells faintly of incense and old wood.
 
-Beyond the main hall, a nine-story pink pagoda rises above the complex, a favorite photo spot, and one of the few structures here you can see from down in Sha Tin town. Further up the hillside you'll find smaller shrines, a pavilion dedicated to the temple's founder and views back over the New Territories rooftops and the Shing Mun River.
+Beyond the main hall, a nine-story red pagoda rises above the complex, a favorite photo spot, and one of the few structures here you can see from down in Sha Tin town. Further up the hillside you'll find smaller shrines, a pavilion dedicated to the temple's founder and views back over the New Territories rooftops and the Shing Mun River.
 
 Give yourself a full hour once you're at the top to wander the terraces properly, on top of the climb up and down.
 
