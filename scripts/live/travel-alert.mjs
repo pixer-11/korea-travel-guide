@@ -4,12 +4,13 @@
 //
 // Pages: the country's own four, a city, its itinerary when there is one, a guide still
 // worth a trip (strip) and an event already over (no strip). Never on another place's
-// page, and never a "good this month" pill on the home page.
+// page, and never a "good this month" pill on the home page. On the country's own page
+// the safety paragraph stands open, and the when-to-go table gives the place no verdict.
 // Run: node scripts/live/travel-alert.mjs [base]
 import fs from 'node:fs';
 import path from 'node:path';
 import { BASE, ROOT, verdict } from './lib.mjs';
-import { travelAlertText, warnedCountries } from '../../src/lib/travel-alert.mjs';
+import { travelAlertTag, travelAlertText, warnedCountries } from '../../src/lib/travel-alert.mjs';
 import { slugify } from '../lib/slugify.mjs';
 
 const json = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
@@ -46,11 +47,13 @@ async function look(lang, p, want, place) {
 
 const warned = [...warnedCountries(data)];
 const jobs = [];
+const ids = []; // every guide of a warned place, for the home page's picks
 for (const name of warned) {
   const c = countries.find((x) => x.name === name);
   const mine = fs.readdirSync(path.join(ROOT, 'src/content/posts')).filter((f) => f.endsWith('.md'))
     .map((f) => ({ id: f.slice(0, -3), h: head('src/content/posts', f) }))
     .filter((p) => val(p.h, 'country') === name && val(p.h, 'draft') !== 'true' && val(p.h, 'pubDate').slice(0, 10) < weekAgo);
+  ids.push(...mine.map((p) => p.id));
   const isEvent = (p) => val(p.h, 'category') === 'event';
   const endOf = (p) => (val(p.h, 'eventEndDate') || val(p.h, 'eventStartDate')).slice(0, 10);
   const guide = mine.filter((p) => !isEvent(p));
@@ -67,14 +70,28 @@ for (const name of warned) {
 // Somewhere else: no strip.
 const calm = countries.find((c) => c.active !== false && !warned.includes(c.name));
 for (const lang of LANGS) for (const p of [`essentials/${calm.slug}`, `destinations/${calm.slug}`]) jobs.push([lang, p, false, calm.name]);
-for (const lang of LANGS) jobs.push([lang, '', false, 'home']);
+for (const lang of LANGS) jobs.push([lang, '', false, 'home'], [lang, 'tools/when-to-go', false, 'table']);
 
 let i = 0;
 await Promise.all(Array.from({ length: 6 }, async () => {
   while (i < jobs.length) {
     const [lang, p, want, place] = jobs[i++];
     const html = await look(lang, p, want, place);
-    if (p !== '' || !html) continue;
+    if (!html) continue;
+    if (p.startsWith('essentials/') && /<details class="ess-more"[^>]*\sopen\b/.test(html) !== want) fails.push(`${url(lang, p)} — 안전 문단이 ${want ? '접혀 있다' : '경보도 없는데 펼쳐져 있다'}`);
+    if (p === 'tools/when-to-go') {
+      for (const name of warned) {
+        const c = countries.find((x) => x.name === name);
+        const row = html.split('<section class="wtgi-row').find((r) => new RegExp(`/tools/when-to-go/${c.slug}/?"`).test(r));
+        if (!row?.includes(travelAlertTag(lang))) fails.push(`${url(lang, p)} — ${name} 줄에 경보 표시가 없다`);
+        else if (/\bb-(good|fine|fair|harsh)\b/.test(row)) fails.push(`${url(lang, p)} — ${name} 에 아직 "가기 좋음" 판정이 있다`);
+      }
+      continue;
+    }
+    if (p !== '') continue;
+    const picks = html.slice(html.indexOf('sec-monthly')).split('</section>')[0];
+    const sent = ids.filter((id) => picks.includes(`/posts/${id}/`));
+    if (sent.length) fails.push(`${url(lang, '')} — 홈의 이달 행사가 경보가 걸린 곳을 권한다: ${sent.join(', ')}`);
     const pills = html.slice(html.indexOf('data-month-pills'), html.indexOf('hv3-foot'));
     for (const name of warned) if (pills.includes(`data-slug="${countries.find((x) => x.name === name).slug}"`)) fails.push(`${url(lang, '')} — 홈이 ${name} 을 이달의 여행지로 권한다`);
   }

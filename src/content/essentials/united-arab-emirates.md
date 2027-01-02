@@ -40,7 +40,7 @@ The best window is winter, specifically November through March, when daytime tem
 
 May, September and October form a shoulder season: hot days, balmy nights, thinner crowds, and sea temperatures warm enough for comfortable beach time. Summer (June to August) is the low season and genuinely hot, often exceeding 45°C (113°F) with heavy humidity; it suits budget travellers happy to spend days in air-conditioned malls and museums and take advantage of steep hotel discounts.
 
-One planning note: Ramadan is a lunar observance that shifts roughly eleven days earlier each year, and during it restaurant hours, alcohol service and public daytime behaviour norms change somewhat, though the country remains fully open to tourists. Confirm the current Ramadan dates before you travel.
+One planning note: Ramadan is a lunar observance that shifts roughly eleven days earlier each year, and during it restaurant hours, alcohol service and public daytime behaviour norms change somewhat. Confirm the current Ramadan dates before you travel.
 
 ## Emergencies & safety
 

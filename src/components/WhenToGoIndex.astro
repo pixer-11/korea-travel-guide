@@ -12,6 +12,8 @@ import { getCollection } from 'astro:content';
 import { heroOf, TOOL_OG } from '../lib/toolOgPhoto.mjs';
 import { repHeroPool, tileSize } from '../lib/repImage';
 import { buildToday } from '../lib/buildDay.mjs';
+import travelAlerts from '../../data/travel-alerts.json';
+import { travelAlertTag, warnedCountries } from '../lib/travel-alert.mjs';
 
 // The grid every country-month page links back to. Its job is to be the one page
 // a crawler can reach every one of the 204 from, and to let a reader who knows
@@ -79,12 +81,18 @@ const photoOf = (country: string, i: number) => {
   return pool.length ? tileSize(pool[(day + i) % pool.length]) : '';
 };
 
-// Precomputed once per row, not per chip.
+// Precomputed once per row, not per chip. A place under a whole-country travel warning
+// keeps its temperatures and loses the verdicts: it is never counted as a good place to
+// go, never brought to the top, and says why.
+const warnedSet = warnedCountries(travelAlerts as any);
 const rows = countries.map((c, i) => {
-  const comfort = c.climate ? monthComfort(c.climate) : null;
-  const best = c.climate ? bestMonth(c.climate) : null;
+  const warned = warnedSet.has(c.country);
+  const grades = c.climate ? monthComfort(c.climate) : null;
+  const comfort = warned ? grades?.map((x) => ({ ...x, band: 'none' })) : grades;
+  const best = c.climate && !warned ? bestMonth(c.climate) : null;
   return {
     ...c,
+    warned,
     photo: photoOf(c.country, i),
     byMonth: new Map((comfort ?? []).map((x) => [x.m, x])),
     best,
@@ -164,6 +172,7 @@ const jsonLd = {
                 : <span class="wtgi-photo" aria-hidden="true"></span>}
               <span class="who-text">
                 <h2>{localizePlace(c.country, lang)}</h2>
+                {c.warned && <span class="meta warn">{travelAlertTag(lang)}</span>}
                 {c.climateCity && <span class="meta">{fill('wtg.idxBasis', { city: localizePlace(c.climateCity, lang) })}</span>}
               </span>
             </a>
@@ -337,6 +346,7 @@ const jsonLd = {
   .who:hover h2 { color: var(--accent-text); }
   .wtgi-photo { flex: none; display: block; width: 72px; height: 52px; border-radius: 9px; object-fit: cover; background: var(--surface-2); }
   .meta { display: block; font-size: 0.8125rem; line-height: 1.4; color: var(--muted); }
+  .meta.warn { color: var(--accent-text); font-weight: 700; }
 
   /* Neighbouring months of one grade run together as one bar: the shape of a
      country's year is read before any number is. The colours are .b-* in global.css. */

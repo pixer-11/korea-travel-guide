@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: united-arab-emirates
-srcHash: 86a3fc424a1f
+srcHash: 0c6936472846
 title: 'Emiratos Árabes Unidos: información esencial para viajar (visado, transporte y más)'
 description: 'Lo que debe saber antes de viajar a los Emiratos Árabes Unidos: visado y requisitos de entrada vigentes, cómo moverse, dinero, mejor época para viajar y números de emergencia, con fuentes oficiales.'
 ---
@@ -40,7 +40,7 @@ La mejor ventana es el invierno, concretamente de noviembre a marzo, cuando las 
 
 Mayo, septiembre y octubre forman una temporada intermedia: días calurosos, noches templadas, menos aglomeraciones y temperaturas del mar lo bastante cálidas como para disfrutar cómodamente de la playa. El verano (de junio a agosto) es la temporada baja y resulta realmente caluroso, con temperaturas que a menudo superan los 45 °C (113 °F) y mucha humedad; es adecuado para viajeros con presupuesto ajustado, dispuestos a pasar los días en centros comerciales y museos climatizados, y a aprovechar descuentos hoteleros considerables.
 
-Una nota de planificación: el Ramadán es una observancia lunar que se adelanta aproximadamente once días cada año, y durante este periodo los horarios de los restaurantes, el servicio de alcohol y las normas de comportamiento público durante el día cambian en cierta medida, aunque el país sigue completamente abierto a los turistas. Conviene confirmar las fechas vigentes del Ramadán antes de viajar.
+Una nota de planificación: el Ramadán es una observancia lunar que se adelanta aproximadamente once días cada año, y durante este periodo los horarios de los restaurantes, el servicio de alcohol y las normas de comportamiento público durante el día cambian en cierta medida. Conviene confirmar las fechas vigentes del Ramadán antes de viajar.
 
 ## Emergencias y seguridad
 

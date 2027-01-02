@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { ALERT_LEVELS, travelAlertFor, travelAlertText, warnedCountries } from './travel-alert.mjs';
+import { ALERT_LEVELS, travelAlertFor, travelAlertTag, travelAlertText, warnedCountries } from './travel-alert.mjs';
 
 const data = { alerts: { 'United Arab Emirates': { level: 'all-but-essential', asOf: '2027-01-02', source: 'https://www.gov.uk/foreign-travel-advice/united-arab-emirates' } } };
 
@@ -19,6 +19,8 @@ test('all five languages say who warns, since when, and to look at home too', ()
     assert.ok(x.label.endsWith('PLACE'), `${lang} label: ${x.label}`);
     assert.ok(x.body.includes('DATE') && !/[{}]|undefined/.test(x.label + x.body + x.link), `${lang} ${level}: ${x.body}`);
     assert.match(x.body, /UK|영국|英国|británico/);
+    // The same words stand alone in a list that already names the place.
+    assert.ok(travelAlertTag(lang).length > 3 && x.label.startsWith(travelAlertTag(lang)) && !/PLACE|[:：{}]/.test(travelAlertTag(lang)), travelAlertTag(lang));
     // Hong Kong, Macau and Taiwan can carry this line: it never says "country".
     assert.doesNotMatch(x.label + x.body, /\bcountry\b|나라 전체|이 나라|この国|país|该国|这个国家/);
   }

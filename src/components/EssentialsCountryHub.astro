@@ -21,6 +21,8 @@ import { articlePhoto } from '../lib/wikimediaThumb.mjs';
 import ogMirror from '../../data/og-mirror.json';
 import PhoneSource from './PhoneSource.astro';
 import { bodyHash } from '../../scripts/lib/essentials-facts.mjs';
+import travelAlerts from '../../data/travel-alerts.json';
+import { travelAlertFor, travelAlertTag } from '../lib/travel-alert.mjs';
 import { storageCitiesOf, radicalStorageUrl } from '../lib/radical-storage.mjs';
 import { essTopicStrings } from '../i18n/essentials-topic-strings';
 
@@ -240,6 +242,10 @@ const toc = [
   { id: 'ess-sources', label: sec.sources?.heading ?? '', show: structured && !!sec.sources },
 ].filter((x) => x.show);
 // Both link into sections that exist only on a structured page.
+// Under a whole-country travel warning the safety paragraph is what the reader came for:
+// it stands open, and the warning leads the row of short notes.
+const warned = Boolean(travelAlertFor(travelAlerts as any, d.country));
+const safetyChips: string[] = [...(warned ? [travelAlertTag(lang)] : []), ...(F?.emergency?.chips ?? [])];
 const emergencyTop = structured ? (F?.emergency?.numbers?.[0] ?? null) : null;
 const cityTone = ['tone-green', 'tone-brown', 'tone-sand'];
 ---
@@ -519,8 +525,8 @@ const cityTone = ['tone-green', 'tone-brown', 'tone-sand'];
                       </div>
                     ))}
                   </div>
-                  {F.emergency.chips?.length > 0 && <p class="ess-chiprow">{F.emergency.chips.map((c: string) => <span>{c}</span>)}</p>}
-                  <details class="ess-more"><summary>{t('ess.readMore')}</summary><div class="prose" set:html={sec.emergency?.html} /></details>
+                  {safetyChips.length > 0 && <p class="ess-chiprow">{safetyChips.map((c) => <span>{c}</span>)}</p>}
+                  <details class="ess-more" open={warned}><summary>{t('ess.readMore')}</summary><div class="prose" set:html={sec.emergency?.html} /></details>
                 </>
               ) : <div class="prose" set:html={sec.emergency?.html} />}
             </section>

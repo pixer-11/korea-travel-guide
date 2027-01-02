@@ -59,6 +59,9 @@ const TEXT = {
   },
 };
 
+/** The label on its own, for a list that already names the place. */
+export const travelAlertTag = (lang) => (TEXT[lang] ?? TEXT.en).label.split(/[:：]/)[0];
+
 /** @returns {{label: string, body: string, link: string}} */
 export function travelAlertText({ level, place, date, lang }) {
   const s = TEXT[lang] ?? TEXT.en;

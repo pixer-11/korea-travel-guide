@@ -139,9 +139,12 @@ const guidesLabel = (n: number) => (n === 1 ? H('cGuidesOne') : H('cGuides', { n
 // tile is now a real place with its guide one click away: the same 640px
 // thumbnails (wallFor finds the one build-wall.mjs made for a hero URL), drawn
 // round-robin across countries so the wall shows the world rather than the
-// country with the most posts, reshuffled daily.
+// country with the most posts, reshuffled daily. Places under a whole-country travel
+// warning sit out here, in the month pills and in this month's picks.
+const warned = warnedCountries(travelAlerts);
 const wallPool = posts.filter(
   (p) =>
+    !warned.has(countryOf(p)) &&
     (p.data.category === 'attraction' || (p.data.heroImage?.url || '').includes('/venue-photos/')) &&
     p.data.heroImage?.url && !p.data.heroImage.url.includes('placeholder') &&
     wallFor(p.data.heroImage.url),
@@ -174,7 +177,6 @@ const itinFor = (c: any) => {
     .sort((a, b) => a.data.days - b.data.days || (cityGuides.get(b.data.city) ?? 0) - (cityGuides.get(a.data.city) ?? 0))[0];
   return it ? { href: P(`/itinerary/${it.id}/`), city: localizePlace(it.data.city, lang) } : null;
 };
-const warned = warnedCountries(travelAlerts);
 const pickCountries = live.map((c) => {
   const f = factsBy[c.name];
   const monthly = bandString(f?.climate);
@@ -270,6 +272,7 @@ function picksFor(anchor: Date, n = PICKS * 2) {
   const pool = posts.filter((p) => {
     if (p.data.category !== 'event' || !p.data.eventStartDate) return false;
     if (lang === 'ko' && countryOf(p) === 'South Korea') return false;
+    if (warned.has(countryOf(p))) return false;
     if (!p.data.heroImage?.url || p.data.heroImage.url.includes('placeholder')) return false;
     const s = new Date(p.data.eventStartDate as any);
     const e = new Date((p.data.eventEndDate ?? p.data.eventStartDate) as any);
