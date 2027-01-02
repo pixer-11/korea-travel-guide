@@ -13289,6 +13289,12 @@
   "reason": "patrol replace: Gyukatsu (breaded beef cutlet) plated beautifully on black s",
   "at": "2026-11-06T00:30:49.584Z"
  },
+ "fukuoka-ichiran-original-shop-and-headquarters\u0001https://fastly.4sqi.net/img/general/original/442034643_VA96VrzALacS3VS09J_5iNHQwaFcZV-NEkBZhFbEBgU.jpg": {
+  "slug": "fukuoka-ichiran-original-shop-and-headquarters",
+  "verdict": "MATCH",
+  "reason": "publish gate: Exterior storefront with signage, representative of Ichiran shop",
+  "at": "2027-01-02T07:25:27.229Z"
+ },
  "fukuoka-kushida-shrine\u0001https://fastly.4sqi.net/img/general/original/12766832_IcMEAA5hml2B6teo3DEQXdkEb9Ajqd-4GIqI62NAe5A.jpg": {
   "slug": "fukuoka-kushida-shrine",
   "verdict": "MATCH",
@@ -43266,6 +43272,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Visible watermark overlaid on photo",
   "at": "2026-12-13T21:31:02.054Z"
+ },
+ "sydney-koi-dessert-bar\u0001https://fastly.4sqi.net/img/general/original/510500282_R41mvcltABCZAhGwtjigrO2YDDpueFfjgJ_hzRCn7xo.jpg": {
+  "slug": "sydney-koi-dessert-bar",
+  "verdict": "MATCH",
+  "reason": "publish gate: Exterior sign of KOI Dessert Bar storefront",
+  "at": "2027-01-02T07:25:27.299Z"
  },
  "sydney-mamamoo-4ward-world-tour\u0001https://upload.wikimedia.org/wikipedia/commons/f/f2/20230403_MAMAMOO%2B_%28%EB%A7%88%EB%A7%88%EB%AC%B4%2B%29.jpg": {
   "slug": "sydney-mamamoo-4ward-world-tour",

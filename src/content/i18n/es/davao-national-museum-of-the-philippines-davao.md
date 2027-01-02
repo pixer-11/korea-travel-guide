@@ -26,7 +26,7 @@ Precisamente ahí reside su encanto. Quienes lo descubren lo valoran muchísimo,
 
 Es una sede regional del Museo Nacional y ocupa un edificio de seis plantas inspirado en el durián, la fruta por la que se conoce a Davao. El Museo Nacional tiene las cuatro primeras plantas, y el museo de la ciudad, el Museo Dabawenyo, la quinta. Las sedes regionales suelen centrarse en la historia de su propio territorio. En Davao, eso significa Mindanao: su tierra, su mar y los numerosos pueblos indígenas cuyas tierras ancestrales rodean la ciudad.
 
-Empiece en la primera planta con *Davao Industries*, un lienzo de 40 pies del pintor Victorio Edades. La segunda planta está dedicada al paisaje y la fauna de la región, con un águila filipina entre las piezas expuestas. La tercera muestra objetos de la vida cotidiana y los rituales de los pueblos indígenas de Mindanao, y la cuarta, sus textiles. Las exposiciones van cambiando, así que tome este recorrido como una guía y no como una lista cerrada, y lea con calma los textos de las paredes.
+Empiece en la primera planta con *Davao Industries*, un lienzo de 12 metros del pintor Victorio Edades. La segunda planta está dedicada al paisaje y la fauna de la región, con un águila filipina entre las piezas expuestas. La tercera muestra objetos de la vida cotidiana y los rituales de los pueblos indígenas de Mindanao, y la cuarta, sus textiles. Las exposiciones van cambiando, así que tome este recorrido como una guía y no como una lista cerrada, y lea con calma los textos de las paredes.
 
 Reserve una o dos horas. Es tiempo suficiente para verlo todo sin prisas y dejar libre la tarde para seguir recorriendo Poblacion.
 

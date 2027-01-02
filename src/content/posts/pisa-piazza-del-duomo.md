@@ -42,6 +42,13 @@ place:
     - 'Friday: Open 24 hours'
     - 'Saturday: Open 24 hours'
     - 'Sunday: Open 24 hours'
+  busyness:
+    updated: '2027-01-02'
+    weekdayQuiet: [7, 20, 21, 22]
+    weekdayBusy: [10, 11, 12, 13, 14, 15, 16, 17]
+    weekendQuiet: [7, 21, 22]
+    weekendBusy: [10, 11, 12, 13, 14, 15, 16, 17, 18]
+    venueId: 'ven_7345353136434d7538486d5249523152653661747133694a496843'
 tags:
   - pisa
   - old quarter

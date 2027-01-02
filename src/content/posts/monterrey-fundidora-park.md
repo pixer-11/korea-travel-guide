@@ -39,6 +39,12 @@ place:
     - 'Friday: 6:00 AM – 10:00 PM'
     - 'Saturday: 6:00 AM – 10:00 PM'
     - 'Sunday: 6:00 AM – 10:00 PM'
+  busyness:
+    updated: '2027-01-02'
+    weekdayQuiet: [7, 8, 9]
+    weekendQuiet: [7, 8, 9]
+    weekendBusy: [12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+    venueId: 'ven_73786555667767446e4b7152596f595647325f6d5131674a496843'
 tags:
   - monterrey
   - top attraction

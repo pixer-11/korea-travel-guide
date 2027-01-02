@@ -8,7 +8,9 @@ Tokyo, Japan — 25 qualifying post(s), variants: 3, 5
   = Tokyo 5d — unchanged, skipping
 
 Bangkok, Thailand — 28 qualifying post(s), variants: 3, 5
-  = Bangkok 3d — unchanged, skipping
+  ↻ Bangkok 3d — the way between two stops changed, regenerating
+  ~ Bangkok 3d — same plan, keeping its text
+  ✅ Bangkok 3d — updated
   = Bangkok 5d — unchanged, skipping
 
 Bali, Indonesia — 16 qualifying post(s), variants: 3
@@ -83,6 +85,9 @@ New Orleans, United States — 17 qualifying post(s), variants: 3
 New York, United States — 19 qualifying post(s), variants: 3
   = New York 3d — unchanged, skipping
 
+Okinawa, Japan — 12 qualifying post(s), variants: 3
+  = Okinawa 3d — unchanged, skipping
+
 Paris, France — 19 qualifying post(s), variants: 3
   = Paris 3d — unchanged, skipping
 
@@ -96,18 +101,11 @@ Singapore, Singapore — 93 qualifying post(s), variants: 3, 5
 Taipei, Taiwan — 20 qualifying post(s), variants: 3
   = Taipei 3d — unchanged, skipping
 
+Toronto, Canada — 12 qualifying post(s), variants: 3
+  = Toronto 3d — unchanged, skipping
+
 Ulaanbaatar, Mongolia — 14 qualifying post(s), variants: 3
   = Ulaanbaatar 3d — unchanged, skipping
-
-Okinawa, Japan — 12 qualifying post(s), variants: 3
-  ⚠ Okinawa 3d — validator found 1 prose-fixable issue(s); correcting once
-    · DURATION-CONTRADICTION: okinawa-3-days.md — day 3 stop "okinawa-southeast-botanical-gardens" why says "half-day" (~240 min) but dwellMin is 150
-NEW_ITINERARY: Okinawa 3d
-
-Toronto, Canada — 12 qualifying post(s), variants: 3
-  ⚠ Toronto 3d — validator found 1 prose-fixable issue(s); correcting once
-    · STOP-COUNT-CLAIM: toronto-3-days.md — faq[0].a claims "three stops" but per-day stop counts are [4, 3, 3]
-NEW_ITINERARY: Toronto 3d
 SKIP new city "Abu Dhabi" — weekly new-city cap (2/7d) reached
 SKIP new city "Almaty" — weekly new-city cap (2/7d) reached
 SKIP new city "Glasgow" — weekly new-city cap (2/7d) reached

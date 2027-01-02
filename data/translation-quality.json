@@ -22820,11 +22820,11 @@
   "at": "2026-12-27T20:22:30.269Z"
  },
  "zh/cameron-highlands-cactus-valley": {
-  "hash": "de38d9ed24a1",
+  "hash": "c2ef2d005b55",
   "score": 1,
   "registerBreak": false,
-  "worst": "",
-  "at": "2026-12-27T20:22:30.269Z"
+  "worst": "给自己留出大约45分钟到1小时的时间，才能好好逛一遍。",
+  "at": "2027-01-02T07:28:29.044Z"
  },
  "zh/cameron-highlands-mossy-forest": {
   "hash": "0df28ac014ac",
@@ -25263,11 +25263,11 @@
   "at": "2026-08-15T04:02:11.763Z"
  },
  "zh/lyon-jardin-des-curiosites": {
-  "hash": "0a4198b11f0e",
+  "hash": "e70fbd3ee25d",
   "score": 1,
   "registerBreak": false,
-  "worst": "",
-  "at": "2026-12-27T17:00:47.783Z"
+  "worst": "如果想让花园显得更清静一些，建议选工作日的上午前来。",
+  "at": "2027-01-02T07:28:36.595Z"
  },
  "zh/lyon-les-grands-buffets-lyonnais": {
   "hash": "e0f7ec453c59",
@@ -25935,7 +25935,7 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/new-orleans-mardi-gras-world": {
-  "hash": "f9213769996a",
+  "hash": "9e21c25badbf",
   "score": 1,
   "registerBreak": false,
   "worst": "你不必非得在嘉年华(Carnival)季节到访新奥尔良,才能真正理解狂欢节(Mardi Gras)是什么样子——只要走进",
@@ -27685,7 +27685,7 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "zh/taiping-bukit-larut": {
-  "hash": "def355b2384e",
+  "hash": "427ad33a40df",
   "score": 1,
   "registerBreak": false,
   "worst": "由于发车依赖拼车时间表,如果只逛了二十分钟就急着下山,往往意味着要为下一趟有空位的班车长时间等候。",
@@ -41293,11 +41293,11 @@
   "at": "2026-11-27T07:52:43.344Z"
  },
  "es/davao-national-museum-of-the-philippines-davao": {
-  "hash": "084466768924",
+  "hash": "8bf681d2eb43",
   "score": 1,
   "registerBreak": false,
-  "worst": "Al tratarse de una sede regional del Museo Nacional, no espere un recinto inmenso, sino un mu",
-  "at": "2026-11-27T07:52:47.706Z"
+  "worst": "Abre de 9am a 5pm los siete días de la semana, lunes incluido.",
+  "at": "2027-01-02T07:28:18.797Z"
  },
  "es/lantau-island-scenic-hill-pavilion": {
   "hash": "8915832af797",
@@ -41314,11 +41314,11 @@
   "at": "2026-11-27T07:52:49.798Z"
  },
  "ja/davao-national-museum-of-the-philippines-davao": {
-  "hash": "a148a128ffc3",
+  "hash": "5bd953934edd",
   "score": 1,
   "registerBreak": false,
-  "worst": "開館時間は今のところシンプルです。",
-  "at": "2026-11-27T07:52:53.796Z"
+  "worst": "国立博物館の地方分館は、その土地の物語を伝えるのが一般的です。ダバオの場合、そのテーマはミンダナオです。",
+  "at": "2027-01-02T07:28:19.960Z"
  },
  "ja/lantau-island-scenic-hill-pavilion": {
   "hash": "0e88c9bb5831",
@@ -41335,11 +41335,11 @@
   "at": "2026-11-27T07:52:58.535Z"
  },
  "ko/davao-national-museum-of-the-philippines-davao": {
-  "hash": "dcf056496da3",
+  "hash": "1fa0a0589874",
   "score": 1,
   "registerBreak": false,
-  "worst": "국립박물관 지역 분관들은 대개 그 지역 자체의 이야기를 들려줍니다.",
-  "at": "2026-11-27T07:52:59.466Z"
+  "worst": "일반적인 방문 패턴을 바탕으로 한 베스트타임(BestTime)의 예측을 보면 흐름이 분명하게 드러납니다.",
+  "at": "2027-01-02T07:28:28.145Z"
  },
  "ko/lantau-island-scenic-hill-pavilion": {
   "hash": "69ece6d358e8",
@@ -41356,11 +41356,11 @@
   "at": "2026-11-27T07:53:04.272Z"
  },
  "zh/davao-national-museum-of-the-philippines-davao": {
-  "hash": "d5215b449013",
+  "hash": "ebc45ea097bc",
   "score": 1,
   "registerBreak": false,
   "worst": "根据常规客流规律，BestTime给出的预测一目了然：",
-  "at": "2026-11-27T07:54:18.210Z"
+  "at": "2027-01-02T07:28:33.538Z"
  },
  "zh/lantau-island-scenic-hill-pavilion": {
   "hash": "4ca5c9c3e414",
@@ -60016,5 +60016,47 @@
   "registerBreak": false,
   "worst": "动手挑拣前先问一声。有些种植户欢迎顾客自己挑选，有些则更愿意帮你装袋。",
   "at": "2027-01-01T07:28:05.701Z"
+ },
+ "es/fukuoka-ichiran-original-shop-and-headquarters": {
+  "hash": "5a6f4bb05ea7",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "es mejor llevar billetes de yenes a mano que confiar en la tarjeta",
+  "at": "2027-01-02T07:28:40.983Z"
+ },
+ "es/sydney-koi-dessert-bar": {
+  "hash": "87fdb746800a",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "El sábado a las 4 p. m. es, con diferencia, cuando más tiempo se pierde esperando.",
+  "at": "2027-01-02T07:28:41.828Z"
+ },
+ "ja/fukuoka-ichiran-original-shop-and-headquarters": {
+  "hash": "986b8cae52e5",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "熱いスープの中で麺は次第にやわらかくなるため、博多の人は最初の麺がのびる前に追加を頼むことがよくあります。",
+  "at": "2027-01-02T07:28:42.776Z"
+ },
+ "ja/sydney-koi-dessert-bar": {
+  "hash": "71c2cd5d8f17",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "メインディッシュのあとに無理やり甘いものを詰め込む人はここにはいません。",
+  "at": "2027-01-02T07:28:43.575Z"
+ },
+ "ko/fukuoka-ichiran-original-shop-and-headquarters": {
+  "hash": "a54872411084",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "이 시간에 먹는 돈코쓰 라멘은 그야말로 후쿠오카다운 아침 식사가 되며, 좌석도 절반쯤 비어 있는 경우가 많습니다.",
+  "at": "2027-01-02T07:28:44.799Z"
+ },
+ "ko/sydney-koi-dessert-bar": {
+  "hash": "ac8ce1656228",
+  "score": 1,
+  "registerBreak": false,
+  "worst": "대기 시간이 가장 긴 때는 토요일 오후 4시입니다. 그 시간만 아니면 어느 때든 낫습니다.",
+  "at": "2027-01-02T07:28:45.705Z"
  }
 }

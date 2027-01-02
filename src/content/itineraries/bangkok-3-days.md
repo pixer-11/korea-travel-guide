@@ -43,7 +43,7 @@ itinerary:
         why: Climb partway up the central prang for a closer look at the porcelain and seashell mosaics. The softer light of late afternoon suits photographs of the river.
         dwellMin: 75
         walkToNext:
-          km: 7.2
+          km: 7.3
           minutes: null
           transit: true
       - slug: bangkok-saladaeng
@@ -112,6 +112,6 @@ itinerary:
     rainSwapSlug: null
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24T19:08:23.311Z'
+updatedDate: '2027-01-02T07:28:49.851Z'
 ---
 

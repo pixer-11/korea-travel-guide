@@ -10,7 +10,7 @@
    "hits": 72
   },
   "park": {
-   "attempts": 155,
+   "attempts": 158,
    "hits": 83
   },
   "viewpoint": {
@@ -22,7 +22,7 @@
    "hits": 41
   },
   "night view": {
-   "attempts": 138,
+   "attempts": 140,
    "hits": 63
   },
   "waterfront": {
@@ -34,15 +34,15 @@
    "hits": 59
   },
   "noodles": {
-   "attempts": 83,
-   "hits": 4
+   "attempts": 84,
+   "hits": 5
   },
   "old quarter": {
-   "attempts": 164,
+   "attempts": 166,
    "hits": 62
   },
   "local market": {
-   "attempts": 150,
+   "attempts": 152,
    "hits": 46
   },
   "bookshop": {
@@ -70,8 +70,8 @@
    "hits": 24
   },
   "bakery": {
-   "attempts": 84,
-   "hits": 7
+   "attempts": 85,
+   "hits": 8
   },
   "bar": {
    "attempts": 66,
@@ -1590,5 +1590,5 @@
    "hits": 1
   }
  },
- "updated": "2027-01-01T07:24:23.626Z"
+ "updated": "2027-01-02T07:25:27.328Z"
 }

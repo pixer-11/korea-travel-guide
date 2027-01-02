@@ -7,7 +7,7 @@ description: 奇趣花园(Jardin des Curiosités)是位于里昂富维耶区(Fou
 quickAnswer: 奇趣花园(Jardin des Curiosités)是里昂富维耶区(Fourvière)山顶的一座小花园(地址:8 Pl. de l'Abbé Larue,69005),可俯瞰索恩河(Saône)与全城屋顶的壮阔景色。花园每天8:00开放，5月至9月22:00关闭，其余月份19:00关闭。无论哪天，8:00–12:00都是最清静的时段。周末从下午1点起会变得热闹起来。建议带上野餐食物，坐在层层叠叠的草坪上，顺路再逛一逛旧里昂(Vieux Lyon)。
 faq:
   - q: 如何前往奇趣花园(Jardin des Curiosités)?
-    a: 可以从旧里昂地铁站(Vieux Lyon metro station,D线)步行穿过老城上山，大约需要15–20分钟的上坡路;也可以从旧里昂站(Vieux Lyon station)搭乘开往圣茹斯特(Saint-Just)的F1缆车,在Minimes–Théâtres Romains站下车,步行约8分钟即到花园。
+    a: 可以从旧里昂地铁站(Vieux Lyon metro station,D线)步行穿过老城上山，大约需要15–20分钟的上坡路;也可以从旧里昂站(Vieux Lyon station)搭乘开往圣茹斯特(Saint-Just)的F1缆车，在Minimes–Théâtres Romains站下车，步行约8分钟即到花园。
   - q: 什么时候去最清静?
     a: 无论工作日还是周末，8:00–12:00都是最清静的时段。周末下午从13:00起人最多，如果想有更宽敞的空间，最好避开这个时段。
   - q: 需要门票吗?
