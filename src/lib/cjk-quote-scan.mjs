@@ -5,9 +5,14 @@
 // nested list and merges two blocks' quotes (Codex, 11-04), so this walks the
 // tags with a stack instead.
 
+import { pairedSingles } from './rehype-cjk-quotes.mjs';
+
 const BLOCK = new Set(['p', 'li', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'td', 'th', 'dt', 'dd', 'figcaption', 'caption', 'summary']);
 const SKIP = new Set(['code', 'pre', 'kbd', 'samp', 'script', 'style']);
-const ENTITY = { '&ldquo;': '“', '&rdquo;': '”', '&#8220;': '“', '&#8221;': '”', '&#x201c;': '“', '&#x201d;': '”' };
+const ENTITY = {
+  '&ldquo;': '“', '&rdquo;': '”', '&#8220;': '“', '&#8221;': '”', '&#x201c;': '“', '&#x201d;': '”',
+  '&lsquo;': '‘', '&rsquo;': '’', '&#8216;': '‘', '&#8217;': '’', '&#x2018;': '‘', '&#x2019;': '’',
+};
 
 /** Every block's own text, in document order. */
 export function blockTexts(html) {
@@ -18,7 +23,7 @@ export function blockTexts(html) {
     const [tok, close, rawName] = m;
     if (!rawName) {
       if (tok.startsWith('<!--') || skip || !stack.length) continue;
-      stack[stack.length - 1].text += tok.replace(/&(ldquo|rdquo|#822[01]|#x201[cd]);/gi, (e) => ENTITY[e.toLowerCase()]);
+      stack[stack.length - 1].text += tok.replace(/&([lr][ds]quo|#82(?:2[01]|1[67])|#x201[cd89]);/gi, (e) => ENTITY[e.toLowerCase()]);
       continue;
     }
     const name = rawName.toLowerCase();
@@ -45,6 +50,20 @@ export function quoteOrderIssues(html) {
     if (marks.every((ch, i) => ch === (i % 2 ? '”' : '“'))) continue;
     const at = text.search(/[“”]/);
     bad.push(text.slice(Math.max(0, at - 6), at + 24));
+  }
+  return { read, bad };
+}
+
+/** Blocks whose single quotes are plainly pairs and do not curl ‘ ’ ‘ ’. */
+export function singleQuoteIssues(html) {
+  let read = 0;
+  const bad = [];
+  for (const text of blockTexts(html)) {
+    const want = pairedSingles(text);
+    if (!want) continue;
+    read += want.length;
+    const wrong = want.find(([at, mark]) => text[at] !== mark);
+    if (wrong) bad.push(text.slice(Math.max(0, wrong[0] - 20), wrong[0] + 8));
   }
   return { read, bad };
 }

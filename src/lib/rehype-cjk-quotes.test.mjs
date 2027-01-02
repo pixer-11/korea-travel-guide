@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import rehypeCjkQuotes from './rehype-cjk-quotes.mjs';
-import { blockTexts, quoteOrderIssues } from './cjk-quote-scan.mjs';
+import { blockTexts, quoteOrderIssues, singleQuoteIssues } from './cjk-quote-scan.mjs';
 
 const text = (value) => ({ type: 'text', value });
 const el = (tagName, children) => ({ type: 'element', tagName, properties: {}, children });
@@ -68,4 +68,32 @@ test('live-check reader: code is skipped, entities are read, a correct page pass
   assert.deepEqual(quoteOrderIssues(html), { read: 4, bad: [] });
   assert.equal(quoteOrderIssues('<p>이를 두고 “빛의 비(rain of light)“라 부릅니다.</p>').bad.length, 1);
   assert.equal(quoteOrderIssues('<p>„Guten Tag)“이라고</p>').bad.length, 0);
+});
+
+const KO = '/repo/src/content/essentials-i18n/ko/united-arab-emirates.md';
+const ko = (...parts) => flat(run(el('root', [el('p', parts.map((x) => (typeof x === 'string' ? text(x) : x)))]), KO));
+
+test('live 2027-01-02: a closing single quote after a bracket, ? or ] came out as an opening one', () => {
+  assert.equal(ko('가장 높은 단계인 4단계 ‘여행 금지(Do Not Travel)‘를 내렸습니다.'), '가장 높은 단계인 4단계 ‘여행 금지(Do Not Travel)’를 내렸습니다.');
+  assert.equal(ko('‘악뮤 [악동들]‘의 첫 공연, ‘출구가 어디예요?‘라고'), '‘악뮤 [악동들]’의 첫 공연, ‘출구가 어디예요?’라고');
+  assert.equal(ko('12월 4일, ’90s Kids’ 유럽 투어'), '12월 4일, ‘90s Kids’ 유럽 투어');
+  const zh = run(el('root', [el('p', [text('TXT的’STEAL THE WIND’世界巡演')])]), ZH);
+  assert.equal(flat(zh), 'TXT的‘STEAL THE WIND’世界巡演');
+});
+
+test('apostrophes are not quotes, and stay as they are beside a pair', () => {
+  assert.equal(ko('‘알바 시장(Mercato d’Alba)‘과 McDonald’s, Travellers’ Hall'), '‘알바 시장(Mercato d’Alba)’과 McDonald’s, Travellers’ Hall');
+  assert.equal(ko('‘축배의 노래(Libiamo ne’ lieti calici)‘입니다.'), '‘축배의 노래(Libiamo ne’ lieti calici)’입니다.');
+  assert.equal(ko('터치앤고(Touch ‘n Go)를 쓰고 ‘바(bar)‘라면'), '터치앤고(Touch ‘n Go)를 쓰고 ‘바(bar)’라면');
+  for (const same of ['만성절(All Saints’) 무렵', '터치앤고(Touch ‘n Go) 카드', '람부 솔로(Rambu Solo’) 장례식', '‘Iolani 궁전과 ‘Iolani 학교']) assert.equal(ko(same), same);
+});
+
+test('a pair split by bold keeps its text, and double quotes beside it are still set right', () => {
+  const tree = run(el('root', [el('p', [text('그는 ‘'), el('strong', [text('라바티 성(Rabati Castle)')]), text('‘을 찾고 “빛의 비(rain)“라 부릅니다.')])]), KO);
+  assert.equal(flat(tree), '그는 ‘라바티 성(Rabati Castle)’을 찾고 “빛의 비(rain)”라 부릅니다.');
+});
+
+test('live-check reader: reversed single quotes are found, apostrophes and right pairs are not', () => {
+  assert.equal(singleQuoteIssues('<p>4단계 ‘여행 금지(Do Not Travel)‘를 내렸습니다.</p>').bad.length, 1);
+  assert.deepEqual(singleQuoteIssues('<p>4단계 &lsquo;여행 금지(Do Not Travel)&rsquo;를</p><li>만성절(All Saints’) 무렵</li>'), { read: 2, bad: [] });
 });

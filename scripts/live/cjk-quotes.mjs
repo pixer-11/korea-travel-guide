@@ -12,11 +12,13 @@
 // (a nested list item counts on its own). Pages that carry quotes in both
 // languages, so one being retired does not fail the run; at least one quote
 // must be read, or the check saw nothing.
+// Since 2027-01-02 single quotes too: ‘여행 금지(Do Not Travel)‘를 stood on 560 Korean
+// paragraphs, because only double quotes were looked at.
 // Fetch only — no browser, no JS, so nothing reaches the analytics.
 //
 // Run: node scripts/live/cjk-quotes.mjs [base]
 import { BASE, verdict, deployLag } from './lib.mjs';
-import { quoteOrderIssues } from '../../src/lib/cjk-quote-scan.mjs';
+import { quoteOrderIssues, singleQuoteIssues } from '../../src/lib/cjk-quote-scan.mjs';
 
 const PAGES = [
   'zh/posts/abu-dhabi-louvre-abu-dhabi/',
@@ -24,19 +26,28 @@ const PAGES = [
   'zh/posts/abu-dhabi-art-house-cafe/',
   'ko/posts/abu-dhabi-louvre-abu-dhabi/',
   'ko/posts/adana-world-rak-festival/',
+  // single quotes after a bracket
+  'ko/posts/alexandria-montaza-palace/',
+  'ko/posts/akhaltsikhe-the-akhaltsikhe-synagogue/',
+  'ko/posts/belfast-cave-hill-country-park/',
 ];
 
 const { lag } = await deployLag();
 let quotesRead = 0;
+let singlesRead = 0;
 for (const path of PAGES) {
   const r = await fetch(`${BASE}/${path}?v=${Date.now()}`, { headers: { 'user-agent': 'Mozilla/5.0 (WanderAtlas live check)' }, redirect: 'manual' });
   if (r.status !== 200) { console.log(`- /${path} ${r.status} (건너뜀)`); continue; }
-  const { read, bad: found } = quoteOrderIssues(await r.text());
-  quotesRead += read;
+  const html = await r.text();
+  const doubles = quoteOrderIssues(html);
+  const singles = singleQuoteIssues(html);
+  quotesRead += doubles.read;
+  singlesRead += singles.read;
+  const found = [...doubles.bad, ...singles.bad];
   const bad = found.length;
   const samples = found.slice(0, 2);
   if (bad && lag) { console.log(`WARN /${path} — 배포 전: 따옴표 순서가 틀린 문단 ${bad}`); continue; }
   verdict(`${bad ? '✗' : '✓'} /${path}${bad ? ` 따옴표 순서가 틀린 문단 ${bad}개 — ${samples.join(' / ')}` : ''}`, bad > 0);
 }
 // Nothing read is not a pass (scripts/audit-checkers.mjs contract).
-if (quotesRead === 0 && !lag) verdict('✗ 따옴표를 하나도 읽지 못했다 — 통과가 아니다', true);
+if ((quotesRead === 0 || singlesRead === 0) && !lag) verdict(`✗ 따옴표를 읽지 못했다(큰 것 ${quotesRead}, 작은 것 ${singlesRead}) — 통과가 아니다`, true);
