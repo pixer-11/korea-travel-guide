@@ -60,10 +60,10 @@ faq:
   - q: What are the opening hours?
     a: The house opens from 10am to 4:15pm from 1 November to 14 April and from 10am to 5:15pm from 15 April to 31 October. It's closed on Mondays from January to March and on Thanksgiving, Christmas Eve, Christmas Day and New Year's Day.
   - q: What else is nearby worth combining with this visit?
-    a: The Old North Church and Saint Stephen's Church are both a short walk north, making it easy to build a short Revolutionary War walking loop through the North End.
+    a: The Old North Church and Saint Stephen's Church are both a short walk north, making it easy to build a short Revolutionary War walking loop through the North End. The Old North Church is closed to sightseers in January and February, apart from the school vacation week in mid-February.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 The house leans slightly over North Square, its dark clapboard and diamond-pane windows looking nothing like the brick townhouses around it. That's the point: this is Boston's oldest surviving downtown structure, built around 1680, decades before Paul Revere ever owned it. By the time he rode out from here on the night of April 18, 1775, the house was already close to a century old.
 
@@ -101,7 +101,7 @@ Docents and staff posted in each room are usually happy to point out details you
 
 North Square itself is worth a slow look before or after the house. It's a genuine colonial-era square, oddly shaped and hemmed in by the North End's narrow streets, and it gives you a sense of the scale Revere himself would have known.
 
-Saint Stephen's Church and the Old North Church, where the "one if by land, two if by sea" lanterns were hung, are both a short walk north, making it easy to string together a short Revolutionary War walking loop without much backtracking.
+Saint Stephen's Church and the Old North Church, where the "one if by land, two if by sea" lanterns were hung, are both a short walk north, making it easy to string together a short Revolutionary War walking loop without much backtracking. The Old North Church is closed to sightseers in January and February, apart from the school vacation week in mid-February.
 
 ## Buying tickets and moving through the house
 

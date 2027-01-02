@@ -71,7 +71,7 @@ Locals use these gardens the way you'd use any city park: morning tai chi, a slo
 
 Xi'an's spring (April-May) and autumn (late September-October) offer the mildest air and the best light on the pagoda's brickwork; summer is intensely humid and the gardens offer little shade at midday. Weekday mornings, shortly after opening, are consistently the calmest, tour buses tend to arrive from late morning onward, particularly on weekends and around Chinese public holidays, when both the galleries and courtyards fill up fast. If your schedule is flexible, that first hour of the day is the one to claim.
 
-From mid-November to mid-March the museum opens 9am–5:30pm, with last entry at 4:30pm; hours differ for the rest of the year. It closes on Tuesdays, except on national holidays. The basement galleries of the permanent display closed for fire-system work on 4 November 2026 for about two months, and on 25 December the museum posted another closure notice for them, so check whether they have reopened.
+From mid-November to mid-March the museum opens 9am–5:30pm, with last entry at 4:30pm; hours differ for the rest of the year. It closes on Tuesdays, except on national holidays. The basement galleries of the permanent display have been closed since 4 November 2026. After fire-system work, a renovation began there on 1 January 2027, and it is expected to last until 30 September 2027. The grounds and the other galleries stay open.
 
 ## How to visit like a local
 

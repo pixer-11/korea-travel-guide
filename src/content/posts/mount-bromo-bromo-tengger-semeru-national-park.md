@@ -39,7 +39,7 @@ faq:
   - q: How do I get to Mount Bromo from Surabaya or Malang?
     a: From Surabaya it's about 3-4 hours by car to the park area; from Malang, also roughly 3-4 hours. Most visitors base in Cemoro Lawang village or Malang and join a pre-booked 4WD jeep tour for the pre-dawn drive up.
   - q: Is the park open for sunrise every day?
-    a: Usually, including weekends, but the park closes the caldera for some Tenggerese ceremonies, among them Wulan Kapitu (in 2027 from 5pm on 6 January until the end of the following day). Check the park's notices before booking. Weekday office hours you may see listed online belong to the park's administration desks, not visitor access. Your jeep operator or guesthouse arranges the national-park entry ticket.
+    a: Usually, including weekends, but the park closes the caldera on a few days each year for ceremonies, holidays and clean-ups. In 2027 these are 5pm on 6 January to the end of 7 January, 7 to 10 March, 29 March to 1 April, 20 to 23 May and 14 to 15 December. Check the park's notices before booking. Weekday office hours you may see listed online belong to the park's administration desks, not visitor access. Your jeep operator or guesthouse arranges the national-park entry ticket.
   - q: When is the best time of year to visit?
     a: The dry season, April through October, offers the clearest skies and best sunrise views. Rainy months from December to February often bring fog that can obscure the crater entirely.
   - q: How long does the sunrise tour take?

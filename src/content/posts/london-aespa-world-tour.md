@@ -44,7 +44,7 @@ eventVerifiedOn: '2026-12-27'
 eventOrganizer:
   name: Live Nation
   url: https://www.livenation.co.uk
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 eventOffers:
   url: https://www.axs.com/uk/events/1425626/aespa-tickets?skin=theo2
 ---
@@ -112,4 +112,4 @@ Fans tend to handle this in a few ways:
 - **Catch a bus** from the station's bus stands towards Greenwich or Stratford, then switch to the DLR or Overground.
 - **Stay nearby:** hotels on the peninsula and around Canary Wharf mean a short trip home after the show.
 
-Visitors from outside London often make a weekend of it. They spend the day before or after in Greenwich, at the Royal Observatory, the Cutty Sark and Greenwich Market. All three are a short bus ride or boat hop from the peninsula.
+Visitors from outside London often make a weekend of it. They spend the day before or after in Greenwich, at the Cutty Sark, the National Maritime Museum and Greenwich Market. All three are a short bus ride or boat hop from the peninsula. The Royal Observatory on the hill closed for building work on 2 November 2026.

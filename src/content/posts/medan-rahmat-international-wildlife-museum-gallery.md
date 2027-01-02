@@ -62,9 +62,10 @@ faq:
   - q: How long should I spend there?
     a: Allow 1–2 hours to see the dioramas properly, plus extra time for the cafe and gift shop.
   - q: What else can I see nearby?
-    a: Maimun Palace, Masjid Raya Al-Mashun (the Grand Mosque) and Tjong A Fie Mansion in the Kesawan area are all a short ride away and make an easy half-day together.
+    a: Masjid Raya Al-Mashun (the Grand Mosque) and Tjong A Fie Mansion in the Kesawan area are both a short ride away and make an easy half-day together. Maimun Palace closed for restoration in November 2026 and plans to reopen in February 2027.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## Glass eyes on Jalan S. Parman
@@ -126,7 +127,7 @@ Allow a little extra time here if you're travelling as a family. A cold drink be
 
 The museum fits neatly into a half-day of central Medan sights, all a short ride away:
 
-- **Maimun Palace (Istana Maimun):** the yellow Sultan of Deli's palace, built in the late 19th century, mixes Malay, Mughal and European touches.
+- **Maimun Palace (Istana Maimun):** the yellow Sultan of Deli's palace, built in the late 19th century, mixes Malay, Mughal and European touches. It closed for restoration in November 2026 and plans to reopen in February 2027.
 - **Masjid Raya Al-Mashun:** the Grand Mosque, close to the palace, has its black domes and an octagonal plan. Visitors should dress modestly and avoid prayer times.
 - **Tjong A Fie Mansion:** a Chinese merchant's house in the Kesawan heritage area, full of period furniture and family history.
 

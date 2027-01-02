@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-evo-singapore-2027-with-tekken-world-tour-global-finals
-srcHash: 'f4abcf8e2398'
+srcHash: 'd80f308c066b'
 title: 'Evo Singapore 2027 (con las TEKKEN World Tour Global Finals): fechas, entradas y sede en Singapur'
 description: Las fechas de Evo Singapore 2027 son del 15 al 17 de enero y la sede es el Marina Bay Sands Expo and Convention Centre, en el barrio singapurense de Marina Bay. La primera jornada de las TEKKEN World Tour Global Finals es el 14 de enero.
 quickAnswer: Las fechas de Evo Singapore 2027 son del 15 al 17 de enero y la sede es el Marina Bay Sands Expo and Convention Centre, en el barrio singapurense de Marina Bay. La primera jornada de las TEKKEN World Tour Global Finals es el 14 de enero. RTS, la organizadora, publica las entradas y el programa en evosingapore.gg/tickets. Bayfront, en las líneas Circle y Downtown, es la parada de MRT más cercana.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué tiempo hace en Singapur en enero?
     a: Enero coincide con la temporada del monzón del nordeste. Hace calor y mucha humedad, y son frecuentes los chaparrones intensos, a menudo por la tarde. Como el aire acondicionado de los pabellones es muy fuerte, los asistentes suelen llevar una prenda ligera de abrigo.
   - q: ¿Dónde se puede comer cerca de la sede?
-    a: Lo más cercano es Rasapura Masters, el patio de comidas situado en el sótano de The Shoppes. Justo al lado, en Gardens by the Bay, está Satay by the Bay, y a poca distancia quedan Makansutra Gluttons Bay y Lau Pa Sat.
+    a: Lo más cercano es Rasapura Masters, el patio de comidas situado en el sótano de The Shoppes. A poca distancia quedan dos hawker centres, Makansutra Gluttons Bay y Lau Pa Sat.
 ---
 
 Bajo el techo de un gran pabellón de congresos se alinean filas y filas de monitores. Se oye el repiqueteo de los arcade sticks y, tres filas más allá, estalla un grito cuando alguien completa una remontada. Así es la zona de torneos abiertos de un Evolution Championship Series, y con Evo Singapore 2027 la serie desembarca por primera vez en el Sudeste Asiático.
@@ -68,7 +68,7 @@ Los taxis y los coches de VTC (Grab es la aplicación más extendida) paran en l
 
 Un torneo de tres días exige reponer fuerzas, y pocas ciudades del mundo permiten comer tan bien en una pausa corta como Singapur. Dentro de The Shoppes, en el sótano, el patio de comidas Rasapura Masters sirve platos de estilo hawker, como arroz con pollo, laksa o char kway teow, en un ambiente de comedor. Es la opción rápida más cercana a los pabellones.
 
-Para un hawker centre de verdad, Satay by the Bay está en Gardens by the Bay, justo al lado, cruzando las pasarelas. Al otro lado de la bahía, junto al Esplanade, Makansutra Gluttons Bay es uno de los favoritos por la noche para tomar satay y raya a la parrilla. A poca distancia, en el distrito financiero (CBD), Lau Pa Sat ofrece su pabellón victoriano de hierro fundido y, al caer la noche, su calle de puestos de satay.
+El hawker centre más cercano, Satay by the Bay, en Gardens by the Bay, cerró para siempre a finales de septiembre de 2026. Al otro lado de la bahía, junto al Esplanade, Makansutra Gluttons Bay es uno de los favoritos por la noche para tomar satay y raya a la parrilla. A poca distancia, en el distrito financiero (CBD), Lau Pa Sat ofrece su pabellón victoriano de hierro fundido y, al caer la noche, su calle de puestos de satay.
 
 ## Cómo funciona Singapur en un fin de semana de evento
 

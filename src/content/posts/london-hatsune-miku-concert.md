@@ -41,7 +41,7 @@ faq:
     a: Most fans at Miku concerts carry a penlight that switches colour (teal is Miku's), plus spare batteries. Many also wear cosplay. Penlights are held at chest height so the people behind can still see.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## A pop star made of light
 
@@ -60,7 +60,7 @@ Four routes serve the arena:
 - **London Cable Car**, which crosses the Thames from Royal Docks to the peninsula.
 - **Buses**, which terminate at North Greenwich bus station beside the tube.
 
-When an arena show ends, the whole crowd heads for the Jubilee line at the same moment. Staff often hold people back at the station entrance to control numbers. Many concertgoers take the boat or wait out the rush in the restaurants inside the dome. Greenwich, with the Cutty Sark and the Royal Observatory, is one stop upriver by boat.
+When an arena show ends, the whole crowd heads for the Jubilee line at the same moment. Staff often hold people back at the station entrance to control numbers. Many concertgoers take the boat or wait out the rush in the restaurants inside the dome. Greenwich, with the Cutty Sark and the National Maritime Museum, is one stop upriver by boat.
 
 ## Penlights, colours and crowd manners
 

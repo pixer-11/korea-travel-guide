@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: makassar-pantai-losari
-srcHash: 'aafa2c7a8d3e'
+srcHash: 'd37c55acc2ae'
 title: 'Pantai Losari: Guía de Viaje de Makassar (4,6★)'
 description: 'Pantai Losari es el paseo marítimo de Makassar frente al estrecho de Makassar, abierto las 24 horas, que se disfruta mejor justo antes y durante la puesta de sol. 4,6★ (4.959 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Pantai Losari es el paseo marítimo de Makassar frente al estrecho de Makassar, abierto las 24 horas, que se disfruta mejor justo antes y durante la puesta de sol. Los fines de semana entre las 17:00 y las 23:00 es cuando hay más gente, así que si prefieres más tranquilidad, ve un día entre semana por la tarde o llega a media tarde antes de que se llene. Vale la pena venir por el cielo sobre el estrecho, los puestos de comida callejera y el paseo relajado al atardecer, no para nadar en la playa.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuándo conviene evitar las aglomeraciones?
     a: Los fines de semana de 17:00 a 23:00 son el momento de mayor afluencia, cuando familias y grupos locales se reúnen después de anochecer. Una visita entre semana o una llegada más temprana el fin de semana resulta más tranquila.
   - q: ¿Qué hay cerca que merezca la pena combinar con la visita?
-    a: El Fuerte Rotterdam (Fort Rotterdam) y el antiguo barrio colonial holandés de Makassar están a poca distancia a pie o a un corto trayecto en becak, y combinan bien con una parada al atardecer en Losari.
+    a: El antiguo barrio colonial holandés de Makassar, en torno al Fuerte Rotterdam (Fort Rotterdam), está a poca distancia a pie o a un corto trayecto en becak, y combina bien con una parada al atardecer en Losari. El fuerte cerró por restauración el 5 de noviembre de 2026 y no se ha anunciado fecha de reapertura.
 ---
 
 ## Por qué ir
@@ -37,7 +37,7 @@ Si recorres el paseo, te encontrarás con:
 - Familias y parejas instaladas sobre esteras o asientos de motocicleta, de cara al agua
 - El antiguo cartel con letras que dice "Pantai Losari", todo un imán para las fotos
 
-Cerca de allí, el Fuerte Rotterdam (Fort Rotterdam) y el antiguo barrio colonial holandés están a poca distancia a pie o a un breve trayecto en becak, y vale la pena incluirlos en la misma salida.
+Cerca de allí, el antiguo barrio colonial holandés, en torno al Fuerte Rotterdam (Fort Rotterdam), está a poca distancia a pie o a un breve trayecto en becak, y vale la pena incluirlo en la misma salida. El fuerte, que alberga el Museo La Galigo, cerró por restauración el 5 de noviembre de 2026 y no se ha anunciado fecha de reapertura.
 
 ## Cómo llegar
 

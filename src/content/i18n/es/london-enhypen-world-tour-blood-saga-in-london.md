@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-enhypen-world-tour-blood-saga-in-london
-srcHash: '2eee209196e8'
+srcHash: '40f47ea3a198'
 title: 'ENHYPEN WORLD TOUR ''BLOOD SAGA'' IN LONDON: fechas, entradas y recinto (Londres)'
 description: Las fechas de ENHYPEN WORLD TOUR 'BLOOD SAGA' IN LONDON en The O2, en la península de Greenwich, son el 8 y el 9 de marzo de 2027. Esas dos noches cierran el paso de la gira por el Reino Unido.
 quickAnswer: Las fechas de ENHYPEN WORLD TOUR 'BLOOD SAGA' IN LONDON en The O2, en la península de Greenwich, son el 8 y el 9 de marzo de 2027. Esas dos noches cierran el paso de la gira por el Reino Unido. El recinto está a tres minutos a pie de la estación de North Greenwich, en la línea Jubilee. En la cartelera de eventos de The O2 figuran las entradas, la hora de apertura de puertas y las normas sobre bolsos de cada noche.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Dónde suelen alojarse los fans que asisten a las dos noches?
     a: Muchos se quedan en la propia península, por ejemplo en el InterContinental, que está junto a la cúpula. Otros eligen Canary Wharf, a una sola parada de la línea Jubilee.
   - q: ¿Qué se puede hacer en los alrededores entre un concierto y otro?
-    a: El centro de Greenwich queda a un corto trayecto en autobús. Allí están el Cutty Sark, el Real Observatorio (Royal Observatory) con el meridiano de Greenwich, el mercado de Greenwich (Greenwich Market) y el Museo Marítimo Nacional (National Maritime Museum). Además, Up at The O2 organiza ascensos guiados por el techo de la cúpula.
+    a: El centro de Greenwich queda a un corto trayecto en autobús. Allí están el Cutty Sark, el mercado de Greenwich (Greenwich Market) y el Museo Marítimo Nacional (National Maritime Museum). Además, Up at The O2 organiza ascensos guiados por el techo de la cúpula.
 ---
 
 ## Dos noches bajo la carpa blanca
@@ -68,7 +68,7 @@ Tras el bis, la estación regula el flujo de gente con vallas y zonas de espera.
 La península en sí es, sobre todo, torres de apartamentos acristaladas y el paseo junto al río. El Greenwich de verdad está a un corto trayecto en autobús hacia el suroeste, y permite llenar de planes diurnos una visita de dos noches.
 
 - **El Cutty Sark**, un antiguo clíper del té restaurado, descansa en un dique seco a orillas del río.
-- **El Real Observatorio (Royal Observatory)** corona el parque de Greenwich (Greenwich Park); allí uno puede plantarse sobre la línea del meridiano de Greenwich.
+- **El Real Observatorio (Royal Observatory)**, en lo alto del parque de Greenwich (Greenwich Park), cerró por obras el 2 de noviembre de 2026. Según lo previsto, el patio del meridiano (Meridian Courtyard) reabre en verano de 2027 y las obras terminan para la primavera de 2028.
 - **El mercado de Greenwich (Greenwich Market)**, en el centro de la localidad, es un mercado cubierto con puestos de comida y artesanía.
 - **El Museo Marítimo Nacional (National Maritime Museum)** y **el Antiguo Colegio Naval Real (Old Royal Naval College)** ocupan la ribera, a los pies del parque.
 

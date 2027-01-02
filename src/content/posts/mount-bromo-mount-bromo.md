@@ -45,7 +45,7 @@ faq:
     a: You can't climb it at the moment. Since the eruption of 5 November 2026 the park keeps everyone 1 km from the crater, and the stairway lies inside that zone. Once it reopens, you walk through soft ash to a concrete stairway of roughly 250 steps up to the rim. Horses can carry you across the sand to the foot of the stairs, but you climb the steps yourself.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## A crater inside a crater
@@ -106,4 +106,4 @@ Pack for winter at the equator. Before dawn on the rim it is properly cold, some
 
 Hawkers at the viewpoints sell beanies and gloves if you forget.
 
-The dry season, roughly May to October, gives the clearest sunrises. The wet months bring cloud and mud. Bromo is active, though, and the authorities sometimes close the crater or set an exclusion zone around it. Check the current alert level and the park's announcements before you travel. The whole caldera also closes for the Tengger ritual of Wulan Kapitu (in 2027 from 5pm on 6 January until the end of the following day).
+The dry season, roughly May to October, gives the clearest sunrises. The wet months bring cloud and mud. Bromo is active, though, and the authorities sometimes close the crater or set an exclusion zone around it. Check the current alert level and the park's announcements before you travel. The whole caldera also closes on a few days each year. In 2027 these are 5pm on 6 January to the end of 7 January (the Tengger ritual of Wulan Kapitu), 7 to 10 March (Nyepi and Eid), 29 March to 1 April (clean-up), 20 to 23 May (Yadnya Kasada) and 14 to 15 December (Wulan Kapitu).

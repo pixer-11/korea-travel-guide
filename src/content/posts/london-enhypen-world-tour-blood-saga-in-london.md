@@ -47,11 +47,11 @@ faq:
   - q: Where do fans usually stay for both nights?
     a: Many stay on the peninsula itself, including the InterContinental beside the dome, or in Canary Wharf, one stop away on the Jubilee line.
   - q: What is there to do nearby between the two shows?
-    a: Greenwich town is a short bus ride away, with Cutty Sark, the Royal Observatory and the Prime Meridian, Greenwich Market and the National Maritime Museum. Up at The O2 also runs guided climbs over the dome's roof.
+    a: Greenwich town is a short bus ride away, with Cutty Sark, Greenwich Market and the National Maritime Museum. Up at The O2 also runs guided climbs over the dome's roof.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Two nights under the white tent
@@ -104,7 +104,7 @@ After the encore, the station manages the crowd with barriers and holding pens. 
 The peninsula itself is mostly glass apartment towers and the riverside path. Real Greenwich is a short bus ride south-west, and it gives a two-night visit a proper daytime plan.
 
 - **Cutty Sark**, the restored tea clipper, stands in a dry dock by the river.
-- **The Royal Observatory** sits at the top of Greenwich Park, where you can stand on the Prime Meridian line.
+- **The Royal Observatory**, at the top of Greenwich Park, closed for building work on 2 November 2026. Its Meridian Courtyard, with the Prime Meridian line, is due to reopen in summer 2027 and the work is due to finish by spring 2028.
 - **Greenwich Market** is a covered market of food stalls and crafts in the town centre.
 - **The National Maritime Museum** and the **Old Royal Naval College** fill the riverside below the park.
 

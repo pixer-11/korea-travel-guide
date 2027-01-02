@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-francisco-the-buena-vista
-srcHash: '3e2bc866ec5e'
+srcHash: '1994f5779431'
 title: 'The Buena Vista: Guía de viaje de San Francisco'
 description: The Buena Vista es el bar de la esquina de Hyde y Beach, en la zona de Fisherman's Wharf de San Francisco, que afirma haber introducido el Irish coffee en Estados Unidos en 1952.
 quickAnswer: The Buena Vista es el bar de la esquina de Hyde y Beach, en la zona de Fisherman's Wharf de San Francisco, que afirma haber introducido el Irish coffee en Estados Unidos en 1952. Ve justo a la hora de apertura —9am entre semana, 8am los fines de semana— para conseguir sitio antes de que lleguen las multitudes del cable car; el tramo más concurrido los fines de semana es de 11am a 8pm. Pide el Irish coffee, toma el cable car de Hyde Street hasta la puerta, y ten en cuenta que se acepta efectivo y tarjeta, no hay reservas y el sistema es por orden de llegada en el mostrador.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Necesito reservar?
     a: No, tanto las mesas como la barra funcionan por orden de llegada. En las tardes concurridas de fin de semana puede haber una espera corta; llegar justo a la apertura evita esto por completo.
   - q: ¿Cuánto debo presupuestar y qué hay cerca?
-    a: Espera precios de rango medio para comida y bebida según los estándares de San Francisco. Está a poca distancia a pie de Ghirardelli Square, el Hyde Street Pier y el resto de Fisherman's Wharf, así que combina fácilmente con una mañana de turismo.
+    a: Espera precios de rango medio para comida y bebida según los estándares de San Francisco. Está a poca distancia a pie de Ghirardelli Square, Aquatic Park y el resto de Fisherman's Wharf, así que combina fácilmente con una mañana de turismo.
 ---
 
 Lo primero que notas en The Buena Vista es el sonido: el choque de los vasos, el rumor bajo de las conversaciones que rebota en los paneles de madera oscura y, si estás cerca de la barra, el traqueteo rítmico de un bartender alineando jarras de tres y cuatro en cuatro. Son las 9am de un martes y el lugar ya está medio lleno, con el vapor del café enroscándose junto a los espejos de estilo antiguo mientras alguien pide un Bloody Mary.
@@ -34,7 +34,7 @@ Los bartenders de aquí han servido tantos que ya no miden las cantidades: lo ha
 
 ## Cómo llegar
 
-The Buena Vista está en 2765 Hyde St, justo en la base de Fisherman's Wharf, a una o dos cuadras de Ghirardelli Square y el Hyde Street Pier. La línea de cable car Powell-Hyde para prácticamente en la puerta, así que el trayecto traqueteante y con campanadas desde Union Square es parte de la experiencia y no solo una forma de llegar.
+The Buena Vista está en 2765 Hyde St, justo en la base de Fisherman's Wharf, a una o dos cuadras de Ghirardelli Square y de Aquatic Park. El Hyde Street Pier, al final de la misma calle, está cerrado al público mientras se reconstruye. La línea de cable car Powell-Hyde para prácticamente en la puerta, así que el trayecto traqueteante y con campanadas desde Union Square es parte de la experiencia y no solo una forma de llegar.
 
 Si vas en auto, prepárate para buscar estacionamiento en la calle o usar uno de los estacionamientos de pago cerca del muelle; esta es una de las esquinas con más tráfico turístico de la ciudad.
 

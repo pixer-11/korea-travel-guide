@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mount-bromo-pura-luhur-poten-gunung-bromo
-srcHash: '35c5711dbb2f'
+srcHash: '0aa03550d060'
 title: 'Pura Luhur Poten Gunung Bromo: guía de viaje al monte Bromo'
 description: 'Pura Luhur Poten Gunung Bromo es el templo hindú que se alza solitario sobre el Mar de Arena, al pie del monte Bromo, en Ngadisari, Probolinggo, Java Oriental. 4.7★ (738 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Pura Luhur Poten Gunung Bromo es el templo hindú que se alza solitario sobre el Mar de Arena, al pie del monte Bromo, en Ngadisari, Probolinggo, Java Oriental. Más que un destino en sí mismo, es una parada rápida en la mayoría de las excursiones en jeep para ver el amanecer, por lo que se mantiene tranquilo incluso cuando los miradores están a rebosar. Una vez al año se llena para el ritual de Yadnya Kasada, pero en los últimos años el parque ha cerrado toda la caldera a los turistas en esas fechas.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle al templo?
     a: 'Con 10 o 15 minutos basta. Los escalones del cráter, más adelante, están cerrados por ahora: desde la erupción del 5 de noviembre de 2026 nadie puede acercarse a menos de 1 km del cráter.'
   - q: ¿Cuándo se celebra el Yadnya Kasada?
-    a: Cae en torno a la luna llena del mes tengerés de Kasada, y la fecha cambia cada año. Por este ritual, el parque cerró a los turistas del 10 al 13 de junio en 2025 y del 30 de mayo al 2 de junio en 2026, así que conviene consultar los avisos del parque nacional antes de fijar las fechas del viaje.
+    a: Cae en torno a la luna llena del mes tengerés de Kasada, y la fecha cambia cada año. En 2027 el parque cierra a los turistas del 20 al 23 de mayo por el ritual y la limpieza posterior. El calendario puede cambiar, así que conviene consultar los avisos del parque nacional antes de fijar las fechas del viaje.
   - q: ¿Está tan concurrido como los miradores del amanecer del Bromo?
     a: No. Al tratarse de una parada breve y no del destino principal, se mantiene tranquilo incluso en las mañanas más concurridas del amanecer; basta con quedarse unos minutos más después de que el grupo siga adelante para tener el lugar en solitario.
   - q: ¿Qué conviene llevar puesto o en la mochila?
@@ -53,7 +53,7 @@ Una vez al año, este templo silencioso se convierte en el centro del calendario
 
 La procesión termina en Pura Luhur Poten, donde se celebran oraciones durante toda la noche, antes de que la multitud continúe subiendo hasta el borde del cráter para arrojar las ofrendas dentro de la propia caldera del Bromo, un gesto con el que se pide bendición y prosperidad. No es una noche para hacer turismo: en 2025 y 2026 el parque cerró toda la caldera y solo dejó entrar a quienes participaban en el ritual.
 
-La fecha cambia cada año. El parque cerró del 10 al 13 de junio en 2025 y del 30 de mayo al 2 de junio en 2026. Si el viaje cae por esas fechas, conviene consultar los avisos del parque nacional y dejar la mañana del Bromo para antes o después del cierre.
+La fecha cambia cada año. En 2027 el cierre va del 20 al 23 de mayo, limpieza incluida. Si el viaje cae por esas fechas, conviene consultar los avisos del parque nacional y dejar la mañana del Bromo para antes o después del cierre.
 
 ## El Mar de Arena que lo rodea
 

@@ -65,7 +65,7 @@ tags:
 quickAnswer: The Historic Sanctuary of Machu Picchu sits on a ridge above Aguas Calientes, the Peruvian town where the train from Cusco and Ollantaytambo ends. From town you take the shuttle bus up the Hiram Bingham road or climb the stairs on foot. Entry slots run from 6am to 3pm, and the site closes at 5:30pm. The quietest window is from 7am to 8am every day of the week, so book an early timed ticket and stay away from weekends between 12pm and 3pm.
 faq:
   - q: How do I get from Aguas Calientes up to Machu Picchu?
-    a: Take the shuttle bus up the Hiram Bingham road, which takes around 25 minutes, or walk the steep staircase from Puente Ruinas, about an hour and a half for fit walkers. You can reach Aguas Calientes by train from Ollantaytambo, Poroy near Cusco or Hidroeléctrica, or on foot.
+    a: Take the shuttle bus up the Hiram Bingham road, which takes around 25 minutes, or walk the steep staircase from Puente Ruinas, about an hour and a half for fit walkers. You can reach Aguas Calientes by train from Ollantaytambo or Hidroeléctrica, or on foot. Trains also run from Poroy near Cusco, except in the rainy season (1 January to 30 April in 2027), when a bus from Cusco meets the train at Pachar.
   - q: When is the quietest time to visit Machu Picchu?
     a: 7am–8am, on weekdays and weekends alike. The busiest stretch is 12pm–3pm on weekends, so avoid it if you can. Standard entry slots run from 6am to 3pm, and the site closes at 5:30pm.
   - q: How long should I spend at the site?
@@ -76,12 +76,12 @@ faq:
     a: Soak in the town's thermal baths, or walk to the Manuel Chávez Ballón Site Museum and the botanical garden near Puente Ruinas, both a short walk along the river.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## The town at the end of the line
 
-Visitors reach Aguas Calientes by train or on foot. You can arrive by train along the Urubamba River, from Ollantaytambo or from Poroy outside Cusco, with PeruRail or Inca Rail. PeruRail also runs trains from Hidroeléctrica. The line runs down a narrowing gorge until the valley walls are almost straight up on both sides.
+Visitors reach Aguas Calientes by train or on foot. You can arrive by train along the Urubamba River, from Ollantaytambo or from Poroy outside Cusco, with PeruRail or Inca Rail. In the rainy season (1 January to 30 April in 2027) PeruRail takes passengers by bus from Wanchaq station in Cusco to the train at Pachar. PeruRail also runs trains from Hidroeléctrica. The line runs down a narrowing gorge until the valley walls are almost straight up on both sides.
 
 The town is officially called Machu Picchu Pueblo, but nearly everyone uses its old name. It is a tight grid of hotels, restaurants and the market, squeezed between the river and the tracks. Almost every street exists to feed, house or transport people bound for the ridge above.
 

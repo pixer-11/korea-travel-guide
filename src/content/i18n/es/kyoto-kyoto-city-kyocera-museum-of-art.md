@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kyoto-kyoto-city-kyocera-museum-of-art
-srcHash: 'ee760cb3f5b3'
+srcHash: '4e2fa2983819'
 title: 'Museo de Arte KYOCERA de la Ciudad de Kioto: guía de viaje (4.4★)'
 description: En el parque Okazaki, dentro del distrito de Sakyo, el Museo de Arte KYOCERA de la Ciudad de Kioto se alza frente al gigantesco torii bermellón del Santuario Heian, a unos 10 minutos a pie de la estación de Higashiyama (línea Tozai). Con una valoración de 4.4★ (7,570 reseñas), le contamos qué opinan los visitantes, además de horarios y consejos.
 quickAnswer: En el parque Okazaki, dentro del distrito de Sakyo, el Museo de Arte KYOCERA de la Ciudad de Kioto se alza frente al gigantesco torii bermellón del Santuario Heian. Desde la estación de Higashiyama, en la línea Tozai, se llega en unos 10 minutos a pie. Abre de martes a domingo, de 10:00 a 18:00, y cierra los lunes. Como los fines de semana la mayor afluencia se concentra entre las 11:00 y las 17:00, conviene llegar a las 10:00, justo a la hora de apertura.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Calcule entre 1.5 y 2 horas para una gran exposición temporal más las salas de la colección. Si quiere ver dos muestras, resérvese media jornada.
   - q: ¿Qué más hay en los alrededores?
-    a: Justo enfrente se encuentra el Museo Nacional de Arte Moderno de Kioto. El Santuario Heian, el canal del lago Biwa, el Teatro ROHM Kioto, el Zoológico de la Ciudad de Kioto y el Nanzen-ji quedan todos a unos 15 minutos a pie como máximo.
+    a: Justo enfrente se encuentra el Museo Nacional de Arte Moderno de Kioto (cerrado del 18 de enero a finales de marzo de 2027). El Santuario Heian, el canal del lago Biwa, el Teatro ROHM Kioto, el Zoológico de la Ciudad de Kioto y el Nanzen-ji quedan todos a unos 15 minutos a pie como máximo.
 ---
 
 ## Un edificio a los pies del gran torii
@@ -71,7 +71,7 @@ En Okazaki es habitual moverse en bicicleta, y las avenidas llanas del parque se
 El museo ocupa el centro del distrito cultural de Kioto, y la visita sale ganando si se plantea dentro de ese conjunto. Todos los lugares siguientes quedan a unos 15 minutos a pie como máximo.
 
 - **Santuario Heian:** justo al norte. Destacan su enorme portal bermellón y el célebre jardín situado tras el pabellón principal.
-- **Museo Nacional de Arte Moderno de Kioto:** enfrente, al otro lado de Jingu-michi. Sus exposiciones suelen complementar las de este museo.
+- **Museo Nacional de Arte Moderno de Kioto:** enfrente, al otro lado de Jingu-michi. Sus exposiciones suelen complementar las de este museo. Cierra del 18 de enero a finales de marzo de 2027.
 - **Canal del lago Biwa:** discurre por el borde sur del parque, y a principios de abril los cerezos de sus orillas atraen a multitudes.
 - **Teatro ROHM Kioto (ROHM Theatre Kyoto):** contiguo al museo, acoge conciertos y espectáculos.
 - **Zoológico de la Ciudad de Kioto:** en el lado oriental del parque.

@@ -69,10 +69,10 @@ faq:
   - q: Do I need a reservation?
     a: No, it's first-come, first-served for both tables and the bar. On busy weekend afternoons expect a short wait; arriving right at opening avoids this entirely.
   - q: How much should I budget and what's nearby?
-    a: Expect mid-range pricing for food and drink by San Francisco standards. It's a short walk from Ghirardelli Square, the Hyde Street Pier, and the rest of Fisherman's Wharf, so it pairs easily with a morning of sightseeing.
+    a: Expect mid-range pricing for food and drink by San Francisco standards. It's a short walk from Ghirardelli Square, Aquatic Park, and the rest of Fisherman's Wharf, so it pairs easily with a morning of sightseeing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 The first thing you notice at The Buena Vista is the sound: the clink of glassware, the low roar of conversation bouncing off dark wood paneling, and, if you're near the bar, the rhythmic clatter of a bartender lining up mugs three and four at a time. It's 9am on a Tuesday and the place is already half full, coffee steam curling up past the vintage mirrors while somebody's ordering a Bloody Mary.
@@ -91,7 +91,7 @@ Bartenders here have poured so many of these that they do it without measuring, 
 
 ## Getting there
 
-The Buena Vista sits at 2765 Hyde St, right at the base of Fisherman's Wharf, a block or two from Ghirardelli Square and the Hyde Street Pier. The Powell-Hyde cable car line stops essentially at the door, making the rattling, bell-clanging ride down from Union Square part of the experience rather than just a way to arrive. If you're driving, expect to hunt for street parking or use one of the pay lots near the wharf. This is one of the most tourist-trafficked corners of the city.
+The Buena Vista sits at 2765 Hyde St, right at the base of Fisherman's Wharf, a block or two from Ghirardelli Square and Aquatic Park. The Hyde Street Pier, at the foot of the same street, is closed to the public while it is rebuilt. The Powell-Hyde cable car line stops essentially at the door, making the rattling, bell-clanging ride down from Union Square part of the experience rather than just a way to arrive. If you're driving, expect to hunt for street parking or use one of the pay lots near the wharf. This is one of the most tourist-trafficked corners of the city.
 
 ## What to expect once you're inside
 

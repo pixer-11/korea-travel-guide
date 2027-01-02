@@ -39,10 +39,10 @@ faq:
   - q: What is the weather like in Singapore in January?
     a: January falls in the northeast monsoon season. Expect heat, humidity and frequent heavy showers, often in the afternoon. The halls are heavily air-conditioned, so attendees usually carry a light layer.
   - q: Where can I eat near the venue?
-    a: Rasapura Masters, the food court in the basement of The Shoppes, is closest. Satay by the Bay in Gardens by the Bay is next door, and Makansutra Gluttons Bay and Lau Pa Sat are a short trip away.
+    a: Rasapura Masters, the food court in the basement of The Shoppes, is closest. Two hawker centres, Makansutra Gluttons Bay and Lau Pa Sat, are a short trip away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 Rows of monitors run in straight lines under a convention-hall ceiling. Arcade sticks clack, and a cheer goes up three rows over when somebody lands a comeback. That is the open-bracket floor of an Evolution Championship Series event, and Evo Singapore 2027 is the first time the series has set up in Southeast Asia.
@@ -95,7 +95,7 @@ Taxis and ride-hailing cars (Grab is the dominant app) pull up at the Marina Bay
 
 A three-day tournament runs on food, and Singapore is one of the easier cities in the world to eat well on a short break. Inside The Shoppes, the basement food court Rasapura Masters serves hawker-style dishes like chicken rice, laksa and char kway teow in a canteen setting. It is the nearest quick meal to the halls.
 
-For a proper hawker centre, Satay by the Bay is inside Gardens by the Bay, next door across the footbridges. Makansutra Gluttons Bay, by the Esplanade on the far side of the bay, is an evening favourite for satay and grilled stingray. Lau Pa Sat in the CBD is a short ride away, with its Victorian cast-iron pavilion and satay street after dark.
+The nearest hawker centre, Satay by the Bay in Gardens by the Bay, closed for good at the end of September 2026. Makansutra Gluttons Bay, by the Esplanade on the far side of the bay, is an evening favourite for satay and grilled stingray. Lau Pa Sat in the CBD is a short ride away, with its Victorian cast-iron pavilion and satay street after dark.
 
 ## How things work in Singapore on an event weekend
 

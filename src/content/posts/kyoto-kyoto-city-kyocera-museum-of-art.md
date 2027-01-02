@@ -72,10 +72,10 @@ faq:
   - q: How long should I spend there?
     a: Allow 1.5–2 hours for one major special exhibition plus the collection rooms. Plan on half a day if you want to see two shows.
   - q: What else is nearby?
-    a: The National Museum of Modern Art, Kyoto is directly opposite. Heian Shrine, the Lake Biwa Canal, ROHM Theatre Kyoto, Kyoto City Zoo and Nanzen-ji are all within about a 15-minute walk.
+    a: The National Museum of Modern Art, Kyoto is directly opposite (closed from January 18 to the end of March 2027). Heian Shrine, the Lake Biwa Canal, ROHM Theatre Kyoto, Kyoto City Zoo and Nanzen-ji are all within about a 15-minute walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## The building under the big torii
@@ -131,7 +131,7 @@ Cycling is common in Okazaki, and the park's flat avenues suit it. Use the marke
 The museum sits at the centre of Kyoto's cultural district, and the best visits treat it that way. Everything below is within about 15 minutes' walk.
 
 - **Heian Shrine:** Just north, with its huge vermilion gate and a well-known garden behind the main hall.
-- **National Museum of Modern Art, Kyoto:** Directly across Jingu-michi. Its exhibitions often complement what's on here.
+- **National Museum of Modern Art, Kyoto:** Directly across Jingu-michi. Its exhibitions often complement what's on here. It is closed from January 18 to the end of March 2027.
 - **Lake Biwa Canal:** It runs along the south edge of the park, and the cherry trees lining it draw crowds in early April.
 - **ROHM Theatre Kyoto:** Next door, for concerts and performances.
 - **Kyoto City Zoo:** On the eastern side of the park.

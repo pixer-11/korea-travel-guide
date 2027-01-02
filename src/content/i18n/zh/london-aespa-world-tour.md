@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: london-aespa-world-tour
-srcHash: '114b040c21f3'
+srcHash: 'b5a5a844d4af'
 title: aespa世界巡演伦敦站：日期、门票与场馆全攻略
 description: 2027年1月16日（周六），aespa世界巡演将登陆伦敦格林尼治半岛的O2体育馆（The O2），门票通过场馆授权的票务渠道发售。
 quickAnswer: 2027年1月16日（周六），aespa世界巡演将登陆伦敦格林尼治半岛的O2体育馆（The O2），门票通过场馆授权的票务渠道发售。从银禧线（Jubilee line）北格林尼治站（North Greenwich）出来，穿过广场就到场馆，大多数歌迷来回都坐这条线。
@@ -81,4 +81,4 @@ O2还为残障歌迷设有无障碍座位和专门的预订通道，由场馆自
 - **搭公交**，从车站的公交站台前往格林尼治或斯特拉特福，再换乘轻轨或地上铁（Overground）。
 - **就近住宿**，半岛上和金丝雀码头一带都有酒店，看完演出很快就能回去休息。
 
-从伦敦以外赶来的游客，常常顺便过个周末，在演出前一天或后一天逛逛格林尼治的皇家天文台（Royal Observatory）、卡蒂萨克号（Cutty Sark）和格林尼治市场（Greenwich Market）。从半岛过去，坐公交或坐船都只要一小段路。
+从伦敦以外赶来的游客，常常顺便过个周末，在演出前一天或后一天逛逛格林尼治的卡蒂萨克号（Cutty Sark）、国家海事博物馆（National Maritime Museum）和格林尼治市场（Greenwich Market）。从半岛过去，坐公交或坐船都只要一小段路。山坡上的皇家天文台（Royal Observatory）已于2026年11月2日闭馆施工。

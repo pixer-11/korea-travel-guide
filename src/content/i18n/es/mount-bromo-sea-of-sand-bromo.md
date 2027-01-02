@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mount-bromo-sea-of-sand-bromo
-srcHash: '9fd7731f7ce0'
+srcHash: 'e25553cf70d7'
 title: 'Mar de Arena de Bromo: Guía de viaje al Monte Bromo (4.8★)'
 description: El Mar de Arena (Lautan Pasir) es la llanura volcánica plana y gris que se cruza a pie o en jeep entre el estacionamiento del mirador de Bromo y el cráter mismo. 4.8★ (11,321 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: 'El Mar de Arena (Lautan Pasir) es la llanura volcánica plana y gris que se cruza a pie o en jeep entre el estacionamiento del mirador de Bromo y el cráter mismo. El parque nacional admite visitantes de un día desde medianoche hasta las 5pm, pero conviene planear en torno al amanecer: los jeeps pasan en convoy desde aproximadamente las 4am, y la llanura está más concurrida entre las 7am y las 12pm los fines de semana. Ve temprano, usa calzado cerrado y prepárate para un polvo fino que se cuela en todo.'
@@ -69,6 +69,6 @@ Como este es uno de los sitios naturales más visitados de Java, no esperes sole
 
 ## Cuándo ir
 
-La temporada seca, aproximadamente de abril a octubre, ofrece los cielos más despejados y las mejores probabilidades de un amanecer sin obstáculos. Fuera de esos meses, las nubes y la lluvia pueden opacar todo el espectáculo. La caldera también se cierra durante los rituales tengger, entre ellos el de Wulan Kapitu (en 2027, de las 5pm del 6 de enero hasta el final del día siguiente).
+La temporada seca, aproximadamente de abril a octubre, ofrece los cielos más despejados y las mejores probabilidades de un amanecer sin obstáculos. Fuera de esos meses, las nubes y la lluvia pueden opacar todo el espectáculo. La caldera también se cierra unos días al año por rituales tengger, festivos y limpieza. En 2027 cierra de las 5pm del 6 de enero al final del 7 de enero, del 7 al 10 de marzo, del 29 de marzo al 1 de abril, del 20 al 23 de mayo y el 14 y 15 de diciembre.
 
 Los días de semana son más tranquilos que los fines de semana en general, ya que el turismo doméstico llega en masa para las escapadas de sábado y domingo. Si tu horario es flexible, un amanecer en martes o miércoles significa un convoy de jeeps más reducido y más espacio para moverte en la arena.

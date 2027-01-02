@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tashkent-savitsky-s-diaries-multimedia-art-exhibition
-srcHash: '1a7b2f155704'
+srcHash: '7678c6bed6b4'
 title: 'Exposición multimedia Los diarios de Savitski: fechas, entradas y sede (Taskent)'
 description: La exposición multimedia Los diarios de Savitski ocupa la segunda planta del Tashkent City Mall, en el nuevo distrito de Tashkent City, en Taskent. Su fecha de cierre es el 24 de enero de 2027.
 quickAnswer: La exposición multimedia Los diarios de Savitski ocupa la segunda planta del Tashkent City Mall, en el nuevo distrito de Tashkent City, en Taskent. Su fecha de cierre es el 24 de enero de 2027. La muestra gira en torno a los diarios de Ígor Savitski, el coleccionista que dio origen al museo de Nukus dedicado a la vanguardia soviética prohibida. La visita dura alrededor de una hora y combina muy bien con un paseo por el parque Tashkent City, situado justo al lado.
@@ -48,4 +48,4 @@ Quienes visitan el Tashkent City Mall suelen organizarse así:
 
 Los diarios revelan al hombre, pero los cuadros que rescató están en Nukus. Si la exposición despierta su interés, ese es el siguiente paso. Desde Taskent se llega a Nukus con un breve vuelo nacional o en un tren nocturno. Allí, en el museo, pueden contemplarse las obras de Alexander Volkov, Usto Mumin y otros artistas que Savitski salvó de la destrucción.
 
-Para quien se quede en Taskent, el lugar más cercano donde ver más pintura de Asia Central es el Museo Estatal de Arte de Uzbekistán, en la avenida Amir Timur. El Museo de Artes Aplicadas es otra buena opción. Ambos quedan a un corto trayecto en taxi de Tashkent City, por lo que en una sola tarde es posible conocer la historia de Savitski y el arte que la rodea.
+Para quien se quede en Taskent, el Museo de Artes Aplicadas es un buen lugar para ver más arte uzbeko. Queda a un corto trayecto en taxi de Tashkent City, por lo que en una sola tarde es posible ver la exposición y el museo. El Museo Estatal de Arte de Uzbekistán, en la avenida Amir Timur, está cerrado por reforma desde julio de 2023.

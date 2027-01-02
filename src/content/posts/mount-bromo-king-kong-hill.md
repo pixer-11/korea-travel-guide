@@ -136,4 +136,4 @@ Cemoro Lawang sits at roughly 2,200 metres. Before dawn it is cold enough to sur
 - Water, plus snacks if you are walking up.
 - A lens cloth, because grit settles on everything.
 
-The dry season, roughly May to October, usually brings the clearest dawns. In the wet months, cloud can fill the caldera completely, and that is lovely in its own way. Bromo's activity level also changes, so check current alerts before you plan the descent. The whole caldera closes for the Tengger ritual of Wulan Kapitu (in 2027 from 5pm on 6 January until the end of the following day).
+The dry season, roughly May to October, usually brings the clearest dawns. In the wet months, cloud can fill the caldera completely, and that is lovely in its own way. Bromo's activity level also changes, so check current alerts before you plan the descent. The whole caldera closes on a few days each year for Tengger rituals, holidays and clean-ups. In 2027 these are 5pm on 6 January to the end of 7 January, 7 to 10 March, 29 March to 1 April, 20 to 23 May and 14 to 15 December.

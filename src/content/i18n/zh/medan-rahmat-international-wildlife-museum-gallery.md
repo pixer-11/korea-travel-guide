@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: medan-rahmat-international-wildlife-museum-gallery
-srcHash: 'e6174e2f0f71'
+srcHash: 'a9d6badcc7af'
 title: 棉兰拉赫马特国际野生动物博物馆暨美术馆旅行指南
 description: 拉赫马特国际野生动物博物馆暨美术馆位于新棉兰区（Medan Baru）Petisah Hulu的Jl. S. Parman，从棉兰市中心过去车程很短。评分4.6★（3,052条评价）。本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 拉赫马特国际野生动物博物馆暨美术馆（Rahmat International Wildlife Museum & Gallery）位于新棉兰区（Medan Baru）Petisah Hulu的Jl. S. Parman，从棉兰市中心打车过去不远。馆内收藏了大量动物标本，并以栖息地场景的形式陈列，另设咖啡馆和礼品店。开放时间为上午9点–下午5点。周末通常上午10点–下午1点人最多，建议上午9点至10点之间到。
@@ -15,7 +15,7 @@ faq:
   - q: 建议参观多久？
     a: 想把各个场景好好看一遍，需要1–2小时；如果还要逛咖啡馆和礼品店，就再多留些时间。
   - q: 附近还有什么可看？
-    a: 迈蒙宫、棉兰大清真寺（Masjid Raya Al-Mashun）以及克萨万（Kesawan）一带的张阿辉故居离这里都不远，打车即到，串在一起正好玩半天。
+    a: 棉兰大清真寺（Masjid Raya Al-Mashun）和克萨万（Kesawan）一带的张阿辉故居离这里都不远，打车即到，串在一起正好玩半天。迈蒙宫已于2026年11月闭馆修复，计划2027年2月重新开放。
 ---
 
 ## Jalan S. Parman上的玻璃眼睛
@@ -77,7 +77,7 @@ faq:
 
 博物馆很适合纳入棉兰市中心的半日游行程，以下几处打车都不远：
 
-- **迈蒙宫（Istana Maimun）**：日里苏丹的黄色王宫，建于19世纪末，融合了马来、莫卧儿和欧洲风格。
+- **迈蒙宫（Istana Maimun）**：日里苏丹的黄色王宫，建于19世纪末，融合了马来、莫卧儿和欧洲风格。2026年11月起闭馆修复，计划2027年2月重新开放。
 - **棉兰大清真寺（Masjid Raya Al-Mashun）**：紧邻王宫，以黑色穹顶和八角形布局著称。参观时请着装得体，并避开礼拜时间。
 - **张阿辉故居（Tjong A Fie Mansion）**：位于克萨万（Kesawan）历史街区的华商宅邸，满屋旧时家具，承载着家族往事。
 

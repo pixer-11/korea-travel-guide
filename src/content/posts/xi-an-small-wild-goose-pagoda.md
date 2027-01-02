@@ -46,7 +46,7 @@ faq:
     a: The South Gate of the Ming city wall is about 1.5 km north, and the Forest of Steles Museum sits just inside it. The Big Wild Goose Pagoda is a short taxi ride south-east.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## A Tang tower with its top missing
@@ -61,7 +61,7 @@ The pagoda is one piece of a larger compound. Plan on walking through:
 
 - **The pagoda itself.** It is square and multi-eaved, an older shape than the stepped Big Wild Goose Pagoda. Long vertical cracks run up its faces, and local legend says earthquakes split it open and later sealed it shut again.
 - **The temple bell.** A large Jin-dynasty iron bell hangs in its own pavilion. Its dawn ringing was one of the traditional "Eight Sights of Guanzhong" (雁塔晨钟).
-- **Xi'an Museum.** It sits at the south end of the grounds and covers the city's history from prehistory to the Qing dynasty, with strong Tang ceramics and Buddhist sculpture. The basement galleries of the permanent display closed for fire-system work on 4 November 2026 for about two months, and on 25 December the museum posted another closure notice for them, so check whether they have reopened.
+- **Xi'an Museum.** It sits at the south end of the grounds and covers the city's history from prehistory to the Qing dynasty, with strong Tang ceramics and Buddhist sculpture. The basement galleries of the permanent display have been closed since 4 November 2026. After fire-system work, a renovation began there on 1 January 2027, and it is expected to last until 30 September 2027. The grounds and the other galleries stay open.
 - **The surrounding park.** It has old cypresses, stone steles and paved paths. This is why the place feels like a garden and not a ticket queue.
 
 The pagoda's narrow interior stairs have opened and closed to climbers over the years. A climb is ticketed separately from the grounds when it runs, and the price is posted at the base.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: xi-an-small-wild-goose-pagoda
-srcHash: '3a96179e61c9'
+srcHash: '1b3cc39dd830'
 title: 'Pagoda de la Pequeña Oca Salvaje: guía de viaje de Xi''an (4.6★)'
 description: En el distrito de Beilin de Xi'an, en el 72 Youyi West Road, se alza la Pagoda de la Pequeña Oca Salvaje, a unos 15 minutos a pie de la estación de metro de Nanshaomen. Tiene una valoración de 4.6★ (579 reseñas). Le contamos qué opinan los visitantes, cuáles son los horarios y qué conviene saber.
 quickAnswer: En el distrito de Beilin de Xi'an, en el 72 Youyi West Road, se alza la Pagoda de la Pequeña Oca Salvaje, a unos 15 minutos a pie de la estación de metro de Nanshaomen. Esta torre de ladrillo se levantó a comienzos del siglo VIII, durante la dinastía Tang, y comparte recinto con el Museo de Xi'an. Suele recibir muchos menos visitantes que su hermana mayor, la pagoda homónima. Reserve entre 1.5 y 2 horas para la visita y lleve el pasaporte, porque se lo pedirán en la entrada. Evite los martes, día en que el Museo de Xi'an cierra salvo que sea festivo nacional, y consulte los horarios y el sistema de reservas en los canales oficiales.
@@ -30,7 +30,7 @@ La pagoda no es más que una parte de un conjunto mayor. El recorrido incluye lo
 
 - **La pagoda.** Es de planta cuadrada y tiene múltiples aleros, una forma más antigua que la de los pisos escalonados de la Pagoda de la Gran Oca Salvaje. Sus caras están surcadas por largas grietas verticales. Según una leyenda local, los terremotos la partieron en dos y más tarde volvieron a cerrarla.
 - **La campana del templo.** En un pabellón propio cuelga una gran campana de hierro de la dinastía Jin. Su repique al amanecer era una de las tradicionales «Ocho Vistas de Guanzhong» (雁塔晨钟).
-- **El Museo de Xi'an.** Se encuentra en el extremo sur del recinto y recorre la historia de la ciudad desde la prehistoria hasta la dinastía Qing. Destacan sus colecciones de cerámica Tang y de escultura budista. Las salas del sótano de la exposición permanente se cerraron el 4 de noviembre de 2026 por obras en el sistema contra incendios durante unos dos meses, y el 25 de diciembre el museo publicó otro aviso de cierre de esas salas, así que compruebe si han reabierto.
+- **El Museo de Xi'an.** Se encuentra en el extremo sur del recinto y recorre la historia de la ciudad desde la prehistoria hasta la dinastía Qing. Destacan sus colecciones de cerámica Tang y de escultura budista. Las salas del sótano de la exposición permanente están cerradas desde el 4 de noviembre de 2026. Tras las obras en el sistema contra incendios, el 1 de enero de 2027 empezó su renovación, que está previsto que dure hasta el 30 de septiembre de 2027. El recinto y las demás salas siguen abiertos.
 - **El parque.** Abundan los cipreses centenarios, las estelas de piedra y los caminos empedrados. Gracias a todo ello, el lugar tiene más de jardín que de cola de taquilla.
 
 La estrecha escalera interior de la pagoda se ha abierto y cerrado al público varias veces a lo largo de los años. Cuando está abierta, la subida se paga aparte de la entrada al recinto, y el precio aparece indicado en la base de la torre.

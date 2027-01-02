@@ -66,10 +66,10 @@ faq:
   - q: How much time should I plan for a visit?
     a: About an hour to ninety minutes covers the ramparts, the stilt houses, and the small museum near the entrance.
   - q: Is Fort Somba Opu the same as Fort Rotterdam?
-    a: No, they're different sites. Fort Rotterdam is downtown and heavily visited; Fort Somba Opu is in Barombong and sees far fewer tourists despite being the older historical seat of the Gowa Sultanate.
+    a: No, they're different sites. Fort Rotterdam is downtown and heavily visited; Fort Somba Opu is in Barombong and sees far fewer tourists despite being the older historical seat of the Gowa Sultanate. Fort Rotterdam closed for restoration on 5 November 2026, with no reopening date announced.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 Most visitors to Makassar go straight to Fort Rotterdam downtown and never make it out to Barombong, which is exactly why Fort Somba Opu feels different the moment you walk through the brick gateway. There's no ticket queue, no tour buses idling outside, just red laterite-brick walls rebuilt on the footprint of a fort that once controlled the mouth of the Jeneberang River.

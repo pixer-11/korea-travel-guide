@@ -60,7 +60,7 @@ faq:
   - q: What's the best time for sunset?
     a: Makassar sits near the equator, so the sun sets around 6pm–6:30pm all year. Arrive between 3pm and 5pm to get a seat before the evening crowd.
   - q: What else is nearby?
-    a: Fort Rotterdam and the La Galigo Museum are on the same road, and Losari Beach's promenade, known for pisang epe stalls at dusk, is a short ride south.
+    a: Losari Beach's promenade, known for pisang epe stalls at dusk, is a short ride south. Fort Rotterdam, on the same road, closed for restoration on 5 November 2026 along with the La Galigo Museum inside it, and no reopening date has been announced.
 aiGenerated: true
 draft: false
 updatedDate: '2027-01-02'
@@ -89,7 +89,7 @@ Try not to show up after 7pm on a Friday or Saturday expecting a view seat. That
 
 ## Getting there
 
-The address is Jl. Ujung Pandang No.8, in the grid of streets just inland from the harbour. Fort Rotterdam, the Dutch-era fortress built on a Gowa sultanate site, is a few minutes' walk away on the same road.
+The address is Jl. Ujung Pandang No.8, in the grid of streets just inland from the harbour. Fort Rotterdam, the Dutch-era fortress built on a Gowa sultanate site, is a few minutes' walk away on the same road. It has been closed for restoration since 5 November 2026.
 
 Most visitors arrive by Grab or Gojek, which work well across Makassar and avoid haggling with taxis. From Sultan Hasanuddin International Airport, allow roughly 30–45 minutes depending on traffic. Enter the address rather than the name, since ride-hailing pins on smaller venues can drift.
 
@@ -111,7 +111,7 @@ Makassar is a majority-Muslim city. Keep things relaxed and courteous, and be mi
 
 ## Build an evening around it
 
-The lounge works best as the middle of a longer evening in the old town. Start at Fort Rotterdam in the afternoon, when the whitewashed bastions and the La Galigo Museum inside are open and the sun is still high.
+The lounge works best as the first stop of a longer evening in the old town. The usual afternoon visit on this road, Fort Rotterdam with its La Galigo Museum, closed for restoration on 5 November 2026, and no reopening date has been announced.
 
 Walk or ride over for the 3pm–5pm window and stay through sunset. Afterwards, head down to Losari Beach, where street stalls sell pisang epe: flattened grilled banana with palm sugar syrup. It's the city's classic seafront snack.
 

@@ -39,7 +39,7 @@ faq:
     a: Late February in Kyoto is usually cold and dry, and mornings are the coldest part of the day. Runners typically wear throwaway layers at the start, and spectators dress warmly because they stand still for long periods.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## A race that crosses the old capital
@@ -74,7 +74,7 @@ Don't expect to see the temple gardens themselves mid-race. You pass gates, wall
 
 The finish has one of the more dramatic backdrops of any city marathon. Heian-jingu's outer torii straddles Jingu-michi, the broad avenue running up to the shrine. It's a reinforced-concrete gate painted vermilion and tall enough to dwarf the buses passing beneath it.
 
-The Okazaki area around it is Kyoto's museum quarter. The National Museum of Modern Art, Kyoto, the Kyoto City KYOCERA Museum of Art and ROHM Theatre Kyoto all stand within a short walk. Wide pavements and open plazas make this the easiest place for friends and family to gather after the race.
+The Okazaki area around it is Kyoto's museum quarter. The Kyoto City KYOCERA Museum of Art and ROHM Theatre Kyoto stand within a short walk. The National Museum of Modern Art, Kyoto, across the street from the KYOCERA museum, is closed from January 18 to the end of March 2027. Wide pavements and open plazas make this the easiest place for friends and family to gather after the race.
 
 The nearest station to the finish is Higashiyama Station on the Tozai subway line. From there it's roughly a ten-minute walk north to the torii. Keihan's Sanjo Station and Jingu-Marutamachi Station are also within walking distance for anyone heading back toward Osaka.
 

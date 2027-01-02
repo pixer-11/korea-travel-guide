@@ -105,7 +105,7 @@ faq:
       Japan Rural Toy Museum are all within walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Willows, stone and black-and-white walls
@@ -163,7 +163,7 @@ The quietest windows in the forecast are 7am–8am and 10pm–11pm on both weekd
 
 A few habits help:
 
-- **Boats**: the flat-bottomed Kurashiki River boats are steered by a boatman with a pole. Tickets are sold at the counter near Kurashiki-kan, and departures fill up on busy days. Buy yours first, then explore.
+- **Boats**: the flat-bottomed Kurashiki River boats are steered by a boatman with a pole. In January and February they run only on Saturdays, Sundays and public holidays. Tickets are sold at the counter near Kurashiki-kan, and departures fill up on busy days. Buy yours first, then explore.
 - **Eating**: many shops on Honmachi Street sell takeaway snacks you can enjoy as you walk.
 - **Paying**: cards and IC transit cards work in many places. Small craft stalls may still prefer cash.
 - **Neighbours**: people live in some of these townhouses. Keep your voice down early and late, and don't step into doorways for photos.

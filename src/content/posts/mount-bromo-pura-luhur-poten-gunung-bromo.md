@@ -46,7 +46,7 @@ faq:
   - q: How long should I spend at the temple?
     a: '10 to 15 minutes is plenty. The crater steps further on are closed for now: since the eruption of 5 November 2026 nobody may go within 1 km of the crater.'
   - q: When is Yadnya Kasada held?
-    a: It falls around the full moon of the Tenggerese month of Kasada, and the date moves every year. The park closed to tourists for it from 10 to 13 June in 2025 and from 30 May to 2 June in 2026, so check the national park's announcements before you fix your dates.
+    a: It falls around the full moon of the Tenggerese month of Kasada, and the date moves every year. In 2027 the park is closed to tourists from 20 to 23 May for the ritual and the clean-up after it. The calendar can change, so check the national park's announcements before you fix your dates.
   - q: Is the temple crowded like the Bromo sunrise viewpoints?
     a: No. Because it's a brief stop rather than the main destination, it stays quiet even on busy sunrise mornings; lingering a few minutes after your group moves on usually gets you the place alone.
   - q: What should I wear or bring?
@@ -86,7 +86,7 @@ Once a year, this quiet temple becomes the center of the Tengger calendar. Durin
 
 The procession ends at Pura Luhur Poten, where prayers are held through the night, before the crowd continues up to the crater rim to throw offerings into Bromo's caldera itself, an act meant to ask for blessing and prosperity. It isn't a night for sightseers. In 2025 and 2026 the park closed the whole caldera to tourists and let in only those taking part in the ritual.
 
-The date shifts from year to year. The park shut from 10 to 13 June in 2025 and from 30 May to 2 June in 2026. If you're travelling around then, check the national park's announcements and plan your Bromo morning before or after the closure.
+The date shifts from year to year. The 2027 closure runs from 20 to 23 May, clean-up included. If you're travelling around then, check the national park's announcements and plan your Bromo morning before or after the closure.
 
 ## The Sea of Sand around it
 

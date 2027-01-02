@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kurashiki-kurashiki-bikan-historical-quarter
-srcHash: '32e316d69623'
+srcHash: '4cd0eec92122'
 title: 'Barrio histórico de Bikan, en Kurashiki: guía de viaje'
 description: A unos 15 minutos a pie al sur de la estación JR de Kurashiki, en la prefectura de Okayama, el barrio histórico de Bikan conserva el antiguo distrito comercial que se extiende junto a su canal. Con 4.4★ (27,962 reseñas), aquí encontrará qué opinan los visitantes, los horarios y consejos prácticos.
 quickAnswer: El barrio histórico de Bikan es el antiguo distrito comercial de Kurashiki, en la prefectura de Okayama, y se extiende a orillas de un canal a unos 15 minutos a pie al sur de la estación JR de Kurashiki. Sus calles pueden recorrerse a cualquier hora del día o de la noche. Durante el fin de semana conviene evitar la franja de 10am–7pm, que es cuando más gente hay. Si llega entre las 7am y las 10am, o bien después de las 7pm, podrá contemplar los sauces y los almacenes de paredes blancas sin aglomeraciones.
@@ -73,7 +73,7 @@ Según la previsión, las franjas más tranquilas son de 7am a 8am y de 10pm a 1
 
 Algunas costumbres le facilitarán la visita:
 
-- **Barcas**: un barquero las impulsa con una pértiga por el río Kurashiki. Los billetes se venden en la taquilla próxima al Kurashiki-kan y, los días de mucha afluencia, las salidas se completan. Compre el suyo antes de empezar a explorar.
+- **Barcas**: un barquero las impulsa con una pértiga por el río Kurashiki. En enero y febrero solo navegan los sábados, domingos y festivos. Los billetes se venden en la taquilla próxima al Kurashiki-kan y, los días de mucha afluencia, las salidas se completan. Compre el suyo antes de empezar a explorar.
 - **Comida**: muchas tiendas de la calle Honmachi venden tentempiés para llevar que puede disfrutar mientras pasea.
 - **Pagos**: en muchos establecimientos se aceptan tarjetas y tarjetas IC de transporte, aunque es posible que los pequeños puestos de artesanía prefieran el efectivo.
 - **Vecinos**: algunas de estas casas siguen habitadas. Hable en voz baja a primera y a última hora, y no se meta en los portales para hacer fotos.

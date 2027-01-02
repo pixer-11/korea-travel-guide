@@ -37,7 +37,7 @@ faq:
     a: The paintings are at the Savitsky Museum in Nukus, western Uzbekistan. You can get there from Tashkent by a short domestic flight or an overnight train.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-02'
 ---
 
 ## The man behind the diaries
@@ -70,4 +70,4 @@ Visitors to Tashkent City Mall usually move around like this:
 
 The diaries tell you about the man, but the paintings he rescued are in Nukus. That is the next step if the exhibition catches you. Nukus is a short domestic flight or an overnight train from Tashkent. In the museum there you can see the works by Alexander Volkov, Usto Mumin and others that Savitsky saved from destruction.
 
-If you are staying in Tashkent, the State Museum of Arts of Uzbekistan on Amir Timur Avenue is the closest place for more Central Asian painting. The Museum of Applied Arts is another good choice. Both sit within an easy taxi hop of Tashkent City, so you can take in Savitsky's story and the art around it in a single afternoon.
+If you are staying in Tashkent, the Museum of Applied Arts is a good place for more Uzbek art. It sits within an easy taxi hop of Tashkent City, so you can see the exhibition and the museum in a single afternoon. The State Museum of Arts of Uzbekistan on Amir Timur Avenue has been closed for renovation since July 2023.

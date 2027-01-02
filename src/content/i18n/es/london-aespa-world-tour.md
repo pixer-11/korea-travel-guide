@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-aespa-world-tour
-srcHash: '114b040c21f3'
+srcHash: 'b5a5a844d4af'
 title: 'Gira mundial de aespa: fechas, entradas y recinto (Londres)'
 description: La gira mundial de aespa llega a Londres el sábado 16 de enero de 2027 con un concierto en el pabellón The O2, en la península de Greenwich. Las entradas se venden a través de los canales autorizados del recinto.
 quickAnswer: La gira mundial de aespa llega a Londres el sábado 16 de enero de 2027 con un concierto en el pabellón The O2, en la península de Greenwich. Las entradas se venden a través de los canales autorizados del recinto. Para llegar al recinto, cruce la plaza desde la estación de North Greenwich, de la línea Jubilee, que utiliza la mayoría del público.
@@ -81,4 +81,4 @@ Los fans suelen recurrir a alguna de estas opciones:
 - **Tomar un autobús** en las paradas de la estación en dirección a Greenwich o Stratford y enlazar allí con el DLR o el Overground.
 - **Alojarse cerca:** con los hoteles de la península y de los alrededores de Canary Wharf, la vuelta tras el concierto es corta.
 
-Quienes vienen de fuera de Londres suelen aprovechar para pasar el fin de semana. El día anterior o el siguiente lo dedican a Greenwich, con su Real Observatorio, el Cutty Sark y el mercado de Greenwich, tres visitas a un corto trayecto en autobús o en barco desde la península.
+Quienes vienen de fuera de Londres suelen aprovechar para pasar el fin de semana. El día anterior o el siguiente lo dedican a Greenwich, con el Cutty Sark, el Museo Marítimo Nacional y el mercado de Greenwich, tres visitas a un corto trayecto en autobús o en barco desde la península. El Real Observatorio, en lo alto de la colina, cerró por obras el 2 de noviembre de 2026.

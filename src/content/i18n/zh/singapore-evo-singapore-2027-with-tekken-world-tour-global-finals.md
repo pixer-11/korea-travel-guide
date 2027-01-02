@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: singapore-evo-singapore-2027-with-tekken-world-tour-global-finals
-srcHash: 'f4abcf8e2398'
+srcHash: 'd80f308c066b'
 title: 2027新加坡Evo格斗大赛（同期举办铁拳世界巡回赛全球总决赛）：日期、门票与场馆（新加坡）
 description: 2027新加坡Evo格斗大赛日程为1月15日至17日，场馆是位于新加坡滨海湾区的滨海湾金沙会展中心。铁拳世界巡回赛全球总决赛的首个比赛日为1月14日。
 quickAnswer: 2027新加坡Evo格斗大赛日程为1月15日至17日，场馆是位于新加坡滨海湾区的滨海湾金沙会展中心（Marina Bay Sands Expo and Convention Centre）。铁拳世界巡回赛全球总决赛的首个比赛日为1月14日。门票与赛程由主办方RTS在evosingapore.gg/tickets公布。离场馆最近的地铁站是海湾舫站（Bayfront），环线和滨海市区线均在此停靠。
@@ -15,7 +15,7 @@ faq:
   - q: 新加坡1月的天气怎么样？
     a: 1月正值东北季风季，天气炎热潮湿，常有大阵雨，多在午后落下。展馆内冷气开得很足，参加活动的人一般会随身带件薄外套。
   - q: 场馆附近哪里可以吃饭？
-    a: 最近的是购物商城地下层的美食广场Rasapura Masters。滨海湾花园里的Satay by the Bay就在隔壁，Makansutra Gluttons Bay和老巴刹（Lau Pa Sat）也都不远。
+    a: 最近的是购物商城地下层的美食广场Rasapura Masters。小贩中心Makansutra Gluttons Bay和老巴刹（Lau Pa Sat）也都不远。
 ---
 
 会展大厅的天花板下，一排排显示器整齐排开。摇杆咔嗒作响，隔着三排，有人完成翻盘，人群随即爆发出欢呼。这就是Evo格斗大赛（Evolution Championship Series）公开赛区的日常景象。2027新加坡Evo则是这项赛事首次落地东南亚。
@@ -68,7 +68,7 @@ Evo的日程为2027年1月15日至17日，场馆为滨海湾金沙会展中心�
 
 三天的比赛离不开吃，而新加坡恰好是全世界最容易在短暂休息时吃好的城市之一。购物商城地下层的美食广场Rasapura Masters以食堂形式供应海南鸡饭、叻沙、炒粿条等小贩风味，是离展厅最近的快餐选择。
 
-想去正宗的小贩中心，可以走过天桥到隔壁的滨海湾花园，那里有Satay by the Bay。海湾对岸、滨海艺术中心旁的Makansutra Gluttons Bay是夜晚吃沙爹和烤魔鬼鱼的热门去处。中央商务区的老巴刹（Lau Pa Sat）搭车很快就到，那里有维多利亚时代的铸铁亭阁，入夜后还有沙爹街。
+原本最近的小贩中心是滨海湾花园里的Satay by the Bay，已于2026年9月底停业。海湾对岸、滨海艺术中心旁的Makansutra Gluttons Bay是夜晚吃沙爹和烤魔鬼鱼的热门去处。中央商务区的老巴刹（Lau Pa Sat）搭车很快就到，那里有维多利亚时代的铸铁亭阁，入夜后还有沙爹街。
 
 ## 赛事周末的新加坡生活须知
 

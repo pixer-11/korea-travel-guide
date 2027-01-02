@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: xi-an-xi-an-museum
-srcHash: '7d849d9a5b78'
+srcHash: '214b14524ea9'
 title: 'Museo de Xi''an: Guía de viaje (4.6★)'
 description: 'El Museo de Xi''an, en Youyi Xi Lu, en el distrito de Beilin, cerca de la Puerta Sur de la antigua muralla de la ciudad, es un museo gratuito y bien gestionado que abarca más de 3.000 años de historia de Xi''an, y comparte parque con la Pequeña Pagoda del Ganso Salvaje, que se conserva del Templo Jianfu de la dinastía Tang. 4.6★ (210 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Museo de Xi''an, en Youyi Xi Lu, en el distrito de Beilin, cerca de la Puerta Sur de la antigua muralla de la ciudad, es un museo gratuito y bien gestionado que abarca más de 3.000 años de historia de Xi''an, y comparte parque con la Pequeña Pagoda del Ganso Salvaje, que se conserva del Templo Jianfu de la dinastía Tang. Calcula entre 2 y 2,5 horas: alrededor de una hora en las salas y luego un paseo tranquilo por los jardines y los terrenos de la pagoda. Ve un día de semana por la mañana que no sea martes, cuando el museo cierra, para tener los patios casi para ti antes de que lleguen los grupos turísticos.'
@@ -46,7 +46,7 @@ Los habitantes locales usan estos jardines como usarían cualquier parque de la 
 
 La primavera de Xi'an (abril-mayo) y el otoño (finales de septiembre-octubre) ofrecen el clima más suave y la mejor luz sobre el ladrillo de la pagoda; el verano es intensamente húmedo y los jardines apenas tienen sombra al mediodía. Las mañanas de días de semana, poco después de la apertura, son sistemáticamente las más tranquilas: los autobuses turísticos suelen llegar a partir de última hora de la mañana, sobre todo los fines de semana y en torno a los días festivos nacionales chinos, cuando tanto las salas como los patios se llenan rápidamente. Si tu horario es flexible, esa primera hora del día es la que hay que aprovechar.
 
-De mediados de noviembre a mediados de marzo, el museo abre de 9:00 a 17:30, con última entrada a las 16:30; el resto del año el horario es distinto. Cierra los martes, salvo en los festivos nacionales. Las salas del sótano de la exposición permanente cerraron el 4 de noviembre de 2026 por obras en el sistema contra incendios, durante unos dos meses, y el 25 de diciembre el museo publicó otro aviso de cierre de esas salas, así que comprueba si ya han reabierto.
+De mediados de noviembre a mediados de marzo, el museo abre de 9:00 a 17:30, con última entrada a las 16:30; el resto del año el horario es distinto. Cierra los martes, salvo en los festivos nacionales. Las salas del sótano de la exposición permanente están cerradas desde el 4 de noviembre de 2026. Tras las obras en el sistema contra incendios, el 1 de enero de 2027 empezó su renovación, que está previsto que dure hasta el 30 de septiembre de 2027. El recinto y las demás salas siguen abiertos.
 
 ## Cómo visitarlo como un local
 

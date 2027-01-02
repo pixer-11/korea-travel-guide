@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: makassar-fort-somba-opu
-srcHash: 'bde04dea1326'
+srcHash: '7ed5dddfbc64'
 title: 'Fuerte Somba Opu: Guía de viaje de Makassar (4,3★)'
 description: 'El Fuerte Somba Opu se encuentra en Barombong, en el distrito de Gowa, justo al sur de Makassar: una reconstrucción de un fuerte del siglo XVI que fue sede del Sultanato de Gowa. 4,3★ (1.020 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Fuerte Somba Opu se encuentra en Barombong, en el distrito de Gowa, justo al sur de Makassar: una reconstrucción de un fuerte del siglo XVI que fue sede del Sultanato de Gowa. Pasa bastante desapercibido en comparación con el Fuerte Rotterdam. Abre todos los días desde las 9:00 (hasta las 22:00 la mayoría de las noches, y hasta medianoche los sábados), y las horas más tranquilas son las mañanas de días laborables, entre las 9:00 y el mediodía. Conviene reservar entre una hora y una hora y media para recorrer las murallas y los terrenos.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo debo reservar para la visita?
     a: Entre una hora y una hora y media alcanza para recorrer las murallas, las casas sobre pilotes y el pequeño museo situado cerca de la entrada.
   - q: ¿Es el Fuerte Somba Opu lo mismo que el Fuerte Rotterdam?
-    a: No, son lugares distintos. El Fuerte Rotterdam está en el centro y recibe muchísimos visitantes; el Fuerte Somba Opu, en cambio, se encuentra en Barombong y recibe muchos menos turistas, pese a ser la sede histórica más antigua del Sultanato de Gowa.
+    a: No, son lugares distintos. El Fuerte Rotterdam está en el centro y recibe muchísimos visitantes; el Fuerte Somba Opu, en cambio, se encuentra en Barombong y recibe muchos menos turistas, pese a ser la sede histórica más antigua del Sultanato de Gowa. El Fuerte Rotterdam cerró por restauración el 5 de noviembre de 2026 y no se ha anunciado fecha de reapertura.
 ---
 
 La mayoría de los visitantes de Makassar va directamente al Fuerte Rotterdam, en el centro, y nunca llega hasta Barombong. Precisamente por eso el Fuerte Somba Opu se siente distinto en cuanto se cruza su portal de ladrillo. Aquí no hay colas para comprar entradas ni autobuses turísticos esperando afuera: solo muros de ladrillo rojo de laterita, reconstruidos sobre los cimientos de un fuerte que en su día controló la desembocadura del río Jeneberang.

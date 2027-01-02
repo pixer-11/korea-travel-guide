@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: london-hatsune-miku-concert
-srcHash: '6813823a362b'
+srcHash: '6fd7326601af'
 title: 'Concierto de Hatsune Miku en Londres: fecha, entradas y recinto'
 description: El concierto de Hatsune Miku en Londres estaba previsto para el 12 de noviembre de 2026 en el pabellón The O2, situado en la península de Greenwich (Greenwich Peninsula).
 quickAnswer: El concierto de Hatsune Miku en Londres estaba previsto para el 12 de noviembre de 2026 en el pabellón The O2, en la península de Greenwich (Greenwich Peninsula). Las entradas para los espectáculos de este recinto se venden en su web oficial y a través de sus distribuidores autorizados. La estación de metro más cercana es North Greenwich, en la línea Jubilee, a pocos minutos a pie del pabellón.
@@ -35,7 +35,7 @@ Hay cuatro maneras de llegar al pabellón:
 - **London Cable Car**, el teleférico que cruza el Támesis desde Royal Docks hasta la península.
 - **Autobuses**, con final de trayecto en la estación de autobuses de North Greenwich, junto a la del metro.
 
-Al terminar un concierto en el pabellón, todo el público se dirige a la vez hacia la línea Jubilee, y el personal suele retener a la gente en la entrada de la estación para regular el aforo. Por eso muchos asistentes optan por el barco o esperan a que pase la aglomeración en los restaurantes del interior de la cúpula. En barco, Greenwich, con el Cutty Sark y el Real Observatorio, queda a una sola parada río arriba.
+Al terminar un concierto en el pabellón, todo el público se dirige a la vez hacia la línea Jubilee, y el personal suele retener a la gente en la entrada de la estación para regular el aforo. Por eso muchos asistentes optan por el barco o esperan a que pase la aglomeración en los restaurantes del interior de la cúpula. En barco, Greenwich, con el Cutty Sark y el Museo Marítimo Nacional, queda a una sola parada río arriba.
 
 ## Barras de luz, colores y normas de comportamiento
 

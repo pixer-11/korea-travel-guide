@@ -75,10 +75,10 @@ faq:
   - q: When should I avoid to skip the crowds?
     a: Weekends from 5pm to 11pm are the busiest window, as local families and groups gather after dark. A weekday visit or an earlier weekend arrival is calmer.
   - q: What's nearby worth combining with a visit?
-    a: Fort Rotterdam and Makassar's old Dutch colonial quarter are a short walk or quick becak ride away, and pair well with a Losari sunset stop.
+    a: Makassar's old Dutch colonial quarter, around Fort Rotterdam, is a short walk or quick becak ride away and pairs well with a Losari sunset stop. The fort itself closed for restoration on 5 November 2026, with no reopening date announced.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -99,7 +99,7 @@ Walk the strip and you'll pass:
 - Families and couples parked on mats or motorbike seats facing the water
 - The old "Pantai Losari" letter sign, a magnet for photos
 
-Nearby, Fort Rotterdam and the old Dutch colonial quarter are an easy walk or short becak ride away, worth folding into the same outing.
+Nearby, the old Dutch colonial quarter around Fort Rotterdam is an easy walk or short becak ride away, worth folding into the same outing. The fort itself, with the La Galigo Museum inside, closed for restoration on 5 November 2026, and no reopening date has been announced.
 
 ## Getting there
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: makassar-gravity-sky-lounge
-srcHash: 'e58c84edd8a0'
+srcHash: 'aba370f4d1fe'
 title: 'Gravity Sky Lounge: guía de viaje de Makassar (4.6★)'
 description: En pleno centro de Makassar, sobre la calle Jl. Ujung Pandang, se encuentra el lounge bar Gravity Sky Lounge, a poca distancia a pie del Fuerte Rotterdam y del paseo marítimo de la playa de Losari. Tiene una valoración de 4.6★ (972 reseñas); aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: En la calle Jl. Ujung Pandang, en el centro de Makassar, se encuentra el lounge bar Gravity Sky Lounge, a pocos minutos a pie del Fuerte Rotterdam y del paseo marítimo de la playa de Losari. Según el hotel, abre todos los días de 11am a 1am. Las horas más tranquilas van de 3pm a 5pm, así que conviene llegar entonces para conseguir mesa sin agobios antes del atardecer. Los fines de semana, entre las 7pm y las 11pm, es mejor evitarlo, porque es cuando más gente hay.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuál es la mejor hora para ver el atardecer?
     a: Como Makassar está cerca del ecuador, el sol se pone hacia las 6pm o 6:30pm durante todo el año. Llegue entre las 3pm y las 5pm para conseguir sitio antes de que se llene por la noche.
   - q: ¿Qué más hay cerca?
-    a: En la misma calle se encuentran el Fuerte Rotterdam y el Museo La Galigo. Un poco más al sur, a un corto trayecto, está el paseo de la playa de Losari, conocido por sus puestos de pisang epe al caer la tarde.
+    a: Un poco más al sur, a un corto trayecto, está el paseo de la playa de Losari, conocido por sus puestos de pisang epe al caer la tarde. El Fuerte Rotterdam, en la misma calle, cerró por restauración el 5 de noviembre de 2026, igual que el Museo La Galigo, situado en su interior, y no se ha anunciado fecha de reapertura.
 ---
 
 ## Atardecer en Jl. Ujung Pandang
@@ -41,7 +41,7 @@ No cuente con una mesa con vistas si se presenta después de las 7pm un viernes 
 
 ## Cómo llegar
 
-La dirección es Jl. Ujung Pandang No.8, en la cuadrícula de calles que se extiende justo detrás del puerto. A pocos minutos a pie, en la misma calle, se alza el Fuerte Rotterdam, una fortaleza de la época neerlandesa construida sobre un antiguo enclave del sultanato de Gowa.
+La dirección es Jl. Ujung Pandang No.8, en la cuadrícula de calles que se extiende justo detrás del puerto. A pocos minutos a pie, en la misma calle, se alza el Fuerte Rotterdam, una fortaleza de la época neerlandesa construida sobre un antiguo enclave del sultanato de Gowa. Está cerrado por restauración desde el 5 de noviembre de 2026.
 
 La mayoría de los visitantes llega en Grab o Gojek: ambas aplicaciones funcionan bien en todo Makassar y evitan tener que regatear con los taxistas. Desde el Aeropuerto Internacional Sultan Hasanuddin, calcule entre 30 y 45 minutos según el tráfico. Es preferible introducir la dirección en lugar del nombre, porque en las aplicaciones la ubicación de los locales pequeños a veces no es exacta.
 
@@ -63,9 +63,9 @@ Makassar es una ciudad de mayoría musulmana. Mantenga un tono relajado y corté
 
 ## Una velada completa
 
-El lounge funciona mejor como parada central de una tarde más larga por el casco antiguo. Empiece por el Fuerte Rotterdam a primera hora de la tarde, cuando sus bastiones encalados y el Museo La Galigo, situado en su interior, están abiertos y el sol aún está alto.
+El lounge funciona mejor como primera parada de una velada más larga por el casco antiguo. El Fuerte Rotterdam, la visita habitual de la tarde en esta calle, cerró por restauración el 5 de noviembre de 2026 junto con el Museo La Galigo, situado en su interior, y no se ha anunciado fecha de reapertura.
 
-Después, a pie o en coche, diríjase al lounge para aprovechar la franja de 3pm a 5pm y quédese hasta la puesta de sol. A continuación, baje hasta la playa de Losari, donde los puestos callejeros venden pisang epe, un plátano aplastado y asado a la parrilla con almíbar de azúcar de palma. Es el tentempié clásico del paseo marítimo.
+Diríjase al lounge a pie o en coche para aprovechar la franja de 3pm a 5pm y quédese hasta la puesta de sol. A continuación, baje hasta la playa de Losari, donde los puestos callejeros venden pisang epe, un plátano aplastado y asado a la parrilla con almíbar de azúcar de palma. Es el tentempié clásico del paseo marítimo.
 
 Para cenar, Makassar es famosa por el coto Makassar, una sustanciosa sopa de ternera y casquería que se acompaña de ketupat, unos pasteles de arroz. Merece la pena buscar también el konro, una sopa oscura de costilla de ternera, y el pescado del estrecho a la parrilla. Aunque muchos lugareños toman el coto al mediodía, son numerosos los sitios que lo sirven también por la noche.
 

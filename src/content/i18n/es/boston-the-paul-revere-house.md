@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: boston-the-paul-revere-house
-srcHash: '6027beed7d82'
+srcHash: 'd0fc19ce81c0'
 title: 'La Casa de Paul Revere: guía de viaje de Boston (4.5★)'
 description: 'La Casa de Paul Revere se encuentra en el 19 de N Square, en el North End de Boston, sobre el Freedom Trail, a pocos minutos a pie de Faneuil Hall. 4.5★ (5,161 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Casa de Paul Revere se encuentra en el 19 de N Square, en el North End de Boston, sobre el Freedom Trail, a pocos minutos a pie de Faneuil Hall. Abre a las 10:00 y cierra a las 16:15 del 1 de noviembre al 14 de abril y a las 17:15 del 15 de abril al 31 de octubre. Los lunes de enero a marzo permanece cerrada. El momento más tranquilo para visitarla es justo al abrir entre semana o de 10:00 a 11:00 los sábados y domingos, antes de que empiece a llenarse. Calcule entre 20 y 30 minutos para la visita, ya que se trata de una casa pequeña que se recorre habitación por habitación, no de un museo extenso.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuál es el horario de apertura?
     a: La casa abre de 10:00 a 16:15 del 1 de noviembre al 14 de abril y de 10:00 a 17:15 del 15 de abril al 31 de octubre. Cierra los lunes de enero a marzo, así como el Día de Acción de Gracias, Nochebuena, Navidad y Año Nuevo.
   - q: ¿Qué más hay cerca para combinar con esta visita?
-    a: Tanto la Old North Church como la iglesia de Saint Stephen están a poca distancia a pie hacia el norte, lo que permite armar fácilmente un pequeño recorrido a pie sobre la Guerra de Independencia por el North End.
+    a: Tanto la Old North Church como la iglesia de Saint Stephen están a poca distancia a pie hacia el norte, lo que permite armar fácilmente un pequeño recorrido a pie sobre la Guerra de Independencia por el North End. La Old North Church cierra a los turistas en enero y febrero, salvo en la semana de vacaciones escolares de mediados de febrero.
 ---
 
 La casa se inclina ligeramente sobre North Square, y su fachada de tablillas oscuras y ventanas con parteluces en forma de diamante no se parece en nada a las casas de ladrillo que la rodean. Ese es precisamente el punto: se trata de la estructura más antigua que se conserva en el centro de Boston, construida hacia 1680, décadas antes de que Paul Revere llegara a ser su dueño.
@@ -56,7 +56,7 @@ Los guías y el personal presente en cada sala suelen señalar con gusto detalle
 
 Vale la pena detenerse a observar con calma North Square, antes o después de visitar la casa. Es una auténtica plaza de la época colonial, de forma irregular y rodeada por las calles estrechas del North End, y transmite una idea de la escala urbana que el propio Revere habría conocido.
 
-La iglesia de Saint Stephen y la Old North Church, donde se colgaron los faroles del "uno si por tierra, dos si por mar", están ambas a poca distancia a pie hacia el norte, lo que facilita armar un pequeño recorrido a pie sobre la Guerra de Independencia sin tener que desandar mucho camino.
+La iglesia de Saint Stephen y la Old North Church, donde se colgaron los faroles del "uno si por tierra, dos si por mar", están ambas a poca distancia a pie hacia el norte, lo que facilita armar un pequeño recorrido a pie sobre la Guerra de Independencia sin tener que desandar mucho camino. La Old North Church cierra a los turistas en enero y febrero, salvo en la semana de vacaciones escolares de mediados de febrero.
 
 ## Comprar entradas y recorrer la casa
 

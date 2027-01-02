@@ -27,6 +27,15 @@ test('그것이 없어지기 전에 끝난 행사 글은 잡지 않는다', () =
   assert.equal(ask('Portland', 'United States', text, { end: '2026-07-04' }).length, 1);
 });
 
+test('닫는 날이 아직 오지 않은 것은 그날부터 잡는다', () => {
+  const text = 'The Mori Art Museum is upstairs.';
+  const at = (today, end = null) => goneMentions({ region: 'Tokyo', country: 'Japan', text, today, end }).length;
+  assert.equal(at('2027-01-02'), 0); // 아직 열려 있다
+  assert.equal(at('2027-09-24'), 1); // 닫는 날
+  assert.equal(at('2027-01-02', '2027-10-10'), 1); // 닫은 뒤에 열리는 행사 글은 미리 잡는다
+  assert.equal(at('2027-01-02', '2027-05-01'), 0); // 닫기 전에 끝나는 행사
+});
+
 test('다시 열 것으로 본 날이 지나면 그 줄은 쉰다', () => {
   const text = 'Pair it with the Sorolla Museum.';
   assert.equal(ask('Madrid', 'Spain', text).length, 1);

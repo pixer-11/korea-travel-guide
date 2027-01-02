@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: medan-rahmat-international-wildlife-museum-gallery
-srcHash: 'e6174e2f0f71'
+srcHash: 'a9d6badcc7af'
 title: 'Rahmat International Wildlife Museum & Gallery: guía de viaje de Medan'
 description: El Rahmat International Wildlife Museum & Gallery se encuentra en Jl. S. Parman, en Petisah Hulu (Medan Baru), a poca distancia del centro de Medan. Con una valoración de 4.6★ (3,052 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: El Rahmat International Wildlife Museum & Gallery se encuentra en Jl. S. Parman, en Petisah Hulu (Medan Baru), a poca distancia del centro de Medan. Alberga una amplia colección de animales disecados que se exhiben en dioramas que recrean su hábitat, y cuenta además con cafetería y tienda de recuerdos. Abre de 9am a 5pm. Los fines de semana conviene llegar entre las 9am y las 10am, ya que la franja de 10am a 1pm suele ser la de mayor afluencia.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Calcule entre 1 y 2 horas para recorrer los dioramas con calma, a lo que conviene sumar algo más de tiempo para la cafetería y la tienda de recuerdos.
   - q: ¿Qué más se puede visitar en los alrededores?
-    a: A poca distancia se encuentran el Palacio Maimun, la Masjid Raya Al-Mashun (la Gran Mezquita) y la Mansión Tjong A Fie, en la zona de Kesawan. Juntos permiten organizar sin complicaciones una excursión de media jornada.
+    a: A poca distancia se encuentran la Masjid Raya Al-Mashun (la Gran Mezquita) y la Mansión Tjong A Fie, en la zona de Kesawan. Juntas permiten organizar sin complicaciones una excursión de media jornada. El Palacio Maimun cerró por restauración en noviembre de 2026 y planea reabrir en febrero de 2027.
 ---
 
 ## Ojos de cristal en Jalan S. Parman
@@ -77,7 +77,7 @@ Si viaja en familia, reserve aquí algo de tiempo extra. Tomar una bebida fría 
 
 El museo encaja a la perfección en una media jornada por los lugares de interés del centro de Medan, todos ellos a poca distancia:
 
-- **Palacio Maimun (Istana Maimun):** el palacio amarillo del sultán de Deli, construido a finales del siglo XIX, combina elementos malayos, mogoles y europeos.
+- **Palacio Maimun (Istana Maimun):** el palacio amarillo del sultán de Deli, construido a finales del siglo XIX, combina elementos malayos, mogoles y europeos. Cerró por restauración en noviembre de 2026 y planea reabrir en febrero de 2027.
 - **Masjid Raya Al-Mashun:** la Gran Mezquita, próxima al palacio, destaca por sus cúpulas negras y su planta octogonal. Se ruega vestir con recato y evitar las horas de oración.
 - **Mansión Tjong A Fie:** casa de un comerciante chino en la zona histórica de Kesawan, repleta de mobiliario de época y de historia familiar.
 

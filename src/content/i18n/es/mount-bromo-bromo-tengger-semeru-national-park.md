@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mount-bromo-bromo-tengger-semeru-national-park
-srcHash: 'baecde3c9ed8'
+srcHash: '4684cd115dac'
 title: 'Parque Nacional Bromo Tengger Semeru: Guía de viaje al Monte Bromo'
 description: 'El Parque Nacional Bromo Tengger Semeru es un paisaje volcánico de altura en Java Oriental donde se contempla el amanecer sobre el cráter humeante del Monte Bromo desde un mirador sobre un vasto "Mar de Arena" gris. 4.8★ (47,374 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque Nacional Bromo Tengger Semeru es un paisaje volcánico de altura en Java Oriental donde se contempla el amanecer sobre el cráter humeante del Monte Bromo desde un mirador sobre un vasto "Mar de Arena" gris. La mayoría de los visitantes se une a un tour en jeep desde Cemoro Lawang o Malang antes del amanecer; la entrada se reserva por internet y las visitas al amanecer están sujetas a los cierres del parque. Ve en la temporada seca, de abril a octubre, para las vistas más despejadas.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo llego al Monte Bromo desde Surabaya o Malang?
     a: Desde Surabaya son unas 3-4 horas en coche hasta la zona del parque; desde Malang, también aproximadamente 3-4 horas. La mayoría de los visitantes se instala en el pueblo de Cemoro Lawang o en Malang y se une a un tour en jeep 4x4 reservado con antelación para la subida previa al amanecer.
   - q: ¿El parque está abierto para el amanecer todos los días?
-    a: Por lo general, sí, incluso los fines de semana. La caldera se cierra durante algunas ceremonias tenggeresas, entre ellas la de Wulan Kapitu (en 2027, de las 5pm del 6 de enero hasta el final del día siguiente). Consulta los avisos del parque antes de reservar. Los horarios de oficina entre semana que puedes ver listados en internet corresponden a las oficinas administrativas del parque, no al acceso de visitantes. Tu operador de jeep o tu alojamiento se encargan de gestionar la entrada al parque nacional.
+    a: Por lo general, sí, incluso los fines de semana. La caldera se cierra unos días al año por ceremonias tenggeresas, festivos y limpieza. En 2027 cierra de las 5pm del 6 de enero al final del 7 de enero, del 7 al 10 de marzo, del 29 de marzo al 1 de abril, del 20 al 23 de mayo y el 14 y 15 de diciembre. Consulta los avisos del parque antes de reservar. Los horarios de oficina entre semana que puedes ver listados en internet corresponden a las oficinas administrativas del parque, no al acceso de visitantes. Tu operador de jeep o tu alojamiento se encargan de gestionar la entrada al parque nacional.
   - q: ¿Cuál es la mejor época del año para visitar?
     a: La temporada seca, de abril a octubre, ofrece los cielos más despejados y las mejores vistas del amanecer. Los meses de lluvia, de diciembre a febrero, suelen traer niebla que puede ocultar el cráter por completo.
   - q: ¿Cuánto dura la excursión al amanecer?

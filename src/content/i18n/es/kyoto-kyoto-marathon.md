@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kyoto-kyoto-marathon
-srcHash: '89f0465e928a'
+srcHash: '5abeaf32718c'
 title: 'Maratón de Kioto: fechas, inscripciones y sede (Kioto)'
 description: La edición de 2027 del Maratón de Kioto tiene fecha el domingo 21 de febrero de 2027. La salida está en el Takebishi Stadium Kyoto, dentro del parque deportivo Nishikyogoku, y la meta, frente al santuario Heian (Heian-jingu), en el barrio de Okazaki.
 quickAnswer: La edición de 2027 del Maratón de Kioto tiene fecha el domingo 21 de febrero de 2027. La salida está en el Takebishi Stadium Kyoto, dentro del parque deportivo Nishikyogoku (Nishikyogoku Athletic Park), y la meta, frente al santuario Heian (Heian-jingu), en el barrio kiotense de Okazaki. La salida es a las 9:00 y el tiempo límite es de seis horas. El público no necesita entrada, ya que el recorrido discurre por calles abiertas de toda la ciudad.
@@ -50,7 +50,7 @@ No espere ver los jardines de los templos en plena carrera: se pasa junto a puer
 
 Pocas maratones urbanas tienen un telón de fondo tan espectacular en la llegada. El torii exterior del santuario Heian se alza sobre Jingu-michi, la ancha avenida que sube hasta el santuario. Es una puerta de hormigón armado pintada de bermellón, tan alta que los autobuses que pasan por debajo parecen diminutos.
 
-A su alrededor, la zona de Okazaki es el barrio de los museos de Kioto. A pocos pasos se encuentran el Museo Nacional de Arte Moderno de Kioto (The National Museum of Modern Art, Kyoto), el Museo de Arte de la Ciudad de Kioto KYOCERA (Kyoto City KYOCERA Museum of Art) y el ROHM Theatre Kyoto. Gracias a sus aceras anchas y sus explanadas abiertas, es el lugar más cómodo para que amigos y familiares se reúnan tras la carrera.
+A su alrededor, la zona de Okazaki es el barrio de los museos de Kioto. A pocos pasos se encuentran el Museo de Arte de la Ciudad de Kioto KYOCERA (Kyoto City KYOCERA Museum of Art) y el ROHM Theatre Kyoto. El Museo Nacional de Arte Moderno de Kioto (The National Museum of Modern Art, Kyoto), frente al KYOCERA, está cerrado del 18 de enero a finales de marzo de 2027. Gracias a sus aceras anchas y sus explanadas abiertas, es el lugar más cómodo para que amigos y familiares se reúnan tras la carrera.
 
 La estación más próxima a la meta es la de Higashiyama, en la línea Tozai del metro, desde donde se llega al torii en unos diez minutos a pie en dirección norte. Para quien regrese hacia Osaka, también se puede ir andando a las estaciones de Sanjo y Jingu-Marutamachi, de la compañía Keihan.
 

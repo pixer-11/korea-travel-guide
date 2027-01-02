@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mount-bromo-king-kong-hill
-srcHash: 'cf01aedaca83'
+srcHash: 'be67d7103a79'
 title: 'King Kong Hill: guía de viaje del monte Bromo (4.7★)'
 description: 'King Kong Hill es un mirador para ver el amanecer situado justo por debajo de Penanjakan, en el borde de la caldera de Tengger, en el monte Bromo, al que se llega a pie desde la aldea de Cemoro Lawang, aún de noche, o en jeep. 4.7★ (3,989 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: King Kong Hill es un mirador para ver el amanecer situado justo por debajo de Penanjakan, en el borde de la caldera de Tengger, en el monte Bromo, al que se llega a pie desde la aldea de Cemoro Lawang, aún de noche, o en jeep. Los fines de semana, la mayor afluencia se concentra entre las 7am y las 8am, justo después de que salga el sol. Si prefiere contemplar el mar de arena con más calma, vaya entre semana de 1pm a 3pm, o bien los fines de semana a cualquier hora a partir de las 12pm.
@@ -86,4 +86,4 @@ Cemoro Lawang está a unos 2,200 metros de altitud. Antes del amanecer hace un f
 - Agua y, si sube a pie, algo de comer.
 - Una gamuza para el objetivo, porque la arenilla se posa sobre todo.
 
-La estación seca, aproximadamente de mayo a octubre, suele traer los amaneceres más despejados. En los meses de lluvias, las nubes pueden llenar por completo la caldera, algo que tiene su propio encanto. El nivel de actividad del Bromo también varía, así que consulte las alertas vigentes antes de planear el descenso. Toda la caldera se cierra por el ritual tengger de Wulan Kapitu (en 2027, desde las 5pm del 6 de enero hasta el final del día siguiente).
+La estación seca, aproximadamente de mayo a octubre, suele traer los amaneceres más despejados. En los meses de lluvias, las nubes pueden llenar por completo la caldera, algo que tiene su propio encanto. El nivel de actividad del Bromo también varía, así que consulte las alertas vigentes antes de planear el descenso. Toda la caldera se cierra unos días al año por rituales tengger, festivos y limpieza. En 2027 cierra de las 5pm del 6 de enero al final del 7 de enero, del 7 al 10 de marzo, del 29 de marzo al 1 de abril, del 20 al 23 de mayo y el 14 y 15 de diciembre.

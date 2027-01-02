@@ -66,7 +66,7 @@ faq:
     a: Layers — it's cold at the pre-dawn viewpoint and hot and shadeless by mid-morning on the open sand. Closed shoes are essential for the volcanic ash.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## What the Sea of Sand actually is
@@ -120,7 +120,7 @@ Because this is one of Java's most-visited natural sites, don't expect solitude 
 
 ## When to go
 
-The dry season, roughly April through October, gives the clearest skies and the best odds of an unobstructed sunrise. Outside those months, cloud and rain can blot out the whole show. The caldera also closes for Tengger rituals, among them Wulan Kapitu (in 2027 from 5pm on 6 January until the end of the following day).
+The dry season, roughly April through October, gives the clearest skies and the best odds of an unobstructed sunrise. Outside those months, cloud and rain can blot out the whole show. The caldera also closes on a few days each year for Tengger rituals, holidays and clean-ups. In 2027 these are 5pm on 6 January to the end of 7 January, 7 to 10 March, 29 March to 1 April, 20 to 23 May and 14 to 15 December.
 
 Weekdays are calmer than weekends across the board, since domestic tourists flood in for Saturday–Sunday trips. If your schedule is flexible, a Tuesday or Wednesday sunrise run means a thinner jeep convoy and more breathing room on the sand itself.
 
