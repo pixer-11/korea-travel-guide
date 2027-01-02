@@ -109,7 +109,10 @@ for (const lang of ['en', 'ko', 'ja', 'es', 'zh']) {
     if (tp === 'emergency') {
       const sms = await pg.$$eval('a[href^="sms:"]', (els) => els.map((e) => e.getAttribute('href')));
       const badTel = await pg.$$eval('a[href="tel:992"], a[href="tel:70999"], a[href="tel:16"]', (els) => els.length);
-      ok(sms.includes('sms:992') && sms.includes('sms:70999') && badTel === 0, `${path} sms-only lines as sms: (${sms})`);
+      // The refresh of 2027-01-01 folded Singapore's line into the note of 999. Either form
+      // must show the number, and neither may offer it as a call.
+      const shown = await pg.$eval('main', (e) => e.innerText);
+      ok(sms.includes('sms:992') && (sms.includes('sms:70999') || shown.includes('70999')) && badTel === 0, `${path} sms-only lines as sms: (${sms})`);
     }
   }
 }
