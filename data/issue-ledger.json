@@ -4,33 +4,38 @@
   "audit-hours-claims": {
     "HOURS-CONTRADICTION al-ain-al-ain-central-market.md": {
       "since": "2027-01-01",
-      "last": "2027-01-01",
-      "seen": 1
+      "last": "2027-01-02",
+      "seen": 2
     },
     "HOURS-CONTRADICTION arequipa-basilica-cathedral-of-arequipa.md": {
       "since": "2027-01-01",
-      "last": "2027-01-01",
+      "last": "2027-01-02",
+      "seen": 2
+    },
+    "HOURS-CONTRADICTION batumi-alphabetic-tower.md": {
+      "since": "2027-01-02",
+      "last": "2027-01-02",
       "seen": 1
     },
-    "HOURS-CONTRADICTION cambridge-the-fitzwilliam-museum.md": {
-      "since": "2027-01-01",
-      "last": "2027-01-01",
+    "HOURS-CONTRADICTION cameron-highlands-sam-poh-temple.md": {
+      "since": "2027-01-02",
+      "last": "2027-01-02",
       "seen": 1
     },
     "HOURS-CONTRADICTION kuching-kuching-waterfront.md": {
       "since": "2027-01-01",
-      "last": "2027-01-01",
-      "seen": 1
+      "last": "2027-01-02",
+      "seen": 2
     },
     "HOURS-CONTRADICTION makassar-balla-lompoa-museum.md": {
       "since": "2027-01-01",
-      "last": "2027-01-01",
-      "seen": 1
+      "last": "2027-01-02",
+      "seen": 2
     },
     "HOURS-CONTRADICTION victoria-miniature-world.md": {
       "since": "2027-01-01",
-      "last": "2027-01-01",
-      "seen": 1
+      "last": "2027-01-02",
+      "seen": 2
     }
   }
 }
