@@ -5852,7 +5852,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/san-francisco-rich-table": {
-  "hash": "c4e7efe28380",
+  "hash": "afc5df2d32bd",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -12964,7 +12964,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/san-francisco-rich-table": {
-  "hash": "f46ea2c38c9e",
+  "hash": "e07b1411fef7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -20104,7 +20104,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/san-francisco-rich-table": {
-  "hash": "3d5eff2e987c",
+  "hash": "e556aa3d6ffa",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -26852,7 +26852,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/san-francisco-rich-table": {
-  "hash": "9a476b7d3ce6",
+  "hash": "a554c68b208d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -33278,7 +33278,7 @@
   "at": "2026-10-12T08:08:04.513Z"
  },
  "ko/hong-kong-brunch-club": {
-  "hash": "a0888456bac2",
+  "hash": "1539c44b59d9",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -36540,7 +36540,7 @@
   "at": "2026-11-09T08:15:16.999Z"
  },
  "ko/buenos-aires-don-julio-parrilla": {
-  "hash": "3065250d3ec9",
+  "hash": "382cab1fc073",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -47327,21 +47327,21 @@
   "at": "2026-12-27T05:01:38.088Z"
  },
  "ja/hong-kong-brunch-club": {
-  "hash": "bf826772a1cf",
+  "hash": "9d021d0b9389",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T05:01:38.088Z"
  },
  "es/hong-kong-brunch-club": {
-  "hash": "b2c465009a0f",
+  "hash": "fc65aed230b6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T05:01:38.088Z"
  },
  "zh/hong-kong-brunch-club": {
-  "hash": "8872f6d4449c",
+  "hash": "b83bb488a367",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -56098,21 +56098,21 @@
   "at": "2026-12-27T20:22:30.269Z"
  },
  "ja/buenos-aires-don-julio-parrilla": {
-  "hash": "caf0deb72292",
+  "hash": "abd935041e54",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T20:22:30.269Z"
  },
  "es/buenos-aires-don-julio-parrilla": {
-  "hash": "d00ce2795ecf",
+  "hash": "5857785f8ac3",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T20:22:30.269Z"
  },
  "zh/buenos-aires-don-julio-parrilla": {
-  "hash": "d05724228de3",
+  "hash": "64c2e986fd7b",
   "score": 1,
   "registerBreak": false,
   "worst": "",

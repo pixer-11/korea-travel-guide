@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: hong-kong-brunch-club
-srcHash: '87ca2a83aca8'
+srcHash: 'e0d9bff81523'
 title: 'Brunch Club: dónde comer en Hong Kong (4.1★)'
-description: 'Brunch Club es un café informal de horario continuo en Peel Street, en Central, célebre por sus huevos benedictinos, su tostada de aguacate y su café bien cargado, todo en una sala pequeña y llena de plantas. 4.1★ (471 reseñas): lo que opinan los visitantes, horarios y consejos.'
-quickAnswer: Brunch Club es un café informal de horario continuo en Peel Street, en Central, célebre por sus huevos benedictinos, su tostada de aguacate y su café bien cargado, todo en una sala pequeña y llena de plantas. Los fines de semana, entre las 10:00 y las 16:00, es cuando más gente hay, así que conviene ir un día laborable por la mañana o por la noche (17:00–21:00) si se quiere mesa sin esperar. Ten en cuenta que los domingos el horario termina a las 17:00.
+description: 'Brunch Club es un café informal de horario continuo en Peel Street, en Central, célebre por sus huevos benedictinos, su tostada de aguacate y su café bien cargado, todo en una sala pequeña. 4.1★ (471 reseñas): lo que opinan los visitantes, horarios y consejos.'
+quickAnswer: Brunch Club es un café informal de horario continuo en Peel Street, en Central, célebre por sus huevos benedictinos, su tostada de aguacate y su café bien cargado, todo en una sala pequeña. Los fines de semana, entre las 10:00 y las 16:00, es cuando más gente hay, así que conviene ir un día laborable por la mañana o por la noche (17:00–21:00) si se quiere mesa sin esperar. Ten en cuenta que los domingos el horario termina a las 17:00.
 faq:
   - q: ¿A qué hora conviene ir para no esperar?
     a: Lo mejor es acudir entre las 17:00 y las 21:00, la franja más tranquila de lunes a sábado. Los domingos cierra a las 17:00. Las mañanas del fin de semana, de 10:00 a 16:00, son las más concurridas y conviene evitarlas si no te gusta hacer cola.
   - q: ¿Cómo se llega a Brunch Club sin coche?
     a: Se puede tomar el metro (MTR) hasta la estación de Central y caminar unos 10-15 minutos cuesta arriba por SoHo, o subir parte del camino en la escalera mecánica Central-Mid-Levels y recorrer el resto a pie. El taxi también es una opción cómoda, dadas las calles empinadas de la zona.
   - q: ¿Abre Brunch Club los domingos?
-    a: Sí, pero solo de 8:00 a 17:00, un horario más corto que el resto de la semana, así que no conviene planear una visita a última hora del domingo.
+    a: Sí, pero solo de 8:30 a 17:00, un horario más corto que el resto de la semana, así que no conviene planear una visita a última hora del domingo.
   - q: ¿Cuánto se puede esperar pagar?
     a: Los precios son de gama media para Central, en línea con lo que cobran los cafés del barrio, sin ser una opción económica ni un lujo.
   - q: ¿Qué hay cerca para visitar después?
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Peel Street asciende con fuerza desde Central, dejando atrás tiendas de mariscos secos y comercios de muebles vintage, y a media subida aparece Brunch Club, como un pequeño respiro. Es un café de estilo occidental pensado para el desayuno largo y sin prisas, de esos en los que pides un flat white y no te mueves de la mesa en una hora.
+Peel Street asciende con fuerza desde Central, y a media subida aparece Brunch Club, como un pequeño respiro. Es un café de estilo occidental pensado para el desayuno largo y sin prisas, de esos en los que pides un flat white y no te mueves de la mesa en una hora.
 
 La sala es estrecha y luminosa, con grandes ventanales que dejan entrar la luz de la mañana sobre mesas muy juntas. Es el tipo de sitio en el que uno entra tras pasear por SoHo, no un destino que justifique cruzar la bahía solo por ir.
 
@@ -30,7 +30,7 @@ La carta apuesta por el brunch clásico de todo el día, bien ejecutado antes qu
 
 - Platos clásicos de huevo
 - Distintas variedades de tostadas
-- Ensaladas abundantes y boles de cereales para una opción más ligera
+- Ensaladas César, griega y Cobb para una opción más ligera
 - Flat whites y long blacks como es debido, hechos con una máquina de espresso de verdad
 
 Las raciones son lo bastante generosas como para que compartir un entrante entre dos no resulte extraño. Los precios están en la gama media para Central: no es barato, pero va en línea con el resto de cafés del barrio.
@@ -43,7 +43,7 @@ Si la cuesta desanima, el taxi sube sin problema y deja prácticamente en la pue
 
 ## Cuándo ir
 
-Brunch Club abre a las 8:30 entre semana y a las 8:00 los fines de semana, y cierra la mayoría de las noches a las 21:00. El domingo es la excepción: cierra a las 17:00, así que no conviene planear una cena tardía ese día.
+Brunch Club abre todos los días a las 8:30 y cierra a las 21:30 de lunes a sábado. El domingo es la excepción: cierra a las 17:00, así que no conviene planear una cena tardía ese día. Brunch Club & Supper, su café hermano de Leighton Road, en Causeway Bay, abre hasta las 22:00 todos los días.
 
 Las mañanas de fin de semana son el momento crítico. Entre la media mañana y primera hora de la tarde del sábado y el domingo suele concentrarse la mayor afluencia, justo cuando más visitantes quieren desayunar o comer el brunch. Si prefiere evitar la espera, el tramo más tranquilo va de 17:00 a 21:00 todos los días salvo el domingo, cuando el local cierra a las 17:00.
 
@@ -66,7 +66,7 @@ El ritmo de pedido es el habitual de cualquier café: primero el café, después
 
 Ya que se está subiendo por Peel Street, lo mejor es ver Brunch Club como una parada más de una mañana en SoHo, y no como una excursión aparte. Entre las opciones cercanas están:
 
-- PMQ (antiguos cuarteles de policía casados), un complejo de diseño y artesanía a poca distancia cuesta arriba
+- PMQ (antiguos cuarteles de policía casados), un complejo de diseño y artesanía a poca distancia a pie
 - La escalera mecánica Central-Mid-Levels, el sistema de escaleras mecánicas cubiertas al aire libre más largo del mundo
 - El templo Man Mo, en Hollywood Road, unos minutos más al oeste
 

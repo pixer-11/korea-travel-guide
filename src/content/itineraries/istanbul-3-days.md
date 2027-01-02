@@ -51,7 +51,7 @@ itinerary:
         why: After the covered lanes of the bazaar, stretch your legs on the site of the ancient Hippodrome. The square is quieter in the evening once the tour groups have moved on.
         dwellMin: 38
         walkToNext: null
-    rainSwapSlug: istanbul-turk-fatih-tutak
+    rainSwapSlug: istanbul-sakhalin
   - label: Modern art, matcha and dusk on the Bosphorus
     intro: Spend the morning at the Istanbul Museum of Modern Art on the Beyoğlu waterfront. In the afternoon, walk to kinu for a bowl of matcha. Take public transport across to Kuzguncuk on the Asian side, then head up to the Bosphorus View Point to watch the evening light fade over the water.
     stops:

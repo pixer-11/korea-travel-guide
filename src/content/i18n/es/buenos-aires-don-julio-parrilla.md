@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: buenos-aires-don-julio-parrilla
-srcHash: '79c977aa5499'
+srcHash: '566b58e0709e'
 title: 'Don Julio Parrilla: dónde comer en Buenos Aires (4.4★)'
 description: En la esquina de Guatemala 4699 y Gurruchaga, en Palermo Soho (Buenos Aires), se encuentra Don Julio Parrilla, una parrilla de alta gama con una valoración de 4.4★ (20,019 reseñas). Le contamos qué opinan los visitantes, cuál es su horario y algunos consejos prácticos.
 quickAnswer: Don Julio Parrilla es una parrilla de alta gama situada en Guatemala 4699, esquina con Gurruchaga, en pleno Palermo Soho (Buenos Aires). Conviene reservar en línea con varias semanas de antelación y pedir un corte de maduración larga cocido a punto. Los fines de semana, las horas de mayor afluencia van de 1pm a 2pm y de 7pm a 11pm, así que es mejor evitarlas. El almuerzo se sirve de 11:30am a 4pm y la cena de 7pm a 1am.
@@ -22,7 +22,7 @@ faq:
 
 Don Julio ocupa la esquina de Guatemala y Gurruchaga, a pocas cuadras de Plaza Serrano, en Palermo Soho. Por dentro, las paredes están cubiertas de botellas de vino vacías que los comensales han ido firmando con rotulador. Las mesas del salón están muy juntas, y la carne se hace en una parrilla de leña y carbón.
 
-Aquí se viene a disfrutar de cortes clásicos, platos locales y una extensa carta de vinos en un ambiente íntimo. El local también ha figurado en la lista Latin America's 50 Best Restaurants, y la cantidad de gente que atrae lo confirma. Como sus precios están entre los más altos, le recomendamos consultar el menú en la web oficial antes de ir.
+Aquí se viene a disfrutar de cortes clásicos, platos locales y una extensa carta de vinos en un ambiente íntimo. El local también ha figurado en la lista Latin America's 50 Best Restaurants, y la cantidad de gente que atrae lo confirma. Sus precios están entre los más altos. La web oficial no publica la carta, así que mire los precios en la mesa antes de pedir.
 
 ## Qué pedir
 
@@ -47,6 +47,6 @@ En Buenos Aires se cena tarde, normalmente a partir de las 9pm, así que a las 7
 
 ## Cómo llegar y qué hacer después
 
-Las paradas de Subte más cercanas son Scalabrini Ortiz y Plaza Italia, ambas de la Línea D. Desde cualquiera de las dos hay un paseo de 10–15 minutos en dirección noroeste por la cuadrícula de calles de Palermo. Bien entrada la noche, resulta más cómodo ir hasta la esquina en taxi o con una aplicación de transporte.
+Las paradas de Subte más cercanas son Scalabrini Ortiz y Plaza Italia, ambas de la Línea D. Desde cualquiera de las dos hay un paseo de 10–15 minutos por la cuadrícula de calles de Palermo. Bien entrada la noche, resulta más cómodo ir hasta la esquina en taxi o con una aplicación de transporte.
 
 Para una comida completa, calcule unas dos horas. Al salir, los bares de los alrededores de Plaza Serrano y las tiendas de las calles Honduras y El Salvador quedan a un corto paseo. Si necesita caminar un buen rato para bajar la carne, los parques de Palermo próximos a Plaza Italia se encuentran al otro lado de la Avenida Santa Fe.

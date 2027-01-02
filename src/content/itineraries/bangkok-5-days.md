@@ -76,7 +76,7 @@ itinerary:
         why: Book a rooftop table for dinner after drinks at The NORM. Share a few Mediterranean plates around the table.
         dwellMin: 60
         walkToNext: null
-    rainSwapSlug: bangkok-khao-san-sek
+    rainSwapSlug: null
   - label: Khlong Toei Market to Chinatown neon
     intro: Walk the fresh produce aisles at Khlong Toei Market early. In the afternoon, take your time over a vegetable-led meal at Earth House, then walk to Treehouse for coffee. Spend the evening sampling street food under the neon signs of Yaowarat Road.
     stops:

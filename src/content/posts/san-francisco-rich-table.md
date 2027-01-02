@@ -57,7 +57,7 @@ place:
 tags:
   - san francisco
   - local restaurant
-quickAnswer: Rich Table, on Gough Street at the edge of Hayes Valley, is a dinner-only, reservation-worthy spot for inventive Californian cooking (think porcini doughnuts and sardine chips) in a warm, barn-wood dining room with a view into the open kitchen. It's open nightly from 5 to 10pm; go right at 5pm on a weekday if you want the room to yourself, and steer clear of the 7-9pm weekend crush. Expect a mid-to-upper price tier and book ahead. This place is well-known, not a secret.
+quickAnswer: Rich Table, on Gough Street at the edge of Hayes Valley, is a dinner-only, reservation-worthy spot for inventive Californian cooking (think porcini doughnuts and sardine chips) in a warm, barn-wood dining room with a view into the open kitchen. Doors open at 5pm nightly and the last seating is at 10pm; go right at 5pm on a weekday if you want the room to yourself, and steer clear of the 7-9pm weekend crush. Expect a mid-to-upper price tier and book ahead. This place is well-known, not a secret.
 faq:
   - q: Do I need a reservation at Rich Table?
     a: Yes, strongly recommended. It's a well-known dinner destination in Hayes Valley, and walk-in availability is unreliable, especially Friday and Saturday nights.
@@ -71,7 +71,7 @@ faq:
     a: It sits in the mid-to-upper price range for San Francisco dining, not the most expensive tasting-menu spot in town, but plan for a full dinner with shared plates rather than a casual, cheap meal.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 galleryAddedOn: '2026-12-26'
 ---
 ## Why Rich Table
@@ -90,18 +90,18 @@ Street parking in Hayes Valley is tight most evenings, so budget extra time to c
 
 ## What to expect at the table
 
-The menu changes seasonally, but the spirit stays the same: dishes built around a single vegetable or piece of seafood, pushed slightly sideways from what you'd expect. Past standouts have included a burrata with something acidic and bright cutting through the richness, a duck dish built around whatever stone fruit is in season, and desserts that treat familiar flavors (chocolate, citrus, nuts) with a light, unexpected touch.
+The menu changes with the season. Start with the small bites: sardine chips with horseradish crème fraîche, or dried porcini doughnuts with raclette. After those come vegetable plates, pasta and a few larger fish and meat dishes. If you can't decide, the Chef Picks option lets the kitchen choose for you.
 
 Portions are designed for sharing across a few courses rather than one plate per person, so come with people willing to pass dishes around the table. Pricing sits in the upper-mid range for San Francisco tasting-style dinners, not the most expensive kitchen in town, but plan for a proper night out rather than a quick bite.
 
 ## When to go
 
-Rich Table serves dinner only. There's no lunch service, so don't plan an afternoon visit. If you want the room calm and the kitchen unhurried, weeknights between 5 and 6pm are the quietest stretch, right at opening before the post-work crowd arrives. Weekends are a different story: the whole evening from 5 to 10pm runs steadier and fuller, and weekend evenings tend to be the busiest, when the dining room and bar fill up and waits stretch longest.
+Rich Table serves dinner only, and it closes on New Year's Day, Easter Sunday, Memorial Day, Labor Day, Thanksgiving and Christmas Day. There's no lunch service, so don't plan an afternoon visit. If you want the room calm and the kitchen unhurried, weeknights between 5 and 6pm are the quietest stretch, right at opening before the post-work crowd arrives. Weekends are a different story: the whole evening from 5 to 10pm runs steadier and fuller, and weekend evenings tend to be the busiest, when the dining room and bar fill up and waits stretch longest.
 
 If your schedule is flexible, an early weeknight seating is the most relaxed way to experience the kitchen without feeling rushed.
 
 ## How to visit like a local
 
-Book ahead. This is a well-known destination restaurant, not an under-the-radar find, and walk-in tables are unreliable, especially on weekends. Reservations open on a rolling schedule several weeks out; if your ideal night is booked, check back for cancellations or try showing up right at 5pm to ask about counter seats, which sometimes turn over faster than booth tables.
+Book ahead. This is a well-known destination restaurant, not an under-the-radar find, and walk-in tables are unreliable, especially on weekends. Reservations open 30 days ahead and need a credit card, and canceling within 48 hours can cost a fee. If your ideal night is booked, join the alert list on OpenTable, or come right at 5pm and ask about the 11 bar seats.
 
 Dress is smart-casual: nice jeans and a collared shirt fit right in, no need for a jacket. Payment is by card as the norm; tipping follows standard U.S. restaurant practice of 18-20%, and note some SF restaurants add a service charge or health surcharge to the bill, so read the check before tipping on top. The mistake newcomers make is treating this as a fast pre-theater dinner. Kitchens like this move at their own pace, so build in a couple of unhurried hours, especially if you're ordering several shared plates rather than an individual entrée.

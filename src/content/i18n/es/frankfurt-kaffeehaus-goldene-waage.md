@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: frankfurt-kaffeehaus-goldene-waage
-srcHash: 'bce761b00d2b'
+srcHash: '21027b8130fe'
 title: 'Kaffeehaus Goldene Waage: guía de viaje de Fráncfort (4.6★)'
 description: En Markt 5, dentro de una casa renacentista de entramado de madera frente a la catedral, se encuentra Kaffeehaus Goldene Waage, un café de precio medio en el reconstruido casco antiguo de Fráncfort (Neue Altstadt). Con una valoración de 4.6★ en 1,927 reseñas, le contamos qué opinan los visitantes, su horario y algunos consejos.
-quickAnswer: En el reconstruido casco antiguo de Fráncfort (Neue Altstadt), en Markt 5, se halla Kaffeehaus Goldene Waage, un café de precio medio instalado en una casa renacentista de entramado de madera frente a la catedral. Abre todos los días a las 11am y cierra a las 7pm; los sábados, a las 7:30pm. Los fines de semana, la franja más tranquila va de 11am a 12pm, mientras que de 12pm a 7pm hay mucha afluencia. Si quiere conseguir mesa sin esperar, conviene llegar a la hora de apertura.
+quickAnswer: En el reconstruido casco antiguo de Fráncfort (Neue Altstadt), en Markt 5, se halla Kaffeehaus Goldene Waage, un café de precio medio instalado en una casa renacentista de entramado de madera frente a la catedral. Abre a las 11am (a las 12pm los festivos) y cierra a las 7pm; los sábados, a las 7:30pm. Los fines de semana, la franja más tranquila va de 11am a 12pm, mientras que de 12pm a 7pm hay mucha afluencia. Si quiere conseguir mesa sin esperar, conviene llegar a la hora de apertura.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Kaffeehaus Goldene Waage?
     a: Los fines de semana, entre las 11am y las 12pm, justo después de la apertura. De 12pm a 7pm hay mucha gente de forma constante. No hay datos de los días laborables, pero ir entre semana poco después de las 11am es una opción sensata.
   - q: ¿Cuál es el horario?
-    a: Abre todos los días a partir de las 11am. De domingo a viernes cierra a las 7pm, y los sábados, a las 7:30pm. No sirve desayunos antes de las 11am.
+    a: Abre todos los días a partir de las 11am, y los festivos, a partir de las 12pm. De domingo a viernes cierra a las 7pm, y los sábados, a las 7:30pm. No sirve desayunos antes de las 11am.
   - q: ¿Cómo se llega en transporte público?
     a: Tome la U4 o la U5 hasta la estación Dom/Römer y salga en dirección a la catedral y a la calle Markt. El café está en Markt 5, frente a la Kaiserdom, a un par de minutos a pie.
   - q: ¿Es un edificio histórico?
@@ -36,7 +36,7 @@ Para tomar café y pastel, calcule entre 45 minutos y una hora. Si además quier
 
 ## Cuándo conseguir mesa
 
-Abre todos los días a las 11am y cierra a las 7pm, salvo los sábados, que lo hace a las 7:30pm. Es, por tanto, una parada para media mañana o para la tarde, no para desayunar.
+Abre todos los días a las 11am, o a las 12pm los festivos, y cierra a las 7pm, salvo los sábados, que lo hace a las 7:30pm. Es, por tanto, una parada para media mañana o para la tarde, no para desayunar.
 
 Los fines de semana, el intervalo tranquilo es breve: **de 11am a 12pm**. De 12pm a 7pm la afluencia no decae en toda la tarde, ya que quienes visitan la catedral y pasean por el casco antiguo ocupan las mesas, y puede que tenga que esperar para sentarse. Una mañana laborable poco después de las 11am es la apuesta más segura para disfrutar de una mesa tranquila.
 

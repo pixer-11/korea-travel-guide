@@ -64,12 +64,12 @@ faq:
   - q: Is The Naam fully vegetarian?
     a: Yes. The menu is entirely vegetarian, and many dishes are vegan or can be made vegan. Ask your server about specific ingredients.
   - q: Does The Naam serve breakfast?
-    a: Weekend breakfast starts at 9am on Saturday and Sunday. On weekdays the restaurant opens at 11am, and it closes at 11pm every day. Check current hours before you go.
+    a: Yes. On Saturday and Sunday full breakfast runs from 9am until 1pm. From Monday to Friday a shorter breakfast menu is served alongside lunch from 11am until 4pm. The restaurant closes at 11pm every day, with last orders 30 minutes earlier.
   - q: What's near The Naam?
     a: Kitsilano Beach and Kits Pool are about a 15–20 minute walk away, and Jericho Beach is roughly 25 minutes west on foot. West 4th Avenue itself is lined with shops and cafés.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## West 4th, since 1968
@@ -85,7 +85,7 @@ It's a big menu built on grains, beans, tofu and vegetables. The cooking is gene
 - **Sesame fries with miso gravy**, the order most tables share
 - **Dragon bowls**: rice or noodles with tofu, vegetables and a choice of sauce
 - **Burritos, enchiladas and stir-fries** for something heartier
-- **Weekend breakfast** of scrambles and pancakes, served only on Saturday and Sunday when the doors open at 9am
+- **Breakfast** of scrambles and pancakes, from 9am until 1pm on Saturday and Sunday. On weekdays a shorter breakfast menu runs from 11am until 4pm
 
 Menus get revised over time, so check the current one when you sit down. Portions are large, and two people can easily split a starter plus fries.
 
@@ -93,7 +93,7 @@ Menus get revised over time, so check the current one when you sit down. Portion
 
 The Naam is a casual place with local art, a garden patio and live music every night. Inside, there are wooden tables and walls hung with work by local artists, so it feels more like a neighbourhood living room than a dining room.
 
-Out back, the garden patio is where people head in the warmer months. Then there's the nightly music. Plan on a solo guitarist or a small acoustic act more than a full band. Dinner turns into a slow evening if you let it.
+Out back, the garden patio is where people head in the warmer months. Then there's the music. The restaurant's website doesn't list who plays or when, so phone ahead if that's your reason to come. Plan on a solo guitarist or a small acoustic act more than a full band. Dinner turns into a slow evening if you let it.
 
 ## Beating the West 4th queue
 
@@ -105,7 +105,7 @@ Avoid weekends from 12pm–1pm, and especially the long 2pm–10pm stretch. That
 
 The Naam is relaxed, but a few habits help:
 
-- **Ask at the door** whether there's a wait. Seating is first-come at busy times, so check how they handle bookings before you show up with a large group.
+- **Ask at the door** whether there's a wait. The Naam doesn't take reservations, so seating is first come, first served, even for a large group.
 - **Name your preference** for the patio or indoors when you arrive. The garden fills first on warm evenings.
 - **Pay by card or tap**, which is how most Vancouver diners pay. Your server brings the card machine to the table.
 - **Tip 15–20%** of the bill. That's the norm in Canadian sit-down restaurants, and the card machine will prompt you.

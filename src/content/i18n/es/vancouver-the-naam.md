@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: vancouver-the-naam
-srcHash: '015f929eb8ca'
+srcHash: '4587fd29f694'
 title: 'The Naam: dónde comer en Vancouver (4.3★)'
 description: 'En el barrio de Kitsilano, en el 2724 W 4th Ave de Vancouver, The Naam es un veterano restaurante vegetariano con patio ajardinado, obras de artistas locales en las paredes y música en directo todas las noches. 4.3★ (3,016 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el barrio de Kitsilano, en el 2724 W 4th Ave de Vancouver, The Naam es un veterano restaurante vegetariano con patio ajardinado, obras de artistas locales en las paredes y música en directo todas las noches. Si quiere evitar la cola, vaya entre semana de 11am a 12pm o, el fin de semana, de 9am a 10am. Las horas de mayor afluencia son el almuerzo del fin de semana, de 12pm a 1pm, y la larga franja de 2pm a 10pm, así que conviene evitarlas.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Es The Naam completamente vegetariano?
     a: Sí. Toda la carta es vegetariana y muchos platos son veganos o pueden prepararse en versión vegana. Si tiene dudas sobre algún ingrediente, consulte al camarero.
   - q: ¿Sirve desayunos The Naam?
-    a: Los sábados y domingos se sirve desayuno a partir de las 9am. Entre semana el restaurante abre a las 11am, y cierra a las 11pm todos los días. Compruebe el horario vigente antes de ir.
+    a: Sí. Los sábados y domingos se sirve el desayuno completo de 9am a 1pm. De lunes a viernes hay una carta de desayuno más corta, junto con el almuerzo, de 11am a 4pm. El restaurante cierra a las 11pm todos los días y admite los últimos pedidos 30 minutos antes.
   - q: ¿Qué hay cerca de The Naam?
     a: Kitsilano Beach y Kits Pool quedan a unos 15–20 minutos a pie, y Jericho Beach, a unos 25 minutos caminando hacia el oeste. La propia West 4th Avenue está llena de tiendas y cafeterías.
 ---
@@ -31,7 +31,7 @@ La carta es amplia y se basa en cereales, legumbres, tofu y verduras. Se trata d
 - **Patatas fritas con sésamo y salsa de miso**, el plato que se comparte en casi todas las mesas
 - **Dragon bowls**: arroz o fideos con tofu, verduras y la salsa que usted elija
 - **Burritos, enchiladas y salteados** para quien busque algo más contundente
-- **Desayuno de fin de semana** con revueltos y tortitas, que solo se sirve los sábados y domingos a partir de las 9am, hora de apertura
+- **Desayuno** con revueltos y tortitas, los sábados y domingos de 9am a 1pm. Entre semana hay una carta de desayuno más corta de 11am a 4pm
 
 Como la carta cambia con el tiempo, échele un vistazo a la vigente al sentarse. Las raciones son generosas: dos personas pueden compartir sin problema un entrante y unas patatas.
 
@@ -39,7 +39,7 @@ Como la carta cambia con el tiempo, échele un vistazo a la vigente al sentarse.
 
 The Naam es un local informal con arte local, patio ajardinado y música en directo cada noche. Dentro hay mesas de madera y paredes cubiertas de obras de artistas de la zona, de modo que el ambiente recuerda más al salón de una casa del barrio que a un comedor.
 
-En los meses cálidos, la gente se dirige al patio ajardinado de la parte trasera. Y luego está la música de cada noche: cuente más bien con un guitarrista en solitario o un pequeño grupo acústico que con una banda completa. Si se deja llevar, la cena puede convertirse en una velada tranquila.
+En los meses cálidos, la gente se dirige al patio ajardinado de la parte trasera. Y luego está la música. La web del restaurante no indica quién toca ni cuándo, así que llame antes si va por ella. Cuente más bien con un guitarrista en solitario o un pequeño grupo acústico que con una banda completa. Si se deja llevar, la cena puede convertirse en una velada tranquila.
 
 ## Cómo evitar la cola de West 4th
 
@@ -51,7 +51,7 @@ Evite los fines de semana de 12pm a 1pm y, sobre todo, la larga franja de 2pm a 
 
 The Naam es un sitio relajado, aunque algunas costumbres ayudan:
 
-- **Pregunte en la puerta** si hay espera. En los momentos de más afluencia las mesas se asignan por orden de llegada, así que, si va con un grupo numeroso, infórmese antes de cómo gestionan las reservas.
+- **Pregunte en la puerta** si hay espera. The Naam no admite reservas, de modo que las mesas se asignan por orden de llegada, también para los grupos numerosos.
 - **Indique al llegar** si prefiere el patio o el interior. En las noches cálidas, el jardín es lo primero que se llena.
 - **Pague con tarjeta o sin contacto**, como hace la mayoría de los comensales en Vancouver. El camarero le llevará el datáfono a la mesa.
 - **Deje una propina del 15–20%** de la cuenta. Es lo habitual en los restaurantes canadienses con servicio de mesa, y el propio datáfono se la pedirá.

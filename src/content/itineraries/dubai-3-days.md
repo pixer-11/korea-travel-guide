@@ -51,7 +51,7 @@ itinerary:
         why: As the evening cools, take your time among the coral-and-gypsum houses with their wind towers. Look out for galleries and cafés tucked along the lanes.
         dwellMin: 150
         walkToNext: null
-    rainSwapSlug: dubai-nobu-one-za-abeel
+    rainSwapSlug: dubai-gymkhana-dubai
   - label: Etihad Museum, books and a temple in Jebel Ali
     intro: Begin at the Etihad Museum, where the UAE's union agreement was signed in 1971. In the afternoon, spend an hour browsing Books Kinokuniya Dubai in The Dubai Mall. Leave time for the journey to Jebel Ali to visit the Hindu Temple in the quieter early evening.
     stops:

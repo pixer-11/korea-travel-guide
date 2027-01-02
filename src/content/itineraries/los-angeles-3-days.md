@@ -43,7 +43,7 @@ itinerary:
         why: After the Getty, spend part of the afternoon looking for familiar names on the terrazzo stars along Hollywood Boulevard. Walk the stretch between La Brea and Vine.
         dwellMin: 68
         walkToNext: null
-    rainSwapSlug: los-angeles-bad-roman
+    rainSwapSlug: null
   - label: Wilmington waterfront to Downtown food and books
     intro: Start with a morning walk across the bridge at Wilmington Waterfront Park. Take public transport to the Arts District for coffee at Urth Caffe, then continue to Grand Central Market on Broadway in the afternoon. After a bite to eat, walk to The Last Bookstore for an evening among the shelves of a former bank.
     stops:

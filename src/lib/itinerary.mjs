@@ -576,6 +576,19 @@ function isGenuinelyIndoor(p) {
   return false;
 }
 
+// A wet afternoon is decided that same morning. A room that opens for dinner only, or one
+// that is booked weeks ahead, is no use to whoever wants somewhere dry at two o'clock:
+// Istanbul named a two-star tasting menu and Tokyo a reservation-only counter (2027-01-02).
+const BOOKED_AHEAD = /reservation[\s-]only|\bby reservation\b|\breservations? (?:is|are) (?:essential|required|a must)\b|\b(?:weeks?|months?) (?:ahead|in advance|out)\b/;
+export function shelterFromRain(p) {
+  if (!isGenuinelyIndoor(p)) return false;
+  if (!EAT_DRINK.has(p.data.category)) return true;
+  const byDay = openInSlot(p, 'lunch') !== false || openInSlot(p, 'afternoon') !== false;
+  // What the guide opens with, not its whole text: a café may mention a rooftop next door.
+  const lead = `${p.data.title || ''} ${p.data.description || ''} ${p.data.quickAnswer || ''}`;
+  return byDay && !BOOKED_AHEAD.test(postProse(p)) && !/\brooftop\b/i.test(lead);
+}
+
 // Where a day "is", for backfill and rain-swap distance. Falls back to the posts
 // merely assigned to the day, then to the day's cluster seed, so it is always defined.
 function dayCentre(stops, assigned, seed) {
@@ -783,7 +796,7 @@ export function buildItinerary(posts, { days, keep }) {
   const stopIds = new Set(layouts.flatMap((l) => l.map((s) => s.post.id)));
   const takenSwaps = new Set();
   const sortedQ = [...q].sort(byId);
-  const canSwap = (p) => p && !stopIds.has(p.id) && !takenSwaps.has(p.id) && isGenuinelyIndoor(p);
+  const canSwap = (p) => p && !stopIds.has(p.id) && !takenSwaps.has(p.id) && shelterFromRain(p);
   const swaps = layouts.map((_, d) => {
     const p = q.find((x) => x.id === published[d]?.rainSwapSlug);
     if (!canSwap(p)) return null;

@@ -59,7 +59,7 @@ itinerary:
         why: Book an evening tour to see the upper floors and lighthouse, which you can only visit with a guide. The layout of this 1923 tower follows Dante's Divine Comedy.
         dwellMin: 60
         walkToNext: null
-    rainSwapSlug: buenos-aires-don-julio-parrilla
+    rainSwapSlug: null
   - label: Palermo gardens, parks and decorative arts
     intro: Start the morning at Jardín Botánico Carlos Thays, then walk to Tres de Febrero Park for the lakes and rose garden. In the afternoon, take public transport to the Museo Nacional de Arte Decorativo, where Recoleta meets Palermo Chico.
     stops:

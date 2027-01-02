@@ -20,45 +20,47 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Skosh_Micklegate_York_Jul26.jpg"
 place:
-  id: "ChIJpcE1DAcxeUgR-YD4jx5bLVQ"
-  name: "Skosh"
-  address: "98 Micklegate, York YO1 6JX, UK"
+  id: ChIJpcE1DAcxeUgR-YD4jx5bLVQ
+  name: Skosh
+  address: 98 Micklegate, York YO1 6JX, UK
   rating: 4.8
   userRatingsTotal: 1061
   priceLevel: 3
-  googleMapsUrl: "https://maps.google.com/?cid=6065604459960500473&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=6065604459960500473&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 53.956893
   lng: -1.089524
-  phone: "+44 1904 634849"
+  phone: +44 1904 634849
   openingHours:
-    - "Monday: Closed"
-    - "Tuesday: Closed"
-    - "Wednesday: 12:00 – 10:00 PM"
-    - "Thursday: 12:00 – 10:00 PM"
-    - "Friday: 12:00 – 10:00 PM"
-    - "Saturday: 12:00 – 10:00 PM"
-    - "Sunday: Closed"
+    - 'Monday: Closed'
+    - 'Tuesday: Closed'
+    - 'Wednesday: 12:00 – 2:00 PM, 5:30 – 10:00 PM'
+    - 'Thursday: 12:00 – 2:00 PM, 5:30 – 10:00 PM'
+    - 'Friday: 12:00 – 2:00 PM, 5:30 – 10:00 PM'
+    - 'Saturday: 12:00 – 10:00 PM'
+    - 'Sunday: Closed'
+  hoursSource: https://www.skoshyork.co.uk/
 tags:
   - "york"
   - "local restaurant"
-quickAnswer: "Skosh is a small-plates restaurant at 98 Micklegate in York, a short walk inside the city walls from York railway station. It's open Wednesday to Saturday, 12pm to 10pm, and closed Sunday, Monday and Tuesday, so plan your visit around those four days. Expect creative sharing plates, seasonal cocktails and a serious wine list, on the pricier side, and book ahead."
+quickAnswer: Skosh is a small-plates restaurant at 98 Micklegate in York, a short walk inside the city walls from York railway station. From Wednesday to Friday it opens for lunch, 12pm to 2pm, and dinner, 5:30pm to 10pm, and on Saturday it's open from 12pm to 10pm. It's closed Sunday, Monday and Tuesday. Expect creative sharing plates, seasonal cocktails and a serious wine list, on the pricier side, and book ahead.
 faq:
-  - q: "What days is Skosh open?"
-    a: "Skosh opens Wednesday, Thursday, Friday and Saturday, 12pm to 10pm. It is closed Sunday, Monday and Tuesday."
-  - q: "Do I need to book a table at Skosh?"
-    a: "Yes, book if you can, especially for Friday and Saturday evenings. It's a cosy room and only open four days a week. Reservations are made through the restaurant's website."
-  - q: "How do I get to Skosh from York station?"
-    a: "Skosh is at 98 Micklegate, roughly a ten-minute walk from York railway station. Head through the city walls and onto Micklegate. From the Minster side, cross Ouse Bridge and walk uphill along Micklegate."
-  - q: "How long should I allow for a meal?"
-    a: "Allow about ninety minutes to two hours. Plates arrive in rounds as they're ready, and the meal is designed to be built gradually."
-  - q: "What is there to do near Skosh?"
-    a: "Micklegate Bar and the city walls walk are at the top of the street. Holy Trinity Priory is on Micklegate itself, and Bar Convent is just outside the Bar on Blossom Street. The River Ouse is at the bottom of the hill."
+  - q: What days is Skosh open?
+    a: Wednesday to Friday it opens from 12pm to 2pm and 5:30pm to 10pm, and Saturday from 12pm to 10pm. It is closed Sunday, Monday and Tuesday.
+  - q: Do I need to book a table at Skosh?
+    a: Yes, book if you can, especially for Friday and Saturday evenings. It's only open four days a week. Reservations are made through the restaurant's website, and walk-in seats are available in the bar area.
+  - q: How do I get to Skosh from York station?
+    a: Skosh is at 98 Micklegate, roughly a ten-minute walk from York railway station. Head through the city walls and onto Micklegate. From the Minster side, cross Ouse Bridge and walk uphill along Micklegate.
+  - q: How long should I allow for a meal?
+    a: Allow about ninety minutes to two hours. Plates arrive in rounds as they're ready, and the meal is designed to be built gradually.
+  - q: What is there to do near Skosh?
+    a: Micklegate Bar and the city walls walk are at the top of the street. Holy Trinity Priory is on Micklegate itself, and Bar Convent is just outside the Bar on Blossom Street. The River Ouse is at the bottom of the hill.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
-Micklegate is the old royal road into York. It runs downhill from Micklegate Bar, the gate where monarchs traditionally entered the city, to Ouse Bridge. Skosh sits on this street at number 98. It's a cosy room that does one thing: small plates built for sharing and ordered a few at a time, plus a cocktail list that changes with the seasons and a wine list with real depth.
+Micklegate is the old royal road into York. It runs downhill from Micklegate Bar, the gate where monarchs traditionally entered the city, to Ouse Bridge. Skosh sits on this street at number 98. It does one thing: small plates built for sharing and ordered a few at a time, plus a cocktail list that changes with the seasons and a wine list with real depth.
 
 The name is a clue. "Skosh" is English slang for "a little bit", borrowed from the Japanese *sukoshi*. That is exactly how the menu works.
 
@@ -70,7 +72,7 @@ Skosh is consistently well rated, among the strongest-reviewed restaurants in th
 
 ## What lands on the table
 
-Small plates arrive as they're ready rather than in courses. Everyone at the table picks from each one. The menu is creative and moves with the seasons, so a dish from someone else's review may well be gone. Read the card on the night instead of arriving with a fixed order in mind.
+Small plates arrive as they're ready, or course by course if you prefer. Everyone at the table picks from each one. The menu is creative and moves with the seasons, so a dish from someone else's review may well be gone. Read the card on the night instead of arriving with a fixed order in mind.
 
 On the drinks side, two things stand out:
 
@@ -81,7 +83,7 @@ Prices sit on the pricier side for York. Small plates add up quickly once you're
 
 ## Booking, ordering and paying at Skosh
 
-A cosy room plus a short four-day week makes booking the sensible move. This is especially true for Friday and Saturday evenings. Reserve through the restaurant's website before you travel, not on the day.
+A short four-day week makes booking the sensible move. This is especially true for Friday and Saturday evenings. Reserve through the restaurant's website before you travel. It asks for credit card details, and for 24 hours' notice if you cancel. Without a booking, try the walk-in seats in the bar area.
 
 Once you're seated, the usual rhythm goes like this:
 
@@ -93,7 +95,7 @@ Once you're seated, the usual rhythm goes like this:
 
 ## When to go
 
-Skosh opens Wednesday to Saturday, 12pm to 10pm, and closes Sunday, Monday and Tuesday. A long weekend from Friday to Monday only gets you two chances, so build those days around it.
+From Wednesday to Friday Skosh serves lunch from 12pm to 2pm and dinner from 5:30pm to 10pm. On Saturday it stays open from 12pm to 10pm, and it closes Sunday, Monday and Tuesday. A long weekend from Friday to Monday only gets you two chances, so build those days around it.
 
 Lunch is the easy option for visitors. The kitchen is open from noon, which suits a daytime sightseeing loop and leaves your evening free for a pint elsewhere. If you'd rather come for dinner, the last sensible arrival is well before the 10pm close. A small-plates meal needs time to build.
 

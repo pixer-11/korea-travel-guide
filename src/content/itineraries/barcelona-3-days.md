@@ -84,7 +84,7 @@ itinerary:
         why: Save Gaudí’s stone apartment building on Passeig de Gràcia for the evening. As the weekend crowds thin out, there’s more room to explore the attic and the rippling roof terrace.
         dwellMin: 105
         walkToNext: null
-    rainSwapSlug: barcelona-gloria-osteria
+    rainSwapSlug: barcelona-superauto
   - label: Market mornings and Montjuïc art
     intro: Browse the stalls at Mercat de la Boqueria, then walk to MACBA for the rest of the morning. In the afternoon, head up to the Museu Nacional d’Art de Catalunya on Montjuïc for the Romanesque murals and the view from the terrace.
     stops:

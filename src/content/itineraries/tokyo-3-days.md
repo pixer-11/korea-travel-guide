@@ -109,7 +109,7 @@ itinerary:
         why: For dinner in Roppongi Hills, try the tuna tostada and a few tacos with a tequila cocktail. Reserve a table in advance.
         dwellMin: 90
         walkToNext: null
-    rainSwapSlug: tokyo-smith-wollensky
+    rainSwapSlug: tokyo-vannelli-coffee
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-24T19:08:23.311Z'

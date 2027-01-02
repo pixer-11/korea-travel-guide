@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kolkata-flurys
-srcHash: '304e21e814d3'
+srcHash: 'abe0e3d88536'
 title: 'Flurys: guía de viaje de Calcuta (4.2★)'
 description: En pleno centro de Calcuta, el salón de té Flurys lleva desde 1927 sirviendo en Park Street tartas, pasteles y desayunos al estilo inglés. Con una valoración de 4.2★ (13,715 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos.
-quickAnswer: En pleno centro de Calcuta, el salón de té Flurys lleva desde 1927 sirviendo en Park Street tartas, pasteles y desayunos al estilo inglés. La franja más tranquila, tanto entre semana como los fines de semana, va de 7am a 10am. Procure no presentarse un fin de semana entre la 1pm y las 11pm, porque es entonces cuando más hay que esperar. Abre de 6am a 11pm, y la estación de metro Park Street, en la Línea 1, queda a pocos pasos.
+quickAnswer: En pleno centro de Calcuta, el salón de té Flurys lleva desde 1927 sirviendo en Park Street tartas, pasteles y desayunos al estilo inglés. La franja más tranquila, tanto entre semana como los fines de semana, va de 7am a 10am. Procure no presentarse un fin de semana entre la 1pm y las 11pm, porque es entonces cuando más hay que esperar. Abre de 6am a 1am, y la estación de metro Park Street, en la Línea 1, queda a pocos pasos.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Flurys?
     a: De 7am a 10am, tanto entre semana como los fines de semana. La mayor afluencia se da los fines de semana de 1pm a 11pm, así que conviene evitar esas horas siempre que sea posible.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Qué conviene pedir en Flurys?
     a: Para comer en mesa, lo clásico es el desayuno inglés. Si se trata de llevar, los favoritos son las bolitas de ron, los pasteles y las tartas de nata. En diciembre, lo que hay que comprar es el pastel de ciruelas.
   - q: ¿Qué horario tiene Flurys?
-    a: Abre todos los días de la semana de 6am a 11pm. Como el horario puede variar en torno a los días festivos, llame antes de ir.
+    a: Abre todos los días de la semana de 6am a 1am. Como el horario puede variar en torno a los días festivos, llame antes de ir.
   - q: ¿Cuánto tiempo se debe dedicar a la visita y qué hay cerca?
     a: Para comer sentado, calcule entre 45 minutos y una hora. En la propia Park Street se encuentran Trincas, Peter Cat y la librería Oxford Bookstore. El cementerio de South Park Street, el Museo Indio y el Victoria Memorial quedan todos a poca distancia en coche.
 ---

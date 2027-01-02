@@ -19,27 +19,19 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Flurys,_Park_Street,_Kolkata,_Pastry_Presentation.jpg"
 place:
-  id: "ChIJ77oK-w93AjoRvZonWTOWjIY"
-  name: "Flurys"
-  address: "18A, Park St, Park Street area, Kolkata, West Bengal 700071, India"
+  id: ChIJ77oK-w93AjoRvZonWTOWjIY
+  name: Flurys
+  address: 18A, Park St, Park Street area, Kolkata, West Bengal 700071, India
   rating: 4.2
   userRatingsTotal: 13715
   priceLevel: 3
-  googleMapsUrl: "https://maps.google.com/?cid=9695289245105101501&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=9695289245105101501&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 22.552808799999998
   lng: 88.3524338
-  phone: "+91 33 4000 7452"
-  openingHours:
-    - "Monday: 6:00 AM – 11:00 PM"
-    - "Tuesday: 6:00 AM – 11:00 PM"
-    - "Wednesday: 6:00 AM – 11:00 PM"
-    - "Thursday: 6:00 AM – 11:00 PM"
-    - "Friday: 6:00 AM – 11:00 PM"
-    - "Saturday: 6:00 AM – 11:00 PM"
-    - "Sunday: 6:00 AM – 11:00 PM"
+  phone: +91 33 4000 7452
   busyness:
-    updated: 2026-10-22
+    updated: 2026-10-22T00:00:00.000Z
     weekdayQuiet:
       - 7
       - 8
@@ -59,11 +51,20 @@ place:
       - 20
       - 21
       - 22
-    venueId: "ven_59496a574f54576e6f5a76526f6a413339772d4b6f37374a496843"
+    venueId: ven_59496a574f54576e6f5a76526f6a413339772d4b6f37374a496843
+  openingHours:
+    - 'Monday: 6:00 AM – 1:00 AM'
+    - 'Tuesday: 6:00 AM – 1:00 AM'
+    - 'Wednesday: 6:00 AM – 1:00 AM'
+    - 'Thursday: 6:00 AM – 1:00 AM'
+    - 'Friday: 6:00 AM – 1:00 AM'
+    - 'Saturday: 6:00 AM – 1:00 AM'
+    - 'Sunday: 6:00 AM – 1:00 AM'
+  hoursSource: https://www.flurys.com/pages/contact
 tags:
   - "kolkata"
   - "bakery"
-quickAnswer: Flurys is the Park Street tearoom in central Kolkata that has served cakes, pastries and English-style breakfasts since 1927. Go between 7am and 10am, the quietest window on both weekdays and weekends, and try not to turn up on a weekend between 1pm and 11pm, when the waits are longest. It opens 6am–11pm, and Park Street Metro station on Line 1 is a short walk away.
+quickAnswer: Flurys is the Park Street tearoom in central Kolkata that has served cakes, pastries and English-style breakfasts since 1927. Go between 7am and 10am, the quietest window on both weekdays and weekends, and try not to turn up on a weekend between 1pm and 11pm, when the waits are longest. It opens 6am–1am, and Park Street Metro station on Line 1 is a short walk away.
 faq:
   - q: When is the quietest time to visit Flurys?
     a: Between 7am and 10am, on both weekdays and weekends. Weekends from 1pm to 11pm are the busiest, so avoid them if you can.
@@ -72,12 +73,12 @@ faq:
   - q: What should I order at Flurys?
     a: The English breakfast is the classic sit-down order. Rum balls, pastries and cream cakes are the favourites to take away, and plum cake is the one to buy in December.
   - q: What are Flurys' opening hours?
-    a: It opens 6am–11pm every day of the week. Hours can change around holidays, so call ahead before you go.
+    a: It opens at 6am and closes at 1am every day of the week. Hours can change around holidays, so call ahead before you go.
   - q: How long should I spend there, and what is nearby?
     a: Allow 45 minutes to an hour for a sit-down meal. Trincas, Peter Cat and the Oxford Bookstore are on Park Street itself. South Park Street Cemetery, the Indian Museum and the Victoria Memorial are all a short ride away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Breakfast on Park Street since 1927

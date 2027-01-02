@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { qualifyingPosts, closedDaysOf, dwellMinutes, walkLeg, buildItinerary, gateFor, preferredSlot, DAY_MIN_MINUTES } from './itinerary.mjs';
+import { qualifyingPosts, closedDaysOf, dwellMinutes, walkLeg, buildItinerary, gateFor, preferredSlot, shelterFromRain, DAY_MIN_MINUTES } from './itinerary.mjs';
 
 const P = (id, lat, lng, cat = 'attraction', extra = {}) => ({
   id, data: { title: id, category: cat, draft: false,
@@ -438,6 +438,32 @@ test('R3: rain swaps from city-wide indoor posts, not just cluster', () => {
   // At least one day should have a rainSwapSlug (the museum is unused and indoor)
   const hasRainSwap = it.days.some((d) => d.rainSwapSlug !== null);
   assert.ok(hasRainSwap || it.days.some((d) => d.stops.some((s) => s.slug === 'museum')), 'museum should be either a stop or a rain swap');
+});
+
+// Istanbul's wet-day line named a two-star tasting menu that opens at half past six, and
+// Tokyo's a reservation-only counter (2027-01-02).
+test('R3b: a wet-day alternative is open by day and needs no weeks of notice', () => {
+  const week = (h) => ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'].map((d) => `${d}: ${h}`);
+  const place = (hours, more = {}) => ({
+    id: 'x',
+    body: more.body || '',
+    data: {
+      category: more.category || 'restaurant', title: more.title || 'A Table: Where to Eat', description: '',
+      quickAnswer: more.quickAnswer || '', place: { lat: 1, lng: 1, openingHours: hours ? week(hours) : undefined },
+    },
+  });
+  assert.equal(shelterFromRain(place('11:00 AM – 11:00 PM')), true, 'open all day');
+  assert.equal(shelterFromRain(place('11:30 AM – 2:30 PM, 5:30 – 9:30 PM')), true, 'open for lunch');
+  assert.equal(shelterFromRain(place(null)), true, 'hours unknown');
+  assert.equal(shelterFromRain(place('11:00 AM – 11:00 PM', { body: 'There is a rooftop garden next door.' })), true);
+
+  assert.equal(shelterFromRain(place('6:30 – 11:30 PM')), false, 'dinner only');
+  assert.equal(shelterFromRain(place(null, { body: 'A reservation-only counter with five seats.' })), false);
+  assert.equal(shelterFromRain(place('11:00 AM – 11:00 PM', { body: 'Book online, ideally weeks ahead.' })), false);
+  assert.equal(shelterFromRain(place('11:00 AM – 11:00 PM', { quickAnswer: 'A rooftop restaurant over the park.' })), false);
+
+  // A museum is somewhere dry whether or not its big show sells out.
+  assert.equal(shelterFromRain(place('10:00 AM – 5:00 PM', { category: 'attraction', title: 'City Museum', body: 'Book weeks ahead for the big shows.' })), true);
 });
 
 test('R4: ferry destination forces transit even at short distance', () => {

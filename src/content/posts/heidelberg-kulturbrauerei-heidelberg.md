@@ -20,64 +20,53 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Beer_steins,_brewery_Kulturbrauerei,_Leyergasse_in_Heidelberg.jpg"
 place:
-  id: "ChIJbZn5HajBl0cR4XleOS3CzrA"
-  name: "Kulturbrauerei Heidelberg"
-  address: "Leyergasse 6, 69117 Heidelberg-Altstadt, Germany"
+  id: ChIJbZn5HajBl0cR4XleOS3CzrA
+  name: Kulturbrauerei Heidelberg
+  address: Leyergasse 6, 69117 Heidelberg-Altstadt, Germany
   rating: 4.2
   userRatingsTotal: 3054
-  googleMapsUrl: "https://maps.google.com/?cid=12740333895369521633&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=12740333895369521633&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 49.413135499999996
   lng: 8.7131758
-  phone: "+49 6221 502980"
-  openingHours:
-    - "Monday: 12:00 – 11:00 PM"
-    - "Tuesday: 12:00 – 11:00 PM"
-    - "Wednesday: 12:00 – 11:00 PM"
-    - "Thursday: 12:00 – 11:00 PM"
-    - "Friday: 12:00 – 11:00 PM"
-    - "Saturday: 12:00 – 11:00 PM"
-    - "Sunday: 12:00 – 9:00 PM"
+  phone: +49 6221 502980
   busyness:
-    updated: 2026-10-04
+    updated: 2026-10-04T00:00:00.000Z
     weekdayBusy:
       - 18
       - 19
       - 20
       - 21
-    weekendQuiet:
-      - 21
-      - 22
-    weekendBusy:
-      - 13
-      - 14
-      - 15
-      - 16
-      - 17
-      - 18
-      - 19
-      - 20
-      - 21
-      - 22
-    venueId: "ven_41727a4333534f656c58345263306c426a6148356e5a624a496843"
+    weekendQuiet: [21]
+    weekendBusy: [13, 14, 15, 16, 17, 18, 19, 20, 21]
+    venueId: ven_41727a4333534f656c58345263306c426a6148356e5a624a496843
+  openingHours:
+    - 'Monday: 12:00 – 9:30 PM'
+    - 'Tuesday: 12:00 – 9:30 PM'
+    - 'Wednesday: 12:00 – 9:30 PM'
+    - 'Thursday: 12:00 – 9:30 PM'
+    - 'Friday: 12:00 – 10:30 PM'
+    - 'Saturday: 12:00 – 10:30 PM'
+    - 'Sunday: 12:00 – 10:30 PM'
+  hoursSource: https://www.heidelberger-kulturbrauerei.de/
 tags:
   - "heidelberg"
   - "street food"
-quickAnswer: Kulturbrauerei Heidelberg is a hotel with its own brewery, restaurant and beer-garden pub on Leyergasse in Heidelberg's Altstadt, a few minutes' walk from the Alte Brücke. It opens at noon daily and closes at 11pm, except Sundays when it shuts at 9pm. On weekends it's busy from 1pm until closing, so arrive at the noon opening, before the busy stretch.
+quickAnswer: Kulturbrauerei Heidelberg is a hotel with its own brewery, restaurant and beer-garden pub on Leyergasse in Heidelberg's Altstadt, a few minutes' walk from the Alte Brücke. It opens at noon daily and closes at 9:30pm from Monday to Thursday and at 10:30pm from Friday to Sunday. On weekends it's busy from 1pm until closing, so arrive at the noon opening, before the busy stretch.
 faq:
   - q: Where exactly is Kulturbrauerei Heidelberg?
     a: At Leyergasse 6, 69117 Heidelberg-Altstadt, in the Old Town. The Alte Brücke and the Kornmarkt Bergbahn station are a short walk away.
   - q: When is the quietest time to visit?
-    a: On weekends, the forecast flags no standout quiet hour, so arrive at the noon opening, before the busy stretch. Avoid weekend afternoons and evenings from 1pm to 11pm (to the 9pm close on Sundays), when it's at its busiest.
+    a: On weekends, the forecast flags no standout quiet hour, so arrive at the noon opening, before the busy stretch. Avoid weekend afternoons and evenings from 1pm until closing, when it's at its busiest.
   - q: What are the opening hours?
-    a: Monday to Saturday it's open 12:00 to 11:00 PM. On Sunday it's open 12:00 to 9:00 PM.
+    a: Monday to Thursday it's open 12:00 to 9:30 PM, and Friday to Sunday 12:00 to 10:30 PM.
   - q: Do I need a reservation?
-    a: For weekend meals it's sensible, because it's busy from 1pm until 11pm on Saturdays and 9pm on Sundays. On weekdays, walk-ins are more realistic.
+    a: The house asks guests to reserve, by phone, through OpenTable or with the contact form on its website. That matters most at weekends, when it's busy from 1pm until closing.
   - q: What else is nearby?
     a: The Alte Brücke over the Neckar, the Heiliggeistkirche and Marktplatz are all nearby. So is the Bergbahn funicular up to Heidelberg Castle, which leaves from Kornmarkt.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Beer brewed on site, on a side street
@@ -98,9 +87,9 @@ Coming from Heidelberg Hauptbahnhof, take a bus to the Altstadt stops around Rat
 
 ## Timing your table
 
-The kitchen side opens at 12:00 every day. From Monday to Saturday it stays open until 11pm. Sunday is shorter, with doors shut at 9pm, so plan a Sunday dinner for early evening.
+The restaurant opens at 12:00 every day. From Monday to Thursday it closes at 9:30pm, and from Friday to Sunday at 10:30pm. Some of the big dishes, such as the crisp pork knuckle, are served from 5pm on Monday to Thursday and all day from Friday to Sunday.
 
-Weekends are crowded from 1pm until closing, which covers most of the day. If you want a table without a wait, note that the forecast flags no standout quiet hour on weekends, so arrive at the noon opening, before the busy stretch. On weekdays the forecast flags no standout quiet hour either and marks 6pm to 10pm as busiest, so a weekday visit before 6pm is the simplest way around the crowds.
+Weekends are crowded from 1pm until closing, which covers most of the day. If you want a table without a wait, note that the forecast flags no standout quiet hour on weekends, so arrive at the noon opening, before the busy stretch. On weekdays the forecast flags no standout quiet hour either and marks 6pm until closing as busiest, so a weekday visit before 6pm is the simplest way around the crowds.
 
 Give it around 90 minutes for a sit-down meal, or longer if you're staying for a second round in the beer garden.
 

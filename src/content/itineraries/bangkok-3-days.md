@@ -51,7 +51,7 @@ itinerary:
         why: Head up to the 42nd floor for an evening drink overlooking Silom. As you wander between the themed rooms, look out for the Fritz Hansen furniture.
         dwellMin: 90
         walkToNext: null
-    rainSwapSlug: bangkok-khao-san-sek
+    rainSwapSlug: bangkok-earth-house-restaurant-wine-bar
   - label: Chatuchak, a jungle café and rooftop sunset
     intro: Set aside a weekend morning for the lanes of Chatuchak. In the afternoon, put your feet up with a coffee among the vines on Sukhumvit Soi 31. Head to Pratunam for a drink by the rooftop pool as the sun goes down.
     stops:
@@ -109,7 +109,7 @@ itinerary:
         why: Book a table in Ekkamai for an Isaan dinner. Expect theatrical decor and the noise of a busy bar, especially later in the evening.
         dwellMin: 90
         walkToNext: null
-    rainSwapSlug: bangkok-piscari
+    rainSwapSlug: null
 aiGenerated: true
 draft: false
 updatedDate: '2026-12-24T19:08:23.311Z'

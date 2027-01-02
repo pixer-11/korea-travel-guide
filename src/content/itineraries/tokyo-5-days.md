@@ -51,7 +51,7 @@ itinerary:
         why: Walk 19 minutes from Shibuya Crossing to Fuglen Tokyo for an evening coffee or cocktail. Take a seat among the Norwegian furniture from the 1940s to the 1970s.
         dwellMin: 90
         walkToNext: null
-    rainSwapSlug: tokyo-ise-sueyoshi
+    rainSwapSlug: null
   - label: Skytree, Senso-ji and market alleys
     intro: Spend the morning looking out over Tokyo from Skytree. It's a 24-minute walk to Senso-ji in Asakusa, where you can browse the shops along Nakamise-dori on your way to the main hall this afternoon. In the evening, take public transport to Ameyoko market and explore the alleys between Ueno and Okachimachi.
     stops:
@@ -101,7 +101,7 @@ itinerary:
         why: Book an afternoon slot in Toyosu so you can enjoy the market in the morning. You'll wade barefoot through the water and light installations, so wear shorts or trousers you can roll up.
         dwellMin: 105
         walkToNext: null
-    rainSwapSlug: tokyo-smith-wollensky
+    rainSwapSlug: null
   - label: From the shrine forest to Shinjuku's bar alleys
     intro: Follow the gravel path through the woods at Meiji Jingu, then spend the rest of the morning in neighbouring Yoyogi Park. Head to Shinjuku for an afternoon among the gardens and ponds of Shinjuku Gyoen. In the evening, walk to the narrow lanes of Shinjuku Golden-Gai and pick a tiny bar for a drink.
     stops:

@@ -55,12 +55,12 @@ place:
 tags:
   - "frankfurt"
   - "trendy cafe"
-quickAnswer: "Kaffeehaus Goldene Waage is a mid-range coffee house at Markt 5 in Frankfurt's rebuilt Neue Altstadt (Old Town), inside a half-timbered Renaissance house facing the Cathedral. It opens at 11am every day and closes at 7pm, or 7:30pm on Saturdays. On weekends it is quietest between 11am and 12pm and busiest from 12pm to 7pm, so come at opening if you want a table without waiting."
+quickAnswer: Kaffeehaus Goldene Waage is a mid-range coffee house at Markt 5 in Frankfurt's rebuilt Neue Altstadt (Old Town), inside a half-timbered Renaissance house facing the Cathedral. It opens at 11am (12pm on public holidays) and closes at 7pm, or 7:30pm on Saturdays. On weekends it is quietest between 11am and 12pm and busiest from 12pm to 7pm, so come at opening if you want a table without waiting.
 faq:
   - q: When is the quietest time to visit Kaffeehaus Goldene Waage?
     a: On weekends, between 11am and 12pm, right after opening. From 12pm to 7pm it is consistently busy. No weekday data is available, but a weekday shortly after 11am is a sensible choice.
   - q: What are the opening hours?
-    a: It is open daily from 11am. It closes at 7pm Sunday to Friday and at 7:30pm on Saturday. It does not serve breakfast before 11am.
+    a: It is open daily from 11am, and from 12pm on public holidays. It closes at 7pm Sunday to Friday and at 7:30pm on Saturday. It does not serve breakfast before 11am.
   - q: How do I get there by public transport?
     a: Take the U4 or U5 to Dom/Römer station and leave by the exit toward the Cathedral and the Markt. The café is at Markt 5, opposite the Kaiserdom, a couple of minutes' walk away.
   - q: Is the building historic?
@@ -69,7 +69,7 @@ faq:
     a: The Kaiserdom St. Bartholomäus is across the lane. The Römerberg and the Hühnermarkt with its Stoltze fountain are a few minutes' walk away. The Eiserner Steg footbridge over the Main is about five minutes south.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## A merchant's house, rebuilt beam by beam
@@ -90,7 +90,7 @@ Give it 45 minutes to an hour for coffee and cake. Add another hour if you also 
 
 ## Timing your table
 
-The doors open at 11am every day. Closing is 7pm, except Saturday, when it is 7:30pm. That makes this a late-morning or afternoon stop, not a breakfast one.
+The doors open at 11am, or at 12pm on public holidays. Closing is 7pm, except Saturday, when it is 7:30pm. That makes this a late-morning or afternoon stop, not a breakfast one.
 
 On weekends the quiet window is short: **11am to 12pm**. From 12pm to 7pm it stays busy all afternoon. Cathedral visitors and Old Town walkers fill the tables, and you may have to wait for a seat. A weekday morning soon after 11am is the safest bet for a calm table.
 

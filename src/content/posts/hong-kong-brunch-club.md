@@ -1,6 +1,6 @@
 ---
 title: 'Brunch Club: Where to Eat in Hong Kong (4.1★)'
-description: Brunch Club is a laid-back all-day café on Peel Street in Central, best known for eggs Benedict, avocado toast and strong coffee in a compact, plant-filled room. 4.1★ (471 reviews). What visitors say, hours, and tips.
+description: Brunch Club is a laid-back all-day café on Peel Street in Central, best known for eggs Benedict, avocado toast and strong coffee in a compact room. 4.1★ (471 reviews). What visitors say, hours, and tips.
 country: Hong Kong
 region: Hong Kong
 category: restaurant
@@ -24,24 +24,15 @@ gallery:
 place:
   id: ChIJswSIunsABDQRYqrvisyI7sQ
   name: Brunch Club
-  address: '70 Peel Street, 70 Peel St, Central, Hong Kong Island, Hong Kong'
+  address: 70 Peel Street, 70 Peel St, Central, Hong Kong Island, Hong Kong
   rating: 4.1
   userRatingsTotal: 471
   priceLevel: 2
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=14190429887976680034&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=14190429887976680034&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 22.281816
   lng: 114.15192599999999
   phone: +852 2526 8861
-  openingHours:
-    - 'Monday: 8:30 AM – 9:00 PM'
-    - 'Tuesday: 8:30 AM – 9:00 PM'
-    - 'Wednesday: 8:30 AM – 9:00 PM'
-    - 'Thursday: 8:30 AM – 9:00 PM'
-    - 'Friday: 8:30 AM – 9:00 PM'
-    - 'Saturday: 8:00 AM – 9:00 PM'
-    - 'Sunday: 8:00 AM – 5:00 PM'
   busyness:
     updated: 2026-08-22T00:00:00.000Z
     weekdayQuiet:
@@ -66,33 +57,37 @@ place:
       - 14
       - 15
     venueId: ven_51733749797369767271595251444241736e75495377734a496843
+  openingHours:
+    - 'Monday: 8:30 AM – 9:30 PM'
+    - 'Tuesday: 8:30 AM – 9:30 PM'
+    - 'Wednesday: 8:30 AM – 9:30 PM'
+    - 'Thursday: 8:30 AM – 9:30 PM'
+    - 'Friday: 8:30 AM – 9:30 PM'
+    - 'Saturday: 8:30 AM – 9:30 PM'
+    - 'Sunday: 8:30 AM – 5:00 PM'
+  hoursSource: https://www.brunch-club.org/locations-hours
 tags:
   - hong kong
   - breakfast
-quickAnswer: >-
-  Brunch Club is a laid-back all-day café on Peel Street in Central, best known
-  for eggs Benedict, avocado toast and strong coffee in a compact, plant-filled
-  room. It's busiest on weekends from 10am to 4pm, so aim for a weekday morning
-  or an evening sitting (5pm–9pm) if you want a table without waiting. Note
-  Sunday hours run only until 5pm.
+quickAnswer: Brunch Club is a laid-back all-day café on Peel Street in Central, best known for eggs Benedict, avocado toast and strong coffee in a compact room. It's busiest on weekends from 10am to 4pm, so aim for a weekday morning or an evening sitting (5pm–9pm) if you want a table without waiting. Note Sunday hours run only until 5pm.
 faq:
   - q: What time should I go to avoid a wait?
     a: Aim for 5pm–9pm, the quietest window from Monday to Saturday. On Sundays it closes at 5pm. Weekend mornings from 10am to 4pm are the busiest and worth avoiding if you dislike queuing.
   - q: How do I get to Brunch Club without a car?
     a: Take the MTR to Central Station, then walk roughly 10–15 minutes uphill through SoHo, or ride the Central–Mid-Levels Escalator partway and walk the rest. Taxis are also easy given the steep streets.
   - q: Is Brunch Club open on Sundays?
-    a: Yes, but only from 8am to 5pm — shorter than every other day of the week, so don't plan a late Sunday visit.
+    a: Yes, but only from 8:30am to 5pm, shorter than every other day of the week, so don't plan a late Sunday visit.
   - q: How much should I expect to pay?
     a: It's mid-range for Central, in line with the neighbourhood's café pricing rather than a budget option or high-end splurge.
   - q: What's within walking distance afterward?
     a: PMQ, the Central–Mid-Levels Escalator, and Man Mo Temple are all a short walk away, making it easy to build a half-day SoHo route around the meal.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
-Peel Street climbs steeply out of Central, past dried seafood shops and vintage furniture stores, and Brunch Club sits partway up that slope like a small exhale. It's a Western-style café built for the long, unhurried version of breakfast. The kind where you order a flat white and don't move for an hour.
+Peel Street climbs steeply out of Central, and Brunch Club sits partway up that slope like a small exhale. It's a Western-style café built for the long, unhurried version of breakfast. The kind where you order a flat white and don't move for an hour.
 
 The room is narrow and bright, with big windows that let the morning light spill across close-set tables. It's the sort of place you duck into after a SoHo wander, not a destination you'd cross the harbour for on its own.
 
@@ -102,7 +97,7 @@ The menu leans classic all-day brunch, executed well rather than reinvented. Exp
 
 - Classic egg dishes
 - Toast options
-- Big leafy salads and grain bowls for a lighter option
+- Caesar, Greek and Cobb salads for a lighter option
 - Proper flat whites and long blacks from a real espresso machine
 
 Portions are generous enough that sharing a starter between two isn't unusual. Prices sit in the mid-range for Central, not cheap, but in line with the neighbourhood's café scene.
@@ -115,7 +110,7 @@ If the incline puts you off, taxis handle the hill easily and drop you close to 
 
 ## When to go
 
-Brunch Club opens at 8:30am on weekdays and 8am on weekends, closing at 9pm most nights. Sunday is the exception, it shuts at 5pm, so don't plan a late Sunday dinner here.
+Brunch Club opens at 8:30am every day and closes at 9:30pm from Monday to Saturday. Sunday is the exception, it shuts at 5pm, so don't plan a late Sunday dinner here. Its sister café on Leighton Road in Causeway Bay, Brunch Club & Supper, stays open until 10pm every day.
 
 Weekend mornings are the crunch point. Weekend late mornings into early afternoon tend to be the busiest time, especially on Saturdays and Sundays, exactly when most visitors want to eat brunch. If you'd rather skip the wait, the quietest stretch is 5pm to 9pm, any day except Sunday, when it closes at 5pm.
 
@@ -138,7 +133,7 @@ Order at a normal café pace: a coffee first, then food, no rush from the staff 
 
 Since you're already climbing Peel Street, treat Brunch Club as one stop on a SoHo morning rather than a standalone trip. Nearby options include:
 
-- PMQ (former Police Married Quarters), a design and craft complex a short walk uphill
+- PMQ (former Police Married Quarters), a design and craft complex a short walk away
 - The Central–Mid-Levels Escalator, the world's longest outdoor covered escalator system
 - Man Mo Temple on Hollywood Road, a few minutes further west
 
