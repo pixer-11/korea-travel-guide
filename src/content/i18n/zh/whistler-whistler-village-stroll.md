@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: whistler-whistler-village-stroll
-srcHash: '6a5e4ba29d10'
+srcHash: 'a9362f2a48ee'
 title: 惠斯勒村步行街（Whistler Village Stroll）旅行指南
 description: 惠斯勒村步行街是一条禁止汽车通行的步道，把整个惠斯勒村串在一起。它从Gateway Loop巴士站一带出发，途经村庄广场和山脉广场，抵达奥林匹克广场，再越过菲茨西蒙斯溪通往上村。
 quickAnswer: 惠斯勒村步行街是一条禁止汽车通行的步道，把整个惠斯勒村串在一起。它从Gateway Loop巴士站一带出发，途经村庄广场和山脉广场，抵达奥林匹克广场，再越过菲茨西蒙斯溪通往上村。步道对公众开放，任何时候都能来走；边走边逛绕一圈，轻轻松松就能消磨一两个小时。清晨最为安静，到了傍晚，露天座位区就热闹起来了。
@@ -26,7 +26,7 @@ faq:
 
 ## 如何前往步行街
 
-从温哥华出发，沿99号公路（即海天公路）一路向北，路况正常时车程约两小时。长途大巴和卑诗省公交（BC Transit）的惠斯勒线路都在紧邻村边的Gateway Loop下客，下车后走一分钟就到步行街。
+从温哥华出发，沿99号公路（即海天公路）一路向北，路况正常时车程约两小时。长途大巴在Gateway Loop下客，卑诗省公交（BC Transit）的惠斯勒线路则使用Gondola Transit Exchange。两处都在村内，下车后走一分钟就到步行街。
 
 自驾前来的话，不在村里住宿的游客通常把车停在Blackcomb Way旁的公共日间停车场。收费标准和缴费规定在停车场现场以及惠斯勒度假市政府（Resort Municipality of Whistler）官网上都有公布。停好车之后，这里的一切都靠步行就能到达。
 

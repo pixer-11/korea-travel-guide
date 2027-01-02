@@ -1,6 +1,6 @@
 ---
 title: "Clock Tower: Taiping Travel Guide (4.3★)"
-description: The Clock Tower in Taiping, Perak, is a colonial landmark dating to 1891 that once served as a police station and now houses a visitor information centre in the old town. 4.3★ (200 reviews). What visitors say, hours, and tips.
+description: The Clock Tower in Taiping, Perak, is a colonial landmark dating to 1891 that once served as a police station and now houses a visitor interpretation centre in the old town. 4.3★ (200 reviews). What visitors say, hours, and tips.
 country: "Malaysia"
 region: "Taiping"
 category: "hidden-gem"
@@ -36,12 +36,12 @@ place:
 tags:
   - "taiping"
   - "old quarter"
-quickAnswer: The Clock Tower in Taiping, Perak, is a colonial landmark dating to 1891 that once served as a police station and now houses a visitor information centre in the old town. Spend 20–30 minutes on the exterior and the information desk, then walk on to Taiping's old shophouse streets or head out to the Lake Gardens. You can see the outside at any hour, but check the information centre's own hours before you plan around it.
+quickAnswer: The Clock Tower in Taiping, Perak, is a colonial landmark dating to 1891 that once served as a police station and now houses a visitor interpretation centre in the old town. Spend 20–30 minutes on the exterior and the exhibits inside, then walk on to Taiping's old shophouse streets or head out to the Lake Gardens. You can see the outside at any hour, but check the centre's own hours before you plan around it.
 faq:
   - q: How long do I need at the Taiping Clock Tower?
-    a: About 20–30 minutes covers the exterior and a stop at the visitor information centre. Use it as the starting point for a half-day walk through the old town.
+    a: About 20–30 minutes covers the exterior and a stop at the visitor interpretation centre. Use it as the starting point for a half-day walk through the old town.
   - q: Is the Clock Tower open at night?
-    a: You can see the exterior from the street at any time. The visitor information centre inside keeps its own office hours, so check those before relying on the desk.
+    a: You can see the exterior from the street at any time. The visitor interpretation centre inside keeps its own hours, so check those before you plan to go in.
   - q: What is the best time of day to visit?
     a: Mornings. Taiping is known for heavy afternoon rain, so going before lunch gives you the best chance of dry streets and clear photos.
   - q: How do I get there from Taiping railway station?
@@ -57,7 +57,7 @@ updatedDate: '2027-01-02'
 
 Taiping's first clock tower went up here in wood in 1881, and a brick building replaced it in 1891. The town was booming on tin back then, and the Larut district had just come through years of fighting between rival mining societies. In that context a police station with a public clock made perfect sense: you could see the hour, and you could see order.
 
-The building has since stopped housing police. It now holds a visitor information centre, so the place that once watched over newcomers now helps them find their way.
+The building has since stopped housing police. It now holds a visitor interpretation centre, so the place that once watched over newcomers now tells them the town's story.
 
 ## Reading the building from the street
 
@@ -71,17 +71,17 @@ Things worth checking on the facade:
 - The difference between the tower section and the lower body of the building
 - How the surrounding shophouses frame it from each approach
 
-## Stopping in at the information counter
+## Stepping inside
 
-The visitor centre is the practical reason to come, so treat it like one. The useful things here are maps, local advice and routes, so walk in with specific questions rather than "what should I see?"
+The interpretation centre has a 3D model of Taiping, documentaries on the town's heritage and a gallery on its history and tourism trails.
 
-How to get the most from it:
+Good to know:
 
-- Ask how to reach Bukit Larut (Maxwell Hill). Access to the hill is controlled and changes, so this is current information you want.
-- Ask which hawker centres are open that day. Many stalls take a rest day.
-- Confirm the centre's own opening times. The exterior counts as open around the clock, but a staffed desk keeps office hours.
+- Find out how to reach Bukit Larut (Maxwell Hill) before heading there. Access to the hill is controlled and changes.
+- Check which hawker centres are open that day. Many stalls take a rest day.
+- Confirm the centre's own opening times. The exterior counts as open around the clock, but the rooms inside do not.
 
-Speak plainly and politely. English is widely understood in Perak, and a "terima kasih" (thank you) on the way out goes down well. Dress is relaxed, but this is a government-style office, so it's not the place for dripping swimwear after the lake.
+Speak plainly and politely. English is widely understood in Perak, and a "terima kasih" (thank you) on the way out goes down well. Dress is relaxed.
 
 ## When to stand in front of it
 

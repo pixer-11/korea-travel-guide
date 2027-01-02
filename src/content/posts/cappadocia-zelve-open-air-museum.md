@@ -54,16 +54,16 @@ place:
       - 15
       - 16
     venueId: ven_5953734b6c626c544156445255684b6f6433765f5f5f5f4a496843
-  hoursOmitted: 'closing time changes with the season: 7 PM April to September, 5 PM October to March'
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - cappadocia
   - museum
-quickAnswer: Zelve Open Air Museum, near Avanos in Cappadocia, is a sprawling abandoned cave village of three valleys, inhabited until 1952. It opens at 8am every day and closes at 7pm from April to September and at 5pm from October to March. Weekends get packed 10am–5pm, so aim for early morning or, in summer, after 5pm for space to breathe. Budget 1.5–2 hours and wear sturdy shoes. This is a scramble, not a stroll.
+quickAnswer: Zelve Open Air Museum, near Avanos in Cappadocia, is a sprawling abandoned cave village of three valleys, inhabited until 1952. It opens at 8am every day. It closes at 8pm from May to 1 October, and at 5pm in winter, when last entry is at 4:15pm. Weekends get packed 10am–5pm, so aim for early morning or, in summer, after 5pm for space to breathe. Budget 1.5–2 hours and wear sturdy shoes. This is a scramble, not a stroll.
 faq:
   - q: How long should I spend at Zelve Open Air Museum?
     a: Plan for 1.5 to 2 hours. It's a large, uneven site across three valleys, and rushing through in under an hour means missing the tunnel, mosque, and side chapels.
   - q: When is the quietest time to visit?
-    a: Early morning right at the 8am opening, on any day of the week. From April to September, when it stays open until 7pm, after 5pm is just as good. Weekends see the heaviest crowds between 10am and 5pm.
+    a: Early morning right at the 8am opening, on any day of the week. From May to 1 October, when it stays open until 8pm, after 5pm is just as good. Weekends see the heaviest crowds between 10am and 5pm.
   - q: How do I get to Zelve from Göreme or Avanos?
     a: It's about 10km from Göreme and 5km from Avanos. Most visitors come by rental car, taxi, or as a stop on a Cappadocia 'Red Tour' alongside Pasabag and Avanos.
   - q: Is Zelve included in the Museum Pass Cappadocia?
@@ -105,7 +105,7 @@ Bring a flashlight or use your phone's if you plan to go deep into the darker ch
 
 ## When to go
 
-The museum opens at 8am every day of the week. It closes at 7pm from April to September and at 5pm from October to March, and the ticket desk shuts 45 minutes earlier. Weekends are busiest between 10am and 5pm, when the tour buses cluster in.
+The museum opens at 8am every day of the week. It closes at 8pm from May to 1 October and at 5pm in winter, when last entry is at 4:15pm. Weekends are busiest between 10am and 5pm, when the tour buses cluster in.
 
 Mornings are calmer on weekdays and weekends alike, and so are summer evenings, so aim for right at opening or the last couple of hours before close. Spring and autumn bring the most comfortable temperatures for scrambling over rock; summer midday sun in the open valleys gets brutal fast.
 

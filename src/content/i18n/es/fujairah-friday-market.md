@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: fujairah-friday-market
-srcHash: '82ab43a6092c'
+srcHash: '0f391dbe2bb4'
 title: 'Mercado del Viernes: Guía de viaje de Fujairah (4,3★)'
-description: 'El Mercado del Viernes de Fujairah (también llamado Souq Al Jumʻah) se extiende junto a la carretera de Al Dhaid, en las montañas entre Fujairah y Masafi, y pese a su nombre abre todos los días, aproximadamente de 7:00 a 00:00 la mayoría de las jornadas y hasta la 1:00 de jueves a sábado. 4,3★ (6.275 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Mercado del Viernes de Fujairah (también llamado Souq Al Jumʻah) se extiende junto a la carretera de Al Dhaid, en las montañas entre Fujairah y Masafi, y pese a su nombre abre todos los días, aproximadamente de 7:00 a 00:00 la mayoría de las jornadas y hasta la 1:00 de jueves a sábado. Es una hilera de puestos junto a la carretera repletos de cerámica, alfombras, productos frescos y frutas deshidratadas; conviene recorrerlo en las horas más frescas de la mañana o después del atardecer, y no al mediodía. Hay que contar con aglomeraciones las noches de fin de semana, ya que se trata de una parada muy conocida en la ruta entre Fujairah y Dubái, no de un secreto local tranquilo.
+description: 'El Mercado del Viernes de Fujairah (también llamado Souq Al Jumʻah) se encuentra en Masafi, en las montañas, junto a la carretera de Al Dhaid, unos 5 km al oeste del pueblo, y pese a su nombre abre todos los días de 8:00 a 22:00. 4,3★ (6.275 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El Mercado del Viernes de Fujairah (también llamado Souq Al Jumʻah) se encuentra en Masafi, en las montañas, junto a la carretera de Al Dhaid, unos 5 km al oeste del pueblo, y pese a su nombre abre todos los días de 8:00 a 22:00. Es una hilera de puestos junto a la carretera repletos de cerámica, alfombras, productos frescos y frutas deshidratadas; conviene recorrerlo en las horas más frescas de la mañana o después del atardecer, y no al mediodía. Hay que contar con aglomeraciones las noches de fin de semana, ya que se trata de una parada muy conocida en la ruta entre Fujairah y Dubái, no de un secreto local tranquilo.
 faq:
   - q: ¿El Mercado del Viernes de Fujairah abre solo los viernes?
-    a: No, a pesar de su nombre abre todos los días, aproximadamente de 7:00 a 00:00, con un cierre algo más tardío (1:00) las noches de jueves, viernes y sábado.
+    a: No, a pesar de su nombre abre todos los días, de 8:00 a 22:00.
   - q: ¿Cómo se llega al Mercado del Viernes sin hacer una excursión organizada?
-    a: En coche o en taxi, por la carretera que conecta la ciudad de Fujairah con Masafi; los puestos se agrupan a ambos lados de la autopista, y el aparcamiento se hace en arcenes de grava frente a cada tramo.
+    a: En coche o en taxi desde la ciudad de Fujairah hasta Masafi, y luego unos 5 km más hacia el oeste por la carretera de Dhaid; los puestos se agrupan a ambos lados de la autopista, y el aparcamiento se hace en arcenes de grava frente a cada tramo.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las aglomeraciones?
-    a: Es una parada muy popular en la ruta entre Dubái y la costa este, así que las noches de fin de semana, especialmente las de viernes y sábado, atraen a la mayor cantidad de gente. Una mañana temprano entre semana, poco después de la apertura a las 7:00, resulta más tranquila.
+    a: Es una parada muy popular en la ruta entre Dubái y la costa este, así que las noches de fin de semana, especialmente las de viernes y sábado, atraen a la mayor cantidad de gente. Una mañana temprano entre semana, poco después de la apertura a las 8:00, resulta más tranquila.
   - q: ¿Qué conviene comprar en el Mercado del Viernes?
     a: La cerámica y la terracota son los artículos más representativos, junto con dátiles, limones deshidratados, especias y alfombras. Conviene llevar material de protección o mantas si se transportan piezas de cerámica grandes en coche.
   - q: ¿Se espera regatear aquí?
@@ -20,16 +20,16 @@ faq:
 
 ## Con qué te vas a encontrar en realidad
 
-El Mercado del Viernes, conocido localmente como Souq Al Jumʻah, es una hilera de puestos abiertos que se despliega a lo largo de la carretera de Al Dhaid, en el paso de montaña entre Masafi y Fujairah. Su nombre viene de que el viernes era antiguamente el gran día de comercio, cuando agricultores y comerciantes beduinos bajaban de las montañas de Hajar para vender sus productos. El nombre se mantuvo aunque hoy los puestos abren los siete días de la semana.
+El Mercado del Viernes, conocido localmente como Souq Al Jumʻah, es una hilera de puestos abiertos que se despliega a lo largo de la carretera de Al Dhaid, en las montañas, justo al oeste de Masafi. Su nombre viene de que el viernes era antiguamente el gran día de comercio, cuando agricultores y comerciantes beduinos bajaban de las montañas de Hajar para vender sus productos. El nombre se mantuvo aunque hoy los puestos abren los siete días de la semana.
 
 Lo que le da carácter es el entorno: montañas de tono rojizo que se alzan a ambos lados, una autopista de dos carriles que atraviesa el paso de lado a lado, y decenas de puestos repletos de tinajas de terracota, cestas tejidas, limones deshidratados, dátiles y sacos de especias. Es un zoco de carretera en plena actividad, no un bazar turístico cuidado al detalle, aunque no faltan los autobuses de excursiones que paran aquí en el trayecto entre Dubái y la costa este.
 
 ## Cómo llegar y orientarse
 
-El mercado se encuentra en la carretera que conecta la ciudad de Fujairah con Masafi y con la autopista Dubái-Sharjah, así que la mayoría de los visitantes llega en coche, en taxi o como parte de una excursión en grupo rumbo a las playas de la costa este. No hay conexión de tren ni de metro: aquí se está en territorio de carretera de montaña.
+El mercado se encuentra en la carretera de Dhaid, unos 5 km al oeste de Masafi, así que la mayoría de los visitantes llega en coche, en taxi o como parte de una excursión en grupo rumbo a las playas de la costa este. No hay conexión de tren ni de metro: aquí se está en territorio de carretera de montaña.
 
-- Si se viene desde Dubái o Sharjah, hay que seguir las indicaciones hacia Masafi y continuar después en dirección a Fujairah; los puestos aparecen agrupados a ambos lados de la carretera.
-- Si se viene desde la ciudad de Fujairah, el trayecto es sencillo, tierra adentro por la misma ruta, básicamente en sentido inverso.
+- Si se viene desde Dubái o Sharjah, hay que tomar la carretera de Dhaid hacia Masafi; los puestos aparecen agrupados a ambos lados de la carretera antes de llegar al pueblo.
+- Si se viene desde la ciudad de Fujairah, hay que ir tierra adentro hasta Masafi y continuar unos 5 km al oeste en dirección a Dhaid.
 - El aparcamiento es informal: apartaderos y arcenes de grava frente a cada grupo de puestos, en lugar de un aparcamiento único.
 
 Como el mercado se extiende a lo largo de una carretera y no ocupa una sola plaza delimitada, conviene elegir un grupo de puestos, aparcar allí y recorrer ese tramo a pie, en vez de intentar ver todo el mercado de una sola vez.
@@ -48,7 +48,7 @@ En ese mismo tramo también aparecen textiles y alfombras, a menudo tapices de e
 
 ## Cómo organizar la visita según el calor de la montaña
 
-El mercado tiene un horario muy amplio: de 7:00 a 00:00 la mayoría de los días, que se extiende hasta la 1:00 las noches de jueves, viernes y sábado. Ese horario nocturno tan tardío tiene su razón de ser, porque este tramo de carretera puede resultar brutalmente caluroso al mediodía durante buena parte del año.
+El mercado tiene un horario muy amplio: de 8:00 a 22:00 todos los días. Las horas del atardecer y la noche cuentan mucho aquí, porque este tramo de carretera puede resultar brutalmente caluroso al mediodía durante buena parte del año.
 
 La mañana, poco después de la apertura, es un buen momento para curiosear sin acabar empapado en sudor. El otro momento agradable es el atardecer, cuando el sol se oculta tras las montañas y los puestos se iluminan para recibir al público nocturno. Las noches de fin de semana, sobre todo las de viernes y sábado, concentran el mayor tráfico, tanto de vehículos como de personas, ya que se trata de una parada muy popular y no de un rincón tranquilo y poco conocido. Para quienes prefieran una visita más relajada, lo mejor es acudir a primera hora de la mañana entre semana.
 

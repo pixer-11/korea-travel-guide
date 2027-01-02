@@ -50,13 +50,13 @@ tags:
 quickAnswer: Yingze Park sits on Yingze Da Jie in Yingze District, in downtown Taiyuan. It's a large public park built around a lake, popular with locals for morning walks rather than a stop on the tourist circuit. On weekends, come between 9am and 11am, because the crowds peak from 2pm to 8pm.
 faq:
   - q: How do I get to Yingze Park in Taiyuan?
-    a: It's at 218 Ying Ze Da Jie in Yingze District, reachable by taxi, ride-hailing app, or city buses running along Yingze Da Jie.
+    a: It's at 218 Ying Ze Da Jie in Yingze District, reachable by metro (Da Nan Men station on Lines 1 and 2, at the park's west side), taxi, ride-hailing app, or city buses running along Yingze Da Jie.
   - q: What is there to do at Yingze Park?
     a: Walk the lake loop path (45 minutes to an hour), watch or join morning tai chi groups, ride a paddle boat on the lake in warmer months, and stroll the rockery gardens.
   - q: When is the quietest time to visit?
     a: On weekends, 9am to 11am. Arrive before 2pm at the latest, because the busiest weekend stretch runs from 2pm to 8pm.
   - q: Is there an entrance fee?
-    a: Public parks of this size in China are typically free to enter, though small fees may apply for paddle boats or special garden sections; confirm current rules on arrival.
+    a: Entry was made free in July 2002, after a renovation. Paddle boats may cost extra.
   - q: How much time should I budget?
     a: One to two hours covers a relaxed lake loop plus time to sit by a pavilion; add more if you plan to rent a paddle boat.
 aiGenerated: true
@@ -72,7 +72,7 @@ The park covers a big enough footprint that a full loop takes 45 minutes to an h
 
 ## Getting there and getting around
 
-The address is 218 Ying Ze Da Jie, Yingze Qu, Taiyuan, easy to reach by taxi or ride-hailing app from anywhere in the city center. Several city bus lines run along Yingze Da Jie itself, so ask your hotel for the nearest stop rather than a specific route number, since these change. There's no admission gate fee expected at a park this size, but confirm current entry rules before you go since some sections may charge small fees for boat rides or special gardens.
+The address is 218 Ying Ze Da Jie, Yingze Qu, Taiyuan, easy to reach by metro to Da Nan Men station (Lines 1 and 2), or by taxi or ride-hailing app from anywhere in the city center. Several city bus lines run along Yingze Da Jie itself, so ask your hotel for the nearest stop rather than a specific route number, since these change. Entry was made free in 2002, though boat rides may cost extra.
 
 Once inside, signage is mostly in Chinese, so downloading an offline map app beforehand helps you navigate the loop paths and locate exits. The park has multiple gates on different sides, so note which one you entered through if you're relying on a taxi pickup later.
 

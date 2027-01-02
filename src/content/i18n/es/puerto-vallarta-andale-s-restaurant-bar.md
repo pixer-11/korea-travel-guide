@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: puerto-vallarta-andale-s-restaurant-bar
-srcHash: '165c034090b6'
+srcHash: '4e09f7c3bc57'
 title: 'Andale''s Restaurant & Bar: dónde comer en Puerto Vallarta'
 description: En Olas Altas 425, en plena Zona Romántica de Puerto Vallarta, Andale's Restaurant & Bar lleva años funcionando como bar y parrilla. Tiene 4.6★ (3,476 reseñas). Aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
-quickAnswer: En Olas Altas 425, en la Zona Romántica de Puerto Vallarta, se encuentra Andale's Restaurant & Bar, un bar y parrilla con muchos años de historia. A pocos pasos de la playa Los Muertos, ofrece comida casera y margaritas todos los días de 7am a 2am, a precios moderados. Si busca una mesa tranquila, vaya a desayunar; si lo que quiere es fiesta, vaya cuando caiga la noche.
+quickAnswer: En Olas Altas 425, en la Zona Romántica de Puerto Vallarta, se encuentra Andale's Restaurant & Bar, un bar y parrilla con muchos años de historia. A pocos pasos de la playa Los Muertos, ofrece comida casera y margaritas todos los días, desde la mañana hasta las 2am, a precios moderados. Si busca una mesa tranquila, vaya a desayunar; si lo que quiere es fiesta, vaya cuando caiga la noche.
 faq:
   - q: ¿Cuál es el horario de Andale's?
-    a: Abre todos los días, de lunes a domingo, de 7:00 AM a 2:00 AM, así que sirve desayunos, comidas y cenas, y también copas hasta tarde.
+    a: Abre por la mañana todos los días, de lunes a domingo, y funciona hasta las 2:00 AM, así que sirve desayunos, comidas y cenas, y también copas hasta tarde.
   - q: ¿Dónde está exactamente Andale's?
     a: En Olas Altas 425, en la Zona Romántica (Emiliano Zapata). Queda al sur del río Cuale, a un corto paseo tierra adentro desde la playa Los Muertos (Playa Los Muertos) y el muelle de Los Muertos (Los Muertos Pier).
   - q: ¿Es Andale's un buen sitio para comer con tranquilidad?
-    a: Para eso, lo mejor es ir por la mañana. Abre a las 7am y a esa hora resulta un lugar sosegado para desayunar. Por la noche, en cambio, se convierte en un bar animado, famoso por sus margaritas.
+    a: Para eso, lo mejor es ir por la mañana. Es un lugar sosegado para desayunar. Por la noche, en cambio, se convierte en un bar animado, famoso por sus margaritas.
   - q: ¿Hace falta reservar?
     a: Por lo general se puede llegar sin reserva, sobre todo a la hora del desayuno o de la comida. Por la noche, los grupos numerosos tienen más posibilidades de conseguir una mesa para todos si llegan temprano.
   - q: ¿Qué hay cerca para completar la visita?
@@ -20,7 +20,7 @@ faq:
 
 ## Una dirección, tres lugares distintos
 
-A medida que avanza el día, Andale's cambia de carácter. Abre a las 7am todos los días de la semana y no cierra hasta las 2am. A lo largo de esas diecinueve horas, el mismo local de la calle Olas Altas sirve primero desayunos, luego comidas sencillas y, ya entrada la noche, funciona como un bar ruidoso.
+A medida que avanza el día, Andale's cambia de carácter. Abre por la mañana todos los días de la semana y no cierra hasta las 2am. A lo largo de esa larga jornada, el mismo local de la calle Olas Altas sirve primero desayunos, luego comidas sencillas y, ya entrada la noche, funciona como un bar ruidoso.
 
 Es un lugar de reunión acogedor y de larga trayectoria, con decoración rústica y ambiente festivo. También es un nombre muy conocido en la Zona Romántica, así que no espere un hallazgo secreto. Lo que sí encontrará es un local que lleva años haciendo lo mismo y, a juzgar por sus reseñas, siempre favorables, lo hace bien.
 
@@ -30,7 +30,7 @@ La cocina se limita a platos caseros y reconfortantes, y la estrella de la barra
 
 Qué pedir según la hora de llegada:
 
-- **Por la mañana (desde las 7am):** un desayuno abundante antes de ir a la playa, mientras Olas Altas todavía se despereza.
+- **Por la mañana:** un desayuno abundante antes de ir a la playa, mientras Olas Altas todavía se despereza.
 - **A mediodía:** algo sencillo que llene, después de pasar unas horas en Los Muertos.
 - **Por la noche:** primero unas margaritas, luego algo de comer para aguantar y, si apetece, quedarse hasta tarde.
 
@@ -57,7 +57,7 @@ Para desayunar no suele hacer falta reservar. Por la noche cuesta más sentar a 
 
 ## Elegir la hora
 
-Con un horario tan amplio caben visitas muy distintas, así que escoja la que más le convenga. La mañana es el momento más tranquilo por una razón evidente: a las 7am casi nadie tiene ganas de fiesta. Si quiere leer o conversar, vaya a desayunar.
+Con un horario tan amplio caben visitas muy distintas, así que escoja la que más le convenga. La mañana es el momento más tranquilo por una razón evidente: tan temprano casi nadie tiene ganas de fiesta. Si quiere leer o conversar, vaya a desayunar.
 
 Los clientes del bar llegan cuando se ha puesto el sol. En la Zona Romántica es costumbre contemplar el atardecer sobre el mar desde Los Muertos o desde el muelle, y después caminar hacia el interior para cenar y tomar algo. Si lo que busca es bullicio y margaritas, haga lo mismo.
 

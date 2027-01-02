@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: hurghada-saint-shenouda-coptic-orthodox-church
-srcHash: '4550a002d384'
+srcHash: '701268e543f9'
 title: 'Iglesia copta ortodoxa de San Shenouda: guía de viaje de Hurghada'
 description: 'En la calle El-Lewaa Salman Mazhar de Hurghada, a pocos minutos en taxi de la franja de hoteles, se alza la iglesia copta ortodoxa de San Shenouda, un templo en pleno uso que las visitas por la ciudad suelen combinar con la mezquita de Al Mina. 4.6★ (1,868 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En la calle El-Lewaa Salman Mazhar de Hurghada, a pocos minutos en taxi de la franja de hoteles, se encuentra la iglesia copta ortodoxa de San Shenouda, un templo en pleno uso que las visitas por la ciudad suelen combinar con la mezquita de Al Mina. Abre casi todos los días de 7am a medianoche, salvo los jueves, cuando cierra a mediodía. Calcule entre 30 y 45 minutos, vista con recato y, si prefiere recorrerla con tranquilidad, acuda fuera del horario de los oficios.
+quickAnswer: En la calle El-Lewaa Salman Mazhar de Hurghada, a pocos minutos en taxi de la franja de hoteles, se encuentra la iglesia copta ortodoxa de San Shenouda, un templo en pleno uso que las visitas por la ciudad suelen combinar con la mezquita de Al Mina. Consulte el horario antes de ir. Calcule entre 30 y 45 minutos, vista con recato y, si prefiere recorrerla con tranquilidad, acuda fuera del horario de los oficios.
 faq:
   - q: ¿Cuál es el horario de la iglesia copta ortodoxa de San Shenouda?
-    a: Abre de viernes a miércoles de 7am a medianoche, y los jueves cierra a las 12pm (mediodía). Durante las fiestas y la Semana Santa el horario puede variar, así que conviene comprobarlo antes de ir.
+    a: No se publica ningún horario oficial. Las horas pueden variar en torno a las fiestas y la Semana Santa, así que pida en su hotel que lo comprueben antes de ir.
   - q: ¿Qué ropa conviene llevar para la visita?
     a: Hay que cubrir hombros y rodillas y evitar la ropa de playa. Resulta práctico llevar un pañuelo ligero. Las mujeres pueden cubrirse el cabello si lo desean, pero a los visitantes no se les exige.
   - q: ¿Cuánto tiempo hay que dedicarle?
@@ -47,9 +47,9 @@ Desde los hoteles de la carretera Sheraton (Sheraton Road) o de más al sur, lo 
 
 ## Horarios y oficios: cuándo ir
 
-Consulte primero el horario del día, ya que una jornada a la semana es más corta.
+Consulte el horario antes de salir.
 
-De viernes a miércoles suele abrir de 7am a medianoche. Los jueves cierra a las 12pm (mediodía). Las grandes fiestas, la Semana Santa y la Navidad (que en el calendario copto se celebra el 7 de enero) pueden alterar este horario, de modo que, si su viaje coincide con alguna de esas fechas, compruébelo el mismo día.
+Las grandes fiestas, la Semana Santa y la Navidad (que en el calendario copto se celebra el 7 de enero) pueden alterar el horario, de modo que, si su viaje coincide con alguna de esas fechas, compruébelo el mismo día.
 
 En Egipto, la liturgia principal se celebra los viernes y los domingos por la mañana. Para recorrer el templo sin asistir al culto, lo habitual es que un día laborable por la mañana o a última hora de la tarde haya más espacio. Si lo que desea es vivir una liturgia, sus mejores opciones son el viernes o el domingo por la mañana. Colóquese al fondo, en silencio, y quédese el tiempo que quiera.
 
@@ -74,4 +74,4 @@ La iglesia encaja sin problema en una mañana o una tarde por los barrios antigu
 - **El paseo del puerto deportivo**, ideal para caminar y comer junto a los barcos
 - **Un mercado local**, donde comprar especias y artículos cotidianos lejos de las tiendas de los hoteles
 
-Visitar una mezquita y una iglesia en la misma mañana ayuda a entender cómo musulmanes y cristianos comparten la vida diaria en las ciudades egipcias. Si es jueves, empiece por la iglesia, ya que cierra a mediodía.
+Visitar una mezquita y una iglesia en la misma mañana ayuda a entender cómo musulmanes y cristianos comparten la vida diaria en las ciudades egipcias.

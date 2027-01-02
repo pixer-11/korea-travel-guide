@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phu-quoc-dinh-cau
-srcHash: 'dd17ddf544fe'
+srcHash: 'b29d4e9c925b'
 title: 'Dinh Cậu: Guía de Viaje de Phu Quoc (4,5★)'
 description: 'Dinh Cậu es el pequeño santuario asentado sobre una roca y el faro de rayas azules y blancas que se encuentran en la desembocadura del río Duong Dong. Reserva entre 15 y 20 minutos para la visita y ve entre las 7:00 y las 15:00, antes de que lleguen las multitudes del atardecer. 4,5★ (3.814 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Dinh Cậu es el pequeño santuario asentado sobre una roca y el faro de rayas azules y blancas que se encuentran en la desembocadura del río Duong Dong. Reserva entre 15 y 20 minutos para la visita y ve entre las 7:00 y las 15:00, antes de que lleguen las multitudes del atardecer. La entrada es gratuita, abre todos los días de 7:00 a 20:30 y la visita se combina muy bien con un paseo por el puerto pesquero, justo al lado. Si quieres tener las escaleras para ti solo, evita el horario de 17:00 a 20:00 los fines de semana.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: La mayoría de los visitantes necesita entre 15 y 20 minutos. Si te quedas para el atardecer o quieres pasear por el puerto, calcula cerca de una hora.
   - q: ¿Qué hay cerca?
-    a: El puerto pesquero del pueblo y los restaurantes junto al río están a un par de minutos a pie. El mercado nocturno de la calle Bach Dang perdió el contrato de alquiler a principios de 2026 y los puestos se han ido trasladando, así que pregunta en tu hotel antes de organizar la noche en torno al mercado.
+    a: 'El puerto pesquero del pueblo y los restaurantes junto al río están a un par de minutos a pie. El mercado nocturno de la calle Bach Dang perdió el contrato de alquiler: una prórroga temporal venció el 28 de febrero de 2026 y las autoridades dijeron que estaban buscando nuevos emplazamientos, así que pregunta en tu hotel antes de organizar la noche en torno al mercado.'
 ---
 
 ## Por qué ir

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: baguio-oh-my-gulay
-srcHash: '5533550d4987'
+srcHash: '72bf6bc51cfc'
 title: 'Oh My Gulay: dónde comer en Baguio (4.4★)'
 description: 'Oh My Gulay es un restaurante repleto de plantas y arte en el quinto piso del 108 Session Road, en Baguio, al que se llega subiendo (sí, subiendo a pie) una escalera estrecha flanqueada por murales y esculturas colgantes. 4.4★ (1,063 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Oh My Gulay es un restaurante repleto de plantas y arte en el quinto piso del 108 Session Road, en Baguio, al que se llega subiendo (sí, subiendo a pie) una escalera estrecha flanqueada por murales y esculturas colgantes. Conviene ir un día de semana entre las 7 y las 8 de la tarde para encontrar mesas más despejadas, y evitar los martes, ya que ese día cierra. Es económico, de tendencia vegetariana y bien vale la subida.
+quickAnswer: Oh My Gulay es un restaurante repleto de plantas y arte en el quinto piso del 108 Session Road, en Baguio, al que se llega subiendo (sí, subiendo a pie) una escalera estrecha flanqueada por murales y esculturas colgantes. Conviene ir un viernes entre las 7 y las 8 de la tarde para encontrar mesas más despejadas, y evitar los martes, ya que ese día cierra. Es económico, vegetariano y bien vale la subida.
 faq:
   - q: ¿Cómo se llega a Oh My Gulay?
     a: Está en el quinto piso del 108 Session Rd, en pleno centro de Baguio, a poca distancia a pie del Burnham Park. No hay ascensor, así que hay que subir por una escalera decorada con arte local hasta arriba del todo.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Es caro?
     a: 'No: es un restaurante económico, con porciones generosas pensadas para compartir entre varios platos con predominio de verduras.'
   - q: ¿La comida es totalmente vegetariana?
-    a: El menú tiene una fuerte inclinación vegetariana y se basa en productos cultivados en la Cordillera, aunque conviene confirmar los ingredientes de cada plato si se siguen restricciones alimentarias estrictas.
+    a: Sí, el menú es vegetariano y se basa en productos cultivados en la Cordillera, aunque conviene preguntar por los lácteos y los huevos si se evitan.
 ---
 
 ## Por qué vale la pena subir a Oh My Gulay
@@ -34,7 +34,7 @@ Hay que fijarse en el número del edificio y no en un letrero a pie de calle, ya
 
 ## Qué comer
 
-La cocina tiene una fuerte orientación vegetariana, aunque no es estrictamente vegetariana, y se apoya en gran medida en verduras y hierbas de la Cordillera. Las porciones son generosas y los precios se mantienen firmemente en el rango económico.
+La cocina es vegetariana y se apoya en gran medida en verduras y hierbas de la Cordillera. Las porciones son generosas y los precios se mantienen firmemente en el rango económico.
 
 Platos que merece la pena destacar:
 

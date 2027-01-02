@@ -1,6 +1,6 @@
 ---
 title: "Mirador El Condor: Puno Travel Guide (4.3★)"
-description: Mirador El Condor sits above Puno at kilómetro 6 on the road to Laraqueri, with a wide view over the city and the Bay of Puno on Lake Titicaca. 4.3★ (1,247 reviews). What visitors say, hours, and tips.
+description: Mirador El Condor, also called Kuntur Wasi, sits on a hill above Puno, about 2 km from the centre, with a wide view over the city and the Bay of Puno on Lake Titicaca. 4.3★ (1,247 reviews). What visitors say, hours, and tips.
 country: "Peru"
 region: "Puno"
 category: "attraction"
@@ -21,25 +21,25 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/513cd0c4e4b0d8fbfa741c5f"
 place:
-  id: "ChIJd_bUmu1pXZERC0Sa-ucwc8c"
-  name: "Mirador El Condor"
-  address: "kilómetro 6, Laraqueri, Puno 21002, Peru"
+  id: ChIJd_bUmu1pXZERC0Sa-ucwc8c
+  name: Mirador El Condor
+  address: Mirador Kuntur Wasi (El Condor), Puno, Peru
   rating: 4.3
   userRatingsTotal: 1247
-  googleMapsUrl: "https://maps.google.com/?cid=14371884608769377291&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=14371884608769377291&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -15.847196199999999
   lng: -70.0299667
   openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+    - 'Monday: Open 24 hours'
+    - 'Tuesday: Open 24 hours'
+    - 'Wednesday: Open 24 hours'
+    - 'Thursday: Open 24 hours'
+    - 'Friday: Open 24 hours'
+    - 'Saturday: Open 24 hours'
+    - 'Sunday: Open 24 hours'
   busyness:
-    updated: 2026-12-08
+    updated: 2026-12-08T00:00:00.000Z
     weekdayQuiet:
       - 9
       - 10
@@ -54,16 +54,17 @@ place:
       - 20
       - 21
       - 22
-    venueId: "ven_6338637763752d6153304352455a587031756d55625f644a496843"
+    venueId: ven_6338637763752d6153304352455a587031756d55625f644a496843
+  addressSource: https://www.tvperu.gob.pe/novedades/festividad-virgen-de-la-candelaria-2019/cinco-lugares-imperdibles-de-puno
 tags:
   - "puno"
   - "night view"
-quickAnswer: Mirador El Condor sits above Puno at kilómetro 6 on the road to Laraqueri, with a wide view over the city and the Bay of Puno on Lake Titicaca. It's open 24 hours. It is usually calmest on weekdays between 9am and 1pm, so avoid weekend evenings from 7pm to 11pm, when it is busiest.
+quickAnswer: Mirador El Condor, also called Kuntur Wasi, sits on a hill above Puno, about 2 km from the centre, with a wide view over the city and the Bay of Puno on Lake Titicaca. It's open 24 hours. It is usually calmest on weekdays between 9am and 1pm, so avoid weekend evenings from 7pm to 11pm, when it is busiest.
 faq:
   - q: When is the quietest time to visit Mirador El Condor?
     a: Weekdays between 9am and 1pm are usually the calmest. Try to avoid weekend evenings from 7pm to 11pm, when it is typically busiest.
   - q: How do I get to Mirador El Condor from central Puno?
-    a: A taxi is easiest. Give the driver the address kilómetro 6, carretera a Laraqueri, agree on the fare before you set off, and ask them to wait. Puno has more than one condor-themed viewpoint, so the exact address matters.
+    a: A taxi is easiest, about 10 minutes from the centre. Ask for the Mirador Kuntur Wasi, agree on the fare before you set off, and ask the driver to wait. You can also walk up a long stairway of 620 steps.
   - q: Is it open at night?
     a: It's open day and night, and weekend evenings are its busiest time because of the city lights. Go by taxi after dark and wear warm clothing, because temperatures at this altitude can drop below freezing.
   - q: How long should I spend there?
@@ -72,18 +73,18 @@ faq:
     a: The viewpoint is higher than Puno, which already sits at roughly 3,800 metres. If you've just arrived, move slowly, drink water and give yourself a day to acclimatise first.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Above the rooftops, facing the lake
 
 Puno looks different from up here. The town spreads down the slope in brick and corrugated metal and stops at the shore. Past it, the Bay of Puno opens out toward the main body of Lake Titicaca, the highest navigable lake in the world.
 
-The lookout sits at kilómetro 6 on the road that climbs south out of Puno toward Laraqueri. You are higher than the city here, and the city already sits at roughly 3,800 metres. That height is what you came for. It is also why the climb from the car feels harder than it looks.
+The lookout sits on a hill about 2 km from central Puno, crowned by a monument to the Andean condor. You are higher than the city here, and the city already sits at roughly 3,800 metres. That height is what you came for. It is also why the climb from the car feels harder than it looks.
 
-## Getting up to kilómetro 6
+## Getting up to the condor
 
-Puno has more than one condor-themed lookout, so give your driver the exact address: **kilómetro 6, carretera a Laraqueri**. Getting there takes some planning:
+Ask your driver for the **Mirador Kuntur Wasi**, the other name of this lookout. Getting there takes some planning:
 
 - **Taxi:** the easiest option. Agree on the fare before you leave the Plaza de Armas or the port, and ask the driver to wait while you're up there.
 - **Tour add-on:** some city tours stop at Puno's viewpoints, so ask your agency which one it visits.

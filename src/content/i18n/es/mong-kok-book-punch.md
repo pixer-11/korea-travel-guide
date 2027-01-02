@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: mong-kok-book-punch
-srcHash: '03e418802459'
+srcHash: '324c81fa1a5e'
 title: 'Book Punch: guía de viaje de Mong Kok (4.7★)'
-description: En la tercera planta del Tai Nan Commercial Building, en el número 169-171 de Tai Nan Street, se esconde 一拳書館 Book Punch, una librería independiente del rincón de Tong Mi, en Mong Kok (Kowloon). Tiene una valoración de 4.7★ (216 reseñas). Aquí encontrará qué opinan los visitantes, información sobre el horario y consejos prácticos.
-quickAnswer: En el rincón de Tong Mi, en Mong Kok (Kowloon), la librería independiente 一拳書館 Book Punch ocupa la tercera planta del Tai Nan Commercial Building, en el número 169-171 de Tai Nan Street. Se llega en un breve paseo desde la estación de MTR de Prince Edward. Conviene consultar el horario antes de ir. La visita puede completarse con un paseo por Tai Nan Street en dirección a Sham Shui Po.
+description: En la tercera planta del Tai Nan Commercial Building, en el número 169-171 de Tai Nan Street, se esconde 一拳書館 Book Punch, una librería independiente de Kowloon, allí donde Mong Kok se encuentra con Sham Shui Po. Tiene una valoración de 4.7★ (216 reseñas). Aquí encontrará qué opinan los visitantes, información sobre el horario y consejos prácticos.
+quickAnswer: En Kowloon, allí donde Mong Kok se encuentra con Sham Shui Po, la librería independiente 一拳書館 Book Punch ocupa la tercera planta del Tai Nan Commercial Building, en el número 169-171 de Tai Nan Street. Está a unos diez minutos a pie de las estaciones de MTR de Prince Edward y Sham Shui Po. En marzo de 2026 cerró sin previo aviso, así que conviene comprobar que está abierta antes de ir. La visita puede completarse con un paseo por Tai Nan Street en dirección a Sham Shui Po.
 faq:
   - q: ¿Dónde se encuentra exactamente Book Punch en Mong Kok?
-    a: Ocupa la tercera planta (3/F) del Tai Nan Commercial Building, en el número 169-171 de Tai Nan Street, dentro de la zona de Tong Mi, donde Mong Kok se funde con Tai Kok Tsui. Busque 一拳書館 en el directorio del vestíbulo.
+    a: Ocupa la tercera planta (3/F) del Tai Nan Commercial Building, en el número 169-171 de Tai Nan Street, ya en el lado de Sham Shui Po, junto al límite con Mong Kok. Busque 一拳書館 en el directorio del vestíbulo.
   - q: ¿Cuál es la estación de MTR más cercana?
-    a: Lo habitual es llegar desde la estación de Prince Edward (líneas Tsuen Wan y Kwun Tong), a unos 10–15 minutos a pie en dirección oeste. Desde el suroeste, la estación de Olympic, en la línea Tung Chung, queda a una distancia parecida.
+    a: Prince Edward y Sham Shui Po quedan ambas a unos diez minutos a pie. Por Prince Edward pasan las líneas Tsuen Wan y Kwun Tong; por Sham Shui Po, la línea Tsuen Wan.
   - q: ¿Cuál es su horario de apertura?
-    a: Como las librerías independientes de planta alta pueden abrir de forma irregular, consulte las redes sociales de la tienda el mismo día en que piense ir.
+    a: Las librerías independientes de planta alta pueden abrir de forma irregular, y esta cerró sin previo aviso en marzo de 2026, así que consulte las redes sociales de la tienda el mismo día en que piense ir.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para curiosear, entre 30–60 minutos. Encaja mejor como una parada dentro de un paseo de media jornada que incluya el Mercado de las Flores, el Jardín de los Pájaros y Tai Nan Street en dirección a Sham Shui Po.
   - q: ¿Qué más hay cerca?
@@ -42,11 +42,11 @@ Conocerlo resulta útil, además, en la práctica:
 
 ## Cómo llegar a Tai Nan Street en MTR
 
-Lo habitual es llegar por la **estación de Prince Edward**, donde se cruzan las líneas Tsuen Wan y Kwun Tong. Desde allí, aléjese de Nathan Road caminando hacia el oeste por la cuadrícula de calles hasta dar con Tai Nan Street. El trayecto a pie dura unos 10–15 minutos.
+Lo habitual es llegar por la **estación de Prince Edward**, donde se cruzan las líneas Tsuen Wan y Kwun Tong. Desde allí, aléjese de Nathan Road caminando hacia el oeste por la cuadrícula de calles hasta dar con Tai Nan Street. El trayecto a pie dura unos diez minutos.
 
-La **estación de Olympic**, en la línea Tung Chung, queda a una distancia parecida desde el suroeste y es la mejor opción si viene de Central o desde la línea del aeropuerto.
+La **estación de Sham Shui Po**, también en la línea Tsuen Wan, queda igual de cerca por el lado opuesto y es la mejor opción si quiere empezar por Apliu Street y las calles de las telas.
 
-Los números 169-171 se encuentran hacia el extremo de Tai Nan Street que da a Tong Mi, donde Mong Kok se funde con Tai Kok Tsui. Fíjese bien en la numeración: la calle es larga y su otro extremo se adentra mucho en Sham Shui Po.
+Los números 169-171 se encuentran hacia la mitad de Tai Nan Street. Fíjese bien en la numeración: la calle es larga, empieza cerca de la estación de Prince Edward y se adentra mucho en Sham Shui Po.
 
 ## Cómo curiosear en una librería de planta alta sin incomodar
 

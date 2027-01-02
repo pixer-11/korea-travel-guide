@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: nice-cascade-du-chateau
-srcHash: '3954ba316de2'
+srcHash: 'd3c76d597368'
 title: 'Cascade du Château: Guía de viaje de Niza'
 description: La Cascade du Château es la cascada que se ve desde la Promenade des Anglais, cayendo por la ladera de la Colline du Château, la antigua colina del castillo de Niza.
-quickAnswer: La Cascade du Château es la cascada que se ve desde la Promenade des Anglais, cayendo por la ladera de la Colline du Château, la antigua colina del castillo de Niza. La entrada es gratuita y abre todos los días a las 8:30. Cierra a las 20:00 de abril a septiembre y a las 18:00 en invierno. Conviene ir a primera hora de la mañana o, en los meses más cálidos, después de las 17:00, ya que la franja de 12:00 a 17:00 (especialmente los fines de semana) es la que atrae más gente. Calcula unos 20-30 minutos en la cascada, más una hora o dos si subes más adentro del parque para llegar a los miradores panorámicos sobre la Baie des Anges.
+quickAnswer: La Cascade du Château es la cascada que se ve desde la Promenade des Anglais, cayendo por la ladera de la Colline du Château, la antigua colina del castillo de Niza. La entrada es gratuita y abre todos los días a las 8:30. Cierra a las 20:00 de abril a septiembre y a las 18:00 de noviembre a marzo; para octubre, el ayuntamiento indica las 20:00 y la oficina de turismo las 18:00. Conviene ir a primera hora de la mañana o, en los meses más cálidos, después de las 17:00, ya que la franja de 12:00 a 17:00 (especialmente los fines de semana) es la que atrae más gente. Calcula unos 20-30 minutos en la cascada, más una hora o dos si subes más adentro del parque para llegar a los miradores panorámicos sobre la Baie des Anges.
 faq:
   - q: ¿Cómo se llega a la Cascade du Château?
     a: Camina hasta el extremo este de la Promenade des Anglais o hasta la Rue Rossetti, en el Casco Antiguo, y toma el ascensor público gratuito cerca de la Tour Bellanda o las escaleras de piedra que suben por Castle Hill. Es una subida de unos 10-15 minutos a pie, o menos de un minuto en ascensor.
   - q: ¿Es gratis visitar la Cascade du Château?
     a: Sí, la cascada y el Parc de la Colline du Château que la rodea son un espacio público gratuito, sin ninguna tarifa de entrada.
   - q: ¿Cuál es el horario de apertura?
-    a: El parque y la cascada abren todos los días a las 8:30. Cierran a las 20:00 de abril a septiembre y a las 18:00 en invierno. En octubre, organiza la visita para salir antes de las 18:00.
+    a: El parque y la cascada abren todos los días a las 8:30. Cierran a las 20:00 de abril a septiembre y a las 18:00 de noviembre a marzo. Para octubre, el ayuntamiento indica las 20:00 y la oficina de turismo las 18:00, así que organiza la visita para salir antes de las 18:00.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
     a: El momento más tranquilo es a primera hora de la mañana, justo cuando abre a las 8:30. De abril a septiembre también se está igual de tranquilo después de las 17:00. Intenta evitar la franja de 12:00 a 17:00 los fines de semana, cuando el número de excursionistas de un día y grupos turísticos es mayor.
   - q: ¿Cuánto tiempo debería planear?

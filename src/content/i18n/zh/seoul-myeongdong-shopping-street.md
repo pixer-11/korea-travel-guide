@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: seoul-myeongdong-shopping-street
-srcHash: 'f4c1c830061b'
+srcHash: '1f12d0af4eb8'
 title: 明洞购物街：首尔旅行指南
 description: 明洞是首尔规模最大的街边购物与街头小吃聚集地，紧凑的街区距离乙支路（Euljiro）或明洞地铁站仅几分钟路程。
 quickAnswer: 明洞是首尔规模最大的街边购物与街头小吃聚集地，紧凑的街区距离乙支路（Euljiro）或明洞地铁站仅几分钟路程。街道每天大约11:00-20:00最拥挤，建议20:00以后前来，逛逛化妆品店、尝尝炒年糕（tteokbokki）、糖饼（hotteok）和烤串，会宽松不少。建议安排2-3小时，若想坐下来好好吃顿饭，或顺道去明洞圣堂（Myeongdong Cathedral）逛逛，则需要更多时间。
@@ -15,7 +15,7 @@ faq:
   - q: 应该在这里待多久？
     a: 两到三小时足以完整逛一圈购物区并品尝街头小吃；如果还想走去附近的明洞圣堂，需额外预留20-30分钟。
   - q: 附近还有什么景点？
-    a: 明洞圣堂（Myeongdong Cathedral）往南步行不远即到，乐天百货总店（Lotte Department Store Main Branch）和新世界百货（Shinsegae Department Store）则位于街区边缘，适合购买免税商品。
+    a: 明洞圣堂（Myeongdong Cathedral）往东步行不远即到，乐天百货总店（Lotte Department Store Main Branch）和新世界百货（Shinsegae Department Store）则位于街区边缘，适合购买免税商品。
 ---
 
 ## 为什么值得一去
@@ -37,7 +37,7 @@ faq:
 
 购物方面，最大的亮点在美妆区：韩国护肤品和化妆品品牌在此云集，每个品牌往往开设多家门店，常备有游客专属礼盒，结账时也经常会有小样、面膜等促销赠品。不妨主动询问，因为店员有时会主动向外国游客提供这些赠品。乐天百货总店（Lotte Department Store Main Branch）和新世界百货（Shinsegae Department Store）等大型商场位于街区边缘，适合购买免税商品，也是躲开人潮、稍作休息的好去处。
 
-往南步行几分钟便可到达**明洞圣堂**（Myeongdong Cathedral），这是首尔第一座哥特式天主教堂，建于1898年——在购物街的喧闹之外，提供了一处安静的建筑景观，如果想换换节奏，值得花15-20分钟一逛。
+往东步行几分钟便可到达**明洞圣堂**（Myeongdong Cathedral），这是首尔第一座哥特式天主教堂，建于1898年——在购物街的喧闹之外，提供了一处安静的建筑景观，如果想换换节奏，值得花15-20分钟一逛。
 
 ## 什么时候去
 

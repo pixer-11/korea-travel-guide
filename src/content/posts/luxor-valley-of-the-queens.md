@@ -29,21 +29,21 @@ place:
 tags:
   - luxor
   - Valley of the Queens
-quickAnswer: 'The Valley of the Queens sits on Luxor''s West Bank, at the southern end of the Theban Necropolis, a short drive past the Colossi of Memnon. It holds around 90 tombs of royal wives and princes, and the highlight is the tomb of Nefertari, which needs its own separate ticket. Go early: it opens at 6am, and a morning visit of 1.5–2 hours beats the afternoon heat.'
+quickAnswer: 'The Valley of the Queens sits on Luxor''s West Bank, at the southern end of the Theban Necropolis, a short drive past the Colossi of Memnon. It holds around 90 tombs of royal wives and princes, and the most famous is the tomb of Nefertari, which was closed to visitors in March 2024 and had not reopened by September 2026. Go early: it opens at 6am, and a morning visit of 1.5–2 hours beats the afternoon heat.'
 faq:
   - q: How do I get to the Valley of the Queens from Luxor?
     a: Cross to the West Bank by taxi over the bridge south of town, or take the public ferry from the East Bank corniche and pick up a taxi there. The valley is a few minutes past the Colossi of Memnon. Arrange for your driver to wait, as there's no public transport into the wadi.
-  - q: Is the tomb of Nefertari included in the standard ticket?
-    a: No. Nefertari's tomb (QV66) needs a separate premium ticket and has strictly limited time inside. Current prices are posted at the ticket office and on the official Egyptian antiquities ticketing site.
+  - q: Can I visit the tomb of Nefertari?
+    a: No. Nefertari's tomb (QV66) was closed to visitors for conservation in March 2024 and had not reopened by September 2026. Check for a reopening announcement before you travel.
   - q: What are the opening hours, and when should I go?
     a: It opens at 6am every day. Last entry is at 5pm in summer and at 4pm in winter and during Ramadan. Arriving early gives cooler air, and you usually get there before tour groups coming over from the Valley of the Kings.
   - q: How long do I need at the Valley of the Queens?
-    a: Allow about 1.5–2 hours to see the open tombs, and longer if you add Nefertari. It fits easily into a half day with Medinet Habu and Deir el-Medina nearby.
+    a: Allow about 1.5–2 hours to see the open tombs. It fits easily into a half day with Medinet Habu and Deir el-Medina nearby.
   - q: Which tombs are open to visitors?
     a: Only a few are open at any time, and they rotate. Amenherkhepshef (QV55), Khaemwaset (QV44) and Titi (QV52) are often open. Check the list at the gate on the day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 The road ends in a dead-end wadi of pale limestone. Low cliffs close in on three sides, and the walkways are swept gravel. Small doorways lead into the rock, each fronted by a metal gate and a little shaded sign. From the car park you see almost nothing of what you came for. Everything is underground.
@@ -64,18 +64,18 @@ Only a handful of tombs are open on any given visit, and the authorities rotate 
 
 The list changes, so check at the gate which tombs are open that day.
 
-## Nefertari's ticket and the clock inside
+## Nefertari's tomb and its closure
 
-The tomb of Nefertari (QV66) is the reason most people make the trip. She was the Great Royal Wife of Ramesses II, the same queen honoured at the smaller temple of Abu Simbel. The Italian archaeologist Ernesto Schiaparelli opened her tomb in 1904.
+The tomb of Nefertari (QV66) is the most famous in the valley, but it was closed to visitors for conservation in March 2024. She was the Great Royal Wife of Ramesses II, the same queen honoured at the smaller temple of Abu Simbel. The Italian archaeologist Ernesto Schiaparelli opened her tomb in 1904.
 
 Its paintings are considered among the finest surviving from ancient Egypt. Nefertari appears in a white pleated gown with a vulture headdress, playing senet and offering to the gods. The ceilings are painted deep blue and scattered with yellow stars.
 
-Between 1986 and 1992 the Getty Conservation Institute and Egyptian authorities conserved the walls. Because breath and humidity damage the plaster, access is controlled. Visitors need a separate, premium ticket on top of the general valley entry, and time inside is strictly limited. A guard at the door keeps watch on the clock.
+Between 1986 and 1992 the Getty Conservation Institute and Egyptian authorities conserved the walls. Breath and humidity damage the plaster. After an inspection in September 2026, reopening was still being studied.
 
-Plan for it:
+Before you go:
 
-- Decide in advance whether you want Nefertari, because it is priced well above the standard ticket
-- Read the side walls on the way down; the burial chamber at the bottom is the payoff, but the stairway scenes are just as fine
+- Don't plan your visit around Nefertari unless a reopening has been announced
+- In the open tombs, take time over the side walls, not only the far chamber
 - Check the current photography rules at the ticket window; they have changed over the years
 
 ## Getting there from the East Bank
@@ -101,7 +101,7 @@ Ticket prices change, and the current rates are posted at the ticket office and 
 
 The open valley has almost no shade, and the limestone reflects the sun back at you. It opens at 6am every day. Last entry is at 5pm in summer and at 4pm in winter and during Ramadan.
 
-Arriving close to opening means cooler air on the walk between tombs. Tour groups often do the Valley of the Kings first and reach the Queens later in the morning, so an early start usually puts you ahead of them. Allow 1.5–2 hours, longer if you add Nefertari.
+Arriving close to opening means cooler air on the walk between tombs. Tour groups often do the Valley of the Kings first and reach the Queens later in the morning, so an early start usually puts you ahead of them. Allow 1.5–2 hours.
 
 Bring water and a hat. The tombs are cooler than outside but can feel stuffy, and the stairways down into them are steep, with handrails.
 

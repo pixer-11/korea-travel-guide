@@ -41,18 +41,16 @@ place:
     - 'Friday: 9:00 AM – 5:00 PM'
     - 'Saturday: 9:00 AM – 5:00 PM'
     - 'Sunday: 9:00 AM – 5:00 PM'
+  busyness:
+    updated: '2027-01-02'
+    weekdayQuiet: [9, 10]
+    weekendQuiet: [9]
+    weekendBusy: [12, 13, 14, 15, 16]
+    venueId: 'ven_736d64735f7431614e6a5752737a7957366f70756d366a4a496843'
 tags:
   - hyderabad
   - hidden gem
-quickAnswer: >-
-  Golconda Fort is Hyderabad's hilltop citadel of the Qutb Shahi era, open daily
-  9am–5pm, with 87 bastions, palace ruins, and an acoustic clap-and-echo system
-  leading up to the Baradari at the summit. Give yourself two to three hours,
-  wear real walking shoes for the granite climb, and arrive as close to 9am as
-  you can. This is one of the city's most-visited monuments and the ramps and
-  stairways fill up fast after mid-morning. Pair it with the evening
-  sound-and-light show if you want the fort's story told back to you in the
-  dark.
+quickAnswer: Golconda Fort is Hyderabad's hilltop citadel of the Qutb Shahi era, open daily 9am–5pm, with 87 bastions, palace ruins, and an acoustic clap-and-echo system leading up to the Baradari at the summit. Give yourself two to three hours, wear real walking shoes for the granite climb, and arrive as close to 9am as you can. This is one of the city's most-visited monuments, and the ramps and stairways fill up from around noon, above all at weekends. Pair it with the evening sound-and-light show if you want the fort's story told back to you in the dark.
 faq:
   - q: How long should I spend at Golconda Fort?
     a: >-

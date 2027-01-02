@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: quebec-city-place-d-armes
-srcHash: 'dff89fa87cea'
+srcHash: '6c4a88c0e9e8'
 title: 'Place d''Armes: guía de viaje de Quebec (4.6★)'
 description: 'Frente al Château Frontenac, en la Ciudad Alta del Viejo Quebec, se encuentra la Place d''Armes, una pequeña plaza arbolada de acceso gratuito. 4.6★ (984 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Justo delante del Château Frontenac, en la Ciudad Alta del Viejo Quebec, se encuentra la Place d'Armes, una pequeña plaza arbolada de acceso gratuito. La mayoría de los visitantes la cruza sin detenerse camino de la terraza Dufferin. Merece la pena dedicarle entre 20 y 30 minutos para recorrer el Monument de la Foi, la Rue du Trésor y los edificios antiguos que la rodean.
@@ -67,6 +67,6 @@ Este es un lugar para quedarse un rato, y conviene hacerlo bien. Los parques de 
 
 ## Adónde ir después
 
-La Place d'Armes se encuentra en el punto donde confluyen los principales paseos de la Ciudad Alta, lo que la convierte en un buen punto de partida. Diríjase a la **terraza Dufferin** para contemplar el río San Lorenzo desde su paseo de tablas y continúe por ella hasta el **Paseo de los Gobernadores**, que bordea el acantilado bajo la Ciudadela.
+La Place d'Armes se encuentra en el punto donde confluyen los principales paseos de la Ciudad Alta, lo que la convierte en un buen punto de partida. Diríjase a la **terraza Dufferin** para contemplar el río San Lorenzo desde su paseo de tablas y continúe por ella hasta el **Paseo de los Gobernadores**, que bordea el acantilado bajo la Ciudadela. Este paseo está cerrado en invierno.
 
 Otra opción es subir hacia el norte por la Rue des Jardins hasta la catedral y seguir hasta la **basílica-catedral de Notre-Dame de Québec**. También puede bajar en funicular hasta la Rue du Petit-Champlain y seguir a pie hasta la **Place Royale**, en la Ciudad Baja, donde Champlain fundó la ciudad en 1608. Si prefiere un recorrido más pausado, dedique media jornada a los tres lugares y vuelva a la plaza para descansar.

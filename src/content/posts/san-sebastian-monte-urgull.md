@@ -42,12 +42,12 @@ faq:
   - q: How long should I spend on Monte Urgull?
     a: About 1.5–2 hours lets you reach Castillo de la Mota and the Sacred Heart statue and look around the old gun batteries. It also leaves time for the English Cemetery on the north slope. A quick climb to the top and back takes under an hour.
   - q: What is at the top of Monte Urgull?
-    a: Castillo de la Mota, a hilltop fortress with a small exhibition on the city's history, and the large Sagrado Corazón (Sacred Heart) statue. From the terraces you see La Concha, Isla Santa Clara, Monte Igueldo and Zurriola beach. The castle exhibition keeps its own hours, so check them separately.
+    a: Castillo de la Mota, a hilltop fortress with a small exhibition on the city's history, and the large Sagrado Corazón (Sacred Heart) statue. From the terraces you see La Concha, Isla Santa Clara, Monte Igueldo and Zurriola beach. The castle exhibition keeps its own hours and is closed from early November until spring.
   - q: What is near Monte Urgull?
     a: The San Telmo Museum, the Aquarium, the Basilica of Santa María del Coro and the pintxo bars of the Parte Vieja are all at the foot of the hill. Paseo Nuevo loops around its base and connects to the La Concha promenade.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 Stand at the end of any lane in the Parte Vieja and look up. A green hill rises straight out of the rooftops, and a stone figure with outstretched arms stands on its summit. That is Monte Urgull: 123 metres of oak, laurel and old military stonework between the Old Town and the open Bay of Biscay.
@@ -80,7 +80,7 @@ The paths are paved or stepped and shaded by trees, but they are steep in places
 
 The summit has two parts that work together. Castillo de la Mota is a compact stone fortress with battlements on the hilltop. Above it stands the Sagrado Corazón, a monumental statue of Christ added in the mid-20th century. It is the figure you see from all over the city.
 
-Inside the castle there is a small exhibition on the history of the city. Its hours and access are separate from the park, so check them before you plan around a visit. Even without going in, you can walk the castle's outer terraces.
+Inside the castle there is a small exhibition on the history of the city. It is closed from early November until spring, and its hours are separate from the park's, so check them before you plan around a visit. Even without going in, you can walk the castle's outer terraces.
 
 From the top, the whole layout of Donostia opens up below you:
 

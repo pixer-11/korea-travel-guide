@@ -1,6 +1,6 @@
 ---
 title: "Đèo Lương Sơn: Nha Trang Travel Guide (4.7★)"
-description: Đèo Lương Sơn is a coastal mountain pass on Phạm Văn Đồng road in Bắc Nha Trang. It sits roughly 30–40 minutes by motorbike north of the city's main beach. 4.7★ (979 reviews). What visitors say, hours, and tips.
+description: Đèo Lương Sơn is a coastal mountain pass on Phạm Văn Đồng road in Bắc Nha Trang. It sits about 10 km north of the city centre. 4.7★ (979 reviews). What visitors say, hours, and tips.
 country: "Vietnam"
 region: "Nha Trang"
 category: "attraction"
@@ -37,10 +37,10 @@ place:
 tags:
   - "nha trang"
   - "night view"
-quickAnswer: "Đèo Lương Sơn is a coastal mountain pass on Phạm Văn Đồng road in Bắc Nha Trang. It sits roughly 30–40 minutes by motorbike north of the city's main beach. The road is open around the clock, so go at sunrise for light over the sea and a near-empty road, and stop only at the wide pull-offs."
+quickAnswer: Đèo Lương Sơn is a coastal mountain pass on Phạm Văn Đồng road in Bắc Nha Trang. It sits about 10 km north of the city centre. The road is open around the clock, so go at sunrise for light over the sea and a near-empty road, and stop only at the wide pull-offs.
 faq:
   - q: How do I get to Đèo Lương Sơn from central Nha Trang?
-    a: Head north along Phạm Văn Đồng, the coastal road past Po Nagar Cham Towers and Hòn Chồng. The pass is in Bắc Nha Trang, roughly 30–40 minutes from the Trần Phú beachfront by motorbike. Rent a motorbike or book a Grab, and arrange a return ride in advance.
+    a: Head north along Phạm Văn Đồng, the coastal road past Po Nagar Cham Towers and Hòn Chồng. The pass is in Bắc Nha Trang, about 10 km north of the city centre. Rent a motorbike or book a Grab, and arrange a return ride in advance.
   - q: When is the best time to visit the pass?
     a: Sunrise. The coast faces east, so the sun rises over the sea, and the road is quiet and cooler early in the day. Late afternoon light is the second choice. Avoid riding it in the dark if you don't know the bends.
   - q: Is Đèo Lương Sơn open at night?
@@ -51,12 +51,12 @@ faq:
     a: 'Yes, if you pull fully off the road at the wider shoulders. Never stop on a blind curve: buses and trucks use the route. Wear a helmet, which Vietnamese law requires.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A road that climbs out of town
 
-Nha Trang's hotel strip falls away behind you. Phạm Văn Đồng, the coastal road north of the city, runs past Hòn Chồng and the fishing settlements of Vĩnh Lương. Then it starts to bend upward. That climb is Đèo Lương Sơn. *Đèo* means mountain pass, and this one squeezes between scrubby granite hillside and the open South China Sea.
+Nha Trang's hotel strip falls away behind you. Phạm Văn Đồng, the coastal road north of the city, runs past Hòn Chồng and then starts to bend upward. That climb is Đèo Lương Sơn, which leads on to the fishing settlements of Vĩnh Lương. *Đèo* means mountain pass, and this one squeezes between scrubby granite hillside and the open South China Sea.
 
 You don't come here for a building or a ticket gate. You come for the ride itself and for the views that open on the seaward curves. The coastline below is broken into coves, with round fishing boats and the long blue arc of the water beyond. It's a quieter find than the city's headline sights. Most visitors heading north speed straight through on the way somewhere else.
 
@@ -70,7 +70,7 @@ Your options:
 - **Grab bike or Grab car:** easy to book going up. Getting one back from the pass can take a while, so ask the driver to wait or book a return.
 - **Taxi on a hire basis:** agree the round trip and waiting time before you set off.
 
-The ride from the centre takes roughly 30–40 minutes, depending on traffic around the bridge.
+It's about 10 km from the centre, and the ride time depends on traffic around the bridge.
 
 ## Picking your hour on the pass
 

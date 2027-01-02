@@ -26,68 +26,39 @@ gallery:
 place:
   id: ChIJZeM_W0tFIYQR9pnymP9qM-o
   name: Andale's Restaurant & Bar
-  address: >-
-    Olas Altas 425, Zona Romántica, Emiliano Zapata, 48380 Puerto Vallarta,
-    Jal., Mexico
+  address: Olas Altas 425, Zona Romántica, Emiliano Zapata, 48380 Puerto Vallarta, Jal., Mexico
   rating: 4.6
   userRatingsTotal: 3476
   priceLevel: 2
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=16875949874702621174&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=16875949874702621174&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 20.601123299999998
   lng: -105.2376379
   phone: +52 322 222 1054
-  openingHours:
-    - 'Monday: 7:00 AM – 2:00 AM'
-    - 'Tuesday: 7:00 AM – 2:00 AM'
-    - 'Wednesday: 7:00 AM – 2:00 AM'
-    - 'Thursday: 7:00 AM – 2:00 AM'
-    - 'Friday: 7:00 AM – 2:00 AM'
-    - 'Saturday: 7:00 AM – 2:00 AM'
-    - 'Sunday: 7:00 AM – 2:00 AM'
+  hoursOmitted: Check the opening time before an early visit
 tags:
   - puerto vallarta
   - local restaurant
-quickAnswer: >-
-  Andale's Restaurant & Bar is a longtime bar and grill at Olas Altas 425 in
-  Puerto Vallarta's Zona Romántica. It serves comfort food and margaritas every
-  day from 7am to 2am, a short walk from Los Muertos Beach. Prices are
-  mid-range. Come for breakfast if you want a calm table, or after dark if you
-  want the party.
+quickAnswer: Andale's Restaurant & Bar is a longtime bar and grill at Olas Altas 425 in Puerto Vallarta's Zona Romántica. It serves comfort food and margaritas every day, from the morning until 2am, a short walk from Los Muertos Beach. Prices are mid-range. Come for breakfast if you want a calm table, or after dark if you want the party.
 faq:
   - q: What are Andale's opening hours?
-    a: >-
-      Every day, Monday to Sunday, from 7:00 AM to 2:00 AM. That covers
-      breakfast, lunch, dinner and late drinks.
+    a: It opens in the morning every day, Monday to Sunday, and runs until 2am. That covers breakfast, lunch, dinner and late drinks.
   - q: Where exactly is Andale's?
-    a: >-
-      At Olas Altas 425 in the Zona Romántica (Emiliano Zapata), south of the
-      Río Cuale and a short walk inland from Playa Los Muertos and Los Muertos
-      Pier.
+    a: At Olas Altas 425 in the Zona Romántica (Emiliano Zapata), south of the Río Cuale and a short walk inland from Playa Los Muertos and Los Muertos Pier.
   - q: Is Andale's good for a quiet meal?
-    a: >-
-      Come in the morning if you want quiet. It opens at 7am and is a calm
-      breakfast stop. In the evening it turns into a lively bar known for
-      margaritas.
+    a: Come in the morning if you want quiet. It is a calm breakfast stop. In the evening it turns into a lively bar known for margaritas.
   - q: Do I need a reservation?
-    a: >-
-      You can usually walk in, especially for breakfast or lunch. Larger groups
-      at night have a better chance of a table together if they arrive early in
-      the evening.
+    a: You can usually walk in, especially for breakfast or lunch. Larger groups at night have a better chance of a table together if they arrive early in the evening.
   - q: What's nearby to combine with a visit?
-    a: >-
-      Playa Los Muertos, Los Muertos Pier, Lázaro Cárdenas Park and Isla Cuale
-      are all within walking distance. The Malecón is just across the river to
-      the north.
+    a: Playa Los Muertos, Los Muertos Pier, Lázaro Cárdenas Park and Isla Cuale are all within walking distance. The Malecón is just across the river to the north.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## One address, three different places
 
-Andale's changes its personality as the day goes on. It opens at 7am every day of the week and doesn't close until 2am. Over those nineteen hours the same rooms on Calle Olas Altas serve as a breakfast stop, a lunch counter and, late in the evening, a loud bar.
+Andale's changes its personality as the day goes on. It opens in the morning every day of the week and doesn't close until 2am. Over that long day the same rooms on Calle Olas Altas serve as a breakfast stop, a lunch counter and, late in the evening, a loud bar.
 
 It's a cosy, long-running hangout with rustic decor and a festive atmosphere. It's also a well-known name in the Zona Romántica, so don't expect a quiet discovery. Expect a place that has done the same job for years and does it well, judging by its consistently strong reviews.
 
@@ -97,7 +68,7 @@ The kitchen sticks to comfort food, and the bar is built around margaritas. Orde
 
 How to order depending on when you arrive:
 
-- **Morning (from 7am):** a big breakfast before the beach, while Olas Altas is still waking up.
+- **Morning:** a big breakfast before the beach, while Olas Altas is still waking up.
 - **Midday:** something filling and uncomplicated after a few hours at Los Muertos.
 - **Evening:** margaritas first, food to keep you going, and a late finish if you want one.
 
@@ -124,7 +95,7 @@ You can usually walk in for breakfast. At night, groups have a harder time getti
 
 ## Picking your hour
 
-The schedule allows a lot of different visits, so choose the one that suits you. Morning is the quietest time for a simple reason: few people want a party at 7am. If you want to read or talk, come for breakfast.
+The schedule allows a lot of different visits, so choose the one that suits you. Morning is the quietest time for a simple reason: few people want a party that early. If you want to read or talk, come for breakfast.
 
 The bar crowd arrives after sunset. People in the Zona Romántica tend to watch the sunset over the water at Los Muertos or the pier and then head inland to eat and drink. If you want the noise and the margaritas, follow them.
 

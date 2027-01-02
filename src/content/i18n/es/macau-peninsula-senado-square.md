@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: macau-peninsula-senado-square
-srcHash: 'dca6e6ed1f5c'
+srcHash: 'c5c9b3bd0df3'
 title: 'Plaza del Senado: guía de viaje de la península de Macao (4.3★)'
 description: En pleno Centro Histórico de Macao, declarado Patrimonio de la Humanidad por la UNESCO, la plaza del Senado (Largo do Senado) es la plaza principal de la península y permanece abierta las 24 horas, a dos pasos de la avenida de Almeida Ribeiro. Con 4.3★ (15,589 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
 quickAnswer: Abierta las 24 horas, la plaza del Senado (Largo do Senado) es la plaza principal de la península de Macao y el corazón del Centro Histórico de Macao, inscrito en la lista de la UNESCO. Se encuentra junto a la avenida de Almeida Ribeiro. Como figura entre los lugares más concurridos de la ciudad, conviene ir a primera hora de la mañana o ya entrada la noche si se quieren buenas fotos. Basta con reservarle entre 30 y 60 minutos antes de subir a pie hasta las Ruinas de San Pablo.
@@ -66,7 +66,7 @@ Este es uno de los rincones más visitados de Macao, y rara vez lo tendrá para 
 - **Propinas**: en los puestos de tentempiés y las casas de fideos no se espera propina. Los restaurantes con servicio de mesa suelen incluir un recargo por servicio en la cuenta, así que conviene comprobarlo antes de dejar algo más.
 - **Colas**: las de los pastelitos de nata y demás tentempiés avanzan rápido. Lleve decidido el pedido y preparado el dinero antes de llegar al mostrador.
 - **Fotos**: los grupos turísticos se turnan para posar ante la fuente. En lugar de disparar por encima de ellos, espere un minuto entre un grupo y otro.
-- **Dentro de Santo Domingo**: la iglesia sigue abierta al culto, así que, si hay una celebración en curso, hable en voz baja y cúbrase los hombros.
+- **Dentro de Santo Domingo**: la iglesia sigue abierta al culto, así que, si hay una celebración en curso, hable en voz baja y cúbrase los hombros. En 2026 estuvo cerrada por obras, así que compruébelo antes de contar con entrar.
 
 Los carteles están en chino y en portugués, y el idioma de la vida cotidiana es el cantonés. En la mayoría de las tiendas de la plaza es posible entenderse en inglés, pero llevar guardado en el móvil el nombre chino 議事亭前地 facilita mucho las cosas con los taxis.
 

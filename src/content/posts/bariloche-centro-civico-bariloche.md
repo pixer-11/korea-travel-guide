@@ -47,16 +47,10 @@ place:
 tags:
   - bariloche
   - Centro Civico
-quickAnswer: >-
-  Centro Cívico Bariloche is the stone-and-timber main square of San Carlos de
-  Bariloche, at Libertad 56 on the edge of Lake Nahuel Huapi, and the square
-  itself is open around the clock. Give it about an hour: walk the arcades, see
-  the Museo de la Patagonia, then head down to the lakefront or along Calle
-  Mitre. It's one of the busiest spots in town, so early morning is your best
-  chance at photos without the crowds.
+quickAnswer: 'Centro Cívico Bariloche is the stone-and-timber main square of San Carlos de Bariloche, at Libertad 56 on the edge of Lake Nahuel Huapi, and the square itself is open around the clock. Give it about an hour: walk the arcades, see the Museo de la Patagonia on a weekday, then head down to the lakefront or along Calle Mitre. It''s one of the busiest spots in town, so early morning is your best chance at photos without the crowds.'
 faq:
   - q: Is the Centro Cívico in Bariloche open at night?
-    a: Yes. The square never closes, so you can walk the arcades and see the lake view at any hour. The Museo de la Patagonia inside the complex keeps its own hours, so check them before you go.
+    a: Yes. The square never closes, so you can walk the arcades and see the lake view at any hour. The Museo de la Patagonia inside the complex keeps its own hours and opens Monday to Friday only, so check them before you go.
   - q: How long should I spend at the Centro Cívico?
     a: About 30 minutes for the square, the arcades and photos. Allow an hour or more if you visit the Museo de la Patagonia Francisco P. Moreno or stop at the tourist office to plan excursions.
   - q: When is the best time to visit for photos?
@@ -67,7 +61,7 @@ faq:
     a: General Julio Argentino Roca led the Conquest of the Desert campaigns that took Patagonia from Indigenous peoples. Many people, especially Mapuche communities, contest the statue, and the square is a regular site of protest.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 Grey-green stone walls, dark timber balconies and steep slate roofs form a horseshoe around a paved plaza. The open side faces Lake Nahuel Huapi, with the Andes beyond. Most visitors to Bariloche end up here within an hour of arriving, because this is where the town begins: kilometre zero, the town hall, the tourist office and the main museum all sit around one square.
@@ -103,7 +97,7 @@ You'll see that argument on the monument itself. The base has often carried graf
 
 One wing of the complex holds the Museo de la Patagonia Francisco P. Moreno, named after the explorer whose land donation became the core of Argentina's first national park. It's the most useful hour you can spend if you want context for the region before heading into the mountains.
 
-The collections cover the region's natural history, the Indigenous peoples of northern Patagonia, and the arrival of settlers. That gives you a second side to the story the Roca statue tells outside. The museum keeps its own schedule, separate from the open square, so check its current hours before you plan around it.
+The collections cover the region's natural history, the Indigenous peoples of northern Patagonia, and the arrival of settlers. That gives you a second side to the story the Roca statue tells outside. The museum keeps its own schedule, separate from the open square: it opens Monday to Friday, with a lunch break.
 
 ## Working the square: dogs, photos and the tourist office
 

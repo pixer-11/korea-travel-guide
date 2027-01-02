@@ -33,19 +33,19 @@ tags:
   - "Cerro Catedral"
 quickAnswer: "Cerro Catedral is the ski mountain about 20 km southwest of downtown Bariloche, reached in roughly half an hour by car or on the city's line 55 bus. Go from late June to September for skiing, or December to March for hiking with views over Lago Gutiérrez and Nahuel Huapi. Allow a full day either way."
 faq:
-  - q: "How do I get to Cerro Catedral from downtown Bariloche?"
-    a: "It is about 20 km southwest, around 30 minutes by car via Avenida Bustillo and the Lago Gutiérrez road. Mi Bus line 55 runs to the base, paid with a rechargeable SUBE card."
-  - q: "When is the ski season at Cerro Catedral?"
-    a: "The season usually runs from late June to September, depending on snowfall. July is busiest because of Argentine school holidays and Brazilian visitors. Late August and September tend to be calmer."
-  - q: "Is Cerro Catedral worth visiting in summer?"
-    a: "Yes. From roughly December to March, lifts carry hikers and mountain bikers to ridge trails with views of Lago Gutiérrez and Nahuel Huapi. The trek to Refugio Frey starts near the base."
-  - q: "How long does the Refugio Frey hike take?"
-    a: "Most walkers take about four hours each way from the Catedral base, along Lago Gutiérrez and up to Laguna Toncek. Start early, or book an overnight through the Club Andino Bariloche."
-  - q: "Where do I check lift ticket prices and opening dates?"
-    a: "Current pass prices, lift schedules and season dates are posted on the resort's official website. Buying online also lets you skip the ticket line at the base."
+  - q: How do I get to Cerro Catedral from downtown Bariloche?
+    a: It is about 20 km southwest, around 30 minutes by car via Avenida Bustillo and the Lago Gutiérrez road. Mi Bus line 55 runs to the base, paid with a rechargeable SUBE card.
+  - q: When is the ski season at Cerro Catedral?
+    a: The season usually runs from late June to September, depending on snowfall. July is busiest because of Argentine school holidays and Brazilian visitors. Late August and September tend to be calmer.
+  - q: Is Cerro Catedral worth visiting in summer?
+    a: Yes. From roughly December to March, lifts carry hikers and mountain bikers to ridge trails with views of Lago Gutiérrez and Nahuel Huapi. The trek to Refugio Frey starts near the base.
+  - q: How long does the Refugio Frey hike take?
+    a: Allow four to five hours each way for the 9 km from the Catedral base, with views of Lago Gutiérrez on the way to Laguna Toncek. Start early, or book an overnight through the Club Andino Bariloche.
+  - q: Where do I check lift ticket prices and opening dates?
+    a: Current pass prices, lift schedules and season dates are posted on the resort's official website. Buying online also lets you skip the ticket line at the base.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## Two mountains, depending on the month
 
@@ -74,9 +74,9 @@ Start with the calendar. Argentina's school winter holidays fall in July, and Br
 
 ## Refugio Frey and the lakes below
 
-This is the summer reason to come. The trail to Refugio Frey starts near the base of Catedral and follows the shore of Lago Gutiérrez before climbing to a stone hut beside Laguna Toncek. The granite spires stand right above the water. Most walkers need about four hours each way, so start in the morning.
+This is the summer reason to come. The trail to Refugio Frey starts near the base of Catedral and runs through forest with views of Lago Gutiérrez before climbing to a stone hut beside Laguna Toncek. The granite spires stand right above the water. Allow four to five hours each way, so start in the morning.
 
-You can stay overnight, but space at the refugio is limited in January and February. Contact the Club Andino Bariloche before you go. It also has current trail conditions, and you should register your route there.
+You can stay overnight, but space at the refugio is limited in January and February. Contact the Club Andino Bariloche before you go. It also has trail conditions. Register your route beforehand on the Nahuel Huapi National Park website.
 
 Without the full trek, ride the lifts up for the ridge views and walk the upper paths. After that, drive down to the beaches of Lago Gutiérrez, where the water is cold even in January. Back toward town, Cerro Campanario and the Circuito Chico loop round out the day.
 

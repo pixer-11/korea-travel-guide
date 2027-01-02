@@ -1,6 +1,6 @@
 ---
 title: 'Esplanade Park: Fremantle Travel Guide (4.5★)'
-description: Esplanade Park sits on Marine Terrace in Fremantle, a big lawn shaded by tall Norfolk Island pines between the town centre and Fishing Boat Harbour, with an observation wheel, a playground and a cafe. 4.5★ (2,729 reviews). What visitors say, hours, and tips.
+description: Esplanade Park sits on Marine Terrace in Fremantle, a big lawn shaded by tall Norfolk Island pines between the town centre and Fishing Boat Harbour, with an observation wheel and a playground. 4.5★ (2,729 reviews). What visitors say, hours, and tips.
 country: Australia
 region: Fremantle
 category: attraction
@@ -37,18 +37,18 @@ place:
 tags:
   - fremantle
   - park
-quickAnswer: Esplanade Park sits on Marine Terrace in Fremantle, a big lawn shaded by tall Norfolk Island pines between the town centre and Fishing Boat Harbour, with an observation wheel, a playground and a cafe. The park is open 24 hours. Give it an hour, longer if you combine it with Bathers Beach and the harbour.
+quickAnswer: Esplanade Park sits on Marine Terrace in Fremantle, a big lawn shaded by tall Norfolk Island pines between the town centre and Fishing Boat Harbour, with an observation wheel and a playground. The park is open 24 hours. Give it an hour, longer if you combine it with Bathers Beach and the harbour.
 faq:
   - q: Where exactly is Esplanade Park in Fremantle?
     a: On Marine Terrace, Fremantle WA 6160, between the town's West End and Fishing Boat Harbour. Bathers Beach and the Round House are a short walk away.
   - q: How do I get there from Perth?
     a: Take the train to Fremantle Station, the end of the line, then walk south through the town centre for roughly 10–15 minutes.
   - q: Is the park open at night?
-    a: The park itself is open day and night. The observation wheel, cafe and playground keep their own hours, so check those separately.
+    a: The park itself is open day and night. The observation wheel keeps its own hours, so check those separately.
   - q: How long should I spend there?
     a: An hour covers a picnic or a wheel ride. Allow half a day if you add Fishing Boat Harbour, Bathers Beach, the Round House and the WA Shipwrecks Museum, all close by.
   - q: Is it good for kids?
-    a: Yes. It has a playground, a big open lawn for running around, the observation wheel and a cafe for snacks, all within one park.
+    a: Yes. It has a playground, a big open lawn for running around and the observation wheel, all within one park.
 aiGenerated: true
 draft: false
 heroImage:
@@ -65,7 +65,7 @@ updatedDate: '2027-01-02'
 ## Lawn, pines and a wheel
 Esplanade Park is Fremantle's front lawn. Rows of mature Norfolk Island pines tower over flat open grass, their trunks marking out the shade on a hot afternoon. The observation wheel turns at one edge, and you can spot it from the streets around.
 
-Families take over the playground. Couples and backpackers spread towels under the trees. A cafe on the grounds handles coffee and snacks, so nobody needs to leave the grass to refuel.
+Families take over the playground. Couples and backpackers spread towels under the trees. The old carriage cafe closed in 2022, so bring your own snacks or pick them up in town.
 
 The park is well known and well used, one of the most-reviewed open spaces in Fremantle. Don't expect solitude on a sunny weekend. What you get is room: the lawn is big enough that a crowd still leaves gaps.
 
@@ -77,7 +77,7 @@ The park fronts Marine Terrace, on the seaward side of Fremantle's old West End.
 - **On foot from the cafe strip:** South Terrace's Cappuccino Strip is a few blocks inland.
 
 ## Using the park well
-The park is open 24 hours. The wheel, cafe and playground run on their own schedules, so check them before planning a night ride. Ticket prices for the wheel are posted at the booth.
+The park is open 24 hours. The wheel runs on its own schedule, so check it before planning a night ride. Ticket prices for the wheel are posted at the booth.
 
 Expect a strong southwesterly sea breeze, the "Fremantle Doctor", on many summer afternoons. Come prepared:
 
@@ -97,4 +97,4 @@ Locals call the town "Freo", and this lawn is where the town gathers. Big commun
 
 Picnic etiquette is easy. Claim a patch of shade, keep the space around the playground clear, and take your rubbish to the bins. Local rules on alcohol in public places can apply, so read the park signage instead of guessing.
 
-The trick here is to treat the park as your base. Get a coffee at the cafe, take your cup to the shade, and walk out to the harbour or the beach from there. In summer, sunset sends you west towards Bathers Beach a few minutes away. Come back through the park as the pines go dark.
+The trick here is to treat the park as your base. Pick up a coffee in town, take your cup to the shade, and walk out to the harbour or the beach from there. In summer, sunset sends you west towards Bathers Beach a few minutes away. Come back through the park as the pines go dark.

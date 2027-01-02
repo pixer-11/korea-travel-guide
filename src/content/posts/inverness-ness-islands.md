@@ -1,6 +1,6 @@
 ---
 title: "Ness Islands: Inverness Travel Guide (4.8★)"
-description: Ness Islands in Inverness are a chain of wooded islands in the River Ness, linked to both banks by Victorian footbridges, about a 15–20 minute walk south of the city centre along Ness Bank or Ness Walk. 4.8★ (1,307 reviews). What visitors say, hours, and tips.
+description: Ness Islands in Inverness are a chain of wooded islands in the River Ness, linked to both banks by footbridges, about a 15–20 minute walk south of the city centre along Ness Bank or Ness Walk. 4.8★ (1,307 reviews). What visitors say, hours, and tips.
 country: "United Kingdom"
 region: "Inverness"
 category: "attraction"
@@ -46,7 +46,7 @@ place:
 tags:
   - "inverness"
   - "park"
-quickAnswer: Ness Islands in Inverness are a chain of wooded islands in the River Ness, linked to both banks by Victorian footbridges, about a 15–20 minute walk south of the city centre along Ness Bank or Ness Walk. There's no ticket or gate, and it's open 24 hours. Allow about an hour for a riverside loop, and longer if you add the miniature railway in nearby Whin Park.
+quickAnswer: Ness Islands in Inverness are a chain of wooded islands in the River Ness, linked to both banks by footbridges, about a 15–20 minute walk south of the city centre along Ness Bank or Ness Walk. There's no ticket or gate, and it's open 24 hours. Allow about an hour for a riverside loop, and longer if you add the miniature railway in nearby Whin Park.
 faq:
   - q: How do I get to Ness Islands from Inverness city centre?
     a: 'Walk south from Ness Bridge along either riverbank: Ness Bank on the east side or Ness Walk on the west, past Inverness Cathedral and Eden Court Theatre. It takes about 15–20 minutes at an easy pace.'
@@ -60,14 +60,14 @@ faq:
     a: Inverness Cathedral and Eden Court Theatre are on the walk out. Whin Park and Bught Park are beside the islands, and the Caledonian Canal at Tomnahurich Bridge is a short walk further west.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Upriver from the castle
 
 The walk out is part of the visit. From Ness Bridge in central Inverness, follow the river south on Ness Bank (east side) or Ness Walk (west side). On the west bank you pass the red sandstone of Inverness Cathedral and then Eden Court Theatre. The first footbridge appears after about 15–20 minutes at an easy pace.
 
-The islands are long, narrow strips of woodland splitting the river into channels. Iron footbridges from the Victorian era link them to each bank and to each other. Underfoot you'll find gravel paths, exposed tree roots and benches facing the water.
+The islands are long, narrow strips of woodland splitting the river into channels. Footbridges link them to each bank and to each other. The Victorian bridges to the islands were replaced in 1988. Underfoot you'll find gravel paths, exposed tree roots and benches facing the water.
 
 ## Water, trees and a small train
 

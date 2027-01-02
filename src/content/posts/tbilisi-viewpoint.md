@@ -42,11 +42,11 @@ faq:
   - q: Is it open at night?
     a: It's open day and night. It's an open hillside, though, so don't assume there's lighting. Bring a torch if you stay after dark and plan your way down in advance.
   - q: What else is nearby?
-    a: Vake Park, Turtle Lake with its cable car, and the Open Air Museum of Ethnography are all on the same western hills. The restaurants along Chavchavadze Avenue in Vake are close by for dinner afterwards.
+    a: Vake Park, Turtle Lake and the Open Air Museum of Ethnography are all on the same western hills. The restaurants along Chavchavadze Avenue in Vake are close by for dinner afterwards.
 aiGenerated: true
 draft: false
 photoless: true
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 Most visitors to Tbilisi do their looking from Narikala or Mtatsminda. This spot faces the other way. On maps it's simply "Viewpoint", plus code MQW2+XR, and it sits on the green slopes at the city's western edge. From there the city spreads away from you to the east, and the dense blocks of Vake and Saburtalo fill the foreground.
@@ -71,7 +71,7 @@ The code places it on the hills above Vake, in the same area as Turtle Lake (Kus
 
 ## Pairing it with Vake and Turtle Lake
 
-The area around it is reason enough to go. Vake Park has a long tree-lined central avenue and a war memorial, and its main entrance is on Chavchavadze Avenue. Above the park is Turtle Lake, a small lake with a walking path around it. A cable car runs up to the lake from the Vake side.
+The area around it is reason enough to go. Vake Park has a long tree-lined central avenue and a war memorial, and its main entrance is on Chavchavadze Avenue. Above the park is Turtle Lake, a small lake with a walking path around it. The cable car to the lake from the Vake side was suspended for maintenance in December 2025, so check that it is running before you rely on it.
 
 Further along the same hills is the Open Air Museum of Ethnography. Traditional houses from across Georgia were moved there and rebuilt on the slope. A loop could look like this:
 

@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: dubai-creek-park
-srcHash: '5d3910f248af'
+srcHash: '2b94956c278e'
 title: 'Creek Park: Guía de viaje de Dubái (4.5★)'
-description: 'Creek Park es una extensa zona verde a lo largo del Dubai Creek, en Umm Hurair, conocida sobre todo por su teleférico, sus zonas de juegos infantiles, sus senderos botánicos y su oferta gastronómica junto al agua. 4.5★ (16.035 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Creek Park es una extensa zona verde a lo largo del Dubai Creek, en Umm Hurair, conocida sobre todo por su teleférico, sus zonas de juegos infantiles, sus senderos botánicos y su oferta gastronómica junto al agua. Abre de 8:00 a 22:00 entre semana y hasta las 23:00 de viernes a domingo. Conviene ir temprano los fines de semana (de 8:00 a 11:00) para evitar la afluencia que se acumula a partir de las 15:00.
+description: 'Creek Park es una extensa zona verde a lo largo del Dubai Creek, en Umm Hurair, conocida sobre todo por sus zonas de juegos infantiles, sus senderos botánicos y su oferta gastronómica junto al agua. 4.5★ (16.035 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Creek Park es una extensa zona verde a lo largo del Dubai Creek, en Umm Hurair, conocida sobre todo por sus zonas de juegos infantiles, sus senderos botánicos y su oferta gastronómica junto al agua. Abre a las 8:00 y permanece abierto al menos hasta las 22:00. Los horarios de cierre publicados difieren algunos días, así que conviene comprobarlo antes de una visita tardía. Conviene ir temprano los fines de semana (de 8:00 a 11:00) para evitar la afluencia que se acumula a partir de las 15:00.
 faq:
   - q: ¿Cuál es el horario de Creek Park?
-    a: De lunes a jueves abre de 8:00 a 22:00, y de viernes a domingo de 8:00 a 23:00. El horario puede variar en días festivos, así que conviene comprobarlo antes de salir.
+    a: El parque abre a las 8:00 y permanece abierto al menos hasta las 22:00. Los horarios de cierre publicados difieren algunos días y pueden variar en festivos, así que conviene comprobarlo antes de una visita tardía.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
-    a: Entre semana, el tramo más tranquilo es de 22:00 a 23:00, pero solo se puede aprovechar los viernes, ya que de lunes a jueves el parque cierra a las 22:00. Los fines de semana, conviene llegar entre las 8:00 y las 11:00, ya que la afluencia aumenta de forma constante a partir de las 15:00 y se mantiene así hasta el cierre.
+    a: Entre semana, el momento más tranquilo es la última parte de la noche, antes del cierre. Los fines de semana, conviene llegar entre las 8:00 y las 11:00, ya que la afluencia aumenta de forma constante a partir de las 15:00 y se mantiene así hasta el cierre.
   - q: ¿Cómo se llega a Creek Park sin coche?
     a: Se puede tomar la Línea Verde del metro hasta la estación Dubai Healthcare City, a unos 10-20 minutos a pie según la puerta, o bien llegar directamente por el creek en abra o autobús acuático, una opción mucho más pintoresca.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
-    a: Se recomienda destinar al menos dos horas si se quiere subir al teleférico y dejar que los niños exploren Children's City sin prisas. Con medio día completo se puede añadir un picnic y recorrer los senderos botánicos.
+    a: Se recomienda destinar al menos dos horas si se quiere pasear por los senderos y dejar que los niños exploren Children's City sin prisas. Con medio día completo se puede añadir un picnic y recorrer los senderos botánicos.
   - q: ¿Hay que pagar entrada?
-    a: 'El parque en sí se divide en zonas con acceso independiente, cada una con su propia tarifa: el teleférico, Children''s City y algunos jardines se pagan por separado. Los precios cambian de vez en cuando, así que conviene confirmarlos en la propia taquilla.'
+    a: Se paga una pequeña entrada en las puertas del parque, y atracciones como Children's City y el Dubai Dolphinarium tienen su propia entrada aparte. Conviene llevar una tarjeta Nol, que algunos parques de Dubái utilizan para el acceso. Los precios cambian de vez en cuando, así que conviene confirmarlos en la propia taquilla.
 ---
 
 ## Por qué Creek Park sigue siendo importante
@@ -26,9 +26,8 @@ El cambio se nota nada más entrar desde Umm Hurair: el ruido del tráfico desap
 
 ## Qué se puede ver
 
-El parque está dividido en zonas con acceso independiente, cada una con su propia tarifa de entrada, por lo que conviene decidir de antemano qué se quiere visitar.
+El parque cobra una pequeña entrada en sus puertas y atracciones como Children's City se pagan aparte, por lo que conviene decidir de antemano qué se quiere visitar.
 
-- Un teleférico que se desliza sobre el creek, la mejor vista económica del perfil urbano que se puede conseguir en Dubái
 - Children's City, un museo interactivo pensado para los más pequeños
 - Un anfiteatro al aire libre que acoge conciertos y festivales ocasionales
 - Senderos botánicos y jardines de rosas que serpentean entre las zonas de juego
@@ -40,13 +39,13 @@ Quienes viajen con corredores o ciclistas en el grupo se alegrarán de saber que
 
 El parque se encuentra en Umm Hurair, en el lado de Bur Dubai del creek, a un trayecto corto en taxi desde el centro (Downtown) o desde la zona de Dubai Mall. La estación de metro más cercana es Dubai Healthcare City, en la Línea Verde, a unos 10-20 minutos a pie según la puerta; un taxi o el autobús acuático/abra de Dubai desde el propio creek deja más cerca.
 
-Hay varias entradas repartidas por el perímetro; la Puerta 1, cerca de Wonderland, es la que suelen usar por defecto la mayoría de los taxistas, así que conviene confirmar qué sección se quiere visitar antes de salir.
+Hay varias entradas repartidas por el perímetro; la Puerta 1 es la que suelen usar por defecto la mayoría de los taxistas, así que conviene confirmar qué sección se quiere visitar antes de salir.
 
 ## Cuándo ir
 
 Las mañanas y las tardes entre semana son tranquilas, y las horas nocturnas de esos mismos días también suelen estarlo.
 
-Los fines de semana, conviene llegar entre las 8:00 y las 11:00 si se quieren tener los caminos para uno mismo. La afluencia aumenta de forma constante desde el mediodía y, a partir de las 15:00 y hasta el cierre —tan tarde como las 23:00 los viernes y sábados—, el parque se llena de familias, gente de picnic y corredores que buscan escapar del calor diurno.
+Los fines de semana, conviene llegar entre las 8:00 y las 11:00 si se quieren tener los caminos para uno mismo. La afluencia aumenta de forma constante desde el mediodía y, a partir de las 15:00 y hasta el cierre, el parque se llena de familias, gente de picnic y corredores que buscan escapar del calor diurno.
 
 El invierno (de noviembre a marzo) es, sin duda, la mejor temporada para visitarlo. Las mañanas de verano son soportables antes de las 9:00, pero la humedad de la tarde hace que los senderos botánicos, con su sombra, resulten mucho más atractivos que los prados abiertos.
 
@@ -54,13 +53,13 @@ El invierno (de noviembre a marzo) es, sin duda, la mejor temporada para visitar
 
 Se trata de un parque genuinamente concurrido y muy querido, no de un rincón escondido, así que elegir bien el momento de la visita importa más que buscar una entrada secreta.
 
-- Evite por completo las tardes de fin de semana si no le gustan las colas en las taquillas del teleférico o de Children's City
-- Pague en cada atracción por separado, en tarjeta o en efectivo: el parque no cuenta con una entrada única unificada
+- Evite por completo las tardes de fin de semana si no le gustan las colas en las taquillas de Children's City
+- Lleve una tarjeta Nol, que algunos parques de Dubái aceptan para entrar en la puerta
 - Lleve un picnic; hay prados abiertos y rincones con sombra donde esto es algo completamente habitual y bien visto
 - Use calzado adecuado si piensa usar la pista de running, que los residentes se toman en serio, sobre todo al amanecer
-- No dé por hecho que todas las zonas son gratuitas: el teleférico, Children's City y algunos jardines cobran entrada por separado, y los precios cambian, así que conviene comprobar las tarifas vigentes en la taquilla
+- Los precios cambian, así que compruebe en la puerta las tarifas de entrada al parque y de las atracciones
 
-El error más habitual entre quienes visitan el parque por primera vez es tratarlo como un paseo rápido de 20 minutos. Conviene reservar al menos dos horas si se quiere subir de verdad al teleférico y dejar que los niños disfruten de las zonas de juego sin sentir prisa.
+El error más habitual entre quienes visitan el parque por primera vez es tratarlo como un paseo rápido de 20 minutos. Conviene reservar al menos dos horas si se quiere recorrer de verdad los senderos y dejar que los niños disfruten de las zonas de juego sin sentir prisa.
 
 ## Qué combinar con la visita
 

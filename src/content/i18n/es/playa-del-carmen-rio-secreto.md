@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: playa-del-carmen-rio-secreto
-srcHash: '944aae7eb32c'
+srcHash: '1acdca7b99e1'
 title: 'Río Secreto, Playa del Carmen: guía de viaje (4.7★)'
 description: Río Secreto es un recorrido guiado por un río subterráneo que se encuentra muy cerca de Playa del Carmen, en el Km 283.5 de la carretera federal en dirección a Tulum. Con 4.7★ (8,566 reseñas), aquí encontrará lo que opinan los visitantes, el horario y varios consejos.
-quickAnswer: Muy cerca de Playa del Carmen, en el Km 283.5 de la carretera federal en dirección a Tulum, se encuentra Río Secreto, donde se recorre con guía un río subterráneo. A la luz de la lámpara del casco, el visitante camina, vadea y flota en una cueva llena de estalactitas y estalagmitas. Abre todos los días de 9am a 2pm, así que conviene reservar con antelación un turno por la mañana y llegar sin protector solar.
+quickAnswer: Muy cerca de Playa del Carmen, en el Km 283.5 de la carretera federal en dirección a Tulum, se encuentra Río Secreto, donde se recorre con guía un río subterráneo. A la luz de la lámpara del casco, el visitante camina, vadea y flota en una cueva llena de estalactitas y estalagmitas. El operador anuncia salidas de 9am a 1pm, así que conviene reservar con antelación y llegar sin protector solar.
 faq:
   - q: ¿Dónde está exactamente Río Secreto y cómo se llega desde Playa del Carmen?
     a: Se encuentra en el Km 283.5 de la carretera 307 (Carretera Federal Chetumal–Puerto Juárez), a poca distancia en coche al sur de Playa del Carmen y cerca de Xcaret. Puede llegar en taxi, en coche de alquiler, en una de las furgonetas colectivas que recorren la carretera o con un traslado desde el hotel contratado junto con el recorrido.
   - q: ¿Cuál es el horario?
-    a: 'Abre todos los días, de lunes a domingo, de 9:00am a 2:00pm. Los recorridos salen dentro de esa franja, así que conviene planificar la visita por la mañana: no es una actividad para la tarde.'
+    a: El operador anuncia salidas todos los días de 9:00am a 1:00pm, con horarios que varían según el paquete y el día de la semana. El recorrido clásico dura unas tres horas y media.
   - q: ¿Puedo llevar el teléfono o ponerme protector solar?
     a: Ninguna de las dos cosas. Dentro de la cueva no se permiten cámaras ni teléfonos personales, pero los fotógrafos del personal toman fotos que pueden comprarse al terminar. Para proteger el agua, están prohibidos el protector solar, el repelente y las cremas, y es obligatorio enjuagarse antes de entrar.
   - q: ¿Cuánto dura la visita y es necesario nadar?
@@ -46,7 +46,7 @@ La cueva impone sus propias exigencias y el personal se encarga de que se cumpla
 - **No se permiten cámaras ni teléfonos personales dentro de la cueva.** Las fotos las toma el fotógrafo del propio parque y se ofrecen a la venta al terminar.
 - **No toque las formaciones.** La grasa de la piel detiene su crecimiento, y algunas tardaron milenios en formarse.
 
-Lleve el traje de baño puesto debajo de la ropa, además de una toalla y ropa para cambiarse después. Las joyas, mejor déjelas en el hotel.
+Lleve el traje de baño puesto debajo de la ropa, además de ropa para cambiarse después; las toallas se proporcionan. Las joyas, mejor déjelas en el hotel.
 
 ## Vadear, caminar y flotar
 
@@ -60,12 +60,12 @@ Entre el registro, el cambio de ropa y el trayecto en coche, calcule en total ap
 
 ## Reserva con antelación una visita por la mañana
 
-El horario es corto: de 9am a 2pm, todos los días de la semana y sin día de cierre. Ese es el horario de salida de los recorridos, así que no se puede dejar la visita para última hora de la tarde. Presentarse a la 1:45 con la esperanza de unirse a un grupo es un error que sale caro.
+Las salidas anunciadas terminan a la 1pm, así que no se puede dejar la visita para última hora de la tarde.
 
 Así funciona en la práctica:
 
 - **Reserve en línea con antelación.** Los grupos son reducidos y van con guía, por lo que los turnos se agotan, sobre todo en la temporada alta de invierno.
-- **Elija una salida temprana.** Llegar cerca de la apertura de las 9am suele permitir adelantarse al tráfico de cruceristas y excursionistas que bajan por la carretera 307.
+- **Elija una salida temprana.** Llegar para la salida de las 9am suele permitir adelantarse al tráfico de cruceristas y excursionistas que bajan por la carretera 307.
 - **Pague con tarjeta al reservar.** Consulte los paquetes vigentes en el sitio web oficial.
 - **Deje propina al guía.** En México es costumbre dar propina en efectivo a los guías turísticos, preferiblemente en pesos.
 - **Llegue con tiempo para el registro.** Hace falta un rato para cambiarse, enjuagarse y ajustarse el equipo antes de que salga el grupo.
@@ -76,11 +76,11 @@ Unas nociones básicas de español ayudan mucho en el trato con el personal, aun
 
 La mayoría de los visitantes sin problemas de movilidad completa el recorrido sin dificultad. Aun así, exige más esfuerzo que una tarde de playa.
 
-Piénselo bien si sufre claustrofobia, le cuesta caminar por terreno irregular o viaja con niños muy pequeños. Consulte en el sitio web oficial las recomendaciones vigentes sobre edad y salud. Y si quiere grabar cada instante, conviene que conozca la norma sobre cámaras antes de reservar.
+El operador no recomienda el recorrido a embarazadas ni a personas con claustrofobia, problemas cardíacos o dificultad para caminar. La edad mínima es de cuatro años. Y si quiere grabar cada instante, conviene que conozca la norma sobre cámaras antes de reservar.
 
 ## Cómo aprovechar el resto del día
 
-Como la cueva cierra a las 2pm, la tarde queda libre para hacer algo en el mismo tramo de costa.
+Con una salida por la mañana, la tarde queda libre para hacer algo en el mismo tramo de costa.
 
 - **Xcaret** está muy cerca si le apetece pasar un día entero en un parque, aunque combinar ambas visitas supone una jornada larga.
 - **La Quinta Avenida de Playa del Carmen** queda a poca distancia hacia el norte y es ideal para comer tarde y pasear a pie.

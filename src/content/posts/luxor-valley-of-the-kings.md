@@ -103,7 +103,7 @@ It's usually calmest from 3pm on weekdays and from 2pm at weekends. The catch is
 
 ## Rules at the gate and in the corridors
 
-You buy tickets at the visitor centre, which is also where the add-on tomb tickets are sold. Prices are posted at the ticket windows and on the official site. Card machines are not always working, so carry Egyptian pounds as a backup. Inside, there's a large model of the valley that helps you work out where the open tombs are.
+You buy tickets at the visitor centre, which is also where the add-on tomb tickets are sold. Prices are posted at the ticket windows and on the official site. The official ticket site lists Visa and Mastercard for on-site counters, so bring one of them; many Egyptian sites have moved to card payment. Inside, there's a large model of the valley that helps you work out where the open tombs are.
 
 A small electric tram runs from the visitor centre up to the tomb area. It's worth taking, as the walk is short but completely exposed. Some other things to know:
 

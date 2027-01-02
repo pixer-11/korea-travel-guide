@@ -54,12 +54,12 @@ faq:
     a: Bagrati Cathedral on Ukimerioni Hill, the Green Bazaar, Colchis Fountain, the city cable car and Kutaisi Botanical Garden are all close. Gelati Monastery and Motsameta make an easy half-day trip by car.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A white iron line across a green river
 
-The Rioni runs fast and cloudy here. Kutaisi's White Bridge, Tetri Khidi in Georgian, crosses it in one pale span of painted metal, joining the old town to the slope that climbs toward Ukimerioni Hill. It dates from 1872, and most of the city's walking routes pass over it.
+The Rioni runs fast and cloudy here. Kutaisi's White Bridge, Tetri Khidi in Georgian, crosses it in three spans of pale painted metal, joining the old town to the slope that climbs toward Ukimerioni Hill. It dates from 1872, and most of the city's walking routes pass over it.
 
 Set into the deck are glass panels. Stand on one and the water churns below your shoes, with the stone embankment walls dropping away on both sides. Couples pose on them. Kids stamp on them. Almost everyone looks down at least once.
 
@@ -68,9 +68,9 @@ Set into the deck are glass panels. Stand on one and the water churns below your
 The bridge is small, and that's part of its appeal. You can cross it in under a minute. Most people stay longer because of the details:
 
 - **The glass floor sections**, the reason it turns up in so many photos of Kutaisi.
-- **A small bronze boy with a hat** perched at the railing, a favourite photo companion for visitors.
+- **A small bronze boy holding two hats** perched at the railing, a favourite photo companion for visitors.
 - **The view along the river**, with older balconied houses stacked above the banks and the hills behind.
-- **Wrought railings painted white**, which is where the name comes from.
+- **Wrought railings painted white**, in keeping with the bridge's name.
 
 It's one of Kutaisi's best-known sights and it gets steady foot traffic. Don't expect to have it to yourself in the middle of the day.
 

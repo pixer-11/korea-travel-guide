@@ -67,14 +67,14 @@ faq:
   - q: How do I get to Wat Phra Si Sanphet from Bangkok?
     a: Take a train or minivan to Ayutthaya (about 75–90 minutes), then a tuk-tuk or rented bicycle across to the historic island where the temple sits, a 15–20 minute ride from the town center near the train station.
   - q: What should I wear?
-    a: Cover your shoulders and knees. This was a royal temple site and modest dress is expected. Wear shoes that slip off easily, as some areas may require bare feet.
+    a: Cover your shoulders and knees. This was a royal temple site and modest dress is expected.
   - q: What else is nearby worth combining with this visit?
     a: Wihan Phra Mongkhon Bophit sits right next door with a large seated Buddha, and Wat Mahathat and Wat Ratchaburana are both a short bike or tuk-tuk ride away within Ayutthaya Historic Park.
 aiGenerated: true
 draft: false
 updatedDate: '2027-01-02'
 ---
-You see the three chedis before you see anything else. They rise in a line above the treetops as you approach from Naresuan Road, bell-shaped and the color of old terracotta, and it's only once you're through the gate and standing on the open field of the former palace grounds that you understand the scale of what's left. There's no roof, no walls to speak of, just brick platforms, headless Buddha images, and stubs of columns that once held up the halls of the royal temple.
+You see the three chedis before you see anything else. They rise in a line above the treetops as you approach from Naresuan Road, bell-shaped, and it's only once you're through the gate and standing on the open field of the former palace grounds that you understand the scale of what's left. There's no roof, no walls to speak of, just brick platforms, headless Buddha images, and stubs of columns that once held up the halls of the royal temple.
 
 That absence is the point. This was the spiritual center of the Ayutthaya Kingdom for more than three centuries, and what survives is what fire and time couldn't fully erase.
 
@@ -104,6 +104,6 @@ Early morning also means softer light and cooler temperatures, which matters her
 
 ## How to visit like a local
 
-Buy your ticket at the entrance booth, and expect the line to move slowly when tour groups arrive in clusters. Dress matters: this remains a former royal and sacred site, so shoulders and knees should be covered, and there's no dedicated cover-up rental at the gate, so sort this out before you arrive. Wear shoes you can slip off easily, as you may need to go barefoot on some platforms.
+Buy your ticket at the entrance booth, and expect the line to move slowly when tour groups arrive in clusters. Dress matters: this remains a former royal and sacred site, so shoulders and knees should be covered, and there's no dedicated cover-up rental at the gate, so sort this out before you arrive. Wear comfortable shoes for walking over old brick.
 
 The mistake most first-time visitors make is treating this as a five-minute photo stop and rushing to the next ruin. Slow down, walk the full loop and you'll notice brick details and Buddha fragments most people miss in the rush toward the three-chedi photo spot. Combine it with Wihan Phra Mongkhon Bophit immediately next door, home to a large seated Buddha, for a natural two-stop visit that takes under ninety minutes total.

@@ -39,7 +39,7 @@ eventVerifiedOn: '2026-12-01'
 eventOrganizer:
   name: DHA Vietnam (Đức Hương Anh Co., Ltd.)
   url: https://canthomarathon.com
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 ## A December race on the river
 
@@ -55,7 +55,7 @@ Most international runners fly into Ho Chi Minh City and cover the last 170 km o
 - **Flight:** Can Tho International Airport (VCA), in Binh Thuy district, has domestic connections to Hanoi, Da Nang and other cities.
 - **Private car:** easy to arrange through hotels or ride-hailing apps.
 
-Visitors usually stay in Ninh Kieu district. It is the walkable riverside core, with the night market and most mid-range hotels.
+Visitors usually stay in central Ninh Kieu. It is the walkable riverside core, with the night market and most mid-range hotels.
 
 ## Start lines and the course
 

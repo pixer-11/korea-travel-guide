@@ -16,15 +16,12 @@ heroImage:
     'y': 80
 place:
   id: ChIJZcbdH-JZXz4RioZKuXpfEKA
-  name: 'Arabian Fish House Restaurant & Cafe - Al Hirah Beach, Sharjah'
-  address: >-
-    Al Hira Beach, Cluster 2, Venue 6 - Al Muntazah St - Al Fisht - Alheera
-    Suburb - Sharjah - United Arab Emirates
+  name: Arabian Fish House Restaurant & Cafe - Al Hirah Beach, Sharjah
+  address: Al Hira Beach, Cluster 2, Venue 6 - Al Muntazah St - Al Fisht - Alheera Suburb - Sharjah - United Arab Emirates
   rating: 4.9
   userRatingsTotal: 8276
   priceLevel: 2
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=11533823626395158154&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=11533823626395158154&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 25.3858462
   lng: 55.406377199999994
@@ -54,14 +51,7 @@ place:
       - 22
     venueId: ven_414b45667058754b5a6f6952347a585a4a2d486462635a4a496843
   phone: +971 6 534 9183
-  openingHours:
-    - 'Monday: 6:00 AM – 1:00 AM'
-    - 'Tuesday: 6:00 AM – 1:00 AM'
-    - 'Wednesday: 6:00 AM – 1:00 AM'
-    - 'Thursday: 6:00 AM – 1:00 AM'
-    - 'Friday: 6:00 AM – 1:00 AM'
-    - 'Saturday: 6:00 AM – 1:00 AM'
-    - 'Sunday: 6:00 AM – 1:00 AM'
+  hoursOmitted: Published hours differ, see the guide
 tags:
   - sharjah
   - local restaurant
@@ -72,13 +62,13 @@ faq:
   - q: How much does a meal cost?
     a: It's mid-range. Fish is typically priced by weight and varies by species and daily market rate, so ask staff to confirm the per-kilo price before ordering rather than expecting a fixed menu price.
   - q: Do I need a reservation?
-    a: Formal reservations for specific fish aren't standard practice at pay-by-weight seafood restaurants like this. Walking in is normal, but arrive early for lunch or dinner on weekends since it's very popular and can fill up.
+    a: Groups of 10 or more need one, made at least 36 hours ahead, while smaller parties don't. The restaurant's web pages differ on weekend bookings, so call to check. Walking in is normal, but arrive early for lunch or dinner on weekends since it's very popular and can fill up.
   - q: What's the best time to visit?
     a: Cooler months (November-March) suit the outdoor beachside seating best. To avoid crowds, aim for a weekday lunch or an early evening sitting rather than Thursday-Saturday dinner peak times.
   - q: How long should I plan to stay, and what's nearby?
     a: Budget around 60-90 minutes for a full seafood meal. The restaurant's location right on Al Hirah Beach makes it easy to pair with a stroll along the corniche or a longer visit to Sharjah's waterfront and nearby city attractions.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -105,10 +95,10 @@ Part of what elevates this beyond a standard seafood grill is the location right
 
 ## When to go
 
-Cooler months (roughly November through March) are the most comfortable for outdoor seaside dining in Sharjah, when evening temperatures make sitting by the water genuinely pleasant rather than a heat-endurance exercise. In summer, an air-conditioned indoor table or a very early or late sitting is the more realistic plan. Evenings around sunset are popular for obvious reasons, so if you want a table without a wait, aim for an early lunch (around noon-1pm).
+Cooler months (roughly November through March) are the most comfortable for outdoor seaside dining in Sharjah, when evening temperatures make sitting by the water genuinely pleasant rather than a heat-endurance exercise. In summer, an air-conditioned indoor table or a very early or late sitting is the more realistic plan. Evenings around sunset are popular for obvious reasons, so if you want a table without a wait, aim for an early lunch (around noon-1pm). The restaurant's web pages give different daily hours, but both versions cover 7am to midnight, so call before coming outside those times.
 
 ## How to visit like a local
 
-This is a well-known, heavily reviewed restaurant rather than a hidden find, so the smart move is managing timing rather than seeking secrecy. Weekend evenings draw the biggest crowds, and Sharjah's weekend runs from Friday to Sunday; a weekday lunch or an early dinner around 6pm is your best shot at walking in without a long wait. Most Gulf seafood-by-weight restaurants don't take detailed reservations for specific fish selections since the catch and pricing vary daily, so calling ahead mainly confirms opening hours rather than securing a table. Walking in remains standard practice.
+This is a well-known, heavily reviewed restaurant rather than a hidden find, so the smart move is managing timing rather than seeking secrecy. Weekend evenings draw the biggest crowds, and Sharjah's weekend runs from Friday to Sunday; a weekday lunch or an early dinner around 6pm is your best shot at walking in without a long wait. A group of 10 or more needs to book at least 36 hours ahead; smaller parties can simply walk in.
 
 Cash and card are both typically accepted, and a modest tip (rounding up the bill or leaving 10% for good service) is appreciated though not obligatory, in line with general UAE dining norms. The most common visitor mistake is over-ordering fish by weight without asking the per-kilo price first. Always confirm cost before the fish goes on the grill, and consider sharing a mixed catch platter across the table rather than each person ordering separately, which is both more economical and more in keeping with how the dish is meant to be eaten.

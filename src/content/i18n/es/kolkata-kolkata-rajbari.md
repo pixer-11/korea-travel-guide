@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kolkata-kolkata-rajbari
-srcHash: 'fbe9ee8b7dbc'
+srcHash: '031105fce898'
 title: 'Kolkata Rajbari: dónde comer (4,6★)'
 description: En Jatin Das Road, en el barrio de Kalighat, al sur de Calcuta, Kolkata Rajbari es un restaurante bengalí amplio y de ambiente relajado donde se sirven currys, platos de arroz y otras recetas tradicionales a precios moderados. Tiene una valoración de 4.6★ (17,459 reseñas). Aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
 quickAnswer: Kolkata Rajbari es un restaurante bengalí amplio y de ambiente relajado situado en Jatin Das Road, en el barrio de Kalighat, al sur de Calcuta. Sirve currys, platos de arroz y otras recetas tradicionales a precios moderados. Abre todos los días de 12pm a 11pm. Como tiene muchísimo éxito, conviene llegar hacia el mediodía o reservar con antelación si admiten reservas.
@@ -65,7 +65,7 @@ Los taxis, tanto los convencionales como los de aplicación, conocen Jatin Das R
 
 Un almuerzo aquí encaja muy bien en una jornada por el sur de Calcuta. Puede combinarlo con cualquiera de estos lugares:
 
-- **El templo de Kali en Kalighat (Kalighat Kali Temple)**, uno de los santuarios hindúes más importantes de la ciudad, a cerca de un kilómetro al suroeste. Visítelo antes de comer, ya que los fieles acuden a recibir el darshan por la mañana.
+- **El templo de Kali en Kalighat (Kalighat Kali Temple)**, uno de los santuarios hindúes más importantes de la ciudad, a cerca de un kilómetro. Visítelo antes de comer, ya que los fieles acuden a recibir el darshan por la mañana.
 - **Rabindra Sarobar**, el gran lago situado al sur. Mucha gente pasea por sus senderos, y es una buena forma de bajar el cordero.
 - **Lake Market**, muy cerca, en Rash Behari Avenue, donde se compra pescado, flores y todo lo cotidiano de Calcuta.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: clarke-quay-clarke-quay-jetty
-srcHash: 'a842f9c15a3b'
+srcHash: '73191c663932'
 title: 'Clarke Quay Jetty: Guía de viaje'
 description: Clarke Quay Jetty es el pequeño embarcadero en el río Singapur donde los bumboats de Singapore River Cruise recogen y dejan pasajeros junto a la hilera restaurada de almacenes (godowns) de Clarke Quay.
 quickAnswer: Clarke Quay Jetty es el pequeño embarcadero en el río Singapur donde los bumboats de Singapore River Cruise recogen y dejan pasajeros junto a la hilera restaurada de almacenes (godowns) de Clarke Quay. Se recomienda visitarlo a última hora de la tarde, antes del atardecer, cuando se puede tomar el crucero por el río, ver cómo se despeja la multitud del Read Bridge y disfrutar del encendido de las luces del techo del muelle. Calcula entre 20 y 30 minutos si solo visitas el embarcadero, o hasta una hora si esperas para embarcar en un crucero.
@@ -32,7 +32,7 @@ Si vienes desde Boat Quay o Robertson Quay, simplemente puedes seguir el paseo j
 
 ## Qué ver y hacer
 
-El embarcadero en sí es el punto de embarque de los bumboats de **Singapore River Cruise** —los mismos barcos verdes y crema que antaño transportaban mercancías por el río— que hacen un recorrido circular entre Marina Bay (Merlion Park, Marina Bay Sands) y los muelles históricos (Clarke y Boat). Incluso si no embarcas, es un buen mirador para fotografiar las fachadas en tonos pastel de los godowns, las estructuras en blanco y negro del Read Bridge y las torres de cristal del horizonte detrás de ellos, un contraste que resume cómo se ha reinventado el distrito.
+El embarcadero en sí es el punto de embarque de los bumboats de **Singapore River Cruise** —los mismos barcos verdes y crema que antaño transportaban mercancías por el río— que hacen un recorrido circular entre Marina Bay (Merlion Park, Marina Bay Sands) y los muelles históricos (Clarke y Boat). Incluso si no embarcas, es un buen mirador para fotografiar las fachadas en tonos pastel de los godowns, el perfil bajo del Read Bridge y las torres de cristal del horizonte detrás de ellos, un contraste que resume cómo se ha reinventado el distrito.
 
 Camina unos pasos más para ver los paneles históricos a lo largo del paseo que explican el uso original de los godowns para almacenar arroz, especias y caucho, antes de que el río fuera saneado durante la campaña de limpieza del río Singapur en las décadas de 1970 y 1980. Cerca de allí, el centro comercial Central y las zonas techadas de ocio de Clarke Quay merecen un paseo para comer junto al río.
 

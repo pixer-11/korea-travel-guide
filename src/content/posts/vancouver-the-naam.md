@@ -1,6 +1,6 @@
 ---
 title: "The Naam: Where to Eat in Vancouver (4.3★)"
-description: The Naam is a long-running vegetarian restaurant at 2724 W 4th Ave in Vancouver's Kitsilano neighbourhood, with a garden patio, local art on the walls and live music every night. 4.3★ (3,016 reviews). What visitors say, hours, and tips.
+description: The Naam is a long-running vegetarian restaurant at 2724 W 4th Ave in Vancouver's Kitsilano neighbourhood, with a garden patio and local art on the walls. 4.3★ (3,016 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Vancouver"
 category: "restaurant"
@@ -55,7 +55,7 @@ place:
 tags:
   - "vancouver"
   - "vegetarian"
-quickAnswer: "The Naam is a long-running vegetarian restaurant at 2724 W 4th Ave in Vancouver's Kitsilano neighbourhood, with a garden patio, local art on the walls and live music every night. Go on a weekday between 11am and 12pm, or 9am–10am on a weekend, to skip the queue. Avoid weekend lunch from 12pm–1pm and the long 2pm–10pm stretch, when it's at its busiest."
+quickAnswer: The Naam is a long-running vegetarian restaurant at 2724 W 4th Ave in Vancouver's Kitsilano neighbourhood, with a garden patio and local art on the walls. Go on a weekday between 11am and 12pm, or 9am–10am on a weekend, to skip the queue. Avoid weekend lunch from 12pm–1pm and the long 2pm–10pm stretch, when it's at its busiest.
 faq:
   - q: When is the quietest time to visit The Naam?
     a: Going by BestTime's forecast of typical foot traffic, weekdays are calmest from 11am to 12pm and weekends from 9am to 10am. Avoid weekends between 12pm–1pm and 2pm–10pm, when it's usually at its busiest.
@@ -89,17 +89,17 @@ It's a big menu built on grains, beans, tofu and vegetables. The cooking is gene
 
 Menus get revised over time, so check the current one when you sit down. Portions are large, and two people can easily split a starter plus fries.
 
-## Art on the walls, music after dark
+## Art on the walls, a patio out back
 
-The Naam is a casual place with local art, a garden patio and live music every night. Inside, there are wooden tables and walls hung with work by local artists, so it feels more like a neighbourhood living room than a dining room.
+The Naam is a casual place with local art and a garden patio. Inside, there are wooden tables and walls hung with work by local artists, so it feels more like a neighbourhood living room than a dining room.
 
-Out back, the garden patio is where people head in the warmer months. Then there's the music. The restaurant's website doesn't list who plays or when, so phone ahead if that's your reason to come. Plan on a solo guitarist or a small acoustic act more than a full band. Dinner turns into a slow evening if you let it.
+Out back, the garden patio is where people head in the warmer months. If live music is your reason to come, phone ahead and check whether there is music that evening, as the restaurant's website doesn't mention any. Dinner turns into a slow evening if you let it.
 
 ## Beating the West 4th queue
 
 The weekend queue is the real cost of eating here. BestTime's forecast of typical foot traffic puts the quietest weekday window at 11am–12pm, which is just after opening. If you're going on a weekend, come at 9am–10am, the first hour of breakfast service.
 
-Avoid weekends from 12pm–1pm, and especially the long 2pm–10pm stretch. That's when the busy periods usually stack up and a wait at the door is likely. The Naam closes at 11pm every day. A late weekday dinner around 9pm still gets you the music without the peak crowd.
+Avoid weekends from 12pm–1pm, and especially the long 2pm–10pm stretch. That's when the busy periods usually stack up and a wait at the door is likely. The Naam closes at 11pm every day. A late weekday dinner around 9pm avoids the weekend peak.
 
 ## Getting seated and settling up
 
@@ -111,7 +111,7 @@ The Naam is relaxed, but a few habits help:
 - **Tip 15–20%** of the bill. That's the norm in Canadian sit-down restaurants, and the card machine will prompt you.
 - **Share plates.** The fries are meant for the middle of the table.
 
-If you're there for the music, sit closer to the performers and keep conversation low during sets. The regulars notice.
+If there is music that evening, keep conversation low during sets.
 
 ## Getting there and staying in Kits
 

@@ -37,10 +37,10 @@ faq:
   - q: How long should I plan to stay?
     a: At least an hour or two lets you enjoy the sand, grab food from a seafood tent, and catch the sunset — treating it as a quick stop undersells it.
   - q: Can I combine it with anything nearby?
-    a: Yes, Wangsan Beach is just south along a coastal path, making an easy add-on for a half-day trip, especially if you're near the airport anyway.
+    a: Yes, Wangsan Beach is just to the north, making an easy add-on for a half-day trip, especially if you're near the airport anyway.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 heroImage:
   url: >-
     https://fastly.4sqi.net/img/general/original/126849511_fblqr63PDJ7rHGrIZnkvUPiRPt4_xvYVIymt7YxaXME.jpg
@@ -70,7 +70,7 @@ The address, 16-15 Yongyuseo-ro 302beon-gil, will get any taxi driver there dire
 
 ## What to see and do
 
-The beach itself is the draw, wide enough that even on a busy day you can find open sand. Walk the shoreline toward Wangsan Beach to the south, its quieter neighbor, connected by a coastal path good for an easy stroll.
+The beach itself is the draw, wide enough that even on a busy day you can find open sand. Wangsan Beach, its quieter neighbor, lies just to the north.
 
 Pine trees back much of the shore, giving shade for a mat and a cooler if you're picnicking. In warmer months, jet ski and banana boat rentals set up along the water, and simple seafood tents sell grilled shellfish, dried squid, and cold beer right at the sand's edge.
 

@@ -1,6 +1,6 @@
 ---
 title: "Read Bridge: Clarke Quay Travel Guide (4.5★)"
-description: Read Bridge in Clarke Quay, Singapore, is a 19th-century pedestrian bridge over the Singapore River. 4.5★ (318 reviews). What visitors say, hours, and tips.
+description: Read Bridge in Clarke Quay, Singapore, is a pedestrian bridge over the Singapore River. 4.5★ (318 reviews). What visitors say, hours, and tips.
 country: "Singapore"
 region: "Clarke Quay"
 category: "attraction"
@@ -55,7 +55,7 @@ place:
 tags:
   - "clarke quay"
   - "viewpoint"
-quickAnswer: "Read Bridge in Clarke Quay, Singapore, is a 19th-century pedestrian bridge over the Singapore River. It links the Clarke Quay warehouses with the Riverside Point side and is open around the clock. It's usually calmest 9am–10am and 11am–12pm on weekdays; avoid weekends 12pm–2pm and 9pm–11pm, when the riverside is busiest."
+quickAnswer: Read Bridge in Clarke Quay, Singapore, is a pedestrian bridge over the Singapore River. It links the Clarke Quay warehouses with the Riverside Point side and is open around the clock. It's usually calmest 9am–10am and 11am–12pm on weekdays; avoid weekends 12pm–2pm and 9pm–11pm, when the riverside is busiest.
 faq:
   - q: How do I get to Read Bridge by MRT?
     a: Clarke Quay MRT Station on the North East Line is the nearest. Follow the signs to the river and the bridge is a few minutes' walk away on the Clarke Quay waterfront. Fort Canning MRT Station on the Downtown Line is another option.
@@ -69,15 +69,15 @@ faq:
     a: The Clarke Quay warehouses, Coleman, Ord and Elgin Bridges, Boat Quay, Fort Canning Park and the river cruise jetty at Clarke Quay are all within easy walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## A crossing older than the party
 
-Read Bridge carries no cars, only people. It is a short, low steel span across the Singapore River. Clarke Quay's restored godowns sit at one end, and the Riverside Point side and Merchant Road lie at the other.
+Read Bridge carries no cars, only people. It is a short, low span across the Singapore River. Clarke Quay's restored godowns sit at one end, and the Riverside Point side and Merchant Road lie at the other.
 
-At street level it feels modest. Its age shows in the riveted ironwork and the gentle arch. That arch sits low over the water, so the bumboats seem to pass close beneath it.
+At street level it feels modest. It is plain and practical, with little ornament. The deck sits low over the water, so the bumboats seem to pass close beneath it.
 
-The bridge is named after William Henry Macleod Read, a 19th-century Scottish merchant and public figure in colonial Singapore. The present structure dates from the late 1800s. It replaced an earlier timber crossing at the same point.
+The bridge is named after William Henry Macleod Read, a 19th-century Scottish merchant and public figure in colonial Singapore. The present structure is the second Read Bridge, completed in 1931. The first one, finished in 1889, had replaced the older Merchant Bridge.
 
 Today it is pedestrianised, and that changes how you use it. Halfway across, you can step to one side and lean on the railing. No traffic pushes you on.
 
@@ -109,7 +109,7 @@ The bridge is open 24 hours, so the only question is who you'll share it with. B
 - **Quietest weekends:** 8am–10am, 2pm–3pm and 4pm–5pm
 - **Busiest weekends:** 12pm–2pm and 9pm–11pm
 
-A weekday morning is the way to see it as a structure. You'll have room to look at the ironwork and photograph the arch without anyone in the frame. The river is calm, and Clarke Quay's bars haven't opened yet.
+A weekday morning is the way to see it as a structure. You'll have room to look over the bridge and photograph it without anyone in the frame. The river is calm, and Clarke Quay's bars haven't opened yet.
 
 Try not to come between 9pm and 11pm on a weekend unless the crowd is what you're after. That's when the Clarke Quay nightlife spills onto the waterfront and the bridge fills with people moving between bars. Weekend lunch, 12pm–2pm, is the other crunch.
 

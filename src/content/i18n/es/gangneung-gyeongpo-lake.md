@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gangneung-gyeongpo-lake
-srcHash: 'de562b91503f'
+srcHash: 'b4a172a068f8'
 title: 'Lago Gyeongpo: guía de viaje de Gangneung'
 description: En la costa este de Gangneung, el lago Gyeongpo es una laguna poco profunda ideal para ver el amanecer o el atardecer sobre el agua, con una ruta plana de unos 4,3 km para caminar o pedalear alrededor de sus orillas.
 quickAnswer: En la costa este de Gangneung, el lago Gyeongpo es una laguna poco profunda ideal para ver el amanecer o el atardecer sobre el agua, con una ruta plana de unos 4,3 km para caminar o pedalear alrededor de sus orillas. Conviene reservar entre 1,5 y 2 horas para completar el circuito y detenerse en el Pabellón Gyeongpodae y el pinar junto al lago; se puede combinar con la cercana Playa Gyeongpo para una salida de medio día. Recorrer el perímetro es gratuito, se llega fácilmente en autobús urbano desde la Estación de Gangneung, y las mejores épocas son la primavera (cerezos en flor) y el otoño (aves migratorias).
@@ -26,7 +26,7 @@ Con una calificación de 4.4 sobre casi 600 reseñas, se trata de una parada con
 
 ## Cómo llegar
 
-El lago Gyeongpo se encuentra en el barrio de Jeo-dong, unos 6 km al noreste de la Estación de Gangneung (terminal del KTX desde que la línea abrió en 2018). Desde la estación, los autobuses urbanos tardan entre 20 y 25 minutos. Las líneas 202, 300 y 302 han cubierto la zona de Gyeongpo, pero la numeración cambia de vez en cuando, así que conviene confirmarla en la estación.
+El lago Gyeongpo se encuentra en el barrio de Jeo-dong, unos 6 km al noreste de la Estación de Gangneung (adonde llegan los trenes KTX desde Seúl desde diciembre de 2017). Desde la estación, los autobuses urbanos tardan entre 20 y 25 minutos. La numeración de las líneas de autobús cambia de vez en cuando, así que conviene confirmar el número en la estación.
 
 Un taxi demora unos 15 minutos y resulta lo bastante económico como para que los grupos prefieran compartirlo antes que esperar el autobús.
 
@@ -36,7 +36,7 @@ Para quienes vienen desde la Playa Gyeongpo, el lago queda a 5-10 minutos a pie 
 
 El circuito completo bordea el lago a lo largo de unos 4,3 km por un sendero pavimentado y en su mayoría plano, recorrible en menos de 1,5 horas a pie o más rápido en bicicleta de alquiler (hay estaciones de bicicletas compartidas repartidas por la orilla). El principal punto de referencia es el Pabellón Gyeongpodae, una estructura de la era Joseon situada en una colina baja al norte del lago y construida para contemplar el reflejo de la luna: según la tradición local, desde allí se puede ver la luna cinco veces —en el cielo, en el mar, en el lago, en la copa de vino y en los ojos del acompañante.
 
-Cerca de allí, los sitios conmemorativos de Heojun y Heo Nanseolheon, junto con pequeños jardines, rinden homenaje a la historia literaria de Gangneung. Sobre el agua, especialmente en otoño e invierno, se pueden observar somorgujos, patos mandarines y otras aves migratorias. En primavera, un corredor de cerezos en flor cubre parte del sendero y atrae multitudes durante un par de semanas a principios de abril. Un puente peatonal y ciclista, junto con varias plataformas ideales para fotos, se adentran en el lago para ofrecer vistas más cercanas.
+Cerca de allí, el Parque Conmemorativo de Heo Gyun y Heo Nanseolheon rinde homenaje a la historia literaria de Gangneung. Sobre el agua, especialmente en otoño e invierno, se pueden observar somorgujos, patos mandarines y otras aves migratorias. En primavera, un corredor de cerezos en flor cubre parte del sendero y atrae multitudes durante un par de semanas a principios de abril. Un puente peatonal y ciclista, junto con varias plataformas ideales para fotos, se adentran en el lago para ofrecer vistas más cercanas.
 
 ## Cuándo ir
 

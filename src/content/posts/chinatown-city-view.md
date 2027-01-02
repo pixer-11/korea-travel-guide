@@ -50,7 +50,7 @@ faq:
     a: Only until 10:30pm. Singapore bans drinking alcohol in public places from 10:30pm to 7am. After that, drink at a licensed bar or restaurant instead.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 Stand at the railing behind Customs House and Marina Bay opens up in front of you. Marina Bay Sands' three towers and their ship-shaped SkyPark sit on the far shore. The ArtScience Museum's white petals are to the left of them, and the bay's dark water takes up everything in between.
 
@@ -89,7 +89,7 @@ Show times change, so check the Marina Bay Sands website on the day. Get to the 
 
 City View is an open waterfront, so it's easy to drop by at any time. Each part of the day gives you a different view.
 
-- **Morning:** the light is behind you, so the towers across the bay are lit from the front. Office workers stream along the quay toward Raffles Place.
+- **Morning:** the sun comes up beyond Marina Bay Sands, so you look into the light and the towers stand out in silhouette. Office workers stream along the quay toward Raffles Place.
 - **Midday:** the heat and glare off the water are at their worst. There's little shade on the open promenade.
 - **Sunset into dusk:** the sky behind Marina Bay Sands goes dark while the building lights come on. Photographers come for this changeover.
 - **Late night:** the bay goes quiet, and the skyline stays lit after the crowds have gone home.

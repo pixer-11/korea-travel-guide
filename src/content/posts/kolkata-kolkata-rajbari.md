@@ -95,7 +95,7 @@ Cabs and app taxis know Jatin Das Road. For the driver, give the full address: 5
 
 Lunch here fits well into a south Kolkata day. Pair it with any of these:
 
-- **Kalighat Kali Temple**, one of the city's most important Hindu shrines, about a kilometre south-west. Visit before lunch, since mornings are when devotees come for darshan.
+- **Kalighat Kali Temple**, one of the city's most important Hindu shrines, about a kilometre away. Visit before lunch, since mornings are when devotees come for darshan.
 - **Rabindra Sarobar**, the large lake to the south. Lots of people walk its paths, and it's a good way to work off the mutton.
 - **Lake Market**, nearby on Rash Behari Avenue, for fish, flowers and everyday Kolkata shopping.
 

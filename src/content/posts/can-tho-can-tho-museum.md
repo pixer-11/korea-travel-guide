@@ -51,25 +51,25 @@ faq:
   - q: How much time should I budget for a visit?
     a: Plan for 60–90 minutes if you read exhibit placards closely, or about 30–40 minutes for a faster walk-through.
   - q: Is the museum easy to reach from central Can Tho?
-    a: Yes, it's at 1 Đ. Hòa Bình in Ninh Kiều district, about a 10–15 minute walk from Ninh Kieu Wharf and most riverside hotels, or a short Grab/taxi ride.
+    a: Yes, it's at 1 Đ. Hòa Bình in Ninh Kiều ward, about a 10–15 minute walk from Ninh Kieu Wharf and most riverside hotels, or a short Grab/taxi ride.
   - q: When is the quietest time to visit?
     a: Weekday mornings right after the 8am opening tend to be the least crowded. The Saturday/Sunday 6:30–9pm evening slot is also uncrowded and cooler than daytime visits.
   - q: Are the exhibits labeled in English?
     a: Some captioning is in English, but it's inconsistent across galleries. Don't expect full translations on every display.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-29'
+updatedDate: '2027-01-02'
 ---
 
 ## Why bother with a provincial history museum
 
 You don't come to Can Tho Museum for polish. You come because it lays out, room by room, how this Mekong Delta city actually formed (floating markets, wartime resistance, rice-farming life) in a way the riverfront alone won't tell you.
 
-The building itself is worth a look before you even step inside. It's a large, pale, colonnade-fronted structure on Đ. Hòa Bình, one of the more imposing pieces of civic architecture in Ninh Kiều district, and it sits close enough to the river that you can fold it into a walking loop.
+The building itself is worth a look before you even step inside. It's a large, pale, colonnade-fronted structure on Đ. Hòa Bình, one of the more imposing pieces of civic architecture in Ninh Kiều, and it sits close enough to the river that you can fold it into a walking loop.
 
 ## Getting there
 
-The museum sits at 1 Đ. Hòa Bình, in the heart of Ninh Kiều, the same central district as Ninh Kieu Wharf and the night market.
+The museum sits at 1 Đ. Hòa Bình, in the heart of Ninh Kiều, the same central area as Ninh Kieu Wharf and the night market.
 
 From most riverside hotels it's a 10–15 minute walk. A taxi or Grab from anywhere in central Can Tho should run you a short, cheap fare.
 

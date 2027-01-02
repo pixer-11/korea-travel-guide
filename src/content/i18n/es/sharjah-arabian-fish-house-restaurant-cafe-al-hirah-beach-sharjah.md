@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sharjah-arabian-fish-house-restaurant-cafe-al-hirah-beach-sharjah
-srcHash: '8371be560e64'
+srcHash: 'e027779b7d94'
 title: 'Arabian Fish House Restaurant & Cafe - Playa de Al Hirah: Dónde comer en Sharjah'
 description: Arabian Fish House, en la playa de Al Hirah (Al Heera), es un restaurante de mariscos informal frente al mar, conocido por su pescado entero a la parrilla vendido por peso, con precios de rango medio.
 quickAnswer: 'Arabian Fish House, en la playa de Al Hirah (Al Heera), es un restaurante de mariscos informal frente al mar, conocido por su pescado entero a la parrilla vendido por peso, con precios de rango medio y una calificación excepcional de 4.9 basada en casi 8,000 reseñas. Es realmente popular, así que procura ir a cenar temprano (antes de las 7pm) o a almorzar entre semana para evitar las filas, y ve con hambre: las porciones y el entorno junto al mar son el gran atractivo.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuánto cuesta una comida?
     a: Es de rango medio. El pescado normalmente se cobra por peso y varía según la especie y el precio de mercado del día, así que pide al personal que confirme el precio por kilo antes de ordenar, en lugar de esperar un precio fijo en el menú.
   - q: ¿Necesito reservar?
-    a: Las reservaciones formales para un pescado específico no son una práctica estándar en restaurantes de mariscos que cobran por peso como este. Llegar sin reservar es lo normal, pero conviene llegar temprano para el almuerzo o la cena los fines de semana, ya que es muy popular y puede llenarse.
+    a: Los grupos de 10 personas o más necesitan reserva, hecha con al menos 36 horas de antelación; los grupos más pequeños no. Las páginas web del restaurante no coinciden en cuanto a las reservas de fin de semana, así que llama para confirmarlo. Llegar sin reservar es lo normal, pero conviene llegar temprano para el almuerzo o la cena los fines de semana, ya que es muy popular y puede llenarse.
   - q: ¿Cuál es el mejor momento para visitar?
     a: Los meses más frescos (noviembre a marzo) son los mejores para disfrutar de las mesas al aire libre junto a la playa. Para evitar multitudes, procura ir a almorzar entre semana o a una cena temprana, en lugar de los horarios pico de cena de jueves a sábado.
   - q: ¿Cuánto tiempo debo planear quedarme y qué hay cerca?
@@ -44,12 +44,12 @@ Parte de lo que eleva este lugar más allá de una parrilla de mariscos común e
 
 Los meses más frescos —de noviembre a marzo aproximadamente— son los más cómodos para comer al aire libre junto al mar en Sharjah, cuando las temperaturas nocturnas hacen que sentarse junto al agua sea realmente placentero y no un ejercicio de resistencia al calor. En verano, lo más realista es optar por una mesa interior con aire acondicionado o por un horario muy temprano o muy tarde.
 
-La hora de la puesta de sol es muy popular por razones obvias, así que si quieres conseguir mesa sin esperar, ve a almorzar temprano (entre el mediodía y la 1pm aproximadamente).
+La hora de la puesta de sol es muy popular por razones obvias, así que si quieres conseguir mesa sin esperar, ve a almorzar temprano (entre el mediodía y la 1pm aproximadamente). Las páginas web del restaurante indican horarios diarios distintos, pero ambas versiones cubren desde las 7am hasta la medianoche, así que llama antes de ir fuera de esas horas.
 
 ## Cómo visitarlo como un local
 
 Este es un restaurante muy conocido y ampliamente reseñado, no un hallazgo oculto, así que la estrategia inteligente es manejar bien los horarios en lugar de buscar lugares secretos. Las noches de fin de semana son las más concurridas, y en Sharjah el fin de semana va de viernes a domingo. Tu mejor opción para conseguir mesa sin reserva y sin esperar mucho es ir a almorzar entre semana o a cenar temprano, alrededor de las 6pm.
 
-La mayoría de los restaurantes de mariscos por peso del Golfo no aceptan reservaciones detalladas para pescados específicos, ya que la pesca y los precios varían diariamente, así que llamar con anticipación sirve principalmente para confirmar los horarios de apertura y no para asegurar una mesa: llegar sin reserva sigue siendo la práctica habitual. Normalmente se acepta tanto efectivo como tarjeta, y una propina modesta (redondear la cuenta o dejar un 10% por buen servicio) se agradece, aunque no es obligatoria, en línea con las costumbres generales de los EAU en materia de restaurantes.
+Un grupo de 10 personas o más tiene que reservar con al menos 36 horas de antelación. Los grupos más pequeños pueden ir sin reserva. Normalmente se acepta tanto efectivo como tarjeta, y una propina modesta (redondear la cuenta o dejar un 10% por buen servicio) se agradece, aunque no es obligatoria, en línea con las costumbres generales de los EAU en materia de restaurantes.
 
 El error más común entre los visitantes es pedir demasiado pescado por peso sin antes preguntar el precio por kilo: confirma siempre el costo antes de que el pescado vaya a la parrilla, y considera compartir una fuente mixta de la pesca del día entre la mesa en lugar de que cada persona ordene por separado, lo cual resulta más económico y más acorde con la manera en que este plato está pensado para disfrutarse.

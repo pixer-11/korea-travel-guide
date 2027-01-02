@@ -64,23 +64,24 @@ tags:
   - "noodles"
 quickAnswer: "ICHIRAN Original Shop and Headquarters is a tonkotsu ramen shop at 5-3-2 Nakasu in Fukuoka's Hakata Ward, and it is open 24 hours a day. It's calmest every day 7am–8am. Try not to arrive weekends 6pm–11pm, when the queue is at its longest."
 faq:
-  - q: "When is the quietest time to visit ICHIRAN's Nakasu headquarters?"
-    a: "It's calmest every day 7am–8am. Avoid weekends 6pm–11pm, when the longest queues form."
-  - q: "What are the opening hours?"
-    a: "The shop is open 24 hours a day, seven days a week, so late-night and early-morning bowls are both possible."
-  - q: "How do I order if I don't speak Japanese?"
-    a: "Buy a ticket at the machine by the entrance, then fill in the order sheet, which is usually printed in English. You circle options for flavour strength, richness, garlic, green onion, chashu, spice level and noodle firmness."
-  - q: "How long should I allow?"
-    a: "Eating takes about 20–30 minutes. At busy times, allow extra for the queue, because reservations aren't taken."
-  - q: "What's nearby?"
-    a: "The riverside yatai food stalls of Nakasu, the Canal City Hakata complex and Kushida Shrine are all close by. Nakasu-Kawabata is the nearest subway station."
+  - q: When is the quietest time to visit ICHIRAN's Nakasu headquarters?
+    a: It's calmest every day 7am–8am. Avoid weekends 6pm–11pm, when the longest queues form.
+  - q: What are the opening hours?
+    a: The shop is open 24 hours a day, seven days a week, so late-night and early-morning bowls are both possible. Minors may be turned away between 10pm and 6am.
+  - q: How do I order if I don't speak Japanese?
+    a: Buy a ticket at the machine by the entrance, then fill in the order sheet, which is usually printed in English. You circle options for flavour strength, richness, garlic, green onion, chashu, spice level and noodle firmness.
+  - q: How long should I allow?
+    a: Eating takes about 20–30 minutes. At busy times, allow extra for the queue, because reservations aren't taken.
+  - q: What's nearby?
+    a: The riverside yatai food stalls of Nakasu, the Canal City Hakata complex and Kushida Shrine are all close by. Nakasu-Kawabata is the nearest subway station.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
-The Naka River splits Fukuoka's centre in two, and Nakasu is the long island of neon between the channels. This is where Ichiran keeps its original shop and headquarters, at 5-3-2 Nakasu. The bowl is pork-bone tonkotsu, which is Hakata's signature ramen, and you can get one at any hour of any day.
+The Naka River splits Fukuoka's centre in two, and Nakasu is the long island of neon between the channels. This is where Ichiran keeps its head shop, on the lower floors of its headquarters at 5-3-2 Nakasu. The bowl is pork-bone tonkotsu, which is Hakata's signature ramen, and you can get one at any hour of any day.
 
-It is a chain shop, and it is very busy. People come because this is the address where the brand started, in the city where its style of ramen comes from.
+It is a chain shop, and it is very busy. Ichiran dates from 1960 and opened this shop in October 1999. People come because it is the company's flagship, in the city where its style of ramen comes from.
 
 ## A bowl you build yourself
 
@@ -88,7 +89,7 @@ Ichiran serves a single style of ramen. The broth is cloudy tonkotsu, simmered f
 
 The chain is best known for its spicy red sauce, which sits in the centre of the bowl like a small island. You stir it in as you go. The flavour shifts from mild and porky to properly hot.
 
-Ichiran is also known for seating diners in narrow solo booths, with bamboo-blind screens facing the kitchen. Staff pass the bowl through the gap, so you eat almost without seeing anyone. Solo diners find it relaxed. Groups should expect to sit side by side rather than face each other.
+Ichiran is also known for seating diners in narrow solo booths, with bamboo-blind screens facing the kitchen. All 40 seats here are of that kind, 14 on the ground floor and 26 upstairs. Staff pass the bowl through the gap, so you eat almost without seeing anyone. Solo diners find it relaxed. Groups should expect to sit side by side rather than face each other.
 
 ## Reading the order sheet
 
@@ -106,7 +107,7 @@ If this is your first Ichiran bowl, circle the middle or "recommended" option on
 
 ## Tickets, slips and the kaedama habit
 
-Payment happens before you sit down. Near the entrance there's a ticket machine. You feed it, press the buttons for ramen and any extras, and hand the ticket over with your order sheet. Cash works reliably at these machines, so keep some yen notes ready rather than counting on a card.
+Payment happens before you sit down. Near the entrance there's a ticket machine. You feed it, press the buttons for ramen and any extras, and hand the ticket over with your order sheet. The machine takes cash, transport IC cards and the common credit cards, among them Visa, Mastercard, JCB and American Express.
 
 The Hakata trick is **kaedama**, a refill of noodles only. Finish your noodles, keep the broth, and order another portion. Ichiran handles it with a slip or button at the seat, so you don't have to say a word.
 
@@ -114,13 +115,13 @@ There's no tipping in Japan, and that includes here. Slurping is normal and expe
 
 ## Timing a counter that never closes
 
-The doors never shut. Crowds are the only thing to plan around. It's quietest every day 7am–8am, when a bowl of tonkotsu works as a very Fukuoka breakfast. The seats are often half empty then.
+The shop is open around the clock, apart from a few hours of maintenance now and then, which Ichiran lists on its website. Minors may be turned away between 10pm and 6am. Otherwise, crowds are the only thing to plan around. It's quietest every day 7am–8am, when a bowl of tonkotsu works as a very Fukuoka breakfast. The seats are often half empty then.
 
 Avoid weekends 6pm–11pm. That's when dinner and the Nakasu bar crowd meet and the line runs longest. If a weekend evening is your only chance, you'll need to wait, because there's no reservation system to skip it. A bowl takes most people 20–30 minutes from sitting down to standing up, so most of your time goes on the queue.
 
 ## Finding the Nakasu shop
 
-Nakasu-Kawabata is the nearest subway station, and it serves the district's bars, the Hakataza theatre and the covered Kawabata shopping arcade. The shop is in the grid of streets on Nakasu island itself, so use the full address (5-chōme-3-2 Nakasu) in your map app. Look out for Ichiran's red-and-black signage at street level.
+Nakasu-Kawabata is the nearest subway station, and Exit 2 is about a minute's walk from the shop. The same station serves the district's bars, the Hakataza theatre and the covered Kawabata shopping arcade. The shop is in the grid of streets on Nakasu island itself, so use the full address (5-chōme-3-2 Nakasu) in your map app. Look out for Ichiran's red-and-black signage at street level.
 
 Hakata Station is a short taxi or subway ride away. That makes the shop easy to fit in on the way to or from a Shinkansen.
 

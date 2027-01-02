@@ -40,7 +40,7 @@ tags:
 quickAnswer: Cartel Ushuaia is the open-air sign spelling out the town's name on Luis Pedro Fique in Ushuaia, Tierra del Fuego, and it's the standard "end of the world" photo stop. You can visit at any hour and it costs nothing to stand in front of the sign. Expect a short wait for the letters to clear, so give it 15–20 minutes and pair it with a walk along the bay.
 faq:
   - q: Where exactly is Cartel Ushuaia?
-    a: It's on Luis Pedro Fique in Ushuaia. Most visitors walk down from Avenida San Martín towards the bay. The tourist pier (Muelle Turístico) and the Museo Marítimo y del Presidio are nearby on the waterfront.
+    a: It's on Luis Pedro Fique in Ushuaia. Most visitors walk down from Avenida San Martín towards the bay. The tourist pier (Muelle Turístico) is nearby on the waterfront.
   - q: When is the best time to photograph the sign?
     a: It's an open-air sign, so you can visit at any hour. Summer evenings give long, late light. Early mornings usually beat the crowds from cruise ships and tour departures. If the mountains are clear when you pass, take the photo straight away, because the weather turns fast.
   - q: How long should I spend there?
@@ -48,10 +48,10 @@ faq:
   - q: Is it crowded?
     a: It's one of the best-known photo stops in Ushuaia, so expect other visitors, especially when ships are in port. People take turns informally and often swap photos with each other.
   - q: What else is nearby?
-    a: Along the shore you'll find the Muelle Turístico, where Beagle Channel boat trips leave, and the Museo Marítimo y del Presidio. Head up to Avenida San Martín for food and shops. Tierra del Fuego National Park and the Tren del Fin del Mundo are west of town and need a separate half-day.
+    a: On the shore you'll find the Muelle Turístico, where Beagle Channel boat trips leave. The Museo Marítimo y del Presidio is on Yaganes street. Head up to Avenida San Martín for food and shops. Tierra del Fuego National Park and the Tren del Fin del Mundo are west of town and need a separate half-day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Proof you made it south
@@ -67,7 +67,7 @@ It's on Luis Pedro Fique. From the centre, most visitors walk down from Avenida 
 Useful anchors nearby:
 
 - **Muelle Turístico**, the tourist pier, where boat trips leave for the Beagle Channel and Les Eclaireurs lighthouse
-- **Museo Marítimo y del Presidio**, the old prison turned museum, a short walk east along the shore
+- **Museo Marítimo y del Presidio**, the old prison turned museum, east of the pier on Yaganes street
 - **Avenida Maipú**, the waterfront road, good for a flat walk afterwards
 
 From Malvinas Argentinas International Airport, a taxi into town is short. Tierra del Fuego National Park and the Tren del Fin del Mundo are west of the city, so leave those for a separate half-day.

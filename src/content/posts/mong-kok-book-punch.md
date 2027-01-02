@@ -1,6 +1,6 @@
 ---
 title: "Book Punch: Mong Kok Travel Guide (4.7★)"
-description: 一拳書館 Book Punch is an independent upstairs bookshop on the 3rd floor of the Tai Nan Commercial Building, 169-171 Tai Nan Street, in the Tong Mi corner of Mong Kok, Kowloon. 4.7★ (216 reviews). What visitors say, hours, and tips.
+description: 一拳書館 Book Punch is an independent upstairs bookshop on the 3rd floor of the Tai Nan Commercial Building, 169-171 Tai Nan Street, in Kowloon, where Mong Kok meets Sham Shui Po. 4.7★ (216 reviews). What visitors say, hours, and tips.
 country: "Hong Kong"
 region: "Mong Kok"
 category: "hidden-gem"
@@ -32,14 +32,14 @@ place:
 tags:
   - "mong kok"
   - "bookshop"
-quickAnswer: 一拳書館 Book Punch is an independent upstairs bookshop on the 3rd floor of the Tai Nan Commercial Building, 169-171 Tai Nan Street, in the Tong Mi corner of Mong Kok, Kowloon. It's a short walk from Prince Edward MTR station. Check the opening hours before you go. Pair it with a walk along Tai Nan Street toward Sham Shui Po.
+quickAnswer: 一拳書館 Book Punch is an independent upstairs bookshop on the 3rd floor of the Tai Nan Commercial Building, 169-171 Tai Nan Street, in Kowloon, where Mong Kok meets Sham Shui Po. It's about a ten-minute walk from Prince Edward or Sham Shui Po MTR station. It closed at short notice in March 2026, so check that it is open before you go. Pair it with a walk along Tai Nan Street toward Sham Shui Po.
 faq:
   - q: Where exactly is Book Punch in Mong Kok?
-    a: It's on the 3rd floor (3/F) of the Tai Nan Commercial Building, 169-171 Tai Nan Street, in the Tong Mi area where Mong Kok runs into Tai Kok Tsui. Look for 一拳書館 on the lobby directory.
+    a: It's on the 3rd floor (3/F) of the Tai Nan Commercial Building, 169-171 Tai Nan Street, just on the Sham Shui Po side of the line with Mong Kok. Look for 一拳書館 on the lobby directory.
   - q: Which MTR station is closest?
-    a: Prince Edward station (Tsuen Wan and Kwun Tong lines) is the usual approach, about 10–15 minutes' walk west. Olympic station on the Tung Chung line is a similar walk from the south-west.
+    a: Prince Edward and Sham Shui Po are both about ten minutes' walk away. Prince Edward is on the Tsuen Wan and Kwun Tong lines, Sham Shui Po on the Tsuen Wan Line.
   - q: What are the opening hours?
-    a: Upstairs independent bookshops can keep irregular schedules, so check the shop's social pages on the day you plan to go.
+    a: Upstairs independent bookshops can keep irregular schedules, and this one closed at short notice in March 2026, so check the shop's social pages on the day you plan to go.
   - q: How long should I spend there?
     a: Around 30–60 minutes for a browse. It works best as one stop on a half-day walk with the Flower Market, the Bird Garden and Tai Nan Street toward Sham Shui Po.
   - q: What else is nearby?
@@ -47,7 +47,7 @@ faq:
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-28'
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 Look up, not around. On Tai Nan Street the shop signs at street level belong to leather suppliers, hardware sellers and cafés. The bookshop you came for is three storeys above them, behind a building lobby that looks like any other in Kowloon. That's the whole point of Book Punch, and of the Hong Kong habit it belongs to.
@@ -74,11 +74,11 @@ It also helps in practical ways:
 
 ## Finding Tai Nan Street from the MTR
 
-**Prince Edward station** is the usual approach. It's an interchange for the Tsuen Wan and Kwun Tong lines. From there, walk west across the grid of streets away from Nathan Road and you reach Tai Nan Street. It's a walk of roughly 10–15 minutes.
+**Prince Edward station** is the usual approach. It's an interchange for the Tsuen Wan and Kwun Tong lines. From there, walk west across the grid of streets away from Nathan Road and you reach Tai Nan Street. It's a walk of about ten minutes.
 
-**Olympic station** on the Tung Chung line is a similar distance from the south-west, and it's the better choice if you're coming from Central or the airport line.
+**Sham Shui Po station**, also on the Tsuen Wan Line, is just as close on the other side. It's the better choice if you want to start with Apliu Street and the fabric streets.
 
-Numbers 169-171 sit toward the Tong Mi end of Tai Nan Street, where Mong Kok runs into Tai Kok Tsui. Follow the street numbers carefully. Tai Nan Street is long, and its other end reaches deep into Sham Shui Po.
+Numbers 169-171 sit about halfway along Tai Nan Street. Follow the street numbers carefully. The street is long: it starts near Prince Edward station and reaches deep into Sham Shui Po.
 
 ## Browsing upstairs without being awkward
 

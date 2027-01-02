@@ -195,6 +195,18 @@
   "why": "the Mutianyu wall itself, seen from the walkway",
   "at": "2026-12-24T21:04:28.538Z"
  },
+ "belfast-peace-wall-belfast": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Cupar_Way_peace_line_-_geograph.org.uk_-_7901775.jpg/3840px-Cupar_Way_peace_line_-_geograph.org.uk_-_7901775.jpg",
+  "credit": "Photo: Bryn Holmes / Wikimedia Commons (CC BY-SA 2.0)",
+  "license": "wikimedia",
+  "source": "https://commons.wikimedia.org/wiki/File:Cupar_Way_peace_line_-_geograph.org.uk_-_7901775.jpg",
+  "focus": {
+   "x": 50,
+   "y": 60
+  },
+  "why": "the painted peace wall on Cupar Way with the fence above it; the old one was the peace wall in Alexandra Park, two and a half kilometres away in north Belfast",
+  "at": "2027-01-02T08:20:30.712Z"
+ },
  "bengaluru-bengaluru-open-atp-125": {
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Vidhana_Soudha%2C_front_%2801%29.jpg/3840px-Vidhana_Soudha%2C_front_%2801%29.jpg",
   "credit": "Photo: Moheen Reeyad / Wikimedia Commons (CC BY-SA 4.0)",
@@ -245,6 +257,18 @@
   "why": "the festival's own tent city",
   "at": "2026-12-26T02:42:37.963Z"
  },
+ "brisbane-brisbane-riverwalk": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Riverwalk_New_Farm_from_Bowen_Tce_New_Farm_L1180021.jpg/3840px-Riverwalk_New_Farm_from_Bowen_Tce_New_Farm_L1180021.jpg",
+  "credit": "Photo: John Robert McPherson / Wikimedia Commons (CC BY-SA 4.0)",
+  "license": "wikimedia",
+  "source": "https://commons.wikimedia.org/wiki/File:Riverwalk_New_Farm_from_Bowen_Tce_New_Farm_L1180021.jpg",
+  "focus": {
+   "x": 50,
+   "y": 55
+  },
+  "why": "the New Farm section of the Riverwalk on the water below the cliffs, seen from Bowen Terrace; the old one was the city skyline seen from Kangaroo Point, the Riverwalk cannot be seen",
+  "at": "2027-01-02T08:20:39.809Z"
+ },
  "buenos-aires-primavera-sound-buenos-aires": {
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Avenida_9_de_Julio%2C_Buenos_Aires_%2840089810910%29.jpg/3840px-Avenida_9_de_Julio%2C_Buenos_Aires_%2840089810910%29.jpg",
   "credit": "Photo: leonardo samrani from rosario, argentina / Wikimedia Commons (CC BY 2.0)",
@@ -294,6 +318,18 @@
   },
   "why": "a view of the city it is played in; the old hero was a Dutch rehearsal of 1963",
   "at": "2026-12-31T01:50:29.382Z"
+ },
+ "cannes-abbaye-de-lerins": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Monast%C3%A8res_de_L%C3%A9rins_%282014%29.JPG/3840px-Monast%C3%A8res_de_L%C3%A9rins_%282014%29.JPG",
+  "credit": "Photo: Florian Pépellin / Wikimedia Commons (CC BY-SA 3.0)",
+  "license": "wikimedia",
+  "source": "https://commons.wikimedia.org/wiki/File:Monast%C3%A8res_de_L%C3%A9rins_(2014).JPG",
+  "focus": {
+   "x": 60,
+   "y": 45
+  },
+  "why": "the abbey and its church tower seen from the fortified monastery on Saint-Honorat; the old one was a distant view of the Lerins islands from the mainland hills, the abbey cannot be seen",
+  "at": "2027-01-02T08:20:35.248Z"
  },
  "cannes-vue-depuis-le-suquet": {
   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Cannes_from_Suquet_Tower_03.jpg/3840px-Cannes_from_Suquet_Tower_03.jpg",
@@ -1110,6 +1146,18 @@
   },
   "why": "the procession at Heian Shrine, not window cleaning at Kyoto Tower",
   "at": "2026-12-26T02:51:16.217Z"
+ },
+ "lantau-island-ngong-ping-village": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/HK_Ngong_Ping_Village_and_Tian_Tan_Buddha.jpg",
+  "credit": "Photo: Flickr user: edwin11_79] / Wikimedia Commons (CC BY 2.0)",
+  "license": "wikimedia",
+  "source": "https://commons.wikimedia.org/wiki/File:HK_Ngong_Ping_Village_and_Tian_Tan_Buddha.jpg",
+  "focus": {
+   "x": 55,
+   "y": 45
+  },
+  "why": "the main street of Ngong Ping Village with the Big Buddha on the hill behind it; the old one was the cable car above the airport, the village cannot be seen",
+  "at": "2027-01-02T09:06:19.676Z"
  },
  "leicester-betvictor-championship-league-snooker-invitational-2027-winners-group": {
   "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Riders_Arena.jpg",

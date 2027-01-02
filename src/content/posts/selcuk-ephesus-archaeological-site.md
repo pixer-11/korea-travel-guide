@@ -52,7 +52,7 @@ faq:
     a: The site has been closed to visitors since 9 December 2026. Only a single reconstructed column remains, and you can see it from the road. The Ephesus Archaeological Museum in Selçuk holds artifacts from the original temple.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Ephesus still stops people cold
@@ -63,7 +63,7 @@ This was once a Roman port city of a quarter-million people, folded into the emp
 
 ## Getting there from Selçuk
 
-Ephesus sits about 3km from central Selçuk, on the road toward the site's own small town, Efes Harabeleri. A taxi from Selçuk takes ten minutes and costs little.
+Ephesus sits about 3km from central Selçuk. A taxi from Selçuk takes ten minutes and costs little.
 
 Dolmuş minibuses run from the Selçuk otogar toward the site in high season; ask the driver to drop you at the upper gate. Many travelers also come as a day trip from Kuşadası, about 20 minutes further south.
 
@@ -79,7 +79,7 @@ Highlights along the main route:
 - **Library of Celsus**, the postcard shot, best in soft morning or late light
 - **Curetes Street**, marble-slabbed main avenue lined with statue bases and shop fronts
 - **Terrace Houses**, a separate ticket, covered roof, mosaic floors and frescoed rooms of wealthy Ephesians
-- **Temple of Hadrian** and the **Odeon**, further uphill near the entrance
+- **Temple of Hadrian** on Curetes Street, and the **Odeon** further uphill near the upper entrance
 
 Bring water. There's little shade once you're past the entrance gate, and the marble underfoot reflects heat hard in summer.
 
@@ -96,7 +96,7 @@ Give yourself a full day in Selçuk if you want the ruins plus these companion s
 Ephesus draws heavy cruise-ship and tour-bus traffic out of Kuşadası, arriving in waves through the late morning. This is a very popular site. Don't expect to have it to yourself, but you can dodge the worst of it.
 
 - **Go at opening (8:00 AM) or, in summer, after 4:00 PM**. The light is better for photos and the crowds thin noticeably
-- **Buy tickets online or via Turkey's official e-Devlet/Müze Kart system in advance** where possible to skip the entrance line
+- **Buy tickets online in advance** where possible to skip the entrance line (the MüzeKart museum card is not for foreign tourists)
 - **Hire a licensed guide at the gate** if you want context. Many locals do this rather than book ahead, since guides cluster at both entrances
 - **Carry cash in small lira notes** for water, guide tips, and the Terrace Houses add-on ticket
 - **The common mistake**: entering at the Lower Gate and walking uphill in midday heat. Enter high, exit low.

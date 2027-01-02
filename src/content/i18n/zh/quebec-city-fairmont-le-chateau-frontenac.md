@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: quebec-city-fairmont-le-chateau-frontenac
-srcHash: 'c1d8f3f7631a'
+srcHash: 'a4dacd19b2e1'
 title: 费尔蒙芳堤娜城堡酒店：魁北克城旅行指南
 description: 费尔蒙芳堤娜城堡酒店（Fairmont Le Château Frontenac）矗立在魁北克老城上城的悬崖边，地址为1 Rue des Carrières，紧邻兵器广场和达弗林平台。评分4.7★（27,751条评价）。本文汇总游客评价、开放时间和实用贴士。
 quickAnswer: 费尔蒙芳堤娜城堡酒店（Fairmont Le Château Frontenac）矗立在魁北克老城上城的悬崖边，地址为1 Rue des Carrières，紧邻兵器广场（Place d'Armes）和达弗林平台（Dufferin Terrace）。不住店也可以来平台散步，还能参观酒店的公共区域、在餐厅用餐。想拍到最美的照片，可以去下城，或者搭乘魁北克—莱维渡轮。游览时间建议预留一到两个小时。最好清晨就来，赶在旅行团之前占好平台上的位置。
@@ -33,7 +33,7 @@ faq:
 - **达弗林平台**：酒店脚下宽阔的木栈道。脚下是滔滔河水，抬头就是尖塔。
 - **下城的小香普兰街（Rue du Petit-Champlain）**：站在狭窄的街巷里抬头望去，酒店占满了整个崖顶。
 - **魁北克—莱维渡轮**：航程很短，却能把整条天际线尽收眼底。古老的城墙之城上，城堡酒店高高在上。
-- **总督步道（Governors' Promenade）**：这条沿崖修建的阶梯通往亚伯拉罕平原，从这里能沿着悬崖回望酒店。
+- **总督步道（Governors' Promenade）**：这条沿崖修建的阶梯通往亚伯拉罕平原，从这里能沿着悬崖回望酒店。冬季关闭。
 
 ## 没有房卡也能进去看看
 
@@ -66,6 +66,6 @@ faq:
 - **圣路易堡与城堡国家历史遗址（Saint-Louis Forts and Châteaux National Historic Site）**：位于达弗林平台的木栈道下方，可以看到历任总督官邸经过发掘的遗迹。
 - **宝藏街（Rue du Trésor）**：一条狭窄的小巷，艺术家们在这里挂出自己的版画作品。
 - **魁北克圣母大教堂（Notre-Dame de Québec Basilica-Cathedral）**：沿比阿德街（Rue de Buade）往上走一小段即到。
-- **魁北克城堡要塞（Citadelle）和亚伯拉罕平原**：沿总督步道即可抵达。
+- **魁北克城堡要塞（Citadelle）和亚伯拉罕平原**：沿总督步道即可抵达（冬季步道关闭时除外）。
 
 以城堡酒店为中心，把这几处串起来，就是一条轻松的半日游路线。

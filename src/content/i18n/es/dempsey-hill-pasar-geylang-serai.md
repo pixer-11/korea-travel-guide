@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dempsey-hill-pasar-geylang-serai
-srcHash: '0dbc9b44b19f'
+srcHash: 'b2df3a84b952'
 title: 'Pasar Geylang Serai: guía de viaje de Singapur'
 description: Pasar Geylang Serai es un mercado húmedo y centro de puestos de comida en el distrito de Geylang Serai, en el lado este de Singapur, a poca distancia a pie de la estación de MRT Paya Lebar.
 quickAnswer: Pasar Geylang Serai es un mercado húmedo y centro de puestos de comida en el distrito de Geylang Serai, en el lado este de Singapur, a poca distancia a pie de la estación de MRT Paya Lebar. Abre las 24 horas, pero los puestos del mercado y el centro de comida en realidad solo funcionan desde primera hora de la mañana hasta primeras horas de la tarde. Conviene ir antes de las 9 de la mañana entre semana para disfrutar de un ambiente tranquilo y del pescado más fresco.
@@ -26,9 +26,9 @@ Esa distancia es precisamente lo interesante. Mientras que Dempsey Hill ofrece a
 
 ## Por qué merece la pena el desvío
 
-El propio edificio es un hito: un complejo de dos plantas con un característico tejado escalonado que evoca la arquitectura tradicional de los kampong malayos, construido para reemplazar el mercado original que ardió hace décadas.
+El propio edificio es un hito: un complejo de dos plantas con un característico tejado escalonado que evoca la arquitectura tradicional de los kampong malayos, fruto de una reconstrucción que comenzó en 2006 y se completó en 2009.
 
-En la planta baja hay un auténtico mercado húmedo: pescaderos que voceantan junto a cubos de camarones, vendedores de especias con sacos de guindilla seca y comino, y puestos de telas que venden batik y songket. En el piso superior hay un centro de puestos de comida que sirve algunos de los platos malayos e indonesios más tradicionales de la ciudad.
+En la planta baja hay un auténtico mercado húmedo: pescaderos que vocean junto a cubos de camarones, vendedores de especias con sacos de guindilla seca y comino. El complejo también tiene puestos que venden batik y songket. En el piso superior hay un centro de puestos de comida que sirve algunos de los platos malayos e indonesios más tradicionales de la ciudad.
 
 Quienes lo descubren lo valoran muy bien, y sigue manteniéndose gratamente al margen del radar turístico si se compara con los mercados más orientados a los visitantes de Singapur.
 
@@ -41,11 +41,11 @@ Conviene llegar con hambre, porque el centro de comida del piso de arriba es el 
 - Puestos de **kueh** que venden coloridos bocadillos de arroz glutinoso por unidad
 - **Durián** fresco de temporada, de vendedores justo en el exterior
 
-En la planta baja, merece la pena recorrer con calma las secciones de telas y especias aunque no se vaya a comprar nada: los colores y los aromas por sí solos ofrecen una experiencia sensorial que no se encuentra en un centro comercial.
+Merece la pena recorrer con calma los puestos de telas y especias aunque no se vaya a comprar nada: los colores y los aromas por sí solos ofrecen una experiencia sensorial que no se encuentra en un centro comercial.
 
 ## Cómo llegar
 
-El mercado está justo al lado de la estación de MRT Paya Lebar, a poca distancia a pie de la Salida E o del centro comercial conectado Paya Lebar Quarter.
+El mercado está a poca distancia a pie de la estación de MRT Paya Lebar y del centro comercial conectado Paya Lebar Quarter.
 
 Si se viene desde Dempsey Hill, hay que contar con el trayecto de un extremo a otro de la ciudad: un taxi o un servicio de transporte privado resulta más directo que el transporte público cuando el tiempo apremia. Muchos visitantes aprovechan para pasear por el vecindario de Geylang Serai, incluidos el antiguo emplazamiento de Malay Village, muy cerca, y el Wisma Geylang Serai.
 

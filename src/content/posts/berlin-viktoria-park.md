@@ -72,34 +72,18 @@ quickAnswer: >-
   with a walk through the Bergmannkiez below.
 faq:
   - q: When is the quietest time to visit Viktoria Park?
-    a: >-
-      BestTime's typical-traffic forecast puts the calmest periods at 7am–8am on
-      weekdays and 7am–9am on weekends. Try not to come between 12pm and 9pm on
-      weekends, when the summit terrace and lawns are at their busiest.
+    a: BestTime's typical-traffic forecast puts the calmest periods at 7am–8am on weekdays and 7am–9am on weekends. Try not to come between 12pm and 9pm on weekends, when the summit terrace and lawns are at their busiest.
   - q: Is the Viktoria Park waterfall running all year?
-    a: >-
-      No. The cascade is artificial and pumped, so it runs in the warmer months
-      and is turned off in winter. For the best chance of seeing water, visit
-      between late spring and early autumn.
+    a: No. The cascade is artificial and pumped, so it runs from Maundy Thursday to mid or late October, 9am to 9pm, and is turned off in winter. For the best chance of seeing water, visit between late spring and early autumn.
   - q: How do I get to Viktoria Park by public transport?
-    a: >-
-      Take the U6 or U7 to Mehringdamm and walk west through the Bergmannkiez,
-      or the U6 to Platz der Luftbrücke for the summit side. From the S-Bahn,
-      get off at Yorckstraße and walk south along Großbeerenstraße.
+    a: Take the U6 or U7 to Mehringdamm and walk west along Kreuzbergstraße, or the U6 to Platz der Luftbrücke for the summit side. From the S-Bahn, get off at Yorckstraße, walk east along Yorckstraße, then south down Großbeerenstraße.
   - q: How long should I spend at Viktoria Park?
-    a: >-
-      One to two hours is enough to climb the waterfall path, see the Schinkel
-      monument and take in the view from the summit terrace. Add time if you
-      want to picnic or continue on to Bergmannstraße or Tempelhofer Feld.
+    a: One to two hours is enough to climb the waterfall path, see the Schinkel monument and take in the view from the summit terrace. Add time if you want to picnic or continue on to Bergmannstraße or Tempelhofer Feld.
   - q: What is the monument on top of the hill?
-    a: >-
-      It's Karl Friedrich Schinkel's cast-iron National Monument for the Wars of
-      Liberation, unveiled in 1821. It has twelve niches with allegorical
-      figures for battles against Napoleon, and the iron cross at the top gave
-      the Kreuzberg district its name.
+    a: It's Karl Friedrich Schinkel's cast-iron National Monument for the Wars of Liberation, unveiled in 1821. It has twelve niches with allegorical figures for battles against Napoleon, and the iron cross at the top gave the Kreuzberg district its name.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A hill that named a district
@@ -126,7 +110,7 @@ The terrace in front of the monument faces north. From the low wall the view run
 
 The waterfall is the park's showpiece, and it's artificial. Water is pumped up the hill and released over rocks designed to look like a mountain stream. The idea was a scrap of Silesian mountain scenery in the middle of the city.
 
-It runs in the warmer months and is switched off in winter. Outside the main season you may find a dry, mossy rock channel instead of a cascade. If the water matters to you, plan a visit between late spring and early autumn.
+It runs from Maundy Thursday to mid or late October, depending on the weather, from 9am to 9pm. Outside the main season you may find a dry, mossy rock channel instead of a cascade. If the water matters to you, plan a visit between late spring and early autumn.
 
 The best way to see it is from the bottom. Start at the pool on Kreuzbergstraße and climb the stepped path beside the falls. You'll stay close to the water all the way up to the summit. On the southern slope there's also a small vineyard, which is unusual to find inside a Berlin park.
 
@@ -156,9 +140,9 @@ In winter, if there's enough snow, the slopes turn into one of the inner city's 
 
 The park has entrances on several sides, so choose one based on how you're arriving.
 
-- **U6 or U7 to Mehringdamm:** a short walk west through the Bergmannkiez. This is the easiest route if you want to eat before or after.
+- **U6 or U7 to Mehringdamm:** a short walk west along Kreuzbergstraße. This is the easiest route if you want to eat in the Bergmannkiez, east of the station, before or after.
 - **U6 to Platz der Luftbrücke:** the closest stop to the summit side, near Tempelhof's old airport building.
-- **S-Bahn to Yorckstraße:** walk south down Großbeerenstraße and the monument stays in view the whole way. It's a good way to see the axis the summit view looks back along.
+- **S-Bahn to Yorckstraße:** walk east to Großbeerenstraße, then south down it with the monument in view. It's a good way to see the axis the summit view looks back along.
 
 For the full experience, enter at the waterfall pool on Kreuzbergstraße and walk uphill. Leave from the summit side towards Methfesselstraße or Dudenstraße.
 

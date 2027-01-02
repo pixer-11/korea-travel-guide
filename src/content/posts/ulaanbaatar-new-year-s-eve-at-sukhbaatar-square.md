@@ -40,7 +40,7 @@ faq:
 aiGenerated: true
 draft: false
 eventCheckedOn: '2026-12-23'
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## A stage, a statue and a midnight sky
@@ -57,7 +57,8 @@ Sukhbaatar Square sits at the centre of the city, just north of Peace Avenue (En
 
 - **North:** the Government Palace and the Chinggis Khaan monument
 - **East:** the salmon-pink State Opera and Ballet Theatre, and the Cultural Palace
-- **Southwest:** the Central Post Office and the glass sail of the Blue Sky Tower
+- **South:** the glass sail of the Blue Sky Tower
+- **Southwest:** the Central Post Office
 - **Northwest:** the National Museum of Mongolia, a short walk away
 
 Ulaanbaatar has no metro. Cars on Peace Avenue tend to jam on big nights, so visitors staying anywhere central usually walk to the square. Hotels on Peace Avenue and in the blocks around the State Department Store are within walking distance.

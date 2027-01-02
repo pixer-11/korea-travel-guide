@@ -1,11 +1,6 @@
 ---
 title: Chinatown in Incheon
-description: >-
-  Incheon's Chinatown sits right outside Incheon Station (Line 1, Exit 1) and is
-  best treated as a half-day trip: wander the red-lantern-lined slope of
-  Chinatown-ro, eat jajangmyeon (black bean noodles) at one of the old-school
-  Chinese restaurants, then walk up to Jayu (Freedom) Park and down to the Open
-  Port modern history streets and Wangbimarosugil mural alley.
+description: 'Incheon''s Chinatown sits right outside Incheon Station (Line 1, Exit 1) and is best treated as a half-day trip: wander the red-lantern-lined slope of Chinatown-ro, eat jajangmyeon (black bean noodles) at one of the old-school Chinese restaurants, then walk up to Jayu (Freedom) Park and down to the Open Port modern history streets.'
 region: Incheon
 country: South Korea
 category: hidden-gem
@@ -44,7 +39,7 @@ place:
 tags:
   - incheon
   - Chinatown
-quickAnswer: 'Incheon''s Chinatown sits right outside Incheon Station (Line 1, Exit 1) and is best treated as a half-day trip: wander the red-lantern-lined slope of Chinatown-ro, eat jajangmyeon (black bean noodles) at one of the old-school Chinese restaurants, then walk up to Jayu (Freedom) Park and down to the Open Port modern history streets and Wangbimarosugil mural alley. Go on a weekday afternoon to avoid tour-group crowds, and budget 3-4 hours including a meal, plus extra time for the Open Port history district.'
+quickAnswer: 'Incheon''s Chinatown sits right outside Incheon Station (Line 1, Exit 1) and is best treated as a half-day trip: wander the red-lantern-lined slope of Chinatown-ro, eat jajangmyeon (black bean noodles) at one of the old-school Chinese restaurants, then walk up to Jayu (Freedom) Park and down to the Open Port modern history streets. Go on a weekday afternoon to avoid tour-group crowds, and budget 3-4 hours including a meal, plus extra time for the Open Port history district.'
 faq:
   - q: How do I get to Incheon Chinatown from Seoul?
     a: Take Subway Line 1 to Incheon Station (the last stop) and exit through Exit 1, which leads directly to the Chinatown gate. From central Seoul it takes about 60-75 minutes.
@@ -58,7 +53,7 @@ faq:
     a: Weekday afternoons are quieter than weekends, and spring or autumn make the uphill walk to Jayu Park more comfortable than summer's heat.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -66,7 +61,7 @@ Incheon's Chinatown is the oldest and largest Chinese enclave in Korea, establis
 
 ## Getting there
 
-Take Seoul Subway Line 1 (the line runs from Seoul all the way out to Incheon) to Incheon Station, the terminus. Exit 1 puts you directly at the ornate Chinatown gate (Jung-guk-ji Ilbeon paepangmun), the neighborhood's main entrance arch. From Seoul Station or City Hall, expect roughly 60-75 minutes on the train, so this pairs best with an early start or an Incheon-focused day rather than as an add-on to a packed Seoul itinerary.
+Take Seoul Subway Line 1 (the line runs from Seoul all the way out to Incheon) to Incheon Station, the terminus. Exit 1 puts you directly at the ornate Chinatown gate, the neighborhood's main entrance arch. From Seoul Station or City Hall, expect roughly 60-75 minutes on the train, so this pairs best with an early start or an Incheon-focused day rather than as an add-on to a packed Seoul itinerary.
 
 There's no need for a taxi once you arrive. The whole district is walkable, though the main street climbs a noticeable hill.
 
@@ -86,6 +81,6 @@ Weekday afternoons are noticeably quieter than weekends, when domestic tour buse
 
 ## Nearby and practical tips
 
-Combine the visit with nearby Songdo Central Park or the Incheon Art Platform if staying longer in the area, though these require additional transit. Cash is still useful at smaller souvenir stalls, and note that not every restaurant on the main strip takes card for small purchases. Confirm current opening hours for the Jajangmyeon Museum before visiting, as museum hours in Korea often shift seasonally.
+If you are staying longer, add the Incheon Art Platform, about five minutes' walk from Incheon Station, or Songdo Central Park, which needs a ride. Cash is still useful at smaller souvenir stalls, and note that not every restaurant on the main strip takes card for small purchases. Confirm current opening hours for the Jajangmyeon Museum before visiting, as museum hours in Korea often shift seasonally.
 
 Finally, don't expect an English-heavy experience inside every restaurant. Menus with pictures are common, which makes ordering jajangmyeon or tangsuyuk easy even without Korean or Chinese.

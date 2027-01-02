@@ -16,41 +16,34 @@ heroImage:
     y: 45
 gallery: []
 place:
-  id: "ChIJh5R3ZRcRTLwRNssaqDotfGs"
-  name: "Laguna Esmeralda"
-  address: "Ushuaia, Tierra del Fuego Province, Argentina"
+  id: ChIJh5R3ZRcRTLwRNssaqDotfGs
+  name: Laguna Esmeralda
+  address: Ushuaia, Tierra del Fuego Province, Argentina
   rating: 4.9
   userRatingsTotal: 5268
-  googleMapsUrl: "https://maps.google.com/?cid=7745115189122091830&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=7745115189122091830&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -54.692373599999996
   lng: -68.12969009999999
-  openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - "ushuaia"
   - "park"
-quickAnswer: "Laguna Esmeralda is a glacial lake in the Tierra Mayor valley, roughly 20 km northeast of Ushuaia along Ruta Nacional 3. You reach it on a muddy, mostly gentle trail through beech forest and peat bog, about 9–10 km return. Allow 3–5 hours, wear waterproof boots, and start early to stay ahead of the shuttle crowds."
+quickAnswer: 'Laguna Esmeralda is a glacial lake in the Tierra Mayor valley, roughly 20 km northeast of Ushuaia along Ruta Nacional 3. You reach it on a muddy, mostly gentle trail through beech forest and peat bog, about 8.6 km return. Allow 3–5 hours, wear waterproof boots, and start early: do not enter the trail after 3pm in spring and summer, or after noon in autumn and winter.'
 faq:
-  - q: "How do I get to Laguna Esmeralda from Ushuaia?"
-    a: "The trailhead is beside Ruta Nacional 3, roughly 20 km northeast of Ushuaia in the Tierra Mayor valley. Minibus shuttles from the city centre drop hikers there and collect them later. You can also take a taxi or remís (agree a pickup time first) or drive and park at the roadside."
-  - q: "How long does the Laguna Esmeralda hike take?"
-    a: "It is roughly 4.5 km each way, so about 9–10 km return. Most people take 3–5 hours in total, including time at the lake. Deep mud in the peat bog section can slow you down."
-  - q: "Is the trail difficult?"
-    a: "The climb is modest and has no technical sections. The main challenge is the mud: the middle stretch crosses peat bog that is usually wet. Waterproof boots and gaiters make a big difference."
-  - q: "Can I visit Laguna Esmeralda in winter?"
-    a: "Yes. From roughly June to September the trail is under snow, and many people go on snowshoes, often with a guide. Days are short, so start early, and check trail conditions with the tourist office or an agency before going."
-  - q: "When should I go to avoid crowds?"
-    a: "Shuttles from the city tend to arrive mid-morning, so starting earlier by car or taxi usually puts you at the lake ahead of the main wave. Midsummer weekends are the busiest."
+  - q: How do I get to Laguna Esmeralda from Ushuaia?
+    a: The trailhead is beside Ruta Nacional 3, roughly 20 km northeast of Ushuaia in the Tierra Mayor valley. Minibus shuttles from the city centre drop hikers there and collect them later. You can also take a taxi or remís (agree a pickup time first) or drive and park at the roadside.
+  - q: How long does the Laguna Esmeralda hike take?
+    a: It is about 8.6 km there and back. Most people take 3–5 hours in total, including time at the lake. Deep mud in the peat bog section can slow you down.
+  - q: Is the trail difficult?
+    a: 'The climb is modest and has no technical sections. The main challenge is the mud: the middle stretch crosses peat bog that is usually wet. Waterproof boots and gaiters make a big difference.'
+  - q: Can I visit Laguna Esmeralda in winter?
+    a: Yes. From roughly June to September the trail is under snow, and many people go on snowshoes, often with a guide. Days are short, so start early, and check trail conditions with the tourist office or an agency before going.
+  - q: When should I go to avoid crowds?
+    a: Shuttles from the city tend to arrive mid-morning, so starting earlier by car or taxi usually puts you at the lake ahead of the main wave. Midsummer weekends are the busiest.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Where the colour comes from
@@ -81,7 +74,7 @@ Then the trees open into the valley floor. This is turba, peat bog, and it decid
 
 Look out for the beaver dams. North American beavers were brought to Tierra del Fuego in the 1940s for a fur trade that never took off. With no natural predators, they spread. Their dams have flooded parts of this valley, leaving grey standing dead trees in the water.
 
-The final section climbs a little over a moraine before the lake appears. Most people cover the roughly 4.5 km each way in 1.5–2.5 hours, depending on how bad the mud is.
+The final section climbs a little over a moraine before the lake appears. Most people cover the roughly 4.3 km each way in 1.5–2.5 hours, depending on how bad the mud is.
 
 ## Mud, wind and what to wear
 
@@ -98,7 +91,7 @@ Weather in the valley turns quickly, even in January. Pack layers that cope with
 
 In winter it becomes a different walk. From roughly June to September, snow covers the trail and the bog freezes. Many visitors go on snowshoes, often on a guided outing, and the lake itself may be partly or fully frozen.
 
-Daylight is short in midwinter, so the timing tightens up. It is an open natural area with no opening hours. Ushuaia's light changes enormously through the year, from long summer evenings to brief winter days. Plan to finish well before dark. Check the forecast and current trail conditions with the tourist office or an agency before you go.
+Daylight is short in midwinter, so the timing tightens up. It is an open natural area, but do not enter the trail after 3pm in spring and summer, or after noon in autumn and winter. Ushuaia's light changes enormously through the year, from long summer evenings to brief winter days. Plan to finish well before dark. Check the forecast and current trail conditions with the tourist office or an agency before you go.
 
 ## Sharing the trail at the lake
 
@@ -115,6 +108,6 @@ Shuttle drivers and small agencies often prefer cash in pesos, so ask how to pay
 
 ## Pushing on to the glacier
 
-Strong hikers sometimes continue past the lake. A steeper, rougher route climbs towards the Ojo del Albino glacier above. It involves loose rock, route-finding and, near the ice, real hazard. Most people who do it go with a local guide.
+Strong hikers sometimes continue past the lake. A steeper, rougher route climbs towards the Ojo del Albino glacier above. It involves loose rock, route-finding and, near the ice, real hazard. The provincial tourism office says to do it only with an authorised mountain guide.
 
 If you turn back at the lake, the descent is quicker. You still have to cross the bog a second time, though. Give yourself time to scrape your boots at the trailhead before getting back into anyone's vehicle.

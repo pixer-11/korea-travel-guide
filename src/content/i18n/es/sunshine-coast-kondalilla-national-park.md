@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: sunshine-coast-kondalilla-national-park
-srcHash: 'fd4bf8841353'
+srcHash: '85201b27286b'
 title: 'Parque Nacional Kondalilla: guía de viaje por la Sunshine Coast (4.7★)'
 description: En el interior de la Sunshine Coast, a pocos minutos de Montville, el Parque Nacional Kondalilla protege un bosque lluvioso en Flaxton. Con 4.7★ (1,747 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
-quickAnswer: El Parque Nacional Kondalilla (Kondalilla National Park) protege un bosque lluvioso en Flaxton, en el interior de la Sunshine Coast y a pocos minutos de Montville. Sus senderos llevan hasta las cataratas Kondalilla y a una poza y unas piscinas naturales del arroyo Skene (Skene Creek). Los fines de semana hay mucha gente de 8am a 8pm, así que, si puede, vaya entre semana. Para completar el circuito de las cataratas, cuente con dos o tres horas.
+quickAnswer: El Parque Nacional Kondalilla (Kondalilla National Park) protege un bosque lluvioso en Flaxton, en el interior de la Sunshine Coast y a pocos minutos de Montville. Sus senderos llevan hasta las cataratas Kondalilla y a una poza y unas piscinas naturales del arroyo Skene (Skene Creek). Los fines de semana hay mucha gente de 8am a 8pm, así que, si puede, vaya entre semana. Para completar el circuito de las cataratas, si está abierto, cuente con dos o tres horas; su parte baja se cerró en mayo de 2025.
 faq:
   - q: ¿Cuándo hay menos gente en el Parque Nacional Kondalilla?
     a: 'La previsión no señala ninguna franja tranquila en este parque. Lo que sí indica es que los fines de semana la mayor afluencia va de 8am a 8pm, de modo que sábados y domingos hay gente durante toda la jornada. Lo más recomendable es ir un día laborable fuera de las vacaciones escolares: será más fácil aparcar y encontrará las piscinas naturales más tranquilas.'
   - q: ¿Cuánto se tarda en recorrer el sendero de las cataratas Kondalilla?
-    a: El circuito de las cataratas Kondalilla tiene unos 4.7 km. Se baja por escalones con mucha pendiente y luego hay que volver a subirlos. Cuente con dos o tres horas. Si busca algo más corto, tiene el sendero de las piscinas naturales (unos 2.1 km ida y vuelta) y el circuito de Picnic Creek (unos 1.7 km).
+    a: El circuito de las cataratas Kondalilla tiene unos 4.7 km. Se baja por escalones con mucha pendiente y luego hay que volver a subirlos. Cuente con dos o tres horas. La parte baja se cerró en mayo de 2025 por daños de inundaciones, así que consulte la página de alertas del parque antes de ir. Si busca algo más corto, tiene el sendero de las piscinas naturales (unos 2.1 km ida y vuelta) y el circuito de Picnic Creek (unos 1.7 km).
   - q: ¿Se puede nadar en las cataratas Kondalilla?
     a: Sí, aunque solo en la poza señalizada y en las piscinas naturales del arroyo Skene, por encima de la caída. No se acerque al borde, no salte ni se tire de cabeza, y lea los carteles del inicio del sendero. Los guardas colocan allí avisos cuando no conviene bañarse por la calidad del agua o por el estado del arroyo.
   - q: ¿Dónde se aparca para visitar el Parque Nacional Kondalilla?
@@ -32,9 +32,9 @@ Los tres senderos principales salen de la misma zona de uso diurno, así que pue
 
 - **Circuito de Picnic Creek**: un breve paseo circular de unos 1.7 km por el bosque lluvioso. Es ideal para familias y para quien quiera ver el bosque sin afrontar la gran bajada.
 - **Sendero de las piscinas naturales**: unos 2.1 km ida y vuelta hasta las pozas situadas por encima de las cataratas. Ofrece la poza de baño y el paisaje del arroyo con muchos menos escalones.
-- **Circuito de las cataratas Kondalilla**: unos 4.7 km que descienden hasta el pie de las cataratas y vuelven a subir. Cuente con dos o tres horas.
+- **Circuito de las cataratas Kondalilla**: unos 4.7 km que descienden hasta el pie de las cataratas y vuelven a subir. Cuente con dos o tres horas. Los daños por inundaciones cerraron la parte baja de este circuito en mayo de 2025, así que antes de salir consulte la página de alertas de parques (park alerts) de Queensland Parks para ver si ha reabierto.
 
-El circuito de las cataratas es el que atrae a casi todo el mundo, y cuesta más de lo que parece en el mapa. Casi toda la bajada se hace por escalones de piedra y madera, y a la vuelta hay que subirlos todos de nuevo. Lleve agua aunque el día sea fresco. Si ha llovido, mírese los tobillos cada vez que se detenga por si hay sanguijuelas.
+El circuito completo de las cataratas es el que atrae a casi todo el mundo, y cuesta más de lo que parece en el mapa. Casi toda la bajada se hace por escalones de piedra y madera, y a la vuelta hay que subirlos todos de nuevo. Lleve agua aunque el día sea fresco. Si ha llovido, mírese los tobillos cada vez que se detenga por si hay sanguijuelas.
 
 Por el parque pasa además la Sunshine Coast Hinterland Great Walk, cuyas balizas verán por el camino quienes solo vengan a pasar el día.
 
@@ -68,7 +68,7 @@ Los habituales siguen algunas costumbres:
 - **Ceda el paso en las escaleras.** Quien sube se esfuerza más, así que apártese para dejarle pasar en los tramos estrechos.
 - **Deje el dron en casa.** Para volar en los parques nacionales suele hacer falta un permiso.
 
-No hay barrera ni taquilla, y el parque está abierto a cualquier hora. Aun así, conviene hacer la excursión con luz natural. Bajo la espesura del bosque oscurece pronto, y el pie de las cataratas no es el mejor sitio para andar alumbrándose con la linterna del móvil.
+No hay barrera ni taquilla, y el parque está abierto a cualquier hora. Aun así, conviene hacer la excursión con luz natural. Bajo la espesura del bosque oscurece pronto, y los escalones no son el mejor sitio para andar alumbrándose con la linterna del móvil.
 
 ## Kondalilla, Montville y Maleny en un mismo día
 

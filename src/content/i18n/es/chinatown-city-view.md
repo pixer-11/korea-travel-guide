@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chinatown-city-view
-srcHash: '17f025d9837d'
+srcHash: 'c60793d03f72'
 title: 'City View: guía de viaje de Chinatown'
 description: City View es un mirador gratuito junto al agua situado en Customs House, 70 Collyer Quay, en el distrito financiero de Singapur, cerca de Chinatown, justo frente a Marina Bay Sands, al otro lado de la bahía.
 quickAnswer: City View es un mirador gratuito junto al agua situado en Customs House, 70 Collyer Quay, en el distrito financiero de Singapur, cerca de Chinatown, justo frente a Marina Bay Sands, al otro lado de la bahía. Está abierto a todas horas. Lo ideal es venir de noche para contemplar el perfil urbano y Spectra, el espectáculo de luz y agua que se celebra al otro lado de la bahía (consulte los horarios en la web oficial de Marina Bay Sands). Después, a 10 minutos a pie tierra adentro, Lau Pa Sat es una buena opción para cenar.
@@ -55,7 +55,7 @@ Los horarios varían, de modo que conviene consultar la web de Marina Bay Sands 
 
 City View es un paseo marítimo al aire libre, por lo que resulta fácil acercarse a cualquier hora. Cada momento del día ofrece una vista distinta.
 
-- **Por la mañana:** con el sol a la espalda, las torres de la orilla opuesta reciben la luz de frente. Por el muelle desfilan los oficinistas camino de Raffles Place.
+- **Por la mañana:** el sol sale por detrás de Marina Bay Sands, así que se mira a contraluz y las torres se recortan en silueta. Por el muelle desfilan los oficinistas camino de Raffles Place.
 - **A mediodía:** es el peor momento por el calor y el reflejo del sol en el agua. El paseo, muy despejado, apenas ofrece sombra.
 - **Del atardecer al anochecer:** el cielo se oscurece tras Marina Bay Sands mientras se encienden las luces de los edificios. Es la transición que buscan los fotógrafos.
 - **A altas horas de la noche:** la bahía se queda en calma y el perfil urbano sigue iluminado cuando el gentío ya se ha marchado.

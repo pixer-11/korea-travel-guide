@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: fukuoka-ichiran-original-shop-and-headquarters
-srcHash: 'd7687ba1ece4'
+srcHash: '00bc6797c047'
 title: 'ICHIRAN, tienda original y sede central: dónde comer en Fukuoka'
-description: En el 5-3-2 de Nakasu, dentro del distrito de Hakata de Fukuoka, se encuentra ICHIRAN, tienda original y sede central de esta cadena de ramen tonkotsu, abierta las 24 horas del día. 4.2★ (13,776 reseñas). Opiniones de los visitantes, horarios y consejos.
-quickAnswer: En el 5-3-2 de Nakasu, dentro del distrito de Hakata de Fukuoka, se encuentra ICHIRAN, tienda original y sede central de esta cadena de ramen tonkotsu, que abre las 24 horas del día. El momento más tranquilo es de 7am–8am, cualquier día de la semana. Conviene no llegar los fines de semana de 6pm–11pm, cuando la cola alcanza su máxima longitud.
+description: En el 5-3-2 de Nakasu, dentro del distrito de Hakata de Fukuoka, se encuentra ICHIRAN, tienda principal y sede central de esta cadena de ramen tonkotsu, abierta las 24 horas del día. 4.2★ (13,776 reseñas). Opiniones de los visitantes, horarios y consejos.
+quickAnswer: En el 5-3-2 de Nakasu, dentro del distrito de Hakata de Fukuoka, se encuentra ICHIRAN, tienda principal y sede central de esta cadena de ramen tonkotsu, que abre las 24 horas del día. El momento más tranquilo es de 7am–8am, cualquier día de la semana. Conviene no llegar los fines de semana de 6pm–11pm, cuando la cola alcanza su máxima longitud.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la sede de ICHIRAN en Nakasu?
     a: Cualquier día de la semana, entre las 7am–8am hay mucha más calma. Los fines de semana, de 6pm–11pm, se forman las colas más largas, así que es mejor evitar esa franja.
   - q: ¿Cuál es el horario de apertura?
-    a: El local abre las 24 horas del día, todos los días de la semana. Se puede tomar un cuenco tanto de madrugada como a primera hora de la mañana.
+    a: El local abre las 24 horas del día, todos los días de la semana. Se puede tomar un cuenco tanto de madrugada como a primera hora de la mañana. Entre las 10pm y las 6am pueden no admitir a menores de edad.
   - q: ¿Cómo se pide si no se habla japonés?
     a: Primero se compra un tique en la máquina situada junto a la entrada y después se rellena la hoja de pedido, que suele estar impresa también en inglés. En ella se marcan con un círculo las preferencias de intensidad del sabor, untuosidad, ajo, cebolleta, chashu, nivel de picante y textura de los fideos.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
@@ -18,9 +18,9 @@ faq:
     a: A poca distancia se encuentran los puestos callejeros de comida (yatai) a orillas del río en Nakasu, el complejo Canal City Hakata y el santuario Kushida. La estación de metro más cercana es Nakasu-Kawabata.
 ---
 
-El río Naka divide en dos el centro de Fukuoka, y entre sus dos brazos se extiende Nakasu, una isla alargada cubierta de neón. Allí, en el 5-3-2 de Nakasu, tiene Ichiran su tienda original y su sede central. Lo que se sirve es tonkotsu, el ramen de caldo de hueso de cerdo que identifica a Hakata, y puede pedirse a cualquier hora, cualquier día de la semana.
+El río Naka divide en dos el centro de Fukuoka, y entre sus dos brazos se extiende Nakasu, una isla alargada cubierta de neón. Allí, en el 5-3-2 de Nakasu, tiene Ichiran su local principal, en las dos primeras plantas del edificio de su sede central. Lo que se sirve es tonkotsu, el ramen de caldo de hueso de cerdo que identifica a Hakata, y puede pedirse a cualquier hora, cualquier día de la semana.
 
-Se trata de un local de cadena con muchísima afluencia. La gente acude porque en esta dirección nació la marca, y además en la misma ciudad de la que procede su estilo de ramen.
+Se trata de un local de cadena con muchísima afluencia. Ichiran se fundó en 1960 y abrió este local en octubre de 1999. La gente acude porque es el buque insignia de la empresa, en la misma ciudad de la que procede su estilo de ramen.
 
 ## Un cuenco a su medida
 
@@ -28,7 +28,7 @@ En Ichiran solo hay un estilo de ramen. El caldo es un tonkotsu turbio que se cu
 
 La fama de la cadena se debe sobre todo a su salsa roja picante, que se coloca en el centro del cuenco como si fuera un islote. A medida que se come, se va incorporando al caldo, y el sabor pasa de suave y porcino a francamente picante.
 
-Otra seña de identidad de Ichiran son sus estrechos cubículos individuales, cerrados por delante con estores de bambú que dan a la cocina. El personal entrega el cuenco por la abertura, de modo que se come casi sin ver a nadie. Quien va solo suele encontrarlo relajante. Los grupos, en cambio, deben contar con sentarse en fila y no frente a frente.
+Otra seña de identidad de Ichiran son sus estrechos cubículos individuales, cerrados por delante con estores de bambú que dan a la cocina. Los 40 asientos de este local son así: 14 en la planta baja y 26 en la de arriba. El personal entrega el cuenco por la abertura, de modo que se come casi sin ver a nadie. Quien va solo suele encontrarlo relajante. Los grupos, en cambio, deben contar con sentarse en fila y no frente a frente.
 
 ## Cómo leer la hoja de pedido
 
@@ -46,7 +46,7 @@ Para un primer cuenco en Ichiran, lo más sensato es marcar en cada línea la op
 
 ## Tiques, papeletas y la costumbre del kaedama
 
-Se paga antes de sentarse. Cerca de la entrada hay una máquina expendedora de tiques: se introduce el dinero, se pulsan los botones del ramen y de los extras que se deseen, y el tique se entrega junto con la hoja de pedido. En estas máquinas el efectivo funciona sin problemas, así que es mejor llevar billetes de yenes a mano que confiar en la tarjeta.
+Se paga antes de sentarse. Cerca de la entrada hay una máquina expendedora de tiques: se introduce el dinero, se pulsan los botones del ramen y de los extras que se deseen, y el tique se entrega junto con la hoja de pedido. La máquina admite efectivo, tarjetas de transporte IC y las tarjetas de crédito habituales, entre ellas Visa, Mastercard, JCB y American Express.
 
 El truco de Hakata es el **kaedama**, una ración adicional solo de fideos. Cuando se terminan los fideos, se conserva el caldo y se pide otra porción. En Ichiran basta con una papeleta o un botón desde el propio asiento, sin necesidad de decir palabra.
 
@@ -54,13 +54,13 @@ En Japón no se deja propina, y aquí tampoco. Sorber los fideos es normal y has
 
 ## Cuándo ir a una barra que nunca cierra
 
-Las puertas no se cierran nunca, así que lo único que hay que planificar es la afluencia. El momento más tranquilo es de 7am–8am, cualquier día de la semana; a esa hora, un cuenco de tonkotsu resulta un desayuno muy propio de Fukuoka y a menudo la mitad de los asientos están vacíos.
+El local abre a todas horas, salvo unas pocas horas de mantenimiento de vez en cuando, que Ichiran anuncia en su web. Entre las 10pm y las 6am pueden no admitir a menores de edad. Por lo demás, lo único que hay que planificar es la afluencia. El momento más tranquilo es de 7am–8am, cualquier día de la semana; a esa hora, un cuenco de tonkotsu resulta un desayuno muy propio de Fukuoka y a menudo la mitad de los asientos están vacíos.
 
 Los fines de semana de 6pm–11pm es mejor no acercarse. En esa franja coinciden los que van a cenar con el público de los bares de Nakasu, y la cola se alarga al máximo. Si una noche de fin de semana es la única oportunidad, habrá que esperar, porque no existe sistema de reservas para evitarlo. Como la mayoría tarda 20–30 minutos entre sentarse y levantarse, casi todo el tiempo se va en la cola.
 
 ## Cómo llegar al local de Nakasu
 
-La estación de metro más cercana es Nakasu-Kawabata, que da servicio a los bares del barrio, al teatro Hakataza y a la galería comercial cubierta de Kawabata. El local está en la cuadrícula de calles de la propia isla de Nakasu, por lo que conviene introducir la dirección completa (5-chōme-3-2 Nakasu) en la aplicación de mapas. Desde la calle se reconoce por los carteles rojos y negros de Ichiran.
+La estación de metro más cercana es Nakasu-Kawabata; desde la salida 2 se tarda alrededor de un minuto a pie. La misma estación da servicio a los bares del barrio, al teatro Hakataza y a la galería comercial cubierta de Kawabata. El local está en la cuadrícula de calles de la propia isla de Nakasu, por lo que conviene introducir la dirección completa (5-chōme-3-2 Nakasu) en la aplicación de mapas. Desde la calle se reconoce por los carteles rojos y negros de Ichiran.
 
 La estación de Hakata queda a un breve trayecto en taxi o en metro, así que resulta fácil hacer una parada aquí antes o después de tomar un Shinkansen.
 

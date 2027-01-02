@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mendoza-museo-de-ciencias-naturales-y-antropologicas-juan-cornelio-moyano
-srcHash: '1a6a07d29dcb'
+srcHash: '313251a369ad'
 title: 'Museo de Ciencias Naturales y Antropológicas Juan Cornelio Moyano: guía de viaje de Mendoza'
 description: Valorado con 4.6★ en 6,863 reseñas, el Museo de Ciencias Naturales y Antropológicas Juan Cornelio Moyano se encuentra en la Av. las Tipas. Opiniones de los visitantes, horarios y consejos.
 quickAnswer: En el extremo oeste del centro de Mendoza, dentro del Parque General San Martín, el Museo de Ciencias Naturales y Antropológicas Juan Cornelio Moyano ocupa un edificio de la Av. las Tipas junto al lago del parque. Abre de martes a sábado de 9am–7pm y los domingos de 2–7pm. Los lunes permanece cerrado. Calcule entre 1.5–2 horas de visita y, al salir, siga a pie hasta el Rosedal o suba al Cerro de la Gloria.
@@ -36,7 +36,7 @@ Casi todos los carteles están en español. Si no domina el idioma, lo más prá
 
 ## Cómo llegar a la Av. las Tipas
 
-Desde la Plaza Independencia hay unos 3–4 km en dirección oeste hasta el museo, que queda más allá de los Portones del Parque, la vistosa entrada de hierro forjado. Hay varias formas de llegar:
+Desde la Plaza Independencia hay unos 3–4 km en dirección oeste hasta el museo, que queda más allá de los Portones del Parque, la vistosa entrada de hierro fundido. Hay varias formas de llegar:
 
 - **Taxi o aplicación de transporte:** la opción más sencilla. Pida que lo lleven a "el Museo Moyano, en el Parque, al lado del lago".
 - **Bicicleta:** Mendoza es llana y el parque está atravesado por ciclovías.

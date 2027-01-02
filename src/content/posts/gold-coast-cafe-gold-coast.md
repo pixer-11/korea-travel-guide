@@ -5,11 +5,6 @@ country: Australia
 region: Gold Coast
 category: trendy
 pubDate: '2026-09-29T14:17:21.525Z'
-gallery:
-  - url: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Blue-faced_honeyeaters_enjoy_cakes_in_a_cafe%2C_Gold_Coast%2C_2025%2C_02.jpg/3840px-Blue-faced_honeyeaters_enjoy_cakes_in_a_cafe%2C_Gold_Coast%2C_2025%2C_02.jpg
-    credit: 'Photo: Chris Olszewski / Wikimedia Commons (CC BY-SA 4.0)'
-    license: wikimedia
-    source: https://commons.wikimedia.org/wiki/File:Blue-faced_honeyeaters_enjoy_cakes_in_a_cafe,_Gold_Coast,_2025,_02.jpg
 place:
   id: ChIJzYO5rcgPkWsRmSmJ5Mv-T3k
   name: Cafe Gold Coast

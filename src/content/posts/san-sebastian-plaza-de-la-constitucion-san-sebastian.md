@@ -71,7 +71,7 @@ faq:
       buses stop on the Boulevard, about two minutes away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Numbers above the windows
@@ -82,7 +82,7 @@ The square you're standing in is a rebuild. Allied troops burned most of the Old
 
 ## The building with the clock
 
-The facade at the head of the square has a clock and is the former town hall. The council later moved to the old casino building beside Alderdi Eder gardens, and this building now houses a municipal library. You can't miss it, because it's the only frontage that breaks the repeating line of balconies.
+The facade at the head of the square has a clock and is the former town hall. The council later moved to the old casino building beside Alderdi Eder gardens. The building on the square was the municipal library from 1951 to 2000 and later took in offices of the city's culture department. You can't miss it, because it's the only frontage that breaks the repeating line of balconies.
 
 The ground floor is all arcade. That makes the square useful in Basque coastal weather: you can walk its whole perimeter under cover, and many of the arches lead straight into pintxo bars.
 

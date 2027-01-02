@@ -71,7 +71,7 @@ There is no correct route, but the streets have different personalities. A loose
 - **Baldwin Street:** the older food trade, with fish, cheese and grocers among the storefronts.
 - **Nassau Street:** a cross street linking the others, easy to drift along between stops.
 
-Bellevue Square Park, at the western side of the market, is where people sit down with whatever they just bought. Look for the bronze statue of actor Al Waxman on a bench there. He grew up in the neighbourhood.
+Bellevue Square Park, at the western side of the market, is where people sit down with whatever they just bought. Look for the life-size bronze statue of actor Al Waxman there. He grew up in the neighbourhood.
 
 ## Pedestrian Sundays on the market streets
 

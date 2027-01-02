@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: pamukkale-hierapolis-archaeological-museum
-srcHash: 'f54ec6d2d5be'
+srcHash: '357f5497613a'
 title: 'Museo Arqueológico de Hierápolis: Guía de viaje de Pamukkale'
-description: El Museo Arqueológico de Hierápolis se encuentra dentro de las antiguas termas romanas (thermae), justo al norte de las terrazas de travertino, y merece 45-60 minutos de tu visita, ya sea de camino a las ruinas o de vuelta.
-quickAnswer: El Museo Arqueológico de Hierápolis se encuentra dentro de las antiguas termas romanas (thermae), justo al norte de las terrazas de travertino, y merece 45-60 minutos de tu visita, ya sea de camino a las ruinas o de vuelta. Alberga sarcófagos, estatuas y hallazgos menores de Hierápolis y de la cercana Laodicea, y como la mayoría de los visitantes pasa de largo hacia las terrazas, se mantiene notablemente más tranquilo que el yacimiento exterior. Ve a primera hora o a media tarde, combínalo con el teatro y la necrópolis de Hierápolis y conserva tu entrada del yacimiento, ya que el museo no cobra entrada aparte. Abre todos los días a las 8:00 y cierra a las 20:00 de mayo a septiembre y a las 17:30 en invierno.
+description: El Museo Arqueológico de Hierápolis se encuentra dentro de las antiguas termas romanas (thermae), junto a las terrazas de travertino, y merece 45-60 minutos de tu visita, ya sea de camino a las ruinas o de vuelta.
+quickAnswer: El Museo Arqueológico de Hierápolis se encuentra dentro de las antiguas termas romanas (thermae), junto a las terrazas de travertino, y merece 45-60 minutos de tu visita, ya sea de camino a las ruinas o de vuelta. Alberga sarcófagos, estatuas y hallazgos menores de Hierápolis y de la cercana Laodicea, y como la mayoría de los visitantes pasa de largo hacia las terrazas, se mantiene notablemente más tranquilo que el yacimiento exterior. Ve a primera hora o a media tarde, combínalo con el teatro y la necrópolis de Hierápolis y, si quieres ver el museo, elige la entrada combinada con Laodicea, ya que la entrada básica del yacimiento no lo menciona. Abre todos los días a las 8:00 y cierra a las 20:00 de mayo a septiembre; en invierno cierra a última hora de la tarde.
 faq:
   - q: ¿Está incluido el museo en la entrada de Hierápolis-Pamukkale?
-    a: Sí. El museo se encuentra dentro del recinto de pago del yacimiento de Hierápolis-Pamukkale y no cobra entrada aparte.
+    a: No figura en la entrada básica, que es para las ruinas y los travertinos. La entrada combinada añade el Museo Arqueológico y Laodicea.
   - q: ¿Cuánto tiempo debería reservar para la visita?
     a: Unos 45 minutos para una visita rápida, hasta 90 minutos si quieres leer las inscripciones y observar con detalle los sarcófagos y las esculturas.
   - q: ¿Dónde se encuentra exactamente el museo dentro del yacimiento?
-    a: Está ubicado en el antiguo edificio de las termas romanas (thermae), aproximadamente en el centro de las ruinas de Hierápolis, cerca del teatro y no lejos de la Piscina Antigua (Antique Pool), en Sümer Mahallesi, 2259. Sokak No:12, en Pamukkale/Denizli.
+    a: Está ubicado en el antiguo edificio de las termas romanas (thermae), en el suroeste de las ruinas de Hierápolis, junto a los travertinos, cerca del teatro y no lejos de la Piscina Antigua (Antique Pool), en Sümer Mahallesi, 2259. Sokak No:12, en Pamukkale/Denizli.
   - q: ¿Cuál es el mejor momento para visitarlo y evitar las multitudes?
     a: 'A primera hora de la mañana, justo después de la apertura, o a última hora de la tarde antes del cierre: el museo ya es más tranquilo que las terrazas porque la mayoría de los visitantes lo pasa por alto, y en esas franjas horarias es cuando menos gente hay.'
   - q: ¿Qué se puede visitar cerca después?
@@ -26,25 +26,25 @@ Sales del resplandor exterior y entras en salas que todavía conservan el esquel
 
 ## Qué hay realmente dentro
 
-El museo está organizado en varias salas diferenciadas en lugar de un único pasillo largo. Una gran galería está dedicada a los sarcófagos y relieves funerarios procedentes de la necrópolis de Hierápolis —uno de los mayores cementerios antiguos de Anatolia—, tallados con guirnaldas, bustos retrato e inscripciones funerarias todavía lo bastante nítidas como para leer las letras. Otra sala alberga esculturas de mármol: dioses, emperadores, atletas, algunos sin cabeza o sin brazos, lo que hace apreciar todavía más el trabajo de restauración e imaginación que supone reconstruir estas figuras.
+El museo está organizado en varias salas diferenciadas en lugar de un único pasillo largo. Una gran galería está dedicada a los sarcófagos y relieves procedentes de Hierápolis, Laodicea y otros yacimientos antiguos, con guirnaldas talladas, bustos retrato e inscripciones funerarias todavía lo bastante nítidas como para leer las letras. Otra sala alberga esculturas de mármol: dioses, emperadores, atletas, algunos sin cabeza o sin brazos, lo que hace apreciar todavía más el trabajo de restauración e imaginación que supone reconstruir estas figuras.
 
 Una galería más pequeña está dedicada a objetos cotidianos y votivos —monedas, joyas, cristalería, figurillas de terracota— y a piezas traídas de Laodicea y Colosas, las otras ciudades antiguas del valle del Licos. No te pierdas tampoco los relieves del teatro: aquí se exhiben fragmentos de la decoración del escenario del teatro de Hierápolis, en lugar de dejarlos expuestos a la intemperie en el yacimiento.
 
 ## Cómo llegar y cuándo planificar la visita
 
-El museo se encuentra dentro del yacimiento arqueológico de Hierápolis-Pamukkale, a poca distancia a pie del teatro principal y no lejos de la Piscina Antigua (Antique Pool, la piscina con columnas sumergidas). La entrada más cercana es la puerta sur. Desde la puerta norte, en el lado de Karahayıt, hay que recorrer a pie toda la ciudad antigua. El museo está más o menos en el centro de la ciudad en ruinas, junto al antiguo complejo de baños-gimnasio.
+El museo se encuentra dentro del yacimiento arqueológico de Hierápolis-Pamukkale, a poca distancia a pie del teatro principal y no lejos de la Piscina Antigua (Antique Pool, la piscina con columnas sumergidas). La entrada más cercana es la puerta sur. Desde la puerta norte, en el lado de Karahayıt, hay que recorrer a pie toda la ciudad antigua. El museo está en el suroeste de la ciudad en ruinas, donde el yacimiento se abre a los travertinos.
 
-La mayoría de los visitantes hace primero las terrazas, sube caminando por las ruinas y luego pasa por el museo hacia el final, algo bastante lógico: para entonces los pies ya están cansados de la grava y el travertino, y las salas en sombra suponen un cambio de ritmo muy bienvenido. Cuenta con 45 minutos si vas con prisa, hasta 90 si te gusta leer todos los carteles y observar de cerca las tallas de los sarcófagos.
+El museo funciona bien como última parada: para entonces los pies ya están cansados de la grava y el travertino, y las salas en sombra suponen un cambio de ritmo muy bienvenido. Cuenta con 45 minutos si vas con prisa, hasta 90 si te gusta leer todos los carteles y observar de cerca las tallas de los sarcófagos.
 
 ## Cuándo ir
 
-Pamukkale se llena de calor y de gente desde media mañana hasta media tarde, especialmente en verano, cuando los autobuses turísticos procedentes de Denizli y de las localidades costeras convergen en el yacimiento. El museo, al estar cubierto y algo apartado del flujo principal de turistas hacia las terrazas, es uno de los rincones más tranquilos de todo el complejo: los viajeros lo valoran de forma consistentemente alta (4,6 estrellas sobre más de 1.200 reseñas), en parte porque nunca se siente tan abarrotado como las piscinas del exterior.
+Pamukkale se llena de calor y de gente desde media mañana hasta media tarde, especialmente en verano, cuando los autobuses turísticos procedentes de Denizli y de las localidades costeras convergen en el yacimiento. El museo, al estar cubierto, es uno de los rincones más tranquilos de todo el complejo: los viajeros lo valoran de forma consistentemente alta (4,6 estrellas sobre más de 1.200 reseñas), en parte porque nunca se siente tan abarrotado como las piscinas del exterior.
 
-El museo abre todos los días a las 8:00. De mayo a septiembre cierra a las 20:00 y en invierno a las 17:30, con el último acceso a las 17:00. Los momentos más tranquilos suelen ser a primera hora de la mañana o durante las dos últimas horas antes del cierre, cuando además la luz que entra por las antiguas ventanas del baño es mejor para hacer fotos.
+El museo abre todos los días a las 8:00. De mayo a septiembre cierra a las 20:00 y en invierno a última hora de la tarde, cuando conviene estar dentro bastante antes de las 17:00. Los momentos más tranquilos suelen ser a primera hora de la mañana o durante las dos últimas horas antes del cierre, cuando además la luz que entra por las antiguas ventanas del baño es mejor para hacer fotos.
 
 ## Cómo visitarlo como un local
 
-Aquí una sola entrada lo cubre todo. La compras en las puertas del yacimiento de Hierápolis-Pamukkale y el museo no cobra entrada aparte. En los museos turcos no se da propina.
+Las entradas se compran en las puertas del yacimiento de Hierápolis-Pamukkale. Para el museo, pide la entrada combinada, que también incluye Laodicea. En los museos turcos no se da propina.
 
 No hay sistema de reservas ni cola real de la que hablar, ya que las multitudes se concentran todas fuera, en las terrazas: esta es una de las partes del yacimiento a la que se puede entrar sin ninguna planificación previa. La etiqueta es sencilla: nada de fotos con flash cerca de las piezas de mármol más frágiles, y hablar en voz baja en la sala de los sarcófagos, que funciona tanto como remanso de tranquilidad para el personal del museo como para los visitantes.
 

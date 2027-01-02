@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: selcuk-ephesus-archaeological-site
-srcHash: '1738f4f086ac'
+srcHash: 'f1647d0848bf'
 title: 'Sitio Arqueológico de Éfeso: Guía de viaje de Selçuk (4,8★)'
 description: 'Éfeso es una de las ciudades antiguas mejor conservadas del Mediterráneo, y con 4,8 estrellas de casi 15.000 reseñas, no es ningún secreto: ve justo a las 8 de la mañana, a la apertura, o, en verano, después de las 16h para evitar la avalancha de autobuses turísticos.'
 quickAnswer: 'Éfeso es una de las ciudades antiguas mejor conservadas del Mediterráneo, y con 4,8 estrellas de casi 15.000 reseñas, no es ningún secreto: ve justo a las 8 de la mañana, a la apertura, o, en verano, después de las 16h para evitar la avalancha de autobuses turísticos. Calcula al menos dos o tres horas, entra por la puerta superior (Magnesia) y camina cuesta abajo hasta la Biblioteca de Celso y el Gran Teatro. Usa calzado adecuado; las calles de mármol son resbaladizas y casi no hay sombra.'
@@ -26,7 +26,7 @@ Esta fue en su día una ciudad portuaria romana de un cuarto de millón de habit
 
 ## Cómo llegar desde Selçuk
 
-Éfeso se encuentra a unos 3 km del centro de Selçuk, en la carretera hacia el pequeño pueblo del propio sitio, Efes Harabeleri. Un taxi desde Selçuk tarda diez minutos y cuesta poco.
+Éfeso se encuentra a unos 3 km del centro de Selçuk. Un taxi desde Selçuk tarda diez minutos y cuesta poco.
 
 Los minibuses dolmuş circulan desde el otogar de Selçuk hacia el sitio en temporada alta; pide al conductor que te deje en la puerta superior. Muchos viajeros también llegan en excursión de un día desde Kuşadası, a unos 20 minutos más al sur.
 
@@ -42,7 +42,7 @@ Puntos destacados a lo largo de la ruta principal:
 - **Biblioteca de Celso**: la foto de postal, mejor con la luz suave de la mañana o al final del día
 - **Calle de Curetes**: avenida principal empedrada en mármol, flanqueada por bases de estatuas y fachadas de tiendas
 - **Casas en Terraza**: entrada aparte, con techo cubierto, suelos de mosaico y salas con frescos de los efesios adinerados
-- **Templo de Adriano** y el **Odeón**, más arriba, cerca de la entrada
+- **Templo de Adriano**, en la calle de Curetes, y el **Odeón**, más arriba, cerca de la entrada superior
 
 Lleva agua: hay poca sombra una vez pasada la puerta de entrada, y el mármol bajo los pies refleja mucho calor en verano.
 
@@ -59,7 +59,7 @@ Resérvate un día completo en Selçuk si quieres ver las ruinas más estos luga
 Éfeso recibe un intenso flujo de cruceros y autobuses turísticos procedentes de Kuşadası, que llegan en oleadas durante la última parte de la mañana. Es un sitio muy popular: no esperes tenerlo para ti solo, pero puedes evitar lo peor.
 
 - **Ve a la apertura (8:00 AM) o, en verano, después de las 4:00 PM**: la luz es mejor para fotos y las multitudes disminuyen notablemente
-- **Compra las entradas en línea o mediante el sistema oficial e-Devlet/Müze Kart de Turquía** con antelación siempre que sea posible, para saltarte la fila de entrada
+- **Compra las entradas en línea con antelación** siempre que sea posible, para saltarte la fila de entrada (la tarjeta de museos MüzeKart no es para turistas extranjeros)
 - **Contrata un guía licenciado en la puerta** si quieres contexto histórico. Muchos locales lo hacen así en lugar de reservar con antelación, ya que los guías se agrupan en ambas entradas
 - **Lleva efectivo en billetes pequeños de lira** para el agua, las propinas del guía y el suplemento de las Casas en Terraza
 - **El error más común**: entrar por la Puerta Inferior y subir cuesta arriba con el calor del mediodía. Entra por arriba, sal por abajo.

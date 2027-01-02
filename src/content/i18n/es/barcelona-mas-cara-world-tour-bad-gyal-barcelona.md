@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barcelona-mas-cara-world-tour-bad-gyal-barcelona
-srcHash: '58fc8233c3f2'
+srcHash: '5589293b75ee'
 title: 'Más Cara World Tour - Bad Gyal (Barcelona): fechas, entradas y recinto (Barcelona)'
 description: Bad Gyal sumó en noviembre de 2026 una fecha extra en Barcelona dentro del Más Cara World Tour, una gira cuyo cierre estaba previsto para el 8 de noviembre de 2026.
 quickAnswer: Más Cara World Tour - Bad Gyal (Barcelona) fue una fecha extra fijada en Barcelona para noviembre de 2026. Se anunció a finales de octubre de 2026, junto con una nueva cita en Madrid. La gira estaba programada para terminar el 8 de noviembre de 2026, de modo que este concierto quedaba en el tramo final. En una ciudad tan noctámbula como Barcelona, la vuelta a casa suele resolverse con el Metro, el NitBus o uno de los taxis negros y amarillos.
@@ -84,7 +84,7 @@ Para lo que se estila en el norte de Europa, noviembre en Barcelona es suave. De
 Estas zonas encajan bien con una noche de concierto:
 
 - **Gràcia**: por la noche, sus placitas, como la Plaça del Sol, se llenan de gente, y hay bares en cada calle.
-- **El Raval**: junto al MACBA, cuya plaza frontal ocupan los skaters, con callejuelas repletas de locales que cierran tarde.
+- **El Raval**: junto al MACBA, con callejuelas repletas de locales que cierran tarde.
 - **Poble-sec**: los bares de tapas del Carrer de Blai, cerca de Montjuïc.
 - **La costa del Maresme**: el tren R1 hasta Vilassar de Mar, el pueblo donde se crió Bad Gyal.
 

@@ -41,26 +41,26 @@ tags:
   - "park"
 quickAnswer: "Lake Tekapo is a glacier-fed lake beside Tekapo township in New Zealand's Mackenzie Basin, about three hours' drive from Christchurch on State Highway 8. Go in the morning for the clearest turquoise water and the stone Church of the Good Shepherd, then stay overnight: the lake sits inside the Aoraki Mackenzie International Dark Sky Reserve, and the stars are the main event."
 faq:
-  - q: "How do I get to Lake Tekapo?"
-    a: "Drive State Highway 8. It's roughly three hours from Christchurch via Geraldine and Fairlie, and a similar time from Queenstown via Cromwell and Twizel. Coaches between Christchurch and Queenstown also stop in Tekapo township."
-  - q: "Why is Lake Tekapo so blue?"
-    a: "The colour comes from glacial rock flour, fine particles ground off the Southern Alps and carried into the lake by the Godley and Macauley rivers. They scatter sunlight, so the turquoise is strongest on bright, sunny days."
-  - q: "When is the best time to see the lupins?"
-    a: "Lupins usually bloom from around November into December. It's the most photographed season and the busiest, so stay on paths and avoid trampling the plants."
-  - q: "Is Lake Tekapo good for stargazing?"
-    a: "Yes. It sits inside the Aoraki Mackenzie International Dark Sky Reserve, designated in 2012. Pick a clear night near the new moon, dress warmly and use a red light. Guided tours run from the township, so check operators for current times."
-  - q: "How long should I spend at Lake Tekapo?"
-    a: "Half a day covers the lakefront, the Church of the Good Shepherd and the sheepdog statue. Add the two-to-three-hour Mount John walk and an overnight stay for the night sky, and a full day plus one night is ideal."
+  - q: How do I get to Lake Tekapo?
+    a: Drive State Highway 8. It's roughly three hours from Christchurch via Geraldine and Fairlie, and a similar time from Queenstown via Cromwell and Twizel. Coaches between Christchurch and Queenstown also stop in Tekapo township.
+  - q: Why is Lake Tekapo so blue?
+    a: The colour comes from glacial rock flour, fine particles ground off the Southern Alps and carried into the lake by the Godley and Macaulay rivers. They scatter sunlight, so the turquoise is strongest on bright, sunny days.
+  - q: When is the best time to see the lupins?
+    a: Lupins usually bloom from around November into December. It's the most photographed season and the busiest, so stay on paths and avoid trampling the plants.
+  - q: Is Lake Tekapo good for stargazing?
+    a: Yes. It sits inside the Aoraki Mackenzie International Dark Sky Reserve, designated in 2012. Pick a clear night near the new moon, dress warmly and use a red light. Guided tours run from the township, so check operators for current times.
+  - q: How long should I spend at Lake Tekapo?
+    a: Half a day covers the lakefront, the Church of the Good Shepherd and the sheepdog statue. Add the two-to-three-hour Mount John walk and an overnight stay for the night sky, and a full day plus one night is ideal.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Milk-blue water, brown hills
 
-Nothing prepares you for the colour. Lake Tekapo is a pale, chalky turquoise that looks wrong next to the tawny tussock hills around it. The tint comes from rock flour: fine particles ground off the Southern Alps by glaciers, carried down the Godley and Macauley rivers and held in suspension in the water.
+Nothing prepares you for the colour. Lake Tekapo is a pale, chalky turquoise that looks wrong next to the tawny tussock hills around it. The tint comes from rock flour: fine particles ground off the Southern Alps by glaciers, carried down the Godley and Macaulay rivers and held in suspension in the water.
 
-Sunlight bounces off those particles. That's why the lake looks brightest when the sun is high and goes slate-grey under cloud. On a clear day you look up the lake from the township's foreshore to snow on the main divide at its head. The ground is open at all hours, but the colour only really shows in daylight.
+Sunlight bounces off those particles. That's why the lake looks brightest when the sun is high and goes slate-grey under cloud. On a clear day you look up the lake from the township's foreshore to snow on the main divide at its head. The foreshore is open at all hours, but the colour only really shows in daylight.
 
 ## Getting to Tekapo
 
@@ -76,7 +76,7 @@ Fill up and shop in town. The basin is wide, empty country with long gaps betwee
 
 The Church of the Good Shepherd stands on a rocky point just east of the outlet bridge. It was built in 1935 from local stone, and its altar window frames the lake and mountains, so the view becomes the church's backdrop. A short walk away, a bronze collie statue honours the sheepdogs that made high-country farming possible in the Mackenzie.
 
-Both sit close to the main road. That makes them the first place most coaches stop. Walk the shoreline a few hundred metres either way and you'll usually have the gravel beach far more to yourself. Opening hours for the church interior vary, so check locally before planning around them.
+Both sit close to the main road. That makes them the first place most coaches stop. Walk the shoreline a few hundred metres either way and you'll usually have the gravel beach far more to yourself. The fenced church grounds are open 9am to 8pm during daylight saving and 9am to 5pm in winter, with no night access. The church itself opens for only limited hours.
 
 ## Stargazing in Tekapo's dark sky reserve
 

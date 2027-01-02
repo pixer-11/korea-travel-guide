@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: can-tho-ninh-kieu-wharf
-srcHash: 'c6f8252e8bb9'
+srcHash: '3a3eb0d90e49'
 title: 'Muelle de Ninh Kieu: guía de viaje de Can Tho (4,4★)'
-description: 'El muelle de Ninh Kieu es el paseo fluvial de Can Tho a orillas del río Hau, abierto las 24 horas; la mejor hora para visitarlo es al amanecer o justo antes del atardecer, cuando el aire es más fresco y la luz sobre el río es más bonita. 4,4★ (15.960 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El muelle de Ninh Kieu es el paseo fluvial de Can Tho a orillas del río Hau, abierto las 24 horas. Conviene visitarlo al amanecer o justo antes del atardecer, cuando el aire es más fresco y la luz sobre el río resulta más bonita. Los fines de semana, entre las 17:00 y las 23:00, se llena de gente, así que si quieres espacio para contemplar el agua con calma, es mejor ir a media mañana o a primera hora de la tarde. Calcula una hora si solo vas a recorrer el paseo, o medio día si sumas un paseo en barca hasta los mercados flotantes.
+description: 'El muelle de Ninh Kieu es el paseo fluvial de Can Tho donde el río Can Tho se une al Hau, abierto las 24 horas; la mejor hora para visitarlo es al amanecer o justo antes del atardecer, cuando el aire es más fresco y la luz sobre el río es más bonita. 4,4★ (15.960 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El muelle de Ninh Kieu es el paseo fluvial de Can Tho donde el río Can Tho se une al Hau, abierto las 24 horas. Conviene visitarlo al amanecer o justo antes del atardecer, cuando el aire es más fresco y la luz sobre el río resulta más bonita. Los fines de semana, entre las 17:00 y las 23:00, se llena de gente, así que si quieres espacio para contemplar el agua con calma, es mejor ir a media mañana o a primera hora de la tarde. Calcula una hora si solo vas a recorrer el paseo, o medio día si sumas un paseo en barca hasta los mercados flotantes.
 faq:
   - q: ¿Es gratis visitar el muelle de Ninh Kieu?
     a: Sí, pasear por el parque ribereño y el paseo entarimado es gratuito. Solo se paga si se reserva una excursión en barca o se compra comida y bebida a los vendedores.
@@ -20,15 +20,15 @@ faq:
 
 ## Por qué ir
 
-El muelle de Ninh Kieu es el punto donde Can Tho se encuentra con su río. Este paseo curvo a orillas del río Hau lleva más de un siglo siendo el porche cívico de la ciudad, y todavía cumple esa función: los vecinos salen a correr al amanecer, las familias pasean después de cenar y los barqueros ofrecen sus servicios a gritos desde el embarcadero.
+El muelle de Ninh Kieu es el punto donde Can Tho se encuentra con su río. Este paseo curvo a orillas del río Can Tho lleva más de un siglo siendo el porche cívico de la ciudad, y todavía cumple esa función: los vecinos salen a correr al amanecer, las familias pasean después de cenar y los barqueros ofrecen sus servicios a gritos desde el embarcadero.
 
-Aquí se viene por el agua, no por ningún monumento en particular. El río Hau, uno de los dos grandes brazos del Mekong en el delta, se extiende ancho y de color pardo frente a ti, salpicado de barcazas de carga y de los cascos bajos de madera que se usan en los mercados flotantes río arriba.
+Aquí se viene por el agua, no por ningún monumento en particular. El río Can Tho se une cerca del muelle al Hau, uno de los dos grandes brazos del Mekong en el delta. El agua se extiende ancha y de color pardo frente a ti, salpicada de barcazas de carga y de los cascos bajos de madera que se usan en los mercados flotantes río arriba.
 
 ## Cómo llegar
 
-El muelle se encuentra en pleno distrito central de Ninh Kieu, en el 106 de la calle Hai Ba Trung (Đường Hai Bà Trưng), a poca distancia a pie de la mayoría de los hoteles de la ciudad. Si te alojas cerca de las calles Hai Ba Trung o Chau Van Liem, puedes llegar caminando en diez minutos.
+El muelle se encuentra en pleno centro del barrio de Ninh Kieu, en el 106 de la calle Hai Ba Trung (Đường Hai Bà Trưng), a poca distancia a pie de la mayoría de los hoteles de la ciudad. Si te alojas cerca de las calles Hai Ba Trung o Chau Van Liem, puedes llegar caminando en diez minutos.
 
-Desde zonas más alejadas, un taxi Grab o una mototaxi resultan baratos y sencillos: basta con decirle al conductor "bến Ninh Kiều". El aeropuerto de Can Tho está a unos 10 km, por lo que la mayoría de los visitantes llega por carretera desde Ciudad Ho Chi Minh, un trayecto de entre 3 y 4 horas en coche, o bien en un vuelo corto.
+Desde zonas más alejadas, un taxi Grab o una mototaxi resultan baratos y sencillos: basta con decirle al conductor "bến Ninh Kiều". El aeropuerto de Can Tho está a unos 10 km. Desde Ciudad Ho Chi Minh hay entre 3 y 4 horas en coche, y no existe vuelo directo.
 
 ## Qué ver y hacer
 

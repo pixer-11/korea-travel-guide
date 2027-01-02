@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: fethiye-gemiler-island
-srcHash: '54293fcac975'
+srcHash: 'dfeda446d39b'
 title: 'Isla de Gemiler: Guía de viaje de Fethiye (4,8★)'
 description: La isla de Gemiler, frente a la costa de Fethiye cerca de Ölüdeniz, es una isla deshabitada a la que solo se llega en barco, salpicada de ruinas bizantinas —iglesias, arcadas de bóveda de cañón y una misteriosa "Tumba de San Nicolás". 4,8★ (766 opiniones). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: La isla de Gemiler, frente a la costa de Fethiye cerca de Ölüdeniz, es una isla deshabitada a la que solo se llega en barco, salpicada de ruinas bizantinas —iglesias, arcadas de bóveda de cañón y una misteriosa "Tumba de San Nicolás". Ve en un barco de excursión diaria o en un chárter privado, lleva calzado adecuado para la subida hasta las ruinas, y procura llegar por la mañana antes de que se acumule la multitud de las excursiones en barco de la tarde.
 faq:
   - q: ¿Cómo se llega a la isla de Gemiler?
-    a: Solo en barco — las excursiones de un día y los chárteres privados salen de Ölüdeniz, el puerto de Fethiye y Kaya Köyü, normalmente combinados con paradas para nadar en bahías cercanas.
+    a: Solo en barco — las excursiones de un día y los chárteres privados salen de Ölüdeniz y el puerto de Fethiye, normalmente combinados con paradas para nadar en bahías cercanas.
   - q: ¿Cuál es el mejor momento para visitarla y evitar las multitudes?
     a: A media mañana, antes de que lleguen los barcos de las excursiones más grandes desde Ölüdeniz a primera hora de la tarde.
   - q: ¿Cuánto tiempo se necesita en la isla?
@@ -41,11 +41,11 @@ Lleva agua — no hay ninguna tienda en la isla, y el sendero es de roca y grava
 
 ## Cómo llegar
 
-La mayoría de los visitantes llegan a la isla de Gemiler en una excursión en barco de un día desde Ölüdeniz, el puerto de Fethiye o Kaya Köyü, a menudo combinada con paradas en calas cercanas como Aquarium Bay o Cold Water Bay.
+La mayoría de los visitantes llegan a la isla de Gemiler en una excursión en barco de un día desde Ölüdeniz o el puerto de Fethiye, a menudo combinada con paradas en calas cercanas como Aquarium Bay o Cold Water Bay.
 
 También operan chárteres privados y pequeños taxis acuáticos desde la playa de Ölüdeniz en temporada. No hay puente ni horario de ferry: dependes por completo del barco que esté operando ese día, así que pregúntale al capitán cuánto tiempo tendrás realmente en tierra.
 
-Según el horario oficial, el sitio arqueológico abre todos los días a las 8:30 y cierra a las 19:30 de abril a octubre y a las 17:30 en invierno, aunque tu margen real dependerá enteramente del horario de tu barco.
+El sitio arqueológico abre todos los días a las 8:30. En invierno cierra a las 18:00 (última entrada a las 17:30) y en verano permanece abierto hasta más tarde, aunque tu margen real dependerá enteramente del horario de tu barco.
 
 ## Cuándo ir
 

@@ -1,6 +1,6 @@
 ---
 title: "Valley of the Five Lakes: Jasper Travel Guide (4.7★)"
-description: Valley of the Five Lakes is a short, gently rolling loop hike just south of Jasper townsite on the Icefields Parkway (Highway 93). 4.7★ (114 reviews). What visitors say, hours, and tips.
+description: Valley of the Five Lakes is a short loop hike just south of Jasper townsite on the Icefields Parkway (Highway 93). 4.7★ (114 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Jasper"
 category: "hidden-gem"
@@ -41,28 +41,28 @@ place:
 tags:
   - "jasper"
   - "hidden gem"
-quickAnswer: "Valley of the Five Lakes is a short, gently rolling loop hike just south of Jasper townsite on the Icefields Parkway (Highway 93). Each of its five small lakes is a slightly different shade of green or blue. Give it about two hours. Go early or late in the day for the quietest trail, and check Parks Canada's trail conditions before you set off."
+quickAnswer: Valley of the Five Lakes is a short loop hike just south of Jasper townsite on the Icefields Parkway (Highway 93). Each of its five small lakes is a slightly different shade of green or blue. Give it about two hours. Go early or late in the day for the quietest trail, and check Parks Canada's trail conditions before you set off.
 faq:
-  - q: "Where is the Valley of the Five Lakes trailhead?"
-    a: "It's a signed parking lot on the east side of the Icefields Parkway (Highway 93), about a 10-minute drive south of Jasper townsite. You'll need your own transport, a bike, or a tour that stops there."
-  - q: "How long does the Valley of the Five Lakes hike take?"
-    a: "The classic loop is roughly 4.5 km with modest climbing. Most people take about two hours including stops at the lakes. Allow longer if you plan a picnic or a swim."
-  - q: "Do I need a pass to hike the Valley of the Five Lakes?"
-    a: "Yes. The trail is inside Jasper National Park, so you need valid Parks Canada admission. Current fees are posted on the Parks Canada website and at the park gates."
-  - q: "Is the trail open after the 2024 Jasper wildfire?"
-    a: "The 2024 wildfire burned large areas around Jasper and affected trails near town. Check Parks Canada's trail conditions page for the current status before you go."
-  - q: "What's the best time of year to see the lake colours?"
-    a: "June to September, ideally on a bright day. Sunlight brings out the green and blue shades, while overcast light flattens them. Early autumn adds yellow aspens and usually fewer hikers."
+  - q: Where is the Valley of the Five Lakes trailhead?
+    a: It's a signed parking lot on the east side of the Icefields Parkway (Highway 93), about a 10-minute drive south of Jasper townsite. You'll need your own transport, a bike, or a tour that stops there.
+  - q: How long does the Valley of the Five Lakes hike take?
+    a: The Emerald Loop, which takes in all five lakes, is 5.4 km, with rolling terrain and some short, steep hills. Most people take about two hours including stops at the lakes. Allow longer if you plan a picnic or a swim.
+  - q: Do I need a pass to hike the Valley of the Five Lakes?
+    a: Yes. The trail is inside Jasper National Park, so you need valid Parks Canada admission. Current fees are posted on the Parks Canada website and at the park gates.
+  - q: Is the trail open after the 2024 Jasper wildfire?
+    a: The 2024 wildfire burned large areas around Jasper and affected trails near town. Check Parks Canada's trail conditions page for the current status before you go.
+  - q: What's the best time of year to see the lake colours?
+    a: June to September, ideally on a bright day. Sunlight brings out the green and blue shades, while overcast light flattens them. Early autumn adds yellow aspens and usually fewer hikers.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
-## Five lakes, one easy loop
+## Five lakes, one short loop
 
-The colour is the reason you come. Valley of the Five Lakes is a chain of small, clear lakes in a forested hollow south of Jasper townsite. They are named in plain order: First Lake through Fifth Lake. Each one shows a different shade, from pale jade in the shallows to a deep blue where the water drops off.
+The colour is the reason you come. Valley of the Five Lakes is a chain of small, clear lakes in a hollow south of Jasper townsite where the forest is regrowing after the 2024 wildfire. They are named in plain order: First Lake through Fifth Lake. Each one shows a different shade, from pale jade in the shallows to a deep blue where the water drops off.
 
-The classic loop runs roughly 4.5 km with only modest climbing. That makes it one of the easiest ways in Jasper National Park to get real mountain-lake scenery without committing a whole day. It is a short hike that rewards you in proportion to how slowly you walk it.
+The Emerald Loop, which takes in all five lakes, runs 5.4 km over rolling ground with some short, steep hills. Parks Canada rates it moderate, and it gets you real mountain-lake scenery in Jasper National Park without committing a whole day. It is a short hike that rewards you in proportion to how slowly you walk it.
 
 It also stays relatively low-key. The big-name stops on the Icefields Parkway draw the tour coaches, and this trail sits a little apart from them. On most days it feels more like a neighbourhood walk than a headline attraction.
 
@@ -80,7 +80,7 @@ You can walk the trail at any hour, but nothing here is staffed. Daylight and co
 
 ## Reading the colours
 
-The colours change as you walk. Leaving the parking lot, the path drops through lodgepole pine and crosses a boardwalk over the wetland along Wabasso Creek. Then it climbs gently onto a ridge above the lakes.
+The colours change as you walk. Leaving the parking lot, the Wetland Way leads gently through forest regrowth to a footbridge over a wetland. Beyond it, the loops roll over short, steep hills among the lakes.
 
 The lakes are fed from beneath, and that is where the colour comes from. Shallow edges over pale lake-bottom sediment glow green. Deeper centres go dark blue. The water is clear enough that you can often see logs lying on the bottom from the shore.
 

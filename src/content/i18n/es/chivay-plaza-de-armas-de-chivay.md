@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: chivay-plaza-de-armas-de-chivay
-srcHash: '2c1776de877d'
+srcHash: '4203af29ed66'
 title: 'Plaza de Armas de Chivay: guía de viaje (4.4★)'
 description: En la región de Arequipa (Perú), Chivay es el pueblo comercial que abre el cañón del Colca, y su Plaza de Armas, la plaza principal, puede recorrerse a cualquier hora. Con 4.4★ y 1,637 reseñas, aquí encontrará la opinión de los visitantes, el horario y varios consejos.
-quickAnswer: En la región peruana de Arequipa, a la entrada del cañón del Colca, se encuentra Chivay, un pueblo de mercado cuya plaza principal es la Plaza de Armas, abierta a cualquier hora. Bastan entre 30 y 60 minutos para visitar la iglesia y observar la vida cotidiana. Después puede seguir a pie hasta el mercado o hasta los baños termales de La Calera. La mayoría de los tours al Colca que salen de Arequipa paran aquí, así que habrá bastante gente cuando lleguen los buses.
+quickAnswer: En la región peruana de Arequipa, a la entrada del cañón del Colca, se encuentra Chivay, un pueblo de mercado cuya plaza principal es la Plaza de Armas, abierta a cualquier hora. Bastan entre 30 y 60 minutos para ver la iglesia parroquial (su restauración tiene previsto terminar en junio de 2027) y observar la vida cotidiana. Después puede seguir a pie hasta el mercado o hasta los baños termales de La Calera. La mayoría de los tours al Colca que salen de Arequipa paran aquí, así que habrá bastante gente cuando lleguen los buses.
 faq:
   - q: ¿Cuándo se puede visitar la Plaza de Armas de Chivay?
     a: Es una plaza pública abierta día y noche. Las mañanas suelen ofrecer las vistas más despejadas de las montañas, mientras que por la noche, a esta altitud, hace frío.
@@ -28,7 +28,7 @@ Este es el lugar de encuentro de Chivay. Las mujeres, con las polleras bordadas 
 
 Conviene recorrer la plaza por sus bordes. La iglesia es el punto de referencia. Tanto su fachada de piedra como sus sencillos muros laterales encalados responden al estilo colonial que se repite en los pueblos del valle, como Yanque, Coporaque y Maca.
 
-- **La iglesia:** si la puerta está abierta, entre en silencio, y nunca durante la misa.
+- **La iglesia:** Nuestra Señora de la Asunción está en restauración, con fin de obras previsto para junio de 2027, así que puede encontrarla cerrada o parcialmente cubierta. Si puede entrar, guarde silencio y no acceda durante la misa.
 - **La vestimenta tradicional:** por los bordados de sombreros y polleras se reconoce la comunidad del valle de la que procede cada persona.
 - **El telón de montañas:** en las mañanas despejadas se ven con mayor nitidez los picos que rodean Chivay.
 - **Al anochecer:** se encienden las luces, y en cuanto se oculta el sol la plaza se enfría con rapidez.

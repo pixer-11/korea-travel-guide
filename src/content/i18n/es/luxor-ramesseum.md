@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: luxor-ramesseum
-srcHash: '0c7af5b053c1'
+srcHash: 'd656ff3eaead'
 title: 'Rameseum: guía de viaje de Luxor (4.7★)'
 description: En Al Qarna, en la orilla occidental de Luxor, se levanta el Rameseum, templo funerario de Ramsés II. Con una valoración de 4.7★ (969 reseñas), reunimos la opinión de los visitantes, el horario y consejos prácticos.
 quickAnswer: 'En Al Qarna, en la orilla occidental de Luxor, se encuentra el Rameseum (Ramesseum), templo funerario de Ramsés II. Recibe muchos menos visitantes que el Valle de los Reyes y guarda dos tesoros: el coloso derribado que inspiró el «Ozymandias» de Shelley y los relieves de la batalla de Qadesh. Abre a las 6am y la última entrada es a las 5pm en verano y a las 4pm en invierno. Calcule 60–90 minutos de visita y evite los fines de semana de 10am a 3pm, que es cuando suele haber más gente.'
@@ -42,7 +42,7 @@ Los muros son una auténtica crónica de guerra. Hacia el 1274 a. C., Ramsés II
 
 La batalla terminó más o menos en tablas, y más tarde los hititas firmaron un tratado de paz con Egipto. Nada de esto aparece en los relieves, que presentan a Ramsés salvando la jornada él solo. Las incisiones se aprecian mejor con el sol bajo, así que la luz de primera hora será la mejor linterna de la que disponga.
 
-Ya en la sala hipóstila, los relieves narran su campaña contra Dapur, una ciudad siria. Se ven escalas de asalto apoyadas en las murallas y soldados trepando por ellas. Son las escenas que destaca la propia descripción oficial del templo, y quedan a la altura de los ojos, no en lo alto de un pilono.
+Ya en la sala hipóstila, los relieves narran su campaña contra Dapur, una ciudad siria. Se ven escalas de asalto apoyadas en las murallas y soldados trepando por ellas. Estos relieves quedan a la altura de los ojos, no en lo alto de un pilono.
 
 ## Salas, techos y el anillo de adobe
 

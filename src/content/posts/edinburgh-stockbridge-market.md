@@ -41,7 +41,7 @@ place:
 tags:
   - "edinburgh"
   - "local market"
-quickAnswer: "Stockbridge Market is an open-air Sunday food market on Saunders Street in Stockbridge, Edinburgh, a short walk downhill from the New Town. It runs only on Sundays, 10am to 4pm, and is closed every other day. It mixes local producers with global street-food stalls, so come hungry and pair it with a walk along the Water of Leith."
+quickAnswer: Stockbridge Market is an open-air Sunday food market on Saunders Street in Stockbridge, Edinburgh, a short walk downhill from the New Town. It runs only on Sundays, 10am to 4pm, with a break over Christmas and New Year (it reopens on 10 January 2027). It mixes local producers with global street-food stalls, so come hungry and pair it with a walk along the Water of Leith.
 faq:
   - q: "What day is Stockbridge Market open?"
     a: "Sunday only, 10am to 4pm. It is closed Monday to Saturday, so a Saturday visit will find nothing there."
@@ -55,12 +55,12 @@ faq:
     a: "The Water of Leith Walkway runs alongside, leading to St Bernard's Well and Dean Village. Raeburn Place's shops, the Stockbridge Colonies, Inverleith Park and the Royal Botanic Garden Edinburgh are all within a short walk."
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Sunday Only, Saunders Street
 
-The calendar matters here. Stockbridge Market trades once a week, on Sunday from 10am to 4pm, and the site on Saunders Street stands empty from Monday to Saturday. If you plan a Saturday for it, you will find nothing there.
+The calendar matters here. Stockbridge Market trades once a week, on Sunday from 10am to 4pm, apart from a break over Christmas and New Year (it reopens on 10 January 2027), and the site on Saunders Street stands empty from Monday to Saturday. If you plan a Saturday for it, you will find nothing there.
 
 It is an outdoor market of covered stalls. Producers selling things to take home share the space with street-food traders cooking dishes from around the world. The format is simple: walk the rows, taste where you can, buy lunch, and carry the rest home in a bag.
 

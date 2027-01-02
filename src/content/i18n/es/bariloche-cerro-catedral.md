@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bariloche-cerro-catedral
-srcHash: '79466bed0c82'
+srcHash: 'c318d41deb58'
 title: 'Cerro Catedral: guía de viaje de Bariloche (4.5★)'
 description: 'A unos 20 km al suroeste del centro de Bariloche se alza Cerro Catedral, el cerro de esquí de la ciudad, al que se llega en media hora aproximadamente en coche o en la línea 55 de autobús. 4.5★ (3,434 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A unos 20 km al suroeste del centro de Bariloche se alza Cerro Catedral, el cerro de esquí de la ciudad. Se llega en media hora aproximadamente, ya sea en coche o en la línea 55 del autobús urbano. Para esquiar conviene ir entre finales de junio y septiembre. De diciembre a marzo, en cambio, es temporada de senderismo, con vistas al lago Gutiérrez y al Nahuel Huapi. En cualquiera de los dos casos, reserve un día entero.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Merece la pena visitar Cerro Catedral en verano?
     a: Sí. Aproximadamente de diciembre a marzo, los medios de elevación suben a senderistas y ciclistas de montaña hasta los senderos de la cresta, desde donde se contemplan el lago Gutiérrez y el Nahuel Huapi. Cerca de la base comienza además la travesía al Refugio Frey.
   - q: ¿Cuánto se tarda en hacer la caminata al Refugio Frey?
-    a: Desde la base de Catedral, la mayoría de los excursionistas tarda unas cuatro horas en cada sentido. El recorrido bordea el lago Gutiérrez y asciende hasta la laguna Toncek. Conviene salir temprano o reservar una noche a través del Club Andino Bariloche.
+    a: Desde la base de Catedral son 9 km; calcule de cuatro a cinco horas en cada sentido, con vistas al lago Gutiérrez de camino a la laguna Toncek. Conviene salir temprano o reservar una noche a través del Club Andino Bariloche.
   - q: ¿Dónde puedo consultar los precios de los pases y las fechas de apertura?
     a: En la web oficial del centro de esquí se publican los precios vigentes de los pases, los horarios de los medios de elevación y las fechas de la temporada. Si compra por internet, además, se ahorrará la cola de las taquillas en la base.
 ---
@@ -45,9 +45,9 @@ Lo primero es mirar el calendario. En julio caen las vacaciones escolares de inv
 
 ## El Refugio Frey y los lagos a sus pies
 
-Este es el gran atractivo del verano. El sendero al Refugio Frey comienza cerca de la base de Catedral y bordea la orilla del lago Gutiérrez antes de subir hasta un refugio de piedra junto a la laguna Toncek, con las agujas de granito alzándose justo sobre el agua. La mayoría de los caminantes tarda unas cuatro horas en cada sentido, por lo que conviene salir por la mañana.
+Este es el gran atractivo del verano. El sendero al Refugio Frey comienza cerca de la base de Catedral y atraviesa el bosque con vistas al lago Gutiérrez antes de subir hasta un refugio de piedra junto a la laguna Toncek, con las agujas de granito alzándose justo sobre el agua. Calcule de cuatro a cinco horas en cada sentido, por lo que conviene salir por la mañana.
 
-Es posible pasar la noche en el refugio, pero en enero y febrero las plazas son limitadas. Póngase en contacto con el Club Andino Bariloche antes de salir: allí informan del estado actual de los senderos, y es donde debe registrar su itinerario.
+Es posible pasar la noche en el refugio, pero en enero y febrero las plazas son limitadas. Póngase en contacto con el Club Andino Bariloche antes de salir: allí informan también del estado de los senderos. Registre su itinerario con antelación en la web del Parque Nacional Nahuel Huapi.
 
 Si no quiere hacer la travesía completa, suba en los remontes para disfrutar de las vistas de la cresta y recorra los senderos altos. Después puede bajar en coche hasta las playas del lago Gutiérrez, cuyas aguas están frías incluso en enero. De regreso a la ciudad, el cerro Campanario y el Circuito Chico completan la jornada.
 

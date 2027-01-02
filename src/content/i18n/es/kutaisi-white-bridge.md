@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kutaisi-white-bridge
-srcHash: '0c315a0c7a08'
+srcHash: 'ee5e4602888a'
 title: 'Puente Blanco de Kutaisi: guía de viaje (4.5★)'
 description: En el casco antiguo de Kutaisi, el Puente Blanco es una breve pasarela de metal claro sobre el río Rioni, a pocos minutos a pie de la Fuente de la Cólquida y del Bazar Verde. Con 4.5★ y 1,635 reseñas, aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: 'En pleno casco antiguo de Kutaisi, una breve pasarela de metal claro salva el río Rioni: es el Puente Blanco, a pocos minutos a pie de la Fuente de la Cólquida y del Bazar Verde. Como permanece abierto día y noche, puede cruzarlo a cualquier hora. Bastan 15–20 minutos, salvo que después quiera seguir el curso del río. Si lo combina con la Catedral de Bagrati, que se alza en la colina de enfrente, tendrá un paseo cómodo de media jornada.'
@@ -20,7 +20,7 @@ faq:
 
 ## Un trazo de hierro blanco sobre un río verde
 
-A su paso por la ciudad, el Rioni baja rápido y turbio. El Puente Blanco de Kutaisi, conocido en georgiano como Tetri Khidi, lo cruza con un único vano de metal pintado en tono claro y une el casco antiguo con la ladera que asciende hacia la colina Ukimerioni. Construido en 1872, forma parte de la mayoría de los recorridos a pie por la ciudad.
+A su paso por la ciudad, el Rioni baja rápido y turbio. El Puente Blanco de Kutaisi, conocido en georgiano como Tetri Khidi, lo cruza con tres vanos de metal pintado en tono claro y une el casco antiguo con la ladera que asciende hacia la colina Ukimerioni. Construido en 1872, forma parte de la mayoría de los recorridos a pie por la ciudad.
 
 En el tablero hay incrustados varios paneles de cristal. Al pisar uno, se ve el agua arremolinarse bajo los pies, mientras a ambos lados caen los muros de piedra del malecón. Las parejas posan sobre ellos y los niños los golpean con los pies. Casi nadie resiste la tentación de mirar hacia abajo al menos una vez.
 
@@ -29,9 +29,9 @@ En el tablero hay incrustados varios paneles de cristal. Al pisar uno, se ve el 
 Se trata de un puente pequeño, y en eso reside buena parte de su encanto. Cruzarlo lleva menos de un minuto, pero la mayoría de la gente se queda más tiempo por sus detalles:
 
 - **Los tramos de suelo de cristal**, gracias a los cuales aparece en tantísimas fotos de Kutaisi.
-- **Un pequeño niño de bronce con sombrero**, encaramado a la barandilla, con quien a los visitantes les encanta retratarse.
+- **Un pequeño niño de bronce con dos sombreros en las manos**, encaramado a la barandilla, con quien a los visitantes les encanta retratarse.
 - **La vista a lo largo del río**, con las antiguas casas de balcones escalonadas sobre las orillas y las colinas al fondo.
-- **Las barandillas de hierro forjado pintadas de blanco**, que dan nombre al puente.
+- **Las barandillas de hierro forjado pintadas de blanco**, en consonancia con el nombre del puente.
 
 Al ser uno de los lugares más conocidos de Kutaisi, el paso de peatones es constante. A mediodía, no cuente con tenerlo para usted solo.
 

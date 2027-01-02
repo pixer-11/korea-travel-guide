@@ -78,7 +78,7 @@ faq:
       Gyeongpo Beach is a 5–10 minute walk away, and Ojukheon House, the
       historic home linked to scholar Yi I, is a short ride from the lake.
 aiGenerated: true
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -89,7 +89,7 @@ With a 4.4 rating from nearly 600 reviews, it's a reliable, well-loved stop rath
 
 ## Getting there
 
-Gyeongpo Lake sits in Jeo-dong, about 6km northeast of Gangneung Station (the KTX terminus since the line opened in 2018). City buses take about 20–25 minutes from the station. Numbers 202, 300 and 302 have served the Gyeongpo area, but routes are sometimes renumbered, so confirm at the station. A taxi runs roughly 15 minutes and is inexpensive enough that groups often split one rather than wait for a bus.
+Gyeongpo Lake sits in Jeo-dong, about 6km northeast of Gangneung Station (where KTX trains from Seoul have arrived since December 2017). City buses take about 20–25 minutes from the station. Bus routes are sometimes renumbered, so confirm the number at the station. A taxi runs roughly 15 minutes and is inexpensive enough that groups often split one rather than wait for a bus.
 
 If you're coming from Gyeongpo Beach, the lake is a 5–10 minute walk inland. Many visitors do both in one outing.
 
@@ -97,7 +97,7 @@ If you're coming from Gyeongpo Beach, the lake is a 5–10 minute walk inland. M
 
 The full lakeside loop is about 4.3km on a paved, mostly flat path, walkable in under 1.5 hours, or faster by rental bike (bike-share racks are scattered around the shoreline). The main landmark is Gyeongpodae Pavilion, a Joseon-era structure on a low hill on the north side of the lake, built for viewing the moon's reflection. Locally it's said you can see the moon five times here: in the sky, the sea, the lake, your wine cup, and your companion's eyes.
 
-Nearby, Heojun and Heo Nanseolheon memorial sites and small gardens commemorate Gangneung's literary history. On the water, look for grebes, mandarin ducks, and other migratory birds, particularly in autumn and winter. Spring brings a cherry blossom corridor along parts of the path, drawing crowds for a couple of weeks in early April. A pedestrian/cycling bridge and several photo-friendly platforms jut into the lake for closer views.
+Nearby, the Heo Gyun and Heo Nanseolheon Memorial Park commemorates Gangneung's literary history. On the water, look for grebes, mandarin ducks, and other migratory birds, particularly in autumn and winter. Spring brings a cherry blossom corridor along parts of the path, drawing crowds for a couple of weeks in early April. A pedestrian/cycling bridge and several photo-friendly platforms jut into the lake for closer views.
 
 ## When to go
 

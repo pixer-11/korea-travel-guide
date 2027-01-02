@@ -100,7 +100,7 @@ The planting is dense and a little wild, with none of the formal borders of a bo
 - Lawns lower down that work well for a picnic blanket
 - The Whiteley house on the ridge above, the view Brett Whiteley painted again and again
 
-Trains to and from Milsons Point run along the edge of the garden. Their rumble is part of the soundtrack.
+A railway line runs along the edge of the garden. It is used only for stabling trains and training crews.
 
 ## Beating the weekend rush
 
@@ -124,8 +124,8 @@ Photographers usually head for the lower lawns, where the harbour opens up. Plea
 
 ## Making a half-day of the north shore
 
-The garden fits neatly into a slow afternoon on this side of the harbour. **Luna Park** is a few minutes' walk away. Its 1930s entrance face is worth a photo even if you skip the rides.
+The garden fits neatly into a slow afternoon on this side of the harbour. **Luna Park** is a few minutes' walk away. Its grinning entrance face is worth a photo even if you skip the rides.
 
 Walk west from Lavender Bay and you reach **McMahons Point** and **Blues Point Reserve**. From there you get one of the widest unobstructed views of the Harbour Bridge and the Opera House. East of Milsons Point, the streets of **Kirribilli** have cafés for a coffee afterwards.
 
-If the garden makes you curious about the man who painted this bay, visit the **Brett Whiteley Studio** in Surry Hills, across the harbour. It's the preserved warehouse studio where he worked, and it gives the view from Lavender Street its missing half.
+If the garden makes you curious about the man who painted this bay, visit the **Brett Whiteley Studio** in Surry Hills, across the harbour. It's the preserved warehouse studio where he worked, and it gives the view from Lavender Street its missing half. The studio is open Thursday to Sunday.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-sebastian-monte-urgull
-srcHash: 'a5d215522318'
+srcHash: '82cbe3d3b2a2'
 title: 'Monte Urgull: guía de viaje de San Sebastián (4.7★)'
 description: Al borde de la Parte Vieja de San Sebastián se alza el Monte Urgull, una colina cubierta de bosque. Con 4.7★ (714 reseñas), le contamos qué opinan los visitantes, cuál es su horario y algunos consejos prácticos.
 quickAnswer: Al borde de la Parte Vieja de San Sebastián se alza el Monte Urgull, una colina cubierta de bosque. Desde lo alto, las murallas del castillo y la estatua del Sagrado Corazón dominan la bahía de La Concha, el puerto y la Isla Santa Clara. Se sube a pie desde la Plaza de la Trinidad o desde el puerto. Hasta la cima se tarda unos 20–30 minutos, y para recorrer toda la colina conviene reservar 1.5–2 horas. Como el horario del parque varía a lo largo del año, consulte la web oficial del ayuntamiento si piensa ir a primera o a última hora.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicar al Monte Urgull?
     a: Con 1.5–2 horas aproximadamente da tiempo a llegar al Castillo de la Mota y a la estatua del Sagrado Corazón, y a recorrer las antiguas baterías de cañones. Además, sobra tiempo para visitar el Cementerio de los Ingleses, en la ladera norte. Si solo quiere subir a la cima y bajar, le bastará con menos de una hora.
   - q: ¿Qué hay en la cima del Monte Urgull?
-    a: En lo alto se encuentran el Castillo de la Mota, una fortaleza que acoge una pequeña exposición sobre la historia de la ciudad, y la gran estatua del Sagrado Corazón. Desde sus terrazas se contemplan La Concha, la Isla Santa Clara, el Monte Igueldo y la playa de Zurriola. La exposición del castillo tiene su propio horario, así que conviene consultarlo aparte.
+    a: En lo alto se encuentran el Castillo de la Mota, una fortaleza que acoge una pequeña exposición sobre la historia de la ciudad, y la gran estatua del Sagrado Corazón. Desde sus terrazas se contemplan La Concha, la Isla Santa Clara, el Monte Igueldo y la playa de Zurriola. La exposición del castillo tiene su propio horario y permanece cerrada desde principios de noviembre hasta la primavera.
   - q: ¿Qué se puede visitar cerca del Monte Urgull?
     a: Al pie de la colina se encuentran el Museo San Telmo, el Aquarium, la Basílica de Santa María del Coro y los bares de pintxos de la Parte Vieja. El Paseo Nuevo rodea su base y enlaza con el paseo de La Concha.
 ---
@@ -48,7 +48,7 @@ Los caminos, pavimentados o con escalones, discurren a la sombra de los árboles
 
 La cima se compone de dos elementos que forman un conjunto. En lo alto se asienta el Castillo de la Mota, una fortaleza de piedra, compacta y almenada. Sobre ella se eleva el Sagrado Corazón, una monumental estatua de Cristo que se añadió a mediados del siglo XX y que se divisa desde cualquier punto de la ciudad.
 
-El castillo alberga una pequeña exposición sobre la historia de San Sebastián. Su horario y su acceso son independientes de los del parque, por lo que conviene consultarlos antes de organizar la visita. Aunque no entre, puede recorrer las terrazas exteriores del castillo.
+El castillo alberga una pequeña exposición sobre la historia de San Sebastián. Permanece cerrada desde principios de noviembre hasta la primavera y su horario es independiente del del parque, por lo que conviene consultarlo antes de organizar la visita. Aunque no entre, puede recorrer las terrazas exteriores del castillo.
 
 Desde la cumbre se abarca a vista de pájaro todo el trazado de Donostia:
 

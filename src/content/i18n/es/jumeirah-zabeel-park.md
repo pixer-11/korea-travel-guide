@@ -1,42 +1,42 @@
 ---
 lang: es
 slug: jumeirah-zabeel-park
-srcHash: 'd23c657ac092'
+srcHash: '8b26e5103a3f'
 title: 'Parque Zabeel: Guía de Viaje de Dubái (4.6★)'
-description: 'El parque Zabeel, situado en el distrito Al Kifaf/Al Jafiliya de Dubái (cerca de la estación de metro Max Fashion, antes llamada Al Jafiliya), es un espacio verde de 47 hectáreas famoso por el Dubai Frame y su mercadillo de fin de semana. 4.6★ (42.897 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El parque Zabeel, situado en el distrito Al Kifaf/Al Jafiliya de Dubái (cerca de la estación de metro Max Fashion, antes llamada Al Jafiliya), es un espacio verde de 47 hectáreas famoso por el Dubai Frame y su mercadillo de fin de semana. Abre todos los días de 8:00 a 22:00 (hasta las 23:00 de viernes a domingo) y, dado lo concurrido que suele estar con su calificación de 4.6 estrellas, las mañanas entre semana justo después de la apertura son la mejor opción para evitar aglomeraciones. Reserva entre dos y tres horas si quieres ver el Frame y recorrer el parque.
+description: 'El parque Zabeel, situado en el distrito Al Kifaf/Al Jafiliya de Dubái (cerca de la estación de metro Max, antes llamada Al Jafiliya), es un espacio verde de 47 hectáreas famoso por el Dubai Frame. 4.6★ (42.897 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El parque Zabeel, situado en el distrito Al Kifaf/Al Jafiliya de Dubái (cerca de la estación de metro Max, antes llamada Al Jafiliya), es un espacio verde de 47 hectáreas famoso por el Dubai Frame. Abre todos los días de 8:00 a 22:00 (hasta las 23:00 de viernes a domingo) y, dado lo concurrido que suele estar con su calificación de 4.6 estrellas, las mañanas entre semana justo después de la apertura son la mejor opción para evitar aglomeraciones. Reserva entre dos y tres horas si quieres ver el Frame y recorrer el parque.
 faq:
   - q: ¿Cómo llego al parque Zabeel sin coche?
-    a: Toma la Línea Roja del metro de Dubái hasta la estación Max Fashion, llamada Al Jafiliya hasta 2021. Las puertas del parque quedan a poca distancia a pie de la salida.
+    a: Toma la Línea Roja del metro de Dubái hasta la estación Max, llamada Al Jafiliya hasta 2021. Las puertas del parque quedan a poca distancia a pie de la salida.
   - q: ¿Cuál es el horario del parque Zabeel?
     a: De 8:00 a 22:00 de lunes a jueves, y de 8:00 a 23:00 de viernes a domingo.
   - q: ¿El mercadillo abre todos los días?
-    a: 'No: el mercadillo de la zona Al Kifaf funciona solo los viernes y sábados, que son también los días de mayor afluencia en el parque.'
+    a: No. El Dubai Flea Market cambia de sede y solo llega al parque Zabeel en determinadas fechas, así que consulta su calendario en línea.
   - q: ¿Cuánto tiempo debo planear para la visita?
     a: Entre dos y tres horas alcanzan para ver el Dubai Frame y recorrer las zonas principales del parque; si piensas recorrer en bicicleta las 47 hectáreas completas, conviene reservar más tiempo.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
-    a: Las mañanas entre semana, justo a la apertura de las 8:00, de lunes a jueves, antes de que lleguen los corredores de después del trabajo y el público del mercadillo de fin de semana.
+    a: Las mañanas entre semana, justo a la apertura de las 8:00, de lunes a jueves, antes de que lleguen los corredores de después del trabajo y las multitudes del fin de semana.
 ---
 
 ## Qué hay realmente aquí
 
 El parque Zabeel se extiende a lo largo de 47 hectáreas divididas en zonas temáticas, conectadas entre sí por pasarelas peatonales que cruzan la calle Sheikh Khalifa bin Zayed. La atracción principal es el Dubai Frame, un rectángulo de 150 metros revestido en oro que se distingue desde los prados del norte del parque incluso sin comprar entrada para subir.
 
-Más allá del Frame, encontrarás pistas para correr, un campo de minigolf, botes de pedal en un lago artificial y arboledas con sombra al estilo de Deira, ideales para pícnics. Una zona dedicada a tecnología e innovación, junto con un anfiteatro, acoge eventos ocasionales. Nada de esto requiere entrada, salvo el propio Frame.
+Más allá del Frame, encontrarás pistas para correr, un campo de minigolf, botes de pedal en un lago artificial y arboledas con sombra al estilo de Deira, ideales para pícnics. Una zona dedicada a tecnología e innovación, junto con un anfiteatro, acoge eventos ocasionales. El propio parque cobra entrada en la puerta, y el Frame requiere su propia entrada.
 
 ## El mercadillo y el ritmo de fin de semana
 
-La zona de Al Kifaf, dentro del parque, alberga un mercadillo los viernes y sábados con una mezcla de artículos de segunda mano, artesanías y puestos de comida callejera. Es en estos días cuando el parque registra mayor afluencia, coincidiendo además con el horario extendido hasta las 23:00 de viernes a domingo.
+El Dubai Flea Market, un mercado de segunda mano que cambia de sede, se instala en el parque Zabeel en algunas fechas, así que consulta su calendario antes de ir. El parque está más concurrido los fines de semana, cuando además abre hasta las 23:00 de viernes a domingo.
 
 Entre semana, al caer la tarde, se concentran muchos corredores y familias, sobre todo cuando ya ha bajado el calor más fuerte de la jornada. Si buscas tener los senderos y la orilla del lago para ti solo, lo mejor es llegar justo a la apertura, a las 8:00, de lunes a jueves.
 
 ## Cómo llegar y moverse por el parque
 
-La estación de metro Max Fashion (Línea Roja), llamada Al Jafiliya hasta 2021, se encuentra cerca del borde del parque, a poca distancia a pie de las puertas. Existen varias entradas repartidas por el perímetro, así que conviene confirmar cuál es la más cercana a tu salida de metro antes de abandonar el vestíbulo de la estación.
+La estación de metro Max (Línea Roja), llamada Al Jafiliya hasta 2021, se encuentra cerca del borde del parque, a poca distancia a pie de las puertas. Existen varias entradas repartidas por el perímetro, así que conviene confirmar cuál es la más cercana a tu salida de metro antes de abandonar el vestíbulo de la estación.
 
-El parque es lo bastante grande como para que alquilar una de las bicicletas o los patinetes eléctricos disponibles cerca de las entradas principales suponga un ahorro real de tiempo. Recorrer a pie el circuito completo entre el Frame, el lago y la zona del mercadillo lleva fácilmente más de una hora.
+El parque es lo bastante grande como para que alquilar una de las bicicletas o los patinetes eléctricos disponibles cerca de las entradas principales suponga un ahorro real de tiempo. Recorrer a pie un circuito completo que incluya el Frame y el lago lleva fácilmente más de una hora.
 
-- Metro más cercano: Max Fashion (Línea Roja)
+- Metro más cercano: Max (Línea Roja)
 - Horario: 8:00-22:00 de lunes a jueves, 8:00-23:00 de viernes a domingo
 - Mejor luz para fotografiar el Frame: al final de la tarde, con el sol detrás de ti y de frente a la fachada dorada
 
@@ -44,6 +44,6 @@ El parque es lo bastante grande como para que alquilar una de las bicicletas o l
 
 Aquí, más que ninguna otra cosa, es el calor de Dubái el que marca el ritmo. De octubre a abril, las mañanas resultan realmente agradables para recorrer todo el parque; de junio a septiembre, conviene organizarse en torno a las zonas con sombra y salir justo a las 8:00 o después de la puesta de sol.
 
-Dada la popularidad de este parque, llegar a la hora de apertura entre semana es la manera más segura de evitar tanto el calor como las aglomeraciones. Si prefieres senderos tranquilos por encima de curiosear en el mercadillo, evita por completo las tardes de viernes y sábado.
+Dada la popularidad de este parque, llegar a la hora de apertura entre semana es la manera más segura de evitar tanto el calor como las aglomeraciones. Si te importa tener senderos tranquilos, evita las tardes de fin de semana.
 
-Lleva tu propia botella de agua: existen puntos de recarga, pero se forman colas rápidamente cerca de la entrada del Frame. En los puestos del mercado se acepta tanto efectivo como tarjeta.
+Lleva tu propia botella de agua: existen puntos de recarga, pero se forman colas rápidamente cerca de la entrada del Frame.

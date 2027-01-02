@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: can-tho-can-tho-museum
-srcHash: '7295e7195891'
+srcHash: 'd397eea98123'
 title: 'Museo de Can Tho: Guía de Viaje (4.3★)'
-description: 'El Museo de Can Tho, ubicado en el número 1 de la calle Hòa Bình, en el distrito de Ninh Kiều, es una parada independiente y fácil de incluir en una mañana o tarde en el centro de Can Tho. 4.3★ (764 reseñas): qué dicen los visitantes, horarios y consejos prácticos.'
-quickAnswer: El Museo de Can Tho, ubicado en el número 1 de la calle Hòa Bình, en el distrito de Ninh Kiều, es una parada independiente y fácil de incluir en una mañana o tarde en el centro de Can Tho. Abre de martes a jueves de 8:00 a 11:00 y de 14:00 a 17:00, y sábados y domingos de 8:00 a 11:00 y de 18:30 a 21:00; permanece cerrado los lunes y viernes, así que conviene planificar la visita teniendo esto en cuenta. Lo ideal es ir un día de semana por la mañana, cuando la galería está casi vacía, o aprovechar el inusual horario nocturno de fin de semana para un recorrido más fresco y tranquilo.
+description: 'El Museo de Can Tho, ubicado en el número 1 de la calle Hòa Bình, en Ninh Kiều, es una parada independiente y fácil de incluir en una mañana o tarde en el centro de Can Tho. 4.3★ (764 reseñas): qué dicen los visitantes, horarios y consejos prácticos.'
+quickAnswer: El Museo de Can Tho, ubicado en el número 1 de la calle Hòa Bình, en Ninh Kiều, es una parada independiente y fácil de incluir en una mañana o tarde en el centro de Can Tho. Abre de martes a jueves de 8:00 a 11:00 y de 14:00 a 17:00, y sábados y domingos de 8:00 a 11:00 y de 18:30 a 21:00; permanece cerrado los lunes y viernes, así que conviene planificar la visita teniendo esto en cuenta. Lo ideal es ir un día de semana por la mañana, cuando la galería está casi vacía, o aprovechar el inusual horario nocturno de fin de semana para un recorrido más fresco y tranquilo.
 faq:
   - q: ¿Cuál es el horario del Museo de Can Tho?
     a: 'De martes a jueves: 8:00 a 11:00 y 14:00 a 17:00. Sábados y domingos: 8:00 a 11:00 y 18:30 a 21:00. Cerrado los lunes y viernes.'
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Si se leen con detenimiento los carteles explicativos, hay que calcular entre 60 y 90 minutos; para un recorrido más rápido, unos 30 a 40 minutos son suficientes.
   - q: ¿Es fácil llegar al museo desde el centro de Can Tho?
-    a: 'Sí: se encuentra en el número 1 de la calle Hòa Bình, en el distrito de Ninh Kiều, a unos 10-15 minutos caminando desde el muelle de Ninh Kieu y la mayoría de los hoteles junto al río, o a un corto trayecto en Grab o taxi.'
+    a: 'Sí: se encuentra en el número 1 de la calle Hòa Bình, en Ninh Kiều, a unos 10-15 minutos caminando desde el muelle de Ninh Kieu y la mayoría de los hoteles junto al río, o a un corto trayecto en Grab o taxi.'
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
     a: Las mañanas de días de semana, justo después de la apertura a las 8:00, suelen ser las menos concurridas. El turno nocturno de sábado y domingo, de 18:30 a 21:00, también tiene poca afluencia y resulta más fresco que las visitas diurnas.
   - q: ¿Las exhibiciones están rotuladas en inglés?
@@ -22,11 +22,11 @@ faq:
 
 No se visita el Museo de Can Tho en busca de un montaje sofisticado. Se va porque muestra, sala por sala, cómo se formó realmente esta ciudad del Delta del Mekong —los mercados flotantes, la resistencia en tiempos de guerra, la vida del cultivo de arroz— de una manera que el simple paseo por el malecón no logra transmitir.
 
-Ya el propio edificio merece una mirada antes de entrar. Se trata de una construcción amplia, de tonos claros y fachada con columnata, situada en la calle Hòa Bình, una de las piezas de arquitectura cívica más imponentes del distrito de Ninh Kiều. Además, está lo bastante cerca del río como para incluirla sin problema en un recorrido a pie.
+Ya el propio edificio merece una mirada antes de entrar. Se trata de una construcción amplia, de tonos claros y fachada con columnata, situada en la calle Hòa Bình, una de las piezas de arquitectura cívica más imponentes de Ninh Kiều. Además, está lo bastante cerca del río como para incluirla sin problema en un recorrido a pie.
 
 ## Cómo llegar
 
-El museo se encuentra en el número 1 de la calle Hòa Bình, en pleno corazón de Ninh Kiều, el mismo distrito central donde están el muelle de Ninh Kieu y el mercado nocturno.
+El museo se encuentra en el número 1 de la calle Hòa Bình, en pleno corazón de Ninh Kiều, la misma zona central donde están el muelle de Ninh Kieu y el mercado nocturno.
 
 Desde la mayoría de los hoteles junto al río se llega caminando en 10 a 15 minutos. Un taxi o un Grab desde cualquier punto del centro de Can Tho debería costar poco y tardar muy poco tiempo.
 

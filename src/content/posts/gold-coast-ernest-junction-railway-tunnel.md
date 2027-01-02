@@ -48,9 +48,9 @@ faq:
   - q: Is it open at night?
     a: There's no gate, so you can get in at any hour, but go in daylight. The ground is uneven and often wet, and Ashmore Road is busy.
   - q: How long should I spend there?
-    a: About 30 to 45 minutes is enough to see the portal and cutting. Pair it with Southport or the Broadwater parklands nearby.
+    a: About 30 to 45 minutes is enough to walk through the tunnel and see both portals. Pair it with Southport or the Broadwater parklands nearby.
   - q: Can I walk through the tunnel?
-    a: Only where it's clearly open and safe. If the portal is fenced, gated or signed, stay outside, since closures at old tunnels often protect wildlife or visitors.
+    a: Yes. The 114-metre tunnel is open to walkers, and it curves, so you can't see one end from the other. If the portal is fenced, gated or signed, stay outside, since closures at old tunnels often protect wildlife or visitors.
 aiGenerated: true
 draft: false
 updatedDate: '2027-01-02'
@@ -58,7 +58,7 @@ updatedDate: '2027-01-02'
 
 ## A railway with no trains
 
-A concrete-lined mouth opens in the bush beside a suburban road. That's Ernest Junction Railway Tunnel, at 797 Ashmore Rd, Molendinar. Dozens of cars pass it every minute, and almost nobody slows down.
+A concrete-lined mouth opens in the bush below a suburban road. That's Ernest Junction Railway Tunnel, at 797 Ashmore Rd, Molendinar. Drivers on Ashmore Road pass right over it, and the wooded surrounds hide the portals from view.
 
 The tunnel is a leftover from the South Coast railway. That line once carried trains from Brisbane to Southport and, on a separate branch, towards the Tweed, until the Queensland government closed it in 1964. The rails came up and most of the route went under roads and houses. This stretch of cutting and tunnel didn't.
 

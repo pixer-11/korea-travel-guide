@@ -47,7 +47,7 @@ faq:
   - q: How do I get to Singapore Skyline View?
     a: Take the MRT to Bayfront Station on the Circle or Downtown Line. Follow the signs to The Shoppes at Marina Bay Sands and go out the waterfront side to the promenade at 10 Bayfront Ave. You can also walk over the Helix Bridge from the Marina Centre side.
   - q: When is the quietest time to visit?
-    a: There's no weekday data. On weekends it's usually quietest from 7am to 8am and busiest from 4pm to 5pm and 8pm to 11pm, so weekend mornings are the best bet. Avoid weekend evenings if you want space at the railing.
+    a: On weekends it's usually quietest from 7am to 8am and busiest from 4pm to 5pm and 8pm to 11pm, so weekend mornings are the best bet. Avoid weekend evenings if you want space at the railing.
   - q: Is it open at night?
     a: Yes. It's open 24 hours every day. That means you can come late for the lit-up skyline after the 8pm–11pm weekend rush has cleared.
   - q: How long should I spend there?
@@ -56,7 +56,7 @@ faq:
     a: The ArtScience Museum is right beside it, and the Helix Bridge, Gardens by the Bay and the Sands SkyPark Observation Deck are all within walking distance. The Merlion and the Fullerton Hotel are on the other side of the bay loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 heroImage:
   url: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Singapore_%28SG%29%2C_Marina_Bay%2C_Night_View_--_2019_--_4682.jpg/3840px-Singapore_%28SG%29%2C_Marina_Bay%2C_Night_View_--_2019_--_4682.jpg
   credit: 'Photo: Dietmar Rabich / Wikimedia Commons (CC BY-SA 4.0)'
@@ -81,7 +81,7 @@ Coming from the Marina Centre side, you can cross the Helix Bridge. Its steel st
 
 ## Picking your hour
 
-There's no weekday crowd data for this spot, but the weekend figures are clear. On weekends the busiest stretches run from 4pm–5pm and 8pm–11pm. That's when the sunset crowd and the evening light-show audience line the waterfront.
+On weekends the busiest stretches run from 4pm–5pm and 8pm–11pm. That's when the sunset crowd and the evening light-show audience line the waterfront.
 
 The quietest hour at the weekend is usually 7am–8am, so mornings are the safe choice. Arrive between 7am and 8am and you'll have the railing almost to yourself, with soft light falling on the towers opposite.
 

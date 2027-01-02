@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gold-coast-ernest-junction-railway-tunnel
-srcHash: 'd077b171cd7c'
+srcHash: 'ee11331fd2de'
 title: 'Túnel ferroviario de Ernest Junction: guía de viaje de la Gold Coast'
 description: El túnel ferroviario de Ernest Junction se encuentra junto a Ashmore Road, en Molendinar (Gold Coast), a pocos minutos en coche de Southport hacia el interior.
 quickAnswer: El túnel ferroviario de Ernest Junction se encuentra junto a Ashmore Road, en Molendinar (Gold Coast), a pocos minutos en coche de Southport hacia el interior. Es un tramo protegido como patrimonio de la antigua línea ferroviaria de la Costa Sur, clausurada en 1964. El lugar está abierto las 24 horas, pero conviene ir de día, reservar entre 30 y 45 minutos para la visita y llevar un calzado al que no le afecte el barro.
@@ -13,14 +13,14 @@ faq:
   - q: ¿Se puede visitar de noche?
     a: No hay puerta de acceso, así que puede entrar a cualquier hora, pero es mejor ir de día. El terreno es irregular y suele estar mojado, y Ashmore Road tiene mucho tráfico.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Entre 30 y 45 minutos bastan para ver la boca del túnel y la trinchera. Puede combinar la visita con Southport o con los parques del Broadwater, muy cerca.
+    a: Entre 30 y 45 minutos bastan para recorrer el túnel a pie y ver las dos bocas. Puede combinar la visita con Southport o con los parques del Broadwater, muy cerca.
   - q: ¿Se puede atravesar el túnel a pie?
-    a: 'Solo donde esté claramente abierto y sea seguro. Si la boca está vallada, cerrada o señalizada, quédese fuera: en los túneles antiguos, los cierres suelen proteger a la fauna o a los visitantes.'
+    a: 'Sí. El túnel, de 114 metros, está abierto a los peatones y es curvo, así que desde un extremo no se ve el otro. Si la boca está vallada, cerrada o señalizada, quédese fuera: en los túneles antiguos, los cierres suelen proteger a la fauna o a los visitantes.'
 ---
 
 ## Un ferrocarril sin trenes
 
-Junto a una carretera de las afueras, entre la maleza, asoma una boca revestida de hormigón. Es el túnel ferroviario de Ernest Junction (Ernest Junction Railway Tunnel), situado en 797 Ashmore Rd, Molendinar. Por delante pasan decenas de coches cada minuto y casi ninguno reduce la velocidad.
+Más abajo de una carretera de las afueras, entre la maleza, asoma una boca revestida de hormigón. Es el túnel ferroviario de Ernest Junction (Ernest Junction Railway Tunnel), situado en 797 Ashmore Rd, Molendinar. Los conductores de Ashmore Road pasan justo por encima, y el entorno arbolado oculta las bocas a la vista.
 
 El túnel es un vestigio del ferrocarril de la Costa Sur. Por esa línea circulaban antaño trenes de Brisbane a Southport y, por un ramal aparte, hacia el Tweed, hasta que el gobierno de Queensland la clausuró en 1964. Se levantaron los raíles y casi todo el trazado acabó sepultado bajo carreteras y viviendas. Este tramo de trinchera y túnel, en cambio, se salvó.
 

@@ -30,14 +30,28 @@ place:
   businessStatus: OPERATIONAL
   lat: 37.9372489
   lng: 29.120415800000004
-  hoursOmitted: 'hours change with the season: 6:30 AM to 9 PM May to September, 8 AM to 6 PM October to April'
+  hoursOmitted: Hours change with the season, see the guide
   busyness:
     updated: '2026-12-28'
-    weekdayQuiet: [9, 21]
-    weekdayBusy: [15, 16]
-    weekendQuiet: [8, 9, 10, 19, 20, 21]
-    weekendBusy: [12, 13, 14, 15]
-    venueId: 'ven_73764842467162745a47635251787853557879635877444a496843'
+    weekdayQuiet:
+      - 9
+      - 21
+    weekdayBusy:
+      - 15
+      - 16
+    weekendQuiet:
+      - 8
+      - 9
+      - 10
+      - 19
+      - 20
+      - 21
+    weekendBusy:
+      - 12
+      - 13
+      - 14
+      - 15
+    venueId: ven_73764842467162745a47635251787853557879635877444a496843
 tags:
   - pamukkale
   - old quarter
@@ -53,14 +67,14 @@ faq:
   - q: How long should I spend in the necropolis?
     a: Allow 1–2 hours for the cemetery itself. Allow half a day or more if you continue through Frontinus Gate to the theatre, the museum and the travertine terraces.
   - q: What are the opening hours?
-    a: The necropolis is part of the Hierapolis site, which is open every day from 6:30am to 9pm from May to September and from 8am to 6pm from October to April.
+    a: The necropolis is part of the Hierapolis site, which is open every day from 8am to 6pm from October to April, with longer hours from May to September. In summer the North Gate, your way into the necropolis, opens later than the South Gate.
   - q: Is the necropolis included in the Pamukkale ticket?
     a: Yes, the standard Hierapolis–Pamukkale ticket covers it. Pay at the gate, where the current price is posted. The Antique Pool is charged separately.
   - q: What should I bring?
     a: Water and sun protection, because there is almost no shade along the cemetery road. Wear sturdy shoes too. The barefoot rule applies only on the travertine terraces.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 galleryAddedOn: '2026-11-08'
 ---
 
@@ -111,12 +125,12 @@ To get the cemetery largely to yourself, go early. Arriving at opening usually b
 
 ## Light, heat and timing
 
-The Hierapolis site is open every day. From May to September the gates open at 6:30am and close at 9pm. From October to April they open at 8am and close at 6pm, and the ticket office shuts at 5pm.
+The Hierapolis site is open every day. From May to September hours are longer, though the North Gate opens later than the South Gate. From October to April they open at 8am and close at 6pm, and the ticket office shuts at 5pm.
 
 Low sun suits the necropolis best. Raking light in the morning or late afternoon brings out the inscriptions and carved gables, while at midday everything flattens to the same pale grey. Give it 1–2 hours on its own. If you want the whole of Hierapolis plus the terraces, allow half a day or more.
 
 ## Beyond the last tomb
 
-Once through Frontinus Gate, the rest of Hierapolis spreads uphill. The Roman theatre has a restored stage building with carved reliefs. Above it, the Martyrium of St Philip marks the traditional site of the apostle's death. The Hierapolis Archaeology Museum, in the former Roman baths, holds sarcophagi and statues found across the site.
+Once through Frontinus Gate, the rest of Hierapolis spreads uphill. The Roman theatre has a restored stage building with carved reliefs. Above it, the Martyrium of St Philip marks the traditional site of the apostle's death. The Hierapolis Archaeology Museum, in the former Roman baths, holds sarcophagi and statues from Hierapolis, Laodicea and other ancient sites.
 
-Just north of the North Gate is Karahayıt, a spa village known for its red-tinted hot springs. Further afield, the ruins of Laodicea lie on the other side of Denizli. They make a good pairing with a morning among the Hierapolis tombs.
+Just north of the North Gate is Karahayıt, a spa village known for its red-tinted hot springs. Further afield, the ruins of Laodicea lie about 6 km north of Denizli. They make a good pairing with a morning among the Hierapolis tombs.

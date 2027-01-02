@@ -52,21 +52,21 @@ place:
 tags:
   - avignon
   - top attraction
-quickAnswer: Jardin des Doms is the hilltop park directly above the Palais des Papes, open daily from 7:30am, with sweeping views over the Rhône and the Pont Saint-Bénézet. It closes at 6pm from October to March and later in the warmer months. Climb up in late afternoon for the best light, and go in the early morning if you want the paths to yourself. Weekends get busy from noon until early evening. Budget 45 minutes to an hour, more if you linger by the pond or the café.
+quickAnswer: Jardin des Doms is the hilltop park directly above the Palais des Papes, open daily from 7:30am, with sweeping views over the Rhône and the Pont Saint-Bénézet. It closes at 6pm from October to March and later in the warmer months. Climb up in late afternoon for the best light, and go in the early morning if you want the paths to yourself. Weekends get busy from noon until early evening. Budget 45 minutes to an hour, more if you linger by the pond or, in season, the café.
 faq:
   - q: How do I get to Jardin des Doms?
-    a: Walk up Montée des Moulins from the Palais des Papes (about 10-15 minutes on foot from Place de l'Horloge), or take the small lift/funicular near the palace if you'd rather skip the climb.
+    a: Walk up Montée des Moulins from the Palais des Papes (about 10-15 minutes on foot from Place de l'Horloge), or take the little tourist train if you'd rather skip the climb.
   - q: Is there an entry fee?
     a: No, the garden is free. It opens daily at 7:30am and closes at 6pm from October to March, at 8pm in April, May, August and September, and at 10pm in June and July.
   - q: When is the quietest time to visit?
     a: Early morning, on any day. Weekends fill up between noon and the early evening, so try to avoid those hours. In June and July, when the garden stays open until 10pm, the last two hours are calm as well.
   - q: How long should I plan to spend there?
-    a: 45 minutes covers the main terraces and pond; give it a full hour if you want to sit down at the café or linger over the view.
+    a: 45 minutes covers the main terraces and pond; give it a full hour if you want to sit down at the café (open in season) or linger over the view.
   - q: What's nearby?
     a: The Palais des Papes and Pont Saint-Bénézet are both within a short walk downhill, making the garden an easy add-on to either visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -76,15 +76,15 @@ On a clear afternoon you can see the Luberon hills smudged blue in the distance.
 
 ## Getting there
 
-The garden is a short, steep walk from the Palais des Papes. Follow Montée des Moulins and let your legs do the complaining. There's also a small funicular/lift near the Papal Palace that carries visitors up the rock for those who'd rather not climb.
+The garden is a short, steep walk from the Palais des Papes. Follow Montée des Moulins and let your legs do the complaining. You can also come up by the Sainte-Anne stairs behind the palace or the stairs from the Rhône bank, and the little tourist train goes to the garden too.
 
-Either way, you arrive at the top within ten to fifteen minutes of the old town's main square, Place de l'Horloge. No car is needed; central Avignon is compact and walkable.
+On foot, you arrive at the top within ten to fifteen minutes of the old town's main square, Place de l'Horloge. No car is needed; central Avignon is compact and walkable.
 
 ## What to see and do
 
 The park itself is shaded, gravel-pathed, and built around a small artificial pond with ducks and the occasional dozing turtle sunning on a rock. Wander the winding paths under plane trees and umbrella pines, and you'll pop out at various viewpoint terraces facing the river.
 
-There's a modest café on site for a coffee or a cold drink with a view, useful since summer heat on the exposed terraces can be intense. Look for:
+In season there's a modest café on site for a coffee or a cold drink with a view, useful since summer heat on the exposed terraces can be intense. Look for:
 
 - The main belvedere terrace facing the Rhône and Pont Saint-Bénézet
 - The pond and its shaded benches, a good rest stop with kids
@@ -94,7 +94,7 @@ Give yourself 45 minutes for a quick loop, or a full hour if you want to sit by 
 
 ## When to go
 
-The garden opens at 7:30am all year. It closes at 6pm from October to March, at 8pm in April, May, August and September, and at 10pm in June and July. Part of it is closed for works until June 2027, so you may find some paths shut. Weekends are busier throughout the day, and noon to early evening draws the heaviest crowds, especially in summer.
+The garden opens at 7:30am all year. It closes at 6pm from October to March, at 8pm in April, May, August and September, and at 10pm in June and July. Works on the esplanade and access ramps run until June 2027, so you may find some viewpoints and paths shut. Weekends are busier throughout the day, and noon to early evening draws the heaviest crowds, especially in summer.
 
 In June and July, the quietest weekday hours are 8pm to 10pm, when the day-trip crowds have cleared out and the light over the river turns gold. Late spring and early autumn bring comfortable temperatures without July's heat haze, which can dull the long-distance views.
 
@@ -102,7 +102,7 @@ In June and July, the quietest weekday hours are 8pm to 10pm, when the day-trip 
 
 Avignon's Jardin des Doms is well-known and gets busy, so timing your visit matters more than finding a secret entrance. Aim for early morning, right after the 7:30am opening. In June and July you can also drift up after dinner, before the 10pm close.
 
-There's no admission fee to worry about, so you simply walk in. The café inside operates like any French park café. Order at the counter.
+There's no admission fee to worry about, so you simply walk in. In season, the café inside operates like any French park café. Order at the counter.
 
 The mistake most visitors make is treating this as a quick photo stop tacked onto the Palais des Papes. Locals treat it as a proper stroll: they walk the full loop, sit by the pond a while, and catch the view from more than one terrace, since the angle on the Rhône changes as you move around the rock.
 

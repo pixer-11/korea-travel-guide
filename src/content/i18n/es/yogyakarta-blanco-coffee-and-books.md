@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: yogyakarta-blanco-coffee-and-books
-srcHash: '2330282ebe38'
+srcHash: 'a2b62b053b3f'
 title: 'Blanco Coffee And Books: guía de viaje de Yogyakarta'
 description: Blanco Coffee And Books es un café minimalista y luminoso en Jl. Kranggan, en Jetis, justo al norte de la antigua muralla de Yogyakarta y cerca del monumento Tugu Jogja.
 quickAnswer: Blanco Coffee And Books es un café minimalista y luminoso en Jl. Kranggan, en Jetis, justo al norte de la antigua muralla de Yogyakarta y cerca del monumento Tugu Jogja. Vale la pena ir por su café indonesio de origen único y buena procedencia, su breve carta de platos ligeros y su ambiente tranquilo de rincón de lectura; se disfruta mejor un día laborable por la mañana, antes de que lleguen el bullicio del mediodía y el tráfico de instagramers. Calcule entre 45 y 90 minutos de visita y un gasto de nivel medio por un café y algo para picar.
@@ -40,7 +40,7 @@ La distribución con libros y estanterías invita a curiosear, y el interior min
 
 ## Cuándo ir
 
-Las mañanas entre semana (desde la apertura hasta aproximadamente las 10:00) suelen ser el momento más tranquilo, antes de que el café se llene de estudiantes, personas que trabajan de forma remota y visitantes que hacen una parada entre el Tugu y Malioboro. Los fines de semana y al final de la tarde el ambiente se anima notablemente, y como el espacio es reducido y sencillo, los asientos escasean; llegar justo a la apertura o durante la calma de media tarde (entre las 14:00 y las 16:00) aumenta las posibilidades de conseguir mesa.
+Las mañanas entre semana, hasta aproximadamente las 10:00, suelen ser el momento más tranquilo, antes de que el café se llene de estudiantes, personas que trabajan de forma remota y visitantes que hacen una parada entre el Tugu y Malioboro. Los fines de semana y al final de la tarde el ambiente se anima notablemente, y como el espacio es reducido y sencillo, los asientos escasean; llegar justo a la apertura o durante la calma de media tarde (entre las 14:00 y las 16:00) aumenta las posibilidades de conseguir mesa.
 
 Al tratarse de una parada bien conocida y no de un secreto poco frecuentado, conviene contar con una mezcla de habituales locales y viajeros durante toda la semana: no hay que esperar tener el lugar para uno solo.
 

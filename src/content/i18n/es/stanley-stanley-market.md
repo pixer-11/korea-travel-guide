@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: stanley-stanley-market
-srcHash: 'e8cd308ac1db'
+srcHash: '7115906d871a'
 title: 'Mercado de Stanley: Guía de Viaje (4,0★)'
 description: 'El mercado de Stanley es un laberinto de callejones estrechos y techados en el sur de la isla de Hong Kong, repleto de puestos que venden ropa, seda, souvenirs y imitaciones de marcas de diseñador. 4,0★ (8.795 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El mercado de Stanley es un laberinto de callejones estrechos y techados en el sur de la isla de Hong Kong, repleto de puestos que venden ropa, seda, souvenirs y imitaciones de marcas de diseñador. El momento más tranquilo es a las 10:00 en punto, cualquier día de la semana. Los fines de semana, evita las aglomeraciones entre las 12:00 y las 17:00. Dedícale una hora o dos y luego baja paseando hasta el paseo marítimo de Stanley, que es donde realmente vale la pena.
 faq:
   - q: ¿Cómo se llega al mercado de Stanley desde Central?
-    a: Toma el autobús 6, 6X, 6A o 260 desde la terminal de autobuses de Exchange Square, en Central. El trayecto dura entre 25 y 30 minutos y te deja justo cerca de Stanley New Street.
+    a: Toma el autobús 6, 6X o 260 desde la terminal de autobuses de Exchange Square, en Central. El trayecto dura entre 25 y 30 minutos y te deja justo cerca de Stanley New Street.
   - q: ¿Cuál es el momento menos concurrido para visitarlo?
     a: A las 10:00 en punto cualquier día de la semana, o después de las 18:00 entre semana. Evita los fines de semana entre las 12:00 y las 17:00, cuando los grupos turísticos y los excursionistas de un día llenan los callejones.
   - q: ¿Cuánto tiempo conviene dedicarle al mercado?
@@ -29,8 +29,8 @@ Stanley se encuentra en el sur de la isla de Hong Kong, y no hay ninguna estaci�
 
 La ruta más sencilla es en autobús:
 
-- Desde Central (terminal de autobuses de Exchange Square), toma el autobús 6, 6X, 6A o 260
-- Desde Causeway Bay, también circula el autobús 73
+- Desde Central (terminal de autobuses de Exchange Square), toma el autobús 6, 6X o 260
+- Desde Causeway Bay, toma el minibús verde 40 hasta Stanley Village
 - En taxi desde Central, el trayecto dura entre 25 y 30 minutos aproximadamente, según el tráfico
 
 El mercado en sí se extiende a lo largo de Stanley New Street, a pocos pasos de donde te dejan los autobuses.

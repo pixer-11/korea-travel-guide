@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chiayi-taiping-old-street
-srcHash: 'b8c3a590a633'
+srcHash: 'fedb80995ebe'
 title: 'Calle Vieja de Taiping (Taiping Old Street): guía de viaje de Chiayi (4.2★)'
 description: 'En lo alto del municipio de Meishan, entre las colinas del condado de Chiayi, la aldea de Taiping alberga su célebre Calle Vieja, a la que se sube desde Meishan por la famosa carretera de las 36 Curvas. 4.2★ (10,002 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Calle Vieja de Taiping se encuentra en la aldea del mismo nombre, en lo alto del municipio de Meishan, entre las colinas del condado de Chiayi. Se llega por la famosa carretera de las 36 Curvas, que asciende desde Meishan. Este breve callejón de edificios de la época colonial japonesa y puestos de comida se complementa de forma natural con el cercano Puente Colgante de Taiping, así que conviene reservar media jornada para la excursión completa. Recibe muchos visitantes, sobre todo los fines de semana, por lo que lo mejor es llegar temprano y conducir con prudencia por la carretera de montaña.
@@ -11,7 +11,7 @@ faq:
   - q: ¿La Calle Vieja de Taiping está abierta por la noche?
     a: Se trata de una vía pública abierta de día y de noche. Sin embargo, los puestos y las tiendas fijan su propio horario y muchos cierran al anochecer. Es durante el día cuando realmente hay algo que ver y comer.
   - q: ¿El Puente Colgante de Taiping forma parte de la calle vieja?
-    a: Está cerca, pero funciona de forma independiente. El puente tiene su propio horario y sus propias condiciones de acceso, y puede cerrar por mal tiempo. Antes de ir, consulte los horarios de este mes en la información turística oficial del condado de Chiayi.
+    a: Está cerca, pero funciona de forma independiente. El puente cierra los miércoles (salvo los festivos nacionales) y puede cerrar por mal tiempo. Entre semana cierra a las 16:30 de noviembre a marzo y a las 17:30 de abril a octubre, y los sábados permanece abierto hasta las 20:00. La última entrada es 30 minutos antes del cierre, así que consulte la web oficial del puente antes de ir.
   - q: ¿Cuánto tiempo conviene dedicar a Taiping?
     a: Con dos o tres horas basta para recorrer la calle vieja, hacer una parada para picar algo y cruzar el puente colgante. A eso hay que sumar el tiempo de subida y bajada por las 36 Curvas, que la mayoría combina con una parada en el pueblo de Meishan.
   - q: ¿Hay mucha gente?
@@ -49,7 +49,7 @@ Si no dispone de coche, consulte antes de salir las líneas de autobús del cond
 
 El gran atractivo es el puente. Conocido como 太平雲梯 (la «Escalera de Nubes de Taiping»), el Puente Colgante de Taiping atraviesa un profundo valle cerca de la aldea, con una pasarela suspendida a gran altura sobre laderas boscosas. En los días despejados se divisa la llanura de Chiayi, y cuando llega la niebla de montaña, el otro extremo puede desaparecer en ella.
 
-El puente funciona con independencia de la calle vieja: tiene su propio horario, sus propias condiciones de acceso y sus propios cierres por mal tiempo o mantenimiento. Antes de organizar el día en torno a él, consulte en la información turística oficial del condado de Chiayi los horarios de este mes y las condiciones de entrada.
+El puente funciona con independencia de la calle vieja. Cierra todos los miércoles, salvo que sea festivo nacional, y también puede cerrar por mal tiempo, así que consulte la web oficial del puente antes de organizar el día en torno a él. Hay escalones en ambos extremos, por lo que no pueden pasar sillas de ruedas ni cochecitos, y no se permiten los zapatos de tacón alto ni los paraguas abiertos.
 
 Como ocurre en todos los puentes colgantes, la plataforma se mueve un poco al pisarla. Quien no se sienta cómodo con las alturas debería probar el primer tramo antes de decidirse a cruzarlo entero.
 

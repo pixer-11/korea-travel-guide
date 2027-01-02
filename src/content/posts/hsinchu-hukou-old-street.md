@@ -55,7 +55,7 @@ faq:
     a: "It's a public street, so you can walk it at any hour. The shops and food stalls keep their own hours, though, and most close well before late evening. Visit in the daytime if you want to eat and shop."
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A street you walk under, not along
@@ -90,9 +90,9 @@ The old street isn't next to the modern station. That surprises people who arriv
 - **By car or scooter:** Hukou sits just off National Freeway 1, north of Hsinchu City. On busy weekends the streets near the old street fill up, so park at the edge of town and walk in.
 - **From Hsinchu City:** many visitors simply take a taxi. It saves you the train-plus-bus connection.
 
-## Temples at the ends of the brick
+## The temple by the brick
 
-The arcades give the street its photos, and the temples give it a reason to exist. **Sanyuan Temple** (三元宮) stands by the old street and is still in daily use. You'll usually find incense burning in the main hall and locals stopping in to pray. **Hukou Tianhou Temple** (天后宮), dedicated to Mazu, is a short walk away.
+The arcades give the street its photos, and the temple gives it a reason to exist. **Sanyuan Temple** (三元宮) stands by the old street and is still in daily use. You'll usually find incense burning in the main hall and locals stopping in to pray.
 
 A sensible loop takes about 1–2 hours:
 

@@ -1,6 +1,6 @@
 ---
 title: "Song of the Forest: Chiayi Travel Guide (4.2★)"
-description: 'Song of the Forest is a free-standing public artwork in Chiayi City''s East District, on Wenhua Road: a large dome built from reclaimed wooden railroad ties inside a small landscaped park. 4.2★ (6,076 reviews). What visitors say, hours, and tips.'
+description: 'Song of the Forest is a free-standing public artwork in Chiayi City''s East District, on Wenhua Road: a tall tower of layered timber by artist Wang Wen-chih, with a woven bronze dome, inside a small landscaped park. 4.2★ (6,076 reviews). What visitors say, hours, and tips.'
 country: "Taiwan"
 region: "Chiayi"
 category: "attraction"
@@ -51,26 +51,26 @@ place:
 tags:
   - "chiayi"
   - "night view"
-quickAnswer: 'Song of the Forest is a free-standing public artwork in Chiayi City''s East District, on Wenhua Road: a large dome built from reclaimed wooden railroad ties inside a small landscaped park. It''s open 24 hours. Weekends are busiest from 8am–12pm and 4pm–8pm, so aim for a weekday or the early-afternoon gap on weekends, and allow 20–40 minutes.'
+quickAnswer: 'Song of the Forest is a free-standing public artwork in Chiayi City''s East District, on Wenhua Road: a tall tower of layered timber by artist Wang Wen-chih, with a woven bronze dome, inside a small landscaped park. It''s open 24 hours. Weekends are busiest from 8am–12pm and 4pm–8pm, so aim for a weekday or the early-afternoon gap on weekends, and allow 20–40 minutes.'
 faq:
   - q: When is the quietest time to visit Song of the Forest?
     a: BestTime's forecast doesn't name a quietest window, but it shows weekends are busiest from 8am–12pm and 4pm–8pm. Avoid those hours. A weekday visit, or the early-afternoon gap on a weekend, gives you the best chance of a clear photo under the dome.
   - q: How do I get to Song of the Forest from Chiayi Station?
     a: It's on Wenhua Road in Chiayi City's East District, a short taxi ride from Chiayi TRA Station. You can also walk or take a YouBike. Show taxi drivers the Chinese name 森林之歌. From the HSR station in Taibao, go into the city by shuttle bus or taxi first.
   - q: How long should I spend there?
-    a: 'Most visitors stay 20–40 minutes: walk under the dome, circle it for photos and sit on the lawn for a while. It fits easily into a half-day loop with Hinoki Village and Beimen Station.'
+    a: 'Most visitors stay 20–40 minutes: walk under the dome, circle the tower for photos and sit on the lawn for a while. It fits easily into a half-day loop with Hinoki Village and Beimen Station.'
   - q: Is Song of the Forest open at night?
-    a: The park is open day and night. Because it's an outdoor public space, access can change for events or maintenance, so check locally before a very late or very early visit.
+    a: The park is open day and night, and the tower lights come on at 5:30pm from September to February and 6:30pm from March to August. Because it's an outdoor public space, access can change for events or maintenance, so check locally before a very late or very early visit.
   - q: What else is nearby?
     a: Hinoki Village and Beimen Station on the Alishan Forest Railway are in the same northern part of the city. Further south, Wenhua Road leads to the night market, where you can try Chiayi turkey rice. Chiayi Park is a short ride east.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
-## Timber laid where trains once ran
+## Timber that remembers the railway
 
-Look up and you see sleepers. Hundreds of old wooden railroad ties are stacked and angled into a great open dome, the kind of timber that once carried logging trains down from Alishan. Light comes through the gaps between the beams, so the shadows on the ground move as the sun does.
+Look up and you see timber. Layers of wooden beams rise into a tall tower inspired by Alishan's sacred trees and mountain railway. A woven bronze dome opens to the sky. Light comes through the gaps between the beams, so the shadows on the ground move as the sun does.
 
 Its Mandarin name is 森林之歌 (Sēnlín zhī gē), "Song of the Forest". The name and the material both point to Chiayi's past as the lowland railhead of the Alishan Forest Railway. The city grew rich on cypress and cedar hauled from the mountains.
 
@@ -80,12 +80,12 @@ The artwork sits in a landscaped green space on Wenhua Road. Grass, paths and lo
 
 This is a short, visual stop. Most people stay 20–40 minutes.
 
-- **Walk underneath.** The view straight up through the beams is the shot most visitors come for.
-- **Circle the outside.** From a distance the dome reads as one shape. Up close you see that it is made of separate weathered ties, and many still carry bolt holes and wear marks.
+- **Walk inside.** Woven aluminium walkways lead you in, and the view straight up is the shot most visitors come for.
+- **Circle the outside.** From a distance the tower reads as one shape. Up close you see the layers of timber, with rail, steel and stone worked in.
 - **Watch the light.** The gaps between the timbers throw striped shadows, and these shift through the day.
 - **Sit on the lawn.** The surrounding green space makes this a natural pause between sights in the northern half of the city.
 
-There are no exhibits, no ticket booth and no indoor space. Read it as open-air sculpture in a pocket park, not a museum.
+There are no exhibits and no ticket booth, though you can step inside the tower. Read it as open-air sculpture in a pocket park, not a museum.
 
 ## Dodging the weekend camera crowd
 
@@ -100,7 +100,7 @@ The park is open day and night. Outdoor public spaces can still change access fo
 Taiwanese visitors take photos seriously here, and there is an unspoken rhythm to it.
 
 - **Take turns.** People often wait for a clear shot of the dome. Step out of frame once you have yours, rather than lingering in the centre.
-- **Don't climb.** The ties are an artwork, not a jungle gym. Stay on the ground.
+- **Don't climb.** The timbers are an artwork, not a jungle gym. Stay on the ground.
 - **Keep tripods compact.** On a busy weekend a wide tripod blocks the path under the canopy.
 - **Use the name.** If you take a taxi, show the driver 森林之歌. It gets you there faster than an English name.
 - **Carry your rubbish out.** Public bins can be sparse in Taiwanese parks, and locals often take waste home.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: borjomi-borjomi-plato-cafe-bar
-srcHash: '24fc1ad3092a'
+srcHash: '07ff5c526214'
 title: 'Borjomi Plato Cafe&Bar: guía de viaje (4.4★)'
 description: En Borjomi, la ciudad balneario georgiana famosa por su agua mineral, Borjomi Plato Cafe&Bar ofrece bar y parrilla a precios moderados. Con 4.4★ (190 reseñas), repasamos qué opinan los visitantes, el horario y algunos consejos.
 quickAnswer: Borjomi Plato Cafe&Bar es un bar con parrilla de precio medio situado en Borjomi, la ciudad balneario de Georgia conocida por su agua mineral. Abre todos los días de 10am a 10pm. Según las previsiones, la franja de mayor afluencia son las noches del fin de semana, de 7pm a 9pm. Si almuerza tarde o cena temprano, conseguirá mesa con menos espera.
@@ -71,7 +71,7 @@ Dedique medio día al parque y las piscinas y luego coma. O bien coma primero y 
 
 La mayoría de los viajeros llega desde Tiflis. Las marshrutkas (microbuses compartidos) salen de la estación de autobuses de Didube y tardan entre dos horas y media y tres horas aproximadamente. Por la misma ruta circula también un tren, más lento. En coche propio, se sigue la principal autopista este-oeste hasta Jashuri (Khashuri), donde se gira hacia el sur para entrar en el desfiladero.
 
-Para quien viene del oeste, Borjomi es una parada natural entre Kutaisi y Ajaltsije (Akhaltsikhe), lo que la convierte en un buen alto para almorzar camino de Vardzia, el monasterio rupestre situado más al sur. En invierno, el tren de vía estrecha que lleva a la estación de esquí de Bakuriani también parte de Borjomi, de modo que una comida aquí puede abrir o cerrar una jornada de esquí.
+Para quien viene del oeste, Borjomi es una parada natural entre Kutaisi y Ajaltsije (Akhaltsikhe), lo que la convierte en un buen alto para almorzar camino de Vardzia, el monasterio rupestre situado más al sur. De Borjomi parte también el tren de vía estrecha que lleva a la estación de esquí de Bakuriani.
 
 ## ¿Merece la pena el desvío?
 

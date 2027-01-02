@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: mumbai-leopold-cafe
-srcHash: '75a9c387283d'
+srcHash: 'f47bd7a92c1e'
 title: 'Leopold Cafe: Guía de viaje de Mumbai (4.2★)'
 description: 'Leopold Cafe es el histórico bar-restaurante de 1871 situado en Colaba Causeway, abierto todos los días de 7:30 a. m. a 12:30 a. m., donde se sirve de todo, desde tortillas hasta butter chicken y cerveza fría, bajo ventiladores de techo que giran despacio y paredes cubiertas de espejos. 4.2★ (33,226 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Leopold Cafe es el histórico bar-restaurante de 1871 situado en Colaba Causeway, abierto todos los días de 7:30 a. m. a 12:30 a. m., donde se sirve de todo, desde tortillas hasta butter chicken y cerveza fría, bajo ventiladores de techo que giran despacio y paredes cubiertas de espejos. Los fines de semana, de 3 p. m. a 11 p. m., es cuando más gente hay, así que si quieres conseguir mesa sin esperar, ve entre las 7:30 a. m. y el mediodía, cualquier día de la semana. Calcula entre 45 y 90 minutos para la visita, o más si te instalas con una bebida a observar el ir y venir de Colaba Causeway.
 faq:
   - q: ¿Cómo llego a Leopold Cafe desde las estaciones de tren de Mumbai?
-    a: Está a unos 15–20 minutos en taxi o auto-rickshaw tanto desde Churchgate como desde CST, ya que Colaba no forma parte de la red ferroviaria suburbana. Queda a poca distancia a pie de la Puerta de la India (Gateway of India) y del hotel Taj Mahal Palace.
+    a: Está a unos 15–20 minutos en taxi tanto desde Churchgate como desde CST, ya que Colaba no forma parte de la red ferroviaria suburbana. Queda a poca distancia a pie de la Puerta de la India (Gateway of India) y del hotel Taj Mahal Palace.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Entre las 7:30 a. m. y las 12 p. m., ya sea entre semana o en fin de semana. Conviene evitar las tardes y noches de fin de semana, aproximadamente de 3 p. m. a 11 p. m., cuando siempre hay más gente.
   - q: ¿Cuánto tiempo debería reservar para la visita?
@@ -28,7 +28,7 @@ Las marcas de balas en la pared y una pequeña placa recuerdan, sin estridencias
 
 ## Cómo llegar
 
-Leopold se encuentra en Shahid Bhagat Singh Road, sobre Colaba Causeway, a cinco minutos a pie de la Puerta de la India (Gateway of India) y del hotel Taj Mahal Palace, y a un corto paseo del Museo Príncipe de Gales (CSMVS). Si viajas en tren, tanto la estación Churchgate como la CST (Chhatrapati Shivaji Maharaj Terminus) quedan a unos 15–20 minutos en taxi o auto-rickshaw, ya que Colaba en sí no cuenta con estación propia dentro de la red ferroviaria suburbana.
+Leopold se encuentra en Shahid Bhagat Singh Road, sobre Colaba Causeway, a cinco minutos a pie de la Puerta de la India (Gateway of India) y del hotel Taj Mahal Palace, y a un corto paseo del Museo Príncipe de Gales (CSMVS). Si viajas en tren, tanto la estación Churchgate como la CST (Chhatrapati Shivaji Maharaj Terminus) quedan a unos 15–20 minutos en taxi. Los auto-rickshaws no pueden circular por el sur de Mumbai. Colaba no tiene estación de tren suburbano, aunque la línea de metro Aqua Line termina en la estación Cuffe Parade, en Colaba.
 
 La mayoría de los visitantes lo incorpora a un recorrido a pie por Colaba: primero la Puerta de la India, luego los puestos del mercado de Colaba Causeway y, para el descanso, Leopold.
 
@@ -52,4 +52,4 @@ Hoy en día, la gran mayoría paga con tarjeta o con UPI (pago móvil), aunque e
 
 No hay un sistema real de reservas para visitas informales: en las horas pico se hace fila en la puerta y se asigna mesa a medida que se liberan, así que una pareja consigue sitio más rápido que un grupo de seis. El error de etiqueta más común entre quienes visitan por primera vez es tratar el lugar únicamente como una foto vinculada a los atentados de 2008; para los locales, es ante todo un café en funcionamiento, parte de un negocio con siglo y medio de historia.
 
-Lo apropiado es leer la pequeña placa conmemorativa con respeto y luego acomodarse a pedir como cualquiera. Basta con decir "Leopold" para que cualquier taxista o conductor de auto-rickshaw en el sur de Mumbai sepa exactamente dónde dejarte.
+Lo apropiado es leer la pequeña placa conmemorativa con respeto y luego acomodarse a pedir como cualquiera. Basta con decir "Leopold" para que cualquier taxista en el sur de Mumbai sepa exactamente dónde dejarte.

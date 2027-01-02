@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: konya-karatay-madrasa
-srcHash: '73780e8062a5'
+srcHash: '58a6b5fd59e1'
 title: 'Madrasa de Karatay: guía de viaje de Konya (4.6★)'
 description: 'En el barrio de Ferhuniye, al pie de la colina de Alaeddin, se alza la madrasa de Karatay, un colegio selyúcida del siglo XIII que hoy acoge un museo de cerámica histórica. 4.6★ (2,391 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el barrio de Ferhuniye de Konya, al pie de la colina de Alaeddin, se alza la madrasa de Karatay (Karatay Medresesi), un colegio selyúcida del siglo XIII convertido hoy en museo de cerámica histórica. Abre todos los días a las 9am. En invierno cierra a las 5:30pm, con última entrada a las 5pm, y en verano cierra más tarde. Basta con dedicarle entre 45 minutos y una hora. Conviene combinar la visita con la mezquita de Alaeddin, situada justo enfrente, y con la madrasa de İnce Minareli, en la otra ladera de la colina.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el horario de apertura?
     a: Abre todos los días a las 9am. En invierno cierra a las 5:30pm, con última entrada a las 5pm, y en verano cierra más tarde. El horario puede variar en las festividades religiosas, así que, si su visita coincide con alguna de ellas, consulte la web oficial del museo.
   - q: ¿Cuánto tiempo hay que dedicarle a la visita?
-    a: Calcule entre 45 minutos y una hora, tiempo suficiente para contemplar la cúpula de cerámica y recorrer las vitrinas con los azulejos del palacio de Kubadabad. Si además quiere ver la mezquita de Alaeddin y la madrasa de İnce Minareli, en la misma colina, añada un par de horas.
+    a: Calcule entre 45 minutos y una hora, tiempo suficiente para contemplar la cúpula de cerámica y recorrer los azulejos del palacio de Kubadabad en las salas laterales. Si además quiere ver la mezquita de Alaeddin y la madrasa de İnce Minareli, en la misma colina, añada un par de horas.
   - q: ¿Por qué es famosa la madrasa de Karatay?
     a: Por su cúpula, de 1251, revestida de mosaicos cerámicos de color turquesa y azul oscuro que dibujan estrellas en torno a un óculo abierto, con un estanque en el suelo justo debajo. El edificio alberga además el museo de cerámica de Konya, que incluye azulejos figurativos del palacio selyúcida de Kubadabad, a orillas del lago Beyşehir.
   - q: ¿Cómo se pueden evitar los grupos organizados?
@@ -49,7 +49,7 @@ A un lado se encuentra una pequeña estancia abovedada donde reposa el propio Ce
 
 ## La cerámica de Kubadabad
 
-Las vitrinas dispuestas alrededor de la sala son el segundo gran motivo para visitar el museo. Muchas contienen azulejos procedentes de las excavaciones del palacio de Kubadabad, una residencia de verano selyúcida situada a orillas del lago Beyşehir, al suroeste de Konya.
+Los azulejos de Kubadabad son el segundo gran motivo para visitar el museo. Se exponen en la sala de la tumba de Karatay y en las celdas de estudiantes del lado sur. Proceden de las excavaciones del palacio de Kubadabad, una residencia de verano selyúcida situada a orillas del lago Beyşehir, al suroeste de Konya.
 
 Nada tienen que ver con la abstracción de la cúpula. Las piezas en forma de estrella de ocho puntas se alternan con otras cruciformes, y en muchas aparecen figuras: soberanos sentados, águilas bicéfalas, esfinges, animales de caza y peces. Figuran entre los testimonios más nítidos que se conservan del gusto de la corte selyúcida.
 

@@ -49,15 +49,15 @@ faq:
   - q: Is it expensive?
     a: No. It's a mid-range noodle shop. The current prices are on the menu at the door.
   - q: What's nearby after eating?
-    a: The Level park and skate park are right outside. The Open Market is a short walk up London Road. The North Laine and the Royal Pavilion are about 10 minutes south on foot.
+    a: The Level park and skate park are a short walk east. The Open Market is a short walk up London Road. The North Laine and the Royal Pavilion are about 10 minutes south on foot.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Bowls on London Road
 
-London Road is Brighton's working high street. It has discount shops, cafés, takeaways and bus stops, and none of the polish of the seafront or the Lanes. Noodles Street sits at number 14, near the southern end where the road meets The Level and the stone spire of St Peter's Church.
+London Road is Brighton's working high street. It has discount shops, cafés, takeaways and bus stops, and none of the polish of the seafront or the Lanes. Noodles Street sits at number 14, near the southern end, close to The Level and the stone spire of St Peter's Church.
 
 It's a noodle shop, plain and simple. It isn't trying to be a destination restaurant. Prices are mid-range, and the reviews are glowing for a place this size. Plenty of people walk past it on the way into town without looking up. That makes it a good find if you want a hot bowl without a seafront queue.
 
@@ -84,7 +84,7 @@ A few ways to fit it in:
 - **Mid-afternoon:** come after the usual lunch hour when you want something hot.
 - **After dark:** stop by after a gig or a pint in the North Laine. Get there well before the 10pm close so the kitchen has time to cook.
 
-Afterwards, The Level is right outside. Its skate park and grass are good for a walk. The Open Market is a short stroll up London Road on Marshalls Row.
+Afterwards, The Level is a short walk east. Its skate park and grass are good for a walk. The Open Market is a short stroll up London Road on Marshalls Row.
 
 ## Ordering, paying and tipping
 

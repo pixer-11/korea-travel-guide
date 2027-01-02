@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: bath-american-museum-gardens
-srcHash: '5d8b63c06be1'
+srcHash: '3a5411f97211'
 title: 'American Museum & Gardens: guía de viaje de Bath (4.5★)'
 description: En Claverton Manor, sobre el valle de Limpley Stoke y a unos 4 km al sureste del centro de Bath, se encuentra el American Museum & Gardens. Con una valoración de 4.5★ (1,343 reseñas), aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
-quickAnswer: El American Museum & Gardens ocupa Claverton Manor, en Claverton Down. Está a unos 4 km al sureste del centro de Bath y domina desde lo alto el valle de Limpley Stoke. Abre de martes a domingo, de 10am a 5pm, o hasta las 4pm en invierno, y cierra unas semanas a partir de principios de enero. Reserve media jornada para recorrer las salas de época, la colección de colchas y los jardines.
+quickAnswer: El American Museum & Gardens ocupa Claverton Manor, en Claverton Down. Está a unos 4 km al sureste del centro de Bath y domina desde lo alto el valle de Limpley Stoke. Abre de martes a domingo, de 10am a 5pm, o hasta las 4pm en invierno, cuando el museo de la casa abre a las 11am. Después del 3 de enero de 2027 cierra por el descanso invernal, así que compruebe la fecha de reapertura antes de ir. Reserve media jornada para recorrer las salas de época, la colección de colchas y los jardines.
 faq:
   - q: ¿Dónde se encuentra el American Museum & Gardens de Bath?
     a: Su dirección es Claverton Manor, Claverton Down, Bath BA2 7BD. Se halla a unos 4 km al sureste del centro, cerca de la Universidad de Bath (University of Bath), en una loma que domina el valle de Limpley Stoke.
   - q: ¿Abre el museo todo el año?
-    a: No. Cierra unas semanas, desde principios de enero hasta mediados de febrero aproximadamente. El resto del año abre de martes a domingo, de 10am a 5pm, y también los lunes durante las vacaciones escolares de la zona. En invierno cierra a las 4pm. También cierra del 24 al 26 de diciembre.
+    a: No. Cada año cierra por el descanso invernal a partir de principios de enero (en 2027, después del 3 de enero), así que compruebe la fecha de reapertura antes de ir. El resto del año abre de martes a domingo, de 10am a 5pm, y también los lunes durante las vacaciones escolares de la zona. En invierno cierra a las 4pm, y el museo de la casa no abre hasta las 11am. También cierra del 24 al 26 de diciembre.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule media jornada. Así podrá ver con calma las salas de época, la colección de colchas y la exposición temporal que haya, además de pasear por el jardín de Mount Vernon y el arboreto.
   - q: ¿Cómo se llega sin coche?
@@ -33,7 +33,7 @@ No se pierda:
 - **Las colchas y los textiles**, una de las colecciones de colchas estadounidenses más célebres fuera de Estados Unidos
 - **El arte popular**: muebles pintados, veletas y retratos obra de artistas autodidactas
 - **Las piezas de los pueblos nativos americanos**, expuestas en las galerías situadas más allá de las salas de época
-- **Las exposiciones temporales**, que van cambiando y a menudo ocupan una planta entera
+- **Las exposiciones temporales**, que van cambiando y se muestran en la Exhibition Gallery
 
 La casa guarda además una curiosidad: en 1897, en sus terrenos, un joven Winston Churchill pronunció su primer discurso político.
 
@@ -55,7 +55,7 @@ Quien prefiera caminar encontrará abajo, en el fondo del valle, el camino de si
 
 ## Cómo aprovechar al máximo un día en Claverton
 
-La temporada va aproximadamente de mediados de febrero a principios de enero, con una programación aparte en Navidad. El museo abre de martes a domingo, de 10am a 5pm, y en invierno cierra a las 4pm. Los lunes solo abre durante las vacaciones escolares de la zona.
+La temporada termina a principios de enero y vuelve a empezar tras el descanso invernal, con una programación aparte en Navidad. El recinto abre de martes a domingo, con un horario más reducido en invierno. Los lunes solo abre durante las vacaciones escolares de la zona.
 
 Algunos consejos para disfrutar más del día:
 

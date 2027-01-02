@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: marina-bay-skypark-observation-deck
-srcHash: 'affcdcafd5d9'
+srcHash: '50d1465bb424'
 title: 'SkyPark Observation Deck: Guía de viaje de Marina Bay'
 description: 'El SkyPark Observation Deck se encuentra en lo alto de la Torre 3 de Marina Bay Sands, a 56 pisos de altura, y ofrece el panorama emblemático de Singapur: los Supertrees de Gardens by the Bay, el Singapore Flyer y el horizonte del centro de la ciudad en una sola vista panorámica.'
 quickAnswer: 'El SkyPark Observation Deck se encuentra en lo alto de la Torre 3 de Marina Bay Sands, a 56 pisos de altura, y ofrece el panorama emblemático de Singapur: los Supertrees de Gardens by the Bay, el Singapore Flyer y el horizonte del centro de la ciudad en una sola vista panorámica. Compra las entradas con horario asignado en línea con antelación, llega entre 30 y 45 minutos antes del atardecer, y calcula unos 45–60 minutos en la parte superior. Es una de las atracciones más visitadas de la ciudad (4.6 estrellas, casi 14,000 reseñas), así que espera encontrar aglomeraciones y planifica en consecuencia en lugar de esperar tranquilidad.'
 faq:
   - q: ¿Cómo llego al SkyPark Observation Deck?
-    a: Toma la estación Bayfront MRT (líneas Circle o Downtown) y sigue el enlace subterráneo hacia Marina Bay Sands; luego dirígete al vestíbulo de la Torre 3, que cuenta con una entrada específica para la compra de entradas al SkyPark, separada del centro comercial y del casino.
+    a: Toma la estación Bayfront MRT (líneas Circle o Downtown) y sigue el enlace subterráneo hacia Marina Bay Sands; luego dirígete a la Hotel Tower 3 (Torre 3). Su vestíbulo está cerrado por obras del 6 de enero a finales de julio de 2027, así que sigue las señales hasta la pasarela exterior junto a la Torre 1.
   - q: ¿Cuánto cuesta y necesito reservar con antelación?
     a: Los precios de las entradas cambian periódicamente, así que consulta el sitio web oficial de Marina Bay Sands para conocer las tarifas actuales antes de ir. Se recomienda encarecidamente reservar en línea un horario de entrada con antelación, especialmente para las visitas al atardecer, ya que las entradas del mismo día pueden agotarse.
   - q: ¿Cuál es la mejor hora del día para visitarlo?
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-El SkyPark Observation Deck corona la Torre 3 de Marina Bay Sands, en 10 Bayfront Avenue, a 56 pisos por encima de la bahía. Es el único mirador público que te sitúa a la altura de la icónica silueta del hotel en forma de tabla de surf, mientras contemplas desde arriba los mismos jardines y el mismo horizonte que hacen que Marina Bay sea reconocible en todo el mundo.
+El SkyPark Observation Deck corona la Torre 3 de Marina Bay Sands, en 10 Bayfront Avenue, a 56 pisos por encima de la bahía. Te sitúa sobre el propio SkyPark del hotel, con su icónica forma de barco, mientras contemplas desde arriba los mismos jardines y el mismo horizonte que hacen que Marina Bay sea reconocible en todo el mundo.
 
 Desde la plataforma al aire libre se obtiene una vista panorámica de 360 grados sin obstáculos: el Supertree Grove y los invernaderos de cúpula de Gardens by the Bay justo abajo, el Singapore Flyer al otro lado del agua, las torres del distrito financiero central (CBD) y, en días despejados, una vista que se extiende hacia las Southern Islands y el estrecho de Singapur.
 
@@ -28,7 +28,7 @@ Con 4.6 estrellas de casi 14,000 reseñas, se ha consolidado firmemente como una
 
 ## Cómo llegar
 
-Se accede a la plataforma de observación a través del vestíbulo de la Torre 3 de Marina Bay Sands, separado de las entradas del casino y del centro comercial, así que sigue la señalización específica para "SkyPark" una vez dentro. En tren, la parada más cercana es la estación Bayfront MRT (líneas Circle y Downtown), que conecta directamente con el sótano de Marina Bay Sands mediante un enlace subterráneo techado: toma la salida señalizada como Marina Bay Sands/The Shoppes y sigue el pasillo hacia la Torre 3. La estación Promenade (línea Circle) implica una caminata algo más larga cruzando la bahía por el Helix Bridge, una opción pintoresca si quieres llegar a pie y fotografiar antes las torres desde abajo. Los taxis y vehículos de aplicaciones dejan a los pasajeros directamente en la entrada de la Torre 3.
+La plataforma de observación está en el nivel 56 de la Hotel Tower 3 (Torre 3). Del 6 de enero a finales de julio de 2027, el vestíbulo y el acceso para vehículos de esa torre están cerrados por obras, así que usa la pasarela exterior junto a la Torre 1. En tren, la parada más cercana es la estación Bayfront MRT (líneas Circle y Downtown), que conecta directamente con el sótano de Marina Bay Sands mediante un enlace subterráneo techado: toma la salida señalizada como Marina Bay Sands/The Shoppes y sigue las señales de "SkyPark". La estación Promenade (línea Circle) implica una caminata algo más larga cruzando la bahía por el Helix Bridge, una buena opción para fotografiar antes las torres. Mientras el acceso de la Torre 3 está cerrado, los taxis y vehículos de aplicaciones dejan a los pasajeros en la Torre 1.
 
 ## Qué ver y hacer
 

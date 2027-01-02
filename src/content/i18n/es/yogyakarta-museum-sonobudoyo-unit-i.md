@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: yogyakarta-museum-sonobudoyo-unit-i
-srcHash: '89b2e9ddd3db'
+srcHash: '7c6272b35d52'
 title: 'Museo Sonobudoyo Unidad I: guía de viaje de Yogyakarta (4,8★)'
-description: 'El Museo Sonobudoyo Unidad I se encuentra en el lado norte del Alun-Alun Utara de Yogyakarta, justo al lado del complejo del Kraton (Palacio del Sultán), y abre de martes a domingo de 8:00 a 21:00 (cerrado los lunes). 4,8★ (10.646 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo Sonobudoyo Unidad I se encuentra en el lado norte del Alun-Alun Utara de Yogyakarta, justo al lado del complejo del Kraton (Palacio del Sultán), y abre de martes a domingo de 8:00 a 21:00 (cerrado los lunes). Conviene reservar entre 60 y 90 minutos para recorrer la colección de máscaras, dagas keris y marionetas wayang, y organizar la visita en torno al espectáculo nocturno de sombras wayang kulit. Se trata de uno de los museos con más reseñas de Yogyakarta, así que llegar justo a la apertura, mejor entre semana, ayuda a evitar la avalancha de autobuses turísticos.
+description: 'El Museo Sonobudoyo Unidad I se encuentra en el lado norte del Alun-Alun Utara de Yogyakarta, justo al lado del complejo del Kraton (Palacio del Sultán), y abre de martes a domingo (cerrado los lunes). 4,8★ (10.646 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Museo Sonobudoyo Unidad I se encuentra en el lado norte del Alun-Alun Utara de Yogyakarta, justo al lado del complejo del Kraton (Palacio del Sultán), y abre de martes a domingo (cerrado los lunes). Conviene reservar entre 60 y 90 minutos para recorrer la colección de máscaras, dagas keris y marionetas wayang, y organizar la visita en torno a una función nocturna, que puede ser de wayang kulit (marionetas de sombras), wayang orang (danza teatro) o wayang topeng (teatro de máscaras). Se trata de uno de los museos con más reseñas de Yogyakarta, así que llegar justo a la apertura, mejor entre semana, ayuda a evitar la avalancha de autobuses turísticos.
 faq:
   - q: ¿Cómo se llega al Museo Sonobudoyo Unidad I?
     a: Está en el lado norte de la plaza Alun-Alun Utara, justo al lado del Kraton de Yogyakarta (Palacio del Sultán), a 5–10 minutos a pie de la entrada del palacio o del extremo sur de la calle Malioboro. Los conductores de becak, andong y las apps de transporte conocen bien el lugar.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre de martes a domingo, de 8:00 a 21:00. Permanece cerrado todo el lunes, así que conviene tenerlo en cuenta si se planea un itinerario que combine el Kraton y el museo.
+    a: Abre de martes a domingo; conviene comprobar el horario antes de ir. Permanece cerrado todo el lunes, así que conviene tenerlo en cuenta si se planea un itinerario que combine el Kraton y el museo.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Se recomienda entre 60 y 90 minutos para recorrer con calma las galerías de máscaras, armas y textiles. Hay que sumar tiempo extra si se piensa quedar para el espectáculo nocturno de sombras wayang kulit.
+    a: Se recomienda entre 60 y 90 minutos para recorrer con calma las galerías de máscaras, armas y textiles. Hay que sumar tiempo extra si se piensa quedar para una función nocturna.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
-    a: Conviene llegar justo a la apertura, a las 8:00, o bien por la tarde, antes de la función nocturna. Entre media mañana y primera hora de la tarde se concentra el mayor tráfico de grupos turísticos, ya que es uno de los museos más visitados de la ciudad.
+    a: Conviene llegar justo a la apertura, o bien por la tarde, antes de la función nocturna. Entre media mañana y primera hora de la tarde se concentra el mayor tráfico de grupos turísticos, ya que es uno de los museos más visitados de la ciudad.
   - q: ¿Qué más hay cerca?
     a: El Kraton de Yogyakarta (Palacio del Sultán) y el castillo de agua Taman Sari están a poca distancia a pie, lo que permite combinar los tres lugares en una sola media jornada para explorar el antiguo barrio real.
 ---
@@ -41,15 +41,15 @@ Conviene recorrerlo con calma: entre 60 y 90 minutos bastan para ver las galerí
 - **Salas de máscaras y marionetas**: hileras de máscaras topeng de distintas regiones de Java y Bali, además de una amplia colección de wayang kulit (marionetas de sombras de cuero)
 - **Sala de armas**: dagas keris con hojas de pamor (forjado en capas metálicas) elaboradamente decoradas y empuñaduras talladas
 - **Exhibiciones de batik y textiles**: patrones regionales con explicaciones sobre su significado ceremonial
-- **Espectáculo nocturno de wayang kulit**: una versión reducida del teatro de sombras con acompañamiento de gamelan, que se presenta la mayoría de las noches; conviene confirmar el horario del día en la taquilla al llegar
+- **Funciones**: aquí se representan wayang kulit (marionetas de sombras), wayang orang (danza teatro) y wayang topeng (teatro de máscaras); conviene preguntar en la taquilla cuál toca ese día
 
 Solo la música del gamelan ya justifica organizar la visita en torno a ella: su sonido metálico y en capas se extiende por el patio bastante antes de que comience la función.
 
 ## Cuándo ir
 
-El museo abre de martes a domingo, de 8:00 a 21:00, y permanece cerrado todo el lunes.
+El museo abre de martes a domingo y permanece cerrado todo el lunes. Conviene comprobar el horario antes de salir.
 
-Al ser uno de los museos más visitados de la ciudad, entre media mañana y primera hora de la tarde suele llenarse de grupos turísticos que recorren el circuito Kraton-Sonobudoyo-Malioboro. Llegar justo a las 8:00, o bien entre semana por la tarde, antes del espectáculo nocturno de marionetas, ofrece notablemente más espacio frente a las vitrinas.
+Al ser uno de los museos más visitados de la ciudad, entre media mañana y primera hora de la tarde suele llenarse de grupos turísticos que recorren el circuito Kraton-Sonobudoyo-Malioboro. Llegar justo a la apertura, o bien entre semana por la tarde, antes de la función nocturna, ofrece notablemente más espacio frente a las vitrinas.
 
 ## Cómo visitarlo como un local
 
@@ -57,7 +57,7 @@ La entrada se compra en una pequeña taquilla justo pasando el acceso: no hace f
 
 - El efectivo es la opción más segura tanto para la taquilla como para los pequeños puestos de souvenirs cercanos, aunque conviene confirmarlo el mismo día
 - Al entrar en los pabellones, es de buena educación quitarse el sombrero, igual que en el vecino Kraton
-- Conviene preguntar al personal qué noche hay función de wayang kulit, ya que la duración y el horario de inicio varían de una noche a otra
+- Conviene preguntar al personal qué función hay esa noche y a qué hora empieza
 - Combinar la visita con el Kraton y el castillo de agua Taman Sari, ambos a poca distancia caminando, permite dedicar una media jornada completa a explorar el antiguo barrio real de Yogyakarta
 - El error más común entre quienes visitan el museo por primera vez es tratarlo como una parada fotográfica de 20 minutos; las etiquetas y la artesanía merecen un ritmo más pausado, especialmente en las salas de keris y máscaras
 

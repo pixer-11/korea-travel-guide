@@ -81,7 +81,7 @@ The site opens at 8am every day, and there's no midday closure. In winter the ti
 
 The facade itself is what everyone comes for, two stories of columns (Composite below, Corinthian above), curved and triangular pediments, and detailed relief carving that's survived reconstruction after an earthquake toppled much of it centuries ago. What stands today is largely a 1970s anastylosis (reassembly of original fragments), not a full ruin left untouched.
 
-Just behind the library's grand entrance sits the Gate of Mazeus and Mithridates, a smaller triple archway leading into the agora. A few practical notes:
+Next to the library stands the Gate of Mazeus and Mithridates, a smaller triple archway leading into the agora. A few practical notes:
 
 - The library facade faces east, so morning light hits it directly, better for photos than midday glare
 - The marble terrace gets slick and crowded fast once tour groups converge, so don't expect to linger undisturbed after mid-morning

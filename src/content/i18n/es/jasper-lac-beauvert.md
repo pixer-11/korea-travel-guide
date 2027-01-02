@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: jasper-lac-beauvert
-srcHash: '3b0aa9b61f4d'
+srcHash: '2d6aa115be4b'
 title: 'Lac Beauvert: guía de viaje de Jasper (4.8★)'
-description: A pocos minutos en coche al este del núcleo urbano de Jasper, por la Old Fort Point Road, se encuentra Lac Beauvert, un pequeño lago de aguas verde glaciar en cuya orilla se alza el Fairmont Jasper Park Lodge. Con una valoración de 4.8★ (286 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: A pocos minutos en coche al este del núcleo urbano de Jasper, por la Old Fort Point Road, se encuentra Lac Beauvert, un pequeño lago de aguas verde glaciar en cuya orilla se alza el Fairmont Jasper Park Lodge. Recorra el sendero llano que rodea el lago a primera o a última hora del día si busca tranquilidad en la orilla, o cuando el sol esté más alto si quiere ver el agua en su color más intenso. Reserve entre 1 y 2 horas para la visita y no olvide llevar un pase válido de Parks Canada.
+description: A pocos minutos en coche al este del núcleo urbano de Jasper se encuentra Lac Beauvert, un pequeño lago de aguas verde glaciar en cuya orilla se alza el Fairmont Jasper Park Lodge. Con una valoración de 4.8★ (286 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
+quickAnswer: A pocos minutos en coche al este del núcleo urbano de Jasper se encuentra Lac Beauvert, un pequeño lago de aguas verde glaciar en cuya orilla se alza el Fairmont Jasper Park Lodge. Recorra el sendero llano que rodea el lago a primera o a última hora del día si busca tranquilidad en la orilla, o cuando el sol esté más alto si quiere ver el agua en su color más intenso. Reserve entre 1 y 2 horas para la visita y no olvide llevar un pase válido de Parks Canada.
 faq:
   - q: ¿Cómo se llega a Lac Beauvert desde el pueblo de Jasper?
-    a: Hay que ir en coche o en bicicleta hacia el este, cruzar el río Athabasca en dirección a Old Fort Point y seguir las indicaciones del Fairmont Jasper Park Lodge. En coche se tarda unos diez minutos.
+    a: En coche, hay que tomar la Maligne Road desde la Highway 16 y seguir las indicaciones del Fairmont Jasper Park Lodge; se tarda unos diez minutos. El camino que pasa por Old Fort Point hasta el lago está cerrado a los coches desde finales de octubre hasta finales de junio, pero en bicicleta se puede recorrer todo el año.
   - q: ¿Cuánto tiempo conviene dedicar a Lac Beauvert?
     a: Para recorrer con calma el sendero llano de la orilla y detenerse a hacer fotos, calcule entre 1 y 2 horas. Si además quiere visitar Lac Annette, Lac Edith u Old Fort Point, resérvele medio día.
   - q: ¿Hace falta algún pase para visitar Lac Beauvert?
@@ -24,13 +24,13 @@ El propio nombre ya indica lo que cabe esperar. En francés, *Beauvert* signific
 
 Comparado con los lagos más famosos de la Maligne Road, este es un rincón mucho más tranquilo. Como casi ningún itinerario por Jasper lo incluye, a menudo es posible recorrer un buen tramo de la orilla sin cruzarse más que con un puñado de personas.
 
-## Cómo llegar a la Old Fort Point Road
+## Cómo llegar al lago
 
-Desde el núcleo urbano de Jasper, diríjase hacia el este, cruce el río Athabasca en dirección a Old Fort Point y siga las indicaciones del hotel. En coche, el trayecto dura unos diez minutos. Los ciclistas toman la misma ruta, que resulta un paseo sencillo desde el pueblo.
+Desde el núcleo urbano de Jasper, salga en coche por la Highway 16, tome la Maligne Road y siga las indicaciones del hotel; son unos diez minutos. El camino que pasa por Old Fort Point hasta el lago está cerrado a los coches desde finales de octubre hasta finales de junio. Los ciclistas pueden usarlo todo el año.
 
-- **Dirección:** Old Fort Point Rd, Jasper National Park, AB
+- **Dirección:** Old Lodge Road (Fairmont Jasper Park Lodge), Jasper, AB
 - **Pase del parque:** es obligatorio para cualquiera que se detenga dentro del Parque Nacional de Jasper. Se vende en el centro de visitantes de Parks Canada del pueblo y por internet, donde se publican las tarifas vigentes.
-- **En los alrededores:** justo al norte quedan Lac Annette y Lac Edith, y el inicio del sendero de Old Fort Point está en la misma carretera de acceso.
+- **En los alrededores:** justo al norte quedan Lac Annette y Lac Edith, y el inicio del sendero de Old Fort Point está en la Old Fort Point Road.
 
 ## Paseo por la orilla
 

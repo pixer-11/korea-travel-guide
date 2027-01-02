@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: hyderabad-golconda-fort
-srcHash: '132961e616c0'
+srcHash: '1ee6490391ee'
 title: 'Fuerte de Golconda: Guía de viaje de Hyderabad'
 description: El Fuerte de Golconda es la ciudadela en lo alto de una colina de Hyderabad de la era Qutb Shahi, abierta todos los días de 9am a 5pm, con 87 baluartes, ruinas de palacios y un sistema acústico de aplauso y eco que asciende hasta el Baradari en la cima.
-quickAnswer: El Fuerte de Golconda es la ciudadela en lo alto de una colina de Hyderabad de la era Qutb Shahi, abierta todos los días de 9am a 5pm, con 87 baluartes, ruinas de palacios y un sistema acústico de aplauso y eco que asciende hasta el Baradari en la cima. Reserva de dos a tres horas, usa calzado adecuado para caminar por el granito en la subida, y llega lo más cerca posible de las 9am. Este es uno de los monumentos más visitados de la ciudad y las rampas y escaleras se llenan rápido después de media mañana. Combínalo con el espectáculo nocturno de luces y sonido si quieres que te cuenten la historia del fuerte en la oscuridad.
+quickAnswer: El Fuerte de Golconda es la ciudadela en lo alto de una colina de Hyderabad de la era Qutb Shahi, abierta todos los días de 9am a 5pm, con 87 baluartes, ruinas de palacios y un sistema acústico de aplauso y eco que asciende hasta el Baradari en la cima. Reserva de dos a tres horas, usa calzado adecuado para caminar por el granito en la subida, y llega lo más cerca posible de las 9am. Este es uno de los monumentos más visitados de la ciudad y las rampas y escaleras se llenan a partir del mediodía, sobre todo los fines de semana. Combínalo con el espectáculo nocturno de luces y sonido si quieres que te cuenten la historia del fuerte en la oscuridad.
 faq:
   - q: ¿Cuánto tiempo debo dedicar al Fuerte de Golconda?
     a: Planea entre dos y tres horas para caminar desde la entrada hasta el pabellón Baradari y volver, incluyendo paradas en el Rani Mahal, el arsenal y la demostración de la cúpula acústica.

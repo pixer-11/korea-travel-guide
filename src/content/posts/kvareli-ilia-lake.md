@@ -28,7 +28,7 @@ place:
 tags:
   - "kvareli"
   - "top attraction"
-quickAnswer: "Ilia Lake is a mountain-backed reservoir just north of Kvareli town in Georgia's Kakheti wine region. It's a short taxi ride from the centre, and the walk along the shore takes about an hour or two. Go in the morning in spring or during the September–October grape harvest, when the Caucasus peaks behind the water are usually clearest. Pair it with the Kvareli wine tunnels and Gremi Citadel."
+quickAnswer: Ilia Lake is a mountain-backed reservoir just north of Kvareli town in Georgia's Kakheti wine region. It's a short taxi ride from the centre, and the lake itself is small, about 900 m long and 400 m wide. Go in the morning in spring or during the September–October grape harvest, when the Caucasus peaks behind the water are usually clearest. Pair it with the Kvareli wine tunnels and Gremi Citadel.
 faq:
   - q: "How do I get to Ilia Lake from Tbilisi?"
     a: "Drive about two and a half to three hours to Kvareli, either over the Gombori Pass or along the valley road through Sagarejo. You can also take a marshrutka from Ortachala bus station to Kvareli. The lake is a short taxi ride from Kvareli's centre."
@@ -42,7 +42,7 @@ faq:
     a: "The wine tunnels carved into the mountainside near Kvareli, cellars making the local Kindzmarauli wine, Gremi Citadel about 15–20 minutes away, and Nekresi Monastery further along the valley."
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 The Greater Caucasus does most of the work here. The range rises almost straight up from the far shore of Ilia Lake, covered in forest and close enough that its ridges fill the top half of the view. In front of it is a calm sheet of reservoir water. Behind you, the Alazani Valley spreads out flat and green with vineyards.
@@ -84,7 +84,7 @@ Getting the visit right is mostly about timing and manners. Here's what helps:
 - **Carry lari in small notes.** Taxis and small kiosks in Kvareli expect cash. Don't assume card payment outside the larger hotels and wineries.
 - **Learn two words.** *Gamarjoba* (hello) and *madloba* (thank you) go a long way in a small Kakhetian town.
 - **Ask before photographing people**, especially families picnicking on the shore. A gesture toward your camera is enough.
-- **Take your rubbish away.** Facilities beside the water are basic, and the shore stays pleasant only if visitors pack out what they bring.
+- **Take your rubbish away.** Pack out what you bring, even on the side of the lake with a hotel, restaurants, sports grounds and bike paths.
 
 If you've arranged a car for the day, tell the driver how long you plan to stay. Drivers in Kakheti are used to waiting, but they like to know when you'll be back.
 

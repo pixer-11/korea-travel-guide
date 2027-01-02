@@ -54,33 +54,18 @@ quickAnswer: >-
   clear photos, and in late November and December for the Christmas market.
 faq:
   - q: How do I get to Bremen Market Square from the train station?
-    a: >-
-      Walk south from the Hauptbahnhof through the shopping streets toward
-      Obernstraße; it takes about 15 minutes. By tram, get off at Domsheide
-      (lines 4 and 6, among others) just behind the cathedral.
+    a: Walk south from the Hauptbahnhof through the shopping streets toward Obernstraße; it takes about 15 minutes. By tram, get off at Domsheide (lines 4 and 6, among others) just behind the cathedral.
   - q: Is Bremen Market Square open at night?
-    a: >-
-      Yes. It's a public square and open 24 hours. The Town Hall and cathedral
-      have their own seasonal opening times, so check their official sites
-      before you go.
+    a: Yes. It's a public square and open 24 hours. The Town Hall and cathedral have their own seasonal opening times, so check their official sites before you go.
   - q: How long should I spend at the Marktplatz?
-    a: >-
-      Allow about 45 minutes for the square, the Roland and the Town Musicians
-      statue. Add roughly an hour each if you take a Town Hall tour or visit the
-      cathedral and climb its tower.
+    a: Allow about 45 minutes for the square, the Roland and the Town Musicians statue. Add roughly an hour each if you take a Town Hall tour or visit the cathedral and climb its tower. The tower is closed from 24 December 2026 to 31 March 2027.
   - q: When is the Bremen Christmas market on the square?
-    a: >-
-      It usually runs from late November until shortly before Christmas, filling
-      the Marktplatz and the streets around it. The Schlachte-Zauber market on
-      the Weser riverfront runs at the same time.
+    a: It usually runs from late November until shortly before Christmas, filling the Marktplatz and the streets around it. The Schlachte-Zauber market on the Weser riverfront runs at the same time.
   - q: What's near Bremen Market Square?
-    a: >-
-      Böttcherstraße is right off the south side. The Schnoor quarter is about a
-      10-minute walk away, and the Schlachte riverside promenade along the Weser
-      is a few minutes south.
+    a: Böttcherstraße is right off the south side. The Schnoor quarter is about a 10-minute walk away, and the Schlachte riverside promenade along the Weser is a few minutes south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## Stone, gold and a knight with a sword
 
@@ -107,7 +92,7 @@ By tram, get off at **Domsheide**, just behind the cathedral. Lines 4 and 6 stop
 
 ## Moving through the square like a Bremer
 
-The square never closes, but the buildings around it keep their own hours. The Town Hall is visited on guided tours, and the cathedral and its tower climb shut at set times. These hours shift through the year, so check the official sites for the month you're travelling.
+The square never closes, but the buildings around it keep their own hours. The Town Hall is visited on guided tours, and the cathedral and its tower climb shut at set times. The tower is also closed on Mondays and Tuesdays, and for a winter break from 24 December 2026 to 31 March 2027. These hours shift through the year, so check the official sites for the month you're travelling.
 
 Locals use the square as a shortcut, so keep the paths toward Obernstraße and the cathedral clear. Line up your photos from the edges. A few customs are worth knowing:
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sunshine-coast-dulong-lookout
-srcHash: '9e4f926155f3'
+srcHash: 'eb4b6f984e28'
 title: 'Mirador de Dulong (Dulong Lookout): guía de viaje por la Sunshine Coast (4.6★)'
 description: El mirador de Dulong es un pequeño balcón junto a Dulong Road, en Kureelpa, sobre la cordillera Blackall que domina Nambour, en el interior de la Sunshine Coast. Con 4.6★ (420 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En Dulong Road, en Kureelpa, se encuentra el mirador de Dulong (Dulong Lookout), un pequeño balcón de carretera situado en la cordillera Blackall, sobre Nambour, en el interior de la Sunshine Coast. Desde allí la vista se abre hacia el este, sobre tierras de cultivo y la llanura de Maroochy, hasta llegar a la costa; por eso conviene acudir a primera hora para disfrutar de la luz del amanecer. Calcule entre 15 y 30 minutos de visita. Necesitará coche, ya que ningún transporte público sube a la cordillera.
@@ -15,14 +15,14 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Bastan unos 15–30 minutos para contemplar el paisaje y hacer fotos. Lo ideal es incluirlo como parada en una ruta en coche por el interior que pase también por Mapleton Falls, Montville o Kondalilla.
   - q: ¿Hay servicios en el mirador?
-    a: No cuente con ninguno, ya que se trata de un pequeño balcón junto a la carretera. Traiga su propia agua o compre un café en Nambour o en Mapleton, y llévese la basura al marcharse.
+    a: 'Sí, algunos: una plataforma panorámica, un cobertizo, mesas de pícnic, asientos y aparcamiento. Traiga su propia agua o compre un café en Nambour o en Mapleton, y llévese la basura al marcharse.'
 ---
 
 ## Un balcón al mar en lo alto de la cordillera
 
 Justo cuando la carretera se estrecha, aparece de golpe todo el panorama hacia el este. El mirador de Dulong se asoma desde las laderas de la cordillera Blackall, en Kureelpa. A sus pies, el interior desciende hacia la llanura de Maroochy en sucesivos pliegues de pastizales salpicados de manchas de selva tropical.
 
-Los días despejados, la mirada recorre primero las verdes crestas más cercanas y después la franja costera, completamente llana. Sobre ella destaca la silueta redondeada del monte Coolum, y al fondo se distinguen los rascacielos de Maroochydore y el Pacífico. No espere una plataforma panorámica construida: se trata de un pequeño claro junto a una carretera rural, y en eso reside buena parte de su encanto.
+Los días despejados, la mirada recorre primero las verdes crestas más cercanas y después la franja costera, completamente llana. Sobre ella destaca la silueta redondeada del monte Coolum, y al fondo se distinguen los rascacielos de Maroochydore y el Pacífico. El mirador es un pequeño parque junto a una carretera rural, con una plataforma panorámica, un cobertizo, mesas de pícnic y asientos. En esa sencillez reside buena parte de su encanto.
 
 ## Por qué sigue siendo un lugar tranquilo
 
@@ -56,10 +56,10 @@ Como el mirador está rodeado de granjas y viviendas, conviene comportarse en co
 
 - **No haga ruido,** especialmente si ha venido a ver el amanecer. En un valle silencioso, los portazos y la música se oyen desde muy lejos.
 - **Llévese hasta el último resto de basura.** No dé por hecho que habrá papelera.
-- **No salga de la zona despejada.** Nada de saltar vallas hacia los prados para conseguir un ángulo mejor.
+- **No salga del parque.** Nada de saltar vallas hacia los prados para conseguir un ángulo mejor.
 - **Traiga su propio café.** El mirador no tiene quiosco, así que compre uno en Nambour o en Mapleton de camino.
 
-Lo más recomendable es considerar Dulong una pausa dentro de una ruta más larga, no un destino con servicios. Con quince o treinta minutos es suficiente, salvo que haya traído un termo y quiera ver cómo cambia la luz.
+Lo más recomendable es considerar Dulong una pausa dentro de una ruta más larga, no un destino en sí mismo. Con quince o treinta minutos es suficiente, salvo que haya traído un termo y quiera ver cómo cambia la luz.
 
 ## Cómo incluirlo en un circuito por el interior
 

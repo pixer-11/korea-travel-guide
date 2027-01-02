@@ -48,26 +48,26 @@ faq:
   - q: How long should I spend there?
     a: About 10–20 minutes. It's one freestanding chimney with a marker, so pair it with Niagara Falls State Park or Old Fort Niagara.
   - q: Why is it significant?
-    a: It's generally described as the oldest standing structure in western New York. The French built it around 1750 on the portage route around the falls. It survived the burning of 1759, became part of a British-era house linked to John Stedman, and was moved twice in the twentieth century.
+    a: It's arguably the second oldest structure in the Great Lakes region, after the French Castle at Old Fort Niagara. The French built it around 1750 on the portage route around the falls. It survived the burning of 1759, became part of a British-era house linked to John Stedman, and has been moved three times, in 1902, 1942 and 2015.
   - q: What else is nearby?
     a: Niagara Falls State Park, with Prospect Point and Goat Island, is a short drive away. Old Fort Niagara in Youngstown is roughly half an hour north along the river.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-01'
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A chimney with no house around it
 
 There is no building here, only the chimney. It's a column of rough stone with a fireplace opening at its base, standing on its own in the open air on the New York side of the Niagara River. It has no roof, no walls and no ticket booth. You'll find a historical marker and a few minutes of quiet that the crowds at the falls never get.
 
-What you're looking at is generally described as the oldest standing structure in western New York. French builders put it up around 1750, when this stretch of riverbank was the portage route that carried goods around the falls. Most people who come to see Horseshoe Falls never hear of it, which is why it stays so quiet.
+What you're looking at is arguably the second oldest structure in the Great Lakes region, after the French Castle at Old Fort Niagara. French builders put it up around 1750, when this stretch of riverbank was the portage route that carried goods around the falls. Most people who come to see Horseshoe Falls never hear of it, which is why it stays so quiet.
 
 ## What it survived
 
-The stone has outlived several empires. The French tied it to their posts guarding the portage. They burned those posts in 1759, when the British took the region during the French and Indian War. The chimney stood through the fire.
+The stone has outlived several empires. The French tied it to their posts guarding the portage. Those posts burned in 1759, during the French and Indian War, as the British took the region. The chimney stood through the fire.
 
-The British then built a new house around it. That house is linked to John Stedman, who ran the portage under British rule. Later the house went, and the chimney stayed. In the twentieth century it was moved twice to make room for the riverside industry that grew up on cheap hydro power. So the spot you stand on is not where it was first built, but the stonework itself is original.
+The British then built a new house around it. That house is linked to John Stedman, who ran the portage under British rule. Later the house went, and the chimney stayed. It has been moved three times, in 1902, 1942 and 2015, the first two times as riverside industry grew up on cheap hydro power. So the spot you stand on is not where it was first built, but the stonework itself is original.
 
 ## Up close
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: taipa-vila-da-taipa
-srcHash: '9a51c6d119b7'
+srcHash: 'a33862873601'
 title: 'Vila da Taipa: guía de viaje (4.3★)'
 description: 'A pocos minutos a pie al norte de los casinos de Cotai se conserva Vila da Taipa, el antiguo núcleo del pueblo de Taipa, en Macao: unas cuantas manzanas de callejones con azulejos portugueses, templos chinos y tiendas de dulces y tentempiés en torno a la Rua do Cunha. 4.3★ (405 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'A pocos minutos a pie al norte de los casinos de Cotai se conserva Vila da Taipa, el antiguo núcleo del pueblo de Taipa, en Macao: unas cuantas manzanas de callejones con azulejos portugueses, templos chinos y tiendas de dulces y tentempiés en torno a la Rua do Cunha. Las calles pueden recorrerse a cualquier hora, pero cada tienda, cada templo y las Casas-Museo de Taipa tienen su propio horario, así que conviene consultarlo antes de ir. Calcule entre dos y tres horas para la visita.'
+quickAnswer: 'A pocos minutos a pie al norte de los casinos de Cotai se conserva Vila da Taipa, el antiguo núcleo del pueblo de Taipa, en Macao: unas cuantas manzanas de callejones con azulejos portugueses, templos chinos y tiendas de dulces y tentempiés en torno a la Rua do Cunha. Las calles pueden recorrerse a cualquier hora, pero cada tienda, cada templo y las Casas-Museo de Taipa tienen su propio horario (las casas museo cierran los lunes), así que conviene consultarlo antes de ir. Calcule entre dos y tres horas para la visita.'
 faq:
   - q: ¿Cómo se llega a Vila da Taipa?
     a: El pueblo queda justo al norte de la franja de casinos de Cotai, a unos 10 o 15 minutos a pie del Venetian. En sus alrededores paran varias líneas de autobús público, y muchos visitantes llegan a Cotai en los autobuses lanzadera gratuitos de los casinos y recorren a pie el último tramo.
@@ -39,7 +39,7 @@ Con desviarse una sola calle, el gentío se dispersa. En el Largo dos Bombeiros 
 
 En el extremo sur del pueblo, unas escaleras suben hasta la iglesia de Nuestra Señora del Carmen (Igreja de Nossa Senhora do Carmo). Este templo católico de color crema, de finales del siglo XIX, se levanta en un pequeño jardín sobre el antiguo paseo marítimo.
 
-A sus pies, en la Avenida da Praia, se alinean las Casas-Museo de Taipa (Casas-Museu da Taipa): cinco casas de color verde menta construidas en 1921 para familias macaenses, cuyas estancias conservan el mobiliario de la época. Los árboles que tienen delante bordeaban en otro tiempo la orilla. Donde antes había agua se extienden hoy los terrenos ganados al mar y el Venetian, de modo que toda la historia de la isla cabe en una sola mirada.
+A sus pies, en la Avenida da Praia, se alinean las Casas-Museo de Taipa (Casas-Museu da Taipa): cinco casas de color verde menta construidas en 1921 para familias macaenses. Una de ellas es ahora el Museo Vivo Macaense (Macanese Living Museum), que recrea escenas cotidianas del pasado de Macao. Los árboles que tienen delante bordeaban en otro tiempo la orilla. Donde antes había agua se extienden hoy los terrenos ganados al mar y el Venetian, de modo que toda la historia de la isla cabe en una sola mirada.
 
 Desde el Venetian hay unos 10 o 15 minutos a pie. En los alrededores del pueblo paran varias líneas de autobús público.
 
@@ -49,4 +49,4 @@ La moneda de Macao es la pataca. En los comercios pequeños se aceptan sin probl
 
 Si llega por la mañana, normalmente se adelantará a los excursionistas que vienen de los casinos. Al anochecer los callejones se vacían y la iglesia y las casas del museo se iluminan. Dentro de los templos hay que hablar en voz baja, no fotografiar a quienes estén rezando y no pisar los umbrales elevados de las puertas.
 
-Las Casas-Museo de Taipa y las tiendas fijan sus propios horarios y días de cierre. Antes de organizar la visita en torno al museo, consulte su información oficial; los precios figuran en las cartas expuestas en cada local. Aquí sirven más unas pocas palabras de cantonés que de portugués: *m̀h-gōi* (gracias) se oye en todos los mostradores.
+Las Casas-Museo de Taipa y las tiendas fijan sus propios horarios y días de cierre. Las casas museo cierran los lunes. Antes de organizar la visita en torno al museo, consulte su información oficial; los precios figuran en las cartas expuestas en cada local. Aquí sirven más unas pocas palabras de cantonés que de portugués: *m̀h-gōi* (gracias) se oye en todos los mostradores.

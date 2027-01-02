@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: matsuyama-ehime-museum-of-art
-srcHash: '4c225e2ab737'
+srcHash: 'a1bcbb4ba0d7'
 title: 'Museo de Arte de Ehime: guía de viaje de Matsuyama (4.1★)'
 description: En pleno centro de Matsuyama, dentro del parque Horinouchi y al pie de la colina del castillo, se encuentra el Museo de Arte de Ehime, a pocos pasos de la parada de tranvía Minami-Horibata. Con 4.1★ (1,896 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
-quickAnswer: Al pie de la colina que corona el castillo de Matsuyama, en el parque Horinouchi (Horinouchi Park) del centro de la ciudad, se alza el Museo de Arte de Ehime (Ehime Museum of Art). La parada de tranvía Minami-Horibata queda a pocos minutos a pie. Su horario es de 9:40am–6pm. Por lo general cierra los lunes; ahora bien, el primer lunes de cada mes y los lunes festivos abre, y cierra en su lugar al día siguiente. Del 29 de diciembre al 3 de enero permanece cerrado. Calcule entre una y dos horas de visita. Después puede subir a pie hasta el castillo o tomar el tranvía hacia Dogo Onsen.
+quickAnswer: Al pie de la colina que corona el castillo de Matsuyama, en el parque Horinouchi (Horinouchi Park) del centro de la ciudad, se alza el Museo de Arte de Ehime (Ehime Museum of Art). La parada de tranvía Minami-Horibata queda a pocos minutos a pie. Su horario es de 9:40am–6pm. Por lo general cierra los lunes; ahora bien, el primer lunes de cada mes y los lunes festivos abre, y cierra en su lugar al día siguiente. Del 29 de diciembre al 3 de enero permanece cerrado. Los edificios principal y oeste también cierran por obras del 13 al 29 de enero de 2027. Calcule entre una y dos horas de visita. Después puede subir a pie hasta el castillo o tomar el tranvía hacia Dogo Onsen.
 faq:
   - q: ¿Abre el Museo de Arte de Ehime los lunes?
     a: Por lo general, no. Cierra los lunes, salvo el primer lunes de cada mes y los lunes festivos, en los que abre y cierra al día siguiente. Los días de apertura, su horario es de 9:40am–6pm. También cierra del 29 de diciembre al 3 de enero y, por obras, del 13 al 29 de enero de 2027.
@@ -30,7 +30,7 @@ Bajo un mismo techo caben dos tipos de visita, así que conviene planificarla. L
 
 Menos evidente, pero igual de atractivo, es el programa de talleres. Las sesiones de grabado, carpintería y tejido están pensadas sobre todo para los residentes. Suelen seguir un calendario fijo y exigen inscripción previa, de modo que si va a pasar unos días en la ciudad le conviene revisar la programación con antelación.
 
-Según la dirección, la entrada está en la primera planta del edificio nuevo (新館). Es un dato útil cuando se atraviesa el parque buscando por dónde entrar.
+El vestíbulo de entrada está en la primera planta del edificio principal (本館). Es un dato útil cuando se atraviesa el parque buscando por dónde entrar.
 
 ## Cómo llegar a Horinouchi
 
@@ -55,7 +55,7 @@ En los museos japoneses reina el silencio. La gente avanza despacio, habla en vo
 
 ## Cuándo ir
 
-Cuidado con los lunes. El museo suele cerrar ese día, salvo el primer lunes de cada mes y los lunes festivos; en esos casos abre y cierra al día siguiente. También permanece cerrado del 29 de diciembre al 3 de enero. Los días de apertura, las puertas se abren a las 9:40am y se cierran a las 6pm.
+Cuidado con los lunes. El museo suele cerrar ese día, salvo el primer lunes de cada mes y los lunes festivos; en esos casos abre y cierra al día siguiente. También permanece cerrado del 29 de diciembre al 3 de enero, y los edificios principal y oeste cierran por obras del 13 al 29 de enero de 2027. Los días de apertura, las puertas se abren a las 9:40am y se cierran a las 6pm.
 
 En dos horas da tiempo a ver una exposición especial y a recorrer la colección sin prisas. Además, cuando la lluvia quita las ganas de subir al castillo, el museo es el mejor refugio de Matsuyama.
 

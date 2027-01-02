@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: clarke-quay-read-bridge
-srcHash: 'b19466e4b9f8'
+srcHash: 'd308b8427f2f'
 title: 'Puente Read: guía de viaje de Clarke Quay (4.5★)'
-description: En Clarke Quay (Singapur), el puente Read es una pasarela peatonal del siglo XIX que cruza el río Singapur. Con 4.5★ (318 reseñas), aquí encontrará qué opinan los visitantes, el horario y algunos consejos.
-quickAnswer: En Clarke Quay (Singapur), el puente Read (Read Bridge) es una pasarela peatonal del siglo XIX que cruza el río Singapur. Une los antiguos almacenes de Clarke Quay con la orilla de Riverside Point y permanece abierto a todas horas. Entre semana, los momentos más tranquilos suelen ser de 9am–10am y de 11am–12pm. Conviene evitar los fines de semana de 12pm–2pm y de 9pm–11pm, cuando la ribera registra más afluencia.
+description: En Clarke Quay (Singapur), el puente Read es una pasarela peatonal que cruza el río Singapur. Con 4.5★ (318 reseñas), aquí encontrará qué opinan los visitantes, el horario y algunos consejos.
+quickAnswer: En Clarke Quay (Singapur), el puente Read (Read Bridge) es una pasarela peatonal que cruza el río Singapur. Une los antiguos almacenes de Clarke Quay con la orilla de Riverside Point y permanece abierto a todas horas. Entre semana, los momentos más tranquilos suelen ser de 9am–10am y de 11am–12pm. Conviene evitar los fines de semana de 12pm–2pm y de 9pm–11pm, cuando la ribera registra más afluencia.
 faq:
   - q: ¿Cómo se llega al puente Read en MRT?
     a: 'La estación más cercana es Clarke Quay, en la línea North East (North East Line) del MRT. Basta con seguir las indicaciones hacia el río: el puente queda a pocos minutos a pie, en el paseo ribereño de Clarke Quay. Otra opción es la estación Fort Canning, en la línea Downtown (Downtown Line).'
@@ -20,11 +20,11 @@ faq:
 
 ## Un paso más antiguo que la fiesta
 
-Por el puente Read (Read Bridge) no circulan coches, solo peatones. Es un tramo de acero corto y bajo que salva el río Singapur. En un extremo se alzan los antiguos almacenes restaurados de Clarke Quay; en el otro, la orilla de Riverside Point y Merchant Road.
+Por el puente Read (Read Bridge) no circulan coches, solo peatones. Es un tramo corto y bajo que salva el río Singapur. En un extremo se alzan los antiguos almacenes restaurados de Clarke Quay; en el otro, la orilla de Riverside Point y Merchant Road.
 
-A pie de calle parece una obra modesta. Sus años se adivinan en la estructura de hierro remachado y en la suavidad de su arco, tan pegado al agua que las barcas parecen rozarlo al pasar por debajo.
+A pie de calle parece una obra modesta. Es sencillo y práctico, con pocos adornos. El tablero queda tan pegado al agua que las barcas parecen rozarlo al pasar por debajo.
 
-Debe su nombre a William Henry Macleod Read, comerciante escocés y figura pública de la Singapur colonial del siglo XIX. La estructura actual data de finales del siglo XIX y sustituyó a un paso de madera anterior situado en el mismo punto.
+Debe su nombre a William Henry Macleod Read, comerciante escocés y figura pública de la Singapur colonial del siglo XIX. La estructura actual es el segundo puente Read, terminado en 1931. El primero, acabado en 1889, había sustituido al anterior puente Merchant (Merchant Bridge).
 
 Hoy es peatonal, y eso cambia la manera de recorrerlo: a mitad del puente, uno puede hacerse a un lado y apoyarse en la barandilla.
 
@@ -56,7 +56,7 @@ Como el puente está abierto las 24 horas, la única cuestión es con quién lo 
 - **Fines de semana más tranquilos:** 8am–10am, 2pm–3pm y 4pm–5pm
 - **Fines de semana con más afluencia:** 12pm–2pm y 9pm–11pm
 
-Para apreciarlo como obra de ingeniería, lo ideal es una mañana entre semana. Tendrá espacio para examinar el hierro y fotografiar el arco sin nadie en el encuadre. El río está sereno y los bares de Clarke Quay aún no han abierto.
+Para apreciarlo como obra de ingeniería, lo ideal es una mañana entre semana. Tendrá espacio para examinar el puente y fotografiarlo sin nadie en el encuadre. El río está sereno y los bares de Clarke Quay aún no han abierto.
 
 Salvo que busque precisamente el ambiente, procure no acudir un fin de semana entre las 9pm y las 11pm. A esas horas la vida nocturna de Clarke Quay se desborda hacia la ribera y el puente se llena de gente que va de un bar a otro. El otro momento de aglomeración es el mediodía del fin de semana, de 12pm–2pm.
 

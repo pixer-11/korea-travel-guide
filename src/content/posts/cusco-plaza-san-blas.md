@@ -79,7 +79,7 @@ faq:
       two to acclimatise.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A Square Built on a Slope
@@ -90,7 +90,7 @@ Cusco sits at roughly 3,400 metres, and San Blas climbs above the centre. The sq
 
 ## The Climb Up Cuesta de San Blas
 
-You arrive on foot. From the Plaza de Armas, walk past the cathedral and up Calle Hatunrumiyoc, where the Twelve-Angled Stone sits in an Inca wall of fitted andesite. Keep going and the street becomes Cuesta de San Blas, narrow and stepped, finishing at the square.
+You arrive on foot. From the Plaza de Armas, walk past the cathedral and up Calle Hatunrumiyoc, where the Twelve-Angled Stone sits in an Inca wall of fitted stone. Keep going and the street becomes Cuesta de San Blas, narrow and stepped, finishing at the square.
 
 Allow 10–15 minutes going up, longer if you've just arrived in Cusco. Taxis can't take you through these lanes, so walking is the realistic choice.
 

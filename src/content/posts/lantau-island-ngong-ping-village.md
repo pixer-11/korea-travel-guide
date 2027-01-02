@@ -9,14 +9,12 @@ region: Lantau Island
 category: hidden-gem
 pubDate: '2026-09-24T07:40:44.011Z'
 heroImage:
-  url: >-
-    https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Ngong_Ping_360_Cable_Car_and_HKG_2021-09.jpg/1920px-Ngong_Ping_360_Cable_Car_and_HKG_2021-09.jpg
-  credit: 'Photo: Sparktour / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/8/85/HK_Ngong_Ping_Village_and_Tian_Tan_Buddha.jpg
+  credit: 'Photo: Flickr user: edwin11_79] / Wikimedia Commons (CC BY 2.0)'
   license: wikimedia
-  source: >-
-    https://commons.wikimedia.org/wiki/File:Ngong_Ping_360_Cable_Car_and_HKG_2021-09.jpg
+  source: https://commons.wikimedia.org/wiki/File:HK_Ngong_Ping_Village_and_Tian_Tan_Buddha.jpg
   focus:
-    x: 30
+    x: 55
     'y': 45
 gallery:
   - url: >-

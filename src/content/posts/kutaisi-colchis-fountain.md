@@ -57,14 +57,14 @@ faq:
     a: The airport is about 20 km west of the centre. Airport buses, taxis and Bolt all run into town. Ask for the fountain, or 'Shadrevani'.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Gold Figures on a Traffic Circle
 
 Kutaisi's main square is built around a lot of gold. The Colchis Fountain fills the centre of David the Builder Square (Davit Aghmashenebeli Square), and cars loop around it. Gilded animals and human figures stand on tiered stone rims above the basins, each one an enlarged copy of a small Colchian artefact.
 
-Most of the originals came out of the ground at Vani, the ancient Colchian city west of Kutaisi. The local metalwork is the reason Greek myth sent Jason and the Argonauts here for the Golden Fleece. Kutaisi is often linked with Aia, the legendary capital of Colchis, and the fountain makes that link in metal.
+Most of the originals came out of the ground at Vani, the ancient Colchian city southwest of Kutaisi. The local metalwork is the reason Greek myth sent Jason and the Argonauts here for the Golden Fleece. Kutaisi is often linked with Aia, the legendary capital of Colchis, and the fountain makes that link in metal.
 
 ## Reading the Statues
 
@@ -85,7 +85,7 @@ The fountain is the natural starting point for a walk around central Kutaisi. Th
 - **Green Bazaar**, the central market, a few blocks away.
 - **Bagrati Cathedral**, on the hill across the river. It's a steep walk, or a short taxi ride.
 
-From David the Builder Kutaisi International Airport, about 20 km west, airport buses and taxis run to the centre. Ask for the fountain or "Shadrevani" and drivers will know where to go. Fifteen to twenty minutes at the fountain is plenty. Allow half a day if you're continuing to Bagrati and the market.
+From Kutaisi International Airport, about 20 km west, airport buses and taxis run to the centre. Ask for the fountain or "Shadrevani" and drivers will know where to go. Fifteen to twenty minutes at the fountain is plenty. Allow half a day if you're continuing to Bagrati and the market.
 
 ## Crossing to the Kolkhetis Shadrevani
 

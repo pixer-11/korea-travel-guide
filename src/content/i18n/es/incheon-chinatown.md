@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: incheon-chinatown
-srcHash: '0839c861b07c'
+srcHash: 'b36f1c771561'
 title: El Barrio Chino de Incheon
-description: 'El Barrio Chino de Incheon está justo a la salida de la estación de Incheon (Línea 1, Salida 1) y es ideal para una excursión de medio día: recorre la cuesta de Chinatown-ro bordeada de faroles rojos, come jajangmyeon (fideos con salsa de judía negra) en alguno de los restaurantes chinos de toda la vida, y luego sube al Parque Jayu (de la Libertad) y baja hacia las calles históricas del Puerto Abierto y el callejón de murales de Wangbimarosugil.'
-quickAnswer: 'El Barrio Chino de Incheon está justo a la salida de la estación de Incheon (Línea 1, Salida 1) y es ideal para una excursión de medio día: recorre la cuesta de Chinatown-ro bordeada de faroles rojos, come jajangmyeon (fideos con salsa de judía negra) en alguno de los restaurantes chinos de toda la vida, y luego sube al Parque Jayu (de la Libertad) y baja hacia las calles históricas del Puerto Abierto y el callejón de murales de Wangbimarosugil. Ve un día de semana por la tarde para evitar las aglomeraciones de grupos turísticos y calcula entre 3 y 4 horas incluyendo la comida, más un tiempo adicional para recorrer el barrio histórico del Puerto Abierto.'
+description: 'El Barrio Chino de Incheon está justo a la salida de la estación de Incheon (Línea 1, Salida 1) y es ideal para una excursión de medio día: recorre la cuesta de Chinatown-ro bordeada de faroles rojos, come jajangmyeon (fideos con salsa de judía negra) en alguno de los restaurantes chinos de toda la vida, y luego sube al Parque Jayu (de la Libertad) y baja hacia las calles históricas del Puerto Abierto.'
+quickAnswer: 'El Barrio Chino de Incheon está justo a la salida de la estación de Incheon (Línea 1, Salida 1) y es ideal para una excursión de medio día: recorre la cuesta de Chinatown-ro bordeada de faroles rojos, come jajangmyeon (fideos con salsa de judía negra) en alguno de los restaurantes chinos de toda la vida, y luego sube al Parque Jayu (de la Libertad) y baja hacia las calles históricas del Puerto Abierto. Ve un día de semana por la tarde para evitar las aglomeraciones de grupos turísticos y calcula entre 3 y 4 horas incluyendo la comida, más un tiempo adicional para recorrer el barrio histórico del Puerto Abierto.'
 faq:
   - q: ¿Cómo llego al Barrio Chino de Incheon desde Seúl?
     a: Toma la Línea 1 de metro hasta la estación de Incheon (la última parada) y sal por la Salida 1, que lleva directamente a la puerta del Barrio Chino. Desde el centro de Seúl el trayecto dura entre 60 y 75 minutos.
@@ -26,7 +26,7 @@ A diferencia de los barrios chinos pulidos de otras ciudades del mundo, el de In
 
 ## Cómo llegar
 
-Toma la Línea 1 del metro de Seúl (esta línea llega desde Seúl hasta Incheon) hasta la estación de Incheon, la terminal. La Salida 1 te deja justo frente a la ornamentada puerta del Barrio Chino (Jung-guk-ji Ilbeon paepangmun), el arco principal de entrada al barrio. Desde la estación de Seúl o City Hall, calcula entre 60 y 75 minutos en tren, así que conviene combinarlo con una salida temprana o dedicarle un día centrado en Incheon, en lugar de añadirlo a un itinerario ya muy cargado por Seúl.
+Toma la Línea 1 del metro de Seúl (esta línea llega desde Seúl hasta Incheon) hasta la estación de Incheon, la terminal. La Salida 1 te deja justo frente a la ornamentada puerta del Barrio Chino, el arco principal de entrada al barrio. Desde la estación de Seúl o City Hall, calcula entre 60 y 75 minutos en tren, así que conviene combinarlo con una salida temprana o dedicarle un día centrado en Incheon, en lugar de añadirlo a un itinerario ya muy cargado por Seúl.
 
 Una vez allí no hace falta taxi: todo el barrio se recorre a pie, aunque la calle principal sube una cuesta considerable.
 
@@ -50,6 +50,6 @@ Calcula entre 3 y 4 horas para recorrer Chinatown-ro, las calles de murales y el
 
 ## Cerca de allí y consejos prácticos
 
-Si te quedas más tiempo en la zona, puedes combinar la visita con el cercano Parque Central de Songdo (Songdo Central Park) o el Incheon Art Platform, aunque requieren transporte adicional. El efectivo sigue siendo útil en los puestos de souvenirs más pequeños, y ten en cuenta que no todos los restaurantes de la calle principal aceptan tarjeta para compras pequeñas. Confirma el horario actual del Museo del Jajangmyeon antes de ir, ya que en Corea los horarios de los museos suelen cambiar según la temporada.
+Si te quedas más tiempo, añade el Incheon Art Platform, a unos cinco minutos a pie de la estación de Incheon, o el Parque Central de Songdo (Songdo Central Park), para el que hace falta transporte. El efectivo sigue siendo útil en los puestos de souvenirs más pequeños, y ten en cuenta que no todos los restaurantes de la calle principal aceptan tarjeta para compras pequeñas. Confirma el horario actual del Museo del Jajangmyeon antes de ir, ya que en Corea los horarios de los museos suelen cambiar según la temporada.
 
 Por último, no esperes una experiencia con mucho inglés dentro de todos los restaurantes: los menús con fotos son habituales, lo que facilita pedir jajangmyeon o tangsuyuk incluso sin saber coreano ni chino.

@@ -455,7 +455,7 @@
   "at": "2026-11-24T07:47:30.854Z"
  },
  "es/avignon-jardin-des-doms": {
-  "hash": "6f9e2370dbfc",
+  "hash": "8720e97c6740",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -511,7 +511,7 @@
   "at": "2026-08-15T03:14:30.894Z"
  },
  "es/ayutthaya-wat-phra-si-sanphet": {
-  "hash": "122bf7a3e518",
+  "hash": "6938230879ee",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -539,7 +539,7 @@
   "at": "2026-08-20T09:31:29.680Z"
  },
  "es/baguio-oh-my-gulay": {
-  "hash": "a8feb805bf08",
+  "hash": "76399df9fa32",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -1197,7 +1197,7 @@
   "at": "2026-08-15T03:16:13.462Z"
  },
  "es/boracay-willy-s-rock": {
-  "hash": "df479fd0dc89",
+  "hash": "94460ef253d5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -1568,7 +1568,7 @@
   "at": "2026-08-15T06:35:03.696Z"
  },
  "es/cebu-fort-san-pedro": {
-  "hash": "1fe7c1d26c91",
+  "hash": "196002351e58",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -1925,7 +1925,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "es/clarke-quay-clarke-quay-jetty": {
-  "hash": "1ee02a1ba55e",
+  "hash": "879fd7053e81",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -2275,14 +2275,14 @@
   "at": "2026-09-02T10:56:49.690Z"
  },
  "es/fujairah-al-meshwar-restaurant": {
-  "hash": "6b57722169e9",
+  "hash": "51af4a42ef45",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:41:24.773Z"
  },
  "es/fujairah-fujairah-fort": {
-  "hash": "7543a3edc887",
+  "hash": "1650368b94c0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -2436,7 +2436,7 @@
   "at": "2026-08-15T03:20:32.411Z"
  },
  "es/gili-islands-gili-trawangan-beach": {
-  "hash": "2ee09b1bc8f7",
+  "hash": "5e4959a5aedc",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -2632,7 +2632,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "es/hangzhou-leifeng-pagoda": {
-  "hash": "e0ee853bd647",
+  "hash": "7c41e10bbdd4",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -2646,7 +2646,7 @@
   "at": "2026-12-28T07:51:21.174Z"
  },
  "es/hangzhou-xi-lake": {
-  "hash": "0f9af89a4008",
+  "hash": "ce64dc185d97",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -3031,14 +3031,14 @@
   "at": "2026-08-15T06:36:48.143Z"
  },
  "es/incheon-chinatown": {
-  "hash": "7a910d44020d",
+  "hash": "932858b1f86f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "es/incheon-eurwangni-beach": {
-  "hash": "eb6d58c73593",
+  "hash": "4cf44ad35b9b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -3388,7 +3388,7 @@
   "at": "2026-08-15T03:24:53.327Z"
  },
  "es/jordan-victoria-peak-garden": {
-  "hash": "2585b439d005",
+  "hash": "1e4872849803",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -3598,7 +3598,7 @@
   "at": "2026-08-15T03:25:13.350Z"
  },
  "es/koh-chang-kai-bae-beach": {
-  "hash": "538a92b8a150",
+  "hash": "b40cdf648393",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -4228,7 +4228,7 @@
   "at": "2026-12-28T05:37:53.144Z"
  },
  "es/lyon-quais-de-saone-a-lyon": {
-  "hash": "b2f6deda125f",
+  "hash": "3e52bc5b16a5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -4340,14 +4340,14 @@
   "at": "2026-12-28T11:46:09.737Z"
  },
  "es/malacca-menara-taming-sari": {
-  "hash": "7be5b2c3616a",
+  "hash": "07c1b4e163db",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T11:50:30.718Z"
  },
  "es/malaga-alcazaba": {
-  "hash": "431de0bfe84f",
+  "hash": "79dc1f645214",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -4410,7 +4410,7 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "es/marina-bay-skypark-observation-deck": {
-  "hash": "916a900b0e47",
+  "hash": "ba0d52a309ab",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -4445,7 +4445,7 @@
   "at": "2026-08-15T03:28:13.114Z"
  },
  "es/marseille-port-antique": {
-  "hash": "2849fd6869b5",
+  "hash": "647c41d904ed",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -4641,7 +4641,7 @@
   "at": "2026-08-15T08:45:53.099Z"
  },
  "es/mumbai-leopold-cafe": {
-  "hash": "ee479f71eba8",
+  "hash": "e4d10b4a7ae4",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -4893,7 +4893,7 @@
   "at": "2026-08-15T03:30:00.324Z"
  },
  "es/new-orleans-octavia-books": {
-  "hash": "7273f70c2fea",
+  "hash": "0e7453b5de6b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -5082,7 +5082,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/nice-cascade-du-chateau": {
-  "hash": "d3dbeb3820f8",
+  "hash": "f9daec89d327",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -5313,7 +5313,7 @@
   "at": "2026-08-15T03:31:45.764Z"
  },
  "es/pamukkale-hierapolis": {
-  "hash": "f7d8f88f6616",
+  "hash": "d06056de7578",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -5446,7 +5446,7 @@
   "at": "2026-08-28T19:36:41.152Z"
  },
  "es/pattaya-sheeva-cafe": {
-  "hash": "b274b0be7771",
+  "hash": "6267c4771e47",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -5509,7 +5509,7 @@
   "at": "2026-12-27T17:55:26.995Z"
  },
  "es/phu-quoc-chuon-chuon-bistro-bar": {
-  "hash": "1a31a137b86d",
+  "hash": "87f475a17078",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -5775,7 +5775,7 @@
   "at": "2026-12-27T20:22:30.269Z"
  },
  "es/saadiyat-island-hudayriyat-island": {
-  "hash": "25c4a4464a03",
+  "hash": "3d34201c86ce",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -6160,7 +6160,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/seoul-myeongdong-shopping-street": {
-  "hash": "ee8b5ad70b42",
+  "hash": "f5a70fedee9e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -6349,7 +6349,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "es/siargao-cloud-9-surfing-area": {
-  "hash": "9df5f080fff6",
+  "hash": "c2350ade81c3",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -6531,7 +6531,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/stanley-stanley-market": {
-  "hash": "c2ac95bd700a",
+  "hash": "330a746d18d2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -7301,7 +7301,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/yogyakarta-blanco-coffee-and-books": {
-  "hash": "498e5219fb59",
+  "hash": "0b41278c9e15",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -7763,7 +7763,7 @@
   "at": "2026-11-24T07:47:37.392Z"
  },
  "ja/avignon-jardin-des-doms": {
-  "hash": "37217a8cd3fa",
+  "hash": "4d54778237c1",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -7819,7 +7819,7 @@
   "at": "2026-08-15T02:44:43.954Z"
  },
  "ja/ayutthaya-wat-phra-si-sanphet": {
-  "hash": "94fec24b1bcb",
+  "hash": "cc116dade098",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -7847,7 +7847,7 @@
   "at": "2026-08-20T09:31:39.810Z"
  },
  "ja/baguio-oh-my-gulay": {
-  "hash": "08cf38b76afd",
+  "hash": "86084eedc8b8",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -8190,7 +8190,7 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/barcelona-museu-d-art-contemporani-de-barcelona": {
-  "hash": "2cb41e98879e",
+  "hash": "2db899de2612",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -8477,7 +8477,7 @@
   "at": "2026-08-15T06:24:11.974Z"
  },
  "ja/boracay-willy-s-rock": {
-  "hash": "9b664fa3c462",
+  "hash": "279c1633d098",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -8841,7 +8841,7 @@
   "at": "2026-08-15T02:48:26.241Z"
  },
  "ja/cebu-fort-san-pedro": {
-  "hash": "c744d5beca67",
+  "hash": "21c11c66e662",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -9198,7 +9198,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ja/clarke-quay-clarke-quay-jetty": {
-  "hash": "931cd0fa99db",
+  "hash": "af4c09a89f62",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -9541,14 +9541,14 @@
   "at": "2026-12-27T05:01:38.088Z"
  },
  "ja/fujairah-al-meshwar-restaurant": {
-  "hash": "673c8a999538",
+  "hash": "9da0e9288331",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:41:24.773Z"
  },
  "ja/fujairah-fujairah-fort": {
-  "hash": "b3cbed40fdb9",
+  "hash": "9ef9b6d5f9de",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -9695,7 +9695,7 @@
   "at": "2026-08-15T02:51:28.051Z"
  },
  "ja/gili-islands-gili-trawangan-beach": {
-  "hash": "5d9c6d1c05e4",
+  "hash": "795bf57fae75",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -9891,7 +9891,7 @@
   "at": "2026-12-28T07:51:21.174Z"
  },
  "ja/hangzhou-xi-lake": {
-  "hash": "acf515c69f39",
+  "hash": "be644aebb6d2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -10262,14 +10262,14 @@
   "at": "2026-08-15T02:54:05.852Z"
  },
  "ja/incheon-chinatown": {
-  "hash": "d76f7123d121",
+  "hash": "fc1ced58e270",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ja/incheon-eurwangni-beach": {
-  "hash": "0a0b89a98aba",
+  "hash": "9fa88369f6e3",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -10577,7 +10577,7 @@
   "at": "2026-12-27T20:22:30.269Z"
  },
  "ja/jiufen-jiufen-old-street": {
-  "hash": "07ca0c444342",
+  "hash": "418c1bb91141",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -10605,7 +10605,7 @@
   "at": "2026-08-15T02:55:51.692Z"
  },
  "ja/jordan-victoria-peak-garden": {
-  "hash": "4c0b6bcfda53",
+  "hash": "d0f26b23ccfa",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -10815,7 +10815,7 @@
   "at": "2026-08-15T02:56:29.405Z"
  },
  "ja/koh-chang-kai-bae-beach": {
-  "hash": "51598ff760e0",
+  "hash": "02eea3e2b580",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -11417,7 +11417,7 @@
   "at": "2026-12-28T05:37:53.144Z"
  },
  "ja/lyon-quais-de-saone-a-lyon": {
-  "hash": "c1ad6416dbb2",
+  "hash": "4dcca9752ced",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -11515,14 +11515,14 @@
   "at": "2026-12-28T11:46:09.737Z"
  },
  "ja/malacca-menara-taming-sari": {
-  "hash": "20094b4fdf11",
+  "hash": "47f117bad2ef",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T11:50:30.718Z"
  },
  "ja/malaga-alcazaba": {
-  "hash": "a0cd8704c0a5",
+  "hash": "77f73962c946",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -11585,7 +11585,7 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "ja/marina-bay-skypark-observation-deck": {
-  "hash": "9df06f45c7fb",
+  "hash": "319028bc648a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -11620,7 +11620,7 @@
   "at": "2026-08-15T06:28:07.265Z"
  },
  "ja/marseille-port-antique": {
-  "hash": "c73ccec0067b",
+  "hash": "06b4e553ea6b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -12033,7 +12033,7 @@
   "at": "2026-08-15T03:02:13.426Z"
  },
  "ja/new-orleans-octavia-books": {
-  "hash": "b51b34597771",
+  "hash": "9a18e219a7f1",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -12215,7 +12215,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/nice-cascade-du-chateau": {
-  "hash": "5a47b94c2151",
+  "hash": "ad820a2b4224",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -12439,7 +12439,7 @@
   "at": "2026-08-15T03:03:28.404Z"
  },
  "ja/pamukkale-hierapolis": {
-  "hash": "a1711c9299d3",
+  "hash": "0a3f20eb89e6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -12565,7 +12565,7 @@
   "at": "2026-08-28T19:36:52.681Z"
  },
  "ja/pattaya-sheeva-cafe": {
-  "hash": "c2c79c8abcf4",
+  "hash": "14f66cc051b9",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -12628,7 +12628,7 @@
   "at": "2026-12-27T17:55:26.995Z"
  },
  "ja/phu-quoc-chuon-chuon-bistro-bar": {
-  "hash": "8cbb1b9fa412",
+  "hash": "9f6677e1c1d2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -12887,7 +12887,7 @@
   "at": "2026-12-27T20:22:30.269Z"
  },
  "ja/saadiyat-island-hudayriyat-island": {
-  "hash": "73db947fdfa3",
+  "hash": "1155991f7865",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -13272,7 +13272,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/seoul-myeongdong-shopping-street": {
-  "hash": "ff4692600bfb",
+  "hash": "aadb565ed813",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -13440,7 +13440,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ja/siargao-cloud-9-surfing-area": {
-  "hash": "54e80cbb3203",
+  "hash": "de4fd4203777",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -13608,7 +13608,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/stanley-stanley-market": {
-  "hash": "8c96458754fe",
+  "hash": "6db7fb83e464",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -14315,7 +14315,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/yogyakarta-blanco-coffee-and-books": {
-  "hash": "7abe0079f78e",
+  "hash": "24e5bf2a0386",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -14903,7 +14903,7 @@
   "at": "2026-11-24T07:47:41.106Z"
  },
  "ko/avignon-jardin-des-doms": {
-  "hash": "30f90b2e9f4b",
+  "hash": "512179ee181e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -14938,7 +14938,7 @@
   "at": "2026-11-30T07:52:14.237Z"
  },
  "ko/ayutthaya-the-artisans-ayutthaya": {
-  "hash": "dc8df97cf339",
+  "hash": "6c49fa24b578",
   "score": 1,
   "registerBreak": false,
   "worst": "아유타야의 식당가는 대부분 유적지 근처의 간단한 국수 노점과 리버사이드 해산물 식당 위주로 형성되어 있어서",
@@ -14959,7 +14959,7 @@
   "at": "2026-09-14T14:15:10.516Z"
  },
  "ko/ayutthaya-wat-phra-si-sanphet": {
-  "hash": "620b3909cba1",
+  "hash": "f397d1ac25e6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -14994,7 +14994,7 @@
   "at": "2026-11-30T07:52:19.082Z"
  },
  "ko/baguio-oh-my-gulay": {
-  "hash": "6c35bdb5bb02",
+  "hash": "d168723096dd",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -15155,7 +15155,7 @@
   "at": "2026-10-05T16:36:19.926Z"
  },
  "ko/bangkok-chinatown-night-market": {
-  "hash": "a2c9cc282c3d",
+  "hash": "ab4c2406b9b7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -15344,7 +15344,7 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/barcelona-museu-d-art-contemporani-de-barcelona": {
-  "hash": "3a7f3b3b3981",
+  "hash": "ee69531791b4",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -15624,7 +15624,7 @@
   "at": "2026-12-21T07:35:31.973Z"
  },
  "ko/boracay-willy-s-rock": {
-  "hash": "1e993b3438b8",
+  "hash": "fad9cd69f8ea",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -16016,7 +16016,7 @@
   "at": "2026-09-21T08:01:50.749Z"
  },
  "ko/can-tho-ninh-kieu-wharf": {
-  "hash": "49aeae6b062c",
+  "hash": "c5b5bbb2ad12",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -16114,7 +16114,7 @@
   "at": "2026-09-21T08:01:54.692Z"
  },
  "ko/cebu-fort-san-pedro": {
-  "hash": "a067d9a3b551",
+  "hash": "a4195e083a59",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -16562,7 +16562,7 @@
   "at": "2026-12-27T10:45:45.387Z"
  },
  "ko/clarke-quay-clarke-quay-jetty": {
-  "hash": "4994ca16ec75",
+  "hash": "e7cf54ae5bba",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -16898,7 +16898,7 @@
   "at": "2026-12-28T07:41:24.773Z"
  },
  "ko/fujairah-fujairah-fort": {
-  "hash": "843f8a55e330",
+  "hash": "08dc5523788d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -17010,7 +17010,7 @@
   "at": "2026-10-12T03:40:53.708Z"
  },
  "ko/gili-islands-gili-trawangan-beach": {
-  "hash": "33b9fcd62da1",
+  "hash": "8e09c6cae5d3",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -17150,7 +17150,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ko/hangzhou-leifeng-pagoda": {
-  "hash": "f5cd9ebaf85d",
+  "hash": "8fa7d3fb5e17",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -17164,7 +17164,7 @@
   "at": "2026-12-28T07:51:21.174Z"
  },
  "ko/hangzhou-xi-lake": {
-  "hash": "7dcf0ebd7f08",
+  "hash": "61116dc5b0fd",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -17444,14 +17444,14 @@
   "at": "2026-10-12T10:43:14.744Z"
  },
  "ko/incheon-chinatown": {
-  "hash": "0781171c5606",
+  "hash": "cc998496e4a6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ko/incheon-eurwangni-beach": {
-  "hash": "75de0d28a684",
+  "hash": "eac8cc7e8c8f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -17717,7 +17717,7 @@
   "at": "2026-12-27T20:22:30.269Z"
  },
  "ko/jiufen-jiufen-old-street": {
-  "hash": "5bbe7cc99c36",
+  "hash": "f93f94070c6e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -17738,7 +17738,7 @@
   "at": "2026-10-12T12:40:30.495Z"
  },
  "ko/jordan-victoria-peak-garden": {
-  "hash": "f5e988acc87b",
+  "hash": "6e78bf2fd135",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -17934,7 +17934,7 @@
   "at": "2026-08-15T09:03:37.467Z"
  },
  "ko/koh-chang-kai-bae-beach": {
-  "hash": "181f8f94fba9",
+  "hash": "61345b750c4a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -18529,7 +18529,7 @@
   "at": "2026-12-28T05:37:53.144Z"
  },
  "ko/lyon-quais-de-saone-a-lyon": {
-  "hash": "b4b3c386c7f9",
+  "hash": "25e28d488cec",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -18627,14 +18627,14 @@
   "at": "2026-12-28T11:46:09.737Z"
  },
  "ko/malacca-menara-taming-sari": {
-  "hash": "96c510827e1f",
+  "hash": "0c0cff5f2be1",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T11:50:30.718Z"
  },
  "ko/malaga-alcazaba": {
-  "hash": "91ba75c53dea",
+  "hash": "91dd2f0bc8b5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -18697,7 +18697,7 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "ko/marina-bay-skypark-observation-deck": {
-  "hash": "7742915f9704",
+  "hash": "7d4eedf2bff0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -18732,7 +18732,7 @@
   "at": "2026-08-15T02:26:22.786Z"
  },
  "ko/marseille-port-antique": {
-  "hash": "50d2b3692d0f",
+  "hash": "572505aedf5c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -18928,7 +18928,7 @@
   "at": "2026-08-15T10:32:57.623Z"
  },
  "ko/mumbai-leopold-cafe": {
-  "hash": "e769ff3c2403",
+  "hash": "ccbfd92df5e6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -19187,7 +19187,7 @@
   "at": "2026-08-15T02:28:53.384Z"
  },
  "ko/new-orleans-octavia-books": {
-  "hash": "2616e813f1a8",
+  "hash": "be641dd3e020",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -19362,7 +19362,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/nice-cascade-du-chateau": {
-  "hash": "1055894a4380",
+  "hash": "884294275375",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -19593,7 +19593,7 @@
   "at": "2026-08-15T02:31:09.199Z"
  },
  "ko/pamukkale-hierapolis": {
-  "hash": "388d3d6bc006",
+  "hash": "486f064d06ff",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -19719,7 +19719,7 @@
   "at": "2026-08-28T19:37:15.807Z"
  },
  "ko/pattaya-sheeva-cafe": {
-  "hash": "252b1f40c5ae",
+  "hash": "3a4a494c11d9",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -19789,7 +19789,7 @@
   "at": "2026-12-27T17:55:26.995Z"
  },
  "ko/phu-quoc-chuon-chuon-bistro-bar": {
-  "hash": "ac163e6309d2",
+  "hash": "cd3342e9e61e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -20027,7 +20027,7 @@
   "at": "2026-12-27T20:22:30.269Z"
  },
  "ko/saadiyat-island-hudayriyat-island": {
-  "hash": "99a47dc3cf9d",
+  "hash": "ccb4a258e6bb",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -20398,7 +20398,7 @@
   "at": "2026-08-15T02:35:26.267Z"
  },
  "ko/seoul-myeongdong-shopping-street": {
-  "hash": "51c12c93ad85",
+  "hash": "e98b97af8f97",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -20566,7 +20566,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ko/siargao-cloud-9-surfing-area": {
-  "hash": "4c343ef8b552",
+  "hash": "040f5b9cbe9a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -20713,7 +20713,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/stanley-stanley-market": {
-  "hash": "21be4771a174",
+  "hash": "a814bae55f14",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -21455,7 +21455,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/yogyakarta-blanco-coffee-and-books": {
-  "hash": "de1a20345970",
+  "hash": "056e96096b1b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -21910,7 +21910,7 @@
   "at": "2026-11-24T07:47:49.090Z"
  },
  "zh/avignon-jardin-des-doms": {
-  "hash": "8b991f4785ee",
+  "hash": "34be4f90b633",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -21966,7 +21966,7 @@
   "at": "2026-08-15T03:42:07.250Z"
  },
  "zh/ayutthaya-wat-phra-si-sanphet": {
-  "hash": "c6c02bdec2b3",
+  "hash": "ded9cd7dc270",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -22001,7 +22001,7 @@
   "at": "2026-08-20T09:32:39.854Z"
  },
  "zh/baguio-oh-my-gulay": {
-  "hash": "b93ee630cc0b",
+  "hash": "84dac91aaf6f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -22134,7 +22134,7 @@
   "at": "2026-09-21T03:36:32.158Z"
  },
  "zh/bangkok-chinatown-night-market": {
-  "hash": "b93804ad02ce",
+  "hash": "a618ebe1be41",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -22316,7 +22316,7 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/barcelona-museu-d-art-contemporani-de-barcelona": {
-  "hash": "6e2a21c7c1ad",
+  "hash": "a934c4a17247",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -22568,7 +22568,7 @@
   "at": "2026-08-15T03:45:13.574Z"
  },
  "zh/boracay-willy-s-rock": {
-  "hash": "6df01ea02f4c",
+  "hash": "1f5cb632931e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -22897,7 +22897,7 @@
   "at": "2026-08-15T03:46:34.950Z"
  },
  "zh/cebu-fort-san-pedro": {
-  "hash": "97d5237c62cd",
+  "hash": "679952eaf29e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -23513,14 +23513,14 @@
   "at": "2026-12-27T05:01:38.088Z"
  },
  "zh/fujairah-al-meshwar-restaurant": {
-  "hash": "63734733dc88",
+  "hash": "e2920a7c2d06",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:41:24.773Z"
  },
  "zh/fujairah-fujairah-fort": {
-  "hash": "923068ae2b66",
+  "hash": "662d04991c27",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -23653,7 +23653,7 @@
   "at": "2026-08-15T03:51:11.312Z"
  },
  "zh/gili-islands-gili-trawangan-beach": {
-  "hash": "8353c6fc8233",
+  "hash": "32a93d3cf5e4",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -23849,7 +23849,7 @@
   "at": "2026-12-28T07:51:21.174Z"
  },
  "zh/hangzhou-xi-lake": {
-  "hash": "bd71ca9d51a6",
+  "hash": "7043136b01ec",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -24220,7 +24220,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/incheon-chinatown": {
-  "hash": "220f72144fd7",
+  "hash": "03abff05e033",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -24731,7 +24731,7 @@
   "at": "2026-09-14T07:59:30.123Z"
  },
  "zh/koh-chang-kai-bae-beach": {
-  "hash": "3ac3fc820f52",
+  "hash": "8c3097d0dc76",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25319,7 +25319,7 @@
   "at": "2026-12-28T05:37:53.144Z"
  },
  "zh/lyon-quais-de-saone-a-lyon": {
-  "hash": "8ee6d72a17c9",
+  "hash": "0ee38c818146",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25410,14 +25410,14 @@
   "at": "2026-12-28T11:46:09.737Z"
  },
  "zh/malacca-menara-taming-sari": {
-  "hash": "6de65c39706d",
+  "hash": "25a05e65e032",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T11:50:30.718Z"
  },
  "zh/malaga-alcazaba": {
-  "hash": "8d9b9c7305c2",
+  "hash": "0d731e1f0506",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25487,7 +25487,7 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "zh/marina-bay-skypark-observation-deck": {
-  "hash": "ad0a051c9db7",
+  "hash": "fd19692a6405",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25522,7 +25522,7 @@
   "at": "2026-08-15T04:03:41.624Z"
  },
  "zh/marseille-port-antique": {
-  "hash": "e666734c2bf4",
+  "hash": "92df9a3ed5d5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25970,7 +25970,7 @@
   "at": "2026-08-15T04:06:50.420Z"
  },
  "zh/new-orleans-octavia-books": {
-  "hash": "0583aa65ab69",
+  "hash": "9d344e771d00",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -26145,7 +26145,7 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "zh/nice-cascade-du-chateau": {
-  "hash": "e66e0d75dc13",
+  "hash": "63a1bfb36046",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -26355,7 +26355,7 @@
   "at": "2026-08-15T07:01:51.063Z"
  },
  "zh/pamukkale-hierapolis": {
-  "hash": "488e75a368fa",
+  "hash": "3a0631d32f52",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -26460,7 +26460,7 @@
   "at": "2026-08-29T13:19:57.796Z"
  },
  "zh/pattaya-sheeva-cafe": {
-  "hash": "8d2847e700e4",
+  "hash": "f335b6a07b4a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -26530,7 +26530,7 @@
   "at": "2026-12-27T17:55:26.995Z"
  },
  "zh/phu-quoc-chuon-chuon-bistro-bar": {
-  "hash": "cb8c74546ddd",
+  "hash": "e5ac80a633ae",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -27125,7 +27125,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/seoul-myeongdong-shopping-street": {
-  "hash": "81ce25105b14",
+  "hash": "c713c0af63ea",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -27293,7 +27293,7 @@
   "at": "2026-08-15T04:14:02.071Z"
  },
  "zh/sharjah-arabian-fish-house-restaurant-cafe-al-hirah-beach-sharjah": {
-  "hash": "f77563933180",
+  "hash": "6d631de7b2c7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -27321,7 +27321,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/siargao-cloud-9-surfing-area": {
-  "hash": "91d1df4faeb1",
+  "hash": "ee97270f8291",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -27454,7 +27454,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/stanley-stanley-market": {
-  "hash": "2dda2c6592c7",
+  "hash": "b885815d722b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -28168,7 +28168,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/yogyakarta-blanco-coffee-and-books": {
-  "hash": "ee7189c374b7",
+  "hash": "16c539a1ad87",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -28448,21 +28448,21 @@
   "at": "2026-09-23T12:54:14.094Z"
  },
  "es/kep-popokvil-waterfall": {
-  "hash": "c7177d260f9e",
+  "hash": "04a184d9d92e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T15:14:24.926Z"
  },
  "ja/kep-popokvil-waterfall": {
-  "hash": "f8db1be55836",
+  "hash": "37eac996f7a9",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T15:14:24.926Z"
  },
  "zh/kep-popokvil-waterfall": {
-  "hash": "561e9084cefa",
+  "hash": "5bbc99f76690",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -29134,7 +29134,7 @@
   "at": "2026-09-28T16:01:46.338Z"
  },
  "ko/dubai-creek-park": {
-  "hash": "2e04c0ffa791",
+  "hash": "77bad19ad375",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -29400,7 +29400,7 @@
   "at": "2026-09-28T17:14:36.467Z"
  },
  "ko/fujairah-friday-market": {
-  "hash": "3862e11aa2ae",
+  "hash": "4f700412ff13",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -32270,7 +32270,7 @@
   "at": "2026-10-12T03:40:35.520Z"
  },
  "ko/fujairah-fujairah-heritage-village": {
-  "hash": "f8ad99a93b54",
+  "hash": "e3d75c07d893",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -32816,7 +32816,7 @@
   "at": "2026-10-12T07:11:44.282Z"
  },
  "ko/hac-sa-hac-sa-long-chao-kok-coastal-trail": {
-  "hash": "ed8a8e7955aa",
+  "hash": "53446fb4f521",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -32998,7 +32998,7 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "ko/hiroshima-nagataya": {
-  "hash": "337ad3fcb6d2",
+  "hash": "c266f3eb02b7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -34279,7 +34279,7 @@
   "at": "2026-10-12T16:52:04.953Z"
  },
  "ko/kas-patara-ancient-city": {
-  "hash": "a444d82cab62",
+  "hash": "60fd93484aec",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -34342,7 +34342,7 @@
   "at": "2026-10-12T16:52:18.528Z"
  },
  "ko/kep-popokvil-waterfall": {
-  "hash": "42aa6385b270",
+  "hash": "d197846d2824",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -35035,7 +35035,7 @@
   "at": "2026-10-19T08:57:28.376Z"
  },
  "ja/bremen-bremen-market-square": {
-  "hash": "f7a89fc33bf9",
+  "hash": "97d48b0f85a8",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -35070,7 +35070,7 @@
   "at": "2026-10-26T08:18:02.563Z"
  },
  "zh/bremen-bremen-market-square": {
-  "hash": "dbe8dcaab93b",
+  "hash": "4dadd2525375",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -38185,7 +38185,7 @@
   "at": "2026-11-08T14:31:39.635Z"
  },
  "es/barcelona-mas-cara-world-tour-bad-gyal-barcelona": {
-  "hash": "2390a85f7eb5",
+  "hash": "002a7e57e4eb",
   "score": 1,
   "registerBreak": false,
   "worst": "Con las entradas adquiridas fuera de los canales oficiales es cuando suelen aparecer en la puerta códigos QR duplicados",
@@ -38206,7 +38206,7 @@
   "at": "2026-11-09T08:07:34.539Z"
  },
  "ja/barcelona-mas-cara-world-tour-bad-gyal-barcelona": {
-  "hash": "bb72fa3af08d",
+  "hash": "255f1d611b16",
   "score": 1,
   "registerBreak": false,
   "worst": "この公演はツアー最後の数日間にあたっていたことになります。",
@@ -38234,7 +38234,7 @@
   "at": "2026-11-09T08:14:47.443Z"
  },
  "zh/barcelona-mas-cara-world-tour-bad-gyal-barcelona": {
-  "hash": "eb9f5bf49988",
+  "hash": "87f6b2179d2b",
   "score": 1,
   "registerBreak": false,
   "worst": "除了邮编不同，巴塞罗那的演出对她来说就是一场家乡演出。",
@@ -38416,7 +38416,7 @@
   "at": "2026-12-21T07:35:00.226Z"
  },
  "ko/barcelona-mas-cara-world-tour-bad-gyal-barcelona": {
-  "hash": "400fa3613df0",
+  "hash": "0c025be8a9c0",
   "score": 1,
   "registerBreak": false,
   "worst": "이런 팬들은 대개 모든 곡을 줄줄 외우고 있습니다.",
@@ -41293,7 +41293,7 @@
   "at": "2026-11-27T07:52:43.344Z"
  },
  "es/davao-national-museum-of-the-philippines-davao": {
-  "hash": "8bf681d2eb43",
+  "hash": "aad77545d143",
   "score": 1,
   "registerBreak": false,
   "worst": "Abre de 9am a 5pm los siete días de la semana, lunes incluido.",
@@ -41314,7 +41314,7 @@
   "at": "2026-11-27T07:52:49.798Z"
  },
  "ja/davao-national-museum-of-the-philippines-davao": {
-  "hash": "5bd953934edd",
+  "hash": "2d03b3f5ef65",
   "score": 1,
   "registerBreak": false,
   "worst": "国立博物館の地方分館は、その土地の物語を伝えるのが一般的です。ダバオの場合、そのテーマはミンダナオです。",
@@ -41335,7 +41335,7 @@
   "at": "2026-11-27T07:52:58.535Z"
  },
  "ko/davao-national-museum-of-the-philippines-davao": {
-  "hash": "1fa0a0589874",
+  "hash": "effd793b1944",
   "score": 1,
   "registerBreak": false,
   "worst": "일반적인 방문 패턴을 바탕으로 한 베스트타임(BestTime)의 예측을 보면 흐름이 분명하게 드러납니다.",
@@ -41356,7 +41356,7 @@
   "at": "2026-11-27T07:53:04.272Z"
  },
  "zh/davao-national-museum-of-the-philippines-davao": {
-  "hash": "ebc45ea097bc",
+  "hash": "705ea1d09d71",
   "score": 1,
   "registerBreak": false,
   "worst": "根据常规客流规律，BestTime给出的预测一目了然：",
@@ -42196,7 +42196,7 @@
   "at": "2026-12-05T07:51:41.714Z"
  },
  "es/kobe-1003-sensan": {
-  "hash": "eea4a0941bb2",
+  "hash": "b5792712840b",
   "score": 1,
   "registerBreak": false,
   "worst": "Actualmente la librería abre los siete días de la semana, de 12pm–7pm, así que una visita",
@@ -42238,7 +42238,7 @@
   "at": "2026-12-05T07:51:58.167Z"
  },
  "ko/kobe-1003-sensan": {
-  "hash": "5e7708553321",
+  "hash": "5755af6d4b11",
   "score": 1,
   "registerBreak": false,
   "worst": "그 위층은 작은 가게와 작업실로 채워져 왔습니다.",
@@ -42259,7 +42259,7 @@
   "at": "2026-12-05T07:52:10.546Z"
  },
  "zh/kobe-1003-sensan": {
-  "hash": "e3a781540791",
+  "hash": "0ace68ffaf19",
   "score": 1,
   "registerBreak": false,
   "worst": "书店目前每天中午12点至晚上7点营业，一周七天都开门，所以上午是去不了的。",
@@ -47222,49 +47222,49 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/dubai-creek-park": {
-  "hash": "785780abb37c",
+  "hash": "958f8ead38c1",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T05:01:38.088Z"
  },
  "es/dubai-creek-park": {
-  "hash": "d3cf21c3ef27",
+  "hash": "d6d218cae4c0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T05:01:38.088Z"
  },
  "zh/dubai-creek-park": {
-  "hash": "b495471be1b0",
+  "hash": "d8794f8db6e4",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T05:01:38.088Z"
  },
  "ko/portland-omsi": {
-  "hash": "f86f06997395",
+  "hash": "51e3b97a80ed",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T05:01:38.088Z"
  },
  "ja/portland-omsi": {
-  "hash": "b4ff663f958f",
+  "hash": "576d2b0a017b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T05:01:38.088Z"
  },
  "es/portland-omsi": {
-  "hash": "205d84f7556a",
+  "hash": "f6e0eb326e5f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T05:01:38.088Z"
  },
  "zh/portland-omsi": {
-  "hash": "ddbda4a3f7e6",
+  "hash": "546374a543a4",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -47348,7 +47348,7 @@
   "at": "2026-12-27T05:01:38.088Z"
  },
  "es/barcelona-museu-d-art-contemporani-de-barcelona": {
-  "hash": "415eb65e3179",
+  "hash": "d4655c3c4358",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -47691,21 +47691,21 @@
   "at": "2026-12-27T09:00:58.104Z"
  },
  "ja/can-tho-ninh-kieu-wharf": {
-  "hash": "8ee18554df4a",
+  "hash": "c605d48c164a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/can-tho-ninh-kieu-wharf": {
-  "hash": "a6f7f4380be5",
+  "hash": "7e9cb4c1054e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/can-tho-ninh-kieu-wharf": {
-  "hash": "f6b803613055",
+  "hash": "c19543e1001c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -48209,21 +48209,21 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/kas-patara-ancient-city": {
-  "hash": "8243a3195b04",
+  "hash": "d3b42ea3136e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/kas-patara-ancient-city": {
-  "hash": "f82f63958935",
+  "hash": "e2fbf80c49be",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/kas-patara-ancient-city": {
-  "hash": "8cc76192edc4",
+  "hash": "15e11508f3c0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -49350,28 +49350,28 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/taiyuan-yingze-park": {
-  "hash": "a921e82d0200",
+  "hash": "635998c4e2cc",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/taiyuan-yingze-park": {
-  "hash": "eadd194a9600",
+  "hash": "1e150c278c54",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/taiyuan-yingze-park": {
-  "hash": "6dab8277567b",
+  "hash": "7e1c64d30c0a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/taiyuan-yingze-park": {
-  "hash": "4c008816dc82",
+  "hash": "9b0c21b4c623",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -51793,35 +51793,35 @@
   "at": "2026-12-27T12:50:48.990Z"
  },
  "ja/bangkok-chinatown-night-market": {
-  "hash": "2fe369f53183",
+  "hash": "a793dba89203",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T14:16:54.841Z"
  },
  "es/bangkok-chinatown-night-market": {
-  "hash": "25fd0a0b45ea",
+  "hash": "e28439c66c7b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T14:16:54.841Z"
  },
  "ja/hiroshima-nagataya": {
-  "hash": "f534b51ce5f4",
+  "hash": "d517390d698f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:26:55.270Z"
  },
  "es/hiroshima-nagataya": {
-  "hash": "790061510f7d",
+  "hash": "20fd0f28b10f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:26:55.270Z"
  },
  "zh/hiroshima-nagataya": {
-  "hash": "7f07848da0d2",
+  "hash": "cbbf8dc83a97",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -51835,28 +51835,28 @@
   "at": "2026-12-27T14:16:54.841Z"
  },
  "ko/tbilisi-viewpoint": {
-  "hash": "b9f1ed5aa588",
+  "hash": "baa49da2476f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T14:16:54.841Z"
  },
  "ja/tbilisi-viewpoint": {
-  "hash": "57c00d548804",
+  "hash": "4f14f1b33477",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T14:16:54.841Z"
  },
  "es/tbilisi-viewpoint": {
-  "hash": "1a78a02ff9ca",
+  "hash": "623400ffdf9f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T14:16:54.841Z"
  },
  "zh/tbilisi-viewpoint": {
-  "hash": "4c15f777f6b8",
+  "hash": "ddd31458d8a7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -51947,28 +51947,28 @@
   "at": "2026-12-27T14:18:46.106Z"
  },
  "ko/tskaltubo-magnolia": {
-  "hash": "ef7490509824",
+  "hash": "9f5cfb4becec",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T14:18:46.106Z"
  },
  "ja/tskaltubo-magnolia": {
-  "hash": "68abf3d2e248",
+  "hash": "91493700c606",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T14:18:46.106Z"
  },
  "es/tskaltubo-magnolia": {
-  "hash": "09cba88556cc",
+  "hash": "d5c666a0aeba",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T14:18:46.106Z"
  },
  "zh/tskaltubo-magnolia": {
-  "hash": "3305228c268e",
+  "hash": "ea1534323b57",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -51996,21 +51996,21 @@
   "at": "2026-12-27T15:14:24.926Z"
  },
  "ja/fujairah-fujairah-heritage-village": {
-  "hash": "55675d0b80bc",
+  "hash": "0927fb190c55",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T15:14:24.926Z"
  },
  "es/fujairah-fujairah-heritage-village": {
-  "hash": "19924b6e0dab",
+  "hash": "fa4ec59b27d4",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T15:14:24.926Z"
  },
  "zh/fujairah-fujairah-heritage-village": {
-  "hash": "0588ac82c374",
+  "hash": "6786fc0ee46e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -52038,21 +52038,21 @@
   "at": "2026-12-27T15:14:24.926Z"
  },
  "ja/hac-sa-hac-sa-long-chao-kok-coastal-trail": {
-  "hash": "d490118255cb",
+  "hash": "79522bb3a852",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T15:14:24.926Z"
  },
  "es/hac-sa-hac-sa-long-chao-kok-coastal-trail": {
-  "hash": "0716b57fb6f6",
+  "hash": "5ff49ec6aa25",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T15:14:24.926Z"
  },
  "zh/hac-sa-hac-sa-long-chao-kok-coastal-trail": {
-  "hash": "6f71087a5047",
+  "hash": "9dd7e9872a15",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -52122,28 +52122,28 @@
   "at": "2026-12-27T15:14:24.926Z"
  },
  "ko/ushuaia-cartel-ushuaia": {
-  "hash": "eb51c3ad3ecc",
+  "hash": "20fea548300f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T15:14:24.926Z"
  },
  "ja/ushuaia-cartel-ushuaia": {
-  "hash": "989c6dcbb368",
+  "hash": "fe0797bc5aaa",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T15:14:24.926Z"
  },
  "es/ushuaia-cartel-ushuaia": {
-  "hash": "e43390a478de",
+  "hash": "434f14b59300",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T15:14:24.926Z"
  },
  "zh/ushuaia-cartel-ushuaia": {
-  "hash": "13ba5ddfca64",
+  "hash": "7eddb221c488",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -53697,28 +53697,28 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/okinawa-depot-island": {
-  "hash": "de88f3a1c641",
+  "hash": "0d70147b0a9e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:37:53.144Z"
  },
  "ja/okinawa-depot-island": {
-  "hash": "cfb884eb06e6",
+  "hash": "03dea4f6d775",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:37:53.144Z"
  },
  "es/okinawa-depot-island": {
-  "hash": "a432d715a1df",
+  "hash": "51ce43b731da",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:37:53.144Z"
  },
  "zh/okinawa-depot-island": {
-  "hash": "dc5700b004ff",
+  "hash": "267689fffe1d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -54383,28 +54383,28 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/york-york-city-walls": {
-  "hash": "2c588a87450c",
+  "hash": "d51397e548c7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/york-york-city-walls": {
-  "hash": "16f4d4c7c7ca",
+  "hash": "01355b233d5d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:00:47.783Z"
  },
  "es/york-york-city-walls": {
-  "hash": "b2ec048604e1",
+  "hash": "29f9160c21d6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/york-york-city-walls": {
-  "hash": "5364b9caf42a",
+  "hash": "053ec5530e61",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -54705,28 +54705,28 @@
   "at": "2026-12-27T17:55:10.193Z"
  },
  "ko/phu-quoc-dinh-cau": {
-  "hash": "266a0684e767",
+  "hash": "bee0e790b49e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:55:10.193Z"
  },
  "ja/phu-quoc-dinh-cau": {
-  "hash": "662ec7f21152",
+  "hash": "421b583f8169",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:55:10.193Z"
  },
  "es/phu-quoc-dinh-cau": {
-  "hash": "f3160ea754c1",
+  "hash": "a20f7fa84f96",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:55:10.193Z"
  },
  "zh/phu-quoc-dinh-cau": {
-  "hash": "d0fe7fee2a35",
+  "hash": "f616d3ff60a7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -54978,21 +54978,21 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ja/fujairah-friday-market": {
-  "hash": "0d1c16765505",
+  "hash": "2ea964e0d526",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "es/fujairah-friday-market": {
-  "hash": "69416b7eb508",
+  "hash": "e64d5ea88bc8",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/fujairah-friday-market": {
-  "hash": "23065f7c1389",
+  "hash": "06c628af3b22",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -55125,7 +55125,7 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/incheon-eurwangni-beach": {
-  "hash": "5f1b1dc6f54c",
+  "hash": "3b5c6fe8ae20",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -55608,28 +55608,28 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ko/puerto-iguazu-museo-imagenes-de-la-selva": {
-  "hash": "12124a292191",
+  "hash": "edd32779f1bc",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ja/puerto-iguazu-museo-imagenes-de-la-selva": {
-  "hash": "c014066314dc",
+  "hash": "9338f11c16c3",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "es/puerto-iguazu-museo-imagenes-de-la-selva": {
-  "hash": "d2e498519a75",
+  "hash": "388a6fdf3ef8",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/puerto-iguazu-museo-imagenes-de-la-selva": {
-  "hash": "75a048da8e74",
+  "hash": "8187c0e82226",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -55741,49 +55741,49 @@
   "at": "2026-12-27T20:22:30.269Z"
  },
  "ko/sharjah-arabian-fish-house-restaurant-cafe-al-hirah-beach-sharjah": {
-  "hash": "1340ff764d7f",
+  "hash": "b0176b13bbfe",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:26:55.270Z"
  },
  "ja/sharjah-arabian-fish-house-restaurant-cafe-al-hirah-beach-sharjah": {
-  "hash": "287b52f9ecf1",
+  "hash": "015a34e75b99",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:26:55.270Z"
  },
  "es/sharjah-arabian-fish-house-restaurant-cafe-al-hirah-beach-sharjah": {
-  "hash": "65cab36c1b8f",
+  "hash": "c1a290a3dce9",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:26:55.270Z"
  },
  "ko/sharjah-sharjah-national-park": {
-  "hash": "e1c8c3f177ef",
+  "hash": "008f101b86a1",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ja/sharjah-sharjah-national-park": {
-  "hash": "b56fa31e2368",
+  "hash": "8db6b1ef08c6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "es/sharjah-sharjah-national-park": {
-  "hash": "150bff021356",
+  "hash": "7d30e4d14bb6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/sharjah-sharjah-national-park": {
-  "hash": "ec68812d5af2",
+  "hash": "09bbd7cd4f41",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -56252,28 +56252,28 @@
   "at": "2026-12-27T20:22:30.269Z"
  },
  "ko/munich-alter-hof": {
-  "hash": "2011e5861d72",
+  "hash": "fa1beb562d24",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T20:22:30.269Z"
  },
  "ja/munich-alter-hof": {
-  "hash": "c225f711863a",
+  "hash": "aa3ebe6e6a67",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T20:22:30.269Z"
  },
  "es/munich-alter-hof": {
-  "hash": "f0154bde6a63",
+  "hash": "3bba3c153220",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T20:22:30.269Z"
  },
  "zh/munich-alter-hof": {
-  "hash": "59da250eafc7",
+  "hash": "c9fe6fd5c04f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -56364,28 +56364,28 @@
   "at": "2026-12-27T20:22:30.269Z"
  },
  "ko/wan-chai-kelly-and-walsh": {
-  "hash": "5fe8e8aac561",
+  "hash": "1ce21c0467ba",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T20:22:30.269Z"
  },
  "ja/wan-chai-kelly-and-walsh": {
-  "hash": "eac4051047b9",
+  "hash": "5cdc63eaf57c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T20:22:30.269Z"
  },
  "es/wan-chai-kelly-and-walsh": {
-  "hash": "f27c55962a6a",
+  "hash": "840f502226ee",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T20:22:30.269Z"
  },
  "zh/wan-chai-kelly-and-walsh": {
-  "hash": "c06ac051a469",
+  "hash": "f68205349feb",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -59493,28 +59493,28 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "ko/yeosu-bokchun-restaurant": {
-  "hash": "a8c8226c7d78",
+  "hash": "d02b0af4acd9",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T11:46:09.737Z"
  },
  "ja/yeosu-bokchun-restaurant": {
-  "hash": "648d0f21ccbb",
+  "hash": "8780267131d7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T11:46:09.737Z"
  },
  "es/yeosu-bokchun-restaurant": {
-  "hash": "b0436a953faf",
+  "hash": "a55593a24e59",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T11:46:09.737Z"
  },
  "zh/yeosu-bokchun-restaurant": {
-  "hash": "6102c38f96c5",
+  "hash": "114850972645",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -59633,7 +59633,7 @@
   "at": "2026-12-28T08:19:03.882Z"
  },
  "es/jiufen-jiufen-old-street": {
-  "hash": "92da0f7a8cda",
+  "hash": "d2af3831f49b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -59668,28 +59668,28 @@
   "at": "2026-12-28T11:46:09.737Z"
  },
  "ko/yogyakarta-museum-sonobudoyo-unit-i": {
-  "hash": "427b76f75644",
+  "hash": "0791e3d141ed",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T12:02:23.442Z"
  },
  "ja/yogyakarta-museum-sonobudoyo-unit-i": {
-  "hash": "d523061f9e1c",
+  "hash": "31ff4cbab829",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T12:02:23.442Z"
  },
  "es/yogyakarta-museum-sonobudoyo-unit-i": {
-  "hash": "c0fd112293a8",
+  "hash": "e14554ff95c0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T12:02:23.442Z"
  },
  "zh/yogyakarta-museum-sonobudoyo-unit-i": {
-  "hash": "2af8fd6a5aad",
+  "hash": "97d0740ed6d1",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -60018,42 +60018,42 @@
   "at": "2027-01-01T07:28:05.701Z"
  },
  "es/fukuoka-ichiran-original-shop-and-headquarters": {
-  "hash": "5a6f4bb05ea7",
+  "hash": "e4b7dfd332ff",
   "score": 1,
   "registerBreak": false,
   "worst": "es mejor llevar billetes de yenes a mano que confiar en la tarjeta",
   "at": "2027-01-02T07:28:40.983Z"
  },
  "es/sydney-koi-dessert-bar": {
-  "hash": "87fdb746800a",
+  "hash": "67f1e14860d8",
   "score": 1,
   "registerBreak": false,
   "worst": "El sábado a las 4 p. m. es, con diferencia, cuando más tiempo se pierde esperando.",
   "at": "2027-01-02T07:28:41.828Z"
  },
  "ja/fukuoka-ichiran-original-shop-and-headquarters": {
-  "hash": "986b8cae52e5",
+  "hash": "099ce281aa80",
   "score": 1,
   "registerBreak": false,
   "worst": "熱いスープの中で麺は次第にやわらかくなるため、博多の人は最初の麺がのびる前に追加を頼むことがよくあります。",
   "at": "2027-01-02T07:28:42.776Z"
  },
  "ja/sydney-koi-dessert-bar": {
-  "hash": "71c2cd5d8f17",
+  "hash": "b8371dc90a11",
   "score": 1,
   "registerBreak": false,
   "worst": "メインディッシュのあとに無理やり甘いものを詰め込む人はここにはいません。",
   "at": "2027-01-02T07:28:43.575Z"
  },
  "ko/fukuoka-ichiran-original-shop-and-headquarters": {
-  "hash": "a54872411084",
+  "hash": "822d3e274708",
   "score": 1,
   "registerBreak": false,
   "worst": "이 시간에 먹는 돈코쓰 라멘은 그야말로 후쿠오카다운 아침 식사가 되며, 좌석도 절반쯤 비어 있는 경우가 많습니다.",
   "at": "2027-01-02T07:28:44.799Z"
  },
  "ko/sydney-koi-dessert-bar": {
-  "hash": "ac8ce1656228",
+  "hash": "eead992f6ecd",
   "score": 1,
   "registerBreak": false,
   "worst": "대기 시간이 가장 긴 때는 토요일 오후 4시입니다. 그 시간만 아니면 어느 때든 낫습니다.",

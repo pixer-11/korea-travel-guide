@@ -23,56 +23,32 @@ gallery:
 place:
   id: ChIJa7VTZTNpXj4RFjXnDUHKRUk
   name: Hudayriyat Island
-  address: >-
-    Al Hudayriat Island - Al Hidayriyyat - Al Hidayriyyat Island - Abu Dhabi -
-    United Arab Emirates
+  address: Al Hudayriat Island - Al Hidayriyyat - Al Hidayriyyat Island - Abu Dhabi - United Arab Emirates
   rating: 4.7
   userRatingsTotal: 2580
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=5279848518916715798&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=5279848518916715798&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 24.412215399999997
   lng: 54.3500419
-  openingHours:
-    - 'Monday: Open 24 hours'
-    - 'Tuesday: Open 24 hours'
-    - 'Wednesday: Open 24 hours'
-    - 'Thursday: Open 24 hours'
-    - 'Friday: Open 24 hours'
-    - 'Saturday: Open 24 hours'
-    - 'Sunday: Open 24 hours'
+  hoursOmitted: Hours differ between venues, see the guide
 tags:
   - abu dhabi
   - hidden gem
-quickAnswer: Hudayriyat Island is Abu Dhabi's big outdoor playground (a 20-minute drive south of the city centre) with a paved cycling/running track, beach clubs, watersports and cafés spread across a huge stretch of reclaimed coastline. It's open 24 hours, so mornings before 8am or the cooler evening hours after sunset are best for exercise, while beach clubs run daytime hours. Plan on two to four hours minimum, longer if you're cycling the full loop or staying for sunset.
+quickAnswer: Hudayriyat Island is Abu Dhabi's big outdoor playground (a 20-minute drive south of the city centre) with a paved cycling/running track, beach clubs, watersports and cafés spread across a huge stretch of reclaimed coastline. Mornings before 8am or the cooler evening hours after sunset are best for exercise. The managed Marsana East beach opens at 7am and closes at 10pm Monday to Thursday and at midnight Friday to Sunday. Plan on two to four hours minimum, longer if you're cycling the full loop or staying for sunset.
 faq:
   - q: How do I get to Hudayriyat Island from central Abu Dhabi?
-    a: >-
-      It's about a 20-25 minute drive south through Abu Dhabi city, crossing
-      onto the island via its dedicated bridge. Taxis and ride-hailing apps
-      cover the route easily; there's no direct public bus.
+    a: It's about a 20-25 minute drive south through Abu Dhabi city, crossing onto the island via its dedicated bridge. Taxis and ride-hailing apps cover the route easily, and public bus 73 runs to the island from Al Reem Island.
   - q: What are the opening hours?
-    a: >-
-      The island itself is open 24 hours every day. Individual beach clubs,
-      cafés, and rental kiosks keep their own daytime hours, so check specific
-      venues before heading out early or late.
+    a: Each venue keeps its own hours. The managed Marsana East beach opens at 7am and closes at 10pm Monday to Thursday and at midnight Friday to Sunday. Check other beach clubs, cafés and rental kiosks before heading out early or late.
   - q: When is the best time to visit?
-    a: >-
-      Cooler months from November to March allow a full afternoon outdoors. In
-      summer, stick to early morning before 8am or after sunset to avoid the
-      midday heat.
+    a: Cooler months from November to March allow a full afternoon outdoors. In summer, stick to early morning before 8am or after sunset to avoid the midday heat.
   - q: How long should I plan for a visit?
-    a: >-
-      Budget two to four hours for a relaxed visit combining the track, beach,
-      and a café stop. Cyclists doing the full coastal loop should allow longer.
+    a: Budget two to four hours for a relaxed visit combining the track, beach, and a café stop. Cyclists doing the full coastal loop should allow longer.
   - q: Is there an entry fee?
-    a: >-
-      Access to the island and its public paths and beach areas is generally
-      free; individual beach clubs, rentals, and watersports activities charge
-      their own separate fees, which are worth confirming on arrival.
+    a: Access to the island and its public paths and beach areas is generally free. The managed Marsana East beach charges for entry, and beach clubs, rentals, and watersports activities have their own separate fees, which are worth confirming on arrival.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Hudayriyat Island earns a visit
@@ -83,7 +59,7 @@ The scale hits you first. Wide paved paths stretch for kilometers along the coas
 
 ## Getting there
 
-From central Abu Dhabi it's about a 20-minute drive south, crossing onto the island via its dedicated bridge; from Saadiyat Island allow 25 minutes. Taxis and ride-hailing apps run this route easily, though there's no direct public bus link.
+From central Abu Dhabi it's about a 20-minute drive south, crossing onto the island via its dedicated bridge; from Saadiyat Island allow 25 minutes. Taxis and ride-hailing apps run this route easily, and public bus 73 links the island with Al Reem Island.
 
 If you're driving yourself, expect ample free parking near the main clusters of activity, the cycling track, the beach clubs, and the adventure hub. Google Maps handles navigation fine; just search "Hudayriyat Island" rather than a specific venue.
 
@@ -103,7 +79,7 @@ The water here is shallow and calm close to shore, which makes it comfortable fo
 
 ## When to go
 
-Hudayriyat is open 24 hours every day of the week, but the desert sun dictates the real schedule. Midday between roughly May and September is brutally hot; locals shift almost everything to early morning or after dark.
+On Hudayriyat, the desert sun dictates the real schedule. Midday between roughly May and September is brutally hot; locals shift almost everything to early morning or after dark.
 
 Cooler months, from November through March, are the sweet spot for a full afternoon outdoors. Even in summer, sunrise laps on the cycling track or a post-sunset stroll along the beach are genuinely comfortable.
 

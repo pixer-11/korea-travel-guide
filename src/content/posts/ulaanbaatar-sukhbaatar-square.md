@@ -53,7 +53,7 @@ faq:
     a: The National Museum of Mongolia is just northwest. The Choijin Lama Temple Museum is a short walk south across Peace Avenue, and the State Department Store is a few minutes west. Gandan Monastery is a short taxi ride away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A city's front room, paved in stone
@@ -77,7 +77,7 @@ Turn slowly in a circle and the square tells you Mongolia's 20th century in arch
 - **North:** the Government Palace, home of parliament, behind the Chinggis colonnade.
 - **East:** the State Opera and Ballet Theatre, a salmon-pink neoclassical building, and the Central Cultural Palace beside it.
 - **West:** the small Mongolian Stock Exchange, housed in a former children's cinema.
-- **Southwest:** the glass Blue Sky Tower, shaped like a sail, which stands out against the Soviet-era blocks.
+- **South:** the glass Blue Sky Tower, shaped like a sail, which stands out against the Soviet-era blocks.
 
 The National Museum of Mongolia sits just behind the palace's northwest corner. It is the logical next stop if you want the story behind the statues.
 

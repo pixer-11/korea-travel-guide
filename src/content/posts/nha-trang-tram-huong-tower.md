@@ -74,12 +74,12 @@ faq:
     a: Interior access has varied over the years, so ask at the base or at your hotel. Most visitors come to see and photograph the tower from the open square, which never closes.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
-## An orange lotus on the seafront
+## A white lotus on the seafront
 
-Look along Tran Phu and the tower is the one thing that breaks the line of hotels. Its tiered orange petals curl upward from a broad, open plaza, with the beach and the South China Sea directly behind it. The local name is Tháp Trầm Hương, the Agarwood Tower. Agarwood is the fragrant resin Khánh Hòa province has long been known for, and the lotus is Vietnam's national flower.
+Look along Tran Phu and the tower is the one thing that breaks the line of hotels. Its tiered white petals curl upward from a broad, open plaza, with the beach and the South China Sea directly behind it. The local name is Tháp Trầm Hương, the Agarwood Tower. Agarwood is the fragrant resin Khánh Hòa province has long been known for, and the lotus is Vietnam's national flower.
 
 The tower is the centrepiece of 2/4 Square, named for 2 April, the date Nha Trang was taken in 1975. This is where the city stages its big public moments: festival stages, New Year crowds, photo shoots in áo dài. It is less a building you tour than one you walk around, photograph and use as a meeting point.
 

@@ -40,32 +40,32 @@ place:
 tags:
   - "ottawa"
   - "historic site"
-quickAnswer: "The Confederation Building stands at 229 Wellington Street in downtown Ottawa, at the western edge of the Parliamentary Precinct. It is a 1927–1931 Château-style office block for Members of Parliament. You view it from the street, which you can do at any hour, and 15–20 minutes is enough unless you combine it with a walk along Wellington."
+quickAnswer: The Confederation Building stands at 229 Wellington Street in downtown Ottawa, at the western edge of the Parliamentary Precinct. It is a 1928–1932 Château-style office block for Members of Parliament. You view it from the street, which you can do at any hour, and 15–20 minutes is enough unless you combine it with a walk along Wellington.
 faq:
-  - q: "Can you go inside the Confederation Building in Ottawa?"
-    a: "Not as a casual visitor. It holds offices for Members of Parliament and parliamentary security controls the entrances. For an inside look at Parliament, book the free guided tours run by the Library of Parliament and check its website for which buildings are currently included."
-  - q: "How do I get to the Confederation Building?"
-    a: "Take O-Train Line 1 (the Confederation Line) to Lyon station and walk a few minutes north to Wellington Street. Parliament station also works if you are walking west from the Peace Tower."
-  - q: "How long should I spend there?"
-    a: "About 15–20 minutes to look at the façade from the street. Allow an hour or two if you combine it with a walk along Wellington to Parliament Hill, the Supreme Court of Canada and Sparks Street."
-  - q: "When was the Confederation Building built and why is it called that?"
-    a: "The cornerstone was laid in 1927, the 60th anniversary of Confederation, which gave the building its name. It was finished in 1931 in the Château style used across the parliamentary buildings."
-  - q: "What is the best time to see it?"
-    a: "The exterior can be seen at any hour. Early morning or late afternoon light shows the stone texture best, and winter snow on the green copper roof makes for classic Ottawa photos."
+  - q: Can you go inside the Confederation Building in Ottawa?
+    a: Not as a casual visitor. It holds offices for Members of Parliament and parliamentary security controls the entrances. For an inside look at Parliament, book the free guided tours run by the Library of Parliament and check its website for which buildings are currently included.
+  - q: How do I get to the Confederation Building?
+    a: Take O-Train Line 1 (the Confederation Line) to Lyon station and walk a few minutes north to Wellington Street. Parliament station also works if you are walking west from the Peace Tower.
+  - q: How long should I spend there?
+    a: About 15–20 minutes to look at the façade from the street. Allow an hour or two if you combine it with a walk along Wellington to Parliament Hill, the Supreme Court of Canada Building and Sparks Street.
+  - q: When was the Confederation Building built and why is it called that?
+    a: The cornerstone was laid in 1927, the 60th anniversary of Confederation, which gave the building its name. It was finished in 1932 in the Château style used across the parliamentary buildings.
+  - q: What is the best time to see it?
+    a: The exterior can be seen at any hour. Early morning or late afternoon light shows the stone texture best, and winter snow on the green copper roof makes for classic Ottawa photos.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## The Parliament building people walk past
 
 Most visitors to Parliament Hill aim straight for the Peace Tower. They stop at the lawn, take their photos and turn back east. A few hundred metres west, at 229 Wellington Street, there is another building in the same grey stone and green copper. Far fewer people stop to look at it.
 
-That building is the Confederation Building. It belongs to the same parliamentary family as the Centre Block, but it was put up a generation later. Today it is one of the quieter stops along Wellington Street. You can stand at its base and get a close look at Ottawa's Gothic and Château style with almost nobody in your frame.
+That building is the Confederation Building. It belongs to the same parliamentary family as the Centre Block, but it went up just after the present Centre Block was rebuilt. Today it is one of the quieter stops along Wellington Street. You can stand at its base and get a close look at Ottawa's Gothic and Château style with almost nobody in your frame.
 
-## Reading the stone: what was built in 1927
+## Reading the stone: a cornerstone from 1927
 
-The cornerstone went down in 1927, the 60th anniversary of Confederation, which is where the name comes from. The building was finished in 1931. It was designed under Thomas W. Fuller, then Chief Dominion Architect, and it was meant to give Parliament more office space as government outgrew the Hill.
+The cornerstone went down in 1927, the 60th anniversary of Confederation, which is where the name comes from. The building was finished in 1932. It was designed by the Chief Architect's Branch of the Department of Public Works, officially credited to R.C. Wright, David Ewart and Thomas Adams, and it was meant to give Parliament more office space as government outgrew the Hill.
 
 The style is what Canadians call Château: the federal take on Gothic Revival that also appears in the railway hotels. Look for these details:
 
@@ -108,7 +108,7 @@ Since you can see it at any hour, go when the light flatters it. Early morning a
 The Confederation Building is a good place to start or finish a walk through government Ottawa. Within a few minutes on foot you can reach:
 
 - **The Justice Building**, its neighbour to the west, from the same period and in a matching style.
-- **The Supreme Court of Canada**, further west on Wellington, with its own copper roof.
+- **The Supreme Court of Canada Building**, further west on Wellington, with its own copper roof. The Court sits at 344 Wellington Street while this building is restored.
 - **Library and Archives Canada**, further west again along Wellington.
 - **The West Block and Centre Block**, east toward the Peace Tower.
 - **Sparks Street**, a pedestrian street one block south, for coffee and lunch.

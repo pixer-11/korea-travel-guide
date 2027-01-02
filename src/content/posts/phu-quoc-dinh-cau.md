@@ -75,7 +75,7 @@ faq:
   - q: How long should I spend here?
     a: Most visitors need 15–20 minutes. If you're staying for sunset or want to linger by the harbor, plan for closer to an hour.
   - q: What's nearby?
-    a: The town's fishing harbor and riverside restaurants are a couple of minutes' walk away. The night market on Bach Dang Street lost its lease in early 2026 and its stalls have been moving, so ask at your hotel before you plan an evening around it.
+    a: 'The town''s fishing harbor and riverside restaurants are a couple of minutes'' walk away. The night market on Bach Dang Street lost its lease: a temporary extension ran out on 28 February 2026, and officials said they were looking for new sites, so ask at your hotel before you plan an evening around it.'
 aiGenerated: true
 draft: false
 updatedDate: '2027-01-02'

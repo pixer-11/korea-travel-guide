@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fujairah-fujairah-heritage-village
-srcHash: 'bc495689f3a7'
+srcHash: '04210e702c7f'
 title: 'Aldea Patrimonial de Fujairah: guía de viaje (4.5★)'
 description: En Al Sharyah, a las afueras de la ciudad de Fujairah, la Aldea Patrimonial de Fujairah es un museo al aire libre dedicado a la vida tradicional de la costa este. Tiene una valoración de 4.5★ (179 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
 quickAnswer: En Al Sharyah, a las afueras de la ciudad de Fujairah, se encuentra la Aldea Patrimonial de Fujairah (Fujairah Heritage Village), un museo al aire libre que recrea la vida tradicional de la costa este. Abre de 8am a 6pm, aunque los viernes es posible que solo abra por la tarde. Calcule alrededor de una hora de visita y, en los meses más frescos (de octubre a abril), procure llegar temprano. Muy cerca están el Fuerte de Fujairah y los Jardines de Ain Al Madhab, que combinan muy bien con la aldea.
@@ -68,7 +68,7 @@ No saque el dron del coche. El recinto está junto a edificios oficiales y patri
 
 Una hora basta para recorrer la aldea con tranquilidad, pero lo que de verdad merece la pena está en sus alrededores. Varios de los principales lugares históricos de Fujairah quedan muy próximos entre sí, por lo que la aldea funciona mejor como primera parada de un circuito.
 
-- **Fuerte de Fujairah**: a poca distancia en coche se encuentra uno de los fuertes más antiguos de los Emiratos, cuyas torres claras se alzan entre viejos palmerales.
+- **Fuerte de Fujairah**: a poca distancia se encuentra uno de los fuertes más antiguos de los Emiratos, cuyas torres claras se alzan entre viejos palmerales.
 - **Museo de Fujairah**: completa la visita con la arqueología, gracias a los hallazgos de distintos yacimientos del emirato.
 - **Jardines de Ain Al Madhab**: situados muy cerca, en las estribaciones de la montaña, son famosos por sus manantiales de aguas minerales.
 

@@ -55,21 +55,21 @@ place:
 tags:
   - "sunshine coast"
   - "park"
-quickAnswer: "Kondalilla National Park is a rainforest park at Flaxton in the Sunshine Coast hinterland, a few minutes from Montville. Its walking tracks lead to Kondalilla Falls, a swimming hole and rock pools on Skene Creek. Weekends are busy from 8am to 8pm, so come on a weekday if you can, and allow two to three hours for the full falls circuit."
+quickAnswer: Kondalilla National Park is a rainforest park at Flaxton in the Sunshine Coast hinterland, a few minutes from Montville. Its walking tracks lead to Kondalilla Falls, a swimming hole and rock pools on Skene Creek. Weekends are busy from 8am to 8pm, so come on a weekday if you can, and allow two to three hours for the full falls circuit if it is open; its lower part closed in May 2025.
 faq:
-  - q: "When is the quietest time to visit Kondalilla National Park?"
-    a: "The forecast shows no quiet window for this park. What it does show is that weekends are busiest from 8am to 8pm, so the whole weekend day is crowded. A weekday outside school holidays is your best bet for easier parking and quieter rock pools."
-  - q: "How long does the Kondalilla Falls walk take?"
-    a: "The Kondalilla Falls circuit is about 4.7 km with a steep descent on steps and a climb back out. Allow two to three hours. The rock pools walk (about 2.1 km return) and the Picnic Creek circuit (about 1.7 km) are shorter options."
-  - q: "Can you swim at Kondalilla Falls?"
-    a: "Yes, in the marked swimming hole and rock pools on Skene Creek above the falls. Stay well back from the edge, never jump or dive, and check the signs at the track head. Rangers post notices there when water quality or conditions make swimming inadvisable."
-  - q: "Where do you park for Kondalilla National Park?"
-    a: "Park in the day-use car park at the end of Kondalilla Falls Road, which turns off the Montville–Mapleton Road near Flaxton. It's small and fills quickly on weekends. If it's full, wait in Montville and come back later rather than parking illegally on the verge."
-  - q: "What else is near Kondalilla National Park?"
-    a: "Montville village is a few minutes south, with cafés, galleries and coastal lookouts. Maleny and the Mary Cairncross Scenic Reserve are further along the range, Baroon Pocket Dam is nearby, and the Mapleton Falls lookout is to the north."
+  - q: When is the quietest time to visit Kondalilla National Park?
+    a: The forecast shows no quiet window for this park. What it does show is that weekends are busiest from 8am to 8pm, so the whole weekend day is crowded. A weekday outside school holidays is your best bet for easier parking and quieter rock pools.
+  - q: How long does the Kondalilla Falls walk take?
+    a: The Kondalilla Falls circuit is about 4.7 km with a steep descent on steps and a climb back out. Allow two to three hours. Its lower part closed in May 2025 after flood damage, so check the park's alerts page before you go. The rock pools walk (about 2.1 km return) and the Picnic Creek circuit (about 1.7 km) are shorter options.
+  - q: Can you swim at Kondalilla Falls?
+    a: Yes, in the marked swimming hole and rock pools on Skene Creek above the falls. Stay well back from the edge, never jump or dive, and check the signs at the track head. Rangers post notices there when water quality or conditions make swimming inadvisable.
+  - q: Where do you park for Kondalilla National Park?
+    a: Park in the day-use car park at the end of Kondalilla Falls Road, which turns off the Montville–Mapleton Road near Flaxton. It's small and fills quickly on weekends. If it's full, wait in Montville and come back later rather than parking illegally on the verge.
+  - q: What else is near Kondalilla National Park?
+    a: Montville village is a few minutes south, with cafés, galleries and coastal lookouts. Maleny and the Mary Cairncross Scenic Reserve are further along the range, Baroon Pocket Dam is nearby, and the Mapleton Falls lookout is to the north.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Where the Blackall Range drops away
@@ -86,9 +86,9 @@ All three main walks start from the same day-use area, so pick one on the day ba
 
 - **Picnic Creek circuit**: a short rainforest loop of about 1.7 km. It suits families and anyone wanting the forest without the big descent.
 - **Rock pools walk**: around 2.1 km return to the pools above the falls. You get the swimming hole and creek scenery with far fewer stairs.
-- **Kondalilla Falls circuit**: about 4.7 km, dropping to the base of the falls and climbing back out. Allow two to three hours.
+- **Kondalilla Falls circuit**: about 4.7 km, dropping to the base of the falls and climbing back out. Allow two to three hours. Flood damage closed the lower part of this loop in May 2025, so check the Queensland Parks park alerts page before you walk to see whether it has reopened.
 
-The falls circuit is the one people come for, and it is harder than it looks on the map. Most of the descent is on stone and timber steps, and every one of them has to be climbed again on the way out. Take water even on a cool day. After rain, check your ankles for leeches when you stop.
+The full falls circuit is the one people come for, and it is harder than it looks on the map. Most of the descent is on stone and timber steps, and every one of them has to be climbed again on the way out. Take water even on a cool day. After rain, check your ankles for leeches when you stop.
 
 The Sunshine Coast Hinterland Great Walk also passes through the park. Day walkers will see its markers along the way.
 
@@ -122,7 +122,7 @@ A few habits regulars stick to:
 - **Give way on the stairs.** People climbing up are working harder, so step aside for them on narrow sections.
 - **Leave drones at home.** Flying in national parks generally needs a permit.
 
-There's no gate or ticket booth, and the park is open at all hours. Treat it as a daylight walk all the same. The forest track goes dark early under the canopy, and the base of the falls is no place to be fumbling with a phone torch.
+There's no gate or ticket booth, and the park is open at all hours. Treat it as a daylight walk all the same. The forest track goes dark early under the canopy, and the steps are no place to be fumbling with a phone torch.
 
 ## Pairing it with Montville and Maleny
 

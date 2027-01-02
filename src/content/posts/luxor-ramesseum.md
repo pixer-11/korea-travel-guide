@@ -63,7 +63,7 @@ faq:
     a: Medinet Habu, Deir el-Medina, the Colossi of Memnon, Deir el-Bahari and the Valley of the Kings are all a short drive away. That makes it easy to fit the Ramesseum into a full West Bank day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A King Lying on His Face
@@ -90,7 +90,7 @@ The walls are war reporting. Ramesses II fought the Hittites at Qadesh, in what 
 
 The battle ended roughly even, and the Hittites later signed a peace treaty with Egypt. The reliefs show none of that. They show Ramesses alone saving the day. Low sun brings out the cut lines best, so the early morning light is the most useful flashlight you have.
 
-Inside the hypostyle hall, the carvings shift to his campaign against Dapur, a Syrian town. You'll see scaling ladders against the walls and soldiers climbing them. Those are the scenes the temple's own summary singles out, and they sit at eye level rather than up on a pylon.
+Inside the hypostyle hall, the carvings shift to his campaign against Dapur, a Syrian town. You'll see scaling ladders against the walls and soldiers climbing them. These carvings sit at eye level rather than up on a pylon.
 
 ## Halls, Ceilings and the Mud-Brick Ring
 

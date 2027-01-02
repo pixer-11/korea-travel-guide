@@ -58,20 +58,21 @@ place:
 tags:
   - "sydney"
   - "bakery"
-quickAnswer: "KOI Dessert Bar sits at 6 Central Park Ave in Chippendale, Sydney, a short walk from Central Station and Broadway. It opens at noon every day and closes at 9pm, or 10pm on Fridays and Saturdays. For the calmest visit go on a Friday between 9pm and 10pm, and avoid Saturdays from 3pm to 10pm and Sundays from 3pm to 9pm, which are the busiest times."
+quickAnswer: KOI Dessert Bar sits at 6 Central Park Ave in Chippendale, Sydney, a short walk from Central Station and Broadway. It opens at noon and closes at 9pm, or 10pm on Fridays and Saturdays, and it takes walk-ins only. For the calmest visit go on a Friday between 9pm and 10pm, and avoid Saturdays from 3pm to 10pm and Sundays from 3pm to 9pm, which are the busiest times.
 faq:
-  - q: "When is the quietest time to visit KOI Dessert Bar?"
-    a: "The quietest time is usually Fridays from 9pm to 10pm, the last hour before the later Friday close. Avoid Saturdays from 3pm to 10pm and Sundays from 3pm to 9pm, when it's busiest."
-  - q: "What are KOI Dessert Bar's opening hours?"
-    a: "It opens at noon every day. It closes at 9pm Sunday to Thursday and at 10pm on Fridays and Saturdays."
-  - q: "How do I get to KOI Dessert Bar?"
-    a: "It's at 6 Central Park Ave in Chippendale, inside the Central Park precinct just off Broadway. Central Station is the nearest major rail hub, and the Transport for NSW trip planner gives the best route from your accommodation."
-  - q: "Do I need to book?"
-    a: "KOI's official website and Instagram show how bookings and walk-ins currently work. Check them before a weekend afternoon visit, which is when it's most crowded."
-  - q: "What else is nearby?"
-    a: "Chippendale Green, the restaurants of Kensington Street, the Spice Alley hawker stalls and the White Rabbit Gallery of contemporary Chinese art are all within a short walk."
+  - q: When is the quietest time to visit KOI Dessert Bar?
+    a: The quietest time is usually Fridays from 9pm to 10pm, the last hour before the later Friday close. Avoid Saturdays from 3pm to 10pm and Sundays from 3pm to 9pm, when it's busiest.
+  - q: What are KOI Dessert Bar's opening hours?
+    a: It opens at noon on weekdays. For Saturdays and Sundays its website gives 11am, but it also warns that hours may change, so noon is the safer time to arrive. It closes at 9pm Sunday to Thursday and at 10pm on Fridays and Saturdays.
+  - q: How do I get to KOI Dessert Bar?
+    a: It's at 6 Central Park Ave in Chippendale, inside the Central Park precinct just off Broadway. Central Station is the nearest major rail hub, and the Transport for NSW trip planner gives the best route from your accommodation.
+  - q: Do I need to book?
+    a: No. The dessert bar takes walk-ins only and no reservations. On a weekend afternoon, when it's most crowded, allow time to wait for a seat.
+  - q: What else is nearby?
+    a: Chippendale Green, the restaurants of Kensington Street, the Spice Alley hawker stalls and the White Rabbit Gallery of contemporary Chinese art are all within a short walk.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## A dessert address under the green towers
@@ -100,7 +101,7 @@ Give yourself enough time before closing. Arriving at 9:45pm doesn't leave room 
 
 The busiest times are easy to name. On Saturdays it's packed from 3pm right through to the 10pm close. On Sundays the same happens from 3pm to the 9pm close.
 
-If the weekend is your only option, arrive soon after the noon opening. You get there before the afternoon crowd builds. Better still, move your visit to a weekday: it opens at noon Monday to Thursday and closes at 9pm.
+If the weekend is your only option, arrive around noon, soon after it opens. You get there before the afternoon crowd builds. Better still, move your visit to a weekday: it opens at noon Monday to Thursday and closes at 9pm.
 
 Saturday at 4pm is the slot that costs you the most time waiting. Pick almost any other hour.
 
@@ -110,7 +111,7 @@ A few things make the visit run smoothly:
 
 - **Payment:** Sydney runs on tap-and-go card and phone payments, and dessert bars like this are no exception. Cash isn't necessary.
 - **Tipping:** It isn't expected in Australia, where staff wages don't depend on it. Leave a little for great service if you like, but nobody is counting.
-- **Bookings:** Whether to book or just walk in depends on KOI's current system. Its official website and Instagram show how it's working, which is worth checking before a weekend visit.
+- **Bookings:** KOI takes walk-ins only, so you can't reserve a table. Allow time to wait for a seat at weekends.
 - **Sharing:** Plated desserts suit a group. Two or three people ordering different things and passing them round get to try more of the menu.
 - **Photos:** Plenty of people photograph their plates. Be quick about it so the people queuing behind you aren't kept waiting for your table.
 

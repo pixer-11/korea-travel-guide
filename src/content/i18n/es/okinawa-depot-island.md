@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: okinawa-depot-island
-srcHash: '5aa193b66b53'
+srcHash: '7e08b2271d98'
 title: 'Depot Island: guía de viaje de Okinawa (4.3★)'
 description: En el malecón de Mihama American Village, en Chatan (Okinawa), se alza Depot Island, un conjunto de tiendas y restaurantes pintado en tonos pastel a unos 45–60 minutos al norte de Naha en autobús por la Ruta 58. Con 4.3★ (6,830 reseñas), aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: En el malecón de Mihama American Village, en Chatan (Okinawa), se alza Depot Island, un conjunto de tiendas y restaurantes pintado en tonos pastel. Se llega en unos 45–60 minutos en autobús desde Naha, en dirección norte por la Ruta 58. Cada tienda fija su propio horario y lo habitual es que cierre hacia las 9pm, así que lo ideal es llegar a media tarde, recorrer las tiendas con calma y quedarse después en el paseo de madera para ver la puesta de sol sobre el mar de China Oriental.
@@ -59,7 +59,7 @@ Por la noche, pocos lugares del centro de Okinawa reciben tanta gente como este,
 
 - **Los fines de semana, llegue temprano.** La tienda Depot Island abre a las 10am, aunque otras tiendas abren más tarde. Si llega poco después de las 10am, normalmente se adelantará a quienes vienen desde Naha por la tarde y a los grupos de cruceros y excursiones.
 - **Asegúrese pronto un sitio para el atardecer.** Las mesas de terraza con vistas al mar son las primeras en ocuparse. Llegue al menos 45 minutos antes de la puesta de sol o, si no, siéntese en el malecón.
-- **Pregunte por las compras libres de impuestos.** Las tiendas más grandes suelen ofrecer esta opción a los visitantes extranjeros. Lleve el pasaporte y pregunte en caja antes de pagar.
+- **Pregunte por las compras libres de impuestos.** Las tiendas más grandes suelen ofrecer esta opción a los visitantes extranjeros. Se paga el precio con impuestos y se recibe la devolución tras un control de aduanas al salir de Japón. Lleve el pasaporte y pregunte en caja antes de pagar.
 - **Pague como prefiera cada tienda.** En muchos sitios aceptan tarjetas bancarias y tarjetas IC, pero los puestos pequeños pueden pedir efectivo. En Japón no se espera propina, ni siquiera en los bares de estilo americano.
 - **No bloquee las escaleras.** Como las pasarelas son estrechas, apártese para hacer fotos en lugar de detenerse en mitad de un rellano.
 

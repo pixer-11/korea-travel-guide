@@ -1,9 +1,6 @@
 ---
 title: 'Hierapolis Archaeological Museum: Pamukkale Travel Guide'
-description: >-
-  The Hierapolis Archaeological Museum sits inside the old Roman baths (thermae)
-  just north of the travertine terraces, and it's worth 45-60 minutes on the way
-  to or from the ruins.
+description: The Hierapolis Archaeological Museum sits inside the old Roman baths (thermae) beside the travertine terraces, and it's worth 45-60 minutes on the way to or from the ruins.
 country: Turkey
 region: Pamukkale
 category: attraction
@@ -34,18 +31,18 @@ place:
   lat: 37.924970099999996
   lng: 29.1240555
   phone: +90 258 272 20 34
-  hoursOmitted: 'closing time changes with the season: 8 PM May to September, 5:30 PM in winter'
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - pamukkale
   - top attraction
-quickAnswer: 'The Hierapolis Archaeological Museum sits inside the old Roman baths (thermae) just north of the travertine terraces, and it''s worth 45-60 minutes on the way to or from the ruins. It houses sarcophagi, statuary and small finds from Hierapolis and nearby Laodicea, and because most visitors rush straight past it to the terraces, it stays noticeably calmer than the site outside. Go early or late afternoon, combine it with the Hierapolis theatre and necropolis, and keep your site ticket: the museum has no separate admission. It opens at 8am every day and closes at 8pm from May to September and at 5:30pm in winter.'
+quickAnswer: The Hierapolis Archaeological Museum sits inside the old Roman baths (thermae) beside the travertine terraces, and it's worth 45-60 minutes on the way to or from the ruins. It houses sarcophagi, statuary and small finds from Hierapolis and nearby Laodicea, and because most visitors rush straight past it to the terraces, it stays noticeably calmer than the site outside. Go early or late afternoon, combine it with the Hierapolis theatre and necropolis, and choose the combined ticket with Laodicea if you want the museum, since the basic site ticket does not name it. It opens at 8am every day and closes at 8pm from May to September; in winter it closes in the late afternoon.
 faq:
   - q: Is the museum included in the Hierapolis-Pamukkale entrance ticket?
-    a: Yes. The museum stands inside the ticketed Hierapolis-Pamukkale site and charges no admission of its own.
+    a: It is not named on the basic ticket, which is for the ruins and travertines. A combined ticket adds the Archaeology Museum and Laodicea.
   - q: How long should I plan to spend there?
     a: About 45 minutes for a focused visit, up to 90 minutes if you want to read the inscriptions and study the sarcophagi and statuary closely.
   - q: Where exactly is the museum located within the site?
-    a: It's housed in the former Roman bath (thermae) building roughly in the middle of the Hierapolis ruins, close to the theatre and not far from the Antique Pool, at Sümer Mahallesi, 2259. Sokak No:12 in Pamukkale/Denizli.
+    a: It's housed in the former Roman bath (thermae) building in the southwest of the Hierapolis ruins, beside the travertines, close to the theatre and not far from the Antique Pool, at Sümer Mahallesi, 2259. Sokak No:12 in Pamukkale/Denizli.
   - q: When is the best time to visit to avoid crowds?
     a: Early morning right after opening or later in the afternoon before closing. The museum is already quieter than the terraces since most visitors bypass it, and these windows are calmest of all.
   - q: What should I see nearby afterward?
@@ -63,24 +60,24 @@ You step out of the glare and into rooms that still carry the bones of the bathh
 
 ## What's actually inside
 
-The museum is organized into a few distinct halls rather than one long corridor. One large gallery is given over to sarcophagi and tomb reliefs pulled from the Hierapolis necropolis, one of the largest ancient cemeteries in Anatolia, carved with garlands, portrait busts, and funerary inscriptions still sharp enough to read the lettering. Another hall holds marble statuary: gods, emperors, athletes, some missing heads or arms in the way that makes you appreciate how much restoration and imagination goes into rebuilding these figures.
+The museum is organized into a few distinct halls rather than one long corridor. One large gallery is given over to sarcophagi and reliefs from Hierapolis, Laodicea and other ancient sites, with carved garlands, portrait busts, and funerary inscriptions still sharp enough to read the lettering. Another hall holds marble statuary: gods, emperors, athletes, some missing heads or arms in the way that makes you appreciate how much restoration and imagination goes into rebuilding these figures.
 
 A smaller gallery is devoted to everyday and votive objects, coins, jewelry, glassware, terracotta figurines, and pieces brought in from Laodicea and Colossae, the other ancient cities of the Lycus Valley. Look for the theatre reliefs too; fragments of the stage decoration from the Hierapolis theatre are displayed here rather than left exposed to weather at the site.
 
 ## Getting there and timing your visit
 
-The museum sits inside the Hierapolis-Pamukkale archaeological site, a short walk from the main theatre and not far from the Antique Pool (the submerged-column swimming pool). The south gate is the closest one. From the north gate, on the Karahayıt side, you walk the length of the ancient city to reach it. It's roughly in the middle of the ruined city, near the former bath-gymnasium complex.
+The museum sits inside the Hierapolis-Pamukkale archaeological site, a short walk from the main theatre and not far from the Antique Pool (the submerged-column swimming pool). The south gate is the closest one. From the north gate, on the Karahayıt side, you walk the length of the ancient city to reach it. It's in the southwest of the ruined city, where the site opens onto the travertines.
 
-Most visitors do the terraces first, walk up through the ruins, then loop past the museum near the end, which is sensible: your feet are tired of gravel and travertine by then, and the shaded rooms are a welcome change of pace. Plan on 45 minutes if you're moving quickly, up to 90 if you like reading every placard and looking closely at the sarcophagi carving.
+The museum works well as the last stop: your feet are tired of gravel and travertine by then, and the shaded rooms are a welcome change of pace. Plan on 45 minutes if you're moving quickly, up to 90 if you like reading every placard and looking closely at the sarcophagi carving.
 
 ## When to go
 
-Pamukkale gets hot and crowded from late morning through mid-afternoon, especially in summer when tour buses from Denizli and coastal resorts converge on the site. The museum, being indoors and a few steps off the main tourist flow toward the terraces, is one of the calmer corners of the whole complex. Travelers consistently rate it highly (4.6 stars over 1,200-plus reviews) partly because it never feels as swamped as the pools outside.
+Pamukkale gets hot and crowded from late morning through mid-afternoon, especially in summer when tour buses from Denizli and coastal resorts converge on the site. The museum, being indoors, is one of the calmer corners of the whole complex. Travelers consistently rate it highly (4.6 stars over 1,200-plus reviews) partly because it never feels as swamped as the pools outside.
 
-The museum opens at 8am every day. It closes at 8pm from May to September and at 5:30pm in winter, with last admission at 5pm. Early morning, or the last couple of hours before closing, tends to be quietest, and the light through the old bath windows is better for photos then too.
+The museum opens at 8am every day. It closes at 8pm from May to September and in the late afternoon in winter, when you should be inside well before 5pm. Early morning, or the last couple of hours before closing, tends to be quietest, and the light through the old bath windows is better for photos then too.
 
 ## How to visit like a local
 
-One ticket covers everything here. You buy it at the gates of the Hierapolis-Pamukkale site, and the museum charges no admission of its own. Nobody tips at Turkish museums. There's no reservation system and no real queue to speak of, since the crowds are all outside at the terraces. This is one part of the site you can walk into without any advance planning.
+You buy tickets at the gates of the Hierapolis-Pamukkale site. For the museum, ask for the combined ticket, which also covers Laodicea. Nobody tips at Turkish museums. There's no reservation system and no real queue to speak of, since the crowds are all outside at the terraces. This is one part of the site you can walk into without any advance planning.
 
 The etiquette is simple: no flash photography near the more fragile marble pieces, and keep voices down in the sarcophagi hall, which doubles as a quiet respite for the museum staff as much as visitors. The mistake most tourists make is skipping the museum entirely because they've spent all their energy on photos at the terraces, but spending even half an hour here gives context to everything you just walked through, turning scattered column stumps and empty plinths at the site into recognizable gods, athletes, and Hierapolis citizens whose faces are now indoors, out of the weather, and much easier to actually see.

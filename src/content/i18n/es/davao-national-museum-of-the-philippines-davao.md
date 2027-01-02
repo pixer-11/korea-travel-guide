@@ -1,21 +1,21 @@
 ---
 lang: es
 slug: davao-national-museum-of-the-philippines-davao
-srcHash: 'f3a9b3aa3212'
+srcHash: '10ce7696e664'
 title: 'Museo Nacional de Filipinas en Davao: guía de viaje'
 description: En la calle Palma Gil, dentro del distrito de Poblacion de la ciudad de Davao, se encuentra el Museo Nacional de Filipinas en Davao, dentro del recinto de People's Park y a pocos pasos de la Catedral de San Pedro. Con 4.8★ (238 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: El Museo Nacional de Filipinas en Davao (National Museum of the Philippines Davao) se encuentra en la calle Palma Gil, en el distrito de Poblacion de la ciudad de Davao, dentro del recinto de People's Park y a pocos pasos de la Catedral de San Pedro. Abre todos los días de 9am–5pm. Entre semana, la franja más tranquila es la de 9am–10am. Los fines de semana conviene evitar el intervalo de 10am–3pm y aprovechar la calma de 4pm–5pm.
+quickAnswer: El Museo Nacional de Filipinas en Davao (National Museum of the Philippines Davao) se encuentra en la calle Palma Gil, en el distrito de Poblacion de la ciudad de Davao, dentro del recinto de People's Park y a pocos pasos de la Catedral de San Pedro. Abre todos los días a las 9am; los horarios de cierre publicados no coinciden, así que conviene ir antes de las 5pm. Para entrar se necesita un documento de identidad válido por grupo. Entre semana, la franja más tranquila es la de 9am–10am. Los fines de semana conviene evitar el intervalo de 10am–3pm y aprovechar la calma de 4pm–5pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo Nacional en Davao?
     a: Entre semana suele haber menos gente de 9am–10am, justo al abrir. Los fines de semana, la franja más sosegada suele ser la de 4pm–5pm. Los sábados y domingos procure no llegar entre las 10am y las 3pm, porque es cuando más afluencia suele haber.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de 9am a 5pm, incluidos los lunes. Como el horario puede variar en días festivos, consulte el sitio oficial del Museo Nacional o sus redes sociales antes de ir.
+    a: Abre todos los días a las 9am, incluidos los lunes, excepto en las festividades religiosas. Los horarios de cierre publicados no coinciden, así que vaya antes de las 5pm. Como el horario puede variar en días festivos, consulte el sitio oficial del Museo Nacional o sus redes sociales antes de ir.
   - q: ¿Cómo se llega?
     a: El museo está en la calle Palma Gil, en el distrito de Poblacion, dentro del recinto de People's Park. Lo más cómodo es pedir un Grab o tomar un taxi con taxímetro. Desde el Aeropuerto Internacional Francisco Bangoy, el trayecto dura entre 30–45 minutos aproximadamente, según el tráfico. Si se aloja en el centro, muchas veces podrá ir a pie.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Con una o dos horas se recorren las salas sin prisas. Si además quiere ver People's Park, la Catedral de San Pedro y el Ayuntamiento de Davao, calcule una o dos horas más.
   - q: ¿Se pueden hacer fotos y entrar con bolsos?
-    a: Por lo general se permite hacer fotos sin pretensiones profesionales, aunque normalmente no con flash; respete las indicaciones de cada sala. Es posible que deba dejar los bolsos grandes y las mochilas en la consigna, así que es mejor ir con poco equipaje.
+    a: Por lo general se permite hacer fotos sin pretensiones profesionales, aunque normalmente no con flash; respete las indicaciones de cada sala. No se permite entrar con bolsos grandes, mochilas, comida, bebidas ni paraguas, así que es mejor ir con poco equipaje.
 ---
 
 La calle Palma Gil es una vía de diario, de trabajo. Por ella circulan jeepneys y triciclos, transitan oficinistas, y justo al lado quedan las esculturas y los árboles frondosos de People's Park. En medio de este ajetreo se levanta el Museo Nacional de Filipinas en Davao (National Museum of the Philippines Davao), dentro del recinto de People's Park. Es la sede que el museo estatal tiene en este rincón de Mindanao. La mayoría de quienes visitan Davao nunca llegan a cruzar su puerta.
@@ -32,13 +32,13 @@ Reserve una o dos horas. Es tiempo suficiente para verlo todo sin prisas y dejar
 
 ## Cuándo ir
 
-El horario es sencillo. Abre de 9am a 5pm los siete días de la semana, lunes incluido. El horario puede variar en torno a los días festivos, así que antes de ir consulte el sitio oficial del Museo Nacional o sus redes sociales.
+El museo abre a las 9am los siete días de la semana, lunes incluido, excepto en las festividades religiosas. Los horarios de cierre publicados no coinciden, así que planifique la visita para terminar antes de las 5pm. El horario puede variar en torno a los días festivos, así que antes de ir consulte el sitio oficial del Museo Nacional o sus redes sociales.
 
 La previsión de BestTime, elaborada a partir de los patrones de visita habituales, resulta bastante clara:
 
 - **Entre semana:** la franja más tranquila es la de 9am–10am, así que lo ideal es llegar a la hora de apertura.
 - **Fines de semana:** evite llegar entre las 10am y las 3pm, que suele ser el momento de mayor afluencia.
-- **Alternativa para el fin de semana:** de 4pm–5pm suele reinar la calma. Al ser la última hora, pregunte en el mostrador hasta qué hora se permite la entrada.
+- **Alternativa para el fin de semana:** de 4pm–5pm suele reinar la calma. Puede que sea la última hora, así que pregunte en el mostrador hasta qué hora se permite la entrada.
 
 El calor de mediodía en Davao es otro buen motivo para madrugar: entrará descansado y saldrá antes de que las calles alcancen su temperatura más sofocante.
 
@@ -52,9 +52,9 @@ Desde el Aeropuerto Internacional Francisco Bangoy hasta Poblacion se tarda entr
 
 Los museos nacionales filipinos tienen su propia manera de funcionar, y conocerla de antemano hace que la visita resulte más fluida.
 
-- **Registro en la entrada:** normalmente se pide a los visitantes que anoten su nombre y su procedencia. Es cuestión de un minuto.
+- **Lleve un documento de identidad:** para registrarse en recepción se necesita un documento de identidad válido por grupo. Es cuestión de un minuto.
 - **Entrada:** el Museo Nacional mantiene desde hace tiempo una política de acceso gratuito. Confírmelo en la entrada, donde se exponen las normas vigentes.
-- **Bolsos:** es posible que deba dejar los bolsos grandes y las mochilas en la consigna. Lo mejor es ir con poco equipaje.
+- **Bolsos:** no se permite entrar con bolsos grandes (de más de 33 por 43 centímetros), mochilas voluminosas, comida, bebidas ni paraguas. Lo mejor es ir con poco equipaje.
 - **Fotografías:** por lo general se permite hacer fotos sin pretensiones profesionales, aunque normalmente no con flash. Respete las indicaciones de cada sala.
 - **Vigilantes y guías:** en las salas hay personal que, si se lo pide, suele explicar con gusto cualquier pieza. Añadir un cortés «po» al final de una frase en tagalo siempre se agradece, aunque también puede hablar en inglés sin problema.
 

@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: ottawa-confederation-building
-srcHash: '70e421a40bf2'
+srcHash: '047681516db7'
 title: 'Edificio de la Confederación: guía de viaje de Ottawa (4.7★)'
 description: En el 229 Wellington Street, en pleno centro de Ottawa, se alza el Edificio de la Confederación, que marca el extremo occidental del recinto parlamentario. Con una valoración de 4.7★ (356 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: En el 229 Wellington Street, en pleno centro de Ottawa, se alza el Edificio de la Confederación (Confederation Building), que marca el extremo occidental del recinto parlamentario. Este bloque de oficinas para los diputados se construyó entre 1927 y 1931 en estilo Château. Se contempla desde la calle a cualquier hora, y bastan 15–20 minutos para verlo, salvo que lo incluya en un paseo por la calle Wellington.
+quickAnswer: En el 229 Wellington Street, en pleno centro de Ottawa, se alza el Edificio de la Confederación (Confederation Building), que marca el extremo occidental del recinto parlamentario. Este bloque de oficinas para los diputados se construyó entre 1928 y 1932 en estilo Château. Se contempla desde la calle a cualquier hora, y bastan 15–20 minutos para verlo, salvo que lo incluya en un paseo por la calle Wellington.
 faq:
   - q: ¿Se puede entrar en el Edificio de la Confederación de Ottawa?
     a: El visitante ocasional no puede entrar. El edificio alberga despachos de diputados, y la seguridad parlamentaria controla los accesos. Si desea conocer el Parlamento por dentro, reserve una de las visitas guiadas gratuitas que organiza la Biblioteca del Parlamento y consulte en su sitio web qué edificios forman parte del recorrido en este momento.
   - q: ¿Cómo se llega al Edificio de la Confederación?
     a: Tome la Línea 1 del O-Train (la Confederation Line) hasta la estación Lyon; desde allí, unos pocos minutos a pie hacia el norte le llevarán a la calle Wellington. Si prefiere caminar hacia el oeste desde la Torre de la Paz, la estación Parliament también es una buena opción.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Para contemplar la fachada desde la calle basta con unos 15–20 minutos. Si además piensa recorrer la calle Wellington hasta la Colina del Parlamento, la Corte Suprema de Canadá y la calle Sparks, calcule una o dos horas.
+    a: Para contemplar la fachada desde la calle basta con unos 15–20 minutos. Si además piensa recorrer la calle Wellington hasta la Colina del Parlamento, el edificio de la Corte Suprema de Canadá y la calle Sparks, calcule una o dos horas.
   - q: ¿Cuándo se construyó el Edificio de la Confederación y de dónde viene su nombre?
-    a: Su primera piedra se colocó en 1927, coincidiendo con el 60.º aniversario de la Confederación, y de ahí procede el nombre. Las obras concluyeron en 1931, siguiendo el mismo estilo Château que comparten los demás edificios parlamentarios.
+    a: Su primera piedra se colocó en 1927, coincidiendo con el 60.º aniversario de la Confederación, y de ahí procede el nombre. Las obras concluyeron en 1932, siguiendo el mismo estilo Château que comparten los demás edificios parlamentarios.
   - q: ¿Cuál es el mejor momento para verlo?
     a: El exterior puede verse a cualquier hora. Con la luz de primera hora de la mañana o del final de la tarde se aprecia mejor la textura de la piedra, y la nieve invernal sobre el tejado de cobre verde regala las fotografías más típicas de Ottawa.
 ---
@@ -22,11 +22,11 @@ faq:
 
 Casi todos los que visitan la Colina del Parlamento van directos a la Torre de la Paz: se detienen en el césped, hacen sus fotos y regresan hacia el este. Sin embargo, unos cientos de metros al oeste, en el 229 Wellington Street, se levanta otro edificio de la misma piedra gris y el mismo cobre verde ante el que muy pocos se paran.
 
-Se trata del Edificio de la Confederación (Confederation Building). Pertenece a la misma familia parlamentaria que el Bloque Central (Centre Block), aunque se construyó una generación más tarde. Hoy es una de las paradas más tranquilas de la calle Wellington: al pie de sus muros podrá observar de cerca el estilo gótico y Château de Ottawa sin que apenas nadie se cuele en sus fotos.
+Se trata del Edificio de la Confederación (Confederation Building). Pertenece a la misma familia parlamentaria que el Bloque Central (Centre Block), aunque se levantó justo después de que se reconstruyera el actual Bloque Central. Hoy es una de las paradas más tranquilas de la calle Wellington: al pie de sus muros podrá observar de cerca el estilo gótico y Château de Ottawa sin que apenas nadie se cuele en sus fotos.
 
-## Lo que cuenta la piedra: una obra de 1927
+## Lo que cuenta la piedra: una primera piedra de 1927
 
-La primera piedra se colocó en 1927, año del 60.º aniversario de la Confederación, y de ahí le viene el nombre. El edificio se terminó en 1931. Su diseño se realizó bajo la dirección de Thomas W. Fuller, entonces arquitecto jefe del Dominio, con el fin de proporcionar más oficinas al Parlamento, ya que la administración se había quedado pequeña en la Colina.
+La primera piedra se colocó en 1927, año del 60.º aniversario de la Confederación, y de ahí le viene el nombre. El edificio se terminó en 1932. Su diseño corrió a cargo de la oficina del arquitecto jefe del Departamento de Obras Públicas, y se atribuye oficialmente a R.C. Wright, David Ewart y Thomas Adams, con el fin de proporcionar más oficinas al Parlamento, ya que la administración se había quedado pequeña en la Colina.
 
 Su estilo es el que los canadienses llaman Château, la versión federal del neogótico que también lucen los grandes hoteles ferroviarios. Fíjese en estos detalles:
 
@@ -69,7 +69,7 @@ Puesto que puede verse a cualquier hora, conviene ir cuando la luz lo favorece. 
 El Edificio de la Confederación es un buen punto de partida o de llegada para recorrer el Ottawa institucional. A pocos minutos a pie encontrará:
 
 - **El Edificio de Justicia (Justice Building)**, su vecino por el oeste, de la misma época y de estilo similar.
-- **La Corte Suprema de Canadá**, algo más al oeste por Wellington, con su propio tejado de cobre.
+- **El edificio de la Corte Suprema de Canadá**, algo más al oeste por Wellington, con su propio tejado de cobre. La Corte tiene su sede en el 344 Wellington Street mientras se restaura este edificio.
 - **Biblioteca y Archivos de Canadá**, todavía más al oeste en la misma calle.
 - **El Bloque Oeste y el Bloque Central**, hacia el este, en dirección a la Torre de la Paz.
 - **La calle Sparks (Sparks Street)**, una calle peatonal situada una manzana al sur, ideal para tomar un café o almorzar.

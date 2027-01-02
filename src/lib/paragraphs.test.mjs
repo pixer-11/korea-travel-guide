@@ -26,6 +26,36 @@ t('약어의 마침표로는 자르지 않는다', () => {
       : `약어에서 잘렸다: ${JSON.stringify(got)}`;
 });
 
+t('한 글자짜리 머리글자 뒤에서는 자르지 않는다', () => {
+  // 2027-01-02: 라이브에 나간 세 곳. "상인 K.\n\n탐부사미 필라이", "lo mejor de D.\n\nC.",
+  // 기원후를 뜻하는 스페인어 "d. C." — 사람 이름과 연대가 두 문단으로 갈라졌다.
+  for (const s of [
+    '1890년대부터 인도계 상인 K. 탐부사미 필라이가 이곳을 사원으로 가꾸었습니다.',
+    'Aparece de forma constante en las listas de lo mejor de D. C. desde hace años.',
+    'El teatro se construyó en el siglo II d. C. Conserva casi todo el graderío.',
+    'The trader K. Thamboosamy Pillai founded the temple here.',
+    'A house built c. 1880 stands at the corner.',
+    'Ships of the U.S. Navy tie up at the pier.',
+  ]) {
+    const cut = sentences(s).slice(0, -1).find((x) => /(?:^|[\s(.])\p{Script=Latin}\.$/u.test(x.trim()));
+    if (cut) return `머리글자에서 잘렸다: ${JSON.stringify(sentences(s))}`;
+  }
+  return null;
+});
+
+t('머리글자가 아닌 진짜 문장 끝은 여전히 자른다', () => {
+  for (const [s, n] of [
+    ['The line runs to Hall 7B. Come early. 미리 예약할 것. 천천히 걸으세요.', 4],
+    ["Nobody minds if you don't. The patties weighed 270 g. The run is 500 m. Bring water.", 4],
+    ['Llegue antes de las 6 p. m. Las entradas son para una hora concreta.', 2],
+    ['Afternoons pass 40°C. Try to avoid them.', 2],
+  ]) {
+    const got = sentences(s).map((x) => x.trim());
+    if (got.length !== n) return `문장 ${n}개를 ${got.length}개로 셌다: ${JSON.stringify(got)}`;
+  }
+  return null;
+});
+
 t('짧은 문단은 건드리지 않는다', () => {
   const p = 'A small counter with six stools. Order at the till.';
   const out = splitParagraph(p);

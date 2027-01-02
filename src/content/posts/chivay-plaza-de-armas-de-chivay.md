@@ -32,7 +32,7 @@ place:
 tags:
   - chivay
   - top attraction
-quickAnswer: 'Plaza de Armas de Chivay is the main square of Chivay, the market town at the head of the Colca Canyon in Peru''s Arequipa region, and it is open to walk through at any hour. Give it 30–60 minutes: see the church, watch daily life, then walk to the market or the La Calera hot springs. Most Colca tours from Arequipa stop here, so expect company when the buses come in.'
+quickAnswer: 'Plaza de Armas de Chivay is the main square of Chivay, the market town at the head of the Colca Canyon in Peru''s Arequipa region, and it is open to walk through at any hour. Give it 30–60 minutes: see the parish church (restoration due to finish in June 2027), watch daily life, then walk to the market or the La Calera hot springs. Most Colca tours from Arequipa stop here, so expect company when the buses come in.'
 faq:
   - q: When can I visit the Plaza de Armas de Chivay?
     a: It is a public square, open day and night. Mornings usually have the clearest mountain views. Evenings are cold at this altitude.
@@ -54,7 +54,7 @@ heroImage:
   focus:
     x: 45
     'y': 50
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## A square at 3,600 metres
@@ -67,7 +67,7 @@ This is where the town meets. Women in the embroidered skirts and hats of the Co
 
 Work your way around the edges. The church is the anchor. Its stone front and plain whitewashed sides follow the colonial style you also see in the valley villages of Yanque, Coporaque and Maca.
 
-- **The church:** step in if the door is open, quietly, and never during Mass.
+- **The church:** Nuestra Señora de la Asunción is being restored, with work due to finish in June 2027, so you may find it closed or partly covered. If you can go in, be quiet, and do not enter during Mass.
 - **Traditional dress:** the embroidery on hats and skirts tells you which valley community the wearer comes from.
 - **Mountain backdrop:** clear mornings give you the sharpest view of the peaks around Chivay.
 - **Evenings:** the lights come on and the square gets cold fast once the sun drops.

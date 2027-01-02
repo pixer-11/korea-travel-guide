@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: rome-portico-of-octavia
-srcHash: 'f07dc0107971'
+srcHash: '3b88d82a8a3d'
 title: 'Pórtico de Octavia: guía de viaje de Roma (4,7★)'
 description: 'El Pórtico de Octavia se alza a la entrada del Gueto judío de Roma, en la Via del Portico d''Ottavia, a poca distancia a pie de Largo di Torre Argentina y del Teatro de Marcelo. 4,7★ (2.903 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: El Pórtico de Octavia se alza a la entrada del Gueto judío de Roma, en la Via del Portico d'Ottavia, a poca distancia a pie de Largo di Torre Argentina y del Teatro de Marcelo. Se trata de una ruina al aire libre que puede visitarse a cualquier hora. Los momentos de menor afluencia son de 7 a 8 de la mañana entre semana y de 7 a 10 de la mañana los fines de semana; conviene evitar los fines de semana de 12 del mediodía a 10 de la noche, cuando hay más gente.
@@ -37,7 +37,7 @@ Qué buscar:
 
 ## Alrededores del Gueto
 
-El Pórtico marca el límite del Gueto judío, que el papa Pablo IV mandó amurallar en 1555. Desde las columnas, la Via del Portico d'Ottavia se extiende hacia el este. Sus restaurantes colocan las mesas directamente sobre las piedras, y los *carciofi alla giudia* (alcachofas fritas al estilo judío) son el plato por el que se conoce la calle.
+El Pórtico marca el límite del Gueto judío, que el papa Pablo IV mandó amurallar en 1555. Desde las columnas, la Via del Portico d'Ottavia se adentra en el Gueto. Sus restaurantes colocan las mesas directamente sobre las piedras, y los *carciofi alla giudia* (alcachofas fritas al estilo judío) son el plato por el que se conoce la calle.
 
 A cinco minutos a pie:
 

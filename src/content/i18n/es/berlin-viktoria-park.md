@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: berlin-viktoria-park
-srcHash: 'e1f5ef482ebf'
+srcHash: '9ba95990f4c2'
 title: 'Viktoria Park: guía de viaje de Berlín (4.5★)'
 description: En el barrio berlinés de Kreuzberg, el Viktoria Park cubre las laderas de la colina homónima. En la cima se alza el Monumento Nacional de hierro fundido que Schinkel dedicó a las guerras napoleónicas, y una cascada artificial desciende por la pendiente. Con 4.5★ (13,043 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En el barrio berlinés de Kreuzberg, el Viktoria Park ocupa las laderas que rodean la cima de la colina del mismo nombre. Allí se alza el Monumento Nacional de hierro fundido que Schinkel dedicó a las guerras napoleónicas, y una cascada artificial desciende por la pendiente. Las horas más tranquilas son de 7am–8am entre semana y de 7am–9am los fines de semana. Conviene no llegar entre las 12pm y las 9pm de un sábado o domingo, cuando la cima registra su mayor afluencia. Calcule entre 1–2 horas de visita, o algo más si quiere terminar paseando por el Bergmannkiez, al pie de la colina.
@@ -9,9 +9,9 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Viktoria Park?
     a: Según la previsión de afluencia habitual de BestTime, los periodos más tranquilos van de 7am–8am entre semana y de 7am–9am los fines de semana. Los sábados y domingos es mejor evitar la franja de 12pm a 9pm, cuando el mirador de la cima y las praderas están más concurridos.
   - q: ¿Funciona la cascada del Viktoria Park todo el año?
-    a: No. Se trata de una cascada artificial alimentada por bombas, de modo que solo funciona en los meses cálidos y se apaga en invierno. Si quiere verla con agua, lo más seguro es ir entre finales de la primavera y principios del otoño.
+    a: No. Se trata de una cascada artificial alimentada por bombas, de modo que funciona desde el Jueves Santo hasta mediados o finales de octubre, de 9:00 a 21:00, y se apaga en invierno. Si quiere verla con agua, lo más seguro es ir entre finales de la primavera y principios del otoño.
   - q: ¿Cómo se llega al Viktoria Park en transporte público?
-    a: Puede tomar la U6 o la U7 hasta Mehringdamm y caminar hacia el oeste por el Bergmannkiez. Si prefiere llegar por el lado de la cima, la parada adecuada es Platz der Luftbrücke, en la U6. Desde la red de S-Bahn, baje en Yorckstraße y siga hacia el sur por Großbeerenstraße.
+    a: Puede tomar la U6 o la U7 hasta Mehringdamm y caminar hacia el oeste por Kreuzbergstraße. Si prefiere llegar por el lado de la cima, la parada adecuada es Platz der Luftbrücke, en la U6. Desde la red de S-Bahn, baje en Yorckstraße, camine hacia el este por Yorckstraße y después hacia el sur por Großbeerenstraße.
   - q: ¿Cuánto tiempo hay que dedicar al Viktoria Park?
     a: En una o dos horas da tiempo a subir por el sendero de la cascada, ver el monumento de Schinkel y contemplar el panorama desde el mirador de la cima. Necesitará algo más si quiere hacer un pícnic o seguir hasta Bergmannstraße o el Tempelhofer Feld.
   - q: ¿Qué monumento hay en lo alto de la colina?
@@ -42,7 +42,7 @@ El mirador situado delante del monumento está orientado al norte. Desde el mure
 
 La cascada es la gran atracción del parque, aunque es artificial. Unas bombas suben el agua hasta lo alto de la colina y la dejan caer sobre unas rocas dispuestas para imitar un torrente de montaña. Se concibió como un pequeño fragmento del paisaje montañoso de Silesia en plena ciudad.
 
-Solo funciona en los meses cálidos y en invierno se apaga. Fuera de temporada es posible que, en lugar de la cascada, encuentre un cauce de roca seco y cubierto de musgo. Si para usted el agua es lo esencial, organice la visita entre finales de la primavera y principios del otoño.
+Funciona desde el Jueves Santo hasta mediados o finales de octubre, según el tiempo que haga, de 9:00 a 21:00. Fuera de temporada es posible que, en lugar de la cascada, encuentre un cauce de roca seco y cubierto de musgo. Si para usted el agua es lo esencial, organice la visita entre finales de la primavera y principios del otoño.
 
 Lo mejor es contemplarla desde abajo. Empiece en el estanque de Kreuzbergstraße y suba por el sendero escalonado que bordea la cascada, así tendrá el agua al lado durante todo el ascenso hasta la cumbre. En la ladera sur hay además un pequeño viñedo, algo poco habitual en un parque berlinés.
 
@@ -72,9 +72,9 @@ En invierno, cuando nieva lo suficiente, las laderas se convierten en una de las
 
 El parque tiene accesos por varios lados, así que elija el más conveniente según cómo llegue.
 
-- **U6 o U7 hasta Mehringdamm:** desde aquí hay un breve paseo hacia el oeste por el Bergmannkiez. Es la opción más cómoda si quiere comer antes o después de la visita.
+- **U6 o U7 hasta Mehringdamm:** desde aquí hay un breve paseo hacia el oeste por Kreuzbergstraße. Es la opción más cómoda si quiere comer antes o después de la visita en el Bergmannkiez, al este de la estación.
 - **U6 hasta Platz der Luftbrücke:** es la parada más próxima a la zona de la cumbre y se encuentra cerca del antiguo edificio del aeropuerto de Tempelhof.
-- **S-Bahn hasta Yorckstraße:** baje a pie hacia el sur por Großbeerenstraße y tendrá el monumento a la vista durante todo el trayecto. Así recorrerá el mismo eje que luego contemplará desde la cima.
+- **S-Bahn hasta Yorckstraße:** camine hacia el este hasta Großbeerenstraße y después baje por ella hacia el sur con el monumento a la vista. Así recorrerá el mismo eje que luego contemplará desde la cima.
 
 Para disfrutar del recorrido completo, entre por el estanque de la cascada en Kreuzbergstraße y suba la colina. Después salga por el lado de la cumbre, en dirección a Methfesselstraße o Dudenstraße.
 

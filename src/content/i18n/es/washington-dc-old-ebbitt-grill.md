@@ -30,9 +30,7 @@ La dirección es 675 15th St NW, encajada entre la Casa Blanca y Metro Center, e
 
 ## Qué comer
 
-La barra de mariscos crudos es la razón por la que los habituales vuelven: ostras de la Costa Este y la Costa Oeste, por lo general media docena de variedades anotadas en una pizarra, servidas con mignonette y una salsa cóctel con marcado toque de rábano picante. Los pasteles de cangrejo, hechos con relleno mínimo, son la otra especialidad, junto con una clásica hamburguesa que aparece de forma constante en las listas de "lo mejor de D.
-
-C.". El desayuno —que se sirve hasta bien entrada la mañana— va desde huevos benedictinos hasta un hash de corned beef que combina bien con un Bloody Mary, ya que la barra abre junto con la cocina a las 8am (9am los fines de semana). Las porciones son generosas más que delicadas, y la carta de vinos y cócteles se inclina hacia lo clásico: martinis, juleps y una sólida selección de cervezas con predominio de cervecerías del Atlántico Medio.
+La barra de mariscos crudos es la razón por la que los habituales vuelven: ostras de la Costa Este y la Costa Oeste, por lo general media docena de variedades anotadas en una pizarra, servidas con mignonette y una salsa cóctel con marcado toque de rábano picante. Los pasteles de cangrejo, hechos con relleno mínimo, son la otra especialidad, junto con una clásica hamburguesa que aparece de forma constante en las listas de "lo mejor de D. C.". El desayuno —que se sirve hasta bien entrada la mañana— va desde huevos benedictinos hasta un hash de corned beef que combina bien con un Bloody Mary, ya que la barra abre junto con la cocina a las 8am (9am los fines de semana). Las porciones son generosas más que delicadas, y la carta de vinos y cócteles se inclina hacia lo clásico: martinis, juleps y una sólida selección de cervezas con predominio de cervecerías del Atlántico Medio.
 
 ## Cuándo ir
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ulaanbaatar-new-year-s-eve-at-sukhbaatar-square
-srcHash: '0847124a552c'
+srcHash: '8ede1fffe2cf'
 title: 'Nochevieja en la plaza Sükhbaatar: fechas, entradas y lugar (Ulán Bator)'
 description: La Nochevieja de la plaza Sükhbaatar se celebra en el centro de Ulán Bator durante la noche del 31 de diciembre de 2026 al 1 de enero de 2027.
 quickAnswer: La Nochevieja de la plaza Sükhbaatar se celebra en el centro de Ulán Bator durante la noche del 31 de diciembre de 2026 al 1 de enero de 2027. La entrada es gratuita y no hace falta ningún billete. Primero hay un concierto en un escenario con pop y rock mongol en directo, y a medianoche estallan los fuegos artificiales sobre el monumento a Gengis Kan. Ulán Bator es la capital más fría del mundo, de modo que la ropa que lleve determinará cuánto tiempo aguanta en la plaza.
@@ -32,7 +32,8 @@ La plaza Sükhbaatar ocupa el centro de la ciudad, justo al norte de la avenida 
 
 - **Al norte:** el Palacio de Gobierno y el monumento a Gengis Kan
 - **Al este:** el Teatro Estatal de Ópera y Ballet, de color rosa salmón, y el Palacio de la Cultura
-- **Al suroeste:** la Oficina Central de Correos y la Blue Sky Tower, con su silueta de vela de cristal
+- **Al sur:** la Blue Sky Tower, con su silueta de vela de cristal
+- **Al suroeste:** la Oficina Central de Correos
 - **Al noroeste:** el Museo Nacional de Mongolia, a un corto paseo
 
 Ulán Bator no tiene metro. En las grandes noches, el tráfico de la avenida de la Paz suele quedar atascado, por lo que los visitantes alojados en el centro acostumbran a ir andando a la plaza. Tanto los hoteles de la avenida de la Paz como los de las manzanas cercanas a los Grandes Almacenes Estatales quedan a poca distancia a pie.

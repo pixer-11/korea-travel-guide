@@ -20,26 +20,18 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:National_Museum_of_the_Philippines_-_Davao_City_29.jpg"
 place:
-  id: "ChIJq5RWCQBt-TIROICJqqioetc"
-  name: "National Museum of the Philippines - Davao"
-  address: "Palma Gil St, Poblacion District, Davao City, 8000 Davao del Sur, Philippines"
+  id: ChIJq5RWCQBt-TIROICJqqioetc
+  name: National Museum of the Philippines - Davao
+  address: Palma Gil St, Poblacion District, Davao City, 8000 Davao del Sur, Philippines
   rating: 4.8
   userRatingsTotal: 238
-  googleMapsUrl: "https://maps.google.com/?cid=15526908107682316344&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=15526908107682316344&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 7.070172899999999
   lng: 125.60903929999998
-  phone: "+63 998 557 9370"
-  openingHours:
-    - "Monday: 9:00 AM – 5:00 PM"
-    - "Tuesday: 9:00 AM – 5:00 PM"
-    - "Wednesday: 9:00 AM – 5:00 PM"
-    - "Thursday: 9:00 AM – 5:00 PM"
-    - "Friday: 9:00 AM – 5:00 PM"
-    - "Saturday: 9:00 AM – 5:00 PM"
-    - "Sunday: 9:00 AM – 5:00 PM"
+  phone: +63 998 557 9370
   busyness:
-    updated: 2026-11-27
+    updated: 2026-11-27T00:00:00.000Z
     weekdayQuiet:
       - 9
     weekendQuiet:
@@ -50,22 +42,23 @@ place:
       - 12
       - 13
       - 14
-    venueId: "ven_6374656f6971714a43494f5249542d74425143575235714a496843"
+    venueId: ven_6374656f6971714a43494f5249542d74425143575235714a496843
+  hoursOmitted: The published closing times differ, see the guide
 tags:
   - "davao"
   - "art gallery"
-quickAnswer: The National Museum of the Philippines Davao is on Palma Gil Street in Poblacion District, Davao City, in the People's Park compound and a short walk from San Pedro Cathedral. It opens 9am–5pm every day. Weekdays are quietest from 9am–10am; on weekends, avoid 10am–3pm and come for the 4pm–5pm lull.
+quickAnswer: The National Museum of the Philippines Davao is on Palma Gil Street in Poblacion District, Davao City, in the People's Park compound and a short walk from San Pedro Cathedral. It opens daily at 9am; the published closing times differ, so come before 5pm. One valid ID per group is needed to get in. Weekdays are quietest from 9am–10am; on weekends, avoid 10am–3pm and come for the 4pm–5pm lull.
 faq:
   - q: When is the quietest time to visit the National Museum in Davao?
     a: On weekdays it is usually quietest from 9am–10am, right at opening. On weekends, 4pm–5pm is typically calmest. Try not to arrive between 10am and 3pm on Saturdays and Sundays, which is usually the busiest stretch.
   - q: What are the opening hours?
-    a: It opens 9am–5pm every day, Monday included. Hours can change on holidays, so check the National Museum's official site or social pages before you go.
+    a: It opens daily at 9am, Monday included, except on religious holidays. The published closing times differ, so come before 5pm. Hours can change on holidays, so check the National Museum's official site or social pages before you go.
   - q: How do I get there?
     a: It's on Palma Gil Street in Poblacion District, in the People's Park compound. Take a Grab or a metered taxi; from Francisco Bangoy International Airport it takes roughly 30–45 minutes depending on traffic. If you're staying downtown, you can often walk.
   - q: How long should I spend there?
     a: One to two hours covers the galleries comfortably. Add an hour or two for People's Park, San Pedro Cathedral and Davao City Hall.
   - q: Can I take photos and bring a bag inside?
-    a: Casual photography is usually allowed, but flash usually isn't, so follow the signs in each gallery. You may have to leave large bags and backpacks at the baggage counter, so travel light.
+    a: Casual photography is usually allowed, but flash usually isn't, so follow the signs in each gallery. Large bags and backpacks, food, drinks and umbrellas are not allowed inside, so travel light.
 aiGenerated: true
 draft: false
 updatedDate: '2027-01-02'
@@ -85,13 +78,13 @@ Plan on one to two hours. That's enough to see everything without rushing and st
 
 ## Timing your visit
 
-The hours are simple: 9am–5pm, seven days a week, Monday included. They can change around holidays, so check the National Museum's official site or its social pages before you go.
+The museum opens at 9am, seven days a week, Monday included, except on religious holidays. The published closing times differ, so plan your visit to finish by 5pm. Hours can change around holidays, so check the National Museum's official site or its social pages before you go.
 
 BestTime's forecast, based on typical visit patterns, gives a clear picture:
 
 - **Weekdays:** quietest from 9am–10am, so arrive at opening.
 - **Weekends:** don't arrive between 10am and 3pm, when it is usually busiest.
-- **Weekend alternative:** 4pm–5pm is usually calm. That is the final hour, so ask at the desk about last entry.
+- **Weekend alternative:** 4pm–5pm is usually calm. It may be the final hour, so ask at the desk about last entry.
 
 Davao's midday heat is another reason to go early. You walk in fresh and come out before the streets are at their hottest.
 
@@ -105,9 +98,9 @@ From Francisco Bangoy International Airport, the drive into Poblacion takes roug
 
 Philippine national museums run things a certain way. Knowing it in advance makes the visit smoother.
 
-- **Sign in at the entrance.** Visitors usually register with a name and where they're from. It takes a minute.
+- **Bring ID.** One valid ID per group is needed to register at the front desk. It takes a minute.
 - **Admission:** the National Museum has long had a free-admission policy. Confirm at the entrance, where any current rules are posted.
-- **Bags:** large bags and backpacks may have to go to a baggage counter. Travel light.
+- **Bags:** large bags (over 33 by 43 centimetres), big backpacks, food, drinks and umbrellas are not allowed inside. Travel light.
 - **Photos:** casual photography is usually allowed, but flash usually isn't. Follow the signs in each room.
 - **Guards and guides:** staff are posted in the galleries and are usually happy to explain an object if you ask. A polite "po" at the end of a Tagalog phrase goes down well, but English is fine.
 

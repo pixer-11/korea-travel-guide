@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kaikoura-kaikoura-lookout
-srcHash: '67d31f7dde57'
+srcHash: '47656ae71c2c'
 title: 'Kaikoura Lookout: guía de viaje (4.7★)'
 description: En la colina que domina Kaikōura, en el 274 de Scarborough Street (South Bay), se encuentra el mirador Kaikoura Lookout. Con una valoración de 4.7★ (628 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: El mirador Kaikoura Lookout se alza sobre la ciudad de Kaikōura, en el 274 de Scarborough Street, en South Bay. Desde un único punto se contemplan las dos bahías, la península de Kaikōura y la cordillera Seaward Kaikōura. Los fines de semana, la franja más tranquila es de 7am a 9am. Conviene evitar el tramo de 12pm a 11pm, que es cuando más gente acude.
@@ -31,7 +31,7 @@ La visita es breve. Calcule entre 15 y 30 minutos, o algo más si lleva cámara 
 El mirador se encuentra en el 274 de Scarborough Street, South Bay, Kaikōura 7300. Desde el centro y el paseo marítimo (Esplanade) se llega con un corto trayecto cuesta arriba en coche.
 
 - **En coche:** Kaikōura está en la carretera estatal 1 (State Highway 1), a unas dos horas y media al norte de Christchurch y a unas dos horas al sur de Picton. Desde la ciudad, siga las indicaciones que suben por Scarborough Street.
-- **En tren:** el Coastal Pacific para en la estación de Kaikōura. Desde allí puede subir a pie por una cuesta empinada o tomar un taxi, que tarda poco.
+- **En tren:** el Coastal Pacific para en la estación de Kaikōura, pero solo circula de septiembre a abril. Desde allí puede subir a pie por una cuesta empinada o tomar un taxi, que tarda poco.
 - **A pie:** si está en buena forma, merece la pena subir caminando desde el paseo marítimo, porque el paisaje se va abriendo a medida que gana altura.
 
 ## A qué hora ir

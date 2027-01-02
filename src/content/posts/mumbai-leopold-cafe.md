@@ -72,7 +72,7 @@ quickAnswer: >-
   watch the Causeway go by.
 faq:
   - q: How do I get to Leopold Cafe from Mumbai's train stations?
-    a: It's about a 15–20 minute taxi or auto-rickshaw ride from both Churchgate and CST stations, since Colaba itself isn't on the suburban rail network. It's a short walk from the Gateway of India and Taj Mahal Palace hotel.
+    a: It's about a 15–20 minute taxi ride from both Churchgate and CST stations, since Colaba itself isn't on the suburban rail network. It's a short walk from the Gateway of India and Taj Mahal Palace hotel.
   - q: When is the quietest time to visit?
     a: Between 7:30am and 12pm, whether on a weekday or weekend. Avoid weekend afternoons and evenings, roughly 3pm to 11pm, when it's consistently busiest.
   - q: How much time should I plan for a visit?
@@ -95,7 +95,7 @@ Bullet-hole scars in the wall and a small plaque are quiet reminders of the 2008
 
 ## Getting there
 
-Leopold sits on Shahid Bhagat Singh Road right on Colaba Causeway, a five-minute walk from the Gateway of India and the Taj Mahal Palace hotel, and an easy stroll from the Prince of Wales Museum (CSMVS). If you're coming by train, Churchgate and CST (Chhatrapati Shivaji Maharaj Terminus) stations are both roughly a 15–20 minute taxi or auto ride away, Colaba itself has no train station of its own.
+Leopold sits on Shahid Bhagat Singh Road right on Colaba Causeway, a five-minute walk from the Gateway of India and the Taj Mahal Palace hotel, and an easy stroll from the Prince of Wales Museum (CSMVS). If you're coming by train, Churchgate and CST (Chhatrapati Shivaji Maharaj Terminus) stations are both roughly a 15–20 minute taxi ride away. Auto-rickshaws aren't allowed in South Mumbai. Colaba has no suburban railway station, though the Aqua Line metro ends at Cuffe Parade station in Colaba.
 
 Most visitors fold it into a Colaba walking loop: Gateway of India, Colaba Causeway's market stalls, then Leopold for a break.
 
@@ -113,4 +113,4 @@ Weekends turn heavy from 3pm through 11pm, when tour groups, date-night couples,
 
 Leopold is firmly on the tourist trail now (it's one of the most-visited cafes in the city, not a hidden find), so the real local move is timing, not secrecy. Regulars who want a relaxed sit go early, order breakfast or a mid-morning coffee, and leave before the lunch rush builds. Payment is overwhelmingly by card or UPI mobile payment these days, though cash still works fine; a modest rounding-up or small tip left on the table is standard, not a fixed percentage.
 
-There's no real reservation system for casual visits, you queue at the door during peak hours and are seated as tables free up, so a party of two moves faster than a party of six. The etiquette mistake most first-timers make is treating it purely as a photo-op tied to the 2008 attacks; locals see it first as a working cafe in a business that goes back a century and a half, so read the small memorial plaque respectfully, then settle in and order like everyone else. Say "Leopold" and any cab or auto driver in South Mumbai knows exactly where to drop you.
+There's no real reservation system for casual visits, you queue at the door during peak hours and are seated as tables free up, so a party of two moves faster than a party of six. The etiquette mistake most first-timers make is treating it purely as a photo-op tied to the 2008 attacks; locals see it first as a working cafe in a business that goes back a century and a half, so read the small memorial plaque respectfully, then settle in and order like everyone else. Say "Leopold" and any cab driver in South Mumbai knows exactly where to drop you.

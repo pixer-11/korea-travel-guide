@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: can-tho-can-tho-heritage-marathon
-srcHash: '61a9f83c2ac3'
+srcHash: 'fddcdf3e32ba'
 title: 'Maratón del Patrimonio de Can Tho: fechas, inscripciones y sede (Can Tho)'
 description: El Maratón del Patrimonio de Can Tho es una carrera internacional en ruta que se celebra cada año en Can Tho, la mayor ciudad del delta del Mekong, en Vietnam. Para esta edición, la fecha anunciada era el 20 de diciembre de 2026.
 quickAnswer: El Maratón del Patrimonio de Can Tho (Can Tho Heritage Marathon) es una carrera internacional en ruta que se celebra cada año en Can Tho, la mayor ciudad del delta del Mekong, en Vietnam. Para esta edición, la fecha anunciada era el 20 de diciembre de 2026. En su página oficial, el organizador publicaba las distancias, la zona de salida y los enlaces de inscripción. Diciembre coincide con la estación seca del delta, de modo que el fin de semana de la carrera caía en la época más fresca y menos lluviosa del año.
@@ -32,7 +32,7 @@ La mayoría de los corredores internacionales volaba hasta Ciudad Ho Chi Minh y 
 - **Avión:** el Aeropuerto Internacional de Can Tho (VCA), en el distrito de Binh Thuy, ofrecía conexiones nacionales con Hanói, Da Nang y otras ciudades.
 - **Coche privado:** resultaba fácil contratarlo a través de los hoteles o de las aplicaciones de transporte.
 
-Los visitantes solían alojarse en el distrito de Ninh Kieu, el núcleo ribereño que se recorre a pie, donde se encuentran el mercado nocturno y la mayor parte de los hoteles de gama media.
+Los visitantes solían alojarse en Ninh Kieu, el núcleo ribereño que se recorre a pie, donde se encuentran el mercado nocturno y la mayor parte de los hoteles de gama media.
 
 ## Salidas y recorrido
 

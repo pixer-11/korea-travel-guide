@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nha-trang-tram-huong-tower
-srcHash: 'ab7ef876bd37'
+srcHash: 'b033642673d7'
 title: 'Torre Tram Huong: guía de viaje de Nha Trang (4.5★)'
 description: En pleno paseo marítimo de Tran Phu, en el centro de Nha Trang, la Torre Tram Huong se alza sobre la Plaza 2/4 (Quảng trường 2 tháng 4), frente a la playa principal de la ciudad. Con 4.5★ (13,453 reseñas), le contamos qué opinan los visitantes, el horario y algunos consejos.
 quickAnswer: En pleno paseo marítimo de Tran Phu, en el centro de Nha Trang, la Torre Tram Huong se alza sobre la Plaza 2/4 (Quảng trường 2 tháng 4), justo frente a la playa principal de la ciudad. La torre se alza en una plaza pública, así que puede verla a cualquier hora. La franja más tranquila es entre semana de 7am a 8am; la de mayor afluencia, los fines de semana de 4pm a 11pm.
@@ -18,9 +18,9 @@ faq:
     a: El acceso al interior ha cambiado con los años, así que lo mejor es preguntar al pie de la torre o en su hotel. La mayoría de los visitantes acude a contemplarla y fotografiarla desde la plaza, un espacio abierto que nunca cierra.
 ---
 
-## Un loto naranja frente al mar
+## Un loto blanco frente al mar
 
-Si recorre con la vista la avenida Tran Phu, la torre es lo único que interrumpe la hilera de hoteles. Sus pétalos naranjas, dispuestos en varios niveles, se curvan hacia el cielo desde una explanada amplia y despejada, con la playa y el mar de la China Meridional justo a su espalda. Los vietnamitas la llaman Tháp Trầm Hương, es decir, Torre del Agar.
+Si recorre con la vista la avenida Tran Phu, la torre es lo único que interrumpe la hilera de hoteles. Sus pétalos blancos, dispuestos en varios niveles, se curvan hacia el cielo desde una explanada amplia y despejada, con la playa y el mar de la China Meridional justo a su espalda. Los vietnamitas la llaman Tháp Trầm Hương, es decir, Torre del Agar.
 
 El agar es la resina aromática por la que la provincia de Khánh Hòa goza de fama desde hace siglos, y el loto es la flor nacional de Vietnam.
 

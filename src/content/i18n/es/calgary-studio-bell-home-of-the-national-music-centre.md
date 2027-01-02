@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: calgary-studio-bell-home-of-the-national-music-centre
-srcHash: '8f1a74cacd04'
+srcHash: '9c18d65a6b2b'
 title: 'Studio Bell, sede del National Music Centre: guía de viaje de Calgary'
 description: 'En el número 850 4 St. SE del East Village de Calgary se alza Studio Bell, sede del National Music Centre. Valoración de 4.6★ (3,271 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el número 850 4 St. SE, dentro del East Village de Calgary, se alza Studio Bell, la sede del National Music Centre. Este museo dedicado a la música canadiense reúne colecciones que no solo se contemplan, sino que también pueden tocarse. Hoy abre todos los días de 10am–5pm. Como los horarios de los museos cambian, conviene consultar el sitio oficial antes de ir. Calcule entre dos y tres horas para la visita.
+quickAnswer: En el número 850 4 St. SE, dentro del East Village de Calgary, se alza Studio Bell, la sede del National Music Centre. Este museo dedicado a la música canadiense reúne colecciones que no solo se contemplan, sino que también pueden tocarse. Abre todos los días de 10am–5pm, excepto el 1 de enero. Como los horarios de los museos cambian, conviene consultar el sitio oficial antes de ir. Calcule entre dos y tres horas para la visita.
 faq:
   - q: ¿Cómo se llega a Studio Bell en transporte público?
     a: Hay que tomar la línea Roja o la Azul del CTrain hasta la estación City Hall / Bow Valley College, en la 7 Avenue SE. Desde allí basta un breve paseo hacia el sur y el este, ya dentro del East Village, para llegar al 850 4 St. SE.
   - q: ¿Cuánto tiempo conviene dedicar a Studio Bell?
     a: Lo recomendable es reservar entre dos y tres horas. Es tiempo suficiente para recorrer las cinco plantas y las galerías de los salones de la fama, además de detenerse en las zonas donde se pueden tocar instrumentos.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre de 10am–5pm todos los días de la semana. Los horarios del museo pueden variar según la temporada y en los días festivos, así que es aconsejable consultar el sitio oficial del National Music Centre antes de la visita.
+    a: Abre de 10am–5pm todos los días de la semana, con última entrada a las 3:30pm, y cierra el 1 de enero. Los horarios del museo pueden variar según la temporada y en los días festivos, así que es aconsejable consultar el sitio oficial del National Music Centre antes de la visita.
   - q: ¿De verdad se pueden tocar los instrumentos?
     a: Sí. En las zonas interactivas se puede probar la batería, los teclados y las guitarras, y también hay cabinas para poner a prueba la voz. Los visitantes se turnan en cada puesto.
   - q: ¿Qué más hay en los alrededores?
@@ -22,7 +22,7 @@ faq:
 
 Antes de entrar, merece la pena alzar la vista. El edificio está revestido de azulejos de terracota vidriada cuyas curvas evocan la caja de una guitarra. Es obra del estudio Allied Works Architecture y se inauguró en 2016 como sede permanente del National Music Centre.
 
-El conjunto se compone de dos torres, unidas por una pasarela elevada que cruza la 4 Street SE y comunica también con el restaurado King Edward Hotel. Durante décadas, el King Eddy fue un célebre local de blues de Calgary; hoy forma parte del complejo.
+El edificio se eleva en nueve torres curvas y entrelazadas. Una pasarela elevada que cruza la 4 Street SE une sus dos lados y comunica también con el restaurado King Edward Hotel. Durante décadas, el King Eddy fue un célebre local de blues de Calgary; hoy forma parte del complejo.
 
 ## Qué ocupa las cinco plantas
 
@@ -45,7 +45,7 @@ Las salas interactivas son la verdadera razón para venir, así que conviene dar
 - **Utilice los auriculares cuando los haya.** Varios puestos están pensados para escuchar de forma individual.
 - **Consulte el calendario de actividades.** En los espacios escénicos se celebran conciertos y charlas. La música nocturna del King Eddy no se rige por el horario del museo, así que confirme las horas antes de ir.
 
-El museo abre toda la semana de 10am–5pm, sin jornadas reducidas. Lo ideal es llegar, como muy tarde, a primera hora de la tarde: quien empieza tarde acaba pasando con prisas por las salas que venía a tocar.
+El museo abre toda la semana de 10am–5pm, sin jornadas reducidas, y la última entrada es hora y media antes del cierre. Lo ideal es llegar, como muy tarde, a primera hora de la tarde: quien empieza tarde acaba pasando con prisas por las salas que venía a tocar.
 
 ## Cómo llegar y qué hay en las calles cercanas
 
@@ -57,4 +57,4 @@ Vale la pena aprovechar la visita para recorrer el East Village:
 - **RiverWalk del río Bow (Bow River RiverWalk)**: un paseo asfaltado que bordea el agua al norte del museo
 - **St. Patrick's Island**: un parque al que se accede por una pasarela peatonal desde el RiverWalk
 
-Si viene para el Calgary Stampede en julio, tenga en cuenta que Stampede Park está justo al sur, al otro lado del río Elbow. Esa semana, toda la zona suele estar mucho más concurrida.
+Si viene para el Calgary Stampede en julio, tenga en cuenta que Stampede Park está justo al sur. Esa semana, toda la zona suele estar mucho más concurrida.

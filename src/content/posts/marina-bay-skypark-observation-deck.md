@@ -25,13 +25,10 @@ gallery:
 place:
   id: ChIJOeEf9S2vewIRM0B9a06CKwg
   name: SkyPark Observation Deck
-  address: >-
-    10 Bayfront Avenue, Hotel, Tower 3 Level 56, Marina Bay Sands, Singapore
-    018956
+  address: 10 Bayfront Avenue, Hotel, Tower 3 Level 56, Marina Bay Sands, Singapore 018956
   rating: 4.6
   userRatingsTotal: 14106
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=588707449624412211&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=588707449624412211&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 1.2852044
   lng: 103.8610313
@@ -50,13 +47,14 @@ place:
     venueId: ven_67774b433630613942304d52497765763253396645654f4a496843
   phone: +65 6688 8826
   openingHours:
-    - 'Monday: 9:30 AM – 4:30 PM, 5:00 – 10:00 PM'
-    - 'Tuesday: 9:30 AM – 4:30 PM, 5:00 – 10:00 PM'
-    - 'Wednesday: 9:30 AM – 4:30 PM, 5:00 – 10:00 PM'
-    - 'Thursday: 9:30 AM – 4:30 PM, 5:00 – 10:00 PM'
-    - 'Friday: 9:30 AM – 4:30 PM, 5:00 – 10:00 PM'
-    - 'Saturday: 9:30 AM – 4:30 PM, 5:00 – 10:00 PM'
-    - 'Sunday: 9:30 AM – 4:30 PM, 5:00 – 10:00 PM'
+    - 'Monday: 9:00 AM – 11:00 PM'
+    - 'Tuesday: 9:00 AM – 11:00 PM'
+    - 'Wednesday: 9:00 AM – 11:00 PM'
+    - 'Thursday: 9:00 AM – 11:00 PM'
+    - 'Friday: 9:00 AM – 11:00 PM'
+    - 'Saturday: 9:00 AM – 11:00 PM'
+    - 'Sunday: 9:00 AM – 11:00 PM'
+  hoursSource: https://www.marinabaysands.com/attractions/sands-skypark.html
 tags:
   - marina bay
   - top attraction
@@ -70,7 +68,7 @@ quickAnswer: >-
   around them rather than expecting solitude.
 faq:
   - q: How do I get to the SkyPark Observation Deck?
-    a: Take Bayfront MRT Station (Circle or Downtown Line) and follow the underground link to Marina Bay Sands, then head to the Tower 3 lobby, which has a dedicated entrance for SkyPark ticketing separate from the mall and casino.
+    a: Take Bayfront MRT Station (Circle or Downtown Line) and follow the underground link to Marina Bay Sands, then head for Hotel Tower 3. Its lobby is closed for works from 6 January to the end of July 2027, so follow the signs to the outdoor walkway near Tower 1.
   - q: How much does it cost and do I need to book ahead?
     a: Ticket prices change periodically, so check the official Marina Bay Sands website for current rates before you go. Booking a timed-entry slot online in advance is strongly recommended, especially for sunset visits, since same-day tickets can sell out.
   - q: What is the best time of day to visit?
@@ -81,18 +79,18 @@ faq:
     a: Gardens by the Bay (Supertree Grove and the Flower Dome/Cloud Forest conservatories) sits directly adjacent and is visible from the deck, while the Helix Bridge and Singapore Flyer are a short walk or one MRT stop away via Promenade Station.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-The SkyPark Observation Deck crowns Tower 3 of Marina Bay Sands at 10 Bayfront Avenue, 56 floors above the bay. It's the only public viewpoint that puts you level with the iconic surfboard-shaped hotel silhouette while looking down at the very gardens and skyline that make Marina Bay recognizable worldwide. From the open-air deck you get an unobstructed 360-degree sweep: the Supertree Grove and domed conservatories of Gardens by the Bay directly below, the Singapore Flyer across the water, the Central Business District towers, and on clear days a view stretching toward the Southern Islands and the Strait of Singapore.
+The SkyPark Observation Deck crowns Tower 3 of Marina Bay Sands at 10 Bayfront Avenue, 56 floors above the bay. It puts you on the hotel's iconic boat-shaped SkyPark itself, looking down at the very gardens and skyline that make Marina Bay recognizable worldwide. From the open-air deck you get an unobstructed 360-degree sweep: the Supertree Grove and domed conservatories of Gardens by the Bay directly below, the Singapore Flyer across the water, the Central Business District towers, and on clear days a view stretching toward the Southern Islands and the Strait of Singapore.
 
 At 4.6 stars across nearly 14,000 reviews, it's firmly established as one of the city's must-do attractions rather than a niche find.
 
 ## Getting there
 
-The observation deck is accessed through Marina Bay Sands' Tower 3 lobby, separate from the casino and shopping mall entrances, so follow signage specifically for "SkyPark" once inside. By train, the nearest stop is Bayfront MRT Station (Circle and Downtown Lines), which connects directly to the Marina Bay Sands basement via a sheltered underground link. Take the exit signed for Marina Bay Sands/The Shoppes and follow the corridor toward Tower 3. Promenade Station (Circle Line) is a slightly longer walk across the bay via the Helix Bridge, a scenic option if you want to approach on foot and photograph the towers from below first. Taxis and ride-hail cars drop off at the Tower 3 entrance directly.
+The observation deck is on Level 56 of Hotel Tower 3. From 6 January to the end of July 2027 that tower's lobby and driveway are closed for works, so use the outdoor walkway near Tower 1. By train, the nearest stop is Bayfront MRT Station (Circle and Downtown Lines), which connects directly to the Marina Bay Sands basement via a sheltered underground link. Take the exit signed for Marina Bay Sands/The Shoppes and follow the signs for SkyPark. Promenade Station (Circle Line) is a slightly longer walk across the bay via the Helix Bridge, good for photos of the towers first. While the Tower 3 driveway is closed, taxis and ride-hail cars drop off at Tower 1.
 
 ## What to see and do
 

@@ -6,15 +6,13 @@ region: Cannes
 category: attraction
 pubDate: '2026-09-16T07:41:42.626Z'
 heroImage:
-  url: >-
-    https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/%D0%9B%D0%B5%D1%80%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B5_%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%B0_%D0%B8_%D0%BC%D0%B0%D1%81%D1%81%D0%B8%D0%B2_%D0%AD%D1%81%D1%82%D0%B5%D1%80%D0%B5%D0%BB%D1%8C.jpg/1920px-%D0%9B%D0%B5%D1%80%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B5_%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%B0_%D0%B8_%D0%BC%D0%B0%D1%81%D1%81%D0%B8%D0%B2_%D0%AD%D1%81%D1%82%D0%B5%D1%80%D0%B5%D0%BB%D1%8C.jpg
-  credit: 'Photo: И. Максим Массалитин / Wikimedia Commons (CC BY-SA 2.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Monast%C3%A8res_de_L%C3%A9rins_%282014%29.JPG/3840px-Monast%C3%A8res_de_L%C3%A9rins_%282014%29.JPG
+  credit: 'Photo: Florian Pépellin / Wikimedia Commons (CC BY-SA 3.0)'
   license: wikimedia
-  source: >-
-    https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B5%D1%80%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B5_%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%B0_%D0%B8_%D0%BC%D0%B0%D1%81%D1%81%D0%B8%D0%B2_%D0%AD%D1%81%D1%82%D0%B5%D1%80%D0%B5%D0%BB%D1%8C.jpg
+  source: https://commons.wikimedia.org/wiki/File:Monast%C3%A8res_de_L%C3%A9rins_(2014).JPG
   focus:
-    x: 65
-    'y': 70
+    x: 60
+    'y': 45
 gallery:
   - url: >-
       https://upload.wikimedia.org/wikipedia/commons/3/3c/Porche_d%27entr%C3%A9e_Abbaye_de_L%C3%A9rins.JPG
@@ -63,10 +61,10 @@ faq:
   - q: How long should I plan for the visit?
     a: Budget two to three hours to walk around the island and see the abbey church, the chapels and the fortified tower. The paths are flat, and the island is about 1.5km long and 400m wide.
   - q: Is there anywhere to eat or buy things on the island?
-    a: Yes. The restaurant La Tonnelle serves lunch only, and the monks' shop sells their own wine and a herbal liqueur called Lerina. There's no ATM on the island.
+    a: There is a shop, but bring something to eat. The restaurant La Tonnelle says on its own page that it is closed, with the reopening postponed and no date given. The monks' shop sells their own wine and a herbal liqueur called Lerina. There's no ATM on the island.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## Getting to the island
 
@@ -94,7 +92,7 @@ Since it's a working monastery rather than a tourist attraction dressed up as on
 
 ## Visiting like the monks would prefer
 
-This is a place of worship, not a beach day out. Dress modestly, no swimwear, no bare shoulders, especially if you plan to enter the chapels or the abbey church. Visitors are welcome at mass, usually at 11:25am from Monday to Saturday and 9:50am on Sunday.
+This is a place of worship, not a beach day out. Dress modestly, no swimwear, no bare shoulders, especially if you plan to enter the chapels or the abbey church. Visitors are welcome at mass. Official pages give 11:25 or 11:30am from Tuesday to Saturday and 9:50 or 10am on Sunday, so check with the abbey. Its notices put Monday mass at 7:45am, before the first boat.
 
 Voices carry around the abbey, so keep conversation low. Some areas of the working monastery are off-limits to visitors; signage marks the boundary clearly, and it's worth respecting it rather than pushing past for a photo.
 

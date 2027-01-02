@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: cebu-fort-san-pedro
-srcHash: '4a822fc96adb'
+srcHash: '455d93ad60f0'
 title: 'Fuerte San Pedro: Guía de viaje de Cebú'
 description: El Fuerte San Pedro se encuentra en el límite de la Plaza Independencia, en el centro de la ciudad de Cebú, una fortaleza de piedra triangular y baja que se puede recorrer en 30-45 minutos.
-quickAnswer: El Fuerte San Pedro se encuentra en el límite de la Plaza Independencia, en el centro de la ciudad de Cebú, una fortaleza de piedra triangular y baja que se puede recorrer en 30-45 minutos. Es un hito muy visitado (4.2 estrellas, casi 8,000 reseñas), así que procura ir a primera hora de la mañana, justo después de la apertura, para evitar las aglomeraciones de autobuses turísticos. Combínalo con la cercana Malacañang sa Sugbo y la zona del muelle del puerto de Cebú para pasar medio día de historia colonial española.
+quickAnswer: El Fuerte San Pedro se encuentra en el límite de la Plaza Independencia, en el centro de la ciudad de Cebú, una fortaleza de piedra triangular y baja que se puede recorrer en 30-45 minutos. Es un hito muy visitado (4.2 estrellas, casi 8,000 reseñas), así que procura ir a primera hora de la mañana, justo después de la apertura, para evitar las aglomeraciones de autobuses turísticos. Combínalo con la cercana antigua Aduana (antes Malacañang sa Sugbo) y la zona del muelle del puerto de Cebú para pasar medio día de historia colonial española.
 faq:
   - q: ¿Cuánto tiempo debería pasar en el Fuerte San Pedro?
     a: 'La mayoría de los visitantes pasa entre 30 y 45 minutos: unos 20 minutos en las pequeñas salas del museo y el resto recorriendo las murallas y el jardín del patio.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Hay tarifa de entrada?
     a: Sí, hay una tarifa de entrada modesta que se paga en efectivo, en pesos, en la caseta de la puerta. Los precios pueden cambiar, así que conviene confirmar la tarifa vigente localmente antes de ir.
   - q: ¿Qué más hay cerca?
-    a: Malacañang sa Sugbo está a poca distancia caminando, y la Cruz de Magallanes (Magellan's Cross) y la Basílica Menor del Santo Niño están a unos 10-15 minutos a pie hacia el norte, lo que facilita combinarlo todo en una mañana dedicada al patrimonio histórico.
+    a: La antigua Aduana (Customs House), sede del Museo Nacional en Cebú, está a poca distancia caminando (comprueba que el museo esté abierto antes de planear la entrada), y la Cruz de Magallanes (Magellan's Cross) y la Basílica Menor del Santo Niño están a unos 10-15 minutos a pie hacia el oeste, lo que facilita combinarlo todo en una mañana dedicada al patrimonio histórico.
   - q: ¿Cuál es el mejor momento para visitar y evitar las multitudes?
     a: 'Ve poco después de la apertura por la mañana o más avanzada la tarde: de media mañana a primera hora de la tarde suele atraer grupos turísticos y excursiones escolares, ya que este es uno de los sitios más visitados de Cebú.'
 ---
@@ -40,7 +40,7 @@ Desde las Terminales de Autobuses Norte o Sur de Cebú, es un corto trayecto en 
 
 ## Combinarlo con el resto del Cebú antiguo
 
-El fuerte funciona mejor como una parada dentro de un recorrido a pie por el casco colonial de Cebú. Malacañang sa Sugbo, la ceremonial "Casa Blanca del Sur", está a poca distancia caminando y vale la pena verla aunque no entres. Desde allí es un paseo sencillo hasta la Cruz de Magallanes (Magellan's Cross) y la Basílica Menor del Santo Niño, ambas a 10-15 minutos a pie hacia el norte.
+El fuerte funciona mejor como una parada dentro de un recorrido a pie por el casco colonial de Cebú. La antigua Aduana (Customs House), llamada en otro tiempo Malacañang sa Sugbo, está a poca distancia caminando y vale la pena verla por fuera. Alberga el Museo Nacional, así que comprueba si ha reabierto desde el terremoto de 2025 antes de planear la entrada. Desde allí es un paseo sencillo hasta la Cruz de Magallanes (Magellan's Cross) y la Basílica Menor del Santo Niño, ambas a 10-15 minutos a pie hacia el oeste.
 
 Hacer las tres cosas en una sola mañana te da un circuito histórico compacto y transitable a pie, sin necesidad de transporte entre paradas.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kas-patara-ancient-city
-srcHash: 'fc4606b4a6e0'
+srcHash: 'd339f78c082d'
 title: 'Ciudad Antigua de Patara: guía de viaje de Kaş (4,6★)'
 description: 'Al oeste de Kalkan, en la costa licia de Turquía, la Ciudad Antigua de Patara reúne un extenso campo de ruinas de época romana y una de las playas de arena más largas del país. 4,6★ (7.873 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'Al oeste de Kalkan, en la costa licia de Turquía, la Ciudad Antigua de Patara reúne un extenso campo de ruinas de época romana y una de las playas de arena más largas del país. Resérvale medio día: dos o tres horas para las ruinas y luego tiempo para nadar. Lo mejor es llegar a primera hora de la mañana, ya que el sitio abre a las 8:00 y se mantiene más tranquilo durante la mañana que en la franja de mayor afluencia de los fines de semana, entre las 12:00 y las 18:00. En invierno cierra a las 17:00.'
@@ -40,7 +40,7 @@ Conviene llevar agua y protección solar, ya que apenas hay sombra una vez pasad
 
 ## La playa al final del recorrido
 
-El otro gran atractivo de Patara es la playa que se extiende tras las dunas: un largo tramo de arena clara respaldado por matorral mediterráneo, todavía poco desarrollado por tratarse de una zona protegida de anidación de tortugas bobas. Muchos visitantes combinan la entrada con la playa, recorriendo primero las ruinas y bañándose después.
+El otro gran atractivo de Patara es la playa que se extiende tras las dunas: un largo tramo de arena clara respaldado por matorral mediterráneo, todavía poco desarrollado por tratarse de una zona protegida de anidación de tortugas bobas. De mayo a finales de septiembre, la playa cierra por la noche, de 20:00 a 8:00. Muchos visitantes combinan la entrada con la playa, recorriendo primero las ruinas y bañándose después.
 
 Cerca del acceso a la playa hay un pequeño puesto de café, pero las opciones son limitadas, así que conviene llevar algo de comer si se piensa quedarse más allá del mediodía.
 

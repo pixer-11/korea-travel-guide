@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: can-tho-ho-chi-minh-monument
-srcHash: 'bbf458d34591'
+srcHash: '85b1889a9c55'
 title: 'Monumento a Ho Chi Minh: guía de viaje de Can Tho (4.7★)'
-description: 'Frente al río Hậu, en el muelle de Ninh Kiều (24 Hai Bà Trưng, distrito de Ninh Kiều, Can Tho), se alza el Monumento a Ho Chi Minh. Valoración de 4.7★ (158 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el muelle de Ninh Kiều, en el número 24 de Hai Bà Trưng (distrito de Ninh Kiều, Can Tho), se encuentra el Monumento a Ho Chi Minh, de cara al río Hậu. Este espacio ribereño permanece abierto las 24 horas. Entre semana hay menos gente de 7am–9am y de 4pm–5pm. Los fines de semana, en cambio, las horas de mayor afluencia son de 7am–8am y de 8pm–9pm. Basta con dedicarle 20–30 minutos. Después puede seguir a pie por el paseo fluvial hasta el mercado antiguo y la pagoda de Ông.
+description: 'Frente al río Cần Thơ, cerca de su confluencia con el Hậu, en el muelle de Ninh Kiều (24 Hai Bà Trưng, barrio de Ninh Kiều, Can Tho), se alza el Monumento a Ho Chi Minh. Valoración de 4.7★ (158 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En el muelle de Ninh Kiều, en el número 24 de Hai Bà Trưng (barrio de Ninh Kiều, Can Tho), se encuentra el Monumento a Ho Chi Minh, de cara al río Cần Thơ, cerca de donde este se une al Hậu. Este espacio ribereño permanece abierto las 24 horas. Entre semana hay menos gente de 7am–9am y de 4pm–5pm. Los fines de semana, en cambio, las horas de mayor afluencia son de 7am–8am y de 8pm–9pm. Basta con dedicarle 20–30 minutos. Después puede seguir a pie por el paseo fluvial hasta el mercado antiguo y la pagoda de Ông.
 faq:
   - q: ¿Dónde se encuentra exactamente el Monumento a Ho Chi Minh en Can Tho?
-    a: Está en el número 24 de Hai Bà Trưng, sobre el muelle de Ninh Kiều, en el distrito del mismo nombre, y mira hacia el río Hậu. Para llegar, pídale al conductor que le lleve a «Bến Ninh Kiều» o a «Tượng Bác Hồ».
+    a: Está en el número 24 de Hai Bà Trưng, sobre el muelle de Ninh Kiều, en el barrio del mismo nombre, y mira hacia el río Cần Thơ. Para llegar, pídale al conductor que le lleve a «Bến Ninh Kiều» o a «Tượng Bác Hồ».
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Entre semana, las franjas más tranquilas son de 7am–9am y de 4pm–5pm. Los fines de semana, de 10am–1pm y de 3pm–7pm. Conviene evitar los sábados y domingos de 7am–8am, que es cuando zarpan las barcas hacia el mercado flotante. Tampoco es buena idea ir de 8pm–9pm, porque la zona se llena de gente que sale a pasear por la noche.
   - q: ¿Se puede visitar de noche?
@@ -20,7 +20,7 @@ faq:
 
 ## Una estatua de cara al río
 
-El tío Ho contempla el agua desde lo alto. En el paseo fluvial de Ninh Kiều, en el número 24 de Hai Bà Trưng, se levanta el Monumento a Ho Chi Minh. Ante él, al otro lado de la barandilla, corren las anchas aguas pardas del río Hậu. A pocos pasos amarran las barcas turísticas.
+El tío Ho contempla el agua desde lo alto. En el paseo fluvial de Ninh Kiều, en el número 24 de Hai Bà Trưng, se levanta el Monumento a Ho Chi Minh. Ante él, al otro lado de la barandilla, corren las anchas aguas pardas del río Cần Thơ. A pocos pasos amarran las barcas turísticas.
 
 Los vietnamitas lo llaman Tượng Bác Hồ, es decir, «la estatua del tío Ho». La figura se alza sobre un alto pedestal, en un tramo pavimentado y ajardinado del parque de Ninh Kiều. En un paseo dedicado sobre todo a caminar, picar algo y esquivar a los vendedores de excursiones en barca, este es el rincón más solemne.
 

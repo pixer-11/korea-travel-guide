@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: gili-islands-gili-trawangan-beach
-srcHash: 'e723a330c658'
+srcHash: 'ab6a44a0a173'
 title: 'Playa de Gili Trawangan: Guía de viaje de las islas Gili (4.6★)'
-description: La franja principal de playa de Gili Trawangan se disfruta más al amanecer (con la playa desierta y el agua en calma, lisa como un espejo) o justo al atardecer, cuando el sol se pone en dirección a Bali y al monte Agung. El sol del mediodía y las llegadas de barcos entre semana son las principales aglomeraciones que conviene evitar. 4.6★ (234 reseñas). Lo que dicen los visitantes, horarios y consejos.
-quickAnswer: La franja principal de playa de Gili Trawangan se disfruta más al amanecer (con la playa desierta y el agua en calma, lisa como un espejo) o justo al atardecer, cuando el sol se pone en dirección a Bali y al monte Agung. El sol del mediodía y las llegadas de barcos entre semana son las principales aglomeraciones que conviene evitar. En la isla no circulan vehículos (ni coches ni motos), así que hay que planear ir caminando, en bicicleta o en un carro tirado por caballos (cidomo) para llegar a los tramos más tranquilos al norte y al este del puerto.
+description: La franja principal de playa de Gili Trawangan, en el lado este, se disfruta más al amanecer (con la playa desierta y el agua en calma, lisa como un espejo); para ver el atardecer en dirección a Bali y al monte Agung, hay que cruzar al lado oeste. El sol del mediodía y las llegadas de barcos entre semana son las principales aglomeraciones que conviene evitar. 4.6★ (234 reseñas). Lo que dicen los visitantes, horarios y consejos.
+quickAnswer: La franja principal de playa de Gili Trawangan, en el lado este, se disfruta más al amanecer (con la playa desierta y el agua en calma, lisa como un espejo); para ver el atardecer en dirección a Bali y al monte Agung, hay que cruzar al lado oeste. El sol del mediodía y las llegadas de barcos entre semana son las principales aglomeraciones que conviene evitar. En la isla no circulan vehículos (ni coches ni motos), así que hay que planear ir caminando, en bicicleta o en un carro tirado por caballos (cidomo) para llegar a los tramos más tranquilos al norte y al este del puerto.
 faq:
   - q: ¿Cómo llego a la playa de Gili Trawangan?
     a: 'Solo en barco: los barcos rápidos desde Bali (Padang Bai o Serangan) tardan entre 1.5 y 2 horas, o los barcos públicos desde el puerto de Bangsal, cerca de Pemenang en Lombok, tardan menos de una hora. En la isla no hay coches ni motos, así que hay que planear ir a pie, en bicicleta o en un carro cidomo desde el puerto.'
@@ -18,7 +18,7 @@ faq:
     a: 'Sí: tanto Gili Meno como Gili Air están a un corto trayecto en barco público y son una fácil excursión de un día o una escapada de una noche desde Trawangan.'
 ---
 
-Sientes la diferencia en cuanto bajas del barco: nada de motores, nada de bocinas, solo el crujido de la arena bajo los pies descalzos y el traqueteo de un carro cidomo en algún lugar detrás de ti. En Gili Trawangan no circula ningún vehículo motorizado, y ese único hecho define por completo la sensación que transmite la playa.
+Sientes la diferencia en cuanto bajas del barco: nada de motores, nada de bocinas, solo el crujido de la arena bajo los pies descalzos y el traqueteo de un carro cidomo en algún lugar detrás de ti. En Gili Trawangan no se permiten coches ni motos, y ese único hecho define por completo la sensación que transmite la playa.
 
 ## Por qué esta playa, y no cualquier Gili
 
@@ -30,7 +30,7 @@ La arena es clara y fina, y las aguas poco profundas forman un turquesa transpar
 
 No hay aeropuerto en Trawangan: se llega en barco desde Bali (Padang Bai o Serangan) o desde el puerto de Bangsal, en Lombok, cerca de Pemenang.
 
-Los barcos rápidos desde Bali tardan entre 1.5 y 2 horas aproximadamente, mientras que los barcos públicos desde Bangsal son más baratos y tardan menos de una hora. Una vez que desembarcas en el puerto, todo en la isla se hace a pie, en bicicleta o en cidomo: no hay otra opción.
+Los barcos rápidos desde Bali tardan entre 1.5 y 2 horas aproximadamente, mientras que los barcos públicos desde Bangsal son más baratos y tardan menos de una hora. Una vez que desembarcas en el puerto, todo en la isla se hace a pie, en bicicleta o en cidomo.
 
 Calcula entre 10 y 20 minutos caminando desde el puerto para llegar al tramo principal de playa cerca de Jl. Pantai Gili Trawangan.
 

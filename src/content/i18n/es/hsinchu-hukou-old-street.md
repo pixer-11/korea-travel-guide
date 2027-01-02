@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hsinchu-hukou-old-street
-srcHash: '864d540700e7'
+srcHash: '99172d667c97'
 title: 'Calle Vieja de Hukou: guía de viaje de Hsinchu (4.0★)'
 description: En el municipio de Hukou, en el condado de Hsinchu, la Calle Vieja de Hukou (湖口老街) reúne en un tramo corto casas-tienda porticadas de ladrillo rojo de principios del siglo XX. Con una valoración de 4.0★ (13,473 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En el municipio de Hukou, en el condado de Hsinchu, la Calle Vieja de Hukou (湖口老街) es un tramo corto de casas-tienda de ladrillo rojo con soportales, levantadas a principios del siglo XX. Debe su fama a los tentempiés hakka y a sus fachadas ornamentadas. Calcule entre 1–2 horas de visita. Para llegar, tome un taxi o un autobús local desde la estación de Hukou de los Ferrocarriles de Taiwán (TRA). Si busca la mayor cantidad de puestos abiertos, vaya en fin de semana; si prefiere una calle más tranquila, elija la mañana de un día laborable.
@@ -50,9 +50,9 @@ La calle vieja no está junto a la estación moderna, algo que sorprende a quien
 - **En coche o en moto:** Hukou se encuentra junto a la Autopista Nacional 1, al norte de la ciudad de Hsinchu. Los fines de semana de mucha afluencia, las calles cercanas a la calle vieja se llenan, por lo que es preferible aparcar en las afueras y entrar a pie.
 - **Desde la ciudad de Hsinchu:** muchos visitantes optan sencillamente por el taxi, que ahorra el transbordo entre tren y autobús.
 
-## Templos en los extremos del ladrillo
+## El templo junto al ladrillo
 
-Si los soportales aportan las fotografías, los templos aportan la razón de ser de la calle. El **templo Sanyuan** (三元宮) se alza junto a la calle vieja y sigue teniendo uso diario: en la sala principal suele arder incienso y los vecinos entran a rezar. A poca distancia a pie se encuentra el **templo Tianhou de Hukou** (天后宮), consagrado a Mazu.
+Si los soportales aportan las fotografías, el templo aporta la razón de ser de la calle. El **templo Sanyuan** (三元宮) se alza junto a la calle vieja y sigue teniendo uso diario: en la sala principal suele arder incienso y los vecinos entran a rezar.
 
 Un recorrido circular razonable lleva entre 1–2 horas:
 

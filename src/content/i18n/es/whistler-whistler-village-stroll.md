@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: whistler-whistler-village-stroll
-srcHash: '6a5e4ba29d10'
+srcHash: 'a9362f2a48ee'
 title: 'Whistler Village Stroll: guía de viaje'
 description: El Whistler Village Stroll es el paseo peatonal que articula todo Whistler Village. Parte de la zona de autobuses de Gateway Loop, pasa por Village Square y Mountain Square hasta llegar a Olympic Plaza y, tras cruzar el arroyo Fitzsimmons (Fitzsimmons Creek), continúa hacia el Upper Village.
 quickAnswer: El Whistler Village Stroll es el paseo peatonal que articula todo Whistler Village. Parte de la zona de autobuses de Gateway Loop, pasa por Village Square y Mountain Square hasta llegar a Olympic Plaza y, tras cruzar el arroyo Fitzsimmons, continúa hacia el Upper Village. Al tratarse de una vía pública, puede recorrerse a cualquier hora, y una vuelta completa con algunas paradas ocupa sin esfuerzo una o dos horas. A primera hora de la mañana reina la calma; al caer la tarde, las terrazas se llenan de vida.
@@ -26,7 +26,7 @@ Casi todos los visitantes lo usan solo para ir a otro sitio, ya sea la góndola,
 
 ## Cómo llegar al Stroll
 
-Desde Vancouver, el trayecto hacia el norte por la Highway 99, conocida como Sea-to-Sky Highway, dura unas dos horas en condiciones normales. Tanto los autocares como los autobuses de BC Transit en Whistler dejan a los pasajeros en el Gateway Loop, justo en el límite del pueblo. Al bajar, el Stroll queda a un minuto.
+Desde Vancouver, el trayecto hacia el norte por la Highway 99, conocida como Sea-to-Sky Highway, dura unas dos horas en condiciones normales. Los autocares dejan a los pasajeros en el Gateway Loop, y los autobuses de BC Transit en Whistler usan el Gondola Transit Exchange. Ambos están en el pueblo. Al bajar, el Stroll queda a un minuto.
 
 Si llega en coche, lo habitual para quienes no se alojan en el pueblo es aparcar en los estacionamientos públicos de día de Blackcomb Way. Las tarifas y las condiciones de pago se indican en los propios aparcamientos y en el sitio web del Resort Municipality of Whistler. Una vez aparcado, todo se hace a pie.
 

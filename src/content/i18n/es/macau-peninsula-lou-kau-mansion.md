@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: macau-peninsula-lou-kau-mansion
-srcHash: '0b25cde46c55'
+srcHash: 'b44bceba08d0'
 title: 'Mansión de Lou Kau: guía de viaje de la península de Macao (4.1★)'
 description: 'En el número 7 de la Travessa da Sé, a pocos pasos del Largo del Senado, en la península de Macao, se conserva la casa de un comerciante chino construida hacia 1889: la Mansión de Lou Kau. Con una valoración de 4.1★ (674 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.'
 quickAnswer: A pocos pasos del Largo del Senado, en la península de Macao, la Mansión de Lou Kau (Lou Kau Mansion) es la casa de un comerciante chino construida hacia 1889 que ha llegado intacta hasta hoy. Se encuentra en el número 7 de la Travessa da Sé. Abre de martes a domingo, de 10:00 a 18:00, y cierra los lunes. La visita requiere entre 30 y 45 minutos. Si va en fin de semana, procure llegar entre las 10:00 y las 11:00, ya que de 11:00 a 18:00 se concentra la mayor afluencia.
@@ -51,7 +51,7 @@ Desde allí, siga cuesta arriba las indicaciones hacia la Catedral (Sé). La man
 
 ## Un recorrido silencioso por la casa
 
-La casa se presta a la visita por libre. Primero se cruza el portal, luego el salón delantero y, a continuación, los patios uno tras otro. Pregunte en la entrada si ese día hay alguna visita guiada. Para conocer las condiciones de acceso vigentes, consulte la web oficial del Instituto Cultural de Macao o el tablón de la entrada.
+La casa se presta a la visita por libre. Primero se cruza el portal, luego el salón delantero y, a continuación, los patios uno tras otro. Los sábados, domingos y festivos hay visitas guiadas en cantonés o mandarín, para un máximo de 10 personas cada una. Para conocer las condiciones de acceso vigentes, consulte la web oficial del Instituto Cultural de Macao o el tablón de la entrada.
 
 Algunas costumbres que facilitan la visita:
 
@@ -66,7 +66,7 @@ Aquí se habla sobre todo cantonés; el portugués es lengua oficial, y en las z
 
 Los fines de semana siguen una pauta muy clara. Sábados y domingos, de 11:00 a 18:00, se vive el momento de mayor afluencia de toda la semana, es decir, todas las horas salvo la primera. Si solo puede ir en fin de semana, preséntese a las 10:00, a la hora de apertura, y tendrá los patios para usted antes de que el gentío del Largo del Senado suba por la calle.
 
-Entre semana puede ir con más calma, aunque debe tener presente que los lunes la casa cierra. El horario es el mismo de martes a domingo, de 10:00 a 18:00, así que calcule bien el tiempo y no llegue a las 17:45. A media mañana de un día laborable es una apuesta segura, y a esa hora los patios de luz reciben buena luz natural para las fotos.
+Entre semana puede ir con más calma, aunque debe tener presente que los lunes la casa cierra. El horario es el mismo de martes a domingo, de 10:00 a 18:00, pero no se permite la entrada después de las 17:30. A media mañana de un día laborable es una apuesta segura, y a esa hora los patios de luz reciben buena luz natural para las fotos.
 
 ## A la vuelta de la esquina
 
@@ -74,7 +74,7 @@ La mansión encaja bien en un paseo de media jornada por el centro histórico. T
 
 - **Catedral de Macao (Sé):** en lo alto de la misma calle, en el Largo da Sé
 - **Largo del Senado:** unos minutos cuesta abajo, con el Edificio del Leal Senado y la Santa Casa de la Misericordia
-- **Iglesia de Santo Domingo:** el templo barroco de color amarillo situado en el extremo superior de la plaza
+- **Iglesia de Santo Domingo:** el templo barroco de color amarillo situado en el extremo superior de la plaza; en 2026 estaba cerrado por obras, así que compruébelo antes de contar con entrar
 - **Ruinas de San Pablo:** a unos diez minutos a pie hacia el norte por las calles comerciales, con la Fortaleza del Monte en lo alto
 
 Un buen itinerario consiste en empezar por la Mansión de Lou Kau a las 10:00, subir hasta la Catedral y bajar después por el Largo del Senado en dirección a San Pablo. Así verá la casa del comerciante antes de las horas de mayor ajetreo del mediodía.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: macau-peninsula-walls-of-macau
-srcHash: 'fd5f41b94c9d'
+srcHash: 'e4b5ee478681'
 title: 'Murallas de Macao: guía de viaje de la península de Macao (4.2★)'
 description: 'Las Murallas de Macao (Walls of Macau) conservan un tramo de la antigua muralla del siglo XVI en la península de Macao, a pocos pasos de las Ruinas de San Pablo, dentro del Centro Histórico de Macao. 4.2★ (101 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la península de Macao, a pocos pasos de las Ruinas de San Pablo, sigue en pie un tramo de la muralla que rodeaba la ciudad en el siglo XVI. Estas Murallas de Macao (Walls of Macau) forman parte del Centro Histórico de Macao. Su material es el chunambo, una mezcla compactada de arena, tierra, piedras, paja de arroz y conchas de ostra. El recinto permanece abierto las 24 horas. Los fines de semana, la franja más tranquila va de 7am a 4pm; conviene evitar la de 6pm–11pm, cuando la zona registra más afluencia.
@@ -15,7 +15,7 @@ faq:
   - q: ¿De qué material está hecha la muralla?
     a: De chunambo, una mezcla apisonada de arena, tierra, piedras, paja de arroz y conchas de ostra. En el siglo XVI los constructores la compactaron por capas, y todavía hoy se distinguen en su superficie las franjas horizontales y los fragmentos de concha.
   - q: ¿Cuánto tiempo conviene dedicarle y qué hay cerca?
-    a: Con 10 a 20 minutos basta para ver la muralla y el vecino Templo de Na Tcha. La Fortaleza del Monte, el Museo de Macao y el Museo de Arte Sacro y Cripta quedan a pocos minutos a pie, de modo que la visita encaja sin problema en una mañana por el Centro Histórico.
+    a: Con 10 a 20 minutos basta para ver la muralla y el vecino Templo de Na Tcha, que abre de 8:00 a 17:00. La Fortaleza del Monte, el Museo de Macao y el Museo de Arte Sacro y Cripta quedan a pocos minutos a pie, de modo que la visita encaja sin problema en una mañana por el Centro Histórico.
 ---
 
 ## Una muralla de barro y conchas de ostra

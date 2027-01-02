@@ -27,7 +27,7 @@ place:
   lat: 36.554719999999996
   lng: 29.067838
   phone: +90 252 614 11 50
-  hoursOmitted: 'closing time changes with the season: 7:30 PM April to October, 5:30 PM in winter'
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - fethiye
   - hidden gem
@@ -39,7 +39,7 @@ quickAnswer: >-
   morning arrival before the afternoon tour-boat crowds thicken.
 faq:
   - q: How do you get to Gemiler Island?
-    a: By boat only — day trips and private charters leave from Ölüdeniz, Fethiye harbor, and Kaya Köyü, usually combined with swim stops in nearby bays.
+    a: By boat only — day trips and private charters leave from Ölüdeniz and Fethiye harbor, usually combined with swim stops in nearby bays.
   - q: What's the best time to visit to avoid crowds?
     a: Mid-morning, before the larger day-tour boats arrive from Ölüdeniz in early afternoon.
   - q: How long do you need on the island?
@@ -75,11 +75,11 @@ Bring water. There's no shop on the island, and the path is exposed rock and gra
 
 ## Getting there
 
-Most visitors reach Gemiler Island on a day-boat trip from Ölüdeniz, Fethiye harbor, or Kaya Köyü, often bundled with stops at nearby coves like Aquarium Bay or Cold Water Bay.
+Most visitors reach Gemiler Island on a day-boat trip from Ölüdeniz or Fethiye harbor, often bundled with stops at nearby coves like Aquarium Bay or Cold Water Bay.
 
 Private boat charters and small water taxis also run from Ölüdeniz beach in season. There's no bridge or ferry timetable. You're at the mercy of whoever's running the boat that day, so ask your captain how long you'll actually get ashore.
 
-The site is officially open every day from 8:30am, until 7:30pm from April to October and until 5:30pm in winter, though your actual window depends entirely on your boat's schedule.
+The site opens every day at 8:30am. In winter it closes at 6pm (last entry 5:30pm), and it stays open later in summer, though your actual window depends entirely on your boat's schedule.
 
 ## When to go
 

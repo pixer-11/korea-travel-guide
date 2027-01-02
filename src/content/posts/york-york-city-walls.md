@@ -61,7 +61,7 @@ updatedDate: '2027-01-02'
 
 The walkway runs level with York's chimney pots. Below you, traffic threads through stone gateways that carts once squeezed through. On one side you look over back gardens and terraced roofs. On the other, the grass bank drops away, and in spring it is covered in daffodils.
 
-The stone is pale magnesian limestone, most of it medieval. Only about half of the circuit follows the line of the fortress the Romans founded here in 71 CE. The parapet is lower than you expect. On many stretches the inner side has no barrier at all, so you walk with the city falling open beside you.
+The stone is pale magnesian limestone, most of it medieval. The Romans founded a fortress here in 71 CE, and today's walls follow the line of about half of its walls. The parapet is lower than you expect. On many stretches the inner side has no barrier at all, so you walk with the city falling open beside you.
 
 ## Reading the walls from gate to gate
 
@@ -82,7 +82,7 @@ The southwest section, around Micklegate, is quieter and broader. It passes abov
 
 ## Timing your walk
 
-The gates normally open at 8am every day except Christmas Day and close at dusk. The council starts locking them at 3:30pm from November to January, 4:30pm in February, 5:30pm in March, 7:30pm in April, 8pm in May and August, 9pm in June and July, 6pm or 7pm in September and 5pm in October, and works its way round in about an hour. Weekdays stay quiet, so any weekday slot works. Weekends are different. Try not to go up between 11am and 6pm on a Saturday or Sunday, when the single-file sections turn into slow queues.
+The gates normally open at 8am every day except Christmas Day and close at dusk. The council starts locking them between 3:30pm in midwinter and 9pm in June and July, depending on the season, and works its way round in about an hour. Weekdays stay quiet, so any weekday slot works. Weekends are different. Try not to go up between 11am and 6pm on a Saturday or Sunday, when the single-file sections turn into slow queues.
 
 An 8am weekend start gives you the Minster stretch almost to yourself. The council also closes the walls in very high winds and in icy or snowy weather, when the worn steps become slippery.
 

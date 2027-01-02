@@ -50,7 +50,7 @@ faq:
     a: "The Cantalloc aqueducts, Chauchilla Cemetery, the Palpa lines and the María Reiche Museum are all within easy reach of Nazca town and fill out a one-day visit."
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## A creature drawn in subtracted stone
@@ -96,7 +96,7 @@ If you don't want to fly, you can see the Hands and the Tree from the observatio
 
 Researchers have argued for decades about what the lines were for. Theories include astronomical calendars, ritual walking paths and appeals for water in one of the driest places on earth. For the Spider in particular, some have suggested it shows a type of spider found in the Amazon, far from this coast. Treat that as one interpretation, not a settled answer.
 
-The best context is on the ground in town. The María Reiche Museum is named for the German mathematician who spent decades mapping and protecting the lines. A planetarium talk in town also covers the astronomical theories, and both are worth an evening.
+The best context is on the ground. The María Reiche Museum, about 27 km north of Nazca town, is named for the German mathematician who spent decades mapping and protecting the lines. A planetarium talk in town also covers the astronomical theories and is worth an evening.
 
 ## Making a day of the pampa
 

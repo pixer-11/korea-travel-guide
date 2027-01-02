@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: brighton-noodles-street
-srcHash: 'b486b65e3f76'
+srcHash: '8a649d1ed39d'
 title: 'Noodles Street: dónde comer en Brighton (4.9★)'
 description: En el número 14 de London Road, en el extremo sur de la calle y cerca de The Level y de la iglesia de St Peter, Noodles Street sirve fideos a precios moderados. Con 4.9★ (290 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: En el número 14 de London Road, en Brighton, se encuentra Noodles Street, un local de fideos de precios moderados situado en el extremo sur de la calle, muy cerca de The Level y de la iglesia de St Peter. Abre todos los días de la semana de 10:30am a 10pm, de modo que resulta igual de práctico para almorzar temprano, tomar un cuenco a media tarde o cenar tarde. Aunque todavía pasa bastante desapercibido, las reseñas le otorgan de forma constante muy buenas valoraciones.
@@ -15,12 +15,12 @@ faq:
   - q: ¿Es caro?
     a: No. Es un local de fideos de precio medio. Los precios actualizados figuran en la carta expuesta en la puerta.
   - q: ¿Qué hay cerca para después de comer?
-    a: Justo enfrente están el parque The Level y su pista de skate. Subiendo un poco por London Road se llega al Open Market. Hacia el sur, a unos 10 minutos a pie, se encuentran el North Laine y el Royal Pavilion.
+    a: A un corto paseo hacia el este están el parque The Level y su pista de skate. Subiendo un poco por London Road se llega al Open Market. Hacia el sur, a unos 10 minutos a pie, se encuentran el North Laine y el Royal Pavilion.
 ---
 
 ## Cuencos de fideos en London Road
 
-Lejos del lustre del paseo marítimo y de los Lanes, London Road es la calle comercial de diario de Brighton, con tiendas de descuento, cafeterías, locales de comida para llevar y paradas de autobús. En el número 14, hacia el extremo sur, allí donde la calle desemboca en The Level y junto a la aguja de piedra de la iglesia de St Peter, se encuentra Noodles Street.
+Lejos del lustre del paseo marítimo y de los Lanes, London Road es la calle comercial de diario de Brighton, con tiendas de descuento, cafeterías, locales de comida para llevar y paradas de autobús. En el número 14, hacia el extremo sur, cerca de The Level y de la aguja de piedra de la iglesia de St Peter, se encuentra Noodles Street.
 
 Se trata de un local de fideos sin más pretensiones, que no aspira a convertirse en restaurante de peregrinación. Sus precios son moderados y, para un sitio de este tamaño, las reseñas son entusiastas. Mucha gente pasa por delante camino del centro sin siquiera fijarse en él. Por eso es todo un hallazgo si le apetece un cuenco caliente sin hacer las colas del paseo marítimo.
 
@@ -47,7 +47,7 @@ Algunas maneras de incluirlo en su día:
 - **A media tarde:** acérquese pasada la hora habitual del almuerzo, cuando le apetezca algo caliente.
 - **Por la noche:** pase después de un concierto o de una cerveza en el North Laine. Procure llegar con bastante antelación al cierre de las 10pm para que la cocina tenga tiempo de preparar su pedido.
 
-Al salir, tendrá The Level justo enfrente, con su pista de skate y su césped, ideales para dar un paseo. A poca distancia, subiendo por London Road, encontrará el Open Market, en Marshalls Row.
+Al salir, tendrá The Level a un corto paseo hacia el este, con su pista de skate y su césped, ideales para caminar un rato. A poca distancia, subiendo por London Road, encontrará el Open Market, en Marshalls Row.
 
 ## Pedir, pagar y dejar propina
 

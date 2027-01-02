@@ -58,19 +58,19 @@ tags:
   - "old quarter"
 quickAnswer: "Walls of Macau is a surviving stretch of the 16th-century city wall on the Macau Peninsula, a short walk behind the Ruins of St. Paul's and part of the Historic Centre of Macao. It's built from chunambo, a packed mix of sand, soil, rocks, rice straw and oyster shells, and it's open 24 hours. On weekends it's calmest between 7am and 4pm; avoid 6pm–11pm, when the area is busiest."
 faq:
-  - q: "Where exactly are the Walls of Macau?"
-    a: "The section is on the Macau Peninsula, next to Na Tcha Temple and just beside the Ruins of St. Paul's. Walk up the St. Paul's stairway and go around the side of the facade toward the temple. The plus code is 5GXR+36P."
-  - q: "When is the quietest time to visit?"
-    a: "On weekends it's calmest between 7am and 4pm. Try not to come from 6pm to 11pm on weekends, when the area around St. Paul's is at its busiest. The site is open 24 hours, so an early-morning visit works well."
-  - q: "How do I get there from Senado Square?"
-    a: "Walk uphill from Senado Square along Rua de São Domingos and Rua de São Paulo to the Ruins of St. Paul's. It takes roughly 10 to 15 minutes. The Light Rail doesn't serve this part of the peninsula, so most visitors arrive on foot from the square's bus stops or nearby casino shuttle drop-offs."
-  - q: "What is the wall made of?"
-    a: "It's chunambo, a rammed mix of sand, soil, rocks, rice straw and oyster shells. Builders packed it down in layers in the 1500s, and you can still see the horizontal bands and shell fragments in the surface."
-  - q: "How long should I spend there, and what's nearby?"
-    a: "Ten to 20 minutes covers the wall and the neighbouring Na Tcha Temple. Mount Fortress, the Museum of Macau and the Museum of Sacred Art and Crypt are all a few minutes' walk away, so it fits easily into a Historic Centre morning."
+  - q: Where exactly are the Walls of Macau?
+    a: The section is on the Macau Peninsula, next to Na Tcha Temple and just beside the Ruins of St. Paul's. Walk up the St. Paul's stairway and go around the side of the facade toward the temple. The plus code is 5GXR+36P.
+  - q: When is the quietest time to visit?
+    a: On weekends it's calmest between 7am and 4pm. Try not to come from 6pm to 11pm on weekends, when the area around St. Paul's is at its busiest. The site is open 24 hours, so an early-morning visit works well.
+  - q: How do I get there from Senado Square?
+    a: Walk uphill from Senado Square along Rua de São Domingos and Rua de São Paulo to the Ruins of St. Paul's. It takes roughly 10 to 15 minutes. The Light Rail doesn't serve this part of the peninsula, so most visitors arrive on foot from the square's bus stops or nearby casino shuttle drop-offs.
+  - q: What is the wall made of?
+    a: It's chunambo, a rammed mix of sand, soil, rocks, rice straw and oyster shells. Builders packed it down in layers in the 1500s, and you can still see the horizontal bands and shell fragments in the surface.
+  - q: How long should I spend there, and what's nearby?
+    a: Ten to 20 minutes covers the wall and the neighbouring Na Tcha Temple, which is open 8am to 5pm. Mount Fortress, the Museum of Macau and the Museum of Sacred Art and Crypt are all a few minutes' walk away, so it fits easily into a Historic Centre morning.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## A wall made of mud and oyster shell

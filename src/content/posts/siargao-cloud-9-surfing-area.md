@@ -46,20 +46,20 @@ place:
 tags:
   - siargao
   - top attraction
-quickAnswer: Cloud 9 is Siargao's signature reef break, just outside General Luna, famous for its hollow barrels and the iconic wooden boardwalk jutting into the Pacific. Non-surfers come for sunrise and sunset from the viewing tower, while surfers of every level can rent boards or book an instructor right on the beach. It's well-known and busy, so aim for early morning (before 8am) to see it at its best.
+quickAnswer: Cloud 9 is Siargao's signature reef break, just outside General Luna, famous for its hollow barrels and the iconic wooden boardwalk jutting into the Pacific. Non-surfers come for sunrise and sunset on the boardwalk, while surfers of every level can rent boards or book an instructor right on the beach. It's well-known and busy, so aim for early morning (before 8am) to see it at its best.
 faq:
   - q: How do I get to Cloud 9 from the airport?
     a: Fly into Sayak Airport (IAO), then take a van, tricycle, or habal-habal about 40–50 minutes to General Luna. From there it's a further 10–15 minutes by tricycle or a 20-minute bike ride to the Cloud 9 boardwalk.
   - q: Is Cloud 9 suitable for beginner surfers?
     a: The main reef break is fast and shallow, better suited to intermediate and advanced surfers. Beginners can rent boards and book instructors right at the beach, who typically take new surfers to gentler nearby breaks like Jacking Horse or Quicksilver.
   - q: When is the best time to visit to avoid crowds?
-    a: Go before 8am or in the late afternoon near sunset. These are the quietest windows for both the boardwalk viewing tower and the water itself.
+    a: Go before 8am. The afternoon up to sunset is the busiest part of the day, both on the boardwalk and in the water.
   - q: What's the best season for surfing at Cloud 9?
     a: August to November brings the biggest, most consistent swells and the best surfing, though it's also the busiest period. March to June offers smaller, calmer waves better suited to less experienced surfers.
   - q: Do I need to book a surf lesson in advance?
     a: Not usually. Equipment rental stalls and instructors are available right at the beach access near the boardwalk, and lessons are typically arranged and paid for in cash on the spot.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -76,7 +76,7 @@ The address itself points to a specific stretch of coastline (R578+F36) in Gener
 
 ## What to see and do
 
-The boardwalk and viewing tower are the free, obvious first stop, climb up for a wide-angle view of the reef, the lineup of surfers waiting for sets, and, at the right hour, a sky that turns from pink to orange over the water. For surfing itself, Cloud 9's reef break is genuinely advanced: shallow coral, a fast takeoff, and a wave that rewards experience.
+The boardwalk and viewing tower are the obvious first stop, with a wide-angle view of the reef, the lineup of surfers waiting for sets, and, at the right hour, a sky that turns from pink to orange over the water. A small entrance fee may be charged at the boardwalk. For surfing itself, Cloud 9's reef break is genuinely advanced: shallow coral, a fast takeoff, and a wave that rewards experience.
 
 Beginners aren't shut out, though, several surf schools and equipment-rental stalls line the beach access near the boardwalk, offering board rentals and instructors who'll paddle you into softer, more forgiving sections nearby or arrange a boat out to gentler breaks like Quicksilver or Jacking Horse for those still building confidence. Around the base of the tower, small cafés and juice stands cluster, useful for refueling between sessions with fresh buko juice or a simple rice-and-egg breakfast while you dry off.
 

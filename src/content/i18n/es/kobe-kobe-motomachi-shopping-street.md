@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kobe-kobe-motomachi-shopping-street
-srcHash: '4fa32dfb15d6'
+srcHash: 'c5ec2c0312f2'
 title: 'Calle comercial Motomachi de Kobe: guía de viaje (4.0★)'
 description: 'En el distrito de Chuo, en Kobe, la calle comercial Motomachi es una larga galería cubierta que avanza hacia el oeste desde la estación de Motomachi (JR y Hanshin) en dirección a la estación de Kobe, con el barrio chino de Nankinmachi a una sola manzana al sur. 4.0★ (1,222 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el distrito de Chuo, en Kobe, la calle comercial Motomachi es una larga galería cubierta que parte de la estación de Motomachi (JR y Hanshin) y avanza hacia el oeste en dirección a la estación de Kobe. A una sola manzana al sur se encuentra el barrio chino de Nankinmachi. La calle está abierta a todas horas, aunque cada tienda fija su propio horario. Lo ideal es recorrerla de día, dedicarle entre 1 y 2 horas y combinar la visita con el barrio chino o con el puerto.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué hay en los alrededores?
     a: Nankinmachi (el barrio chino) se encuentra justo al sur de las manzanas orientales. Más al sur, en el paseo marítimo, están el Parque Meriken y la Torre del Puerto de Kobe. Al este quedan el Antiguo Asentamiento Extranjero y Sannomiya, y Harborland está cerca del extremo occidental.
   - q: ¿Se puede comprar libre de impuestos?
-    a: Muchas de las tiendas grandes y farmacias de la calle ofrecen compras libres de impuestos a los visitantes. Es necesario presentar el pasaporte físico en la caja.
+    a: Muchas de las tiendas grandes y farmacias de la calle ofrecen compras libres de impuestos a los visitantes. Se paga el precio con impuestos y después se recupera el impuesto tras un control aduanero al salir de Japón. Es necesario presentar el pasaporte físico en la caja.
 ---
 
 ## Un techo sobre doce manzanas
@@ -58,7 +58,7 @@ Lo normal es que la mayoría baje la persiana al caer la tarde, de modo que, si 
 La galería es una calle comercial en plena actividad, y algunas costumbres hacen el paseo más agradable.
 
 - **Comer mientras se camina:** en Japón, por lo general, no está bien visto. Si se compra algo para picar en un mostrador, lo apropiado es comerlo junto a la tienda.
-- **Compras libres de impuestos:** muchas tiendas grandes y farmacias ofrecen a los visitantes esta opción en la propia caja. Es imprescindible llevar el pasaporte físico, porque una foto no sirve.
+- **Compras libres de impuestos:** muchas tiendas grandes y farmacias ofrecen esta opción a los visitantes. En la caja se paga con impuestos y después se recupera el impuesto tras un control aduanero al salir de Japón. Es imprescindible llevar el pasaporte físico, porque una foto no sirve.
 - **Formas de pago:** en muchos comercios se aceptan tarjetas y tarjetas de transporte IC como la ICOCA. Algunas tiendas familiares pequeñas y mostradores más antiguos siguen prefiriendo el efectivo.
 - **Bicicletas:** los vecinos atraviesan la galería en bicicleta, y a menudo hay carteles que piden bajarse de ella y llevarla a pie. Conviene circular por la izquierda y dejar espacio al detenerse ante un escaparate.
 - **Bolsas:** los dependientes suelen envolver las compras con mucho esmero. Quien prefiera prescindir del envoltorio puede decir «fukuro wa daijōbu desu» («no necesito bolsa»), una frase que se entiende sin problema.

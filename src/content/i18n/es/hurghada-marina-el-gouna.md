@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: hurghada-marina-el-gouna
-srcHash: '81f7a19c25dd'
+srcHash: 'be25b71b9df0'
 title: 'Marina El Gouna: guía de viaje de Hurghada (4.7★)'
-description: En El Gouna, la ciudad turística de lagunas situada en la costa del mar Rojo al norte de Hurghada, el puerto deportivo es el lugar por excelencia para comer, pasear y embarcarse en excursiones en barco. Con 4.7★ (1,544 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: 'En El Gouna, la ciudad turística de lagunas situada en la costa del mar Rojo al norte de Hurghada, el puerto deportivo es el lugar por excelencia para comer, pasear y embarcarse en excursiones en barco. Calcule una velada de dos a tres horas. Lo ideal es llegar antes de la puesta de sol: así podrá recorrer el muelle con luz natural y quedarse después a cenar junto a los barcos amarrados.'
+description: En El Gouna, la ciudad turística de lagunas situada en la costa del mar Rojo al norte de Hurghada, Marina El Gouna es un puerto deportivo muy popular para comer, pasear y embarcarse en excursiones en barco. Con 4.7★ (1,544 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
+quickAnswer: 'En El Gouna, la ciudad turística de lagunas situada en la costa del mar Rojo al norte de Hurghada, Marina El Gouna es un puerto deportivo muy popular para comer, pasear y embarcarse en excursiones en barco. Calcule una velada de dos a tres horas. Lo ideal es llegar antes de la puesta de sol: así podrá recorrer el muelle con luz natural y quedarse después a cenar junto a los barcos amarrados.'
 faq:
   - q: ¿A qué distancia está Marina El Gouna de Hurghada?
     a: El Gouna se encuentra a unos 20–25 km al norte de Hurghada por la carretera de la costa; en taxi se suele tardar una media hora. La distancia desde el Aeropuerto Internacional de Hurghada es similar.
@@ -22,7 +22,7 @@ faq:
 
 Mire hacia donde mire, solo verá cascos y mástiles. Marina El Gouna ocupa un extremo de El Gouna, una ciudad turística planificada de la costa del mar Rojo que se extiende en torno a una red de lagunas artificiales, a pocos minutos en coche al norte del centro de Hurghada.
 
-El puerto forma un anillo de aguas resguardadas, bordeado de amarres. Veleros y cruceros a motor atracan de popa a lo largo de muelles de piedra clara. Tras ellos se suceden sin interrupción restaurantes, cafés y bares que sacan sus mesas hasta el borde del agua. Los edificios son bajos y lucen los mismos tonos cálidos de arena y ocre que se repiten por toda la ciudad.
+El puerto forma un anillo de aguas resguardadas, bordeado de amarres. El Gouna tiene más de un puerto deportivo, entre ellos Abu Tig, Fanadir y Abydos, así que indique el nombre al conductor. Veleros y cruceros a motor atracan de popa a lo largo de muelles de piedra clara. Tras ellos se suceden sin interrupción restaurantes, cafés y bares que sacan sus mesas hasta el borde del agua. Los edificios son bajos y lucen los mismos tonos cálidos de arena y ocre que se repiten por toda la ciudad.
 
 No se trata de un rincón secreto, sino de un lugar muy conocido. Las reseñas son excelentes de forma constante, y para muchos de quienes se alojan en Hurghada es, sencillamente, el motivo para desplazarse hacia el norte.
 

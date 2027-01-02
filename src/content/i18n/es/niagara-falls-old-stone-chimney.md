@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: niagara-falls-old-stone-chimney
-srcHash: 'fb8b601b3cda'
+srcHash: '67029cff4f84'
 title: 'Old Stone Chimney: guía de viaje de las cataratas del Niágara (4.3★)'
 description: 'La Old Stone Chimney se encuentra en Niagara Falls (Nueva York), en la orilla estadounidense del río, así que, si se aloja en Niagara Falls (Canadá), cruce el Rainbow Bridge con el pasaporte u otro documento admitido para entrar en Estados Unidos. 4.3★ (240 reseñas): opiniones de los visitantes, horario y consejos.'
 quickAnswer: La Old Stone Chimney se encuentra en Niagara Falls (Nueva York), en la orilla estadounidense del río, así que, si se aloja en Niagara Falls (Canadá), cruce el Rainbow Bridge con el pasaporte u otro documento admitido para entrar en Estados Unidos. Es un monumento al aire libre que puede ver a cualquier hora. Basta con dedicarle entre 15 y 20 minutos. Lo ideal es ir de día para poder leer la placa y completar la visita con el Niagara Falls State Park.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Unos 10–20 minutos. Se trata de una sola chimenea exenta con su placa, de modo que vale la pena combinarla con el Niagara Falls State Park o con el Old Fort Niagara.
   - q: ¿Por qué es importante?
-    a: Suele considerarse la estructura en pie más antigua del oeste del estado de Nueva York. Los franceses la levantaron hacia 1750 junto a la ruta de porteo que rodeaba las cataratas. Resistió el incendio de 1759, quedó integrada después en una casa de la época británica vinculada a John Stedman y en el siglo XX se trasladó dos veces.
+    a: Cabe considerarla la segunda estructura más antigua de la región de los Grandes Lagos, después del French Castle de Old Fort Niagara. Los franceses la levantaron hacia 1750 junto a la ruta de porteo que rodeaba las cataratas. Resistió el incendio de 1759, quedó integrada después en una casa de la época británica vinculada a John Stedman y se ha trasladado tres veces, en 1902, 1942 y 2015.
   - q: ¿Qué más hay cerca?
     a: El Niagara Falls State Park, con Prospect Point y Goat Island, queda a pocos minutos en coche. El Old Fort Niagara, en Youngstown, está a una media hora hacia el norte siguiendo el río.
 ---
@@ -22,13 +22,13 @@ faq:
 
 Aquí no hay ningún edificio: solo queda la chimenea. Es una columna de piedra tosca que se alza en solitario, a cielo abierto, en la orilla neoyorquina del río Niágara, con la boca de un hogar en la base. No tiene techo ni paredes, y tampoco taquilla. Lo que sí encontrará es una placa histórica y unos minutos de una tranquilidad que las multitudes de las cataratas no conocen.
 
-Suele considerarse la estructura en pie más antigua del oeste del estado de Nueva York. La construyeron los franceses hacia 1750, cuando por este tramo de la ribera pasaba la ruta de porteo por la que se transportaban las mercancías para sortear las cataratas. La mayoría de quienes vienen a ver las Horseshoe Falls ni siquiera sabe que existe, y por eso sigue siendo un lugar tan tranquilo.
+Cabe considerarla la segunda estructura más antigua de la región de los Grandes Lagos, después del French Castle de Old Fort Niagara. La construyeron los franceses hacia 1750, cuando por este tramo de la ribera pasaba la ruta de porteo por la que se transportaban las mercancías para sortear las cataratas. La mayoría de quienes vienen a ver las Horseshoe Falls ni siquiera sabe que existe, y por eso sigue siendo un lugar tan tranquilo.
 
 ## Todo lo que ha resistido
 
-Esta piedra ha sobrevivido a varios imperios. Los franceses la vincularon a los puestos que protegían el porteo, y en 1759, cuando los británicos se hicieron con la región durante la guerra franco-india, ellos mismos los quemaron. La chimenea se mantuvo en pie a pesar del fuego.
+Esta piedra ha sobrevivido a varios imperios. Los franceses la vincularon a los puestos que protegían el porteo. Esos puestos ardieron en 1759, durante la guerra franco-india, cuando los británicos se hicieron con la región. La chimenea se mantuvo en pie a pesar del fuego.
 
-Más tarde los británicos levantaron a su alrededor una casa nueva, asociada a John Stedman, encargado del porteo bajo dominio británico. Con el tiempo la casa desapareció, pero la chimenea siguió allí. En el siglo XX se trasladó dos veces para dejar sitio a la industria que creció junto al río gracias a la energía hidroeléctrica barata. Por eso no ocupa su emplazamiento original, aunque la mampostería es la auténtica.
+Más tarde los británicos levantaron a su alrededor una casa nueva, asociada a John Stedman, encargado del porteo bajo dominio británico. Con el tiempo la casa desapareció, pero la chimenea siguió allí. Se ha trasladado tres veces, en 1902, 1942 y 2015; las dos primeras, mientras la industria crecía junto al río gracias a la energía hidroeléctrica barata. Por eso no ocupa su emplazamiento original, aunque la mampostería es la auténtica.
 
 ## De cerca
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: quebec-city-fairmont-le-chateau-frontenac
-srcHash: 'c1d8f3f7631a'
+srcHash: 'a4dacd19b2e1'
 title: 'Fairmont Le Château Frontenac: guía de viaje de la ciudad de Quebec'
 description: En el Viejo Quebec, al borde del acantilado de la Alta Ciudad, se alza el Fairmont Le Château Frontenac, en el 1 Rue des Carrières, junto a la Place d'Armes y la terraza Dufferin. Con 4.7★ (27,751 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: El Fairmont Le Château Frontenac corona el acantilado de la Alta Ciudad (Haute-Ville), en pleno Viejo Quebec. Se encuentra en el 1 Rue des Carrières, junto a la Place d'Armes y la terraza Dufferin. Aunque no se aloje en él, puede pasear por la terraza, recorrer las zonas comunes y comer en sus restaurantes. Las mejores fotos se consiguen desde la Baja Ciudad (Basse-Ville) o a bordo del ferri Québec–Lévis. Calcule entre una y dos horas de visita y llegue temprano por la mañana si quiere disfrutar de la terraza antes que los grupos organizados.
@@ -33,7 +33,7 @@ El castillo se aprecia mejor desde fuera. Merece la pena caminar hasta estos mir
 - **Terraza Dufferin:** este amplio paseo de tablones se extiende a los pies del hotel, con el río abajo y los torreones justo encima de su cabeza.
 - **Rue du Petit-Champlain, en la Baja Ciudad:** si levanta la vista desde sus estrechas callejuelas, verá el hotel ocupando toda la cima del acantilado.
 - **Ferri Québec–Lévis:** en la breve travesía se contempla el perfil completo de la ciudad, con el castillo coronando el antiguo recinto amurallado.
-- **Paseo de los Gobernadores (Promenade des Gouverneurs):** desde esta escalera, que bordea el acantilado en dirección a las Llanuras de Abraham, se obtiene una vista del hotel a lo largo de la pared rocosa.
+- **Paseo de los Gobernadores (Promenade des Gouverneurs):** desde esta escalera, que bordea el acantilado en dirección a las Llanuras de Abraham, se obtiene una vista del hotel a lo largo de la pared rocosa. En invierno está cerrada.
 
 ## Entrar sin ser huésped
 
@@ -66,6 +66,6 @@ A pocos minutos a pie encontrará varios lugares de interés:
 - **Sitio Histórico Nacional de los Fuertes y Castillos de Saint-Louis:** bajo el entarimado de la terraza Dufferin se conservan los restos excavados de las antiguas residencias de los gobernadores.
 - **Rue du Trésor:** en este estrecho callejón los artistas cuelgan sus grabados.
 - **Basílica-Catedral de Notre-Dame de Québec:** se llega con un breve paseo subiendo por la Rue de Buade.
-- **La Ciudadela y las Llanuras de Abraham:** se accede a ellas por el Paseo de los Gobernadores.
+- **La Ciudadela y las Llanuras de Abraham:** se accede a ellas por el Paseo de los Gobernadores, excepto en invierno.
 
 En conjunto, forman un recorrido circular sencillo de media jornada, con el castillo como eje.

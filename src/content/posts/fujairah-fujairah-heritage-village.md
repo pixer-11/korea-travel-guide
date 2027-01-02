@@ -43,7 +43,7 @@ faq:
     a: Modest clothing that covers your shoulders and knees, plus a hat and sunscreen. Bring water, as there is little shade between the exhibits.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Palm fronds against the Hajar
@@ -96,7 +96,7 @@ Leave the drone in the car. The site sits close to official and heritage buildin
 
 An hour covers the village comfortably. The real value is in what is around it. Several of Fujairah's main heritage sights are close together, so the village works best as the first stop of a loop.
 
-- **Fujairah Fort**, one of the oldest forts in the UAE, is a short drive away. Its pale towers stand among old date palms.
+- **Fujairah Fort**, one of the oldest forts in the UAE, is close by. Its pale towers stand among old date palms.
 - **Fujairah Museum** adds the archaeology, with finds from sites around the emirate.
 - **Ain Al Madhab Gardens** sits nearby on the foothills and is known for its mineral springs.
 

@@ -89,7 +89,7 @@ The site closes at 4pm and lets the last visitors in at 3pm, so don't plan a lat
 
 ## Ticket office, guards and the bazaar lane
 
-The ticket office is at the entrance, and current prices are posted there and on the official Egyptian antiquities website. Some Egyptian sites now take cards at the window, but not every one does. Carry some Egyptian pounds as a backup, plus small notes for tips.
+The ticket office is at the entrance, and current prices are posted there and on the official Egyptian antiquities website. Carry a bank card, because cash may be refused at the ticket window, and small Egyptian pound notes for tips.
 
 A few things to expect once you're inside:
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lake-tekapo-lake-tekapo
-srcHash: '872f2a7aa9cc'
+srcHash: '0f1e0a7d5905'
 title: 'Lago Tekapo: guía de viaje (4.8★)'
 description: Junto al pueblo de Tekapo, en la cuenca de Mackenzie (Nueva Zelanda), se extiende el lago Tekapo, alimentado por glaciares y a unas tres horas en coche de Christchurch por la State Highway 8. Con una valoración de 4.8★ (350 reseñas), recogemos aquí las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: 'El lago Tekapo, de origen glaciar, se encuentra junto al pueblo del mismo nombre, en la cuenca de Mackenzie (Nueva Zelanda), a unas tres horas en coche de Christchurch por la State Highway 8. Por la mañana el agua luce su turquesa más nítido, y es también el mejor momento para visitar la iglesia de piedra del Buen Pastor (Church of the Good Shepherd). Conviene, además, pasar allí la noche: el lago forma parte de la Reserva Internacional de Cielo Oscuro Aoraki Mackenzie, y el verdadero espectáculo son las estrellas.'
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega al lago Tekapo?
     a: En coche, por la State Highway 8. Desde Christchurch se tarda unas tres horas pasando por Geraldine y Fairlie, y desde Queenstown, más o menos lo mismo por Cromwell y Twizel. Los autocares que cubren la ruta entre Christchurch y Queenstown también paran en el pueblo de Tekapo.
   - q: ¿Por qué el lago Tekapo es tan azul?
-    a: Su color se debe a la harina de roca glaciar, formada por partículas finísimas que los glaciares arrancan de los Alpes del Sur y que los ríos Godley y Macauley transportan hasta el lago. Estas partículas dispersan la luz del sol, por lo que el turquesa alcanza su máxima intensidad en los días claros y soleados.
+    a: Su color se debe a la harina de roca glaciar, formada por partículas finísimas que los glaciares arrancan de los Alpes del Sur y que los ríos Godley y Macaulay transportan hasta el lago. Estas partículas dispersan la luz del sol, por lo que el turquesa alcanza su máxima intensidad en los días claros y soleados.
   - q: ¿Cuál es la mejor época para ver los lupinos?
     a: Los lupinos suelen florecer entre noviembre y diciembre, aproximadamente. Es la temporada más fotografiada y también la más concurrida, así que no se salga de los caminos y evite pisar las plantas.
   - q: ¿Es el lago Tekapo un buen lugar para observar las estrellas?
@@ -20,9 +20,9 @@ faq:
 
 ## Aguas de azul lechoso entre colinas pardas
 
-Por mucho que se haya visto en fotos, el color sorprende. El turquesa pálido y casi calcáreo del lago Tekapo parece fuera de lugar entre las colinas de pasto leonado que lo rodean. Ese tono se debe a la llamada harina de roca: los glaciares desgastan los Alpes del Sur y arrancan partículas finísimas que los ríos Godley y Macauley arrastran hasta el lago, donde quedan en suspensión.
+Por mucho que se haya visto en fotos, el color sorprende. El turquesa pálido y casi calcáreo del lago Tekapo parece fuera de lugar entre las colinas de pasto leonado que lo rodean. Ese tono se debe a la llamada harina de roca: los glaciares desgastan los Alpes del Sur y arrancan partículas finísimas que los ríos Godley y Macaulay arrastran hasta el lago, donde quedan en suspensión.
 
-Al chocar con esas partículas, la luz del sol se refleja. Por eso el lago brilla con más intensidad cuando el sol está alto y se vuelve gris pizarra si el cielo se cubre. En los días despejados, desde la orilla del pueblo se divisa al fondo del lago la nieve de la divisoria principal. Se puede acceder a la zona a cualquier hora, aunque el color solo se aprecia realmente con luz de día.
+Al chocar con esas partículas, la luz del sol se refleja. Por eso el lago brilla con más intensidad cuando el sol está alto y se vuelve gris pizarra si el cielo se cubre. En los días despejados, desde la orilla del pueblo se divisa al fondo del lago la nieve de la divisoria principal. Se puede acceder a la orilla a cualquier hora, aunque el color solo se aprecia realmente con luz de día.
 
 ## Cómo llegar a Tekapo
 
@@ -38,7 +38,7 @@ Es recomendable llenar el depósito y hacer la compra en el pueblo, ya que la cu
 
 Sobre un saliente rocoso, justo al este del puente del desagüe del lago, se alza la iglesia del Buen Pastor. Se construyó en 1935 con piedra de la zona, y la ventana situada tras el altar enmarca el lago y las montañas, de modo que el paisaje hace las veces de retablo. A pocos pasos, una estatua de bronce de un collie rinde homenaje a los perros pastores, sin los cuales no habría sido posible la ganadería de alta montaña en Mackenzie.
 
-Como ambos monumentos están muy cerca de la carretera principal, casi todos los autocares hacen aquí su primera parada. Basta con alejarse unos cientos de metros por la orilla, en cualquier dirección, para disfrutar de la playa de grava con mucha más tranquilidad. El horario de apertura del interior de la iglesia varía, así que conviene consultarlo en el lugar antes de organizar la visita.
+Como ambos monumentos están muy cerca de la carretera principal, casi todos los autocares hacen aquí su primera parada. Basta con alejarse unos cientos de metros por la orilla, en cualquier dirección, para disfrutar de la playa de grava con mucha más tranquilidad. El recinto vallado de la iglesia abre de 9:00 a 20:00 durante el horario de verano y de 9:00 a 17:00 en invierno, y no se puede acceder de noche. La iglesia en sí solo abre durante un horario limitado.
 
 ## Observación de estrellas en la Reserva de Cielo Oscuro de Tekapo
 

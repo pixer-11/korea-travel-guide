@@ -57,7 +57,7 @@ tags:
 quickAnswer: Stanley Market is a warren of narrow covered lanes on Hong Kong's south side, packed with stalls selling clothing, silk, souvenirs and knock-off designer goods. It's calmest right at 10am on any day. On weekends, avoid the crush between 12pm and 5pm. Give it an hour or two, then wander down to Stanley's waterfront for the real payoff.
 faq:
   - q: How do I get to Stanley Market from Central?
-    a: Take bus 6, 6X, 6A or 260 from the Exchange Square bus terminus in Central. The ride takes about 25–30 minutes and drops you right near Stanley New Street.
+    a: Take bus 6, 6X or 260 from the Exchange Square bus terminus in Central. The ride takes about 25–30 minutes and drops you right near Stanley New Street.
   - q: When is the quietest time to visit?
     a: Right at 10am on any day of the week, or after 6pm on a weekday. Avoid weekends between 12pm and 5pm, when tour groups and day-trippers pack the lanes.
   - q: How long should I spend at the market?
@@ -68,7 +68,7 @@ faq:
     a: Stanley's waterfront promenade, the relocated colonial-era Murray House with its harbour-view restaurants, and the seaside Tin Hau Temple are all a short walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## Why Stanley Market is worth the trip
 
@@ -82,8 +82,8 @@ Stanley sits on the south side of Hong Kong Island, and there's no MTR station d
 
 The easiest route is bus:
 
-- From Central (Exchange Square bus terminus), take bus 6, 6X, 6A or 260
-- From Causeway Bay, bus 73 also runs
+- From Central (Exchange Square bus terminus), take bus 6, 6X or 260
+- From Causeway Bay, take green minibus 40 to Stanley Village
 - A taxi from Central takes roughly 25–30 minutes depending on traffic
 
 The market itself runs along Stanley New Street, just steps from where the buses drop you.

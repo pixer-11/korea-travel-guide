@@ -67,7 +67,7 @@ It's not a manicured museum-piece fort; much of its appeal is that it still look
 
 Fujairah Fort is located in Al Sharyah, right beside the Fujairah Museum (plus code 48QP+FRQ). It's a short drive from Fujairah city center. Most visitors arrive by taxi or hire car, since the UAE's East Coast emirates don't have a metro system. There's usually informal parking near the museum and Heritage Village at the base of the hill.
 
-If you're coming from Dubai or Sharjah, the drive over the Hajar Mountains via the E99 or E84 highway takes roughly 1.5 to 2 hours, and the fort is an easy add-on to a day trip that also covers Al Bidyah Mosque or Fujairah's beaches.
+If you're coming from Dubai or Sharjah, the drive over the Hajar Mountains via the E84 highway takes roughly 1.5 to 2 hours, and the fort is an easy add-on to a day trip that also covers Al Bidyah Mosque or Fujairah's beaches.
 
 ## What to see
 

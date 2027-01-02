@@ -1,10 +1,6 @@
 ---
 title: 'Alcazaba: Malaga Travel Guide'
-description: >-
-  Go right at opening (usually 9am), or in the last hour on a weekday, to dodge
-  the cruise-ship crowds. The Alcazaba is Málaga's best-preserved Moorish
-  fortress, perched over C/ Alcazabilla with sea views, horseshoe arches, and
-  terraced gardens dripping with bougainvillea.
+description: Go right at opening (9am), or on a weekday shortly before last entry, to dodge the cruise-ship crowds. The Alcazaba is Málaga's best-preserved Moorish fortress, perched over C/ Alcazabilla with sea views, horseshoe arches, and terraced gardens dripping with bougainvillea.
 country: Spain
 region: Malaga
 category: attraction
@@ -24,22 +20,13 @@ gallery:
 place:
   id: ChIJxSK7oOr3cg0RZ7K4v2udaYQ
   name: Alcazaba
-  address: 'C/ Alcazabilla, 2, Distrito Centro, 29012 Málaga, Spain'
+  address: C/ Alcazabilla, 2, Distrito Centro, 29012 Málaga, Spain
   rating: 4.6
   userRatingsTotal: 42412
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=9541330371664720487&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=9541330371664720487&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 36.7211348
   lng: -4.4158666
-  openingHours:
-    - 'Monday: 9:00 AM – 8:00 PM'
-    - 'Tuesday: 9:00 AM – 8:00 PM'
-    - 'Wednesday: 9:00 AM – 8:00 PM'
-    - 'Thursday: 9:00 AM – 8:00 PM'
-    - 'Friday: 9:00 AM – 8:00 PM'
-    - 'Saturday: 9:00 AM – 8:00 PM'
-    - 'Sunday: 9:00 AM – 8:00 PM'
   busyness:
     updated: '2026-12-28'
     weekdayQuiet:
@@ -57,44 +44,25 @@ place:
       - 16
       - 17
     venueId: ven_51596164753276344b375a5230676333724f6f374b53784a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - malaga
   - top attraction
-quickAnswer: >-
-  Go right at opening (usually 9am), or in the last hour on a weekday, to dodge
-  the cruise-ship crowds. The Alcazaba is Málaga's best-preserved Moorish
-  fortress, perched over C/ Alcazabilla with sea views, horseshoe arches, and
-  terraced gardens dripping with bougainvillea. Budget 60-90 minutes, wear
-  grippy shoes for the worn stone ramps, and combine it with the Roman theatre
-  at its foot and the Gibralfaro castle above.
+quickAnswer: Go right at opening (9am), or on a weekday shortly before last entry, to dodge the cruise-ship crowds. The Alcazaba is Málaga's best-preserved Moorish fortress, perched over C/ Alcazabilla with sea views, horseshoe arches, and terraced gardens dripping with bougainvillea. Budget 60-90 minutes, wear grippy shoes for the worn stone ramps, and combine it with the Roman theatre at its foot and the Gibralfaro castle above.
 faq:
   - q: How long should I spend at the Alcazaba?
-    a: >-
-      Plan on 60-90 minutes to walk the full circuit of courtyards, gardens, and
-      upper terraces; less if you're only after the view and main photo spots.
+    a: Plan on 60-90 minutes to walk the full circuit of courtyards, gardens, and upper terraces; less if you're only after the view and main photo spots.
   - q: What's the quietest time to visit?
-    a: >-
-      Right at opening (typically 9am) or, on a weekday, in the final hour
-      before closing, since it's a very popular, heavily visited site that fills
-      up with tour and cruise groups by mid-morning.
+    a: Right at opening (9am) or, on a weekday, shortly before last entry (5pm from November to March, 7pm from April to October), since it's a very popular, heavily visited site that fills up with tour and cruise groups by mid-morning.
   - q: How do I get to the Alcazaba?
-    a: >-
-      It's on C/ Alcazabilla, 2, in central Málaga, a 5-minute walk from the
-      Cathedral and right next to the Roman theatre — an easy walk from most
-      old-town hotels, or a short taxi from the train station or cruise port.
+    a: It's on C/ Alcazabilla, 2, in central Málaga, a 5-minute walk from the Cathedral and right next to the Roman theatre — an easy walk from most old-town hotels, or a short taxi from the train station or cruise port.
   - q: Should I visit the Alcazaba and Gibralfaro castle together?
-    a: >-
-      Yes, they're connected by a walkway on the same hill, and a combined
-      ticket is often available. Together they make a half-day outing; budget
-      extra time for the steeper Gibralfaro climb.
+    a: Yes, they share a hill and were once linked by a walled passage, and a combined ticket covers both. Together they make a half-day outing; budget extra time for the steeper Gibralfaro climb.
   - q: Is the Alcazaba easy to walk around?
-    a: >-
-      It's manageable but not flat. Expect ramps and shallow steps rather than a
-      single staircase, and wear shoes with good grip since the old stone can be
-      slick, especially after rain.
+    a: It's manageable but not flat. Expect ramps and shallow steps rather than a single staircase, and wear shoes with good grip since the old stone can be slick, especially after rain.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -111,22 +79,22 @@ Climb through the upper enclosure and the Mediterranean opens up in full: the ha
 
 ## Getting there
 
-The entrance sits on C/ Alcazabilla, 2, in Málaga's Distrito Centro, a five-minute walk from the Cathedral and right beside the Roman theatre. If you're coming from the cruise port or Málaga-María Zambrano train station, it's a 15-20 minute walk through the old town, or a short taxi ride. There's no dedicated metro stop this central. The historic core is compact enough that most visitors simply walk in from wherever they're staying.
+The entrance sits on C/ Alcazabilla, 2, in Málaga's Distrito Centro, a five-minute walk from the Cathedral and right beside the Roman theatre. If you're coming from the cruise port or Málaga-María Zambrano train station, it's a 15-20 minute walk through the old town, or a short taxi ride. Málaga's metro reaches the centre too, at Atarazanas station. The historic core is compact enough that most visitors simply walk in from wherever they're staying.
 
 Look for the ticket booth near the theatre; the climb itself is a series of ramps and shallow steps rather than a single staircase, so budget more time than the modest hilltop distance suggests.
 
 ## When to go
 
-Because this is a very popular, heavily trafficked sight, timing your visit matters more than almost anything else. Arrive at opening, usually around 9am, before tour groups and cruise excursions fill the ramps, or come on a weekday in the final hour before closing, when the light turns gold on the walls and the crowds have thinned. Midday in July and August is brutal, there's little shade on the upper paths, so if you're visiting in summer, mornings are non-negotiable. Spring and autumn afternoons are more forgiving.
+Because this is a very popular, heavily trafficked sight, timing your visit matters more than almost anything else. Arrive at opening (9am), before tour groups and cruise excursions fill the ramps, or come on a weekday shortly before last entry, an hour before closing, when the light turns gold on the walls and the crowds have thinned. Midday in July and August is brutal, there's little shade on the upper paths, so if you're visiting in summer, mornings are non-negotiable. Spring and autumn afternoons are more forgiving.
 
 ## Pairing it with the rest of the hill
 
-The Alcazaba connects, via a covered walkway, to the Gibralfaro castle further up the same hill, a steeper, longer climb (or a short bus ride) rewarded with the widest panoramic views in the city. Many visitors do both in a single morning: Roman theatre, then Alcazaba, then Gibralfaro, finishing with a drink back down in the tapas bars around Plaza de la Merced.
+The Alcazaba was linked to the Gibralfaro castle further up the same hill by a walled passage called the Coracha. The castle has its own entrances and is a steeper, longer climb (or a short bus ride) away, with the widest panoramic views in the city. Many visitors do both in a single morning: Roman theatre, then Alcazaba, then Gibralfaro, finishing with a drink back down in the tapas bars around Plaza de la Merced.
 
 Combined, that's a half-day outing; the Alcazaba alone needs 60 to 90 minutes if you read the information panels, less if you're just after the views and photos.
 
 ## How to visit like a local
 
-Skip the idea of finding this place empty. It's one of Málaga's headline attractions, and the goal is beating the crowds, not avoiding them. Buy tickets online in advance where possible to skip the queue at the booth, and pay by card, which is standard here. There's often a combined ticket covering both the Alcazaba and Gibralfaro castle, worth it if you plan to climb both.
+Skip the idea of finding this place empty. It's one of Málaga's headline attractions, and the goal is beating the crowds, not avoiding them. Buy tickets online in advance where possible to skip the queue at the booth, and pay by card, which is standard here. There's a combined ticket covering both the Alcazaba and Gibralfaro castle, worth it if you plan to climb both.
 
 Wear shoes with real grip. The stone ramps are smooth and slick after rain, worn down by centuries of foot traffic. Bring water in summer; there's little shade once you're inside the walls. The mistake most first-time visitors make is treating it as a quick photo stop from the outside. The real reward is in the water gardens and the upper terraces, which take a bit of climbing to reach, so leave enough time to actually get to the top rather than turning back at the first courtyard.

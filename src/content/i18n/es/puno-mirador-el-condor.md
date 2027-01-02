@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: puno-mirador-el-condor
-srcHash: '23765379022c'
+srcHash: 'd0fbd8d10700'
 title: 'Mirador El Cóndor: guía de viaje de Puno (4.3★)'
-description: 'En el kilómetro 6 de la carretera a Laraqueri, el Mirador El Cóndor domina Puno y ofrece una amplia vista de la ciudad y de la bahía de Puno, en el lago Titicaca. 4.3★ (1,247 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el kilómetro 6 de la carretera a Laraqueri, por encima de Puno, el Mirador El Cóndor ofrece una amplia vista de la ciudad y de la bahía de Puno, en el lago Titicaca. Está abierto las 24 horas. Suele haber más calma entre semana, de 9am a 1pm. Conviene evitar las noches de fin de semana, de 7pm a 11pm, cuando se concentra más gente.
+description: 'El Mirador El Cóndor, también llamado Kuntur Wasi, se alza en un cerro sobre Puno, a unos 2 km del centro, y ofrece una amplia vista de la ciudad y de la bahía de Puno, en el lago Titicaca. 4.3★ (1,247 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: El Mirador El Cóndor, también llamado Kuntur Wasi, se alza en un cerro sobre Puno, a unos 2 km del centro, y ofrece una amplia vista de la ciudad y de la bahía de Puno, en el lago Titicaca. Está abierto las 24 horas. Suele haber más calma entre semana, de 9am a 1pm. Conviene evitar las noches de fin de semana, de 7pm a 11pm, cuando se concentra más gente.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Mirador El Cóndor?
     a: Por lo general, hay más calma entre semana, de 9am a 1pm. Procure evitar las noches de fin de semana, de 7pm a 11pm, que suelen ser las de mayor afluencia.
   - q: ¿Cómo se llega al Mirador El Cóndor desde el centro de Puno?
-    a: Lo más sencillo es tomar un taxi. Indíquele al conductor la dirección «kilómetro 6, carretera a Laraqueri», acuerde la tarifa antes de salir y pídale que lo espere. En Puno hay más de un mirador dedicado al cóndor, así que es importante dar la dirección exacta.
+    a: Lo más sencillo es tomar un taxi, a unos 10 minutos del centro. Pida ir al Mirador Kuntur Wasi, acuerde la tarifa antes de salir y pídale al conductor que lo espere. También se puede subir a pie por una larga escalinata de 620 peldaños.
   - q: ¿Está abierto por la noche?
     a: 'Está abierto de día y de noche, y las noches de fin de semana son el momento de mayor afluencia gracias a las luces de la ciudad. Después del anochecer, vaya en taxi y abríguese bien: a esta altitud, la temperatura puede bajar de cero.'
   - q: ¿Cuánto tiempo conviene quedarse?
@@ -22,11 +22,11 @@ faq:
 
 Desde aquí arriba, Puno parece otra ciudad. Sus casas de ladrillo y calamina descienden por la ladera hasta detenerse en la orilla. Más allá, la bahía de Puno se abre hacia el cuerpo principal del lago Titicaca, el lago navegable más alto del mundo.
 
-El mirador se encuentra en el kilómetro 6 de la carretera que sale de Puno hacia el sur y sube en dirección a Laraqueri. Aquí está usted por encima de la ciudad, que de por sí se alza a unos 3,800 metros. Precisamente esa altura es lo que se viene a buscar, y también la razón por la que la subida desde el coche cuesta más de lo que aparenta.
+El mirador se encuentra en un cerro a unos 2 km del centro de Puno, coronado por un monumento al cóndor andino. Aquí está usted por encima de la ciudad, que de por sí se alza a unos 3,800 metros. Precisamente esa altura es lo que se viene a buscar, y también la razón por la que la subida desde el coche cuesta más de lo que aparenta.
 
-## Cómo subir al kilómetro 6
+## Cómo subir hasta el cóndor
 
-En Puno hay más de un mirador dedicado al cóndor, de modo que conviene darle al conductor la dirección exacta: **kilómetro 6, carretera a Laraqueri**. La visita requiere cierta planificación:
+Pídale al conductor que lo lleve al **Mirador Kuntur Wasi**, el otro nombre de este mirador. La visita requiere cierta planificación:
 
 - **Taxi:** es la opción más cómoda. Acuerde la tarifa antes de salir de la Plaza de Armas o del puerto y pida al conductor que lo espere mientras está arriba.
 - **Como parte de una excursión:** algunos recorridos por la ciudad paran en los miradores de Puno; pregunte en su agencia cuál de ellos incluyen.

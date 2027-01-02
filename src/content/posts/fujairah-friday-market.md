@@ -1,10 +1,6 @@
 ---
 title: 'Friday Market: Fujairah Travel Guide (4.3★)'
-description: >-
-  Friday Market in Fujairah (also called Souq Al Jumʻah) sits along the Al Dhaid
-  road in the mountains between Fujairah and Masafi, and despite the name it
-  runs daily, roughly 7am to midnight on most days and until 1am Thursday
-  through Saturday. 4.3★ (6,275 reviews). What visitors say, hours, and tips.
+description: Friday Market in Fujairah (also called Souq Al Jumʻah) sits at Masafi in the mountains, on the Al Dhaid road about 5 km west of the village, and despite the name it runs daily from 8am to 10pm. 4.3★ (6,275 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Fujairah
 category: hidden-gem
@@ -31,58 +27,51 @@ place:
   address: شارع الذيد - Souq Al Jumʻah - Fujairah - United Arab Emirates
   rating: 4.3
   userRatingsTotal: 6275
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=9935807920237895529&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=9935807920237895529&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 25.2917469
   lng: 56.115679
   openingHours:
-    - 'Monday: 7:00 AM – 12:00 AM'
-    - 'Tuesday: 7:00 AM – 12:00 AM'
-    - 'Wednesday: 7:00 AM – 12:00 AM'
-    - 'Thursday: 7:00 AM – 1:00 AM'
-    - 'Friday: 7:00 AM – 1:00 AM'
-    - 'Saturday: 7:00 AM – 1:00 AM'
-    - 'Sunday: 7:00 AM – 12:00 AM'
+    - 'Monday: 8:00 AM – 10:00 PM'
+    - 'Tuesday: 8:00 AM – 10:00 PM'
+    - 'Wednesday: 8:00 AM – 10:00 PM'
+    - 'Thursday: 8:00 AM – 10:00 PM'
+    - 'Friday: 8:00 AM – 10:00 PM'
+    - 'Saturday: 8:00 AM – 10:00 PM'
+    - 'Sunday: 8:00 AM – 10:00 PM'
+  hoursSource: https://tourism.fujairah.ae/destinations/souq-al-juma
 tags:
   - fujairah
   - local market
-quickAnswer: >-
-  Friday Market in Fujairah (also called Souq Al Jumʻah) sits along the Al Dhaid
-  road in the mountains between Fujairah and Masafi, and despite the name it
-  runs daily, roughly 7am to midnight on most days and until 1am Thursday
-  through Saturday. It's a strip of roadside stalls piled with pottery, rugs,
-  fresh produce and dried fruit, best tackled in the cooler morning hours or
-  after sunset rather than midday. Expect crowds on weekend evenings; this is a
-  well-known stop on the Fujairah–Dubai route, not a quiet local secret.
+quickAnswer: Friday Market in Fujairah (also called Souq Al Jumʻah) sits at Masafi in the mountains, on the Al Dhaid road about 5 km west of the village, and despite the name it runs daily from 8am to 10pm. It's a strip of roadside stalls piled with pottery, rugs, fresh produce and dried fruit, best tackled in the cooler morning hours or after sunset rather than midday. Expect crowds on weekend evenings; this is a well-known stop on the Fujairah–Dubai route, not a quiet local secret.
 faq:
   - q: Is Friday Market in Fujairah only open on Fridays?
-    a: No, despite the name it's open every day, roughly 7am to midnight, with slightly later closing (1am) on Thursday, Friday and Saturday nights.
+    a: No, despite the name it's open every day, from 8am to 10pm.
   - q: How do I get to Friday Market without a tour?
-    a: Drive or take a taxi along the road connecting Fujairah city to Masafi; the stalls line both sides of the highway in clusters, and parking is on gravel shoulders in front of each section.
+    a: Drive or take a taxi from Fujairah city to Masafi and continue about 5 km west on the Dhaid road; the stalls line both sides of the highway in clusters, and parking is on gravel shoulders in front of each section.
   - q: What's the best time to visit to avoid crowds?
-    a: It's a very popular stop on the Dubai-to-east-coast route, so weekend evenings (especially Friday and Saturday) draw the biggest crowds. An early weekday morning shortly after the 7am opening is calmer.
+    a: It's a very popular stop on the Dubai-to-east-coast route, so weekend evenings (especially Friday and Saturday) draw the biggest crowds. An early weekday morning shortly after the 8am opening is calmer.
   - q: What should I buy at Friday Market?
     a: Pottery and terracotta are the signature items, alongside dates, dried limes, spices and rugs. Bring padding or blankets if you're transporting large ceramics by car.
   - q: Is bargaining expected here?
     a: Yes, especially for pottery and carpets. Initial prices are opening offers, cash negotiations move faster than card payments, and buying multiple items from one stall often gets a better combined price.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## What you're actually walking into
 
-Friday Market, known locally as Souq Al Jumʻah, is a line of open-fronted stalls strung along the Al Dhaid road in the mountain pass between Masafi and Fujairah. It got its name because Friday used to be the big trading day, when farmers and Bedouin traders came down from the Hajar Mountains to sell produce. The name stuck even though the stalls now open every day of the week.
+Friday Market, known locally as Souq Al Jumʻah, is a line of open-fronted stalls strung along the Al Dhaid road in the mountains, just west of Masafi. It got its name because Friday used to be the big trading day, when farmers and Bedouin traders came down from the Hajar Mountains to sell produce. The name stuck even though the stalls now open every day of the week.
 
 The setting is what makes it: red-brown mountains rising on both sides, a two-lane highway running straight through, and dozens of shopfronts stacked with terracotta pots, woven baskets, dried limes, dates and sacks of spices. It's a working roadside souq, not a curated tourist bazaar, though plenty of tour buses stop here on the way between Dubai and the east coast.
 
 ## Getting there and getting your bearings
 
-The market sits on the road connecting Fujairah city to Masafi and the Dubai-Sharjah highway, so most visitors arrive by car, taxi or as part of a group tour heading to the east coast beaches. There's no train or metro link; this is mountain-road territory.
+The market sits on the Dhaid road, about 5 km west of Masafi, so most visitors arrive by car, taxi or as part of a group tour heading to the east coast beaches. There's no train or metro link; this is mountain-road territory.
 
-- Coming from Dubai or Sharjah, follow signs for Masafi, then continue toward Fujairah; the stalls appear in clusters along both sides of the road.
-- Coming from Fujairah city, it's a straightforward drive inland along the same route, roughly the reverse direction.
+- Coming from Dubai or Sharjah, take the Dhaid road toward Masafi; the stalls appear in clusters along both sides of the road before you reach the village.
+- Coming from Fujairah city, drive inland to Masafi and continue about 5 km west toward Dhaid.
 - Parking is informal, with pull-offs and gravel shoulders in front of each stall cluster rather than a single lot.
 
 Because it stretches along a highway rather than sitting in one contained square, you'll want to pick a cluster of stalls, park, and walk that stretch rather than trying to see the whole market in one pass.
@@ -101,7 +90,7 @@ Textiles and rugs turn up in the same stretch, often Persian or Afghan-style car
 
 ## Timing it around the mountain heat
 
-The market runs long hours: 7am to midnight most days, stretching to 1am Thursday, Friday and Saturday nights. That late-night window matters here because this stretch of road can be brutally hot at midday for most of the year.
+The market runs long hours: 8am to 10pm every day. The evening hours matter here because this stretch of road can be brutally hot at midday for most of the year.
 
 Morning, shortly after opening, is workable if you want to browse without sweating through your shirt. The other comfortable window is evening, once the sun drops behind the mountains and the stalls light up for the night crowds. Weekend evenings, especially Friday and Saturday, pull the heaviest traffic, both vehicle and foot, since this is a very popular stop rather than a quiet find; if you want a calmer browse, an early morning visit on a weekday is the better bet.
 

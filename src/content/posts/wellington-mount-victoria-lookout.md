@@ -64,7 +64,7 @@ tags:
 quickAnswer: Mount Victoria Lookout sits at the top of Lookout Road in Hataitai, Wellington, and gives you a full circle of the city, the harbour and the airport runway from one summit platform. It's quietest between 7am–8am and 10pm–11pm on any day. On weekends, try not to arrive between 9am and 10pm, when the car park and railings fill up.
 faq:
   - q: When is the quietest time to visit Mount Victoria Lookout?
-    a: It's quietest between 7am–8am and 10pm–11pm, on both weekdays and weekends. Avoid weekends from 9am to 10pm, when the summit and its small car park are at their busiest.
+    a: It's quietest between 7am–8am and 10pm–11pm, on both weekdays and weekends. Avoid weekends from 9am to 10pm, when the summit and its car park are at their busiest.
   - q: How do I get to Mount Victoria Lookout without a car?
     a: Walk up through the Town Belt tracks from Oriental Bay or Mount Victoria suburb, which takes about 30–45 minutes from Courtenay Place. You can also check the Metlink journey planner for buses into the area, or take a taxi up and walk down.
   - q: How long should I spend at the lookout?
@@ -83,7 +83,7 @@ heroImage:
   focus:
     x: 50
     'y': 50
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A hill you can see the whole city from
@@ -111,7 +111,7 @@ Lord of the Rings fans know these woods. Peter Jackson filmed early Hobbit scene
 
 ## Getting up there
 
-Driving is the easiest way, but it's not relaxing. Lookout Road winds up narrow and steep, and the car park at the top is small. Pull in carefully, because walkers and cyclists use the same road.
+Driving is the easiest way, but it's not relaxing. Lookout Road winds up narrow and steep to a large car park at the summit. Pull in carefully, because walkers and cyclists use the same road.
 
 Metlink buses serve the Mount Victoria area. Use the Metlink journey planner to see which route gets closest on the day you go, as services change. A taxi or rideshare to the top, then walking down through the forest to Oriental Bay, makes a good half-day loop.
 

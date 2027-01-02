@@ -78,7 +78,7 @@ faq:
       mobile payment.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-08'
+updatedDate: '2027-01-02'
 ---
 
 Black and white stones ripple under your feet in waves, like a tide drawn on the ground. Pastel façades in mustard, rose and cream line both sides and lead you uphill. A fountain marks the middle. Senado Square is the main square of the Macau Peninsula, and it is laid out to pull you through it rather than keep you standing still.
@@ -129,7 +129,7 @@ This is one of Macau's most-visited spots, and you will rarely have it to yourse
 - **Tipping**: snack stalls and noodle shops don't expect a tip. Sit-down restaurants often add a service charge to the bill, so check before adding more.
 - **Queues**: the egg tart and snack queues move quickly. Have your order and your money ready before you reach the counter.
 - **Photos**: tour groups pose at the fountain in waves. Wait a minute between groups rather than shooting over them.
-- **Inside St. Dominic's**: it is a working church, so keep your voice down and your shoulders covered if a service is on.
+- **Inside St. Dominic's**: it is a working church, so keep your voice down and your shoulders covered if a service is on. It was closed for works in 2026, so check before planning to go inside.
 
 Signs use Chinese and Portuguese, and Cantonese is the everyday language. English works at most shops on the square, but having the Chinese name 議事亭前地 saved on your phone helps with taxis.
 

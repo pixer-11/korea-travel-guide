@@ -68,7 +68,7 @@ place:
 tags:
   - baguio
   - street food
-quickAnswer: Oh My Gulay is a plant-heavy, art-filled restaurant on the 5th floor of 108 Session Road in Baguio, best reached by climbing (yes, climbing) a narrow stairwell past murals and dangling sculptures. Go on a weekday between 7pm and 8pm for the emptiest tables, and skip Tuesdays. It's closed. It's budget-friendly, vegetarian-leaning, and worth the walk up.
+quickAnswer: Oh My Gulay is a plant-heavy, art-filled restaurant on the 5th floor of 108 Session Road in Baguio, best reached by climbing (yes, climbing) a narrow stairwell past murals and dangling sculptures. Go on a Friday between 7pm and 8pm for the emptiest tables, and skip Tuesdays, when it is closed. It's budget-friendly, vegetarian, and worth the walk up.
 faq:
   - q: How do I get to Oh My Gulay?
     a: It's on the 5th floor of 108 Session Rd in central Baguio, an easy walk from Burnham Park. There's no elevator, so you'll take a stairwell decorated with local art all the way up.
@@ -79,10 +79,10 @@ faq:
   - q: Is it expensive?
     a: No, it's a budget-friendly restaurant, with generous portions built for sharing across a few vegetable-forward dishes.
   - q: Is the food fully vegetarian?
-    a: The menu is vegetarian-leaning and built around Cordillera-grown produce, though it's worth confirming specific dish ingredients if you have strict dietary needs.
+    a: Yes, the menu is vegetarian and built around Cordillera-grown produce, though it's worth asking about dairy and eggs if you avoid them.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## Why Oh My Gulay is worth the climb
 
@@ -100,7 +100,7 @@ Look for the building number rather than a storefront sign, Oh My Gulay doesn't 
 
 ## What to eat
 
-The kitchen is vegetarian-forward, though not strictly vegetarian, and pulls heavily from Cordilleran vegetables and herbs. Portions are generous and prices sit firmly on the budget-friendly end.
+The kitchen is vegetarian and pulls heavily from Cordilleran vegetables and herbs. Portions are generous and prices sit firmly on the budget-friendly end.
 
 Dishes worth flagging:
 

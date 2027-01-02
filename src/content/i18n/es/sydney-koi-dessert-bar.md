@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: sydney-koi-dessert-bar
-srcHash: '9d7279950417'
+srcHash: 'c9db34836bfd'
 title: 'KOI Dessert Bar: guía de viaje de Sídney (4.5★)'
 description: En el número 6 de Central Park Ave, en el barrio de Chippendale (Sídney), y a pocos minutos a pie de la estación Central y de Broadway se encuentra KOI Dessert Bar. 4.5★ (2,916 reseñas). Opiniones de los visitantes, horarios y consejos.
-quickAnswer: 'KOI Dessert Bar se encuentra en el número 6 de Central Park Ave, en Chippendale (Sídney), a pocos minutos a pie de la estación Central y de Broadway. Abre todos los días a mediodía y cierra a las 9 p. m., salvo los viernes y sábados, cuando lo hace a las 10 p. m. El momento más tranquilo es el viernes entre las 9 p. m. y las 10 p. m. Conviene evitar las horas de mayor afluencia: los sábados de 3 p. m. a 10 p. m. y los domingos de 3 p. m. a 9 p. m.'
+quickAnswer: 'KOI Dessert Bar se encuentra en el número 6 de Central Park Ave, en Chippendale (Sídney), a pocos minutos a pie de la estación Central y de Broadway. Abre a mediodía y cierra a las 9 p. m., salvo los viernes y sábados, cuando lo hace a las 10 p. m., y no admite reservas. El momento más tranquilo es el viernes entre las 9 p. m. y las 10 p. m. Conviene evitar las horas de mayor afluencia: los sábados de 3 p. m. a 10 p. m. y los domingos de 3 p. m. a 9 p. m.'
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar KOI Dessert Bar?
     a: Suele ser el viernes de 9 p. m. a 10 p. m., es decir, la última hora antes del cierre, que ese día es más tardío. Los momentos de mayor afluencia son los sábados de 3 p. m. a 10 p. m. y los domingos de 3 p. m. a 9 p. m., así que conviene evitarlos.
   - q: ¿Qué horario tiene KOI Dessert Bar?
-    a: Abre todos los días a mediodía. De domingo a jueves cierra a las 9 p. m., y los viernes y sábados, a las 10 p. m.
+    a: De lunes a viernes abre a mediodía. Para sábados y domingos su web indica las 11 a. m., aunque también avisa de que el horario puede cambiar, así que lo más seguro es llegar hacia mediodía. De domingo a jueves cierra a las 9 p. m., y los viernes y sábados, a las 10 p. m.
   - q: ¿Cómo se llega a KOI Dessert Bar?
     a: Está en el número 6 de Central Park Ave, en Chippendale, dentro del complejo Central Park y muy cerca de Broadway. El gran nudo ferroviario más próximo es la estación Central (Central Station). Para saber cuál es la mejor ruta desde su alojamiento, consulte el planificador de viajes de Transport for NSW.
   - q: ¿Es necesario reservar?
-    a: La web oficial y la cuenta de Instagram de KOI explican cómo funcionan en este momento las reservas y la atención sin cita. Le recomendamos consultarlas si piensa ir una tarde de fin de semana, que es cuando hay más gente.
+    a: No. El local no admite reservas y atiende por orden de llegada. Las tardes de fin de semana, que es cuando hay más gente, cuente con esperar un poco para conseguir mesa.
   - q: ¿Qué más hay en los alrededores?
     a: A pocos minutos a pie se encuentran Chippendale Green, los restaurantes de Kensington Street, los puestos de comida callejera de Spice Alley y la White Rabbit Gallery, dedicada al arte contemporáneo chino.
 ---
@@ -44,7 +44,7 @@ Eso sí, no apure demasiado antes del cierre. Si llega a las 9:45 p. m., no le d
 
 Las horas punta están muy claras. Los sábados el local se llena desde las 3 p. m. hasta el cierre, a las 10 p. m. Los domingos ocurre lo mismo desde las 3 p. m. hasta el cierre de las 9 p. m.
 
-Si solo puede ir en fin de semana, procure llegar poco después de la apertura, a mediodía, para adelantarse a la multitud de la tarde. Mejor aún, traslade la visita a un día laborable: de lunes a jueves abre a mediodía y cierra a las 9 p. m.
+Si solo puede ir en fin de semana, procure llegar hacia mediodía, poco después de la apertura, para adelantarse a la multitud de la tarde. Mejor aún, traslade la visita a un día laborable: de lunes a jueves abre a mediodía y cierra a las 9 p. m.
 
 El sábado a las 4 p. m. es, con diferencia, cuando más tiempo se pierde esperando. Casi cualquier otra hora es preferible.
 
@@ -54,7 +54,7 @@ Algunos detalles que facilitan la visita:
 
 - **Pago:** en Sídney se paga casi todo acercando la tarjeta o el móvil al datáfono, y los locales de postres como este no son una excepción. No hace falta llevar efectivo.
 - **Propinas:** en Australia no se esperan, porque el sueldo del personal no depende de ellas. Si el servicio le ha parecido excelente, puede dejar algo, pero nadie lo tendrá en cuenta.
-- **Reservas:** si conviene reservar o basta con presentarse depende del sistema que KOI tenga en cada momento. Su web oficial y su cuenta de Instagram lo explican, y vale la pena consultarlas antes de ir en fin de semana.
+- **Reservas:** KOI no admite reservas. En fin de semana, cuente con esperar un poco para conseguir mesa.
 - **Compartir:** los postres emplatados se prestan a ir en grupo. Si dos o tres personas piden cosas distintas y las van compartiendo, podrán probar una mayor parte de la carta.
 - **Fotos:** mucha gente fotografía sus platos. Hágalo con rapidez para no hacer esperar a quienes aguardan su turno para ocupar la mesa.
 

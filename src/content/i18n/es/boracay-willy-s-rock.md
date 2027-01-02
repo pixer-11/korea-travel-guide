@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: boracay-willy-s-rock
-srcHash: '7eed361754e4'
+srcHash: '4629898ee1d9'
 title: 'La Roca de Willy: Guía de viaje de Boracay'
 description: Willy's Rock es el pequeño islote de roca volcánica con su propio santuario en miniatura dedicado a la Virgen María, situado justo frente a la costa en la Estación 1 de White Beach, el lugar más fotografiado de Boracay.
 quickAnswer: Willy's Rock es el pequeño islote de roca volcánica con su propio santuario en miniatura dedicado a la Virgen María, situado justo frente a la costa en la Estación 1 de White Beach, el punto de referencia más fotografiado de Boracay. Ve a marea baja, temprano por la mañana, para poder acercarte caminando por el agua sin que una multitud de brazos aparezca en tu foto; la mejor luz llega alrededor del atardecer, pero también es cuando más gente hay en el paseo marítimo junto a la roca. Verla y fotografiarla no cuesta nada, y solo necesitas de 15 a 20 minutos, a menos que te quedes para el atardecer.
@@ -20,9 +20,9 @@ faq:
 
 ## Por qué ir
 
-Willy's Rock es la imagen que la mayoría de la gente ya tiene de Boracay incluso antes de haber reservado un vuelo: un peñasco bajo y negro de roca volcánica que emerge de aguas poco profundas de color turquesa, con una pequeña estatua de la Virgen María colocada en un nicho a modo de santuario en su lado orientado al mar.
+Willy's Rock es la imagen que la mayoría de la gente ya tiene de Boracay incluso antes de haber reservado un vuelo: un peñasco negro de roca volcánica que emerge de aguas poco profundas de color turquesa, con unos escalones que suben hasta un pequeño santuario de la Virgen María orientado hacia la playa.
 
-No es un monumento grandioso —apenas es más alta que una persona parada en la arena a su lado—, pero da identidad al tramo de White Beach en la Estación 1 tal como un faro le da identidad a un puerto. Todo visitante veterano de Boracay tiene una foto aquí, y la roca se ha convertido en una especie de sinónimo de "de verdad estuviste en White Beach".
+No es un monumento grandioso, pues mide solo unos metros de altura, pero da identidad al tramo de White Beach en la Estación 1 tal como un faro le da identidad a un puerto. Todo visitante veterano de Boracay tiene una foto aquí, y la roca se ha convertido en una especie de sinónimo de "de verdad estuviste en White Beach".
 
 ## Lo que realmente verás
 

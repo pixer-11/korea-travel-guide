@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: borjomi-borjomi-park
-srcHash: '31a83e4874e9'
+srcHash: 'd500fe0e9726'
 title: 'borjomi-park: guía de viaje (4.6★)'
 description: borjomi-park es una pequeña posada de Borjomi (Georgia), situada en 5 Ketevan Tsamebuli St y con valoraciones altas de forma constante.
 quickAnswer: borjomi-park es una pequeña posada de Borjomi (Georgia), situada en 5 Ketevan Tsamebuli St y con valoraciones altas de forma constante. Es una buena opción para quien busque una base tranquila desde la que visitar el parque de aguas minerales de la ciudad, las piscinas sulfurosas que hay garganta arriba y el Parque Nacional de Borjomi-Kharagauli. Conviene confirmar los horarios de apertura y de registro de entrada con el anfitrión antes del viaje.
@@ -80,7 +80,7 @@ Merece la pena quedarse una segunda noche, porque lo mejor de Borjomi está fuer
 
 **Likani**, justo al oeste de Borjomi, alberga el antiguo palacio de verano de la familia Románov, un edificio de piedra con torreones junto al río que, por lo general, solo puede verse desde fuera. Por el camino, fíjese en la casa Firuza: esta vivienda de madera con detalles azules, construida para un cónsul persa, es uno de los edificios más fotografiados de la ciudad.
 
-**El Kukushka** es un tren de vía estrecha que sube sin prisa desde Borjomi hasta la estación de esquí de Bakuriani. Atraviesa un puente de hierro de la época de Eiffel y serpentea entre los bosques. Aquí lo que cuenta es el trayecto, no la velocidad. Consulte el horario vigente en la estación, ya que solo hay unos pocos servicios al día.
+**El Kukushka** es un tren de vía estrecha que sube sin prisa desde Borjomi hasta la estación de esquí de Bakuriani. Atraviesa un puente de hierro de la época de Eiffel y serpentea entre los bosques. Aquí lo que cuenta es el trayecto, no la velocidad. Circula un solo tren al día en cada sentido, que sale de Borjomi a las 11:00 y regresa desde Bakuriani a las 14:30, así que consulte el horario antes de ir.
 
 ## Cuándo ir
 
@@ -89,6 +89,6 @@ Cada estación tiene su encanto:
 - **Mayo–junio:** laderas verdes y un tiempo agradable para caminar.
 - **Septiembre–octubre:** el bosque mixto de la garganta se tiñe de dorado.
 - **Verano:** la ciudad está más animada que nunca, con los visitantes de fin de semana que llegan desde Tiflis.
-- **Invierno:** más frío y tranquilo, con nieve en las colinas. Las pistas de Bakuriani quedan a un breve trayecto por la línea del Kukushka.
+- **Invierno:** más frío y tranquilo, con nieve en las colinas. Las pistas de Bakuriani quedan a unas dos horas y media subiendo por la línea del Kukushka.
 
 Con dos noches podrá ver el parque, las piscinas sulfurosas y hacer una excursión fuera de la ciudad sin ir con prisas.

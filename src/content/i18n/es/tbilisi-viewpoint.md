@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-viewpoint
-srcHash: 'e25d1574613c'
+srcHash: '6221ccda9367'
 title: 'Viewpoint: guía de viaje de Tiflis'
 description: En las colinas occidentales de Tiflis, por encima del barrio de Vake, se encuentra Viewpoint, un pequeño mirador con valoraciones siempre altas. Su código plus (MQW2+XR) lo sitúa en la misma loma boscosa que el lago de la Tortuga.
 quickAnswer: En las colinas occidentales de Tiflis, por encima del barrio de Vake, se encuentra Viewpoint, un pequeño mirador con valoraciones siempre altas. Su código plus (MQW2+XR) lo sitúa en la misma loma boscosa que el lago de la Tortuga. Puede ir a cualquier hora y el mirador recibe pocos visitantes. Introduzca el código plus en su aplicación de mapas y suba a última hora de la tarde o hacia el atardecer, cuando la luz es mejor. Reserve entre 30 y 60 minutos para la visita.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Está abierto por la noche?
     a: Está abierto de día y de noche. Sin embargo, es una ladera al aire libre, así que no dé por hecho que haya iluminación. Si se queda cuando oscurezca, lleve una linterna y planifique de antemano el camino de bajada.
   - q: ¿Qué más hay cerca?
-    a: En las mismas colinas occidentales se encuentran el parque Vake, el lago de la Tortuga con su teleférico y el Museo Etnográfico al Aire Libre. Para cenar después, los restaurantes de la avenida Chavchavadze, en Vake, quedan muy cerca.
+    a: En las mismas colinas occidentales se encuentran el parque Vake, el lago de la Tortuga y el Museo Etnográfico al Aire Libre. Para cenar después, los restaurantes de la avenida Chavchavadze, en Vake, quedan muy cerca.
 ---
 
 Casi todos los visitantes contemplan Tiflis desde Narikala o desde Mtatsminda. Este rincón mira en sentido contrario. En los mapas aparece con el escueto nombre de «Viewpoint» y el código plus MQW2+XR, y ocupa las laderas verdes del extremo occidental de la ciudad. Desde allí, Tiflis se extiende hacia el este y en primer plano se apiñan los bloques de Vake y Saburtalo.
@@ -40,7 +40,7 @@ Según el código, el mirador está en las colinas que dominan Vake, en la misma
 
 ## Vake y el lago de la Tortuga en la misma excursión
 
-Los alrededores bastan por sí solos para justificar la visita. El parque Vake tiene un largo paseo central flanqueado de árboles y un monumento a los caídos en la guerra; su entrada principal da a la avenida Chavchavadze. Por encima del parque está el lago de la Tortuga, pequeño y rodeado por un sendero. Desde el lado de Vake sube hasta él un teleférico.
+Los alrededores bastan por sí solos para justificar la visita. El parque Vake tiene un largo paseo central flanqueado de árboles y un monumento a los caídos en la guerra; su entrada principal da a la avenida Chavchavadze. Por encima del parque está el lago de la Tortuga, pequeño y rodeado por un sendero. El teleférico que sube al lago desde el lado de Vake quedó suspendido por mantenimiento en diciembre de 2025, así que compruebe que funciona antes de contar con él.
 
 Algo más allá, en las mismas colinas, se halla el Museo Etnográfico al Aire Libre, donde se trasladaron y reconstruyeron en la ladera casas tradicionales de toda Georgia. Un posible recorrido circular:
 

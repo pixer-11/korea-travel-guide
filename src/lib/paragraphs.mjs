@@ -48,6 +48,15 @@ const ABBR = new RegExp(
     `)\\.$`,
 );
 
+// A lone Latin letter before the period is an initial or an era mark, not an
+// end: "K. Thamboosamy Pillai", "siglo II d. C.", "c. 1880", "the U.S. Navy".
+// Three live guides had a name or a date cut in two this way (2027-01-02). A
+// sentence that really ends in one ("Exit C. The…") only loses this one place
+// to split. Units and clock times do end sentences ("270 g.", "las 6 p. m."),
+// and so does "don't." — the letter has to stand alone.
+const INITIAL = /(?:^|[\s(.])\p{Script=Latin}\.$/u;
+const UNIT_OR_CLOCK = /(?:\d\s?[a-z]|\b[ap]\. m)\.$/;
+
 /**
  * Split prose into sentences. Returns the sentences WITH their trailing space,
  * so joining the array reproduces the input byte for byte.
@@ -72,7 +81,7 @@ export function sentences(text) {
     const gap = (isCjk ? m[4] : m[2]) || '';
     const candidate = text.slice(last, m.index + mark.length);
     // A digit before the period is usually a number or a date, not an end.
-    if (!isCjk && (ABBR.test(candidate) || /\b\d\.$/.test(candidate))) continue;
+    if (!isCjk && (ABBR.test(candidate) || (INITIAL.test(candidate) && !UNIT_OR_CLOCK.test(candidate)) || /\b\d\.$/.test(candidate))) continue;
     out.push(candidate + gap);
     last = m.index + mark.length + gap.length;
   }

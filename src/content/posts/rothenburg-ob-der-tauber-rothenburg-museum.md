@@ -28,17 +28,24 @@ place:
   lat: 49.3784147
   lng: 10.176274
   phone: +49 9861 939043
-  hoursOmitted: hours change three times a year; afternoons only from mid-January to mid-March
+  hoursOmitted: Hours change with the season, see the guide
   busyness:
     updated: '2026-12-28'
-    weekdayQuiet: [16]
-    weekendQuiet: [10, 16]
-    weekendBusy: [12, 13, 14, 15]
-    venueId: 'ven_556147754d6b344d3944415263456d50657143577861654a496843'
+    weekdayQuiet:
+      - 16
+    weekendQuiet:
+      - 10
+      - 16
+    weekendBusy:
+      - 12
+      - 13
+      - 14
+      - 15
+    venueId: ven_556147754d6b344d3944415263456d50657143577861654a496843
 tags:
   - rothenburg ob der tauber
   - museum
-quickAnswer: The Rothenburg Museum sits in a former Dominican convent at Klosterhof 5, a few minutes' walk from the Marktplatz in Rothenburg ob der Tauber's old town. Highlights include the medieval convent kitchen, the Rothenburg Passion panels and the tankard tied to the Meistertrunk legend. Allow 1.5–2 hours. It opens 10am–6pm from late March to October and 10am–4pm in November and December. From mid-January to mid-March it opens only in the afternoon, 2pm–5pm.
+quickAnswer: The Rothenburg Museum sits in a former Dominican convent at Klosterhof 5, a few minutes' walk from the Marktplatz in Rothenburg ob der Tauber's old town. Highlights include the medieval convent kitchen, the Rothenburg Passion panels and the tankard tied to the Meistertrunk legend. Allow 1.5–2 hours. It opens 10am–6pm from late March to October and 10am–4pm from November to 10 January. From mid-January to mid-March it opens only in the afternoon, 2pm–5pm.
 faq:
   - q: How long should I spend at the Rothenburg Museum?
     a: Allow 1.5–2 hours. That covers the convent kitchen, the Rothenburg Passion panels, the Meistertrunk tankard and the arms collection without rushing.
@@ -52,7 +59,7 @@ faq:
     a: St. Jakob's church with Riemenschneider's Holy Blood Altar is next door. The Marktplatz, Town Hall, Medieval Crime and Justice Museum and Burggarten are all within a short walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A convent behind St. Jakob

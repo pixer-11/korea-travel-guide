@@ -19,14 +19,11 @@ heroImage:
 place:
   id: ChIJEVyHOzpYei4RDfFn31FneuU
   name: Blanco Coffee And Books
-  address: >-
-    Jl. Kranggan No.30, Cokrodiningratan, Kec. Jetis, Kota Yogyakarta, Daerah
-    Istimewa Yogyakarta 55233, Indonesia
+  address: Jl. Kranggan No.30, Cokrodiningratan, Kec. Jetis, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55233, Indonesia
   rating: 4.6
   userRatingsTotal: 4160
   priceLevel: 2
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=16535642583182340365&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=16535642583182340365&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: -7.781408099999998
   lng: 110.36476979999999
@@ -54,14 +51,7 @@ place:
       - 22
     venueId: ven_5575656e4631336e4666445234696559707a4f487956454a496843
   phone: +62 274 2923354
-  openingHours:
-    - 'Monday: 6:00 AM – 12:00 AM'
-    - 'Tuesday: 6:00 AM – 12:00 AM'
-    - 'Wednesday: 6:00 AM – 12:00 AM'
-    - 'Thursday: 6:00 AM – 12:00 AM'
-    - 'Friday: 6:00 AM – 12:00 AM'
-    - 'Saturday: 6:00 AM – 12:00 AM'
-    - 'Sunday: 6:00 AM – 12:00 AM'
+  hoursOmitted: Published hours differ, see the guide
 tags:
   - yogyakarta
   - trendy cafe
@@ -78,7 +68,7 @@ faq:
   - q: What else is nearby that I can combine with this stop?
     a: Tugu Jogja monument, Jl. Malioboro's shops and street food stalls, and Tugu train station are all within easy walking or short rideshare distance, making Jetis a convenient coffee break before or after exploring the old city.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -100,7 +90,7 @@ The books-and-shelves layout invites browsing, and the minimalist interior (thin
 
 ## When to go
 
-Weekday mornings (opening through around 10am) tend to be the calmest window, before the café fills with students, remote workers, and visitors stopping between Tugu and Malioboro. Weekends and late afternoons get noticeably busier, and seating is limited in a space this pared-back, so arriving right at opening or in the mid-afternoon lull (2–4pm) improves your odds of a table. Because it's a well-known stop rather than a niche find, expect a mix of local regulars and travelers throughout the week. Don't count on having the place to yourself.
+Weekday mornings, up to around 10am, tend to be the calmest window, before the café fills with students, remote workers, and visitors stopping between Tugu and Malioboro. Weekends and late afternoons get noticeably busier, and seating is limited in a space this pared-back, so arriving right at opening or in the mid-afternoon lull (2–4pm) improves your odds of a table. Because it's a well-known stop rather than a niche find, expect a mix of local regulars and travelers throughout the week. Don't count on having the place to yourself.
 
 ## How to visit like a local
 

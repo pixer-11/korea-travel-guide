@@ -15,31 +15,24 @@ heroImage:
     y: 40
 gallery: []
 place:
-  id: "ChIJCTA20-eHUhQR8isMjX15ZTY"
-  name: "Saint Shenouda Coptic Orthodox Church"
-  address: "7R38+P98, El-Lewaa Salman Mazhar, Hurghada 2, Red Sea Governorate 1972126, Egypt"
+  id: ChIJCTA20-eHUhQR8isMjX15ZTY
+  name: Saint Shenouda Coptic Orthodox Church
+  address: 7R38+P98, El-Lewaa Salman Mazhar, Hurghada 2, Red Sea Governorate 1972126, Egypt
   rating: 4.6
   userRatingsTotal: 1868
-  googleMapsUrl: "https://maps.google.com/?cid=3919672630840142834&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=3919672630840142834&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 27.2542889
   lng: 33.8159628
-  phone: "+20 65 3251996"
-  openingHours:
-    - "Monday: 7:00 AM – 12:00 AM"
-    - "Tuesday: 7:00 AM – 12:00 AM"
-    - "Wednesday: 7:00 AM – 12:00 AM"
-    - "Thursday: 7:00 AM – 12:00 PM"
-    - "Friday: 7:00 AM – 12:00 AM"
-    - "Saturday: 7:00 AM – 12:00 AM"
-    - "Sunday: 7:00 AM – 12:00 AM"
+  phone: +20 65 3251996
+  hoursOmitted: No confirmed opening hours, check before you go
 tags:
   - "hurghada"
   - "historic site"
-quickAnswer: Saint Shenouda Coptic Orthodox Church is a working Coptic church on El-Lewaa Salman Mazhar street in Hurghada, a short taxi ride from the resort strip and often paired with Al Mina Mosque on city tours. It opens from 7am to midnight on most days but closes at noon on Thursdays. Allow 30–45 minutes, dress modestly, and come outside service times if you want to look around quietly.
+quickAnswer: Saint Shenouda Coptic Orthodox Church is a working Coptic church on El-Lewaa Salman Mazhar street in Hurghada, a short taxi ride from the resort strip and often paired with Al Mina Mosque on city tours. Check the opening hours before you go. Allow 30–45 minutes, dress modestly, and come outside service times if you want to look around quietly.
 faq:
   - q: What are the opening hours of Saint Shenouda Coptic Orthodox Church?
-    a: It opens 7am to midnight Friday through Wednesday and closes at 12pm (noon) on Thursdays. Hours can shift around feasts and Holy Week, so check before going.
+    a: No official opening hours are published. Times can shift around feasts and Holy Week, so ask your hotel to check before you go.
   - q: What should I wear to visit?
     a: Cover your shoulders and knees, and avoid beachwear. A light scarf is useful. Women can cover their hair if they wish, but visitors aren't required to.
   - q: How long should I spend there?
@@ -50,7 +43,7 @@ faq:
     a: Usually you can, but ask first, never use flash, and don't photograph people praying. During services, follow whatever the parish staff tell you.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A church that is in use every day
@@ -82,9 +75,9 @@ From the hotels along Sheraton Road or further south, a local taxi or a ride-hai
 
 ## Timing your visit around services and hours
 
-Check today's hours first. They are short on one day of the week.
+Check the hours before you set out.
 
-It usually opens 7am to midnight Friday through Wednesday. On Thursdays it closes at 12pm (noon). Hours can change around major feasts, Holy Week and Christmas (7 January in the Coptic calendar), so check on the day if your dates fall near one.
+Hours can change around major feasts, Holy Week and Christmas (7 January in the Coptic calendar), so check on the day if your dates fall near one.
 
 In Egypt, Friday and Sunday are the main liturgy days, with services in the morning. If you'd like to look around rather than worship, a weekday morning or late afternoon usually gives you more room. If you'd like to experience a liturgy, a Friday or Sunday morning is when one is most likely. Stand quietly at the back and stay as long as you like.
 
@@ -109,4 +102,4 @@ The church fits easily into half a day in Hurghada's older districts. Combine it
 - **The marina promenade**, for a walk and a meal by the boats
 - **A local market**, for spices and everyday shopping away from the resort boutiques
 
-Seeing a mosque and a church in the same morning shows how Muslims and Christians share daily life in Egyptian towns. Go to the church first if it's a Thursday, given the noon close.
+Seeing a mosque and a church in the same morning shows how Muslims and Christians share daily life in Egyptian towns.

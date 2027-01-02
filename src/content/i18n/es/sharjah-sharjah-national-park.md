@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: sharjah-sharjah-national-park
-srcHash: 'b02305706a19'
+srcHash: '984065bfb651'
 title: 'Parque Nacional de Sharjah: Guía de viaje (4.4★)'
-description: 'El Parque Nacional de Sharjah es un amplio y cuidado espacio verde situado en Al Dhaid Road (E88), en Al Qarayen, abierto todos los días de 8:00 a 22:00, con céspedes, un parque infantil, campos de fútbol y senderos sombreados. 4.4★ (9.349 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Parque Nacional de Sharjah es un amplio y cuidado espacio verde situado en Al Dhaid Road (E88), en Al Qarayen, abierto todos los días de 8:00 a 22:00, con céspedes, un parque infantil, campos de fútbol y senderos sombreados. Conviene visitarlo en las horas frescas de la mañana o después del atardecer, cuando las familias llenan el césped; si se busca tranquilidad, es mejor evitar las tardes de viernes y sábado. Basta con reservar una hora o dos, aunque la visita puede alargarse si se lleva un pícnic o los niños se entretienen en el parque infantil.
+description: 'El Parque Nacional de Sharjah es un amplio y cuidado espacio verde situado en Al Dhaid Road (E88), en Al Qarayen, abierto todos los días desde las 9:00 hasta al menos las 22:00, con céspedes, un parque infantil, campos de fútbol y senderos sombreados. 4.4★ (9.349 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Parque Nacional de Sharjah es un amplio y cuidado espacio verde situado en Al Dhaid Road (E88), en Al Qarayen, abierto todos los días desde las 9:00 hasta al menos las 22:00, con céspedes, un parque infantil, campos de fútbol y senderos sombreados. Conviene visitarlo en las horas frescas de la mañana o después del atardecer, cuando las familias llenan el césped; si se busca tranquilidad, es mejor evitar las tardes de viernes y sábado. Basta con reservar una hora o dos, aunque la visita puede alargarse si se lleva un pícnic o los niños se entretienen en el parque infantil.
 faq:
   - q: ¿Cuál es el horario del Parque Nacional de Sharjah?
-    a: Abre todos los días de la semana de 8:00 a 22:00, sin ningún día de cierre.
+    a: Abre todos los días de la semana desde las 9:00 hasta al menos las 22:00, sin ningún día de cierre.
   - q: ¿Hay que pagar entrada?
-    a: 'No: se trata de un espacio verde público y gratuito, por lo que no hace falta ninguna entrada. Aun así, conviene llevar efectivo o tarjeta por si hay algún pequeño vendedor dentro del recinto.'
+    a: Sí, se paga una pequeña entrada. No se permiten vendedores ambulantes dentro del recinto, pero el parque cuenta con dos cafeterías.
   - q: ¿Cuál es el mejor momento para visitarlo?
     a: Las mañanas de la temporada fresca (de octubre a abril) son las más agradables para pasear, mientras que las tardes, durante todo el año, son el momento de más animación, con familias y partidos de fútbol. Si se prefiere evitar las aglomeraciones, es mejor no ir las tardes de viernes y sábado.
   - q: ¿Cómo se llega sin coche?
@@ -22,13 +22,13 @@ faq:
 
 Este parque es la respuesta de Sharjah a un auténtico parque urbano: llano, verde y pensado para tardes sin prisa. No se viene aquí en busca de un monumento concreto, sino por todo el ritual pausado que supone visitar un parque: caminar, hacer un pícnic, dejar que los niños corran.
 
-El gran protagonista es el césped. Está cortado y regado hasta lograr un verde que resulta casi sorprendente frente a la paleta de arena y hormigón propia de una ciudad del desierto. Las familias extienden sus mantas bajo los árboles y, al caer la tarde, el césped se llena de termos, bandejas de aluminio y niños persiguiendo balones.
+El gran protagonista es el césped. Está cortado y regado hasta lograr un verde que resulta casi sorprendente frente a la paleta de arena y hormigón propia de una ciudad del desierto. Las familias extienden sus mantas bajo los árboles y, al caer la tarde, el césped se llena de termos, bandejas de aluminio y niños jugando.
 
 ## Qué hay realmente
 
 Se trata de un parque en el sentido más tradicional, y su encanto está en hacer bien lo básico.
 
-- Amplios céspedes para pícnics y juegos de pelota
+- Amplios céspedes para pícnics
 - Un parque infantil con zonas de asientos sombreadas cerca
 - Campos de fútbol delimitados que se llenan de partidos improvisados por la tarde
 - Senderos pavimentados que serpentean entre árboles plantados
@@ -46,9 +46,9 @@ Aparcar es sencillo, ya que hay espacio de sobra incluso los fines de semana, cu
 
 Entre octubre y abril, el clima al aire libre en Sharjah resulta realmente agradable, y es entonces cuando el parque muestra su mejor cara. Las mañanas son tranquilas y frescas, ideales para pasear antes de que apriete el calor.
 
-También es posible visitarlo en verano (de junio a septiembre) gracias a los pabellones sombreados y al horario que se extiende hasta las 22:00, aunque el calor del mediodía hace incómodas las visitas diurnas. Las tardes, una vez que se pone el sol, son el momento en que el parque realmente cobra vida durante todo el año: las familias llegan en masa, los campos de fútbol se llenan y el césped se cubre de grupos haciendo pícnic.
+También es posible visitarlo en verano (de junio a septiembre) gracias a los pabellones sombreados y al horario que se extiende al menos hasta las 22:00, aunque el calor del mediodía hace incómodas las visitas diurnas. Las tardes, una vez que se pone el sol, son el momento en que el parque realmente cobra vida durante todo el año: las familias llegan en masa, los campos de fútbol se llenan y el césped se cubre de grupos haciendo pícnic.
 
-El parque abre todos los días de 8:00 a 22:00, por lo que no hay que preocuparse por ningún día de cierre semanal.
+El parque abre todos los días, por lo que no hay que preocuparse por ningún día de cierre semanal.
 
 ## Cómo visitarlo como un local
 
@@ -57,8 +57,8 @@ El Parque Nacional de Sharjah es, sin duda, uno de los espacios verdes más conc
 - Conviene ir un día laborable por la mañana si se quiere tener el césped casi para uno mismo, ya que los fines de semana y las tardes atraen a grandes grupos familiares
 - Es mejor evitar las tardes de viernes y sábado, cuando el parque registra su mayor afluencia. En Sharjah el fin de semana va de viernes a domingo
 - Se recomienda llevar manta, comida y bebida propias para el pícnic
-- La entrada es gratuita, pero conviene llevar efectivo o una tarjeta por si se encuentra algún pequeño puesto de venta dentro del parque
+- Se paga una pequeña entrada
 - Se agradece una vestimenta discreta, como en cualquier parque público de los Emiratos Árabes Unidos, aunque no exista una norma formal que lo exija
 - El error más común entre los visitantes es tratarlo como un parque temático y esperar atracciones; lo aconsejable es venir a disfrutar de la experiencia de pícnic y paseo para la que en realidad está pensado
 
-Si se viaja con niños, conviene llevar un balón o un frisbee: los campos están precisamente para eso, y a nadie le extrañará ver un partido improvisado extendiéndose por el césped.
+Si se viaja con niños, conviene llevar un balón, pero solo se puede jugar en los campos delimitados, porque los deportes están prohibidos en el resto del parque.

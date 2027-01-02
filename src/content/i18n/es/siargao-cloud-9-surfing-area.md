@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: siargao-cloud-9-surfing-area
-srcHash: '803e3322b124'
+srcHash: '34502e4108af'
 title: 'Zona de surf Cloud 9: guía de viaje de Siargao'
 description: Cloud 9 es el break de arrecife más emblemático de Siargao, a las afueras de General Luna, célebre por sus tubos huecos y su icónico paseo de madera que se adentra en el Pacífico.
-quickAnswer: Cloud 9 es el break de arrecife más emblemático de Siargao, a las afueras de General Luna, célebre por sus tubos huecos y su icónico paseo de madera que se adentra en el Pacífico. Quienes no practican surf suelen ir a ver el amanecer y el atardecer desde la torre mirador, mientras que los surfistas de cualquier nivel pueden alquilar tablas o reservar un instructor allí mismo, en la playa. Es un lugar muy conocido y concurrido, así que conviene ir a primera hora de la mañana (antes de las 8 a. m.) para disfrutarlo en su mejor momento.
+quickAnswer: Cloud 9 es el break de arrecife más emblemático de Siargao, a las afueras de General Luna, célebre por sus tubos huecos y su icónico paseo de madera que se adentra en el Pacífico. Quienes no practican surf suelen ir a ver el amanecer y el atardecer en el paseo de madera, mientras que los surfistas de cualquier nivel pueden alquilar tablas o reservar un instructor allí mismo, en la playa. Es un lugar muy conocido y concurrido, así que conviene ir a primera hora de la mañana (antes de las 8 a. m.) para disfrutarlo en su mejor momento.
 faq:
   - q: ¿Cómo llego a Cloud 9 desde el aeropuerto?
     a: Vuela hasta el aeropuerto de Sayak (IAO) y luego toma una van, un triciclo o un habal-habal para un trayecto de unos 40 a 50 minutos hasta General Luna. Desde allí, Cloud 9 queda a otros 10-15 minutos en triciclo o a unos 20 minutos en bicicleta hasta el paseo de madera.
   - q: ¿Es Cloud 9 apto para surfistas principiantes?
     a: El break principal del arrecife es rápido y poco profundo, más adecuado para surfistas de nivel intermedio y avanzado. Los principiantes pueden alquilar tablas y reservar instructores directamente en la playa, quienes suelen llevar a los surfistas nuevos a breaks cercanos más suaves, como Jacking Horse o Quicksilver.
   - q: ¿Cuál es el mejor momento para visitar y evitar las multitudes?
-    a: 'Ve antes de las 8 a. m. o al final de la tarde, cerca de la puesta de sol: estas son las franjas más tranquilas tanto para la torre mirador del paseo como para el agua.'
+    a: Ve antes de las 8 a. m. La tarde, hasta la puesta de sol, es el momento más concurrido del día, tanto en el paseo como en el agua.
   - q: ¿Cuál es la mejor temporada para surfear en Cloud 9?
     a: De agosto a noviembre llegan los oleajes más grandes y constantes, y el mejor surf, aunque también es la temporada de mayor afluencia. De marzo a junio las olas son más pequeñas y tranquilas, más adecuadas para surfistas con menos experiencia.
   - q: ¿Necesito reservar una clase de surf con anticipación?
@@ -36,7 +36,7 @@ La dirección exacta corresponde a un tramo específico de la costa (R578+F36) e
 
 ## Qué ver y hacer
 
-El paseo de madera y la torre mirador son la primera parada obligada y gratuita: subir permite ver el arrecife en toda su amplitud, la fila de surfistas esperando las series y, a la hora indicada, un cielo que pasa del rosa al naranja sobre el agua. En cuanto al surf propiamente dicho, el break de arrecife de Cloud 9 es exigente de verdad: coral poco profundo, un despegue veloz y una ola que premia la experiencia.
+El paseo de madera y la torre mirador son la primera parada obligada, con una vista amplia en la que se ve el arrecife en toda su amplitud, la fila de surfistas esperando las series y, a la hora indicada, un cielo que pasa del rosa al naranja sobre el agua. Es posible que en el paseo de madera cobren una pequeña entrada. En cuanto al surf propiamente dicho, el break de arrecife de Cloud 9 es exigente de verdad: coral poco profundo, un despegue veloz y una ola que premia la experiencia.
 
 Aun así, los principiantes tienen su lugar: junto al acceso a la playa, cerca del paseo, se alinean varias escuelas de surf y puestos de alquiler de equipo que ofrecen tablas e instructores dispuestos a llevarte remando hacia secciones más suaves y benévolas cercanas, o a organizar una salida en bote hacia breaks más tranquilos como Quicksilver o Jacking Horse para quienes aún están ganando confianza.
 

@@ -84,7 +84,7 @@ faq:
     a: Augustus the Strong, Elector of Saxony and King August II of Poland. He's shown as a Roman Caesar on horseback. The gilded copper statue dates from 1736 and was regilded in a restoration finished in 2003.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## A king in gold, mid-stride
 
@@ -143,7 +143,7 @@ By tram, get off at **Neustädter Markt**, which is served by lines 3, 4, 7 and 
 
 Use the statue as a starting point. Hauptstraße runs north from it as a wide pedestrian boulevard lined with plane trees. Halfway along is the Dreikönigskirche, where you can climb the tower. The avenue ends at Albertplatz, on the edge of the Äußere Neustadt with its bars and the courtyards of the Kunsthofpassage.
 
-Turn the other way and walk down to the Elbe meadows on the Neustadt bank. This is where you get the skyline Canaletto painted. From left to right, you see the Hofkirche, the Semperoper behind it and the Frauenkirche's dome across the water. Go there after the statue and you'll see why Augustus put his city on this river.
+Turn the other way and walk down to the Elbe meadows on the Neustadt bank. This is where you get the skyline Canaletto painted. Across the water, from left to right, you see the Frauenkirche's dome, the Hofkirche and the Semperoper. Go there after the statue and you'll see why Augustus put his city on this river.
 
 Nearby, also worth a look:
 

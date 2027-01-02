@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: nha-trang-eo-luong-son
-srcHash: 'd7eaea81a835'
+srcHash: '2870916d566e'
 title: 'Đèo Lương Sơn: guía de viaje de Nha Trang (4.7★)'
-description: En Bắc Nha Trang, sobre la carretera Phạm Văn Đồng, el Đèo Lương Sơn es un puerto de montaña que bordea la costa a unos 30–40 minutos en moto al norte de la playa principal de la ciudad. Con una valoración de 4.7★ (979 reseñas), le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber.
-quickAnswer: 'En Bắc Nha Trang, sobre la carretera Phạm Văn Đồng, el Đèo Lương Sơn es un puerto de montaña que bordea la costa a unos 30–40 minutos en moto al norte de la playa principal de la ciudad. Como la carretera está abierta a todas horas, lo ideal es subir al amanecer: la luz cae sobre el mar y apenas hay tráfico. Para detenerse, utilice únicamente los apartaderos amplios.'
+description: En Bắc Nha Trang, sobre la carretera Phạm Văn Đồng, el Đèo Lương Sơn es un puerto de montaña que bordea la costa a unos 10 km al norte del centro de la ciudad. Con una valoración de 4.7★ (979 reseñas), le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber.
+quickAnswer: 'En Bắc Nha Trang, sobre la carretera Phạm Văn Đồng, el Đèo Lương Sơn es un puerto de montaña que bordea la costa a unos 10 km al norte del centro de la ciudad. Como la carretera está abierta a todas horas, lo ideal es subir al amanecer: la luz cae sobre el mar y apenas hay tráfico. Para detenerse, utilice únicamente los apartaderos amplios.'
 faq:
   - q: ¿Cómo se llega al Đèo Lương Sơn desde el centro de Nha Trang?
-    a: Hay que tomar hacia el norte la carretera costera Phạm Văn Đồng, que deja atrás las torres cham de Po Nagar y Hòn Chồng. El puerto se encuentra en Bắc Nha Trang, a unos 30–40 minutos en moto desde el paseo marítimo de Trần Phú. Puede alquilar una moto o pedir un Grab, pero conviene dejar organizada de antemano la vuelta.
+    a: Hay que tomar hacia el norte la carretera costera Phạm Văn Đồng, que deja atrás las torres cham de Po Nagar y Hòn Chồng. El puerto se encuentra en Bắc Nha Trang, a unos 10 km al norte del centro de la ciudad. Puede alquilar una moto o pedir un Grab, pero conviene dejar organizada de antemano la vuelta.
   - q: ¿Cuál es el mejor momento para visitar el puerto?
     a: El amanecer. Como la costa mira al este, el sol sale sobre el mar, y a primera hora la carretera está tranquila y hace más fresco. La segunda mejor opción es la luz de última hora de la tarde. Si no conoce las curvas, no lo recorra de noche.
   - q: ¿Se puede visitar el Đèo Lương Sơn de noche?
@@ -20,7 +20,7 @@ faq:
 
 ## Una carretera que deja atrás la ciudad
 
-A su espalda va desapareciendo la franja hotelera de Nha Trang. Al norte de la ciudad, la carretera costera Phạm Văn Đồng pasa junto a Hòn Chồng y los poblados pesqueros de Vĩnh Lương hasta que empieza a curvarse cuesta arriba. Esa subida es el Đèo Lương Sơn. *Đèo* significa «puerto de montaña», y este se abre paso entre laderas de granito cubiertas de matorral y la inmensidad del mar de China Meridional.
+A su espalda va desapareciendo la franja hotelera de Nha Trang. Al norte de la ciudad, la carretera costera Phạm Văn Đồng pasa junto a Hòn Chồng y luego empieza a curvarse cuesta arriba. Esa subida es el Đèo Lương Sơn, que conduce hasta los poblados pesqueros de Vĩnh Lương. *Đèo* significa «puerto de montaña», y este se abre paso entre laderas de granito cubiertas de matorral y la inmensidad del mar de China Meridional.
 
 Aquí no se viene a ver ningún edificio ni hay taquilla alguna. Lo que atrae es el propio trayecto y las vistas que se descubren en las curvas que dan al mar. Abajo, la costa se fragmenta en pequeñas calas salpicadas de barcas pesqueras redondas, y más allá se extiende el largo arco azul del agua. Es un hallazgo más tranquilo que los grandes reclamos de la ciudad, ya que la mayoría de quienes viajan hacia el norte lo atraviesan a toda prisa camino de otro destino.
 
@@ -34,7 +34,7 @@ Estas son sus opciones:
 - **Grab en moto o en coche:** resulta fácil reservarlo para la ida. Encontrar uno de vuelta desde el puerto puede llevar un buen rato, de modo que pida al conductor que le espere o reserve también el regreso.
 - **Taxi por horas:** pacte el trayecto de ida y vuelta y el tiempo de espera antes de salir.
 
-Desde el centro se tarda unos 30–40 minutos, según el tráfico que haya en los alrededores del puente.
+Está a unos 10 km del centro, y el tiempo de trayecto depende del tráfico que haya en los alrededores del puente.
 
 ## Elegir la hora para subir
 

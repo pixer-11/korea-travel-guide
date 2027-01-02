@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: ushuaia-laguna-esmeralda
-srcHash: '1431a13c6dcc'
+srcHash: '48adb57db19f'
 title: 'Laguna Esmeralda: guía de viaje de Ushuaia (4.9★)'
 description: En el valle de Tierra Mayor, a unos 20 km al noreste de Ushuaia por la Ruta Nacional 3, se encuentra la Laguna Esmeralda, un lago de origen glaciar. Con 4.9★ (5,268 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: A unos 20 km al noreste de Ushuaia, siguiendo la Ruta Nacional 3, la Laguna Esmeralda ocupa una cuenca glaciar del valle de Tierra Mayor. Se llega por un sendero embarrado y, en general, de pendiente suave, que atraviesa bosque de lengas y turberas a lo largo de unos 9–10 km de ida y vuelta. Conviene reservar entre 3 y 5 horas, llevar botas impermeables y salir temprano para adelantarse a los grupos que llegan en los traslados.
+quickAnswer: 'A unos 20 km al noreste de Ushuaia, siguiendo la Ruta Nacional 3, la Laguna Esmeralda ocupa una cuenca glaciar del valle de Tierra Mayor. Se llega por un sendero embarrado y, en general, de pendiente suave, que atraviesa bosque de lengas y turberas a lo largo de unos 8.6 km de ida y vuelta. Conviene reservar entre 3 y 5 horas, llevar botas impermeables y salir temprano: no entre en el sendero después de las 15:00 en primavera y verano, ni después de las 12:00 en otoño e invierno.'
 faq:
   - q: ¿Cómo se llega a la Laguna Esmeralda desde Ushuaia?
     a: El inicio del sendero está junto a la Ruta Nacional 3, en el valle de Tierra Mayor, a unos 20 km al noreste de Ushuaia. Desde el centro de la ciudad salen minibuses que dejan allí a los excursionistas y los recogen más tarde. También puede ir en taxi o en remís, acordando antes la hora de regreso, o bien en coche propio y estacionar al costado de la carretera.
   - q: ¿Cuánto dura la caminata a la Laguna Esmeralda?
-    a: Cada tramo mide unos 4.5 km, de modo que el recorrido completo ronda los 9–10 km. La mayoría de la gente emplea entre 3 y 5 horas en total, contando el rato que pasa junto a la laguna. El barro profundo de la turbera puede hacer que avance más despacio.
+    a: Son unos 8.6 km entre ida y vuelta. La mayoría de la gente emplea entre 3 y 5 horas en total, contando el rato que pasa junto a la laguna. El barro profundo de la turbera puede hacer que avance más despacio.
   - q: ¿Es un sendero difícil?
     a: El desnivel es moderado y no hay pasos técnicos. La verdadera dificultad es el barro, porque el tramo central cruza una turbera que suele estar empapada. Unas botas impermeables y unas polainas marcan una gran diferencia.
   - q: ¿Se puede visitar la Laguna Esmeralda en invierno?
@@ -46,7 +46,7 @@ Después, los árboles se abren al fondo del valle. Esta es la turba, la turbera
 
 Fíjese en los diques de los castores. Estos animales norteamericanos se llevaron a Tierra del Fuego en la década de 1940 para un negocio peletero que nunca prosperó. Al no tener depredadores naturales, se multiplicaron. Sus represas han inundado partes de este valle, donde ahora se alzan en el agua árboles muertos de color gris.
 
-En el último tramo se sube un poco por una morrena antes de que aparezca la laguna. Según el estado del barro, la mayoría de la gente tarda entre 1.5 y 2.5 horas en recorrer los aproximadamente 4.5 km de cada trayecto.
+En el último tramo se sube un poco por una morrena antes de que aparezca la laguna. Según el estado del barro, la mayoría de la gente tarda entre 1.5 y 2.5 horas en recorrer los aproximadamente 4.3 km de cada trayecto.
 
 ## Barro, viento y qué ponerse
 
@@ -63,7 +63,7 @@ El tiempo en el valle cambia en un momento, incluso en enero. Lleve varias capas
 
 En invierno, la excursión es otra. Aproximadamente de junio a septiembre, la nieve cubre el sendero y la turbera se congela. Muchos visitantes la hacen con raquetas, a menudo en salidas guiadas, y la propia laguna puede estar helada en parte o por completo.
 
-A mediados del invierno hay pocas horas de luz, así que los tiempos se ajustan. Es un espacio natural de libre acceso, sin horario de apertura ni de cierre. En Ushuaia la luz varía muchísimo a lo largo del año, desde las largas tardes de verano hasta los breves días invernales. Calcule terminar bastante antes de que oscurezca. Antes de salir, consulte el pronóstico y el estado actual del sendero en la oficina de turismo o en una agencia.
+A mediados del invierno hay pocas horas de luz, así que los tiempos se ajustan. Es un espacio natural de libre acceso, pero no entre en el sendero después de las 15:00 en primavera y verano, ni después de las 12:00 en otoño e invierno. En Ushuaia la luz varía muchísimo a lo largo del año, desde las largas tardes de verano hasta los breves días invernales. Calcule terminar bastante antes de que oscurezca. Antes de salir, consulte el pronóstico y el estado actual del sendero en la oficina de turismo o en una agencia.
 
 ## Compartir el sendero y la laguna
 
@@ -80,6 +80,6 @@ Los conductores de los traslados y las agencias pequeñas suelen preferir el pag
 
 ## Hasta el glaciar
 
-Algunos excursionistas en buena forma siguen más allá de la laguna. Una ruta más empinada y accidentada asciende hacia el glaciar Ojo del Albino, en lo alto. Exige pisar roca suelta y orientarse sin camino claro, y cerca del hielo entraña auténticos peligros. La mayoría de quienes la hacen van con un guía local.
+Algunos excursionistas en buena forma siguen más allá de la laguna. Una ruta más empinada y accidentada asciende hacia el glaciar Ojo del Albino, en lo alto. Exige pisar roca suelta y orientarse sin camino claro, y cerca del hielo entraña auténticos peligros. La oficina provincial de turismo indica que solo se debe hacer con un guía de montaña habilitado.
 
 Si da media vuelta en la laguna, el descenso es más rápido, aunque tendrá que cruzar la turbera por segunda vez. Reserve unos minutos en el inicio del sendero para quitar el barro de las botas antes de subir al vehículo de nadie.

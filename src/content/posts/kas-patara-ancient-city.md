@@ -89,7 +89,7 @@ Bring water and sun protection. There's very little shade once you're past the e
 
 ## The beach at the end of it
 
-Patara's other claim to fame is the beach beyond the dunes, a long stretch of pale sand backed by Mediterranean scrub, largely undeveloped because it's a protected loggerhead turtle nesting site. Combine ticket and towel: many visitors do ruins first, swim after.
+Patara's other claim to fame is the beach beyond the dunes, a long stretch of pale sand backed by Mediterranean scrub, largely undeveloped because it's a protected loggerhead turtle nesting site. From May to the end of September the beach is closed at night, from 8pm to 8am. Combine ticket and towel: many visitors do ruins first, swim after.
 
 There's a small café setup near the beach access, but options are limited, so pack snacks if you're staying past midday.
 

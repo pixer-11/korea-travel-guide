@@ -1,6 +1,6 @@
 ---
 title: 'Ninh Kieu Wharf: Can Tho Travel Guide (4.4★)'
-description: Ninh Kieu Wharf is Can Tho's riverside promenade on the Hau River, open 24 hours, best visited at sunrise or right before sunset for cooler air and river light. 4.4★ (15,960 reviews). What visitors say, hours, and tips.
+description: Ninh Kieu Wharf is Can Tho's riverside promenade where the Can Tho River meets the Hau, open 24 hours, best visited at sunrise or right before sunset for cooler air and river light. 4.4★ (15,960 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Can Tho
 category: attraction
@@ -56,13 +56,7 @@ place:
 tags:
   - can tho
   - park
-quickAnswer: >-
-  Ninh Kieu Wharf is Can Tho's riverside promenade on the Hau River, open 24
-  hours, best visited at sunrise or right before sunset for cooler air and river
-  light. It gets packed on weekend evenings between 5pm and 11pm, so if you want
-  space to actually see the water, come mid-morning or early afternoon instead.
-  Budget an hour for the boardwalk alone, or half a day if you add a boat ride
-  to the floating markets.
+quickAnswer: Ninh Kieu Wharf is Can Tho's riverside promenade where the Can Tho River meets the Hau, open 24 hours, best visited at sunrise or right before sunset for cooler air and river light. It gets packed on weekend evenings between 5pm and 11pm, so if you want space to actually see the water, come mid-morning or early afternoon instead. Budget an hour for the boardwalk alone, or half a day if you add a boat ride to the floating markets.
 faq:
   - q: Is Ninh Kieu Wharf free to visit?
     a: >-
@@ -92,15 +86,15 @@ updatedDate: '2027-01-02'
 ---
 ## Why go
 
-Ninh Kieu Wharf is where Can Tho meets its river. This curved boardwalk along the Hau River has been the city's civic front porch for over a century, and it still works that way, locals jog here at dawn, families stroll after dinner, boat touts call out from the pier.
+Ninh Kieu Wharf is where Can Tho meets its river. This curved boardwalk along the Can Tho River has been the city's civic front porch for over a century, and it still works that way, locals jog here at dawn, families stroll after dinner, boat touts call out from the pier.
 
-You come here for the water, not for any single monument. The Hau River, one of the Mekong's two main branches in the delta, spreads out wide and brown in front of you, dotted with cargo boats and the low wooden hulls used for the floating markets upstream.
+You come here for the water, not for any single monument. The Can Tho River joins the Hau, one of the Mekong's two main branches in the delta, close to the wharf. The water spreads wide and brown in front of you, dotted with cargo boats and the low wooden hulls used for the floating markets upstream.
 
 ## Getting there
 
-The wharf sits right in central Ninh Kieu district, at 106 Đường Hai Bà Trưng, an easy walk from most hotels in town. If you're staying anywhere near Hai Ba Trung or Chau Van Liem streets, you can be there in ten minutes on foot.
+The wharf sits right in central Ninh Kieu ward, at 106 Đường Hai Bà Trưng, an easy walk from most hotels in town. If you're staying anywhere near Hai Ba Trung or Chau Van Liem streets, you can be there in ten minutes on foot.
 
-From farther out, a Grab taxi or motorbike-taxi is cheap and simple, just tell the driver "bến Ninh Kiều." Can Tho's airport is about 10km away. From Ho Chi Minh City, it's roughly a three to four hour drive or a short flight.
+From farther out, a Grab taxi or motorbike-taxi is cheap and simple, just tell the driver "bến Ninh Kiều." Can Tho's airport is about 10km away. From Ho Chi Minh City, it's roughly a three to four hour drive, and there is no direct flight.
 
 ## What to see and do
 

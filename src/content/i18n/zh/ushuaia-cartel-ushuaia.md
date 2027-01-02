@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: ushuaia-cartel-ushuaia
-srcHash: '344aa30ad3a8'
+srcHash: '0b0369020db6'
 title: 乌斯怀亚地标字牌（Cartel）旅行指南（4.8★）
 description: 乌斯怀亚地标字牌（Cartel Ushuaia）是一座拼出城名的露天字牌，位于火地岛乌斯怀亚的Luis Pedro Fique，来“世界尽头”打卡拍照基本都会到这里。评分4.8★（3,709条评价），本文汇总游客评价、开放时间和实用建议。
 quickAnswer: 乌斯怀亚地标字牌（Cartel Ushuaia）是一座拼出城名的露天字牌，位于火地岛乌斯怀亚的Luis Pedro Fique，来“世界尽头”的游客几乎都会到这里拍照留念。你随时都可以来，站在字牌前也不花一分钱。想拍到没有旁人的画面，通常要稍等片刻，建议预留15–20分钟，拍完再顺路去海湾边走一走。
 faq:
   - q: 乌斯怀亚地标字牌具体在哪里？
-    a: 字牌就在乌斯怀亚的Luis Pedro Fique。大多数游客会从圣马丁大街（Avenida San Martín）往海湾方向步行下坡过来。旅游码头（Muelle Turístico）和海事与监狱博物馆（Museo Marítimo y del Presidio）都在附近的海滨。
+    a: 字牌就在乌斯怀亚的Luis Pedro Fique。大多数游客会从圣马丁大街（Avenida San Martín）往海湾方向步行下坡过来。旅游码头（Muelle Turístico）就在附近的海滨。
   - q: 什么时候拍字牌最好？
     a: 字牌是露天的，所以你随时都可以来。夏季傍晚天黑得晚，光线柔和，持续时间也长。邮轮游客和跟团出发的人一般还没到，清晨来通常能避开人潮。这里天气说变就变，路过时如果山上没有云遮挡，就赶紧拍。
   - q: 在这里需要待多久？
@@ -15,7 +15,7 @@ faq:
   - q: 人多吗？
     a: 这里是乌斯怀亚最出名的拍照点之一，游客不会少，邮轮靠港时尤其多。大家会自觉轮流拍照，也常常互相帮忙拍。
   - q: 附近还有什么可去的？
-    a: 沿着海岸走，可以到比格尔海峡游船的出发地旅游码头（Muelle Turístico），还有海事与监狱博物馆（Museo Marítimo y del Presidio）。想吃饭购物，就往坡上走，到圣马丁大街（Avenida San Martín）去。火地岛国家公园和世界尽头火车（Tren del Fin del Mundo）在城西，需要另外安排半天时间。
+    a: 海岸边有比格尔海峡游船的出发地旅游码头（Muelle Turístico）。海事与监狱博物馆（Museo Marítimo y del Presidio）在Yaganes街。想吃饭购物，就往坡上走，到圣马丁大街（Avenida San Martín）去。火地岛国家公园和世界尽头火车（Tren del Fin del Mundo）在城西，需要另外安排半天时间。
 ---
 
 ## 来过南方的证明
@@ -31,7 +31,7 @@ faq:
 附近几个好认的地标：
 
 - **旅游码头（Muelle Turístico）**：前往比格尔海峡和莱斯埃克莱勒灯塔（Les Eclaireurs）的游船都从这里出发
-- **海事与监狱博物馆（Museo Marítimo y del Presidio）**：由旧监狱改建，沿海岸往东走一小段就到
+- **海事与监狱博物馆（Museo Marítimo y del Presidio）**：由旧监狱改建，位于码头以东的Yaganes街
 - **迈普大道（Avenida Maipú）**：沿海公路，地势平坦，拍完照适合在这里散步
 
 从马尔维纳斯阿根廷国际机场打车进城，路程不远。火地岛国家公园和世界尽头火车（Tren del Fin del Mundo）都在城西，最好另外安排半天。

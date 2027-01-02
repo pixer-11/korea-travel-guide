@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cusco-plaza-san-blas
-srcHash: '2ee21189d4bc'
+srcHash: '5e4fe50f26aa'
 title: 'Plaza San Blas: guía de viaje de Cusco (4.5★)'
 description: 'En lo alto de la Cuesta de San Blas, dentro del barrio artesano de San Blas, en Cusco, se encuentra esta pequeña plaza en pendiente, a unos 10–15 minutos de empinada subida desde la Plaza de Armas. Valoración de 4.5★ (3,225 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En lo alto de la Cuesta de San Blas, dentro del barrio artesano de San Blas, en Cusco, se encuentra la Plaza San Blas, una pequeña plaza en pendiente a la que se llega tras 10–15 minutos de empinada subida desde la Plaza de Armas. Merece la visita por el encalado Templo de San Blas y su púlpito de cedro tallado, por los talleres de las callejuelas que la rodean y por las vistas desde las azoteas. Para sobrellevar mejor la altitud, conviene ir por la mañana, con buena luz, y caminar sin prisas.
@@ -26,7 +26,7 @@ Cusco se encuentra a unos 3,400 metros de altitud, y San Blas queda por encima d
 
 ## La subida por la Cuesta de San Blas
 
-Hasta aquí solo se llega caminando. Desde la Plaza de Armas, deje atrás la catedral y suba por la calle Hatunrumiyoc, donde la Piedra de los Doce Ángulos encaja en un muro inca de andesita perfectamente labrada. Más adelante, la calle pasa a llamarse Cuesta de San Blas, se estrecha, se llena de escalones y desemboca por fin en la plaza.
+Hasta aquí solo se llega caminando. Desde la Plaza de Armas, deje atrás la catedral y suba por la calle Hatunrumiyoc, donde la Piedra de los Doce Ángulos encaja en un muro inca de piedra perfectamente labrada. Más adelante, la calle pasa a llamarse Cuesta de San Blas, se estrecha, se llena de escalones y desemboca por fin en la plaza.
 
 Cuente con 10–15 minutos de subida, o más si acaba de llegar a Cusco. Como los taxis no pueden entrar en estas callejuelas, caminar es la única opción realista.
 

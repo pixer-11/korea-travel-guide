@@ -61,7 +61,7 @@ faq:
   - q: How do I get from Lower Town up to Dufferin Terrace?
     a: Take the Old Quebec Funicular from the Petit-Champlain area. It lets you out at the north end of the terrace. You can also climb the Breakneck Stairs (Escalier Casse-Cou) and walk up the streets above.
   - q: How long should I spend on Dufferin Terrace?
-    a: Allow 30–60 minutes for the boardwalk itself. Add an hour or more if you continue south along the Governors' Promenade toward the Plains of Abraham.
+    a: Allow 30–60 minutes for the boardwalk itself. Add an hour or more if you continue south toward the Plains of Abraham along the Governors' Promenade, which is closed in winter.
   - q: Is Dufferin Terrace open at night?
     a: It's a public promenade, so you can walk it at any hour. In the evening the Château Frontenac is floodlit and you can see the lights of Lévis across the river.
   - q: What is there to do on Dufferin Terrace in winter?
@@ -79,7 +79,7 @@ The terrace was inaugurated in 1879 and is named for Lord Dufferin, a Governor G
 
 ## What you're looking at
 
-Stand at the railing and the river does most of the talking. Look across and slightly right for these landmarks:
+Stand at the railing and the river does most of the talking. Look out for these landmarks:
 
 - **Lévis**, the town on the south shore, with the ferry crossing back and forth below you
 - **Île d'Orléans**, the low green island downstream to the east
@@ -99,7 +99,7 @@ Check the funicular's current fare and hours at its lower station or official si
 
 ## Following the boardwalk south
 
-Walk away from the Château and the crowd thins out. At the southern end, wooden stairs climb into the Governors' Promenade. This is a cliffside walkway that clings to the rock below the Citadel and leads on toward the Plains of Abraham. It has a lot of steps, but the river views are the best on the route.
+Walk away from the Château and the crowd thins out. At the southern end, wooden stairs climb into the Governors' Promenade. This is a cliffside walkway that clings to the rock below the Citadel and leads on toward the Plains of Abraham. It has a lot of steps, but the river views are the best on the route. The promenade closes for the winter once significant snow or freezing rain builds up.
 
 In winter the terrace changes. A long toboggan slide is set up near the Château end, and riders sit on wooden toboggans that race down a run of ice. The season and running times depend on conditions, so confirm them before you go.
 
@@ -119,6 +119,6 @@ Pair the terrace with what surrounds it rather than treating it as a single phot
 
 - Ride the funicular down, wander Rue du Petit-Champlain, then walk back up
 - Peek into the Château Frontenac lobby next door
-- Continue along the Governors' Promenade to the Plains of Abraham for a longer walk
+- Carry on to the Plains of Abraham for a longer walk
 
 Bring a layer even in summer. The terrace faces straight onto the river from a high cliff, and it is exposed to whatever wind is coming up the valley. In winter, sturdy boots matter, because the wooden boards can be icy.

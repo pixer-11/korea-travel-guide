@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: phu-quoc-chuon-chuon-bistro-bar
-srcHash: 'c1caaa5cebf1'
+srcHash: '44f03b152dbe'
 title: Chuồn Chuồn Bistro & Bar：富国岛旅行指南
 description: Chuồn Chuồn Bistro & Bar 是位于富国岛镇陈兴道街（Tran Hung Dao Street）69号山顶的一家小酒馆兼天空酒吧，以俯瞰阳东（Duong Dong）的日落景观、越式融合菜和鸡尾酒著称。
 quickAnswer: Chuồn Chuồn Bistro & Bar 是一家位于富国岛镇陈兴道街（Tran Hung Dao Street）69号山顶的小酒馆兼天空酒吧，以俯瞰阳东（Duong Dong）的日落景观、越式融合菜和鸡尾酒著称。这里很适合悠闲地吃顿晚餐。建议在日落时分或晚上6点后前往，体验最佳氛围；周末最好提前预订或早点到店，因为很快就会客满。
@@ -15,7 +15,7 @@ faq:
   - q: 应该安排多长时间游览？
     a: 大多数游客会花大约1.5–2小时享用一顿丰盛的晚餐并搭配饮品，不过这里轻松惬意的酒廊氛围也很适合多待一会儿。
   - q: 附近有什么可以一起游览的地方？
-    a: 开车或骑摩托车只需几分钟，就能到达阳东镇（Duong Dong）的港口和建在礁石上的丁考庙（Dinh Cau）。白藤街（Bach Dang Street）夜市的场地租约于2026年初终止，摊位一直在陆续搬迁，如果打算围绕夜市安排行程，建议先向酒店打听一下。
+    a: 开车或骑摩托车只需几分钟，就能到达阳东镇（Duong Dong）的港口和建在礁石上的丁考庙（Dinh Cau）。白藤街（Bach Dang Street）夜市失去了场地租约：临时延期已于2026年2月28日到期，官员曾表示正在寻找新的场地。如果打算围绕夜市安排行程，建议先向酒店打听一下。
 ---
 
 ## 为什么值得一去

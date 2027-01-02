@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lyon-quais-de-saone-a-lyon
-srcHash: '1b36705e05b5'
+srcHash: 'b48cb40ebc62'
 title: 'Quais de Saône: Guía de viaje de Lyon (4,5★)'
 description: 'Los Quais de Saône son el paseo fluvial de Lyon a lo largo del Quai Fulchiron, en el distrito 5, abierto las 24 horas y de acceso libre en cualquier momento. 4,5★ (240 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: 'Los Quais de Saône son el paseo fluvial de Lyon a lo largo del Quai Fulchiron, en el distrito 5, abierto las 24 horas y de acceso libre en cualquier momento. Conviene ir temprano: entre semana el momento más tranquilo es de 7 a 8 de la mañana, y los fines de semana de 8 a 12, antes de que lleguen corredores, ciclistas y grupos de picnic. Para pasear entre el Vieux Lyon y el tramo sur, más tranquilo, del Saona, hay que reservar una hora o dos.'
@@ -28,7 +28,7 @@ Los vecinos lo recorren en bici, van a correr o simplemente se sientan en el mur
 
 El tramo del Quai Fulchiron se encuentra en el distrito 5, justo debajo del Vieux Lyon y de la colina de Fourvière. La estación de metro más cercana es Vieux Lyon, en la línea D: desde allí hay solo dos minutos a pie hasta el agua.
 
-Si vienes desde Bellecour o la Presqu'île, cruza el Saona por el Pont Bonaparte o el Pont Maréchal Juin y llegarás casi directamente al muelle. A lo largo de la ruta hay varias estaciones de Vélo'v, por si prefieres recorrer más distancia en bicicleta.
+Si vienes desde Bellecour o la Presqu'île, cruza el Saona por el Pont Bonaparte y llegarás al extremo norte del Quai Fulchiron. A lo largo de la ruta hay varias estaciones de Vélo'v, por si prefieres recorrer más distancia en bicicleta.
 
 ## Qué ver y hacer
 
@@ -39,7 +39,7 @@ Algunas cosas que merece la pena incluir en el paseo:
 - Las traboules y las fachadas antiguas del Vieux Lyon, a solo unos pasos tierra adentro
 - La Passerelle Saint-Georges y la Passerelle du Palais de Justice, pasarelas peatonales con vistas al río en ambas direcciones
 - Bancos junto al río y zonas de césped cerca del Quai Fulchiron, muy populares para hacer picnic en las tardes cálidas
-- Puestos de libreros (bouquinistes) y pequeños tenderetes que a veces se instalan a lo largo de las orillas
+- El mercado de arte de los domingos en el Quai Romain Rolland, justo al norte del Quai Fulchiron, y los libreros del otro lado del río, en el Quai de la Pêcherie
 
 En verano, tras la puesta del sol el muelle se convierte en una especie de terraza al aire libre, con gente reunida sobre el empedrado hasta bien entrada la noche.
 
@@ -57,7 +57,7 @@ Hay que vivirlo como un paseo, no como una atracción para tachar de la lista. L
 
 - Ve temprano entre semana (de 7 a 8 de la mañana) para encontrar los caminos casi vacíos y una luz suave sobre el agua
 - No hay entrada ni horario fijo, así que no hace falta reservar ni hacer cola
-- Lleva tu propio café o picnic, ya que solo de vez en cuando se instalan puestos a lo largo de las orillas
+- Lleva tu propio café o picnic para hacer una parada junto al agua
 - Mejor combinar el paseo con una parada para tomar café en el Vieux Lyon que esperar encontrar cafeterías junto al río
 - Presta atención a los ciclistas: el camino es compartido y los vecinos circulan rápido
 

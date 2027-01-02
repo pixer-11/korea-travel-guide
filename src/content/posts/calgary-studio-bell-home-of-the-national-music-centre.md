@@ -37,28 +37,28 @@ place:
 tags:
   - "calgary"
   - "museum"
-quickAnswer: Studio Bell, home of the National Music Centre, stands at 850 4 St. SE in Calgary's East Village. It is a museum of Canadian music with collections you can play as well as look at. It opens 10am–5pm every day, but museum hours change, so check the official site before you go, then plan on two to three hours.
+quickAnswer: Studio Bell, home of the National Music Centre, stands at 850 4 St. SE in Calgary's East Village. It is a museum of Canadian music with collections you can play as well as look at. It opens 10am–5pm daily except 1 January, but museum hours change, so check the official site before you go, then plan on two to three hours.
 faq:
   - q: How do I get to Studio Bell by transit?
     a: Take the CTrain Red or Blue line to City Hall / Bow Valley College station on 7 Avenue SE. From there it is a short walk south and east into East Village, to 850 4 St. SE.
   - q: How long should I spend at Studio Bell?
     a: Plan on two to three hours. That covers the five floors, the hall of fame galleries and time in the hands-on instrument zones.
   - q: What are the opening hours?
-    a: It opens 10am–5pm every day of the week. Museum hours can change by season and on holidays, so check the official National Music Centre site before you go.
+    a: It opens 10am–5pm every day of the week, with last entry at 3:30pm, and is closed on 1 January. Museum hours can change by season and on holidays, so check the official National Music Centre site before you go.
   - q: Can you actually play the instruments?
     a: Yes. The hands-on instrument areas let you try drums, keyboards and guitars, and there are booths where you can test your voice. Visitors take turns at each station.
   - q: What else is nearby?
     a: Calgary Central Library, the Bow River RiverWalk and St. Patrick's Island are all within walking distance in East Village. Stampede Park is just to the south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Tiles, towers and a bridge over 4 Street
 
 Look up before you walk in. The building is clad in glazed terracotta tiles that curve like the body of a guitar. Allied Works Architecture designed it, and it opened in 2016 as the permanent home of the National Music Centre.
 
-There are two towers. A skybridge over 4 Street SE links them, and it connects to the restored King Edward Hotel. The King Eddy was a well-known Calgary blues bar for decades, and it is now part of the complex.
+The building rises in nine curved, interlocking towers. A skybridge over 4 Street SE links its two sides, and it connects to the restored King Edward Hotel. The King Eddy was a well-known Calgary blues bar for decades, and it is now part of the complex.
 
 ## What fills the five floors
 
@@ -81,7 +81,7 @@ The hands-on rooms are the reason to come, so treat them that way.
 - **Use headphones where provided.** Several stations are set up for private listening.
 - **Check the event calendar.** Concerts and talks happen in the performance spaces. Evening music at the King Eddy runs separately from museum hours, so confirm times before you go.
 
-The museum opens 10am–5pm all week, with no short days. Arrive by early afternoon at the latest. A late start means hurrying past the parts you came to play.
+The museum opens 10am–5pm all week, with no short days, and last entry is 1.5 hours before closing. Arrive by early afternoon at the latest. A late start means hurrying past the parts you came to play.
 
 ## Getting there and the blocks around it
 
@@ -93,4 +93,4 @@ East Village is worth pairing with your visit:
 - **The Bow River RiverWalk**, a paved path along the water north of the museum
 - **St. Patrick's Island**, a park reached by a footbridge off the RiverWalk
 
-If you are coming for the Calgary Stampede in July, Stampede Park is just south across the Elbow River. Expect the whole area to be much busier that week.
+If you are coming for the Calgary Stampede in July, Stampede Park is just to the south. Expect the whole area to be much busier that week.

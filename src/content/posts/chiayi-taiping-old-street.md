@@ -35,7 +35,7 @@ faq:
   - q: Is Taiping Old Street open at night?
     a: The street is a public lane, open day and night. Stalls and shops set their own hours, though, and many close after dark. Daytime is when there's actually something to see and eat.
   - q: Is the Taiping Suspension Bridge part of the old street?
-    a: It's nearby, but it runs separately. The bridge has its own hours and entry arrangements, and it can close for weather. Check the official Chiayi County tourism information for this month's times before you go.
+    a: It's nearby, but it runs separately. It closes on Wednesdays (except national holidays) and may close in bad weather. Weekday closing is 4:30pm from November to March and 5:30pm from April to October, and on Saturdays it stays open until 8pm. Last entry is 30 minutes before closing, so check the bridge's own website before you go.
   - q: How long should I spend at Taiping?
     a: Two to three hours covers the old street, a snack stop and the suspension bridge. Add driving time up and down the 36 Bends, which most people combine with a stop in Meishan town.
   - q: Is it very crowded?
@@ -43,7 +43,7 @@ faq:
 aiGenerated: true
 draft: false
 photoless: true
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## A village at the top of the switchbacks
 
@@ -76,7 +76,7 @@ Without a car, look up Chiayi County bus routes or tourist shuttle services towa
 
 The bridge is the big draw. The Taiping Suspension Bridge, known as 太平雲梯 (the "Taiping Cloud Ladder"), crosses a deep valley near the village. Its walkway hangs high above forested slopes. On clear days you can see across the Chiayi plain, and when the mountain mist rolls in, the far end can vanish into it.
 
-The bridge runs separately from the old street. It has its own operating hours, its own entry arrangements and its own closures for weather and maintenance. Check the official Chiayi County tourism information for this month's times and entry details before you set your day around it.
+The bridge runs separately from the old street. It closes every Wednesday unless that is a national holiday, and may also close in bad weather, so check the bridge's own website before you set your day around it. There are steps at both ends, so wheelchairs and strollers cannot go on, and high heels and open umbrellas are not allowed.
 
 The deck moves a little underfoot, as suspension bridges do. Anyone uneasy with heights should try the first section before committing to the full crossing.
 

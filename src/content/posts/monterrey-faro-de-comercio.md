@@ -43,7 +43,7 @@ place:
 tags:
   - "monterrey"
   - "old quarter"
-quickAnswer: "Faro de Comercio is a slim orange concrete monument on the Macroplaza, at the western edge of Barrio Antiguo in central Monterrey. Luis Barragán designed it in 1984, and it is built to send laser beams across the city at night. It's an outdoor sculpture you can walk up to at any hour, and 15–30 minutes is enough, so pair it with the Cathedral and an evening in Barrio Antiguo."
+quickAnswer: Faro de Comercio is a slim orange concrete monument on the Macroplaza, at the western edge of Barrio Antiguo in central Monterrey. It was built in 1983 and 1984 to a design by Luis Barragán, and it is made to send laser beams across the city at night. It's an outdoor sculpture you can walk up to at any hour, and 15–30 minutes is enough, so pair it with the Cathedral and an evening in Barrio Antiguo.
 faq:
   - q: Where exactly is Faro de Comercio in Monterrey?
     a: It stands on the Macroplaza facing the Catedral Metropolitana de Monterrey, at the western edge of Barrio Antiguo in the Centro district. Zaragoza station on Metro Line 2 is the closest stop.

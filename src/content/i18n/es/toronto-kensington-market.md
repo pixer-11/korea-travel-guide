@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-kensington-market
-srcHash: '6df236e4f784'
+srcHash: 'f9b3df4b4c99'
 title: 'Kensington Market: guía de viaje de Toronto (4.5★)'
 description: 'En pleno centro de Toronto, junto a Chinatown, Kensington Market forma una pequeña cuadrícula de calles estrechas y comerciales delimitada por Spadina Avenue, Bathurst Street, College Street y Dundas Street West. 4.5★ (426 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno centro de Toronto, junto a Chinatown, Kensington Market forma una pequeña cuadrícula de calles estrechas y comerciales delimitada por Spadina Avenue, Bathurst Street, College Street y Dundas Street West. Para llegar, tome el tranvía 510 Spadina o el 505 Dundas. Calcule entre dos y tres horas para recorrerlo a pie y, si prefiere las calles sin coches, venga en verano un domingo peatonal (Pedestrian Sunday).
@@ -41,7 +41,7 @@ No hay una ruta obligada, pero cada calle tiene su carácter. A modo de orientac
 - **Baldwin Street:** conserva el comercio de alimentación más tradicional, con pescaderías, queserías y tiendas de comestibles.
 - **Nassau Street:** esta calle transversal enlaza las demás y se presta a deambular de una parada a otra.
 
-En el lado oeste del mercado, Bellevue Square Park es el lugar donde la gente se sienta a disfrutar de lo que acaba de comprar. Busque en uno de sus bancos la estatua de bronce del actor Al Waxman, que se crio en el barrio.
+En el lado oeste del mercado, Bellevue Square Park es el lugar donde la gente se sienta a disfrutar de lo que acaba de comprar. Busque allí la estatua de bronce de tamaño natural del actor Al Waxman, que se crio en el barrio.
 
 ## Los domingos peatonales en las calles del mercado
 

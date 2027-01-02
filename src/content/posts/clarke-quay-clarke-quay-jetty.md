@@ -92,7 +92,7 @@ If you're coming from Boat Quay or Robertson Quay, you can simply follow the riv
 
 ## What to see and do
 
-The jetty itself is the boarding point for the **Singapore River Cruise** bumboats, the same green-and-cream boats that once hauled goods along the river, which run a loop between Marina Bay (Merlion Park, Marina Bay Sands), and the historic quays (Clarke and Boat). Even if you don't board, it's a good vantage point for photos of the godowns' pastel facades, the black-and-white trusses of Read Bridge, and the skyline glass towers behind them, a contrast that sums up how the district has been repurposed.
+The jetty itself is the boarding point for the **Singapore River Cruise** bumboats, the same green-and-cream boats that once hauled goods along the river, which run a loop between Marina Bay (Merlion Park, Marina Bay Sands), and the historic quays (Clarke and Boat). Even if you don't board, it's a good vantage point for photos of the godowns' pastel facades, the low span of Read Bridge, and the skyline glass towers behind them, a contrast that sums up how the district has been repurposed.
 
 Walk a few steps further to see the historical markers along the promenade that explain the godowns' original use for storing rice, spices, and rubber before the river was cleaned up in the 1970s-80s Singapore River clean-up campaign. Nearby, the Central shopping mall and Clarke Quay's covered lifestyle blocks are worth a wander for riverside dining.
 

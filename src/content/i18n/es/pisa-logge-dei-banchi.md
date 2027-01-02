@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pisa-logge-dei-banchi
-srcHash: 'fea6a34976e2'
+srcHash: '4a4e3d66dbe9'
 title: 'Logge dei Banchi: Guía de viaje de Pisa (4.3★)'
 description: 'Las Logge dei Banchi son una logia de piedra abierta en el centro de Pisa, en Via di Banchi, en el extremo sur del Ponte di Mezzo, donde Corso Italia se encuentra con el Arno. 4.3★ (1,324 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Las Logge dei Banchi son una logia de piedra abierta en el centro de Pisa, en Via di Banchi, en el extremo sur del Ponte di Mezzo, donde Corso Italia se encuentra con el Arno. La entrada es gratuita y permanece abierta las 24 horas. Los fines de semana, el momento de mayor calma va de las 7 a las 8 de la mañana, mientras que la mayor afluencia se da entre las 11am y las 11pm.
@@ -9,18 +9,18 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar las Logge dei Banchi?
     a: Los fines de semana, la franja más tranquila va de las 7am a las 8am. Conviene evitar el intervalo entre las 11am y las 11pm los sábados y domingos, cuando la multitud procedente de Corso Italia llena la arcada.
   - q: ¿Cómo llego desde la estación de Pisa Centrale?
-    a: Basta con caminar hacia el norte por Corso Italia durante unos 15 minutos. La logia queda a la izquierda, en Via di Banchi 5, justo antes del Ponte di Mezzo.
+    a: Basta con caminar hacia el norte por Corso Italia durante unos 15 minutos. La logia queda a la izquierda, justo antes del Ponte di Mezzo.
   - q: ¿Está abierta por la noche?
     a: Sí. Se trata de una arcada pública sin cerramientos laterales, así que puede entrar a cualquier hora. El paseo junto al río, a su lado, resulta ideal para una caminata nocturna.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Con diez o quince minutos basta para recorrer la arcada en sí. Conviene sumar tiempo para el Palazzo Gambacorti, justo enfrente, y para un paseo por el Lungarno.
+    a: Con diez o quince minutos basta para recorrer la arcada en sí. Conviene sumar tiempo para el Palazzo Gambacorti, justo al lado, y para un paseo por el Lungarno.
   - q: ¿Queda lejos de la Torre Inclinada?
     a: Está a unos 20 minutos a pie. Hay que cruzar el Ponte di Mezzo y seguir por Borgo Stretto hacia el norte hasta la Piazza dei Miracoli.
 ---
 
 ## Un mercado mediceo junto al río
 
-La mayoría de los visitantes la atraviesan sin detenerse. Las Logge dei Banchi se alzan al pie sur del Ponte di Mezzo, frente al Palazzo Gambacorti, el ayuntamiento de Pisa, al otro lado de la Piazza XX Settembre. Fernando I de Médici la encargó a comienzos del siglo XVII como mercado cubierto para los comerciantes de seda y lana de la ciudad. El diseño se atribuye a Bernardo Buontalenti.
+La mayoría de los visitantes la atraviesan sin detenerse. Las Logge dei Banchi se alzan al pie sur del Ponte di Mezzo, en la Piazza XX Settembre, unidas por un paso elevado al Palazzo Gambacorti, el ayuntamiento de Pisa. Fernando I de Médici la encargó a comienzos del siglo XVII como mercado cubierto para los comerciantes de seda y lana de la ciudad. El diseño se atribuye a Bernardo Buontalenti.
 
 El nombre conserva la memoria de aquel uso: los *banchi* eran los mostradores y bancos donde negociaban mercaderes y cambistas. Lo que hoy se recorre es una retícula de amplios arcos de piedra sostenidos por gruesos pilares cuadrados. Está abierta por los cuatro costados, de modo que la luz del Arno llega hasta el empedrado y la brisa del río la atraviesa sin obstáculos. Más tarde se añadió una planta superior, que hoy corona la arcada.
 
@@ -30,7 +30,7 @@ Se encuentra justo entre los dos grandes puntos de llegada de Pisa.
 
 - **Desde Pisa Centrale:** hay que caminar hacia el norte por Corso Italia, la calle comercial peatonal. La logia queda a la izquierda, justo antes del puente, a unos 15 minutos a pie.
 - **Desde la Piazza dei Miracoli:** conviene ir hacia el sur por Borgo Stretto, cruzar el Ponte di Mezzo y encontrarla justo enfrente. El trayecto lleva unos 20 minutos.
-- **Alrededores:** el Palazzo Gambacorti está justo enfrente. Los paseos del Lungarno se extienden en ambas direcciones a lo largo del río, y la calle porticada de Borgo Stretto queda justo al cruzar el puente.
+- **Alrededores:** el Palazzo Gambacorti está justo al lado. Los paseos del Lungarno se extienden en ambas direcciones a lo largo del río, y la calle porticada de Borgo Stretto queda justo al cruzar el puente.
 
 Diez o quince minutos bastan para recorrer los arcos propiamente dichos. Funciona mejor como parada en el camino entre la estación y la Torre que como visita independiente.
 
@@ -45,7 +45,7 @@ Es un espacio público, no un monumento tras una verja: no hace falta entrada ni
 
 ## Cuando el puente toma el protagonismo
 
-Su ubicación cobra especial relevancia en junio. El Gioco del Ponte, la histórica pugna medieval entre las dos mitades de la ciudad, se disputa sobre el Ponte di Mezzo el último sábado del mes, y la logia queda justo en el extremo sur de esa contienda.
+Su ubicación cobra especial relevancia en junio. El Gioco del Ponte, la histórica competición de Pisa en la que las dos mitades de la ciudad empujan un carro sobre una vía, se disputa sobre el Ponte di Mezzo el último sábado del mes, y la logia queda justo en el extremo sur de esa contienda.
 
 Antes, el día 16 de junio, la Luminara ilumina los edificios de la ribera con miles de pequeñas lámparas, y el tramo del Lungarno junto a la logia se convierte en uno de los puntos de observación más concurridos. Para cualquiera de las dos fechas, conviene llegar temprano, o resignarse a mirar desde atrás.
 

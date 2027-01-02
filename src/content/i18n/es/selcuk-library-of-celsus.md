@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: selcuk-library-of-celsus
-srcHash: 'ccd58956cf70'
+srcHash: '7ddeafad5e6d'
 title: 'Biblioteca de Celso: Guía de Viaje de Selçuk (4,8★)'
 description: 'La Biblioteca de Celso es la fachada de mármol de dos pisos que corona el corazón de Éfeso, y conviene organizar la visita en torno a ella: lo ideal es llegar a la apertura, a las 8:00, o los fines de semana antes de las 10:00, para verla antes de que los autobuses turísticos colmen la explanada. 4,8★ (11.067 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'La Biblioteca de Celso es la fachada de mármol de dos pisos que corona el corazón de Éfeso, y conviene organizar la visita en torno a ella: lo ideal es llegar a la apertura, a las 8:00, o los fines de semana antes de las 10:00, para verla antes de que los autobuses turísticos colmen la explanada. Se puede entrar tanto por la puerta superior (Puerta de Magnesia) como por la inferior (calle del Puerto), y conviene reservar medio día completo para recorrer todo el yacimiento de Éfeso. Los fines de semana el lugar se satura entre las 11:00 y las 17:00: conviene evitar esa franja si es posible.'
@@ -36,7 +36,7 @@ El yacimiento abre todos los días a las 8:00 y no cierra al mediodía. En invie
 
 La fachada en sí es la gran protagonista: dos pisos de columnas (compuestas abajo, corintias arriba), frontones curvos y triangulares, y un relieve minuciosamente tallado que ha sobrevivido a la reconstrucción tras el terremoto que derribó buena parte de la estructura siglos atrás. Lo que se contempla hoy es, en gran medida, fruto de una anastilosis —el reensamblaje de fragmentos originales— realizada en los años setenta, y no una ruina intacta desde la Antigüedad.
 
-Justo detrás de la gran entrada de la biblioteca se encuentra la Puerta de Mazeo y Mitrídates, un arco triple de menor tamaño que conduce al ágora. Conviene tener en cuenta algunos detalles prácticos:
+Junto a la biblioteca se alza la Puerta de Mazeo y Mitrídates, un arco triple de menor tamaño que conduce al ágora. Conviene tener en cuenta algunos detalles prácticos:
 
 - La fachada de la biblioteca mira hacia el este, por lo que la luz de la mañana la ilumina de frente, lo que resulta más favorable para las fotografías que el sol de mediodía
 - La terraza de mármol se vuelve resbaladiza y se llena de gente rápidamente en cuanto convergen los grupos turísticos, así que no conviene esperar poder disfrutarla con calma pasada la media mañana

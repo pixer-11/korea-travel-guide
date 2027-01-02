@@ -31,12 +31,12 @@ place:
 tags:
   - bath
   - museum
-quickAnswer: The American Museum & Gardens sits at Claverton Manor on Claverton Down, about 2.5 miles southeast of central Bath, above the Limpley Stoke valley. It opens from Tuesday to Sunday, 10am–5pm, or until 4pm in winter, and closes for a few weeks from early January. Plan on a half day for the period rooms, the quilt collection and the gardens.
+quickAnswer: The American Museum & Gardens sits at Claverton Manor on Claverton Down, about 2.5 miles southeast of central Bath, above the Limpley Stoke valley. It opens from Tuesday to Sunday, 10am–5pm, or until 4pm in winter, when the Museum in the house opens at 11am. It closes for a winter break after 3 January 2027, so check the reopening date before you go. Plan on a half day for the period rooms, the quilt collection and the gardens.
 faq:
   - q: Where is the American Museum & Gardens in Bath?
     a: It is at Claverton Manor, Claverton Down, Bath BA2 7BD. That is about 2.5 miles southeast of the city centre, near the University of Bath, on a ridge above the Limpley Stoke valley.
   - q: Is the museum open all year?
-    a: No. It closes for a few weeks from early January to about mid-February. The rest of the year it opens from Tuesday to Sunday, 10am–5pm, and on Mondays during local school holidays. In winter it shuts at 4pm. It also closes from 24 to 26 December.
+    a: No. It closes for a winter break each year from early January (after 3 January in 2027), so check the reopening date before you go. The rest of the year it opens from Tuesday to Sunday, 10am–5pm, and on Mondays during local school holidays. In winter it shuts at 4pm, and the Museum in the house does not open until 11am. It also closes from 24 to 26 December.
   - q: How long should I spend there?
     a: Allow a half day. That gives you time for the period rooms, the quilt collection and any special exhibition, plus a walk through the Mount Vernon garden and the arboretum.
   - q: How do I get there without a car?
@@ -45,7 +45,7 @@ faq:
     a: Yes. The museum has a play area and a café, and children usually find the period rooms and the big gardens easier going than a day in the city centre.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## A Bath stone house full of America
 
@@ -62,7 +62,7 @@ Look out for:
 - **The quilts and textiles**, one of the best-known collections of American quilts outside the US
 - **Folk art**: painted furniture, weathervanes and portraits by self-taught artists
 - **Native American material** in the galleries beyond the period rooms
-- **Special exhibitions**, which change and often take up a whole floor
+- **Special exhibitions**, which change and are shown in the Exhibition Gallery
 
 The house has one more footnote. A young Winston Churchill gave his first political speech in its grounds in 1897.
 
@@ -84,7 +84,7 @@ If you're walking, the Kennet and Avon Canal towpath runs along the valley floor
 
 ## Making the most of a day at Claverton
 
-The season runs from about mid-February to early January, with a separate programme around Christmas. The museum opens from Tuesday to Sunday, 10am–5pm, and shuts at 4pm in winter. It opens on Mondays only during local school holidays.
+The season ends in early January and starts again after a winter break, with a separate programme around Christmas. The site opens from Tuesday to Sunday, with shorter hours in winter. It opens on Mondays only during local school holidays.
 
 A few things make the day go better:
 

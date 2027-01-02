@@ -55,7 +55,7 @@ faq:
     a: Yes, walking on the white travertine terraces barefoot is required to protect the mineral surface, so bring a bag to carry your shoes and a swimsuit if you plan to wade in the pools.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why Hierapolis, not just Pamukkale
 
@@ -77,7 +77,7 @@ The **Necropolis**, stretching along the northern approach, is one of the most e
 
 ## When to go
 
-Because this is an open, largely shadeless plateau, midday sun between roughly 11am and 3pm is genuinely hard on the terraces, both for the crowds and the heat radiating off the white travertine. Spring (April–May) and early autumn (September–October) give warm days without peak summer heat. If you're set on summer, structure your visit around opening time or the final hours before closing, when light is softer and tour groups have mostly moved through. From May to September the gates open at 6:30am and close at 9pm.
+Because this is an open, largely shadeless plateau, midday sun between roughly 11am and 3pm is genuinely hard on the terraces, both for the crowds and the heat radiating off the white travertine. Spring (April–May) and early autumn (September–October) give warm days without peak summer heat. If you're set on summer, structure your visit around opening time or the final hours before closing, when light is softer and tour groups have mostly moved through. From May to September the South Gate opens at 6:30am and the site closes at 9pm. The North Gate opens later, at 8am in the 2025 timetable.
 
 From October to April the site is open from 8am to 6pm, and the ticket office closes at 5pm. Winter is uncrowded and the terraces with a light dusting of snow are a genuinely different sight, though the water may be cooler.
 

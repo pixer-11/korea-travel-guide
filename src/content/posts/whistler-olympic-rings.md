@@ -78,7 +78,7 @@ faq:
     a: About 15–30 minutes for photos. Add time for the winter skating rink or a summer event, or for the nearby Audain Art Museum and Whistler Public Library.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Five rings, one medal plaza
@@ -94,7 +94,7 @@ There is no road access to the rings themselves. Whistler Village is car-free, s
 - **From Vancouver:** roughly two hours north on Highway 99, the Sea-to-Sky Highway.
 - **Parking:** the municipal Day Lots sit on the edge of the village. Rates are posted at the lot pay stations.
 - **From the gondolas:** a few minutes' walk from the base of Whistler and Blackcomb.
-- **By bus:** local transit stops at Whistler Village Gateway Loop, a short stroll away.
+- **By bus:** local buses use the Gondola Transit Exchange in the village, a short stroll away.
 
 ## Getting the shot without a crowd
 

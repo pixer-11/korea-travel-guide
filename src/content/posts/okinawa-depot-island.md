@@ -45,7 +45,7 @@ faq:
     a: The rest of Mihama American Village, the ferris wheel and Sunset Beach are all a short walk away. Araha Beach is further south along the coastal path.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Pastel walls on the seawall
@@ -89,7 +89,7 @@ This is one of the busiest evening spots in central Okinawa, so plan around the 
 
 - **Come early on weekends.** The Depot Island shop opens at 10am, though other shops open later, and arriving soon after 10am usually beats the afternoon arrivals from Naha and the cruise and tour groups.
 - **Claim a sunset seat early.** Terrace tables with sea views go first. Walk in at least 45 minutes before sunset, or sit on the seawall instead.
-- **Ask about tax-free shopping.** Larger shops often offer it to foreign visitors. Carry your passport and ask at the counter before you pay.
+- **Ask about tax-free shopping.** Larger shops often offer it to foreign visitors. You pay the price with tax, then get the tax back after a customs check when you leave Japan. Carry your passport and ask at the counter before you pay.
 - **Pay how the shop prefers.** Cards and IC cards work in many places, but small stalls may want cash. Tipping is not expected in Japan, even at the American-style bars.
 - **Keep the stairs clear.** The walkways are narrow, so step aside for photos rather than blocking a landing.
 

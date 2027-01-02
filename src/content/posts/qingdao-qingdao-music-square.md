@@ -66,7 +66,7 @@ faq:
     a: May Fourth Square and the Olympic Sailing Center marina are on the same stretch of Fushan Bay seafront. Shopping malls line the inland side of Aomen Road.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## A plaza that faces the water
@@ -83,7 +83,7 @@ The metro is the simplest way to get here.
 
 - **Metro:** Take Line 2 or Line 3 to Wusi Guangchang (May Fourth Square) Station. Walk down to the waterfront, then follow Aomen Road along the bay to the square.
 - **Taxi or ride-hail:** Show the driver 音乐广场 (Yīnyuè Guǎngchǎng). If they hesitate, add 澳门路 (Aomen Road).
-- **On foot:** If you're already walking the seafront between May Fourth Square and the Olympic Sailing Center, the square is part of the same promenade.
+- **On foot:** From May Fourth Square, walk west along the seafront to the square. The Olympic Sailing Center lies the other way.
 
 The address uses the plus code 395J+F8C. Pasting it into a map app takes you straight to the spot.
 
@@ -117,7 +117,7 @@ Seafront squares in Qingdao have unwritten rules. A few habits make the visit ea
 - **Ask before photographing people.** Snapping the skyline is fine, but a nod and a gesture with your phone go down well before you take a close portrait.
 - **Watch for wheels.** Kids on scooters and skaters treat the open paving as a rink, especially on weekend afternoons.
 
-Taking the walk in sequence is the local way to do it. Start at May Fourth Square, stroll along Aomen Road past the Music Square, and finish at the sailing marina while the lights come on across the bay.
+Taking the walk in sequence is the local way to do it. Start at the Music Square, stroll east to May Fourth Square, and finish at the sailing marina while the lights come on across the bay.
 
 ## Before and after
 

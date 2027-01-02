@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: bariloche-centro-civico-bariloche
-srcHash: 'f83f4867b816'
+srcHash: '47e2b42a32a0'
 title: 'Centro Cívico: guía de viaje de Bariloche (4.6★)'
 description: El Centro Cívico es la plaza principal de San Carlos de Bariloche. Construida en piedra y madera, se encuentra en Libertad 56, a orillas del lago Nahuel Huapi, y permanece abierta las 24 horas. Tiene una valoración de 4.6★ (12,348 reseñas). Aquí encontrará lo que opinan los visitantes, los horarios y algunos consejos.
-quickAnswer: El Centro Cívico es la plaza principal de San Carlos de Bariloche. Construida en piedra y madera, se encuentra en Libertad 56, a orillas del lago Nahuel Huapi, y está abierta a cualquier hora del día y de la noche. Con una hora basta para recorrer las galerías y visitar el Museo de la Patagonia antes de bajar a la costa del lago o seguir por la calle Mitre. Es uno de los lugares más concurridos de la ciudad, así que, si quiere fotografiarlo sin multitudes, lo mejor es ir a primera hora de la mañana.
+quickAnswer: El Centro Cívico es la plaza principal de San Carlos de Bariloche. Construida en piedra y madera, se encuentra en Libertad 56, a orillas del lago Nahuel Huapi, y está abierta a cualquier hora del día y de la noche. Con una hora basta para recorrer las galerías y, en un día laborable, visitar el Museo de la Patagonia antes de bajar a la costa del lago o seguir por la calle Mitre. Es uno de los lugares más concurridos de la ciudad, así que, si quiere fotografiarlo sin multitudes, lo mejor es ir a primera hora de la mañana.
 faq:
   - q: ¿El Centro Cívico de Bariloche está abierto de noche?
-    a: Sí. La plaza nunca cierra, de modo que puede recorrer las galerías y contemplar el lago a cualquier hora. El Museo de la Patagonia, situado dentro del conjunto, tiene su propio horario, por lo que conviene consultarlo antes de ir.
+    a: Sí. La plaza nunca cierra, de modo que puede recorrer las galerías y contemplar el lago a cualquier hora. El Museo de la Patagonia, situado dentro del conjunto, tiene su propio horario y solo abre de lunes a viernes, por lo que conviene consultarlo antes de ir.
   - q: ¿Cuánto tiempo hace falta para visitar el Centro Cívico?
     a: Para la plaza, las galerías y las fotos bastan unos 30 minutos. Si piensa visitar el Museo de la Patagonia Francisco P. Moreno o pasar por la oficina de turismo para organizar excursiones, calcule una hora o más.
   - q: ¿Cuál es el mejor momento para hacer fotos?
@@ -51,7 +51,7 @@ Esa controversia se aprecia en el propio monumento. Con frecuencia su pedestal a
 
 En una de las alas del conjunto se encuentra el Museo de la Patagonia Francisco P. Moreno. Lleva el nombre del explorador cuya donación de tierras se convirtió en el núcleo del primer parque nacional de Argentina. Si desea comprender la región antes de adentrarse en la montaña, no encontrará mejor manera de aprovechar una hora.
 
-Las colecciones abarcan la historia natural de la región, los pueblos originarios del norte de la Patagonia y la llegada de los colonos. Así se descubre la otra cara del relato que cuenta, ahí fuera, la estatua de Roca. A diferencia de la plaza, el museo tiene su propio horario, de modo que le recomendamos consultarlo antes de organizar la visita.
+Las colecciones abarcan la historia natural de la región, los pueblos originarios del norte de la Patagonia y la llegada de los colonos. Así se descubre la otra cara del relato que cuenta, ahí fuera, la estatua de Roca. A diferencia de la plaza, el museo tiene su propio horario: abre de lunes a viernes, con una pausa al mediodía.
 
 ## Cómo moverse por la plaza: perros, fotos y oficina de turismo
 

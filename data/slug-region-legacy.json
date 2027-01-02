@@ -2,6 +2,7 @@
  "_comment": "Posts published before scripts/audit-slug-region.mjs existed whose slug does not start with their region. Their URLs are live and indexed; they are grandfathered, not approved. Do not add entries by hand.",
  "recorded": "2026-09-11",
  "slugs": [
+  "aberdeen-stubbs-road-lookout",
   "al-barsha-dubai-gold-souk",
   "al-barsha-hindu-temple-dubai",
   "alishan-alishan-forest-railway-garage-park",
@@ -78,6 +79,7 @@
   "tsonjin-boldog-danzanravjaa-museum": "2026-12-24: region corrected Tsonjin Boldog -> Sainshand (44.8928, 110.1393, Dornogovi province, about 460 km from the statue it was filed under). The guide spent a section telling readers it was not at Tsonjin Boldog. Slug kept so the live URL does not break; the empty Tsonjin Boldog hub 301s to Terelj.",
   "khustai-national-park-gorkhi-terelj-national-park": "2026-12-24: region corrected Khustai National Park -> Terelj (the park northeast of Ulaanbaatar; Khustai is about 100 km west of the city). The guide opened by explaining that the page had two park names on it. Slug kept so the live URL does not break.",
   "new-taipei-bopiliao-historical-block": "2026-11-07: region corrected New Taipei -> Taipei (Lane 173, Kangding Rd, Wanhua District, Taipei City). The guide itself said \"not New Taipei proper\"; found when regionDisowned was run over live posts. Slug kept so the live URL does not break.",
-  "2026-12-25": "Region corrected New Taipei -> Taipei by hand for four live guides: new-taipei-dalongdong-baoan-temple, new-taipei-old-place-airplane-observation-deck, new-taipei-xiangshan-firework-lookout, new-taipei-yangmingshan-national-park. Their addresses are in Datong, Zhongshan and Xinyi District (Taipei City); Yangmingshan's visitor centre, main bus stop and hot-spring edge are in Taipei City too. Two of the guides told readers they were \"technically\" not in New Taipei. Slugs kept so the live URLs do not break."
+  "2026-12-25": "Region corrected New Taipei -> Taipei by hand for four live guides: new-taipei-dalongdong-baoan-temple, new-taipei-old-place-airplane-observation-deck, new-taipei-xiangshan-firework-lookout, new-taipei-yangmingshan-national-park. Their addresses are in Datong, Zhongshan and Xinyi District (Taipei City); Yangmingshan's visitor centre, main bus stop and hot-spring edge are in Taipei City too. Two of the guides told readers they were \"technically\" not in New Taipei. Slugs kept so the live URLs do not break.",
+  "aberdeen-stubbs-road-lookout": "2027-01-02: region corrected Aberdeen -> Wan Chai. The lookout stands on Stubbs Road above Happy Valley, in Wan Chai District; Aberdeen is on the other side of the hill. Slug kept so the live URL does not break."
  }
 }

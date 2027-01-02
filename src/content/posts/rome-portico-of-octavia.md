@@ -107,7 +107,7 @@ What to look for:
 
 ## Around the Ghetto
 
-The Portico marks the edge of the Jewish Ghetto, which Pope Paul IV walled off in 1555. From the columns, Via del Portico d'Ottavia runs east. Its restaurants put tables straight onto the stones, and fried *carciofi alla giudia* (Jewish-style artichokes) are the dish the street is known for.
+The Portico marks the edge of the Jewish Ghetto, which Pope Paul IV walled off in 1555. From the columns, Via del Portico d'Ottavia leads into the Ghetto. Its restaurants put tables straight onto the stones, and fried *carciofi alla giudia* (Jewish-style artichokes) are the dish the street is known for.
 
 Within five minutes on foot:
 

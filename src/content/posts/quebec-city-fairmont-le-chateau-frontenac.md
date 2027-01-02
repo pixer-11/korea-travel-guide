@@ -71,7 +71,7 @@ faq:
       official Fairmont website.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-06'
+updatedDate: '2027-01-02'
 ---
 
 ## A railway hotel built to look like a castle
@@ -89,7 +89,7 @@ The best views of the château are from outside it. These are the angles worth t
 - **Dufferin Terrace:** the wide wooden boardwalk at its feet, with the river below and the turrets right above you.
 - **Rue du Petit-Champlain, Lower Town:** look up from the narrow lanes and the hotel fills the top of the cliff.
 - **The Québec–Lévis ferry:** the short crossing gives you the full skyline, with the château sitting on top of the old walled city.
-- **Governors' Promenade:** the cliffside stairway toward the Plains of Abraham looks back along the cliff.
+- **Governors' Promenade:** the cliffside stairway toward the Plains of Abraham looks back along the cliff. It is closed in winter.
 
 ## Walking in without a room key
 
@@ -122,6 +122,6 @@ Several things are within a few minutes' walk:
 - **Saint-Louis Forts and Châteaux National Historic Site:** the excavated remains of the governors' residences, under the boardwalk of Dufferin Terrace.
 - **Rue du Trésor:** a narrow lane where artists hang their prints.
 - **Notre-Dame de Québec Basilica-Cathedral:** a short walk up Rue de Buade.
-- **The Citadelle and the Plains of Abraham:** reached along Governors' Promenade.
+- **The Citadelle and the Plains of Abraham:** reached along Governors' Promenade, except in winter.
 
 Together they make an easy half-day loop with the château in the middle.

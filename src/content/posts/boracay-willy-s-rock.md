@@ -63,12 +63,12 @@ faq:
     a: Most visitors need just 15–20 minutes for photos and a look at the small shrine, though many linger longer at sunset when the surrounding beach bars come alive.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-Willy's Rock is the single image most people already have of Boracay before they've ever booked a flight: a squat, black volcanic outcrop rising out of turquoise shallows, with a small statue of the Virgin Mary tucked into a shrine niche on its seaward side. It's not a grand monument, it's barely taller than a person standing on the sand beside it, but it anchors Station 1's stretch of White Beach the way a lighthouse anchors a harbor.
+Willy's Rock is the single image most people already have of Boracay before they've ever booked a flight: a black volcanic outcrop rising out of turquoise shallows, with steps up to a small shrine of the Virgin Mary that looks back at the beach. It's not a grand monument, only a few metres high, but it anchors Station 1's stretch of White Beach the way a lighthouse anchors a harbor.
 
 Every long-time Boracay visitor has a photo here, and the rock has become shorthand for "you were really on White Beach."
 

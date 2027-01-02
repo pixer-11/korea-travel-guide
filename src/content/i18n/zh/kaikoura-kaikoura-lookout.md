@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kaikoura-kaikoura-lookout
-srcHash: '67d31f7dde57'
+srcHash: '47656ae71c2c'
 title: 凯库拉观景台旅行指南（4.7★）
 description: 凯库拉观景台位于凯库拉南湾的274 Scarborough Street，地处小镇上方的山坡。评分4.7★（628条评价），本文汇总游客评价、开放时间与实用贴士。
 quickAnswer: 凯库拉观景台位于凯库拉南湾的274 Scarborough Street，地处小镇上方的山坡。站在这里，南北两湾、凯库拉半岛和西沃德凯库拉山脉（Seaward Kaikōura Range）尽收眼底。周末早上7点到9点人最少；中午12点到晚上11点是高峰时段，最好避开。
@@ -31,7 +31,7 @@ faq:
 观景台地址为274 Scarborough Street, South Bay, Kaikōura 7300，从镇中心和滨海大道（Esplanade）开车上坡，很快就到。
 
 - **自驾**：凯库拉位于1号国道（State Highway 1）沿线，北距基督城约两个半小时车程，南距皮克顿约两小时。进镇后顺着指示牌开上斯卡伯勒街即可。
-- **火车**：太平洋海岸号（Coastal Pacific）列车在凯库拉站停靠。出站后可以步行爬上一段陡坡，也可以打车，车程很短。
+- **火车**：太平洋海岸号（Coastal Pacific）列车在凯库拉站停靠，但仅在9月至次年4月运行。出站后可以步行爬上一段陡坡，也可以打车，车程很短。
 - **步行**：体力好的话，不妨从滨海大道一路走上来，越往上视野越开阔。
 
 ## 挑个好时段

@@ -1,6 +1,6 @@
 ---
 title: 'Museum Sonobudoyo Unit I: Yogyakarta Travel Guide (4.8★)'
-description: Museum Sonobudoyo Unit I sits on the north side of Yogyakarta's Alun-Alun Utara, right beside the Kraton (Sultan's Palace) complex, and it's open Tuesday–Sunday from 8am to 9pm (closed Mondays). 4.8★ (10,646 reviews). What visitors say, hours, and tips.
+description: Museum Sonobudoyo Unit I sits on the north side of Yogyakarta's Alun-Alun Utara, right beside the Kraton (Sultan's Palace) complex, and it's open Tuesday to Sunday (closed Mondays). 4.8★ (10,646 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Yogyakarta
 category: attraction
@@ -26,63 +26,49 @@ gallery:
 place:
   id: ChIJTwoHg49Xei4R7sU-xBpDEJ0
   name: Museum Sonobudoyo Unit I
-  address: >-
-    Jl. Pangurakan No.6, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah
-    Istimewa Yogyakarta 55122, Indonesia
+  address: Jl. Pangurakan No.6, Ngupasan, Kec. Gondomanan, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55122, Indonesia
   rating: 4.8
   userRatingsTotal: 10646
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=11317619645822715374&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=11317619645822715374&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: -7.802256999999999
   lng: 110.3639441
   phone: +62 274 373617
-  openingHours:
-    - 'Monday: Closed'
-    - 'Tuesday: 8:00 AM – 9:00 PM'
-    - 'Wednesday: 8:00 AM – 9:00 PM'
-    - 'Thursday: 8:00 AM – 9:00 PM'
-    - 'Friday: 8:00 AM – 9:00 PM'
-    - 'Saturday: 8:00 AM – 9:00 PM'
-    - 'Sunday: 8:00 AM – 9:00 PM'
   busyness:
     updated: '2026-12-28'
-    weekendBusy: [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
-    venueId: 'ven_304a45447042782d5573375234696558393467486f77544a496843'
+    weekendBusy:
+      - 9
+      - 10
+      - 11
+      - 12
+      - 13
+      - 14
+      - 15
+      - 16
+      - 17
+      - 18
+      - 19
+      - 20
+    venueId: ven_304a45447042782d5573375234696558393467486f77544a496843
+  hoursOmitted: Opening hours not confirmed from the museum, see the guide
 tags:
   - yogyakarta
   - museum
-quickAnswer: Museum Sonobudoyo Unit I sits on the north side of Yogyakarta's Alun-Alun Utara, right beside the Kraton (Sultan's Palace) complex, and it's open Tuesday–Sunday from 8am to 9pm (closed Mondays). Budget 60–90 minutes for the collection of masks, keris daggers and wayang puppets, and plan your visit around the evening wayang kulit shadow-puppet show. It's one of Yogyakarta's most-reviewed museums, so arriving right at opening, ideally on a weekday, helps you dodge the tour-bus crush.
+quickAnswer: Museum Sonobudoyo Unit I sits on the north side of Yogyakarta's Alun-Alun Utara, right beside the Kraton (Sultan's Palace) complex, and it's open Tuesday to Sunday (closed Mondays). Budget 60–90 minutes for the collection of masks, keris daggers and wayang puppets, and plan your visit around an evening performance, which may be wayang kulit shadow puppets, wayang orang dance drama or wayang topeng masked drama. It's one of Yogyakarta's most-reviewed museums, so arriving right at opening, ideally on a weekday, helps you dodge the tour-bus crush.
 faq:
   - q: How do I get to Museum Sonobudoyo Unit I?
-    a: >-
-      It's on the north side of Alun-Alun Utara square, right next to the
-      Yogyakarta Kraton (Sultan's Palace) — a 5–10 minute walk from the palace
-      entrance or the southern end of Malioboro Street. Becak, andong, and
-      ride-hail drivers all know the location by name.
+    a: It's on the north side of Alun-Alun Utara square, right next to the Yogyakarta Kraton (Sultan's Palace) — a 5–10 minute walk from the palace entrance or the southern end of Malioboro Street. Becak, andong, and ride-hail drivers all know the location by name.
   - q: What are the opening hours?
-    a: >-
-      Open Tuesday through Sunday, 8:00 AM to 9:00 PM. It's closed all day
-      Monday, so plan around that if you're building a Kraton-and-museum
-      itinerary.
+    a: Open Tuesday through Sunday; check the opening times before you go. It's closed all day Monday, so plan around that if you're building a Kraton-and-museum itinerary.
   - q: How long should I spend there?
-    a: >-
-      Plan for 60–90 minutes to see the mask, weapon, and textile galleries at
-      an unhurried pace. Add extra time if you're staying for the evening wayang
-      kulit shadow-puppet performance.
+    a: Plan for 60–90 minutes to see the mask, weapon, and textile galleries at an unhurried pace. Add extra time if you're staying for an evening performance.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Arrive right at 8am opening, or come in the late afternoon before the
-      evening performance. Late morning to early afternoon draws the heaviest
-      tour-group traffic since it's one of the city's most-visited museums.
+    a: Arrive right at opening, or come in the late afternoon before the evening performance. Late morning to early afternoon draws the heaviest tour-group traffic since it's one of the city's most-visited museums.
   - q: What else is nearby?
-    a: >-
-      The Yogyakarta Kraton (Sultan's Palace) and Taman Sari water castle are
-      both within easy walking distance, making it simple to combine all three
-      into one half-day exploring the old royal quarter.
+    a: The Yogyakarta Kraton (Sultan's Palace) and Taman Sari water castle are both within easy walking distance, making it simple to combine all three into one half-day exploring the old royal quarter.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 You step through the gate off Jalan Pangurakan and the noise of the square drops away almost immediately. Museum Sonobudoyo Unit I occupies a pair of traditional Javanese pendopo-style pavilions, their tiled roofs held up by dark teak pillars, arranged around a quiet inner courtyard. It's one of the oldest museums in Indonesia, and it feels like it, not dusty, but settled, the way an old library feels settled.
@@ -108,15 +94,15 @@ Give yourself a slow, unhurried loop, 60 to 90 minutes covers the permanent gall
 - **Mask and puppet halls**: rows of topeng masks from across Java and Bali, plus a deep wayang kulit (leather shadow puppet) collection
 - **Weapons room**: keris daggers with elaborately patterned pamor (metal-folding) blades and carved hilts
 - **Batik and textile displays**: regional patterns with explanations of their ceremonial meanings
-- **Evening wayang kulit performance**: a shortened shadow-puppet show with gamelan accompaniment, staged most evenings. Check the day's schedule at the ticket counter when you arrive
+- **Performances**: wayang kulit (shadow puppets), wayang orang (dance drama) and wayang topeng (masked drama) are all staged here. Check at the ticket counter which is on that day
 
 The gamelan music alone is worth timing your visit around, the metallic, layered chime of it drifts across the courtyard well before the show starts.
 
 ## When to go
 
-The museum runs Tuesday through Sunday, 8am to 9pm, and is closed all day Monday.
+The museum runs Tuesday through Sunday and is closed all day Monday. Check the opening times before you set out.
 
-Because it's one of the most-visited museums in the city, late morning through early afternoon tends to fill up with tour groups working through a Kraton-Sonobudoyo-Malioboro circuit. Coming right at 8am, or arriving on a weekday in the late afternoon ahead of the evening puppet show, gives you noticeably more breathing room in front of the display cases.
+Because it's one of the most-visited museums in the city, late morning through early afternoon tends to fill up with tour groups working through a Kraton-Sonobudoyo-Malioboro circuit. Coming right at opening, or arriving on a weekday in the late afternoon ahead of the evening performance, gives you noticeably more breathing room in front of the display cases.
 
 ## How to visit like a local
 
@@ -124,7 +110,7 @@ Buy your ticket at the small counter just inside the entrance. It's a walk-up sy
 
 - Cash is the safest bet for the ticket window and any small souvenir stalls nearby, though this is worth confirming on the day
 - Remove hats out of respect when entering the pavilion halls, as you would at the neighboring Kraton
-- Ask staff which evening has the wayang kulit performance. It isn't always the same length or start time night to night
+- Ask staff which performance is on that evening and when it starts
 - Combine your visit with the Kraton and Taman Sari water castle, both a short walk away, to make a full half-day of Yogyakarta's old royal quarter
 - The mistake most first-time visitors make is treating it as a 20-minute photo stop; the labels and craftsmanship reward a slower pace, especially in the keris and mask rooms
 

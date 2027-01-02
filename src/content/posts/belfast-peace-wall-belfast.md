@@ -6,21 +6,13 @@ region: Belfast
 category: attraction
 pubDate: '2026-10-10T07:42:47.461Z'
 heroImage:
-  url: >-
-    https://upload.wikimedia.org/wikipedia/commons/a/ad/The_Alexandra_Park_peace_wall%2C_Belfast_-_panoramio.jpg
-  credit: 'Photo: Keith Ruffles / Wikimedia Commons (CC BY 3.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Cupar_Way_peace_line_-_geograph.org.uk_-_7901775.jpg/3840px-Cupar_Way_peace_line_-_geograph.org.uk_-_7901775.jpg
+  credit: 'Photo: Bryn Holmes / Wikimedia Commons (CC BY-SA 2.0)'
   license: wikimedia
-  source: >-
-    https://commons.wikimedia.org/wiki/File:The_Alexandra_Park_peace_wall,_Belfast_-_panoramio.jpg
-  via: act
+  source: https://commons.wikimedia.org/wiki/File:Cupar_Way_peace_line_-_geograph.org.uk_-_7901775.jpg
   focus:
-    x: 30
-    'y': 55
-gallery:
-  - url: "https://upload.wikimedia.org/wikipedia/commons/1/15/The_Alexandra_Park_peace_wall%2C_Belfast_-_panoramio_%282%29.jpg"
-    credit: "Photo: Keith Ruffles / Wikimedia Commons (CC BY 3.0)"
-    license: "wikimedia"
-    source: "https://commons.wikimedia.org/wiki/File:The_Alexandra_Park_peace_wall,_Belfast_-_panoramio_(2).jpg"
+    x: 50
+    'y': 60
 place:
   id: ChIJocs3r2YIYUgRni0qXnEacAc
   name: Peace Wall Belfast

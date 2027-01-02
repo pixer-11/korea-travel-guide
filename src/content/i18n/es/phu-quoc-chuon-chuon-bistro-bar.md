@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phu-quoc-chuon-chuon-bistro-bar
-srcHash: 'c1caaa5cebf1'
+srcHash: '44f03b152dbe'
 title: 'Chuồn Chuồn Bistro & Bar: Guía de viaje de Phu Quoc'
 description: Chuồn Chuồn Bistro & Bar es un bistró y sky bar en lo alto de una colina, en el número 69 de la calle Tran Hung Dao, en Phu Quoc Town, conocido por sus vistas del atardecer sobre Duong Dong, sus platos de fusión vietnamita y sus cócteles.
 quickAnswer: Chuồn Chuồn Bistro & Bar es un bistró y sky bar en lo alto de una colina, en el número 69 de la calle Tran Hung Dao, en Phu Quoc Town, conocido por sus vistas del atardecer sobre Duong Dong, sus platos de fusión vietnamita y sus cócteles. Es una buena opción para cenar con calma. Conviene ir al atardecer o después de las 6pm para disfrutar del mejor ambiente, y reservar con antelación o llegar temprano los fines de semana, ya que se llena rápido.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene planear para la visita?
     a: La mayoría de los visitantes pasa entre 1.5 y 2 horas para una cena completa con bebidas, aunque el ambiente relajado del lounge invita a quedarse más tiempo.
   - q: ¿Qué hay cerca para combinar con la visita?
-    a: El puerto de Duong Dong y el santuario de Dinh Cau, sobre las rocas, están a unos minutos en auto o scooter. El mercado nocturno de la calle Bach Dang perdió el contrato de alquiler a principios de 2026 y sus puestos se han ido trasladando, así que pregunta en tu hotel antes de organizar tus planes en torno al mercado.
+    a: 'El puerto de Duong Dong y el santuario de Dinh Cau, sobre las rocas, están a unos minutos en auto o scooter. El mercado nocturno de la calle Bach Dang perdió el contrato de alquiler: una prórroga temporal venció el 28 de febrero de 2026 y las autoridades dijeron que estaban buscando nuevos emplazamientos, así que pregunta en tu hotel antes de organizar tus planes en torno al mercado.'
 ---
 
 ## Por qué ir

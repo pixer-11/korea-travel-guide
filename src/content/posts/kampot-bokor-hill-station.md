@@ -37,27 +37,15 @@ tags:
 quickAnswer: Bokor Hill Station sits atop Bokor Mountain, about an hour's drive from Kampot town inside Preah Monivong (Bokor) National Park. Go for the fog-wrapped ruins of the old French colonial hill station, the restored Bokor Palace Hotel, and sweeping views over the Gulf of Thailand. Plan a half or full day, and go early before cloud rolls in and obscures the views.
 faq:
   - q: How do I get to Bokor Hill Station from Kampot?
-    a: >-
-      It's about a 40km, roughly one-hour drive up Bokor Mountain. Rent a
-      scooter, hire a tuk-tuk for the day, or book a guided tour — all depart
-      from Kampot town.
+    a: It's about a 40km, roughly one-hour drive up Bokor Mountain. Rent a scooter, hire a tuk-tuk for the day, or book a guided tour — all depart from Kampot town.
   - q: How much time should I budget for a visit?
-    a: >-
-      Plan at least half a day for the main ruins and viewpoints. A full day
-      lets you also fit in Popokvil Waterfall and the hilltop pagoda.
+    a: Plan at least half a day for the main ruins and viewpoints. A full day lets you also fit in Popokvil Waterfall and the hilltop pagoda.
   - q: What's the best time of day to visit?
-    a: >-
-      Go in the morning. Cloud and fog frequently roll over the plateau by early
-      afternoon and can block the coastal views entirely.
+    a: Go in the morning. Cloud and fog frequently roll over the plateau by early afternoon and can block the coastal views entirely.
   - q: What's the best season to visit?
-    a: >-
-      Dry season (roughly November to April) gives the clearest views. Visit in
-      wet season (June to October) if you specifically want to see Popokvil
-      Waterfall flowing.
+    a: Dry season (roughly November to April) gives the clearest views. Visit in wet season (May to October) if you specifically want to see Popokvil Waterfall flowing.
   - q: Is there an entrance fee?
-    a: >-
-      Rules have changed over time, so confirm current park or site entrance
-      costs locally before you go rather than assuming it's free.
+    a: Rules have changed over time, so confirm current park or site entrance costs locally before you go rather than assuming it's free.
 aiGenerated: true
 draft: false
 updatedDate: '2027-01-02'
@@ -81,7 +69,7 @@ Black Palace, the ruined former residence of King Sihanouk, is about 10km before
 
 Other stops worth building into your visit:
 
-- **Popokvil Waterfall**, a short detour off the main road, best in the wet season (roughly June to October) when the water actually flows
+- **Popokvil Waterfall**, a short detour off the main road, best in the wet season (roughly May to October) when the water actually flows
 - **Wat Sampov Pram**, a hilltop pagoda with Buddhist statues and panoramic views
 - **The new Thansur Bokor casino resort**, modern and jarring next to the ruins, but worth a glance for the contrast
 

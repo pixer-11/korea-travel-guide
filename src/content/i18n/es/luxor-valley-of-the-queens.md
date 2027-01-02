@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: luxor-valley-of-the-queens
-srcHash: '355847cf8e1b'
+srcHash: '4bf2242b902b'
 title: 'Valle de las Reinas: guía de viaje de Luxor (4.5★)'
 description: 'En la orilla occidental de Luxor, a poca distancia en coche de los Colosos de Memnón, se encuentra el Valle de las Reinas, que cierra por el sur la necrópolis tebana. Valoración de 4.5★ (2,414 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'En la orilla occidental de Luxor, a poca distancia en coche de los Colosos de Memnón, se encuentra el Valle de las Reinas, que cierra por el sur la necrópolis tebana. Alberga unas 90 tumbas de esposas reales y príncipes. La joya del conjunto es la tumba de Nefertari, para la que se necesita una entrada aparte. Conviene madrugar: abre a las 6am, y una visita matinal de 1.5–2 horas le ahorrará el calor de la tarde.'
+quickAnswer: 'En la orilla occidental de Luxor, a poca distancia en coche de los Colosos de Memnón, se encuentra el Valle de las Reinas, que cierra por el sur la necrópolis tebana. Alberga unas 90 tumbas de esposas reales y príncipes. La más famosa es la tumba de Nefertari, que se cerró a los visitantes en marzo de 2024 y en septiembre de 2026 aún no había reabierto. Conviene madrugar: abre a las 6am, y una visita matinal de 1.5–2 horas le ahorrará el calor de la tarde.'
 faq:
   - q: ¿Cómo se llega al Valle de las Reinas desde Luxor?
     a: Para pasar a la orilla occidental, puede cruzar en taxi el puente situado al sur de la ciudad o tomar el transbordador público en el paseo ribereño de la orilla oriental y buscar allí un taxi. El valle queda a pocos minutos de los Colosos de Memnón. Como no hay transporte público hasta el uadi, acuerde con su conductor que le espere.
-  - q: ¿Está incluida la tumba de Nefertari en la entrada estándar?
-    a: No. Para la tumba de Nefertari (QV66) se necesita una entrada especial aparte, y el tiempo en el interior está estrictamente limitado. Los precios vigentes se publican en la taquilla y en la web oficial de venta de entradas de las antigüedades egipcias.
+  - q: ¿Se puede visitar la tumba de Nefertari?
+    a: No. La tumba de Nefertari (QV66) se cerró a los visitantes por conservación en marzo de 2024 y en septiembre de 2026 aún no había reabierto. Antes de viajar, compruebe si se ha anunciado su reapertura.
   - q: ¿Cuál es el horario y cuándo conviene ir?
     a: Abre todos los días a las 6am. La última entrada es a las 5pm en verano y a las 4pm en invierno y durante el Ramadán. Si llega temprano, disfrutará de un aire más fresco y normalmente se adelantará a los grupos que vienen del Valle de los Reyes.
   - q: ¿Cuánto tiempo hace falta para ver el Valle de las Reinas?
-    a: Calcule entre 1.5 y 2 horas para recorrer las tumbas abiertas, y algo más si incluye a Nefertari. Con Medinet Habu y Deir el-Medina tan cerca, encaja sin problema en una media jornada.
+    a: Calcule entre 1.5 y 2 horas para recorrer las tumbas abiertas. Con Medinet Habu y Deir el-Medina tan cerca, encaja sin problema en una media jornada.
   - q: ¿Qué tumbas se pueden visitar?
     a: Solo unas pocas están abiertas en cada momento, y se van alternando. Las de Amenherkhepshef (QV55), Jaemuaset (Khaemwaset, QV44) y Titi (QV52) suelen estar abiertas. Consulte la lista en la entrada el mismo día.
 ---
@@ -36,18 +36,18 @@ En cada visita solo pueden verse unas pocas tumbas, ya que las autoridades las a
 
 Como la lista varía, pregunte en la entrada qué tumbas están abiertas ese día.
 
-## La entrada de Nefertari y el tiempo contado
+## La tumba de Nefertari y su cierre
 
-La mayoría de los viajeros vienen por la tumba de Nefertari (QV66). Gran Esposa Real de Ramsés II, es la misma reina a la que se dedicó el templo menor de Abu Simbel. El arqueólogo italiano Ernesto Schiaparelli descubrió su tumba en 1904.
+La tumba de Nefertari (QV66) es la más famosa del valle, pero se cerró a los visitantes por conservación en marzo de 2024. Gran Esposa Real de Ramsés II, es la misma reina a la que se dedicó el templo menor de Abu Simbel. El arqueólogo italiano Ernesto Schiaparelli descubrió su tumba en 1904.
 
 Sus pinturas se cuentan entre las mejores que se conservan del antiguo Egipto. Nefertari luce un vestido blanco plisado y un tocado de buitre, y se la ve jugando al senet y presentando ofrendas a los dioses. Los techos, pintados de azul profundo, están salpicados de estrellas amarillas.
 
-Entre 1986 y 1992, el Getty Conservation Institute y las autoridades egipcias llevaron a cabo la conservación de los muros. Como el aliento y la humedad dañan el enlucido, el acceso está controlado: además de la entrada general al valle, hace falta una entrada especial de precio superior, y el tiempo en el interior está estrictamente limitado. Un vigilante controla el reloj desde la puerta.
+Entre 1986 y 1992, el Getty Conservation Institute y las autoridades egipcias llevaron a cabo la conservación de los muros. El aliento y la humedad dañan el enlucido. Tras una inspección en septiembre de 2026, la reapertura seguía en estudio.
 
-Para organizarse:
+Antes de ir:
 
-- Decida de antemano si quiere ver a Nefertari, ya que su entrada cuesta bastante más que la estándar
-- Fíjese en las paredes laterales mientras baja: la cámara funeraria del fondo es la recompensa, pero las escenas de la escalera no tienen nada que envidiarle
+- No organice la visita en torno a Nefertari a menos que se haya anunciado su reapertura
+- En las tumbas abiertas, dedique tiempo a las paredes laterales, no solo a la cámara del fondo
 - Consulte en la taquilla las normas vigentes sobre fotografía, pues han cambiado con los años
 
 ## Cómo llegar desde la orilla oriental
@@ -73,7 +73,7 @@ Los precios cambian; las tarifas vigentes figuran en la taquilla y en la web ofi
 
 En el valle abierto apenas hay sombra, y la caliza devuelve el reflejo del sol. Abre todos los días a las 6am. La última entrada es a las 5pm en verano y a las 4pm en invierno y durante el Ramadán.
 
-Si llega cerca de la hora de apertura, el aire estará más fresco mientras camina de una tumba a otra. Los grupos organizados suelen visitar primero el Valle de los Reyes y llegan al de las Reinas a media mañana, de modo que madrugar casi siempre le permitirá adelantarse. Calcule entre 1.5 y 2 horas, y algo más si añade a Nefertari.
+Si llega cerca de la hora de apertura, el aire estará más fresco mientras camina de una tumba a otra. Los grupos organizados suelen visitar primero el Valle de los Reyes y llegan al de las Reinas a media mañana, de modo que madrugar casi siempre le permitirá adelantarse. Calcule entre 1.5 y 2 horas.
 
 Lleve agua y sombrero. Dentro de las tumbas hace menos calor que fuera, pero el ambiente puede resultar cargado, y las escaleras de bajada, aunque tienen pasamanos, son empinadas.
 

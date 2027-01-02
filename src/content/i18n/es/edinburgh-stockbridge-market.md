@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: edinburgh-stockbridge-market
-srcHash: '2d960395d83f'
+srcHash: '2c86e80769ae'
 title: 'Mercado de Stockbridge: guía de viaje de Edimburgo (4.5★)'
 description: 'Al aire libre y solo los domingos, el mercado gastronómico de Stockbridge se instala en Saunders Street, en el barrio edimburgués del mismo nombre, a pocos minutos cuesta abajo desde la Ciudad Nueva (New Town). Valoración de 4.5★ (3,757 reseñas): opiniones de los visitantes, horario y consejos.'
-quickAnswer: En Saunders Street, en pleno barrio de Stockbridge (Edimburgo), se celebra cada domingo un mercado gastronómico al aire libre, a un corto paseo cuesta abajo desde la Ciudad Nueva (New Town). Abre únicamente los domingos, de 10am a 4pm, y el resto de la semana permanece cerrado. Allí conviven los productores locales con puestos de comida callejera de todo el mundo, así que conviene llegar con apetito y completar la visita con un paseo junto al río Water of Leith.
+quickAnswer: En Saunders Street, en pleno barrio de Stockbridge (Edimburgo), se celebra cada domingo un mercado gastronómico al aire libre, a un corto paseo cuesta abajo desde la Ciudad Nueva (New Town). Abre únicamente los domingos, de 10am a 4pm, con un parón en Navidad y Año Nuevo (vuelve a abrir el 10 de enero de 2027). Allí conviven los productores locales con puestos de comida callejera de todo el mundo, así que conviene llegar con apetito y completar la visita con un paseo junto al río Water of Leith.
 faq:
   - q: ¿Qué día abre el mercado de Stockbridge?
     a: Únicamente el domingo, de 10am a 4pm. De lunes a sábado permanece cerrado, de modo que quien acuda un sábado no encontrará nada.
@@ -20,7 +20,7 @@ faq:
 
 ## Solo los domingos, en Saunders Street
 
-Aquí el calendario lo es todo. El mercado de Stockbridge abre una vez por semana, el domingo de 10am a 4pm. De lunes a sábado, su emplazamiento de Saunders Street queda vacío, de modo que quien lo reserve para un sábado no encontrará absolutamente nada.
+Aquí el calendario lo es todo. El mercado de Stockbridge abre una vez por semana, el domingo de 10am a 4pm, salvo un parón en Navidad y Año Nuevo (vuelve a abrir el 10 de enero de 2027). De lunes a sábado, su emplazamiento de Saunders Street queda vacío, de modo que quien lo reserve para un sábado no encontrará absolutamente nada.
 
 Se trata de un mercado al aire libre formado por puestos cubiertos. Los productores que venden artículos para llevarse a casa comparten espacio con vendedores de comida callejera que cocinan platos de medio mundo. La fórmula no tiene misterio: se recorren los pasillos, se prueba lo que se puede, se compra el almuerzo y el resto se lleva a casa en una bolsa.
 

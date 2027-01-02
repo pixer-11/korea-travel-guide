@@ -50,7 +50,7 @@ faq:
   - q: Where exactly is Plaza Independencia in Mendoza?
     a: It's in the centre of downtown Mendoza at Gral. Espejo 300, filling four blocks between Chile, Rivadavia, Patricias Mendocinas and Espejo. Paseo Sarmiento runs east from it toward Avenida San Martín.
   - q: Is Plaza Independencia open at night?
-    a: The square never closes, and it's busiest in the evening when the heat drops. The museum under the plaza and the theatre keep their own hours, so check those separately.
+    a: The square never closes, and it's busiest in the evening when the heat drops. The museum under the plaza opens Wednesday to Sunday and on public holidays. Its hours and the theatre's differ from the square's, so check both before you go.
   - q: How long should I spend there?
     a: Allow 45 minutes to an hour for the square itself. Plan one to two hours if you add the walk to Plaza España, Plaza Italia, Plaza Chile and Plaza San Martín.
   - q: When is the craft market on?

@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: taiyuan-yingze-park
-srcHash: 'abe3c09f6787'
+srcHash: '0bad53305201'
 title: 'Parque Yingze: Guía de viaje de Taiyuan'
 description: El parque Yingze se encuentra en Yingze Da Jie, en el distrito de Yingze, en pleno centro de Taiyuan.
 quickAnswer: El parque Yingze se encuentra en Yingze Da Jie, en el distrito de Yingze, en pleno centro de Taiyuan. Se trata de un gran parque público construido alrededor de un lago, más popular entre los habitantes locales para sus paseos matutinos que como parada en los circuitos turísticos. Los fines de semana, venga entre las 9:00 y las 11:00, ya que la mayor afluencia se concentra de 14:00 a 20:00.
 faq:
   - q: ¿Cómo se llega al parque Yingze en Taiyuan?
-    a: Se ubica en el número 218 de Ying Ze Da Jie, en el distrito de Yingze, y se puede llegar en taxi, con una aplicación de transporte privado o en los autobuses urbanos que circulan por Yingze Da Jie.
+    a: Se ubica en el número 218 de Ying Ze Da Jie, en el distrito de Yingze, y se puede llegar en metro (estación Da Nan Men, líneas 1 y 2, en el lado oeste del parque), en taxi, con una aplicación de transporte privado o en los autobuses urbanos que circulan por Yingze Da Jie.
   - q: ¿Qué se puede hacer en el parque Yingze?
     a: Se puede recorrer el sendero que bordea el lago (de 45 minutos a una hora), observar o unirse a los grupos que practican tai chi por la mañana, pasear en bote de pedales por el lago durante los meses más cálidos y caminar por los jardines de rocalla.
   - q: ¿Cuál es el mejor momento para visitarlo con tranquilidad?
     a: Los fines de semana, de 9:00 a 11:00. Llegue, como muy tarde, antes de las 14:00, ya que la franja de mayor afluencia del fin de semana va de 14:00 a 20:00.
   - q: ¿Hay que pagar entrada?
-    a: Los parques públicos de este tamaño en China suelen ser gratuitos, aunque puede haber pequeñas tarifas para los botes de pedales o para algunas secciones especiales de jardines; conviene confirmar las normas vigentes al llegar.
+    a: La entrada pasó a ser gratuita en julio de 2002, tras una renovación. Los botes de pedales pueden cobrarse aparte.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
     a: Entre una y dos horas bastan para dar un paseo relajado alrededor del lago y sentarse un rato junto a algún pabellón; conviene añadir más tiempo si se planea alquilar un bote de pedales.
 ---
@@ -26,9 +26,9 @@ El parque ocupa una extensión lo bastante grande como para que recorrerlo por c
 
 ## Cómo llegar y moverse por el parque
 
-La dirección es 218 Ying Ze Da Jie, Yingze Qu, Taiyuan, de fácil acceso en taxi o mediante una aplicación de transporte privado desde cualquier punto del centro de la ciudad. Varias líneas de autobús urbano circulan por la propia Yingze Da Jie, así que conviene preguntar en el hotel cuál es la parada más cercana en lugar de memorizar un número de línea, ya que estos suelen cambiar.
+La dirección es 218 Ying Ze Da Jie, Yingze Qu, Taiyuan, de fácil acceso en metro hasta la estación Da Nan Men (líneas 1 y 2), o en taxi o mediante una aplicación de transporte privado desde cualquier punto del centro de la ciudad. Varias líneas de autobús urbano circulan por la propia Yingze Da Jie, así que conviene preguntar en el hotel cuál es la parada más cercana en lugar de memorizar un número de línea, ya que estos suelen cambiar.
 
-En un parque de este tamaño no se espera que haya que pagar entrada, pero conviene confirmar las normas vigentes antes de ir, ya que algunas secciones pueden cobrar pequeñas tarifas por los paseos en bote o por jardines especiales.
+La entrada pasó a ser gratuita en 2002, aunque los paseos en bote pueden cobrarse aparte.
 
 Una vez dentro, la señalización está mayormente en chino, por lo que descargar previamente una aplicación de mapas sin conexión ayuda a orientarse en los senderos del circuito y a localizar las salidas. El parque tiene varias puertas en distintos lados, así que conviene recordar por cuál se entró si más tarde se depende de que un taxi lo recoja allí.
 

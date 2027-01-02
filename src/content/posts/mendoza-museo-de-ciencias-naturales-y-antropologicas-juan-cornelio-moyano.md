@@ -56,7 +56,7 @@ faq:
     a: The park lake and Rosedal are right beside the museum. Cerro de la Gloria with the Monumento al Ejército de los Andes, the Ecoparque and the Portones del Parque gates are all within Parque General San Martín.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2027-01-02'
 ---
 
 ## A museum at the end of a lakeside walk
@@ -77,7 +77,7 @@ Most labels are in Spanish. A translation app with camera mode is the easiest fi
 
 ## Getting to Av. las Tipas
 
-The museum is about 3–4 km west of Plaza Independencia, past the park's ornate wrought-iron gates, the Portones del Parque. You have a few options:
+The museum is about 3–4 km west of Plaza Independencia, past the park's ornate cast-iron gates, the Portones del Parque. You have a few options:
 
 - **Taxi or ride-hailing app:** the simplest choice. Ask for "el Museo Moyano, en el Parque, al lado del lago."
 - **Bicycle:** Mendoza is flat, and bike paths run through the park.

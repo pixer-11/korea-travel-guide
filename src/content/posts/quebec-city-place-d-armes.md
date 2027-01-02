@@ -47,7 +47,7 @@ faq:
     a: It's the neo-Gothic Monument de la Foi, put up in 1916 to mark 300 years since the Récollet friars arrived in New France in 1615.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## The square everyone walks past
@@ -99,6 +99,6 @@ This is a place for lingering, so here's how to do it well. Québec City's parks
 
 ## Where to wander next
 
-Place d'Armes sits where the main walks of Upper Town meet, so it makes a good starting point. Walk out to **Dufferin Terrace** for the boardwalk views over the St. Lawrence River, then follow it to the **Governors' Promenade** along the cliff below the Citadelle.
+Place d'Armes sits where the main walks of Upper Town meet, so it makes a good starting point. Walk out to **Dufferin Terrace** for the boardwalk views over the St. Lawrence River, then follow it to the **Governors' Promenade** along the cliff below the Citadelle. The promenade is closed in winter.
 
 You can also head north up Rue des Jardins to the cathedral and on to **Basilica-Cathedral Notre-Dame de Québec**. Or take the funicular down to Rue du Petit-Champlain and walk over to **Place Royale** in Lower Town, where Champlain founded the city in 1608. For a slower loop, spend half a day on all three and come back to the square to rest.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nazca-plaza-de-armas-de-nasca
-srcHash: 'e9d7b451210e'
+srcHash: '13a302f641ae'
 title: 'Plaza de Armas de Nasca: guía de viaje de Nazca (4.3★)'
 description: La Plaza de Armas de Nasca es la plaza principal de la ciudad de Nazca y está en la zona de La Cultura. Tiene 4.3★ con 4,762 reseñas. Aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: La Plaza de Armas de Nasca es la plaza principal de la ciudad de Nazca y se encuentra en la zona de La Cultura. Es un espacio público y gratuito que nunca cierra. Por eso le servirá como punto de encuentro, como lugar de descanso entre una excursión y otra a las Líneas de Nazca y como destino del paseo vespertino. La hora más tranquila es de 7am a 8am, todos los días. Los fines de semana se llena de gente, así que conviene evitar las franjas de 10am–3pm y de 4pm–11pm.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicar a la plaza?
     a: Con 20–40 minutos basta para recorrer los senderos y hacer fotos. Muchos visitantes acaban volviendo varias veces, ya que es el principal punto de encuentro entre las excursiones a las Líneas de Nazca.
   - q: ¿Cómo se llega desde la plaza a las Líneas de Nazca?
-    a: Los sobrevuelos despegan del Aeródromo María Reiche Neuhaus, situado justo al sur de la ciudad. El Mirador, junto a la carretera, queda al norte, sobre la Panamericana Sur. Puede ir en un taxi reservado a través de su hotel o aprovechar el traslado de un tour contratado en el centro.
+    a: Los sobrevuelos despegan del Aeródromo María Reiche Neuman, situado justo al sur de la ciudad. El Mirador, junto a la carretera, queda al norte, sobre la Panamericana Sur. Puede ir en un taxi reservado a través de su hotel o aprovechar el traslado de un tour contratado en el centro.
   - q: ¿Qué más hay cerca de la plaza?
     a: Se puede ir a pie hasta el Museo Antonini, dedicado a la cultura Nasca. A pocos minutos en coche de la ciudad están los acueductos de Cantalloc y el Cementerio de Chauchilla, que suelen visitarse juntos en un mismo tour.
 ---
@@ -54,7 +54,7 @@ La plaza está abierta al público a todas horas, sin rejas ni entradas. Al no c
 
 Casi todos los viajes a Nazca consisten en ir y venir entre la ciudad y el desierto, y cada uno de esos trayectos empieza en la plaza. Estos son los lugares cercanos que conviene tener en cuenta al organizarse:
 
-- **Aeródromo María Reiche Neuhaus:** de este aeródromo, situado justo al sur de la ciudad, despegan las avionetas que sobrevuelan las Líneas de Nazca.
+- **Aeródromo María Reiche Neuman:** de este aeródromo, situado justo al sur de la ciudad, despegan las avionetas que sobrevuelan las Líneas de Nazca.
 - **Mirador de la Panamericana Sur:** esta torre de observación junto a la carretera, al norte de la ciudad, permite ver algunas figuras sin necesidad de volar, entre ellas las Manos y el Árbol.
 - **Acueductos de Cantalloc:** a poca distancia en coche del centro se hallan estos puquios de piedra en espiral, obra de la cultura Nasca.
 - **Cementerio de Chauchilla:** este enterramiento al aire libre en pleno desierto, al sur de la ciudad, suele visitarse en un tour de medio día.

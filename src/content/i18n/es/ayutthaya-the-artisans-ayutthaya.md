@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: ayutthaya-the-artisans-ayutthaya
-srcHash: 'df97a2684d8e'
+srcHash: '90f95427826d'
 title: 'The Artisans: Dónde comer en Ayutthaya'
-description: The Artisans Ayutthaya es un café-restaurante junto al río, en el lado de Ban Run del río Pa Sak, a un corto trayecto en songthaew o taxi desde el parque histórico de Ayutthaya, conocido por su entorno escénico, su decoración fotogénica y su menú de fusión tailandesa-occidental.
-quickAnswer: The Artisans Ayutthaya es un café-restaurante junto al río, en el lado de Ban Run del río Pa Sak, a un corto trayecto en songthaew o taxi desde el parque histórico de Ayutthaya, conocido por su entorno escénico, su decoración fotogénica y su menú de fusión tailandesa-occidental. Con una calificación de 4.9 basada en más de 2,000 reseñas, es ideal para un almuerzo tranquilo o una cena a la hora dorada tras recorrer las ruinas de los templos. Se recomienda reservar con anticipación o llegar temprano los fines de semana, ya que es muy popular tanto entre locales como entre turistas.
+description: The Artisans Ayutthaya es un restaurante tailandés junto al río, en el lado de Ban Run del río Chao Phraya, a un corto trayecto en songthaew o taxi desde el parque histórico de Ayutthaya, conocido por sus edificios de bloques de vidrio y por sus recetas tradicionales de Ayutthaya cocinadas por mujeres de la zona.
+quickAnswer: The Artisans Ayutthaya es un restaurante tailandés junto al río, en el lado de Ban Run del río Chao Phraya, a un corto trayecto en songthaew o taxi desde el parque histórico de Ayutthaya, conocido por sus edificios de bloques de vidrio y por sus recetas tradicionales de Ayutthaya cocinadas por mujeres de la zona. Con una calificación de 4.9 basada en más de 2,000 reseñas, es ideal para un almuerzo tranquilo o una cena a la hora dorada tras recorrer las ruinas de los templos. Se recomienda reservar con anticipación o llegar temprano los fines de semana, ya que es muy popular tanto entre locales como entre turistas.
 faq:
   - q: ¿Cómo llego a The Artisans Ayutthaya sin auto?
-    a: Usa la app Grab o pide un taxi con taxímetro o un tuk-tuk desde la zona del parque histórico; el trayecto cruzando el río Pa Sak hacia Ban Run suele tomar entre 15 y 20 minutos.
+    a: Usa la app Grab o pide un taxi con taxímetro o un tuk-tuk desde la zona del parque histórico; el trayecto cruzando el río Chao Phraya hacia Ban Run suele tomar entre 15 y 20 minutos.
   - q: ¿Está cerca de los templos principales de Ayutthaya?
     a: Se encuentra en el lado de Ban Run del río, a un corto trayecto de Wat Mahathat y cerca de Wat Chaiwatthanaram, por lo que es fácil combinarlo con una ruta de templos.
   - q: ¿Qué tipo de comida sirven?
-    a: Un menú de fusión tailandesa-occidental con platos estilo café, opciones de brunch y postres, servido en un espacio interior-exterior diseñado con vistas al río.
+    a: Cocina tailandesa tradicional de Ayutthaya, con recetas creadas por las mujeres de la zona que cofundaron el restaurante, servida en edificios de bloques de vidrio con vistas al río.
   - q: ¿Cuál es el mejor momento para visitarlo?
     a: Los almuerzos entre semana son más tranquilos; las cenas de fin de semana se llenan dada su alta calificación. Los meses más frescos (noviembre a febrero) son ideales para sentarse al aire libre junto al río.
   - q: ¿Debería hacer una reservación?
@@ -20,21 +20,21 @@ faq:
 
 ## Por qué ir
 
-La oferta gastronómica de Ayutthaya se centra principalmente en puestos rápidos de fideos y locales de mariscos junto al río cerca de las ruinas, por lo que un lugar como The Artisans Ayutthaya destaca. Ha ganado una reputación inusualmente sólida —una calificación de 4.9 en más de 2,000 reseñas— por combinar un espacio cuidadosamente diseñado con un menú que mezcla sabores tailandeses y platos de estilo café occidental.
+La oferta gastronómica de Ayutthaya se centra principalmente en puestos rápidos de fideos y locales de mariscos junto al río cerca de las ruinas, por lo que un lugar como The Artisans Ayutthaya destaca. Ha ganado una reputación inusualmente sólida —una calificación de 4.9 en más de 2,000 reseñas— por combinar un espacio cuidadosamente diseñado con recetas tailandesas tradicionales de mujeres del barrio.
 
 No es tanto una parada para "tomar un tazón rápido de fideos de barco" sino un destino en sí mismo, el tipo de lugar que vale la pena incluir en tu itinerario dedicándole una o dos horas, en lugar de intentar encajarlo entre visitas a templos.
 
 ## Cómo llegar
 
-El restaurante se encuentra en 42/1, Tambon Ban Run, en el distrito de Phra Nakhon Si Ayutthaya, en el lado opuesto del río Pa Sak respecto al parque histórico principal donde se ubican Wat Mahathat y Wat Ratchaburana. La mayoría de los visitantes se hospeda cerca del centro histórico o de la estación de tren, así que las opciones más sencillas son pedir un Grab (la app de transporte de Tailandia), tomar un taxi con taxímetro o pedirle a tu alojamiento que organice un songthaew.
+El restaurante se encuentra en 42/1, Tambon Ban Run, en el distrito de Phra Nakhon Si Ayutthaya, en el lado opuesto del río Chao Phraya respecto al parque histórico principal donde se ubican Wat Mahathat y Wat Ratchaburana. La mayoría de los visitantes se hospeda cerca del centro histórico o de la estación de tren, así que las opciones más sencillas son pedir un Grab (la app de transporte de Tailandia), tomar un taxi con taxímetro o pedirle a tu alojamiento que organice un songthaew.
 
 Si ya estás recorriendo los templos en bicicleta o motocicleta alquilada, es un trayecto manejable cruzando uno de los puentes que conectan la isla con Ban Run; calcula entre 15 y 20 minutos desde el parque histórico, dependiendo del tráfico y del cruce que uses. Como la dirección está algo alejada del núcleo turístico más concurrido, marca la ubicación en Google Maps antes de salir en lugar de confiar solo en la señalización.
 
 ## Qué comer y ver
 
-Espera un menú que se inclina hacia la fusión tailandesa-occidental: versiones elevadas de platos tailandeses conocidos junto a platos estilo brunch, café y postres, servidos en un ambiente pensado para disfrutar con calma y no para comer rápido. Las reseñas suelen destacar tanto el ambiente como la comida: madera vista, vegetación y asientos con vista al río que lo convierten en un lugar favorito para fotos, especialmente con la luz suave del atardecer.
+Espera comida tailandesa casera elaborada con antiguas recetas de Ayutthaya, con ingredientes sencillos y naturales como langostinos de río, servida en un ambiente pensado para disfrutar con calma y no para comer rápido. Las reseñas suelen destacar tanto el ambiente como la comida: madera vista, vegetación y asientos con vista al río que lo convierten en un lugar favorito para fotos, especialmente con la luz suave del atardecer.
 
-Las porciones y la presentación se orientan más al estilo café-restaurante que al volumen de la comida callejera, así que ve con tiempo para disfrutar de una comida sentada como corresponde, en lugar de un bocado rápido entre paradas turísticas.
+Esto no es una parada de comida callejera, así que ve con tiempo para disfrutar de una comida sentada como corresponde, en lugar de un bocado rápido entre paradas turísticas.
 
 Dado el entorno junto al río, pide asientos al aire libre o junto a la ventana si quieres vistas al agua; esto es parte de lo que distingue al restaurante de las muchas opciones interiores agrupadas alrededor del casco antiguo. Como los menús y las especialidades de temporada cambian, vale la pena revisar la oferta actual en las redes sociales del restaurante poco antes de tu visita, en lugar de asumir que un plato específico estará disponible.
 

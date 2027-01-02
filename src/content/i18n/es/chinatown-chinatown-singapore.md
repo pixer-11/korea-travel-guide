@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: chinatown-chinatown-singapore
-srcHash: 'd3bae83c8ecb'
+srcHash: 'f78526d898a2'
 title: 'Chinatown de Singapur: Guía de Viaje (4,4★)'
 description: 'Chinatown de Singapur está en el número 75 de Pagoda St, en pleno corazón del barrio chino, a 20 minutos a pie o tres paradas de MRT de Marina Bay. 4,4★ (8.417 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Chinatown de Singapur está en el número 75 de Pagoda St, en pleno corazón del barrio chino, a 20 minutos a pie o tres paradas de MRT de Marina Bay. Se trata de un distrito comercial muy visitado, nada secreto, así que lo inteligente es organizar la visita en torno al horario de 10:00 a 22:00 en vez de esperar callejones vacíos. Vale la pena acercarse por los templos y los puestos callejeros de Pagoda, Trengganu y Smith Streets, y combinar la visita con un paseo nocturno de regreso a Marina Bay para disfrutar del perfil urbano.
+quickAnswer: Chinatown de Singapur está en el número 75 de Pagoda St, en pleno corazón del barrio chino, a 20 minutos a pie o tres paradas de MRT de Marina Bay. Se trata de un distrito comercial muy visitado, nada secreto, así que lo inteligente es elegir bien el momento de la visita en vez de esperar callejones vacíos. Las calles son públicas, y las tiendas, los puestos y los templos tienen sus propios horarios. Vale la pena acercarse por los templos y los puestos callejeros de Pagoda, Trengganu y Smith Streets, y combinar la visita con un paseo nocturno de regreso a Marina Bay para disfrutar del perfil urbano.
 faq:
   - q: ¿Dónde está exactamente Chinatown de Singapur respecto a Marina Bay?
     a: Se encuentra en el número 75 de Pagoda St, a unos 20 minutos a pie del paseo marítimo de Marina Bay, o a tres paradas de la línea Downtown de Bayfront, la estación de Marina Bay Sands.
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
-    a: Las mañanas entre semana, poco después de la apertura a las 10:00, son las más tranquilas; los fines de semana y las tardes-noches concentran el mayor tránsito de gente, sobre todo en Pagoda y Trengganu Streets.
+    a: Las mañanas entre semana, hacia las 10:00, son las más tranquilas; los fines de semana y las tardes-noches concentran el mayor tránsito de gente, sobre todo en Pagoda y Trengganu Streets.
   - q: ¿Cómo se llega en MRT?
     a: Hay que tomar la Downtown Line o la North East Line hasta la estación Chinatown MRT y salir por la Salida A para llegar a Pagoda Street, o bajar en la estación Telok Ayer, en la Downtown Line, para ir a Thian Hock Keng y Club Street.
   - q: ¿Cuánto tiempo conviene reservar para la visita?
@@ -22,7 +22,7 @@ faq:
 
 Chinatown de Singapur no es una sola calle, sino cinco barrios conectados entre sí. Pagoda, Trengganu, Temple y Smith Streets forman el eje comercial, mientras que Ann Siang y Club Street se sitúan en la parte alta, entre shophouses restauradas.
 
-Todo el distrito abre de 10:00 a 22:00 diariamente, sin excepciones. Bajo un pasaje cubierto, los puestos de Pagoda Street venden abanicos, seda, faroles y camisetas de recuerdo, así que la lluvia no interrumpe las compras.
+Las calles no tienen hora de cierre, pero las tiendas, los puestos y los templos tienen sus propios horarios: el Sri Mariamman Temple, por ejemplo, abre de 6:00 a 12:00 y de 18:00 a 21:00 (los viernes hasta las 21:15). Bajo un pasaje cubierto, los puestos de Pagoda Street venden abanicos, seda, faroles y camisetas de recuerdo, así que la lluvia no interrumpe las compras.
 
 Entre las paradas imprescindibles están el Buddha Tooth Relic Temple, en South Bridge Road; el Sri Mariamman Temple —el templo hindú más antiguo de Singapur—, en la misma calle; y el Thian Hock Keng, en Telok Ayer Street, uno de los templos hokkien más antiguos de la ciudad.
 
@@ -34,7 +34,7 @@ Si el destino es Thian Hock Keng o la zona de cafés de Club Street, en lugar de
 
 ## Cómo leer las multitudes
 
-Se trata de un distrito comercial muy popular, así que no hay que esperar encontrarlo tranquilo. Las mañanas entre semana, justo después de la apertura a las 10:00, son el momento más calmado, antes de que lleguen los grupos turísticos y el público de la hora del almuerzo.
+Se trata de un distrito comercial muy popular, así que no hay que esperar encontrarlo tranquilo. Las mañanas entre semana, hacia las 10:00, son el momento más calmado, antes de que lleguen los grupos turísticos y el público de la hora del almuerzo.
 
 Por la noche el barrio muestra otra cara: los templos brillan contra las fachadas de las shophouses, aunque también es entonces cuando el tránsito de gente alcanza su punto máximo.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bremen-bremen-market-square
-srcHash: '956785a9491b'
+srcHash: '28ea5d314076'
 title: 'Plaza del Mercado de Bremen: guía de viaje (4.7★)'
 description: 'En pleno casco antiguo de Bremen, a 15 minutos a pie de la estación central (Hauptbahnhof), se encuentra la Plaza del Mercado (Marktplatz). Valoración de 4.7★ con 6,592 reseñas: opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Plaza del Mercado (Marktplatz) ocupa el corazón del casco antiguo (Altstadt) de Bremen, a unos 15 minutos a pie de la estación central (Hauptbahnhof). La rodean el Ayuntamiento, declarado Patrimonio de la Humanidad por la UNESCO, la estatua de Roldán, la catedral de San Pedro y la escultura de los Músicos de Bremen. Como espacio público, la plaza permanece abierta a cualquier hora. Si busca fotografías despejadas, acuda a primera hora de la mañana o ya de noche; y si le interesa el mercado navideño, a finales de noviembre o en diciembre.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Está abierta de noche la Plaza del Mercado de Bremen?
     a: Sí. Al tratarse de una plaza pública, permanece abierta las 24 horas. El Ayuntamiento y la catedral tienen sus propios horarios de temporada, así que conviene consultar sus webs oficiales antes de ir.
   - q: ¿Cuánto tiempo hay que dedicar a la Marktplatz?
-    a: Para la plaza, el Roldán y la estatua de los Músicos de Bremen bastan unos 45 minutos. Si hace la visita guiada al Ayuntamiento o entra en la catedral y sube a su torre, sume aproximadamente una hora por cada una.
+    a: Para la plaza, el Roldán y la estatua de los Músicos de Bremen bastan unos 45 minutos. Si hace la visita guiada al Ayuntamiento o entra en la catedral y sube a su torre, sume aproximadamente una hora por cada una. La torre permanece cerrada del 24 de diciembre de 2026 al 31 de marzo de 2027.
   - q: ¿Cuándo se celebra el mercado navideño de Bremen en la plaza?
     a: Suele instalarse desde finales de noviembre hasta poco antes de Navidad, y ocupa la Marktplatz y las calles de alrededor. En las mismas fechas se celebra a orillas del Weser el mercado Schlachte-Zauber.
   - q: ¿Qué hay cerca de la Plaza del Mercado de Bremen?
@@ -43,7 +43,7 @@ Si prefiere el tranvía, bájese en **Domsheide**, justo detrás de la catedral.
 
 ## Moverse por la plaza como un bremense
 
-La plaza nunca cierra, pero los edificios que la rodean tienen sus propios horarios. El Ayuntamiento solo puede visitarse con visita guiada, y tanto la catedral como la subida a su torre cierran a horas fijas. Como estos horarios cambian a lo largo del año, consulte las webs oficiales para el mes de su viaje.
+La plaza nunca cierra, pero los edificios que la rodean tienen sus propios horarios. El Ayuntamiento solo puede visitarse con visita guiada, y tanto la catedral como la subida a su torre cierran a horas fijas. La torre cierra además los lunes y martes, y por el descanso invernal del 24 de diciembre de 2026 al 31 de marzo de 2027. Como estos horarios cambian a lo largo del año, consulte las webs oficiales para el mes de su viaje.
 
 Los vecinos atraviesan la plaza para acortar camino, así que procure no obstruir los pasos hacia la Obernstraße y la catedral, y busque el encuadre de sus fotografías desde los bordes. Conviene conocer algunas costumbres locales:
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kep-popokvil-waterfall
-srcHash: '90a01ad54960'
+srcHash: '7afaf05b46d2'
 title: 'Cascada de Popokvil: guía de viaje de Kampot (4.0★)'
 description: En el Parque Nacional de Bokor, sobre la meseta que domina Kampot, se encuentra la cascada de Popokvil. Con 4.0★ (1,091 reseñas), aquí tiene las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: La cascada de Popokvil se encuentra en el Parque Nacional de Bokor, en la meseta que se alza sobre Kampot. Un sendero une sus dos saltos. La época de más afluencia es la estación de lluvias (aproximadamente de mayo a octubre), que es cuando de verdad corre el agua. Conviene ir temprano, porque a media tarde la niebla y la lluvia de montaña ya se han apoderado del parque.
@@ -15,14 +15,14 @@ faq:
   - q: ¿El parque abre todo el día?
     a: El parque no tiene hora de cierre, pero al caer la noche no hay iluminación ni servicios, y es preferible conducir por la carretera de montaña con luz natural, a ser posible antes de que lleguen las nubes y la lluvia de la tarde.
   - q: ¿Qué más se puede ver en los alrededores?
-    a: Dentro del parque, sobre la misma carretera de acceso, se encuentran la antigua estación de montaña de Bokor, su iglesia católica y Wat Sampov Pram. Juntos forman una excursión de un día muy sencilla de organizar desde Kep o Kampot.
+    a: Dentro del parque, en lo alto de la meseta de Bokor, se encuentran la antigua estación de montaña de Bokor, su iglesia católica y Wat Sampov Pram. Juntos forman una excursión de un día muy sencilla de organizar desde Kep o Kampot.
 ---
 
 ## Cómo llegar al Parque Nacional de Bokor
 
 A la cascada de Popokvil, situada en lo alto de la meseta de Bokor, se sube desde Kampot por una carretera asfaltada.
 
-Su dirección (M352+GG2, Phumi Pôpôk Vil) corresponde a un punto en pleno corazón del Parque Nacional de Bokor, muy cerca de los demás grandes atractivos del parque: la antigua estación de montaña de Bokor (Bokor Hill Station), su iglesia católica y Wat Sampov Pram. Como los cuatro lugares comparten la misma carretera de acceso, la mayoría de los visitantes los recorre en un único circuito.
+Su dirección (M352+GG2, Phumi Pôpôk Vil) corresponde a un punto en pleno corazón del Parque Nacional de Bokor, muy cerca de los demás grandes atractivos del parque: la antigua estación de montaña de Bokor (Bokor Hill Station), su iglesia católica y Wat Sampov Pram. Como los cuatro lugares están cerca unos de otros en la meseta, la mayoría de los visitantes los recorre en un único circuito.
 
 Ningún autobús público sube a la montaña. Alquile una moto en Kampot o reserve un tuk-tuk o un coche para salir desde allí.
 
@@ -49,7 +49,7 @@ Con una valoración de 4 estrellas en algo más de mil reseñas, goza de buena r
 
 ## Cómo aprovechar al máximo la excursión a Bokor
 
-Más que como destino en sí mismo, Popokvil funciona mejor como una de las paradas de un circuito de media jornada. Combínela con el antiguo palacio de la estación de montaña de Bokor, restaurado como hotel, y con la iglesia de lo alto de la colina, ambos a pocos minutos en coche siguiendo la misma carretera.
+Más que como destino en sí mismo, Popokvil funciona mejor como una de las paradas de un circuito de media jornada. Combínela con el antiguo palacio de la estación de montaña de Bokor, restaurado como hotel, y con la iglesia de lo alto de la colina, ambos a pocos minutos en coche por la meseta.
 
 Lleve calzado con buen agarre. Para bajar al salto inferior hay que pisar rocas mojadas y tierra compacta, que resbalan incluso cuando no llueve por culpa del agua que escurre y del musgo.
 

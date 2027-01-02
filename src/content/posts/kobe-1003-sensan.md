@@ -17,33 +17,26 @@ heroImage:
     y: 45
 gallery: []
 place:
-  id: "ChIJ52QpiQKPAGARPxjzWYV0X-U"
-  name: "1003 - Sensan"
-  address: "Japan, 〒650-0023 Hyogo, Kobe, Chuo Ward, Sakaemachidōri, 1-chōme−1−９ 東方産業東方ビル 504号室"
+  id: ChIJ52QpiQKPAGARPxjzWYV0X-U
+  name: 1003 - Sensan
+  address: Japan, 〒650-0023 Hyogo, Kobe, Chuo Ward, Sakaemachidōri, 1-chōme−1−９ 東方産業東方ビル 504号室
   rating: 4.4
   userRatingsTotal: 89
-  googleMapsUrl: "https://maps.google.com/?cid=16528057273561585727&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=16528057273561585727&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 34.6869446
   lng: 135.18855330000002
-  phone: "+81 50-3692-1329"
-  openingHours:
-    - "Monday: 12:00 – 7:00 PM"
-    - "Tuesday: 12:00 – 7:00 PM"
-    - "Wednesday: 12:00 – 7:00 PM"
-    - "Thursday: 12:00 – 7:00 PM"
-    - "Friday: 12:00 – 7:00 PM"
-    - "Saturday: 12:00 – 7:00 PM"
-    - "Sunday: 12:00 – 7:00 PM"
+  phone: +81 50-3692-1329
+  hoursOmitted: Check the closing days the shop posts, see the guide
 tags:
   - "kobe"
   - "bookshop"
-quickAnswer: 1003 - Sensan is a small bookshop in room 504 of an office building on Sakaemachi-dori in Kobe's Chuo Ward, a short walk from Motomachi Station and Nankinmachi (Chinatown). It opens 12pm–7pm every day of the week. Allow 30–60 minutes, and pair it with Motomachi or the old foreign settlement.
+quickAnswer: 1003 - Sensan is a small bookshop in room 504 of an office building on Sakaemachi-dori in Kobe's Chuo Ward, a short walk from Motomachi Station and Nankinmachi (Chinatown). It opens from 12pm to 7pm; check the shop's own posts for closing days before you go. Allow 30–60 minutes, and pair it with Motomachi or the old foreign settlement.
 faq:
   - q: How do I get to 1003 (Sensan) in Kobe?
     a: Walk south from Motomachi Station (JR Kobe Line or Hanshin Main Line), past Nankinmachi, to Sakaemachi-dori. The shop is in room 504 on the fifth floor of the Toho Sangyo Toho Building at Sakaemachidori 1-chome 1-9. Kyukyoryuchi-Daimarumae Station on the subway Kaigan Line is also close.
   - q: What are the opening hours?
-    a: It opens 12pm–7pm every day, Monday to Sunday. Small independent shops can change hours or close for events, so check its social media before a special trip.
+    a: It opens from 12pm to 7pm. Before a special trip, check its social media for closing days, as small independent shops can also close for events.
   - q: How long should I spend there?
     a: Give it 30 minutes to an hour. It is a single room, but browsing a curated shelf is slow work, especially if you read Japanese.
   - q: Why can't I see the shop from the street?
@@ -52,7 +45,7 @@ faq:
     a: Nankinmachi (Chinatown) and the Motomachi shopping arcade are a few minutes away. The former foreign settlement and Meriken Park, with Kobe Port Tower, are a short walk south and east.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 Look for the building name, not a shop sign. 1003 sits on the fifth floor of the Toho Sangyo Toho Building on Sakaemachi-dori, behind the door of room 504. At street level there is no window display or stack of paperbacks on a cart. There is an office lobby, an elevator and a corridor of numbered doors, and one of them opens onto shelves.
@@ -77,7 +70,7 @@ Kyukyoryuchi-Daimarumae Station on the Kobe Municipal Subway Kaigan Line is anot
 
 ## Getting the timing right
 
-The shop opens 12pm–7pm, seven days a week. That rules out a morning visit. It fits neatly after lunch in Nankinmachi, where steamed buns and street snacks are sold from counters along the main lane.
+The shop opens from 12pm to 7pm and posts its closing days. That rules out a morning visit. It fits neatly after lunch in Nankinmachi, where steamed buns and street snacks are sold from counters along the main lane.
 
 Hours at small independent shops change with little notice, and a one-person operation may close for a holiday or an event. Check the shop's own social media on the day before you make a special trip. Give yourself at least half an hour inside. An hour is easier if you read Japanese or collect zines and small-press work.
 

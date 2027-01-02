@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: qingdao-qingdao-music-square
-srcHash: '13e030f73722'
+srcHash: '006eb1c3e511'
 title: 'Plaza de la Música de Qingdao: guía de viaje'
 description: Frente a la bahía de Fushan, en la calle Aomen (avenida Macao) del distrito de Shinan, se extiende la Plaza de la Música de Qingdao, una amplia explanada abierta junto al mar y a pocos pasos de la Plaza del Cuatro de Mayo.
 quickAnswer: Frente a la bahía de Fushan, en la calle Aomen (avenida Macao) del distrito de Shinan, se extiende la Plaza de la Música de Qingdao, una amplia explanada abierta junto al mar y a pocos pasos de la Plaza del Cuatro de Mayo. Puede visitarse a cualquier hora del día o de la noche. Los fines de semana, los momentos más tranquilos van de 8am–9am y de 10am–11am. Conviene evitar las franjas de 11am–12pm, 3pm–5pm y 8pm–9pm, cuando suele llenarse de gente.
@@ -32,7 +32,7 @@ El metro es la opción más sencilla.
 
 - **Metro:** las líneas 2 y 3 llevan hasta la estación de Wusi Guangchang (Plaza del Cuatro de Mayo). Desde allí, baje hasta el paseo marítimo y siga la calle Aomen junto a la bahía hasta llegar a la plaza.
 - **Taxi o vehículo con conductor:** enseñe al conductor el nombre 音乐广场 (Yīnyuè Guǎngchǎng). Si duda, añada 澳门路 (calle Aomen).
-- **A pie:** quien ya esté recorriendo el litoral entre la Plaza del Cuatro de Mayo y el Centro Olímpico de Vela encontrará la plaza en ese mismo paseo.
+- **A pie:** desde la Plaza del Cuatro de Mayo, camine hacia el oeste por el paseo marítimo hasta llegar a la plaza. El Centro Olímpico de Vela queda en dirección contraria.
 
 La dirección corresponde al código plus 395J+F8C; basta con pegarlo en una aplicación de mapas para llegar directamente al lugar.
 
@@ -66,7 +66,7 @@ Las plazas costeras de Qingdao tienen sus normas no escritas, y algunas costumbr
 - **Pida permiso antes de fotografiar a alguien.** Retratar el horizonte urbano no plantea problemas, pero antes de un primer plano se agradece un gesto de saludo señalando el móvil.
 - **Atención a las ruedas.** Niños en patinete y patinadores usan la explanada como si fuera una pista, sobre todo las tardes de fin de semana.
 
-Los vecinos hacen el recorrido en orden: empiezan en la Plaza del Cuatro de Mayo, siguen por la calle Aomen dejando atrás la Plaza de la Música y terminan en el puerto deportivo mientras se encienden las luces al otro lado de la bahía.
+Los vecinos hacen el recorrido en orden: empiezan en la Plaza de la Música, pasean hacia el este hasta la Plaza del Cuatro de Mayo y terminan en el puerto deportivo mientras se encienden las luces al otro lado de la bahía.
 
 ## Antes y después
 

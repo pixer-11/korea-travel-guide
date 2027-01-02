@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: varanasi-assi-ghat-varanasi
-srcHash: '86cbc6891828'
+srcHash: 'ee3c6962de40'
 title: 'Assi Ghat: guía de viaje de Varanasi (4.6★)'
 description: 'En el barrio de Shivala, al extremo sur de la ribera de Varanasi, se encuentra Assi Ghat. Abre a todas horas y alcanza su mayor afluencia con el ritual del amanecer y el aarti vespertino. 4.6★ (77,414 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el barrio de Shivala, al extremo sur de la ribera de Varanasi, se encuentra Assi Ghat. Abre a todas horas y alcanza su mayor afluencia con el ritual del amanecer y el aarti vespertino. Si prefiere tener las escalinatas casi para usted, acuda un día laborable entre las 10am y las 2pm. Los fines de semana conviene evitar la franja de 5pm a 11pm, cuando se concentra el mayor gentío.
@@ -15,12 +15,12 @@ faq:
   - q: ¿A qué hora empieza la ceremonia matinal?
     a: El Subah-e-Banaras comienza antes del amanecer, por lo que su horario cambia según la estación. Es recomendable consultarlo en el lugar la víspera.
   - q: ¿Qué hay cerca de Assi Ghat?
-    a: Inmediatamente al norte se encuentra Tulsi Ghat. Río abajo se suceden los ghats de Harishchandra, Dashashwamedh y Manikarnika, a los que se llega en barca o tras un paseo de aproximadamente una hora por la orilla. La Universidad Hindú de Benarés se halla a unos 2 km tierra adentro.
+    a: Tulsi Ghat está a poca distancia al norte, pasados los ghats de Ganga Mahal y Riwan. Río abajo se suceden los ghats de Harishchandra, Dashashwamedh y Manikarnika, a los que se llega en barca o tras un paseo de aproximadamente una hora por la orilla. La Universidad Hindú de Benarés se halla a unos 2 km tierra adentro.
 ---
 
 ## Donde empiezan los ghats
 
-Aquí arranca la larga sucesión de ghats de la ciudad, con amplias escalinatas de piedra que descienden hasta el Ganges. El nombre procede del Assi, un pequeño arroyo que desemboca en el río justo en este punto, y es en esa confluencia donde los peregrinos se bañan por tradición.
+Aquí arranca la larga sucesión de ghats de la ciudad, con amplias escalinatas de piedra que descienden hasta el Ganges. El nombre procede del Assi, un río seco que antes desembocaba aquí en el Ganges, y es en este lugar donde los peregrinos se bañan por tradición.
 
 En la parte alta, bajo un árbol pipal, se alza un gran shivling: el lingam de Asisangameshwar, sobre el que los visitantes vierten agua y depositan flores. Más abajo, junto a la orilla, se amarran las barcas de remos, y en los rellanos que separan los tramos de escalones se instalan los vendedores de chai.
 

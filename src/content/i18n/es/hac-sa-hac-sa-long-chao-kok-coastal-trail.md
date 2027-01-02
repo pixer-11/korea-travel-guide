@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: hac-sa-hac-sa-long-chao-kok-coastal-trail
-srcHash: '445ba695e33c'
+srcHash: '6d2f3f0b9eff'
 title: 'Sendero costero de Long Chao Kok en Hac Sá: guía de viaje de Hac Sa'
-description: 'Este breve paseo por el litoral de Coloane, en Macao, sale del extremo oriental de la playa de Hac Sa y bordea la costa de granito hasta el cabo de Long Chao Kok. 4.6★ (171 reseñas): opiniones de los visitantes, horario y consejos.'
-quickAnswer: El sendero costero de Long Chao Kok en Hac Sá (Hac Sá Long Chao Kok Coastal Trail) es una ruta corta que parte del extremo oriental de la playa de Hac Sa, en Coloane (Macao), y recorre la costa de granito hasta el cabo de Long Chao Kok. El camino está siempre abierto, aunque el mejor momento para recorrerlo es una mañana fresca y seca entre octubre y diciembre. Conviene ir de día y llevar agua. Con las paradas, calcule entre una y dos horas de paseo sin dificultad.
+description: 'Este breve paseo por el litoral de Coloane, en Macao, sale del extremo suroeste de la playa de Hac Sa y bordea la costa de granito hasta el cabo de Long Chao Kok. 4.6★ (171 reseñas): opiniones de los visitantes, horario y consejos.'
+quickAnswer: El sendero costero de Long Chao Kok en Hac Sá (Hac Sá Long Chao Kok Coastal Trail) es una ruta corta que parte del extremo suroeste de la playa de Hac Sa, en Coloane (Macao), y recorre la costa de granito hasta el cabo de Long Chao Kok. El camino está siempre abierto, aunque el mejor momento para recorrerlo es una mañana fresca y seca entre octubre y diciembre. Conviene ir de día y llevar agua. Con las paradas, calcule entre una y dos horas de paseo sin dificultad.
 faq:
   - q: ¿Cómo se llega al sendero costero de Long Chao Kok en Hac Sá?
-    a: Tome el autobús 21A o 26A hasta la parada de la playa de Hac Sa, en Coloane, y camine hasta el extremo oriental de la playa, donde el sendero abandona la arena. Antes de viajar, consulte las líneas vigentes en la web de la DSAT. Para la vuelta puede costar encontrar taxi.
+    a: Tome el autobús 21A o 26A hasta la parada de la playa de Hac Sa, en Coloane, y camine hasta el extremo suroeste de la playa, donde el sendero abandona la arena. Antes de viajar, consulte las líneas vigentes en la web de la DSAT. Para la vuelta puede costar encontrar taxi.
   - q: ¿Cuál es la mejor época para recorrerlo?
     a: De octubre a diciembre el aire es más seco, las vistas son más nítidas y las temperaturas, más agradables. En verano hace calor y mucha humedad, y además es temporada de tifones, así que, si va entonces, salga temprano. El sendero no tiene hora de cierre, pero tampoco tiene iluminación, así que recórralo de día.
   - q: ¿Cuánto se tarda en hacer el recorrido?
@@ -22,7 +22,7 @@ faq:
 
 Hac Sa significa «arena negra», y es en esa playa oscura donde arranca el paseo.
 
-Diríjase al extremo oriental de la playa, más allá de los últimos bañistas y sombrillas. Allí la arena deja paso a las rocas y nace un camino que sube entre matorrales y granito: es el sendero costero de Long Chao Kok en Hac Sá. En chino se escribe 黑沙龍爪角海岸徑, y merece la pena guardar ese nombre en el móvil por si necesita preguntar cómo llegar.
+Diríjase al extremo suroeste de la playa, más allá de los últimos bañistas y sombrillas. Allí la arena deja paso a las rocas y nace un camino que sube entre matorrales y granito: es el sendero costero de Long Chao Kok en Hac Sá. En chino se escribe 黑沙龍爪角海岸徑, y merece la pena guardar ese nombre en el móvil por si necesita preguntar cómo llegar.
 
 Sigue siendo uno de los rincones más tranquilos de Macao. La mayoría de quienes visitan Coloane van por la playa, el pueblo y las tartas de huevo, y pocos continúan hasta rodear el cabo. Aquí no encontrará grupos de turistas, sino el canto de los pájaros, el romper de las olas contra las rocas y algún que otro corredor.
 
@@ -32,7 +32,7 @@ El inicio del sendero se encuentra en el extremo sureste de Coloane. Es uno de l
 
 - **En autobús:** las líneas 21A y 26A llegan a la parada de la playa de Hac Sa (Hac Sa Beach). Consulte antes los mapas de líneas de la DSAT, ya que los servicios cambian de vez en cuando.
 - **En taxi:** pida que le lleven a la playa de Hac Sa (黑沙海灘). Por esta zona escasean los taxis, así que piense en cómo va a volver antes de ponerse en marcha.
-- **A pie desde la parada:** baje hasta la arena, gire a la izquierda dejando el mar a su derecha y camine hasta el final de la playa.
+- **A pie desde la parada:** baje hasta la arena, gire a la derecha dejando el mar a su izquierda y camine hasta el final de la playa.
 
 Desde Cotai, el autobús desciende entre las colinas boscosas de Coloane, y ese recorrido forma parte del atractivo, porque permite apreciar lo verde que se conserva este extremo de Macao.
 

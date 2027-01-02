@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: taiping-clock-tower
-srcHash: 'c3d19d863f9d'
+srcHash: '614868e33570'
 title: 'Torre del Reloj de Taiping: guía de viaje (4.3★)'
-description: 'Levantada en 1891 en el casco antiguo de Taiping (Perak), la Torre del Reloj es un hito colonial que fue comisaría de policía y hoy alberga un centro de información turística. 4.3★ (200 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Levantada en 1891 en el casco antiguo de Taiping (Perak), la Torre del Reloj es un hito colonial que en su día fue comisaría de policía y que hoy alberga un centro de información turística. Con 20–30 minutos basta para contemplar el exterior y pasar por el mostrador de información; después puede seguir a pie por las antiguas calles de casas-tienda o acercarse a los Jardines del Lago. El exterior puede verse a cualquier hora, pero conviene consultar el horario propio del centro de información antes de organizar la visita en torno a él.
+description: 'Levantada en 1891 en el casco antiguo de Taiping (Perak), la Torre del Reloj es un hito colonial que fue comisaría de policía y hoy alberga un centro de interpretación para visitantes. 4.3★ (200 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: Levantada en 1891 en el casco antiguo de Taiping (Perak), la Torre del Reloj es un hito colonial que en su día fue comisaría de policía y que hoy alberga un centro de interpretación para visitantes. Con 20–30 minutos basta para contemplar el exterior y las exposiciones del interior; después puede seguir a pie por las antiguas calles de casas-tienda o acercarse a los Jardines del Lago. El exterior puede verse a cualquier hora, pero conviene consultar el horario propio del centro antes de organizar la visita en torno a él.
 faq:
   - q: ¿Cuánto tiempo hace falta para visitar la Torre del Reloj de Taiping?
-    a: Con unos 20–30 minutos basta para ver el exterior y pasar por el centro de información turística. Lo ideal es tomarla como punto de partida de un paseo de media jornada por el casco antiguo.
+    a: Con unos 20–30 minutos basta para ver el exterior y pasar por el centro de interpretación para visitantes. Lo ideal es tomarla como punto de partida de un paseo de media jornada por el casco antiguo.
   - q: ¿Se puede visitar la Torre del Reloj por la noche?
-    a: Puede ver el exterior desde la calle a cualquier hora. El centro de información del interior, en cambio, tiene su propio horario de oficina, por lo que conviene consultarlo antes de contar con el mostrador.
+    a: Puede ver el exterior desde la calle a cualquier hora. El centro de interpretación para visitantes del interior, en cambio, tiene su propio horario, así que conviene consultarlo antes de planear entrar.
   - q: ¿Cuál es el mejor momento del día para ir?
     a: La mañana. Taiping es conocida por sus fuertes lluvias vespertinas, de modo que ir antes de comer ofrece más posibilidades de encontrar las calles secas y hacer buenas fotos.
   - q: ¿Cómo se llega desde la estación de tren de Taiping?
@@ -22,7 +22,7 @@ faq:
 
 La primera torre del reloj de Taiping se levantó aquí en madera en 1881, y en 1891 la sustituyó un edificio de ladrillo. Por aquel entonces la ciudad vivía en plena fiebre del estaño, y el distrito de Larut acababa de dejar atrás años de enfrentamientos entre sociedades mineras rivales. En semejante contexto, una comisaría con un reloj público tenía todo el sentido: a la vista de todos quedaban la hora y también el orden.
 
-Hace tiempo que el edificio dejó de acoger a la policía. Hoy alberga un centro de información turística, de modo que el lugar que antaño vigilaba a los recién llegados ahora les ayuda a orientarse.
+Hace tiempo que el edificio dejó de acoger a la policía. Hoy alberga un centro de interpretación para visitantes, de modo que el lugar que antaño vigilaba a los recién llegados ahora les cuenta la historia de la ciudad.
 
 ## Cómo leer el edificio desde la calle
 
@@ -36,17 +36,17 @@ En la fachada merece la pena observar:
 - El contraste entre el cuerpo de la torre y la parte baja del edificio
 - El marco que le dan las casas-tienda circundantes desde cada acceso
 
-## Una parada en el mostrador de información
+## Entrar en el edificio
 
-El centro de visitantes es el motivo práctico para acudir, así que conviene aprovecharlo como tal. Lo que realmente ofrece son mapas, consejos locales e itinerarios, por lo que es mejor llegar con preguntas concretas que con un genérico «¿qué debería ver?».
+El centro de interpretación cuenta con una maqueta en 3D de Taiping, documentales sobre el patrimonio de la ciudad y una sala dedicada a su historia y sus rutas turísticas.
 
-Para sacarle el máximo partido:
+Conviene saber:
 
-- Pregunte cómo subir a Bukit Larut (Maxwell Hill). El acceso a la colina está regulado y cambia con frecuencia, así que interesa contar con información actualizada.
-- Pregunte qué centros de comida callejera abren ese día. Muchos puestos cierran un día a la semana.
-- Confirme el horario del propio centro. El exterior se considera abierto a todas horas, pero un mostrador atendido por personal funciona en horario de oficina.
+- Averigüe cómo llegar a Bukit Larut (Maxwell Hill) antes de dirigirse allí. El acceso a la colina está regulado y cambia.
+- Compruebe qué centros de comida callejera abren ese día. Muchos puestos cierran un día a la semana.
+- Confirme el horario del propio centro. El exterior se considera abierto a todas horas, pero las salas del interior no.
 
-Hable con claridad y cortesía. En Perak el inglés se entiende ampliamente, y un «terima kasih» (gracias) al despedirse siempre se agradece. No hace falta vestir de manera formal, aunque se trata de una oficina de carácter administrativo, así que no es lugar para presentarse en bañador empapado después del lago.
+Hable con claridad y cortesía. En Perak el inglés se entiende ampliamente, y un «terima kasih» (gracias) al despedirse siempre se agradece. No hace falta vestir de manera formal.
 
 ## Cuándo plantarse frente a la torre
 

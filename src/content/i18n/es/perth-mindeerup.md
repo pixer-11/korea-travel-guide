@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: perth-mindeerup
-srcHash: '05f7e51c2e14'
+srcHash: '765e2221eb48'
 title: 'Mindeerup: guía de viaje de Perth (4.7★)'
-description: A orillas del río Swan, en South Perth Esplanade (South Perth), Mindeerup es un rincón de acceso libre con el perfil urbano de Perth en la otra orilla. Tiene 4.7★ (119 reseñas). Aquí encontrará qué opinan los visitantes, los horarios y algunos consejos.
-quickAnswer: Mindeerup es un rincón ribereño de South Perth Esplanade, en South Perth, que puede recorrerse libremente y desde el que se contempla, al otro lado del río Swan, el perfil urbano de Perth. Está abierto a todas horas. Lo ideal es llegar a última hora de la tarde y quedarse hasta el anochecer, cuando se encienden las luces de la ciudad. Después, el ferri de Mends Street Jetty le devolverá a Elizabeth Quay.
+description: Junto al Mends Street Jetty, en South Perth Esplanade, Mindeerup es una plaza de acceso libre con el perfil urbano de Perth al otro lado del río Swan. Tiene 4.7★ (119 reseñas). Aquí encontrará qué opinan los visitantes, los horarios y algunos consejos.
+quickAnswer: Mindeerup es una plaza situada junto al Mends Street Jetty, en South Perth Esplanade, que puede recorrerse libremente y desde la que se contempla, al otro lado del río Swan, el perfil urbano de Perth. Está abierto a todas horas. Lo ideal es llegar a última hora de la tarde y quedarse hasta el anochecer, cuando se encienden las luces de la ciudad. Después, el ferri de Mends Street Jetty le devolverá a Elizabeth Quay.
 faq:
   - q: ¿Cómo se llega a Mindeerup desde el centro de Perth?
     a: En Elizabeth Quay Jetty sale el ferri de Transperth hacia Mends Street Jetty, en South Perth. La travesía es breve y el embarcadero se encuentra en la misma South Perth Esplanade. También puede cruzar a pie o en bicicleta por el sendero compartido del Narrows Bridge, o tomar un autobús por Mill Point Road.
   - q: ¿Cuál es el mejor momento para visitar Mindeerup?
     a: Desde última hora de la tarde hasta el anochecer. Como la Esplanade mira hacia la ciudad desde la otra orilla del río Swan, verá primero los rascacielos a plena luz del día, luego la puesta de sol sobre Kings Park y el Narrows Bridge y, ya de noche, el perfil urbano iluminado.
   - q: ¿Mindeerup está abierto por la noche?
-    a: Sí. Es un tramo de la ribera de libre acceso, así que puede venir a cualquier hora. Cuando oscurezca, no se aparte de los senderos iluminados. Si piensa regresar en barco a Elizabeth Quay, consulte antes a qué hora sale el último ferri.
+    a: Sí. Es un espacio público abierto, así que puede venir a cualquier hora. Cuando oscurezca, no se aparte de los senderos iluminados. Si piensa regresar en barco a Elizabeth Quay, consulte antes a qué hora sale el último ferri.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para contemplar la vista bastan veinte minutos. Si cruza en ferri, recorre la ribera hasta el Old Mill de Mill Point y se queda a ver el atardecer, calcule entre dos y tres horas.
   - q: ¿Qué más hay en los alrededores?
@@ -22,11 +22,11 @@ Desde el borde del césped se abarca todo el centro de Perth, que se extiende ba
 
 ## Qué es Mindeerup
 
-No se trata de un edificio, sino de un punto de interés con nombre propio situado en la ribera. Mindeerup está en South Perth Esplanade y abre todos los días a cualquier hora. No hay verjas ni taquillas, y tampoco una hora de cierre que condicione sus planes.
+Es la plaza que recibe a quienes bajan del ferri, donde, entre otras obras de arte público, unas estructuras gigantes de un numbat y de un lagarto de gorguera dan sombra a quienes caminan hacia Mends Street. Mindeerup está en South Perth Esplanade y abre todos los días a cualquier hora. No hay verjas ni taquillas, y tampoco una hora de cierre que condicione sus planes.
 
-El nombre sigue el patrón de la toponimia noongar, en la que la terminación «-up» suele designar un lugar, como ocurre en Joondalup o Nannup. Si hay paneles informativos en el recinto, en ellos se explica qué significa el nombre y por qué se eligió. Fíese más de ellos que de lo que resuma cualquier guía.
+El nombre es un nombre tradicional noongar que significa «lugar de la orilla».
 
-Es un lugar pequeño y tranquilo, mucho menos visitado que Kings Park o Elizabeth Quay. Los pocos que lo reseñan, sin embargo, lo valoran muy bien. Precisamente ese contraste justifica la visita.
+La ciudad de South Perth la describe como una puerta de entrada a South Perth. Cuando oscurece, la plaza acoge un espectáculo de luz y sonido, Karl Kep Ngoornd-iny, a partir de las 19:00 de mayo a septiembre y de las 20:00 de octubre a abril.
 
 ## El perfil urbano desde la orilla sur
 

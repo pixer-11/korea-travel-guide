@@ -57,12 +57,12 @@ faq:
     a: Cardiff Castle is about five minutes north, the Castle, Morgan and Royal Arcades are close by, and Principality Stadium is a short walk west.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-30'
+updatedDate: '2027-01-02'
 ---
 
 ## Under the Iron and Glass
 
-Look up before you look at the stalls. The Cardiff Market opened in 1891, and its roof is a long Victorian span of iron and glass. Daylight falls through it onto the aisles of the ground floor.
+Look up before you look at the stalls. The Cardiff Market opened in 1891, and its roof is a long Victorian span of iron and glass. Daylight falls through it onto the aisles of the ground floor. Roof repairs announced in September 2026 were planned to take about 12 months, with traders staying open throughout.
 
 A gallery runs around the upper level, so there are two floors of trading. From the balcony rail you can look down over the whole hall, which is the easiest way to work out where everything is before you go back down into it.
 

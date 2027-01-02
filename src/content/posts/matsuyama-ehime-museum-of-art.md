@@ -41,7 +41,7 @@ place:
 tags:
   - "matsuyama"
   - "museum"
-quickAnswer: "The Ehime Museum of Art sits in Horinouchi Park in central Matsuyama, at the foot of the hill that Matsuyama Castle stands on, a short walk from the Minami-Horibata tram stop. It opens 9:40am–6pm. It usually closes on Mondays, but on the first Monday of each month and on Monday holidays it opens and closes the next day instead, and it closes from 29 December to 3 January. Give it one to two hours, then walk up to the castle or take the tram to Dogo Onsen."
+quickAnswer: The Ehime Museum of Art sits in Horinouchi Park in central Matsuyama, at the foot of the hill that Matsuyama Castle stands on, a short walk from the Minami-Horibata tram stop. It opens 9:40am–6pm. It usually closes on Mondays, but on the first Monday of each month and on Monday holidays it opens and closes the next day instead, and it closes from 29 December to 3 January. The main and west buildings are also closed for works from 13 to 29 January 2027. Give it one to two hours, then walk up to the castle or take the tram to Dogo Onsen.
 faq:
   - q: Is the Ehime Museum of Art open on Mondays?
     a: Usually not. It closes on Mondays, except on the first Monday of each month and on Monday holidays, when it opens and closes the next day instead. On open days the hours are 9:40am–6pm. It also closes from 29 December to 3 January, and for building work from 13 to 29 January 2027.
@@ -55,7 +55,7 @@ faq:
     a: Matsuyama Castle and Ninomaru Historical Garden are right above Horinouchi Park. The Okaido arcade is a short walk away, and Dogo Onsen is a direct tram ride east.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Art below the castle walls
@@ -70,7 +70,7 @@ Plan for two kinds of visit under one roof. The collection galleries cover Japan
 
 The workshop programme is the less obvious draw. Printing, woodworking and weaving sessions are aimed mainly at residents. They usually run on a schedule and need advance sign-up, so a visitor staying a few days should check the calendar early.
 
-The address puts the entrance on the first floor of the new building (新館). That matters when you are crossing the park looking for the way in.
+The entrance hall is on the first floor of the main building (本館). That matters when you are crossing the park looking for the way in.
 
 ## Getting into Horinouchi
 
@@ -95,7 +95,7 @@ Japanese museums run on quiet. People move slowly, talk in low voices and keep a
 
 ## When to go
 
-Mondays are the trap. The museum usually closes on Mondays, except on the first Monday of the month and on Monday holidays, when it opens and closes the following day instead. It also closes from 29 December to 3 January. When it is open, the doors open at 9:40am and close at 6pm.
+Mondays are the trap. The museum usually closes on Mondays, except on the first Monday of the month and on Monday holidays, when it opens and closes the following day instead. It also closes from 29 December to 3 January, and the main and west buildings are closed for works from 13 to 29 January 2027. When it is open, the doors open at 9:40am and close at 6pm.
 
 Two hours covers a special exhibition and a pass through the collection without rushing. The museum is also Matsuyama's best indoor stop when rain makes the castle climb less appealing.
 

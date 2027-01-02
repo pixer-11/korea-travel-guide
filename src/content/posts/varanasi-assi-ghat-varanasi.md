@@ -71,15 +71,15 @@ faq:
   - q: What time does the morning ceremony start?
     a: Subah-e-Banaras starts before sunrise, so the time shifts with the season. Check locally the day before.
   - q: What's near Assi Ghat?
-    a: Tulsi Ghat is the next ghat north. Further along the river are Harishchandra, Dashashwamedh and Manikarnika ghats, reachable by boat or a riverside walk of about an hour. Banaras Hindu University is roughly 2 km inland.
+    a: Tulsi Ghat is a short way north, past Ganga Mahal and Riwan ghats. Further along the river are Harishchandra, Dashashwamedh and Manikarnika ghats, reachable by boat or a riverside walk of about an hour. Banaras Hindu University is roughly 2 km inland.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Where the Ghats Begin
 
-Wide stone steps run down to the Ganges here, and this is where the city's long chain of ghats starts. The ghat takes its name from the Assi, a small stream that meets the river at this point. Pilgrims traditionally bathe at the meeting of the two waters.
+Wide stone steps run down to the Ganges here, and this is where the city's long chain of ghats starts. The ghat takes its name from the Assi, a dry river that used to meet the Ganges here. Pilgrims traditionally bathe at this spot.
 
 Under a peepal tree near the top stands a large shivling, the Asisangameshwar lingam. Visitors pour water over it and leave flowers. Below it, rowing boats tie up along the waterline, and chai sellers set up on the landings between the flights of steps.
 

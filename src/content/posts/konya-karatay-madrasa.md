@@ -40,7 +40,7 @@ faq:
   - q: What are the opening hours?
     a: It opens at 9am every day. In winter it closes at 5:30pm, with last entry at 5pm, and in summer it stays open later. Religious holidays can change that, so check the official museum site if your visit falls on one.
   - q: How long should I spend inside?
-    a: Allow 45 minutes to an hour. That gives you time under the tiled dome and around the cases of Kubadabad Palace tiles. Add a couple of hours if you're combining it with the Alaeddin Mosque and the İnce Minareli Madrasa on the same hill.
+    a: Allow 45 minutes to an hour. That gives you time under the tiled dome and among the Kubadabad Palace tiles in the side rooms. Add a couple of hours if you're combining it with the Alaeddin Mosque and the İnce Minareli Madrasa on the same hill.
   - q: What is Karatay Madrasa famous for?
     a: Its dome, from 1251. It is covered in turquoise and dark-blue tile mosaic star patterns around an open oculus, with a pool on the floor beneath. The building also houses Konya's tile museum, including figurative tiles from the Seljuk Kubadabad Palace on Lake Beyşehir.
   - q: How do I avoid the tour groups?
@@ -48,7 +48,7 @@ faq:
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-08'
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## A dome made of night sky
@@ -82,7 +82,7 @@ Off to one side is a small domed room holding the tomb of Celaleddin Karatay him
 
 ## The Kubadabad tiles
 
-The cases around the hall are the museum's second reason to come. Many hold tiles excavated from Kubadabad Palace, a Seljuk summer palace on the shore of Lake Beyşehir, south-west of Konya.
+The Kubadabad tiles are the museum's second reason to come. They are shown in the room with Karatay's tomb and in the student cells on the south side. They were excavated from Kubadabad Palace, a Seljuk summer palace on the shore of Lake Beyşehir, south-west of Konya.
 
 These are a different world from the abstract dome. Eight-pointed star tiles alternate with cross-shaped ones, and many show figures: seated rulers, double-headed eagles, sphinxes, hunting animals, fish. They are some of the clearest surviving images of Seljuk court taste.
 

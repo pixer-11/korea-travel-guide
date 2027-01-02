@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: vancouver-the-naam
-srcHash: '4587fd29f694'
+srcHash: 'cb081e7be352'
 title: 'The Naam: dónde comer en Vancouver (4.3★)'
-description: 'En el barrio de Kitsilano, en el 2724 W 4th Ave de Vancouver, The Naam es un veterano restaurante vegetariano con patio ajardinado, obras de artistas locales en las paredes y música en directo todas las noches. 4.3★ (3,016 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el barrio de Kitsilano, en el 2724 W 4th Ave de Vancouver, The Naam es un veterano restaurante vegetariano con patio ajardinado, obras de artistas locales en las paredes y música en directo todas las noches. Si quiere evitar la cola, vaya entre semana de 11am a 12pm o, el fin de semana, de 9am a 10am. Las horas de mayor afluencia son el almuerzo del fin de semana, de 12pm a 1pm, y la larga franja de 2pm a 10pm, así que conviene evitarlas.
+description: 'En el barrio de Kitsilano, en el 2724 W 4th Ave de Vancouver, The Naam es un veterano restaurante vegetariano con patio ajardinado y obras de artistas locales en las paredes. 4.3★ (3,016 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En el barrio de Kitsilano, en el 2724 W 4th Ave de Vancouver, The Naam es un veterano restaurante vegetariano con patio ajardinado y obras de artistas locales en las paredes. Si quiere evitar la cola, vaya entre semana de 11am a 12pm o, el fin de semana, de 9am a 10am. Las horas de mayor afluencia son el almuerzo del fin de semana, de 12pm a 1pm, y la larga franja de 2pm a 10pm, así que conviene evitarlas.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar The Naam?
     a: Según la previsión de afluencia habitual de BestTime, entre semana hay menos gente de 11am a 12pm y los fines de semana, de 9am a 10am. Conviene evitar los fines de semana de 12pm a 1pm y de 2pm a 10pm, que suelen ser las horas de mayor afluencia.
@@ -35,17 +35,17 @@ La carta es amplia y se basa en cereales, legumbres, tofu y verduras. Se trata d
 
 Como la carta cambia con el tiempo, échele un vistazo a la vigente al sentarse. Las raciones son generosas: dos personas pueden compartir sin problema un entrante y unas patatas.
 
-## Arte en las paredes y música al caer la noche
+## Arte en las paredes y un patio detrás
 
-The Naam es un local informal con arte local, patio ajardinado y música en directo cada noche. Dentro hay mesas de madera y paredes cubiertas de obras de artistas de la zona, de modo que el ambiente recuerda más al salón de una casa del barrio que a un comedor.
+The Naam es un local informal con arte local y patio ajardinado. Dentro hay mesas de madera y paredes cubiertas de obras de artistas de la zona, de modo que el ambiente recuerda más al salón de una casa del barrio que a un comedor.
 
-En los meses cálidos, la gente se dirige al patio ajardinado de la parte trasera. Y luego está la música. La web del restaurante no indica quién toca ni cuándo, así que llame antes si va por ella. Cuente más bien con un guitarrista en solitario o un pequeño grupo acústico que con una banda completa. Si se deja llevar, la cena puede convertirse en una velada tranquila.
+En los meses cálidos, la gente se dirige al patio ajardinado de la parte trasera. Si va por la música en directo, llame antes y pregunte si la hay esa noche, ya que la web del restaurante no menciona ninguna. Si se deja llevar, la cena puede convertirse en una velada tranquila.
 
 ## Cómo evitar la cola de West 4th
 
 El verdadero precio de comer aquí es la cola del fin de semana. Según la previsión de afluencia habitual de BestTime, el momento más tranquilo entre semana es de 11am a 12pm, justo después de abrir. El fin de semana, lo ideal es llegar de 9am a 10am, durante la primera hora del desayuno.
 
-Evite los fines de semana de 12pm a 1pm y, sobre todo, la larga franja de 2pm a 10pm, cuando suelen acumularse los momentos de más gente y es probable que toque esperar en la puerta. The Naam cierra a las 11pm todos los días. Una cena tardía entre semana, hacia las 9pm, le permite disfrutar de la música sin la aglomeración de las horas punta.
+Evite los fines de semana de 12pm a 1pm y, sobre todo, la larga franja de 2pm a 10pm, cuando suelen acumularse los momentos de más gente y es probable que toque esperar en la puerta. The Naam cierra a las 11pm todos los días. Una cena tardía entre semana, hacia las 9pm, evita la aglomeración del fin de semana.
 
 ## Mesa y cuenta
 
@@ -57,7 +57,7 @@ The Naam es un sitio relajado, aunque algunas costumbres ayudan:
 - **Deje una propina del 15–20%** de la cuenta. Es lo habitual en los restaurantes canadienses con servicio de mesa, y el propio datáfono se la pedirá.
 - **Comparta los platos.** Las patatas están pensadas para el centro de la mesa.
 
-Si va por la música, siéntese cerca de los artistas y hable en voz baja durante las actuaciones. Los clientes habituales se dan cuenta.
+Si esa noche hay música, hable en voz baja durante las actuaciones.
 
 ## Cómo llegar y qué hacer en Kits
 

@@ -1,9 +1,6 @@
 ---
 title: 'Octavia Books: New Orleans Travel Guide (4.8★)'
-description: >-
-  Octavia Books is a small, hand-curated independent bookstore in New Orleans'
-  Uptown neighborhood, near the streetcar line and a short walk from the Garden
-  District. 4.8★ (476 reviews). What visitors say, hours, and tips.
+description: Octavia Books is a hand-curated independent bookstore in New Orleans' Uptown neighborhood, near the streetcar line and upriver from the Garden District. 4.8★ (476 reviews). What visitors say, hours, and tips.
 country: United States
 region: New Orleans
 category: hidden-gem
@@ -52,7 +49,7 @@ place:
 tags:
   - new orleans
   - bookshop
-quickAnswer: Octavia Books is a small, hand-curated independent bookstore in New Orleans' Uptown neighborhood, near the streetcar line and a short walk from the Garden District. It's calmest on weekdays between 10am and 11am, or on weekends from 4pm until closing (6pm on Saturday, 5pm on Sunday). Avoid Saturday and Sunday noon-to-4pm, when it's busiest. Budget 30–45 minutes, more if there's an author event.
+quickAnswer: Octavia Books is a hand-curated independent bookstore in New Orleans' Uptown neighborhood, near the streetcar line and upriver from the Garden District. It's calmest on weekdays between 10am and 11am, or on weekends from 4pm until closing (6pm on Saturday, 5pm on Sunday). Avoid Saturday and Sunday noon-to-4pm, when it's busiest. Budget 30–45 minutes, more if there's an author event.
 faq:
   - q: How do I get to Octavia Books without a car?
     a: Take the St. Charles Avenue streetcar and walk a few blocks toward Magazine Street, or use a rideshare. It's about 15–20 minutes from the French Quarter.
@@ -66,7 +63,7 @@ faq:
     a: Yes, the patio, the local-authors section, and the general atmosphere make it a pleasant stop even for a quick browse, and it pairs well with a Magazine Street walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## Why Octavia Books is worth the detour
 
@@ -74,17 +71,17 @@ You won't stumble onto this one by accident. Octavia Books sits on a quiet resid
 
 The signage is modest, a simple storefront window stacked with staff picks. Step inside and the ceiling-high shelves, warm wood floors, and hand-written recommendation cards tell you immediately this isn't a chain.
 
-At 4.8 stars across hundreds of reviews, it's one of the better-loved small bookstores in the city, even though most visitors never hear of it.
+At 4.8 stars across hundreds of reviews, it's one of the better-loved independent bookstores in the city, even though most visitors never hear of it.
 
 ## Getting there
 
-The address is 513 Octavia St, right where it meets Magazine Street, a boutique-and-café corridor worth wandering regardless. It's a few blocks off the St. Charles Avenue streetcar line, an easy walk or short rideshare from the Garden District.
+The address is 513 Octavia St, close to Magazine Street, a boutique-and-café corridor worth wandering regardless. It's a few blocks off the St. Charles Avenue streetcar line, upriver from the Garden District.
 
 If you're staying Downtown or in the French Quarter, plan on a 15–20 minute drive or a combination of streetcar plus a short walk. There's no dedicated lot, so expect to circle for street parking, which is generally manageable outside peak hours.
 
 ## What you'll find inside
 
-The selection is small but sharply edited. This is a hand-picked shop, not a warehouse. Expect deep shelves of Southern literature, New Orleans history, and staff-favorite fiction, plus a strong kids' and local-authors section.
+The selection is sharply edited. This is a hand-picked shop, not a warehouse. Expect deep shelves of Southern literature, New Orleans history, and staff-favorite fiction, plus a strong kids' and local-authors section.
 
 - Signed first editions from past author events
 - A dedicated Louisiana/New Orleans nonfiction table
@@ -106,7 +103,7 @@ The busiest stretch is Saturday and Sunday between noon and 4pm. That's when bro
 Come on a weekday morning if you can, 10am to 11am is genuinely quiet, and staff have more time to talk through recommendations. This is a place where the booksellers actually read what they sell, so ask.
 
 - Pay by card or cash; both are standard, no reservation needed to browse
-- Check the store's events calendar ahead, signings can fill the small floor space
+- Check the store's events calendar ahead, signings can fill the floor space
 - If there's a reading, arrive 10–15 minutes early; seating is limited, not ticketed
 - Buy local: the Louisiana nonfiction and local-fiction tables are the shop's real specialty
 
@@ -116,6 +113,6 @@ Because it's under-the-radar rather than a bucket-list stop, you'll often get re
 
 ## Nearby to pair with your visit
 
-Magazine Street itself is the natural add-on, lined with antique shops, po-boy counters, and local design stores for blocks in either direction. The Garden District's mansions and Lafayette Cemetery No. 1 are a short streetcar ride away if you want to make a full afternoon of it.
+Magazine Street itself is the natural add-on, lined with antique shops, po-boy counters, and local design stores for blocks in either direction. The Garden District's mansions and Lafayette Cemetery No. 1 are a short streetcar ride away if you want to make a full afternoon of it. The cemetery can only be visited on a guided tour.
 
 For a light bite after browsing, the Magazine Street cafés nearby are geared toward locals, not tour buses, another reason this pocket of Uptown rewards a slower pace.

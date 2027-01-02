@@ -1,56 +1,49 @@
 ---
 lang: es
 slug: ibiza-torre-des-savinar
-srcHash: '40a9b5838061'
+srcHash: '18eb6874c30a'
 title: 'Torre des Savinar: guía de viaje de Ibiza (4.7★)'
-description: En lo alto de los acantilados de Cala d'Hort, en Sant Josep de sa Talaia (costa suroeste de Ibiza), se alza la Torre des Savinar, una atalaya circular de piedra levantada en la década de 1750 frente a Es Vedrà. Con una valoración de 4.7★ (704 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: Frente a Es Vedrà, en lo alto de los acantilados de Cala d'Hort, se levanta la Torre des Savinar. Esta atalaya circular de piedra data de la década de 1750 y pertenece a Sant Josep de sa Talaia, en la costa suroeste de Ibiza. Lo habitual es dejar el coche en el camino de tierra y subir a pie entre los pinos. Vaya a la puesta de sol, lleve una linterna para el camino de vuelta y, antes de salir, compruebe si hay cierres por riesgo de incendio.
+description: En lo alto de los acantilados de Cala d'Hort, en Sant Josep de sa Talaia (costa suroeste de Ibiza), se alza la Torre des Savinar, una atalaya circular de piedra levantada en la década de 1750 frente a Es Vedrà. Tiene una valoración de 4.7★ (704 reseñas). Desde 2026 se sube por senderos señalizados.
+quickAnswer: Frente a Es Vedrà, en lo alto de los acantilados de Cala d'Hort, se levanta la Torre des Savinar. Esta atalaya circular de piedra data de la década de 1750 y pertenece a Sant Josep de sa Talaia, en la costa suroeste de Ibiza. Desde marzo de 2026 llegan hasta ella senderos señalizados. El famoso mirador del acantilado que hay cerca, conocido como Mirador de Es Vedrà, lo vallaron sus propietarios en 2025, así que no se salga del recorrido marcado o contemple Es Vedrà desde la playa de Cala d'Hort.
 faq:
   - q: ¿Cómo se llega a la Torre des Savinar?
-    a: Desde Sant Josep de sa Talaia hay que conducir en dirección a Cala d'Hort y tomar el camino de tierra señalizado. Tras aparcar en ese mismo camino, se sigue a pie un sendero pedregoso que atraviesa el pinar y llega a la torre en unos 20–30 minutos.
+    a: Vaya en coche desde Sant Josep hacia Cala d'Hort y continúe a pie. Desde marzo de 2026, unos senderos señalizados por el Govern balear llevan hasta la torre. No se salga de ellos, porque buena parte del terreno es privado y el antiguo mirador del acantilado está vallado.
   - q: ¿Cuál es el mejor momento para visitarla?
-    a: El atardecer, cuando el sol se oculta tras Es Vedrà. Para conseguir un buen sitio hay que llegar con bastante antelación. No olvide la linterna, porque el camino de bajada se queda a oscuras muy pronto. El lugar está abierto día y noche, pero compruebe si hay cierres por temporada o por riesgo de incendio.
+    a: El atardecer es el momento clásico para contemplar Es Vedrà. Lleve una linterna para el regreso por el camino pedregoso o véalo desde la playa de Cala d'Hort, que es más cómoda.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
-    a: Entre la caminata y el rato en lo alto, la visita lleva aproximadamente 1–2 horas. Si además piensa bajar a Sa Pedrera (Atlantis) por el empinado sendero, cuente con varias horas más.
+    a: Con menos de dos horas basta para el paseo y las vistas. Los senderos señalizados de la zona suman 2,8 km y el terreno es pedregoso.
   - q: ¿Se puede entrar en la torre?
-    a: Es mejor considerarla un monumento que se contempla desde fuera. Lo que atrae a los visitantes son las vistas de Es Vedrà y Es Vedranell desde el acantilado, no el interior de la torre.
+    a: No. Es un monumento protegido y no está abierto al público, así que se ve solo por fuera.
   - q: ¿Qué hay cerca?
-    a: Justo debajo se encuentra Sa Pedrera (Atlantis), a la que se baja por un sendero difícil. Bajando por la carretera, a muy poca distancia, están la playa de Cala d'Hort y sus restaurantes. En pocos minutos de coche se llega también a Cala Vadella y Cala Carbó.
+    a: Sa Pedrera (Atlantis) se encuentra al pie de los acantilados. Bajando por la carretera, a muy poca distancia, están la playa de Cala d'Hort y sus restaurantes. En pocos minutos de coche se llega también a Cala Vadella y Cala Carbó.
 ---
 
 ## Un tambor de piedra sobre Es Vedrà
 
-Al borde de un acantilado se alza la torre, un cilindro achaparrado de tosca piedra local. Se construyó en la década de 1750 y formaba parte de la red de torres defensivas desde las que Ibiza vigilaba la llegada de barcos piratas. A ese pasado debe su apodo de Torre del Pirata. Desde aquí el terreno cae a pico sobre el mar y, justo enfrente, emerge Es Vedrà con su islote hermano menor, Es Vedranell, a un lado.
+Al borde de un acantilado se alza la torre, un cilindro achaparrado de tosca piedra local. Se construyó en la década de 1750 y formaba parte de la red de torres defensivas desde las que Ibiza vigilaba la llegada de barcos piratas. A ese pasado debe su apodo de Torre del Pirata. El nombre Savinar viene de *savina*, la palabra ibicenca para la sabina. La torre mira al mar, justo frente a Es Vedrà, que tiene a un lado su islote hermano menor, Es Vedranell.
 
-No hay barandillas ni quioscos, y tampoco paneles que merezca la pena leer. El visitante solo encuentra la torre, el viento y una plataforma de roca desnuda. La mayoría se sienta mirando al oeste a esperar que el sol se hunda tras la isla.
+Es un monumento protegido y no está abierto al público, así que se ve solo por fuera.
 
-Si se compara con los miradores de Cala d'Hort, más abajo, sigue siendo un rincón tranquilo. Para la visita, caminata incluida, calcule 1–2 horas.
+## Cómo subir
 
-## La subida desde el camino de tierra
+La torre está en el término municipal de Sant Josep de sa Talaia, junto a la carretera que une el pueblo de Sant Josep con Cala d'Hort. Buena parte del terreno que la rodea es privado. En febrero de 2025 los propietarios bloquearon los aparcamientos con rocas y vallaron el acceso al mirador más conocido del acantilado, s'Era des Mataret, que los mapas suelen llamar Mirador de Es Vedrà. En el verano de 2026 ese mirador seguía cerrado.
 
-La torre está en el término municipal de Sant Josep de sa Talaia, junto a la carretera que une el pueblo de Sant Josep con Cala d'Hort. Un desvío señalizado da paso a un camino de tierra. Allí los coches se dejan en el arcén o en una explanada sin asfaltar.
+Desde marzo de 2026 hay un recorrido en regla para quien va a pie. El Govern balear marcó 2,8 km de senderos señalizados, con paneles informativos y vallas de postes y cuerdas, que llevan a la torre y al Racó de sa Pedrera. Siga las señales y no cruce ninguna valla. El terreno es pedregoso y sube un poco, así que lleve calzado adecuado y agua.
 
-A continuación, un sendero pedregoso atraviesa pinos y sabinas hasta la torre en unos 20–30 minutos de marcha. Precisamente de *savina*, el nombre ibicenco de la sabina, procede el de la torre. Aunque el terreno es irregular, no exige ninguna técnica especial.
+## Aparcar en Cala d'Hort
 
-- **Calzado:** como mínimo, zapatillas deportivas con buen agarre, porque hay muchas piedras sueltas.
-- **Luz:** lleve una linterna frontal o el móvil bien cargado. A la media hora de la puesta de sol, el camino de vuelta ya está completamente a oscuras.
-- **Agua:** arriba no hay dónde comprar nada.
-- **Coche:** resulta imprescindible; la otra opción es un taxi desde Sant Josep. Los autobuses no suben por el camino.
+A Cala d'Hort no llega ningún autobús regular, así que casi todo el mundo va en coche, y lo difícil es aparcar. El aparcamiento principal estuvo cerrado buena parte de la temporada de 2026. En junio de 2026 el ayuntamiento acordó abrir dos gratuitos, uno de ellos en el cruce con la carretera de Cala Vadella. La situación ha cambiado de un año a otro, así que compruébela antes de ir y no deje el coche junto a la carretera.
 
-## Normas de cortesía al atardecer, al filo del acantilado
+## El atardecer frente a Es Vedrà
 
-Como la puesta de sol es el gran momento del día, la plataforma se llena durante la hora previa. Quien llega con tiempo consigue una roca plana con vistas despejadas a Es Vedrà. Quien llega tarde tendrá que asomarse por encima de los hombros de los demás. El lugar está abierto a todas horas. Aun así, se trata de campo abierto, de modo que conviene informarse allí mismo de posibles restricciones de acceso por temporada o de cierres por riesgo de incendio.
+La puesta de sol es aquí el gran momento del día. Si la ve desde la torre, lleve una linterna para la vuelta. La playa de Cala d'Hort es el lugar más cómodo para contemplarla.
 
 - **Ni fuego ni cigarrillos.** En verano las laderas de pinar están sumamente secas y los incendios forestales son una amenaza real en Ibiza.
-- **Hable en voz baja.** Quienes suben buscan silencio, y los altavoces no están bien vistos.
-- **No mueva las piedras.** Apilarlas en pequeñas torres daña el frágil suelo del acantilado. Por la zona verá que es una costumbre extendida, pero no contribuya a ella.
-- **Manténgase lejos del borde.** La roca se desmorona, no hay ninguna barrera y la caída es vertical.
-- **Baje con el resto del grupo.** En cuanto se pone el sol, casi todo el mundo se marcha a la vez. Caminar en grupo le proporcionará más luz en los tramos más difíciles.
+- **Respete las vallas.** El mirador cerrado es un terreno privado dentro de una reserva natural.
+- **No mueva las piedras.** Apilarlas en pequeñas torres daña el frágil suelo.
 
 ## Sa Pedrera y Cala d'Hort, a sus pies
 
-Cerca de la torre arranca un sendero empinado, en el que a veces hay que ayudarse de las manos, que desciende hasta Sa Pedrera, más conocida como Atlantis. Se trata de una antigua cantera junto al mar de la que, según la tradición, se extrajo la piedra para las murallas de Dalt Vila. Hoy es un laberinto de repisas talladas en ángulo recto y de pozas que llena la marea.
+Al pie de la torre se encuentra Sa Pedrera, más conocida como Atlantis. Se trata de una antigua cantera junto al mar de la que, según la tradición, se extrajo la piedra para las murallas de Dalt Vila. Hoy es un laberinto de repisas talladas en ángulo recto y de pozas que llena la marea. La bajada es empinada y peligrosa, así que no la tome como un simple paseo.
 
-Como la subida de vuelta es muy dura, reserve unas cuantas horas y no lo intente con calor ni cuando empiece a caer la luz.
-
-Mucho más sencillo es combinar la visita con Cala d'Hort, la playa situada frente a Es Vedrà, a poca distancia carretera abajo. Sus restaurantes a pie de mar son una parada natural antes de emprender la subida. Si prefiere bañarse primero y subir al caer la tarde, tanto Cala Vadella como Cala Carbó quedan a pocos minutos en coche.
+Cala d'Hort, la playa situada frente a Es Vedrà, está a poca distancia carretera abajo. Sus restaurantes a pie de mar son una parada natural. Si le apetece una playa distinta, tanto Cala Vadella como Cala Carbó quedan a pocos minutos en coche.

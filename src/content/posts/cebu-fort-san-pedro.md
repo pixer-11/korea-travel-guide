@@ -48,7 +48,7 @@ place:
 tags:
   - cebu
   - top attraction
-quickAnswer: Fort San Pedro sits at the edge of Plaza Independencia in downtown Cebu City, a squat triangular stone fortress you can walk through in 30–45 minutes. It's a well-visited landmark (4.2 stars, nearly 8,000 reviews), so aim for the morning right after opening to avoid tour-bus clusters. Combine it with the nearby Malacañang sa Sugbo and the Cebu port pier area for a half-day of Spanish-colonial history.
+quickAnswer: Fort San Pedro sits at the edge of Plaza Independencia in downtown Cebu City, a squat triangular stone fortress you can walk through in 30–45 minutes. It's a well-visited landmark (4.2 stars, nearly 8,000 reviews), so aim for the morning right after opening to avoid tour-bus clusters. Combine it with the nearby old Customs House (formerly Malacañang sa Sugbo) and the Cebu port pier area for a half-day of Spanish-colonial history.
 faq:
   - q: How long should I spend at Fort San Pedro?
     a: 'Most visitors spend 30–45 minutes: about 20 minutes for the small museum rooms and the rest walking the ramparts and courtyard garden.'
@@ -57,7 +57,7 @@ faq:
   - q: Is there an entrance fee?
     a: Yes, there's a modest entrance fee payable in cash pesos at the gate booth. Prices can change, so it's worth confirming the current fee locally before you go.
   - q: What else is nearby?
-    a: Malacañang sa Sugbo is a short walk away, and Magellan's Cross and the Basilica Minore del Santo Niño are about a 10–15 minute walk north, making it easy to combine into one heritage-focused morning.
+    a: The old Customs House, home of the National Museum in Cebu, is a short walk away (check that the museum is open before planning to go in), and Magellan's Cross and the Basilica Minore del Santo Niño are about a 10–15 minute walk west, making it easy to combine into one heritage-focused morning.
   - q: What's the best time to visit to avoid crowds?
     a: Go shortly after opening in the morning or later in the afternoon. Mid-morning through early afternoon tends to draw tour groups and school trips since this is one of Cebu's most-visited landmarks.
 aiGenerated: true
@@ -85,7 +85,7 @@ Because it sits beside the pier, it's an easy add-on if you're arriving in Cebu 
 
 ## Pairing it with the rest of old Cebu
 
-The fort works best as one stop on a walking loop through Cebu's colonial core. Malacañang sa Sugbo, the ceremonial "Southern White House," is a short walk away and worth a look even if you don't go inside. From there it's an easy stroll to Magellan's Cross and the Basilica Minore del Santo Niño, both a 10–15 minute walk north. Doing all three in one morning gives you a compact, walkable history circuit without needing transport between stops.
+The fort works best as one stop on a walking loop through Cebu's colonial core. The old Customs House, once called Malacañang sa Sugbo, is a short walk away and worth a look from outside. It houses the National Museum, so check whether it has reopened since the 2025 earthquake before you plan to go in. From there it's an easy stroll to Magellan's Cross and the Basilica Minore del Santo Niño, both a 10–15 minute walk west. Doing all three in one morning gives you a compact, walkable history circuit without needing transport between stops.
 
 ## When to go
 

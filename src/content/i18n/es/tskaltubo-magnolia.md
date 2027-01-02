@@ -1,41 +1,41 @@
 ---
 lang: es
 slug: tskaltubo-magnolia
-srcHash: '77bc7a7829cb'
+srcHash: 'bf9be8d0ee64'
 title: 'Magnolia: guía de viaje de Tskaltubo (4.3★)'
-description: En la calle Zakaria Paliashvili 1 de Tskaltubo, el antiguo balneario soviético situado a pocos minutos en coche al noroeste de Kutaisi, se encuentra Magnolia, un restaurante de cocina de Europa del Este con precios moderados. Tiene una valoración de 4.3★ (845 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
-quickAnswer: En la calle Zakaria Paliashvili 1 de Tskaltubo, el antiguo balneario soviético situado a pocos minutos en coche al noroeste de Kutaisi, se encuentra Magnolia, un restaurante de cocina de Europa del Este con precios moderados. Su horario es poco habitual. Los lunes, miércoles, viernes y domingos no cierra en todo el día, mientras que los martes, jueves y sábados abre de 11:00 a 00:00. Por eso es uno de los pocos sitios de esta tranquila localidad donde se puede cenar tarde después de visitar las cuevas o los baños, siempre que se elija bien la noche.
+description: En la calle Rustaveli 2 de Tskaltubo, el antiguo balneario soviético situado a pocos minutos en coche al noroeste de Kutaisi, se encuentra Magnolia, el restaurante de cocina georgiana y europea del Tskaltubo Spa Resort, con precios moderados. Tiene una valoración de 4.3★ (845 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y algunos consejos.
+quickAnswer: En la calle Rustaveli 2 de Tskaltubo, el antiguo balneario soviético situado a pocos minutos en coche al noroeste de Kutaisi, se encuentra Magnolia, el restaurante de cocina georgiana y europea del Tskaltubo Spa Resort, con precios moderados. La oficina de turismo de Imericia indica un horario de 11:00 a 00:00, lo que deja tiempo para cenar después de visitar las cuevas o los baños. Si espera comer más tarde, llame antes.
 faq:
   - q: ¿Abre Magnolia toda la noche en Tskaltubo?
-    a: Solo algunas noches. Abre 24 horas los lunes, miércoles, viernes y domingos, y de 11:00 a 00:00 los martes, jueves y sábados. Como el horario puede variar según la temporada, llame antes si piensa ir a última hora.
+    a: No cuente con ello. La oficina de turismo de Imericia indica un horario de 11:00 a 00:00, así que llame antes si espera comer más tarde.
   - q: ¿Cómo se llega a Magnolia desde Kutaisi?
-    a: 'Tskaltubo está a unos 20 minutos en coche al noroeste de Kutaisi. Durante el día hay marshrutkas entre ambas localidades. Por la noche resulta más cómodo el taxi o una aplicación de transporte como Bolt. Enseñe al conductor la dirección en georgiano: ზაქარია ფალიაშვილის ქუჩა 1.'
+    a: 'Tskaltubo está a unos 20 minutos en coche al noroeste de Kutaisi. Durante el día hay marshrutkas entre ambas localidades. Por la noche resulta más cómodo el taxi o una aplicación de transporte como Bolt. Enseñe al conductor la dirección en georgiano: რუსთაველის ქუჩა 2.'
   - q: ¿Qué tipo de comida sirve Magnolia?
-    a: Es un restaurante de cocina de Europa del Este con precios de gama media. Pida recomendaciones al personal y fíjese en las especialidades típicas de Imericia, como el imeruli khachapuri, el pkhali y el mtsvadi.
+    a: Sirve comida georgiana y europea a precios de gama media. Pida recomendaciones al personal y fíjese en las especialidades típicas de Imericia, como el imeruli khachapuri, el pkhali y el mtsvadi.
   - q: ¿Hay que dejar propina en Magnolia?
     a: Revise antes la cuenta, porque muchos restaurantes georgianos añaden un cargo por servicio. Si no lo incluye, lo habitual es redondear al alza cuando el servicio ha sido bueno.
   - q: ¿Qué se puede hacer en los alrededores antes de cenar?
     a: En la propia localidad puede pasear por el parque del balneario (Spa Resort Park) y ver el Baño n.º 6. A poca distancia en coche se encuentran la cueva de Prometeo y la Reserva Natural de Sataplia. Consulte en la web oficial de cada lugar el horario de la temporada.
 ---
 
-## Una mesa a deshoras en un balneario adormecido
+## Cenar en un balneario adormecido
 
 En Tskaltubo la gente se acuesta temprano. La localidad creció en torno a sus manantiales de aguas carbónicas radónicas y a los enormes sanatorios que Moscú llenaba antaño de obreros enviados allí de vacaciones por prescripción médica. Hoy muchos de esos edificios están vacíos y la vegetación ha invadido sus columnatas. Las noches transcurren en calma.
 
-Magnolia rompe con esa costumbre. Cuatro noches por semana no cierra sus puertas, algo poco frecuente en toda Imericia salvo en Kutaisi. Quienes dan con él lo puntúan bien de forma constante. De momento sigue siendo un descubrimiento discreto y no figura en el itinerario de todos los excursionistas de un día.
+Magnolia es un buen sitio al que acudir entonces, con la hora de cierre anunciada a las 00:00. Quienes dan con él lo puntúan bien de forma constante. De momento sigue siendo un descubrimiento discreto y no figura en el itinerario de todos los excursionistas de un día.
 
-Es un restaurante de cocina de Europa del Este con precios de gama media. Ocupa así un término medio razonable: permite comer sentado como es debido sin pagar lo que costaría el comedor de un hotel del balneario.
+Sirve comida georgiana y europea a precios de gama media. Pertenece al Tskaltubo Spa Resort, así que cuente con una comida sentada como es debido.
 
-## Una cocina que alterna los días
+## Organizarse según el horario
 
-Conviene organizarse en función del horario, que divide los días de la semana en dos grupos:
+Conviene comprobar el horario antes de salir. Según la oficina de turismo de Imericia, estas son las horas que hay que tener en cuenta:
 
-- **Lunes, miércoles, viernes y domingo:** abierto 24 horas
-- **Martes, jueves y sábado:** de 11:00 a 00:00
+- **Apertura:** 11:00
+- **Cierre:** 00:00
 
-Fíjese bien en qué noche de la semana es. Si la noche del sábado se alarga más allá de la medianoche, ya es domingo y el restaurante abre las 24 horas, así que puede cenar a las dos de la madrugada. El viernes por la noche no es posible, porque el sábado el restaurante no abre hasta las 11:00. En los días de horario reducido se puede almorzar desde las 11:00 o cenar hasta bien entrada la noche.
+Eso deja margen para almorzar o para cenar tarde. Aun así, los restaurantes de las localidades termales suelen cambiar sus horarios, así que llame antes de contar con una mesa a última hora.
 
-Los restaurantes de las localidades termales suelen ajustar sus horas según la afluencia de visitantes. Antes de contar con una comida pasada la medianoche, consulte con el restaurante, sobre todo si llega en un vuelo nocturno al Aeropuerto Internacional de Kutaisi.
+Si llega en un vuelo nocturno al Aeropuerto Internacional de Kutaisi, no cuente con cenar aquí sin llamar antes.
 
 ## Qué buscar en la mesa
 
@@ -47,7 +47,7 @@ Los siguientes platos son especialidades de la región por las que puede pregunt
 - **Khinkali:** empanadillas retorcidas que se comen con la mano, sujetándolas por el nudo
 - **Lobio:** guiso de alubias que a menudo se sirve en cazuela de barro
 
-La etiqueta de cocina de Europa del Este hace pensar que la carta quizá no se limite a Georgia, algo habitual en los locales que atienden a los visitantes rusos, ucranianos y armenios del balneario. Si no entiende la carta, pregunte al personal cuál es ese día la especialidad de la cocina.
+La carta también va más allá de los platos regionales, con cocina europea junto a ellos. Si no entiende la carta, pregunte al personal cuál es ese día la especialidad de la cocina.
 
 ## Pedir y pagar a la georgiana
 
@@ -60,13 +60,13 @@ En Georgia los platos se comparten. Se piden varios para toda la mesa y van lleg
 
 Una palabra útil: *gaumarjos* equivale a «salud» y literalmente significa «victoria para ti». Para dar las gracias se dice «madloba».
 
-## Cómo llegar a la calle Paliashvili
+## Cómo llegar a la calle Rustaveli
 
-El restaurante está en la calle Zakaria Paliashvili 1, que debe su nombre al compositor de las óperas georgianas más conocidas. Tskaltubo es una localidad pequeña. Su centro se organiza en torno al alargado parque del balneario (Spa Resort Park) y sus casas de baños, de modo que casi todas las direcciones céntricas quedan a un corto paseo o trayecto en taxi unas de otras.
+El restaurante está en la calle Rustaveli 2. Tskaltubo es una localidad pequeña. Su centro se organiza en torno al alargado parque del balneario (Spa Resort Park) y sus casas de baños, de modo que casi todas las direcciones céntricas quedan a un corto paseo o trayecto en taxi unas de otras.
 
-Desde Kutaisi se tarda unos 20 minutos en coche. Durante el día, las marshrutkas, unos microbuses, comunican ambas localidades desde las paradas del centro de Kutaisi. Por la noche resulta más cómodo el taxi, y en la zona de Kutaisi funcionan aplicaciones de transporte como Bolt. El Aeropuerto Internacional de Kutaisi está más cerca de Tskaltubo que de la propia ciudad, así que quien aterrice tarde puede venir aquí directamente.
+Desde Kutaisi se tarda unos 20 minutos en coche. Durante el día, las marshrutkas, unos microbuses, comunican ambas localidades desde las paradas del centro de Kutaisi. Por la noche resulta más cómodo el taxi, y en la zona de Kutaisi funcionan aplicaciones de transporte como Bolt. El Aeropuerto Internacional de Kutaisi está a 14 km al oeste de Kutaisi y Tskaltubo a 9 km de la ciudad, así que, tras un vuelo nocturno, tenga en cuenta ese trayecto.
 
-Enseñe al conductor la dirección en georgiano, ზაქარია ფალიაშვილის ქუჩა 1. Se ahorrará mucho tiempo señalando mapas.
+Enseñe al conductor la dirección en georgiano, რუსთაველის ქუჩა 2. Se ahorrará mucho tiempo señalando mapas.
 
 ## Una jornada que termina con la cena
 
@@ -78,10 +78,10 @@ Magnolia funciona mejor como broche de una excursión, y los alrededores ofrecen
 - **Cueva de Prometeo:** una gran cueva turística a pocos kilómetros al noroeste de la localidad, con salas de estalactitas iluminadas y un tramo que se recorre en barca bajo tierra.
 - **Reserva Natural de Sataplia:** en la carretera hacia Kutaisi, conserva huellas de dinosaurio bajo una cúpula protectora y cuenta además con una cueva y un mirador de cristal.
 
-Las cuevas, los parques y las reservas cambian de horario según la temporada, así que consulte en la web oficial de cada uno los horarios de este mes. Lo más natural es visitar una cueva por la tarde, darse un baño o pasear por el parque y rematar con una cena sin prisas. Las noches en que abre 24 horas no hace falta estar pendiente del reloj.
+Las cuevas, los parques y las reservas cambian de horario según la temporada, así que consulte en la web oficial de cada uno los horarios de este mes. Lo más natural es visitar una cueva por la tarde, darse un baño o pasear por el parque y rematar con una cena sin prisas.
 
 ## Para quién es
 
-Magnolia es ideal para los viajeros que llegan tarde o que trasnochan. También conviene a quienes eligen Tskaltubo como base más económica para visitar Kutaisi y las cuevas. Sus precios y su horario flexible se adaptan mejor al presupuesto de un viaje por carretera que los comedores de los hoteles del balneario.
+Magnolia es ideal para los viajeros a quienes les gusta cenar tarde. También conviene a quienes eligen Tskaltubo como base más económica para visitar Kutaisi y las cuevas. Sus precios de gama media se ajustan bien al presupuesto de un viaje por carretera.
 
 No es un restaurante que justifique cruzar el país. Es una mesa fiable y bien valorada en una localidad donde las opciones escasean al caer la noche, y eso suele ser lo más útil que se puede saber.

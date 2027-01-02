@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ulaanbaatar-sukhbaatar-square
-srcHash: '50e898609b7c'
+srcHash: '9d4ce23dc9e1'
 title: 'Plaza Sükhbaatar: guía de viaje de Ulán Bator (4.6★)'
 description: La plaza Sükhbaatar es la gran plaza pública del centro de Ulán Bator y se extiende junto a la avenida de la Paz, entre el Palacio de Gobierno y el Teatro Estatal de Ópera y Ballet. Con una valoración de 4.6★ (972 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En pleno centro de Ulán Bator, junto a la avenida de la Paz y entre el Palacio de Gobierno y el Teatro Estatal de Ópera y Ballet, se abre la plaza Sükhbaatar, la principal plaza pública de la ciudad. Al tratarse de un espacio abierto, puede visitarse a cualquier hora. Bastan entre 30–60 minutos para recorrerla; después, a pocos minutos a pie hacia el noroeste, le espera el Museo Nacional de Mongolia.
@@ -39,7 +39,7 @@ Si gira lentamente sobre sí mismo, la arquitectura de la plaza le contará el s
 - **Norte:** tras la columnata de Chinggis se encuentra el Palacio de Gobierno, sede del Parlamento.
 - **Este:** el Teatro Estatal de Ópera y Ballet, un edificio neoclásico de color rosa salmón, y a su lado el Palacio Central de la Cultura.
 - **Oeste:** la pequeña Bolsa de Valores de Mongolia, instalada en lo que fue un cine infantil.
-- **Suroeste:** la torre Blue Sky, de cristal y con forma de vela, que destaca entre los bloques de la época soviética.
+- **Sur:** la torre Blue Sky, de cristal y con forma de vela, que destaca entre los bloques de la época soviética.
 
 Justo detrás de la esquina noroeste del palacio se halla el Museo Nacional de Mongolia. Si quiere conocer la historia que hay detrás de las estatuas, es la siguiente parada lógica.
 

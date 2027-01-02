@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: jasper-valley-of-the-five-lakes
-srcHash: '454bc2c562fc'
+srcHash: '3318152edc08'
 title: 'Valle de los Cinco Lagos (Valley of the Five Lakes): guía de viaje de Jasper (4.7★)'
-description: 'A poca distancia al sur del pueblo de Jasper, junto a la Icefields Parkway (Highway 93), el Valle de los Cinco Lagos ofrece una ruta circular corta y de suaves desniveles. Valoración de 4.7★ (114 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: A poca distancia al sur del pueblo de Jasper, junto a la Icefields Parkway (Highway 93), se encuentra el Valle de los Cinco Lagos (Valley of the Five Lakes), una ruta circular corta de suaves desniveles. Cada uno de sus cinco pequeños lagos luce un tono de verde o de azul ligeramente distinto. Conviene reservarle unas dos horas. Si busca tranquilidad en el sendero, vaya a primera o a última hora del día, y antes de salir consulte el estado de los senderos en la web de Parks Canada.
+description: 'A poca distancia al sur del pueblo de Jasper, junto a la Icefields Parkway (Highway 93), el Valle de los Cinco Lagos ofrece una ruta circular corta. Valoración de 4.7★ (114 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: A poca distancia al sur del pueblo de Jasper, junto a la Icefields Parkway (Highway 93), se encuentra el Valle de los Cinco Lagos (Valley of the Five Lakes), una ruta circular corta. Cada uno de sus cinco pequeños lagos luce un tono de verde o de azul ligeramente distinto. Conviene reservarle unas dos horas. Si busca tranquilidad en el sendero, vaya a primera o a última hora del día, y antes de salir consulte el estado de los senderos en la web de Parks Canada.
 faq:
   - q: ¿Dónde empieza el sendero del Valle de los Cinco Lagos?
     a: En un aparcamiento señalizado del lado este de la Icefields Parkway (Highway 93), a unos 10 minutos en coche al sur del pueblo de Jasper. Necesitará vehículo propio o bicicleta, o bien una excursión que pare allí.
   - q: ¿Cuánto se tarda en recorrer el Valle de los Cinco Lagos?
-    a: El circuito clásico tiene unos 4.5 km y desniveles moderados. La mayoría tarda unas dos horas, incluidas las paradas en los lagos. Si piensa hacer un pícnic o bañarse, reserve más tiempo.
+    a: El Emerald Loop, que recorre los cinco lagos, tiene 5.4 km, con terreno ondulado y algunas cuestas cortas y empinadas. La mayoría tarda unas dos horas, incluidas las paradas en los lagos. Si piensa hacer un pícnic o bañarse, reserve más tiempo.
   - q: ¿Hace falta un pase para hacer esta ruta?
     a: Sí. El sendero se encuentra dentro del Parque Nacional de Jasper, por lo que se necesita una entrada válida de Parks Canada. Las tarifas vigentes figuran en la web de Parks Canada y en los accesos al parque.
   - q: ¿Está abierto el sendero tras el incendio forestal de Jasper de 2024?
@@ -18,11 +18,11 @@ faq:
     a: De junio a septiembre, preferiblemente en un día luminoso. La luz del sol realza los tonos verdes y azules, mientras que con el cielo nublado se apagan. A comienzos de otoño, los álamos temblones se tiñen de amarillo y suele haber menos excursionistas.
 ---
 
-## Cinco lagos en un paseo circular sencillo
+## Cinco lagos en un paseo circular corto
 
-Lo que atrae a los visitantes es el color. En una hondonada boscosa al sur del pueblo de Jasper se suceden varios lagos pequeños de aguas cristalinas que forman el Valle de los Cinco Lagos. Sus nombres no pueden ser más sencillos, pues siguen el orden del recorrido: del Primer Lago (First Lake) al Quinto Lago (Fifth Lake). Cada uno tiene su propio matiz, desde el jade pálido de las orillas poco profundas hasta el azul intenso de las zonas donde el fondo se hunde.
+Lo que atrae a los visitantes es el color. En una hondonada al sur del pueblo de Jasper, donde el bosque se está regenerando tras el incendio forestal de 2024, se suceden varios lagos pequeños de aguas cristalinas que forman el Valle de los Cinco Lagos. Sus nombres no pueden ser más sencillos, pues siguen el orden del recorrido: del Primer Lago (First Lake) al Quinto Lago (Fifth Lake). Cada uno tiene su propio matiz, desde el jade pálido de las orillas poco profundas hasta el azul intenso de las zonas donde el fondo se hunde.
 
-El circuito clásico tiene unos 4.5 km y apenas presenta subidas. Por eso es una de las formas más fáciles de contemplar auténticos paisajes de lagos de montaña en el Parque Nacional de Jasper sin dedicarle una jornada entera. Se trata de una excursión breve que recompensa más cuanto más despacio se recorre.
+El Emerald Loop, que recorre los cinco lagos, se extiende a lo largo de 5.4 km por un terreno ondulado con algunas cuestas cortas y empinadas. Parks Canada le asigna una dificultad moderada, y permite contemplar auténticos paisajes de lagos de montaña en el Parque Nacional de Jasper sin dedicarle una jornada entera. Se trata de una excursión breve que recompensa más cuanto más despacio se recorre.
 
 Además, conserva un ambiente bastante tranquilo. Los autocares turísticos se concentran en las paradas más célebres de la Icefields Parkway, y este sendero queda algo apartado de ellas. La mayoría de los días se parece más a un paseo de barrio que a una gran atracción.
 
@@ -40,7 +40,7 @@ Puede recorrer el sendero a cualquier hora, pero aquí no hay ninguna instalaci�
 
 ## Cómo interpretar los colores
 
-Los colores van cambiando a lo largo del recorrido. Desde el aparcamiento, el camino desciende entre pinos contorta y atraviesa por una pasarela de madera el humedal que bordea el arroyo Wabasso (Wabasso Creek). Después asciende suavemente hasta una loma que domina los lagos.
+Los colores van cambiando a lo largo del recorrido. Desde el aparcamiento, la Wetland Way avanza suavemente entre el bosque en regeneración hasta una pasarela peatonal sobre un humedal. Más allá, los circuitos suben y bajan por cuestas cortas y empinadas entre los lagos.
 
 Los lagos se alimentan de aguas subterráneas, y de ahí procede su color. Donde la orilla es poco profunda y el fondo está cubierto de sedimentos claros, el agua resplandece en verde; en el centro, más profundo, adquiere un azul oscuro. El agua es tan transparente que desde la orilla a menudo se distinguen troncos en el fondo.
 

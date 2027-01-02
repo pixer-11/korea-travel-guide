@@ -40,6 +40,7 @@ faq:
     a: She grew up in Vilassar de Mar on the Maresme coast. The R1 Rodalies line goes there from central Barcelona, and the town's beach makes a calm afternoon away from the city.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## A homecoming booked twice
 
@@ -107,7 +108,7 @@ November in Barcelona is mild by northern European standards. Days are often com
 These areas work well around a concert night:
 
 - **Gràcia**: small squares like Plaça del Sol fill with people at night, and there are bars on every street.
-- **El Raval**: near the MACBA, where skaters use the plaza out front and the lanes are full of late-opening spots.
+- **El Raval**: near the MACBA, with lanes full of late-opening spots.
 - **Poble-sec**: the tapas bars along Carrer de Blai, close to Montjuïc.
 - **The Maresme coast**: the R1 train to Vilassar de Mar, the town Bad Gyal grew up in.
 

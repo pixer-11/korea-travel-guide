@@ -55,7 +55,8 @@ const CURRENCY_SYMBOL = String.raw`[${SYMBOLS}]\s?\d[\d,.]*`;
 // 뒤에 붙는 기호: "2,000 ₸", "50.000₫". 뒤에 숫자가 이어지면 앞표기("in 2019 $5")다(12-22).
 export const SYMBOL_AFTER_DIGITS = String.raw`\b${AMOUNT_DIGITS}\s?[${SYMBOLS}](?!\s?\d)`;
 const CURRENCY_RP = String.raw`\bRp\.?\s?\d[\d,.]*`;
-const WORDS_AFTER_DIGITS = CURRENCY_WORDS.map((w) => (w === 'won' ? WON_NOT_VERB : w));
+// 무게 예외도 여기 걸려야 한다: "It weighs 12,350 pounds"(타임스스퀘어 공)가 금액으로 읽혔다(01-02).
+const WORDS_AFTER_DIGITS = CURRENCY_WORDS_ALONE;
 const CURRENCY_WORD = String.raw`\b${AMOUNT_DIGITS}\s?(?:(?:${CURRENCY_ADJECTIVES.join('|')})\s+(?:${CURRENCY_WORDS_AFTER_ADJECTIVE.join('|')})\b|(?:USD|EUR|GBP|JPY|KRW|VND|THB|IDR|SGD|MYR|PHP|INR|TWD|HKD|CNY|RMB|AUD|CAD|CHF|${WORDS_AFTER_DIGITS.join('|')})\b)`;
 const AMOUNT = new RegExp(`(?:${CURRENCY_SYMBOL}|${SYMBOL_AFTER_DIGITS}|${CURRENCY_RP}|${CURRENCY_WORD})`, 'gi');
 

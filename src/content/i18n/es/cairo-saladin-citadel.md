@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cairo-saladin-citadel
-srcHash: '39c590e7387a'
+srcHash: '625c7012e861'
 title: 'Ciudadela de Saladino: guía de viaje de El Cairo (4.6★)'
 description: En el distrito cairota de El Khalifa, sobre un espolón de las colinas de Mokattam (Muqattam), la Ciudadela de Saladino domina El Cairo islámico. Abre a las 8am (a las 9am en verano) y la última entrada es a las 4pm. Con 4.6★ y 37,092 reseñas, aquí encontrará la opinión de los visitantes, los horarios y algunos consejos.
 quickAnswer: En el distrito cairota de El Khalifa, sobre un espolón de las colinas de Mokattam (Muqattam), la Ciudadela de Saladino domina El Cairo islámico. Abre a las 8am (a las 9am en verano) y la última entrada es a las 4pm. La primera hora tras la apertura suele ser la más tranquila. Conviene evitar los fines de semana entre las 10am y las 3pm. Para recorrer la Mezquita de Muhammad Ali, las mezquitas más antiguas y las murallas occidentales, calcule unas 2–3 horas.
@@ -32,7 +32,7 @@ La Mezquita de Muhammad Ali es el edificio que aparece en todas las postales. Se
 
 En el interior impresionan sobre todo las dimensiones. Del techo de la cúpula penden cientos de lámparas de vidrio sujetas por largas cadenas, y la alfombra cubre un suelo inmenso sin bancos ni mobiliario que lo interrumpan. El propio Muhammad Ali reposa aquí: su tumba de mármol queda a la derecha de la entrada, tras una reja de bronce.
 
-En el patio porticado merece la pena alzar la vista hacia la recargada torre del reloj. Fue un regalo del rey Luis Felipe de Francia como agradecimiento por el obelisco de Luxor, que Egipto había cedido a Francia y que hoy se yergue en la plaza de la Concordia. El reloj es célebre por no haber dado nunca la hora con fiabilidad, y muchos egipcios todavía recuerdan aquel intercambio con una sonrisa irónica.
+En el patio porticado merece la pena alzar la vista hacia la recargada torre del reloj. Fue un regalo del rey Luis Felipe de Francia como agradecimiento por el obelisco de Luxor, que Egipto había cedido a Francia y que hoy se yergue en la plaza de la Concordia. Muchos egipcios todavía recuerdan aquel intercambio con una sonrisa irónica, ya que durante décadas el reloj fue célebre por no funcionar. Se reparó y volvió a ponerse en marcha en 2021.
 
 ## Tres mezquitas, tres épocas
 
@@ -68,7 +68,7 @@ El recinto abre todos los días a las 8am, o a las 9am en verano, y cierra a las
 - Lleve hombros y rodillas cubiertos. Las mujeres deben traer un pañuelo para el cabello, aunque a veces se prestan en la entrada.
 - Hable en voz baja y no pase por delante de quien esté rezando.
 
-**Entradas y guías.** Compre las entradas únicamente en la taquilla oficial, donde se exponen los precios vigentes, o consúltelos antes en internet. Los hombres que se ofrecen como guías cerca de la puerta no son oficiales. Basta con un «no, gracias» educado pero firme.
+**Entradas y guías.** Compre las entradas únicamente en la taquilla oficial y lleve una tarjeta bancaria, porque es posible que en la ventanilla no acepten efectivo. Los precios vigentes están expuestos allí, o puede consultarlos antes en internet. Los hombres que se ofrecen como guías cerca de la puerta no son oficiales. Basta con un «no, gracias» educado pero firme.
 
 **Qué llevar:** sombrero, agua y protector solar, porque apenas hay sombra en todo el recinto.
 

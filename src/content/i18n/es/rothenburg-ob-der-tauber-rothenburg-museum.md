@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: rothenburg-ob-der-tauber-rothenburg-museum
-srcHash: '3fa6c7a9cc35'
+srcHash: '670de98ef0e9'
 title: 'Museo de Rothenburg: guía de viaje de Rothenburg ob der Tauber'
 description: Instalado en un antiguo convento dominico en Klosterhof 5, el Museo de Rothenburg queda a pocos minutos a pie de la Plaza del Mercado (Marktplatz), en el casco antiguo de Rothenburg ob der Tauber. Con 4.7★ (477 reseñas), le contamos qué opinan los visitantes, cuál es el horario y qué conviene saber.
-quickAnswer: En el casco antiguo de Rothenburg ob der Tauber, a pocos minutos a pie de la Plaza del Mercado (Marktplatz), un antiguo convento dominico situado en Klosterhof 5 acoge el Museo de Rothenburg. Entre sus piezas más destacadas figuran la cocina medieval del convento, las tablas de la Pasión de Rothenburg y la jarra vinculada a la leyenda del Meistertrunk. Calcule entre 1.5–2 horas para la visita. El horario es de 10am–6pm desde finales de marzo hasta octubre y de 10am–4pm en noviembre y diciembre. Desde mediados de enero hasta mediados de marzo solo abre por la tarde, de 2pm–5pm.
+quickAnswer: En el casco antiguo de Rothenburg ob der Tauber, a pocos minutos a pie de la Plaza del Mercado (Marktplatz), un antiguo convento dominico situado en Klosterhof 5 acoge el Museo de Rothenburg. Entre sus piezas más destacadas figuran la cocina medieval del convento, las tablas de la Pasión de Rothenburg y la jarra vinculada a la leyenda del Meistertrunk. Calcule entre 1.5–2 horas para la visita. El horario es de 10am–6pm desde finales de marzo hasta octubre y de 10am–4pm desde noviembre hasta el 10 de enero. Desde mediados de enero hasta mediados de marzo solo abre por la tarde, de 2pm–5pm.
 faq:
   - q: ¿Cuánto tiempo conviene dedicar al Museo de Rothenburg?
     a: Entre 1.5–2 horas. Es tiempo suficiente para recorrer sin prisas la cocina del convento, las tablas de la Pasión de Rothenburg, la jarra del Meistertrunk y la colección de armas.

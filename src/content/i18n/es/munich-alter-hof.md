@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: munich-alter-hof
-srcHash: '0c27cea07c34'
+srcHash: '1b76b342c84d'
 title: 'Alter Hof: guía de viaje de Múnich (4.4★)'
-description: En pleno casco antiguo de Múnich, a pocos minutos a pie al norte de Marienplatz, se esconde el Alter Hof, la antigua residencia imperial medieval del emperador Luis IV. Con una valoración de 4.4★ (1,020 reseñas), aquí encontrará lo que opinan los visitantes, los horarios y consejos prácticos.
-quickAnswer: En pleno casco antiguo (Altstadt) de Múnich, a pocos minutos a pie al norte de Marienplatz, se esconde el Alter Hof, la antigua residencia imperial medieval del emperador Luis IV. Sus cinco alas rodean un patio tranquilo. La bodega abovedada abre de lunes a sábado, 10am–6pm, y cierra los domingos. Calcule entre 30–45 minutos para la visita y aprovéchela para conocer también la Hofbräuhaus y la Alte Münze, que quedan a la vuelta de la esquina.
+description: En pleno casco antiguo de Múnich, a pocos minutos a pie al noreste de Marienplatz, se esconde el Alter Hof, la antigua residencia imperial medieval del emperador Luis IV. Con una valoración de 4.4★ (1,020 reseñas), aquí encontrará lo que opinan los visitantes, los horarios y consejos prácticos.
+quickAnswer: En pleno casco antiguo (Altstadt) de Múnich, a pocos minutos a pie al noreste de Marienplatz, se esconde el Alter Hof, la antigua residencia imperial medieval del emperador Luis IV. Sus cinco alas rodean un patio tranquilo. La bodega abovedada abre de lunes a sábado, 10am–6pm, y cierra los domingos y festivos. Calcule entre 30–45 minutos para la visita y aprovéchela para conocer también la Hofbräuhaus y la Alte Münze, que quedan a la vuelta de la esquina.
 faq:
   - q: ¿Cómo se llega al Alter Hof?
-    a: Tome la U3, la U6 o cualquier línea de S-Bahn del centro hasta Marienplatz. Desde allí, en unos cinco minutos a pie hacia el este, llegará a la Burgstraße, donde un arco da acceso al patio de Alter Hof 1.
+    a: Tome la U3, la U6 o cualquier línea de S-Bahn del centro hasta Marienplatz. Desde allí, en unos cinco minutos a pie hacia el noreste, llegará a la Burgstraße, donde un arco da acceso al patio de Alter Hof 1.
   - q: ¿Abre el Alter Hof los domingos?
-    a: No. La exposición de la bodega abovedada abre de lunes a sábado, 10am–6pm, y cierra los domingos. Como los horarios pueden cambiar según la temporada y en torno a los días festivos, consulte la web oficial de la administración de palacios de Baviera antes de ir.
+    a: No. La exposición de la bodega abovedada abre de lunes a sábado, 10am–6pm, y cierra los domingos y festivos. También permanece cerrada el 24 y el 31 de diciembre y algunos otros días, así que consulte la web del Infopoint Museen & Schlösser in Bayern antes de ir.
   - q: ¿Cuánto tiempo se necesita para visitar el Alter Hof?
     a: Calcule entre 30–45 minutos. Es tiempo suficiente para recorrer el patio, ver el mirador del Affenturm y visitar la exposición multimedia de la bodega gótica.
   - q: ¿Qué es el Affenturm?
@@ -30,7 +30,7 @@ El lugar es pequeño y no aparenta ser otra cosa. No hay taquillas ni escalinata
 
 Alter Hof significa «Corte Vieja». Fue la primera residencia de los duques de Wittelsbach dentro de las murallas de Múnich. Con Luis IV, a quien en alemán se conoce como Ludwig der Bayer, se convirtió en residencia imperial. Luis fue el primer Wittelsbach coronado emperador del Sacro Imperio Romano Germánico, de modo que durante un tiempo este patio fue el centro de un imperio.
 
-Tras varios levantamientos, los duques dejaron de sentirse seguros aquí. Se trasladaron a la Residenz, mucho más amplia y situada a poca distancia hacia el norte, y el Alter Hof pasó a ser un edificio administrativo. Como la mayor parte del casco antiguo, fue destruido en la Segunda Guerra Mundial y después reconstruido.
+Tras varios levantamientos, los duques dejaron de sentirse seguros aquí. Se trasladaron a la Residenz, mucho más amplia y situada a poca distancia hacia el norte, y el Alter Hof pasó a ser un edificio administrativo. Quedó parcialmente destruido en la Segunda Guerra Mundial y después fue reconstruido.
 
 Cada una de las cinco alas tiene nombre propio:
 
@@ -52,11 +52,11 @@ Nadie sostiene que ocurriera de verdad. Aun así, es la historia que Múnich aso
 
 ## En la bodega abovedada
 
-La mejor sala está bajo tierra. En la bodega gótica abovedada del Burgstock, la administración de palacios de Baviera gestiona un punto de información sobre los museos y castillos del estado. Su exposición multimedia repasa la historia del Alter Hof y de la ciudad que lo rodea.
+La mejor sala está bajo tierra. En la bodega gótica abovedada del Burgstock, la oficina estatal para los museos no estatales de Baviera alberga un punto de información sobre museos y castillos. Su exposición multimedia repasa la historia del Alter Hof y de la ciudad que lo rodea.
 
-Los horarios que figuran en esta página corresponden a esa bodega. Abre de lunes a sábado, 10am–6pm, y **cierra los domingos**. Como los horarios de los monumentos de Baviera pueden variar a lo largo del año y en torno a los días festivos, conviene consultar la web oficial de la Bayerische Schlösserverwaltung antes de organizar la visita. Allí y en la entrada se publican las condiciones de acceso.
+Los horarios que figuran en esta página corresponden a esa bodega. Abre de lunes a sábado, 10am–6pm, y **cierra los domingos y festivos**, así como el 24 y el 31 de diciembre. La lista de 2026 incluía además el Martes de Carnaval y un día de inventario. Consulte la web del Infopoint Museen & Schlösser in Bayern antes de organizar la visita. Allí y en la entrada se publican las condiciones de acceso.
 
-El punto de información resulta también muy útil para planificar. Su personal y sus folletos abarcan los palacios de titularidad estatal, entre ellos Nymphenburg, la Residenz y los castillos repartidos por el resto de Baviera. Si tiene pensada alguna excursión de un día, este es un buen lugar para ultimar los detalles.
+El punto de información resulta también muy útil para planificar. Su personal y sus folletos abarcan unos 1.300 museos y castillos de toda Baviera. Si tiene pensada alguna excursión de un día, este es un buen lugar para ultimar los detalles.
 
 ## Cómo llegar a la entrada desde Marienplatz
 
@@ -64,7 +64,7 @@ La dirección es Alter Hof 1, en el distrito de Altstadt-Lehel. La parada más c
 
 Desde la plaza:
 
-- Dé la espalda al Neues Rathaus (Nuevo Ayuntamiento) y camine hacia el este por la Dienerstraße o la Burgstraße.
+- Vaya al extremo este de la plaza y camine hacia el norte por la Dienerstraße o la Burgstraße.
 - El acceso al patio está en la Burgstraße, a unos cinco minutos a pie del Glockenspiel.
 - Si viene de la Residenz o de Max-Joseph-Platz, diríjase hacia el sur; tardará más o menos lo mismo.
 
@@ -74,7 +74,7 @@ Por estas calles circulan muchos peatones y el empedrado es irregular. Con un co
 
 Más que un destino en sí mismo, el Alter Hof funciona como un remanso de calma. Encaja a la perfección entre el gentío de Marienplatz y una cerveza en la Hofbräuhaus.
 
-- **Cuidado con el domingo.** La exposición de la bodega permanece cerrada durante todo el domingo. Si lo que le atrae es la historia, vaya de lunes a sábado.
+- **Cuidado con el domingo.** La exposición de la bodega permanece cerrada durante todo el domingo. Si lo que le atrae es la historia, vaya de lunes a sábado, pero no en un día festivo.
 - **Primero mire hacia arriba y luego baje.** Recorra el patio y el Affenturm antes de entrar en la bodega. La exposición se entiende mejor cuando ya se han visto las alas que describe.
 - **Hable en voz baja.** En estos edificios siguen conviviendo oficinas y vecinos. La gente atraviesa el patio en silencio, y lo propio es hacer lo mismo.
 - **Aprenda los nombres en alemán.** Los carteles y los planos indican *Alter Hof*, *Burgstock* y *Affenturm*; conocerlos le ahorrará más de una confusión.

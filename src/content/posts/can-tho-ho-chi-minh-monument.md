@@ -1,6 +1,6 @@
 ---
 title: "Ho Chi Minh Monument: Can Tho Travel Guide (4.7★)"
-description: The Ho Chi Minh Monument stands on Ninh Kiều wharf at 24 Hai Bà Trưng in Ninh Kiều district, Can Tho, facing the Hậu River. 4.7★ (158 reviews). What visitors say, hours, and tips.
+description: The Ho Chi Minh Monument stands on Ninh Kiều wharf at 24 Hai Bà Trưng in Ninh Kiều ward, Can Tho, facing the Cần Thơ River near where it joins the Hậu. 4.7★ (158 reviews). What visitors say, hours, and tips.
 country: "Vietnam"
 region: "Can Tho"
 category: "hidden-gem"
@@ -58,10 +58,10 @@ place:
 tags:
   - "can tho"
   - "old quarter"
-quickAnswer: The Ho Chi Minh Monument stands on Ninh Kiều wharf at 24 Hai Bà Trưng in Ninh Kiều district, Can Tho, facing the Hậu River. The riverside site is open 24 hours. It's quietest on weekdays from 7am–9am and 4pm–5pm, and busiest on weekends from 7am–8am and 8pm–9pm. Give it 20–30 minutes, then walk the waterfront to the old market and Ông Pagoda.
+quickAnswer: The Ho Chi Minh Monument stands on Ninh Kiều wharf at 24 Hai Bà Trưng in Ninh Kiều ward, Can Tho, facing the Cần Thơ River near where it joins the Hậu. The riverside site is open 24 hours. It's quietest on weekdays from 7am–9am and 4pm–5pm, and busiest on weekends from 7am–8am and 8pm–9pm. Give it 20–30 minutes, then walk the waterfront to the old market and Ông Pagoda.
 faq:
   - q: Where exactly is the Ho Chi Minh Monument in Can Tho?
-    a: It's at 24 Hai Bà Trưng on the Ninh Kiều wharf in Ninh Kiều district, facing the Hậu River. Ask a driver for "Bến Ninh Kiều" or "Tượng Bác Hồ".
+    a: It's at 24 Hai Bà Trưng on the Ninh Kiều wharf in Ninh Kiều ward, facing the Cần Thơ River. Ask a driver for "Bến Ninh Kiều" or "Tượng Bác Hồ".
   - q: When is the quietest time to visit?
     a: On weekdays, 7am–9am and 4pm–5pm are the calmest. On weekends, it's 10am–1pm and 3pm–7pm. Avoid weekends from 7am–8am, when the floating-market boats leave, and from 8pm–9pm, when evening strollers fill the area.
   - q: Is it open at night?
@@ -72,12 +72,12 @@ faq:
     a: Yes. The boats to Cái Răng leave from Ninh Kiều wharf, right beside the monument, so you can visit before you board or on your way back.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A statue that faces the river
 
-Uncle Ho stands looking out over the water. The Ho Chi Minh Monument sits on the Ninh Kiều waterfront at 24 Hai Bà Trưng, with the wide brown Hậu River behind the railings in front of it. Tourist boats tie up a few steps away.
+Uncle Ho stands looking out over the water. The Ho Chi Minh Monument sits on the Ninh Kiều waterfront at 24 Hai Bà Trưng, with the wide brown Cần Thơ River behind the railings in front of it. Tourist boats tie up a few steps away.
 
 Vietnamese visitors call it Tượng Bác Hồ, the statue of Uncle Ho. The figure stands on a tall plinth inside a paved, landscaped stretch of Ninh Kiều Park. It's the most formal spot on a promenade otherwise given over to strolling, snacking and boat touts.
 

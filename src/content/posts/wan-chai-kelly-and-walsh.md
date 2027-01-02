@@ -56,7 +56,7 @@ tags:
 quickAnswer: 'Kelly and Walsh is an independent English-language bookstore at Shop 216, 88 Queensway, inside the Pacific Place mall in Admiralty, on the Wan Chai side of Hong Kong Island. It stocks specialist, English and best-selling titles and is open 11am–7:30pm every day of the week. Go on a weekday if you can: the crowd forecast puts weekend traffic high from 11am to 7pm.'
 faq:
   - q: How do I get to Kelly and Walsh in Admiralty?
-    a: Take the MTR to Admiralty Station (Island, Tsuen Wan or South Island Line) and follow the signs to Pacific Place via Exit F. The shop is Shop 216 at 88 Queensway; check the mall directories by the escalators to find it.
+    a: Take the MTR to Admiralty Station (Island, Tsuen Wan, South Island or East Rail Line) and follow the signs to Pacific Place via Exit F. The shop is Shop 216 at 88 Queensway; check the mall directories by the escalators to find it.
   - q: When is the quietest time to visit?
     a: The forecast shows weekends are typically busiest from 11am to 7pm, which covers nearly the whole trading day. Weekdays are the better choice if you want room to browse.
   - q: What are the opening hours?
@@ -68,7 +68,7 @@ faq:
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-28'
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
 
 ## A bookshop above Queensway
@@ -92,7 +92,7 @@ Come here for:
 
 ## Finding Shop 216 inside Pacific Place
 
-Getting there is easy. Finding the door takes a little more care. Take the MTR to **Admiralty Station**, where the Island Line, Tsuen Wan Line and South Island Line meet. Follow the signs for Pacific Place; **Exit F** is the usual route into the mall through covered walkways.
+Getting there is easy. Finding the door takes a little more care. Take the MTR to **Admiralty Station**, where the Island Line, Tsuen Wan Line, South Island Line and East Rail Line meet. Follow the signs for Pacific Place; **Exit F** is the usual route into the mall through covered walkways.
 
 When you're inside, use the mall directories near the escalators and look for Shop 216. Pacific Place has a lot of levels and corridors that look alike, so checking the directory saves you a lap. From Central, the walk along Queensway takes about fifteen minutes. From Wan Chai it's about the same, or one MTR stop on the Island Line.
 

@@ -78,7 +78,7 @@ itinerary:
         walkToNext: null
     rainSwapSlug: null
   - label: Parks and desert lakes
-    intro: Spend the morning walking around Zabeel Park with views of the Dubai Frame. In the afternoon, follow the waterside trails at Creek Park or take the cable car. Leave time for the drive of nearly 60 km into the desert to watch the sun set over the heart-shaped lakes at Love Lake.
+    intro: Spend the morning walking around Zabeel Park with views of the Dubai Frame. In the afternoon, follow the waterside trails at Creek Park. Leave time for the drive of nearly 60 km into the desert to watch the sun set over the heart-shaped lakes at Love Lake.
     stops:
       - slug: jumeirah-zabeel-park
         slot: morning
@@ -90,7 +90,7 @@ itinerary:
           transit: true
       - slug: dubai-creek-park
         slot: afternoon
-        why: Spend the afternoon following the botanical trails along Dubai Creek or riding the cable car. At weekends, tackle the trails first as the park gets busier later in the afternoon.
+        why: Spend the afternoon following the botanical trails along Dubai Creek. At weekends, come early in the afternoon, as the park gets busier later on.
         dwellMin: 120
         walkToNext:
           km: 58.7

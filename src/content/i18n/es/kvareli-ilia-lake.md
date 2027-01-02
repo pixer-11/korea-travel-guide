@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kvareli-ilia-lake
-srcHash: 'cc6afe4bca65'
+srcHash: '2248b2349db8'
 title: 'Lago Ilia: guía de viaje de Kvareli (4.6★)'
 description: 'Al norte de Kvareli, en la región vinícola georgiana de Kajetia, el lago Ilia es un embalse con las montañas como telón de fondo. 4.6★ (235 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Con las montañas como telón de fondo, el lago Ilia es un embalse situado justo al norte de Kvareli, en Kajetia, la región vinícola de Georgia. Se llega en un breve trayecto en taxi desde el centro, y el paseo por la orilla lleva entre una y dos horas. Conviene ir por la mañana, en primavera o durante la vendimia de septiembre–octubre, cuando las cumbres del Cáucaso que se alzan tras el agua suelen verse con mayor nitidez. La visita se completa bien con los túneles de vino de Kvareli y la ciudadela de Gremi.
+quickAnswer: Con las montañas como telón de fondo, el lago Ilia es un embalse situado justo al norte de Kvareli, en Kajetia, la región vinícola de Georgia. Se llega en un breve trayecto en taxi desde el centro, y el lago en sí es pequeño, de unos 900 m de largo y 400 m de ancho. Conviene ir por la mañana, en primavera o durante la vendimia de septiembre–octubre, cuando las cumbres del Cáucaso que se alzan tras el agua suelen verse con mayor nitidez. La visita se completa bien con los túneles de vino de Kvareli y la ciudadela de Gremi.
 faq:
   - q: ¿Cómo se llega al lago Ilia desde Tiflis?
     a: En coche, el viaje hasta Kvareli dura entre dos horas y media y tres, ya sea por el paso de Gombori o por la carretera del valle que atraviesa Sagarejo. También salen marshrutkas hacia Kvareli desde la estación de autobuses de Ortachala. Desde el centro de Kvareli, el lago queda a un breve trayecto en taxi.
@@ -57,7 +57,7 @@ Para que la visita salga bien, todo depende sobre todo del momento elegido y de 
 - **Lleve laris en billetes pequeños.** En Kvareli, los taxis y los pequeños quioscos esperan que se pague en efectivo. Fuera de los hoteles y bodegas más grandes, no dé por hecho que aceptan tarjeta.
 - **Aprenda dos palabras.** En un pequeño pueblo de Kajetia, *gamarjoba* (hola) y *madloba* (gracias) abren muchas puertas.
 - **Pida permiso antes de fotografiar a la gente**, sobre todo a las familias que hacen pícnic en la orilla. Basta con señalar la cámara con un gesto.
-- **Llévese su basura.** Las instalaciones junto al agua son básicas, y la orilla solo se mantiene agradable si cada visitante se lleva lo que trae.
+- **Llévese su basura.** Llévese lo que haya traído, incluso en el lado del lago donde hay un hotel, restaurantes, campos deportivos y carriles bici.
 
 Si ha contratado un coche para todo el día, indique al conductor cuánto tiempo piensa quedarse. En Kajetia los conductores están acostumbrados a esperar, pero les gusta saber cuándo volverá.
 

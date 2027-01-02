@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: calgary-wonderland-sculpture
-srcHash: 'a6f6cdddaa37'
+srcHash: 'e7641a96d8d4'
 title: 'Escultura Wonderland: guía de viaje de Calgary (4.6★)'
 description: Frente a la torre The Bow, en 110 6 Ave SE, en pleno centro de Calgary, se alza la escultura Wonderland. Con una valoración de 4.6★ (1,321 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: La escultura Wonderland se encuentra en la plaza de la torre The Bow, en 110 6 Ave SE, en el centro de Calgary. Esta cabeza de niña de 12 metros, obra de Jaume Plensa, está hecha de malla de alambre y se alza al aire libre. No hay puertas de acceso ni hace falta entrada, así que puede verla a cualquier hora. Los fines de semana, la franja más tranquila es de 7am–11am, mientras que entre las 4pm–11pm se concentra la mayor afluencia.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la escultura Wonderland?
     a: Los fines de semana, la franja más tranquila es de 7am–11am. Le conviene evitar la llegada entre las 4pm y las 11pm de esos mismos días, porque es cuando la plaza está más concurrida y se forman colas para fotografiarse dentro de la cabeza. No se dispone de previsión para los días laborables.
   - q: ¿Cómo se llega a la escultura Wonderland en transporte público?
-    a: Tome el CTrain, línea Roja o Azul, hasta la estación City Hall / Bow Valley College, situada en 7 Ave SE. Desde allí, un breve paseo hacia el norte le lleva a la plaza de la torre The Bow, en 110 6 Ave SE.
+    a: Tome el CTrain, línea Roja o Azul, hasta la estación City Hall / Bow Valley College, situada en 7 Ave SE. Desde allí, un breve paseo hacia el oeste y el norte le lleva a la plaza de la torre The Bow, en 110 6 Ave SE. Los trenes en dirección este también paran en la estación Centre Street, que está más cerca.
   - q: ¿Se puede entrar en la escultura Wonderland?
     a: Sí. Gracias a las aberturas de la base, es posible adentrarse en la cabeza hueca y contemplar la torre The Bow a través de la malla. Cuando le llegue el turno, haga su foto y deje sitio para que los demás también puedan hacer la suya.
   - q: ¿Cuánto tiempo conviene dedicar a Wonderland?
@@ -30,7 +30,7 @@ La escultura se encuentra en 110 6 Ave SE, en el extremo oriental del centro urb
 
 Llegar no tiene ninguna complicación:
 
-- **CTrain:** la estación City Hall / Bow Valley College, en 7 Ave SE, queda a un breve paseo hacia el sur. En ella paran tanto los trenes de la línea Roja como los de la Azul.
+- **CTrain:** la estación City Hall / Bow Valley College, en 7 Ave SE, queda a un breve paseo hacia el sureste. En ella paran tanto los trenes de la línea Roja como los de la Azul, y los que van en dirección este paran además en la estación Centre Street, más cercana.
 - **A pie desde Stephen Avenue:** camine hacia el norte desde 8 Ave SW hasta 6 Ave y gire al este. El trayecto apenas lleva unos minutos.
 - **Desde la Calgary Tower:** siga Centre Street en dirección norte.
 

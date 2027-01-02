@@ -56,17 +56,17 @@ faq:
   - q: Is the park open all day?
     a: The park has no closing time, but there's no lighting or services after dark and the mountain road is best driven in daylight, ideally before afternoon cloud and rain move in.
   - q: What else is nearby?
-    a: The old Bokor Hill Station, its Catholic church, and Wat Sampov Pram are all on the same access road inside the park, making an easy combined day trip from Kep or Kampot.
+    a: The old Bokor Hill Station, its Catholic church, and Wat Sampov Pram are all up on the Bokor plateau inside the park, making an easy combined day trip from Kep or Kampot.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Getting to Bokor National Park
 
 Popokvil Waterfall is up on the Bokor plateau, reached by a paved road that climbs from Kampot.
 
-The address (M352+GG2, Phumi Pôpôk Vil) sits deep inside Bokor National Park, alongside the park's other big draws: the old Bokor Hill Station, its Catholic church, and Wat Sampov Pram. Most visitors combine all four in one loop, since they're on the same access road.
+The address (M352+GG2, Phumi Pôpôk Vil) sits deep inside Bokor National Park, alongside the park's other big draws: the old Bokor Hill Station, its Catholic church, and Wat Sampov Pram. Most visitors combine all four in one loop, since they're close together on the plateau.
 
 There's no public bus up the mountain. Rent a motorbike or arrange a tuk-tuk or car from Kampot.
 
@@ -93,7 +93,7 @@ Rated 4 stars across just over a thousand reviews, it's well regarded but still 
 
 ## Making the most of a Bokor day trip
 
-Popokvil works best as one stop on a half-day loop, not a standalone trip. Pair it with Bokor Hill Station's old palace, restored as a hotel, and the hilltop church, both a short drive further along the same road.
+Popokvil works best as one stop on a half-day loop, not a standalone trip. Pair it with Bokor Hill Station's old palace, restored as a hotel, and the hilltop church, both a short drive away on the plateau.
 
 Wear shoes with grip. The trail down to the lower falls involves wet rock and packed earth, slick even in dry weather from runoff and moss.
 

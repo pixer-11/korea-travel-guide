@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: aswan-unfinished-obelisk
-srcHash: '0656e6f1679d'
+srcHash: 'ba8fc458aa2e'
 title: 'Obelisco Inacabado de Asuán: guía de viaje (4.3★)'
 description: 'En las antiguas Canteras del Norte de Asuán, a pocos minutos en taxi al sur del centro, junto al Cementerio Fatimí y el Museo Nubio, se encuentra el Obelisco Inacabado. 4.3★ (5,788 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'En las antiguas Canteras del Norte de Asuán, a pocos minutos en taxi al sur del centro y cerca del Cementerio Fatimí y del Museo Nubio, se encuentra el Obelisco Inacabado. Calcule entre 30 y 60 minutos para la visita y procure llegar temprano: el recinto abre a las 7am y cierra a las 4pm, con último acceso a las 3pm, y a mediodía el granito al descubierto apenas ofrece sombra.'
@@ -49,7 +49,7 @@ El recinto cierra a las 4pm y el último acceso es a las 3pm, así que no planee
 
 ## Taquilla, vigilantes y el pasillo de los puestos
 
-La taquilla está en la entrada; los precios vigentes se anuncian allí y en la web oficial de antigüedades egipcias. Aunque algunos yacimientos egipcios ya aceptan tarjeta en ventanilla, no ocurre en todos, por lo que conviene llevar algunas libras egipcias como reserva y billetes pequeños para propinas.
+La taquilla está en la entrada; los precios vigentes se anuncian allí y en la web oficial de antigüedades egipcias. Lleve una tarjeta bancaria, porque en la taquilla pueden rechazar el efectivo, y billetes pequeños de libras egipcias para las propinas.
 
 Una vez dentro, tenga en cuenta lo siguiente:
 

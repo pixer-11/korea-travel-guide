@@ -51,18 +51,18 @@ place:
       - 15
       - 16
     venueId: ven_514d4d667837496e686a395249527a624c4e725f4e57494a496843
-  hoursOmitted: Closing time changes with the season, see the guide
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - nice
   - hidden gem
-quickAnswer: The Cascade du Château is the waterfall you spot from the Promenade des Anglais, tumbling down the cliff face of Colline du Château, Nice's old castle hill park. It's free and open daily from 8:30am, until 8pm from April to September and 6pm in winter. Aim for early morning, or after 5pm in the warmer months, since the 12pm–5pm window (especially weekends) draws the heaviest crowds. Budget 20-30 minutes at the falls, plus an hour or two if you climb further into the park for the panoramic viewpoints over the Baie des Anges.
+quickAnswer: The Cascade du Château is the waterfall you spot from the Promenade des Anglais, tumbling down the cliff face of Colline du Château, Nice's old castle hill park. It's free and open daily from 8:30am, until 8pm from April to September and 6pm from November to March; for October the city gives 8pm and the tourist office 6pm. Aim for early morning, or after 5pm in the warmer months, since the 12pm–5pm window (especially weekends) draws the heaviest crowds. Budget 20-30 minutes at the falls, plus an hour or two if you climb further into the park for the panoramic viewpoints over the Baie des Anges.
 faq:
   - q: How do I get to the Cascade du Château?
     a: Walk to the eastern end of the Promenade des Anglais or the Old Town's Rue Rossetti and take either the free public lift near Tour Bellanda or the stone stairs up Castle Hill. It's about a 10-15 minute climb on foot, or under a minute by lift.
   - q: Is the Cascade du Château free to visit?
     a: Yes, the waterfall and the surrounding Parc de la Colline du Château are free public park space with no entry fee.
   - q: What are the opening hours?
-    a: The park and waterfall open daily at 8:30am. They close at 8pm from April to September and at 6pm in winter. In October, plan to be out by 6pm.
+    a: The park and waterfall open daily at 8:30am. They close at 8pm from April to September and at 6pm from November to March. For October the city gives 8pm and the tourist office 6pm, so plan to be out by 6pm.
   - q: When is the quietest time to visit?
     a: Early morning, right at the 8:30am opening, is calmest, and from April to September so is the time after 5pm. Try to avoid 12pm–5pm on weekends, when day-trippers and tour groups peak.
   - q: How much time should I plan for?
@@ -71,7 +71,7 @@ faq:
     a: The Old Town (Vieux Nice), Cours Saleya market, and Nice's port are all within a short walk of the base of Castle Hill, making the cascade easy to combine with a wider half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 

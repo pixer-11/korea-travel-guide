@@ -1,6 +1,6 @@
 ---
 title: 'Magnolia: Tskaltubo Travel Guide (4.3★)'
-description: Magnolia is a mid-range Eastern European restaurant at 1 Zakaria Paliashvili Street in Tskaltubo, the old Soviet spa town a short drive northwest of Kutaisi. 4.3★ (845 reviews). What visitors say, hours, and tips.
+description: Magnolia is the mid-range Georgian and European restaurant of the Tskaltubo Spa Resort at 2 Rustaveli Street in Tskaltubo, the old Soviet spa town a short drive northwest of Kutaisi. 4.3★ (845 reviews). What visitors say, hours, and tips.
 country: Georgia
 region: Tskaltubo
 category: trendy
@@ -13,7 +13,7 @@ gallery:
 place:
   id: ChIJSePL0TaLXEAR6CzBstWBgyc
   name: Magnolia
-  address: 1 ზაქარია ფალიაშვილის ქუჩა, Tskaltubo 5400, Georgia
+  address: 2 Rustaveli Street, Tskaltubo 5400, Georgia
   rating: 4.3
   userRatingsTotal: 845
   priceLevel: 2
@@ -22,25 +22,19 @@ place:
   lat: 42.3264826
   lng: 42.6014135
   phone: +995 595 07 25 25
-  openingHours:
-    - 'Monday: Open 24 hours'
-    - 'Tuesday: 11:00 AM – 12:00 AM'
-    - 'Wednesday: Open 24 hours'
-    - 'Thursday: 11:00 AM – 12:00 AM'
-    - 'Friday: Open 24 hours'
-    - 'Saturday: 11:00 AM – 12:00 AM'
-    - 'Sunday: Open 24 hours'
+  hoursOmitted: Published hours differ, see the guide
+  addressSource: https://kutaisi.travel/?p=9651
 tags:
   - tskaltubo
   - trendy cafe
-quickAnswer: 'Magnolia is a mid-range Eastern European restaurant at 1 Zakaria Paliashvili Street in Tskaltubo, the old Soviet spa town a short drive northwest of Kutaisi. Its current schedule is unusual: it stays open 24 hours on Monday, Wednesday, Friday and Sunday, and runs 11am to midnight on Tuesday, Thursday and Saturday. That makes it one of the few places in a quiet town where a late meal after the caves or the baths is realistic, as long as you pick the right night.'
+quickAnswer: Magnolia is the mid-range Georgian and European restaurant of the Tskaltubo Spa Resort at 2 Rustaveli Street in Tskaltubo, the old Soviet spa town a short drive northwest of Kutaisi. The Imereti tourism office lists its hours as 11am to midnight, which leaves time for dinner after the caves or the baths. Call ahead if you hope to eat later.
 faq:
   - q: Is Magnolia in Tskaltubo open all night?
-    a: Only on some nights. It opens 24 hours on Monday, Wednesday, Friday and Sunday, and runs 11am to midnight on Tuesday, Thursday and Saturday. Call ahead before a late visit, as hours can change with the season.
+    a: Do not count on it. The Imereti tourism office lists 11am to midnight, so call ahead if you hope to eat later than that.
   - q: How do I get to Magnolia from Kutaisi?
-    a: 'Tskaltubo is roughly a 20-minute drive northwest of Kutaisi. Daytime marshrutkas run between the towns, and taxis or ride-hailing apps like Bolt are easier at night. Show the driver the Georgian address: ზაქარია ფალიაშვილის ქუჩა 1.'
+    a: 'Tskaltubo is roughly a 20-minute drive northwest of Kutaisi. Daytime marshrutkas run between the towns, and taxis or ride-hailing apps like Bolt are easier at night. Show the driver the Georgian address: რუსთაველის ქუჩა 2.'
   - q: What kind of food does Magnolia serve?
-    a: It's an Eastern European restaurant with mid-range prices. Ask staff for their recommendations, and look out for Imeretian regional staples such as imeruli khachapuri, pkhali and mtsvadi.
+    a: It serves Georgian and European food at mid-range prices. Ask staff for their recommendations, and look out for Imeretian regional staples such as imeruli khachapuri, pkhali and mtsvadi.
   - q: Should I tip at Magnolia?
     a: 'Check the bill first: many Georgian restaurants add a service charge. If there isn''t one, rounding up for good service is the usual gesture.'
   - q: What is there to do nearby before dinner?
@@ -55,27 +49,27 @@ heroImage:
   focus:
     x: 50
     'y': 50
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
-## A late table in a sleepy spa town
+## Dinner in a sleepy spa town
 
 Tskaltubo goes to bed early. This is a town built around radon-carbonate springs and the huge sanatoriums Moscow once filled with workers on prescribed holidays. Many of those buildings now stand empty, their colonnades overgrown, and the evenings here are quiet.
 
-Magnolia breaks that pattern. On four nights a week it keeps its doors open around the clock, which is rare anywhere in Imereti outside Kutaisi. It is consistently well rated by the people who find it. For now it remains a quieter find rather than a stop on every day-tripper's list.
+Magnolia is a place to head for then, with closing time listed as midnight. It is consistently well rated by the people who find it. For now it remains a quieter find rather than a stop on every day-tripper's list.
 
-It's an Eastern European restaurant with mid-range prices. That puts it in a sensible middle: a proper sit-down meal without the bill of a resort hotel dining room.
+It serves Georgian and European food at mid-range prices. It belongs to the Tskaltubo Spa Resort, so expect a proper sit-down meal.
 
-## The every-other-night kitchen
+## Planning around the hours
 
-The hours are the thing to plan around. The schedule splits the week in two:
+The hours are worth a check before you set out. Going by the Imereti tourism office, these are the times to plan around:
 
-- **Monday, Wednesday, Friday, Sunday:** open 24 hours
-- **Tuesday, Thursday, Saturday:** 11am to midnight
+- **Opening:** 11am
+- **Closing:** midnight
 
-Mind which night you're on. When Saturday night runs past midnight you're into Sunday's 24-hour opening, so a 2am dinner works. On a Friday it doesn't, because on Saturday the doors open at 11am. On the shorter days you can still sit down for lunch from 11am or dinner into the late evening.
+That leaves room for lunch or for dinner late in the evening. Restaurants in spa towns often shift their hours, though, so call before you count on a late table.
 
-Restaurants in spa towns often shift their hours as the visitor calendar changes. Check with the restaurant before you count on a post-midnight meal, especially if you are arriving on a late flight into Kutaisi International Airport.
+If you are arriving on a late flight into Kutaisi International Airport, do not count on dinner here without calling first.
 
 ## What to look for on the table
 
@@ -87,7 +81,7 @@ The following dishes are regional specialities worth asking about at Magnolia, t
 - **Khinkali:** twisted dumplings you eat by hand, holding the knot
 - **Lobio:** stewed beans, often brought out in a clay pot
 
-The "Eastern European" label suggests the menu may also go beyond Georgia, which is common in places that serve Russian, Ukrainian and Armenian visitors to the spa. If you can't read the menu, ask the staff what the kitchen does best that day.
+The menu also goes beyond the regional dishes, with European cooking beside them. If you can't read the menu, ask the staff what the kitchen does best that day.
 
 ## Ordering and paying the Georgian way
 
@@ -100,13 +94,13 @@ Georgian meals are shared. You order several plates for the table, and they arri
 
 A useful word: *gaumarjos* means "cheers", or literally "victory to you". "Madloba" is thank you.
 
-## Finding Paliashvili Street
+## Finding Rustaveli Street
 
-The address is 1 Zakaria Paliashvili Street, a street named after the composer of Georgia's best-known operas. Tskaltubo is compact, and its centre is laid out around the long Spa Resort Park and its bathhouses, so most central addresses are a short walk or taxi ride apart.
+The address is 2 Rustaveli Street. Tskaltubo is compact, and its centre is laid out around the long Spa Resort Park and its bathhouses, so most central addresses are a short walk or taxi ride apart.
 
-From Kutaisi, the drive takes roughly 20 minutes. Marshrutka minibuses run between the two towns from Kutaisi's central stops during the day. Taxis are the easier option at night, and ride-hailing apps such as Bolt operate in the Kutaisi area. Kutaisi International Airport is closer to Tskaltubo than the city itself is, so a late arrival can come here first.
+From Kutaisi, the drive takes roughly 20 minutes. Marshrutka minibuses run between the two towns from Kutaisi's central stops during the day. Taxis are the easier option at night, and ride-hailing apps such as Bolt operate in the Kutaisi area. Kutaisi International Airport is 14 km west of Kutaisi and Tskaltubo is 9 km from the city, so allow for that drive after a late flight.
 
-Give your driver the Georgian address, ზაქარია ფალიაშვილის ქუჩა 1. It saves a lot of pointing at maps.
+Give your driver the Georgian address, რუსთაველის ქუჩა 2. It saves a lot of pointing at maps.
 
 ## Building a day around dinner
 
@@ -118,10 +112,10 @@ Magnolia works best as the end of a day out, and the area gives you plenty to fi
 - **Prometheus Cave:** a big show cave a few kilometres northwest of town, with lit halls of stalactites and an underground boat section.
 - **Sataplia Nature Reserve:** dinosaur footprints preserved under a protective dome, plus a cave and a glass viewing platform, on the road toward Kutaisi.
 
-Caves, parks and reserves all change their hours with the season, so check each official site for this month's times. A cave in the afternoon, a soak or a walk through the park, then a long dinner is a natural order. On the 24-hour nights there is no pressure to watch the clock.
+Caves, parks and reserves all change their hours with the season, so check each official site for this month's times. A cave in the afternoon, a soak or a walk through the park, then a long dinner is a natural order.
 
 ## Who it suits
 
-Magnolia suits travellers who land late or stay out late. It also suits anyone using Tskaltubo as a cheaper base for Kutaisi and the caves. Its prices and flexible hours fit a road-trip budget better than resort dining rooms do.
+Magnolia suits travellers who like a late dinner. It also suits anyone using Tskaltubo as a cheaper base for Kutaisi and the caves. Its mid-range prices suit a road-trip budget.
 
 It is not a destination restaurant you cross the country for. It is a dependable, well-reviewed table in a town where options thin out after dark, and that is often the more useful thing to know.

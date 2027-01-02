@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: wellington-mount-victoria-lookout
-srcHash: '99729f3fce52'
+srcHash: '9e1174df2dc6'
 title: 'Mirador del monte Victoria: guía de viaje de Wellington (4.7★)'
 description: En lo alto de Lookout Road, en Hataitai (Wellington), el mirador del monte Victoria ofrece desde una única plataforma una vista de 360 grados sobre la ciudad, la bahía y la pista del aeropuerto. Con 4.7★ (6,450 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: En lo alto de Lookout Road, en Hataitai (Wellington), el mirador del monte Victoria (Mount Victoria Lookout) ofrece desde una única plataforma una vista de 360 grados sobre la ciudad, la bahía y la pista del aeropuerto. Cualquier día de la semana, los momentos más tranquilos son de 7am–8am y de 10pm–11pm. Los fines de semana conviene no llegar entre las 9am y las 10pm, cuando el aparcamiento se llena y apenas queda sitio junto a las barandillas.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el mirador del monte Victoria?
-    a: Las horas de mayor calma son de 7am–8am y de 10pm–11pm, tanto entre semana como en fin de semana. Conviene evitar los fines de semana de 9am a 10pm, cuando la cima y su pequeño aparcamiento registran más afluencia.
+    a: Las horas de mayor calma son de 7am–8am y de 10pm–11pm, tanto entre semana como en fin de semana. Conviene evitar los fines de semana de 9am a 10pm, cuando la cima y su aparcamiento registran más afluencia.
   - q: ¿Cómo se llega al mirador del monte Victoria sin coche?
     a: Puede subir a pie por los senderos del cinturón verde (Town Belt) desde Oriental Bay o desde el barrio de Mount Victoria; desde Courtenay Place se tarda unos 30–45 minutos. También puede consultar en el planificador de viajes de Metlink qué autobuses llegan a la zona, o bien subir en taxi y bajar caminando.
   - q: ¿Cuánto tiempo conviene dedicar al mirador?
@@ -43,7 +43,7 @@ Los seguidores de El Señor de los Anillos conocen bien este bosque. Aquí rodó
 
 ## Cómo subir
 
-Ir en coche es lo más sencillo, aunque no lo más relajado. Lookout Road es una carretera estrecha, empinada y llena de curvas, y el aparcamiento de la cima es pequeño. Estacione con cuidado, ya que peatones y ciclistas comparten la misma vía.
+Ir en coche es lo más sencillo, aunque no lo más relajado. Lookout Road es una carretera estrecha, empinada y llena de curvas que sube hasta un amplio aparcamiento en la cima. Estacione con cuidado, ya que peatones y ciclistas comparten la misma vía.
 
 Los autobuses de Metlink dan servicio a la zona del monte Victoria. Como los recorridos cambian, consulte el planificador de viajes de Metlink el mismo día para saber qué línea le deja más cerca. Otra buena opción para media jornada consiste en subir en taxi o en un vehículo con conductor y bajar después a pie por el bosque hasta Oriental Bay.
 

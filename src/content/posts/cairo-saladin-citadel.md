@@ -62,7 +62,7 @@ faq:
     a: On clear days the Giza pyramids are faintly visible from the western terrace beside the Muhammad Ali Mosque. Cairo's haze often hides them, so don't count on it.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## A fortress built to watch for Crusaders
 
@@ -78,7 +78,7 @@ The Mosque of Muhammad Ali is the building on every postcard. It was built betwe
 
 Inside, the scale is the point. Hundreds of glass lamps hang on long chains from the dome, and the carpeted floor stretches out with no pews or furniture to break it. Muhammad Ali himself is buried here, in a marble tomb behind a bronze grille to the right as you enter.
 
-Out in the arcaded courtyard, look up at the ornate clock tower. King Louis-Philippe of France sent it as a gift, after Egypt gave France the Luxor obelisk that now stands in the Place de la Concorde. It is famous for never having kept reliable time. Many Egyptians still bring up the trade with a wry smile.
+Out in the arcaded courtyard, look up at the ornate clock tower. King Louis-Philippe of France sent it as a gift, after Egypt gave France the Luxor obelisk that now stands in the Place de la Concorde. Many Egyptians still bring up the trade with a wry smile, since for decades the clock was famous for not working. It was repaired and restarted in 2021.
 
 ## Three mosques, three eras
 
@@ -114,7 +114,7 @@ The site opens every day at 8am, or at 9am in summer, and closes at 5pm. Last en
 - Cover your shoulders and knees. Women should bring a scarf for their hair, although loaners are sometimes handed out at the entrance.
 - Keep your voice low, and don't walk in front of anyone who is praying.
 
-**Tickets and guides.** Buy at the official ticket office only, where the current prices are posted, or check them online first. Men near the gate offering to be your guide are unofficial. A polite, firm "no, thank you" is enough.
+**Tickets and guides.** Buy at the official ticket office only, and carry a bank card, because the ticket window may not take cash. Current prices are posted there, or check them online first. Men near the gate offering to be your guide are unofficial. A polite, firm "no, thank you" is enough.
 
 **Bring:** a hat, water and sunscreen. Very little of the site is shaded.
 

@@ -75,12 +75,12 @@ faq:
   - q: How long should I spend at the plaza?
     a: 20–40 minutes is enough to walk the paths and take photos. Many visitors come back several times, because it's the central meeting point between Nazca Lines excursions.
   - q: How do I get from the plaza to the Nazca Lines?
-    a: Overflights leave from María Reiche Neuhaus Aerodrome just south of town, and the roadside Mirador is north of town on the Panamericana Sur. Take a taxi booked through your hotel, or use a tour pickup arranged from the centre.
+    a: Overflights leave from María Reiche Neuman Aerodrome just south of town, and the roadside Mirador is north of town on the Panamericana Sur. Take a taxi booked through your hotel, or use a tour pickup arranged from the centre.
   - q: What else is near the plaza?
     a: Museo Antonini, the Nasca culture museum, is within walking distance. The Cantalloc aqueducts and Chauchilla Cemetery are short drives out of town and are often combined on one tour.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## The square every trip to Nazca passes through
@@ -119,7 +119,7 @@ The square is open to the public around the clock, with no gate and no ticket. B
 
 Most Nazca trips are a shuffle between town and desert, and the plaza is where you start each leg. Nearby sights to plan around:
 
-- **María Reiche Neuhaus Aerodrome:** small-plane flights over the Nazca Lines leave from this airfield just south of town.
+- **María Reiche Neuman Aerodrome:** small-plane flights over the Nazca Lines leave from this airfield just south of town.
 - **Mirador on the Panamericana Sur:** the roadside observation tower north of town. It shows a few figures, including the Hands and the Tree, without flying.
 - **Cantalloc aqueducts:** the spiralling stone puquios built by the Nasca culture, a short drive from the centre.
 - **Chauchilla Cemetery:** the open-air burial site in the desert south of town, usually visited on a half-day tour.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pamukkale-hierapolis
-srcHash: 'e2f53aab3e49'
+srcHash: '434f0a7d9f06'
 title: 'Hierápolis: Guía de viaje de Pamukkale'
 description: 'Hierápolis se encuentra justo encima de las terrazas blancas de travertino de Pamukkale, en la provincia de Denizli, en el suroeste de Turquía, y está incluida en el mismo yacimiento arqueológico con entrada única: una sola entrada cubre ambos lugares.'
 quickAnswer: 'Hierápolis se encuentra justo encima de las terrazas blancas de travertino de Pamukkale, en la provincia de Denizli, en el suroeste de Turquía, y está incluida en el mismo yacimiento arqueológico con entrada única: una sola entrada cubre ambos lugares. Ve justo a la apertura (a las 6:30am de mayo a septiembre y a las 8am de octubre a abril) o, entre semana, en las últimas dos horas antes del atardecer, para evitar la avalancha de autobuses turísticos que llena las terrazas y la Piscina Antigua hacia el mediodía. Calcula entre tres y cuatro horas: una hora para las terrazas, una hora para el teatro y el Plutonium, y el resto para la necrópolis y el museo.'
@@ -40,7 +40,7 @@ La **Necrópolis**, que se extiende a lo largo del acceso norte, es uno de los c
 
 Como se trata de una meseta abierta y en gran parte sin sombra, el sol del mediodía, entre aproximadamente las 11am y las 3pm, resulta realmente duro en las terrazas, tanto por las multitudes como por el calor que irradia el travertino blanco. La primavera (abril-mayo) y principios de otoño (septiembre-octubre) ofrecen días cálidos sin el calor máximo del verano.
 
-Si tienes decidido ir en verano, organiza tu visita en torno a la hora de apertura o a las últimas horas antes del cierre, cuando la luz es más suave y la mayoría de los grupos turísticos ya han pasado. De mayo a septiembre, las puertas abren a las 6:30am y cierran a las 9pm.
+Si tienes decidido ir en verano, organiza tu visita en torno a la hora de apertura o a las últimas horas antes del cierre, cuando la luz es más suave y la mayoría de los grupos turísticos ya han pasado. De mayo a septiembre, la puerta sur abre a las 6:30am y el yacimiento cierra a las 9pm. La puerta norte abre más tarde: a las 8am en el horario de 2025.
 
 De octubre a abril, el yacimiento abre de 8am a 6pm y la taquilla cierra a las 5pm. En invierno hay poca gente, y las terrazas con una ligera capa de nieve ofrecen una vista realmente distinta, aunque el agua puede estar más fría.
 

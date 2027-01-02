@@ -63,7 +63,7 @@ faq:
     a: Borjomi Central Park and its mineral spring, the open-air sulphur pools at the far end of the park, the cable car up to the plateau, and Likani palace just west of town. Borjomi-Kharagauli National Park is good for a full day of hiking.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A grill stop in a mineral-water town
@@ -119,7 +119,7 @@ Give the park and pools half a day, then eat. Or eat first and take the cable ca
 
 Most people arrive from Tbilisi. Marshrutkas (shared minibuses) leave from Didube bus station and take roughly two and a half to three hours. A slower train also runs on the same route. If you're driving yourself, follow the main east–west highway and turn south into the gorge at Khashuri.
 
-From the west, Borjomi is a natural stop between Kutaisi and Akhaltsikhe. That makes it an easy lunch break on the way to Vardzia, the cave monastery further south. In winter, the narrow-gauge train to the ski resort of Bakuriani also starts in Borjomi, so a meal here can bookend a ski day.
+From the west, Borjomi is a natural stop between Kutaisi and Akhaltsikhe. That makes it an easy lunch break on the way to Vardzia, the cave monastery further south. Borjomi is also where the narrow-gauge train to the ski resort of Bakuriani starts.
 
 ## Is it worth the detour?
 

@@ -77,10 +77,10 @@ faq:
   - q: How long should I plan to stay?
     a: Most visitors spend about 1.5–2 hours for a full dinner with drinks, though the relaxed lounge setting makes it easy to linger longer.
   - q: What's nearby to combine with a visit?
-    a: Duong Dong's harbor and the Dinh Cau shrine on the rocks are a few minutes away by car or scooter. The night market on Bach Dang Street lost its lease in early 2026 and its stalls have been moving, so ask at your hotel before you plan around it.
+    a: 'Duong Dong''s harbor and the Dinh Cau shrine on the rocks are a few minutes away by car or scooter. The night market on Bach Dang Street lost its lease: a temporary extension ran out on 28 February 2026, and officials said they were looking for new sites, so ask at your hotel before you plan around it.'
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go

@@ -17,14 +17,11 @@ heroImage:
 place:
   id: ChIJ-4ICd2f59D4R9_ourQdM1tI
   name: Steki
-  address: >-
-    Umbrella Beach - Al Faseel Rd(E99) - Al Faseel - Fujairah - United Arab
-    Emirates
+  address: Umbrella Beach - Al Faseel Rd(E99) - Al Faseel - Fujairah - United Arab Emirates
   rating: 4.8
   userRatingsTotal: 730
   priceLevel: 2
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=15192413988834966263&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=15192413988834966263&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 25.1463942
   lng: 56.3557086
@@ -56,13 +53,14 @@ place:
     venueId: ven_4974314d645172756f5f3952344439356632644349342d4a496843
   phone: +971 9 222 2882
   openingHours:
-    - 'Monday: 9:00 AM – 12:00 AM'
-    - 'Tuesday: 9:00 AM – 12:00 AM'
-    - 'Wednesday: 9:00 AM – 12:00 AM'
-    - 'Thursday: 9:00 AM – 12:00 AM'
-    - 'Friday: 9:00 AM – 1:00 AM'
-    - 'Saturday: 9:00 AM – 1:00 AM'
-    - 'Sunday: 9:00 AM – 12:00 AM'
+    - 'Monday: 9:00 AM – 12:00 AM'
+    - 'Tuesday: 9:00 AM – 12:00 AM'
+    - 'Wednesday: 9:00 AM – 12:00 AM'
+    - 'Thursday: 9:00 AM – 12:00 AM'
+    - 'Friday: 9:00 AM – 12:00 AM'
+    - 'Saturday: 9:00 AM – 12:00 AM'
+    - 'Sunday: 9:00 AM – 12:00 AM'
+  hoursSource: https://steki.ae/
 tags:
   - fujairah
   - local restaurant

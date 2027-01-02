@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: luxor-valley-of-the-kings
-srcHash: '3b6e1dd0948c'
+srcHash: 'd1f41a129f1b'
 title: 'Valle de los Reyes: guía de viaje de Luxor (4.8★)'
 description: En la orilla occidental de Luxor, bajo la cumbre piramidal de al-Qurn, se abre el Valle de los Reyes, un uadi de piedra caliza donde se han hallado más de 60 tumbas, entre ellas la de Tutankamón. Abre a las 6am y la última entrada es a las 5pm en verano y a las 4pm en invierno. Con una valoración de 4.8★ (23,784 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En la orilla occidental de Luxor, bajo la cumbre piramidal de al-Qurn, se abre el Valle de los Reyes, un uadi de piedra caliza donde se han hallado más de 60 tumbas, entre ellas la de Tutankamón. Abre a las 6am y la última entrada es a las 5pm en verano y a las 4pm en invierno. Suele haber más calma a partir de las 3pm entre semana y de las 2pm los fines de semana, mientras que las mañanas del fin de semana, de 7am a 12pm, son las de mayor afluencia.
@@ -55,7 +55,7 @@ Suele haber más calma a partir de las 3pm entre semana y de las 2pm los fines d
 
 ## Normas en la entrada y en los corredores
 
-Las entradas, incluidas las de las tumbas adicionales, se compran en el centro de visitantes. Los precios figuran en las taquillas y en la web oficial. Como los datáfonos no siempre funcionan, lleve libras egipcias por si acaso. En el interior hay una gran maqueta del valle muy útil para localizar las tumbas abiertas.
+Las entradas, incluidas las de las tumbas adicionales, se compran en el centro de visitantes. Los precios figuran en las taquillas y en la web oficial. La web oficial de venta de entradas indica que las taquillas presenciales admiten Visa y Mastercard, así que lleve una de las dos; muchos monumentos de Egipto han pasado al pago con tarjeta. En el interior hay una gran maqueta del valle muy útil para localizar las tumbas abiertas.
 
 Desde el centro de visitantes, un pequeño tren eléctrico sube hasta la zona de las tumbas. Merece la pena usarlo: el trayecto a pie es corto, pero no ofrece ninguna protección del sol. Otros aspectos que conviene saber:
 

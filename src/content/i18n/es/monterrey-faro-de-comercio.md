@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: monterrey-faro-de-comercio
-srcHash: 'a5a31bcae6db'
+srcHash: '902f381431ad'
 title: 'Faro del Comercio: guía de viaje de Monterrey (4.3★)'
 description: 'Esbelto monumento de concreto anaranjado, el Faro del Comercio se alza en la Macroplaza, en el límite occidental del Barrio Antiguo, en pleno centro de Monterrey. 4.3★ (123 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En la Macroplaza, en el límite occidental del Barrio Antiguo y en pleno centro de Monterrey, se alza el Faro del Comercio, un esbelto monumento de concreto anaranjado. Lo diseñó Luis Barragán en 1984 y se concibió para lanzar rayos láser sobre la ciudad por la noche. Como es una escultura al aire libre, puede acercarse a ella a cualquier hora. Bastan de 15 a 30 minutos para verla, así que conviene combinarla con la Catedral y con una velada en el Barrio Antiguo.
+quickAnswer: En la Macroplaza, en el límite occidental del Barrio Antiguo y en pleno centro de Monterrey, se alza el Faro del Comercio, un esbelto monumento de concreto anaranjado. Se construyó en 1983 y 1984 según un diseño de Luis Barragán y está concebido para lanzar rayos láser sobre la ciudad por la noche. Como es una escultura al aire libre, puede acercarse a ella a cualquier hora. Bastan de 15 a 30 minutos para verla, así que conviene combinarla con la Catedral y con una velada en el Barrio Antiguo.
 faq:
   - q: ¿Dónde se encuentra exactamente el Faro del Comercio en Monterrey?
     a: Se alza en la Macroplaza, frente a la Catedral Metropolitana de Monterrey, en el límite occidental del Barrio Antiguo, dentro del Centro. La parada más cercana es la estación Zaragoza, de la Línea 2 del Metro.

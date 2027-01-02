@@ -47,7 +47,7 @@ faq:
     a: Ask the host what time you can check in. Message the host through your booking platform with your arrival time, especially if you're coming by marshrutka, since there may be no 24-hour desk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## What you're actually booking
@@ -112,7 +112,7 @@ Staying a second night pays off, because the best of Borjomi is outside the cent
 
 **Likani**, just west of Borjomi, is home to the Romanov family's former summer palace. It's a turreted stone building beside the river, and you can usually only view it from outside. On the way, look for the Firuza house, the blue-trimmed wooden house built for a Persian consul and one of the town's most photographed buildings.
 
-**The Kukushka** is a narrow-gauge train that climbs slowly from Borjomi to the ski resort of Bakuriani. It crosses an Eiffel-era iron bridge and winds through forest. The ride is about the journey, not the speed. Check the current timetable at the station, since services run only a few times a day.
+**The Kukushka** is a narrow-gauge train that climbs slowly from Borjomi to the ski resort of Bakuriani. It crosses an Eiffel-era iron bridge and winds through forest. The ride is about the journey, not the speed. One train a day runs each way, leaving Borjomi at 11:00 and returning from Bakuriani at 14:30, so check the timetable before you go.
 
 ## When to come
 
@@ -121,6 +121,6 @@ Each season gives you something different:
 - **May–June:** green slopes and comfortable walking weather.
 - **September–October:** the gorge's mixed forest turns gold.
 - **Summer:** the town is liveliest, with weekend visitors from Tbilisi.
-- **Winter:** quieter and colder, with snow on the hills. Bakuriani's slopes are a short ride up the Kukushka line.
+- **Winter:** quieter and colder, with snow on the hills. Bakuriani's slopes are about two and a half hours up the Kukushka line.
 
 Plan two nights to cover the park, the sulphur pools and one trip out of town without rushing.

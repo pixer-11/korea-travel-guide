@@ -26,7 +26,7 @@ place:
 tags:
   - koh chang
   - top attraction
-quickAnswer: Kai Bae Beach sits on Koh Chang's west coast, a long curve of pale sand split by rocky outcrops into three distinct stretches. It's quieter and more residential than Klong Prao or White Sand Beach, with shallow water good for swimming and a strip of beachfront seafood shacks. Go at sunrise or late afternoon for the best light and fewest crowds. It's a public beach, so there are no opening hours to plan around.
+quickAnswer: Kai Bae Beach sits on Koh Chang's west coast, a long curve of pale sand split by rocky outcrops into three distinct stretches. It's quieter and more residential than Klong Prao or White Sand Beach, with a strip of beachfront seafood shacks. Swimming is easiest when the tide is in. Go at sunrise or late afternoon for the best light and fewest crowds. It's a public beach, so there are no opening hours to plan around.
 faq:
   - q: What are the opening hours for Kai Bae Beach?
     a: It's a public beach with no gate, so there are no opening hours. The seafood restaurants on the sand carry on into the evening, which makes sunset an easy time to come.
@@ -35,12 +35,12 @@ faq:
   - q: When is the quietest time to visit Kai Bae Beach?
     a: Early morning and late afternoon after 4pm are both far calmer than midday, especially in high season (November–March).
   - q: Is Kai Bae Beach good for swimming?
-    a: Yes, the northern cove near the resort cluster has a gentle, gradually sloping seafloor that's calm for swimming most of the year.
+    a: Yes, though it is easiest when the tide is in. In front of the central resorts the beach is short and narrow, with quite a lot of stones at low tide. The southern end has a better beach.
   - q: What else is near Kai Bae Beach?
     a: Klong Prao Beach is just north and makes an easy half-day add-on, while White Sand Beach further north has the island's main restaurant and nightlife scene.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 heroImage:
   url: >-
     https://fastly.4sqi.net/img/general/original/17233031_h2ZgcvX8HEiQKPJjVJruKTYm4br11ird1ZWf3I1hVHY.jpg
@@ -71,9 +71,9 @@ There's no train or public bus network on the island, so plan around these three
 
 ## What to see and do
 
-The swimming here is genuinely good. The seafloor slopes gently and the water stays calm for long stretches, especially in the northern cove near the main cluster of resorts.
+Swimming is easiest when the tide is in. In front of the central resorts the beach is short and narrow, with stones at low tide, so head towards the southern end for better sand.
 
-Snorkeling gear rents cheaply from stalls right on the sand, though the better reef is a short longtail ride out toward Koh Yuak and Koh Rang, not directly offshore. Kayaks are easy to rent by the hour if you want to explore the rocky points yourself.
+Snorkeling gear rents cheaply from stalls right on the sand, though the better reef is not directly off the beach. Koh Yuak is a short ride out, while Koh Rang is much farther away and makes a full day boat trip. Kayaks are easy to rent by the hour if you want to explore the rocky points yourself.
 
 At low tide, wander the exposed rock shelves toward the southern end for small crabs, tide pools and a good view back across the bay. Come evening, the beachfront restaurants fire up charcoal grills for fresh-caught snapper, squid, and prawns, plastic tables spilling almost to the waterline.
 

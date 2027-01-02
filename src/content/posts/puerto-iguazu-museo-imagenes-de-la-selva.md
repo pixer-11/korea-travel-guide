@@ -1,6 +1,6 @@
 ---
 title: "Museo Imágenes de la Selva: Puerto Iguazu Travel Guide"
-description: "Museo Imágenes de la Selva is a small, little-reviewed museum in Puerto Iguazú, Argentina, built around the Misiones rainforest that surrounds the town."
+description: Museo Imágenes de la Selva is a small museum in Puerto Iguazú, Argentina, showing wood carvings by Rodolfo Allou inspired by the Misiones rainforest.
 country: "Argentina"
 region: "Puerto Iguazu"
 category: "attraction"
@@ -20,48 +20,41 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Museo_Im%C3%A1genes_de_la_Selva_de_Rodolfo_Allou,_visto_desde_Ruta_Nacional_12_(Puerto_Iguaz%C3%BA,_Misiones,_Argentina).jpg"
 place:
-  id: "ChIJAfmjrBuT9pQRzJ3ZKLcZz1M"
-  name: "Museo Imágenes de la Selva"
-  address: "N3370 Puerto Iguazú, Misiones Province, Argentina"
+  id: ChIJAfmjrBuT9pQRzJ3ZKLcZz1M
+  name: Museo Imágenes de la Selva
+  address: N3370 Puerto Iguazú, Misiones Province, Argentina
   rating: 4.5
   userRatingsTotal: 51
-  googleMapsUrl: "https://maps.google.com/?cid=6039073899782184396&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=6039073899782184396&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: -25.6255942
   lng: -54.5479208
-  openingHours:
-    - "Monday: 9:00 AM – 5:00 PM"
-    - "Tuesday: 9:00 AM – 5:00 PM"
-    - "Wednesday: 9:00 AM – 5:00 PM"
-    - "Thursday: 9:00 AM – 5:00 PM"
-    - "Friday: 9:00 AM – 5:00 PM"
-    - "Saturday: 9:00 AM – 5:00 PM"
-    - "Sunday: 9:00 AM – 5:00 PM"
+  hoursOmitted: Published hours differ, see the guide
 tags:
   - "puerto iguazu"
   - "museum"
-quickAnswer: Museo Imágenes de la Selva is a small, little-reviewed museum in Puerto Iguazú, Argentina, built around the Misiones rainforest that surrounds the town. It opens 9am–5pm every day of the week. Plan it as a short stop on a day when you aren't spending the whole day at Iguazú Falls.
+quickAnswer: Museo Imágenes de la Selva is a small museum in Puerto Iguazú, Argentina, showing wood carvings by Rodolfo Allou inspired by the Misiones rainforest. Published opening hours differ, so check them before you go. Plan it as a short stop on a day when you aren't spending the whole day at Iguazú Falls.
 faq:
   - q: What are the opening hours of Museo Imágenes de la Selva?
-    a: It opens 9am–5pm Monday to Sunday. Small museums can change their hours around holidays, so check the current schedule before you go.
+    a: Published reports give different hours, and they can vary by day of the week. Confirm the schedule before you go, especially around holidays.
   - q: How long should I spend there?
     a: Plan on about an hour. That's short enough to fit around a half-day at Iguazú Falls or on your arrival or departure day.
   - q: Is it busy?
     a: No. It gets far fewer visitors than Iguazú National Park, so it's usually a calm stop compared with the falls walkways.
   - q: How do I get there from central Puerto Iguazú?
-    a: Pin the location on a map app first, since the official address only gives the town. Then take a remis (local taxi) or an app car from the centre.
+    a: It is at Km 5, at the entrance to the Santuario Santa María del Iguazú. Then take a remis (local taxi) or an app car from the centre.
   - q: What else is nearby?
     a: 'Hito Tres Fronteras is a good next stop: it''s the viewpoint where Argentina, Brazil and Paraguay meet. Güirá Oga wildlife rescue centre and La Aripuca are both on Ruta 12, on the way towards the national park.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
-## A quieter hour beside the falls
+## A quieter hour away from the falls
 
 The museum's name means "Images of the Jungle." That jungle is the Selva Paranaense, the Atlantic Forest of Misiones province. It presses right up against Puerto Iguazú, and most visitors only see it through a bus window on the way to the waterfalls.
 
-Not many people come here. The museum has collected only a modest number of reviews, though they rate it highly, so you are unlikely to share it with a tour group. That makes it a useful counterweight to Iguazú National Park, where the walkways fill up by mid-morning.
+Inside are carvings of animals, people and religious figures by Rodolfo Allou, the town's first dentist. The collection makes a useful counterweight to Iguazú National Park, where the walkways fill up by mid-morning.
 
 Check what is currently on show before you go. Then come with time to look properly.
 
@@ -72,7 +65,7 @@ Timing matters more than distance. Puerto Iguazú is compact, and the national p
 Good slots for the museum:
 
 - **Arrival or departure day**, when a full park visit doesn't fit.
-- **The afternoon after a morning at the falls**. It's open until 5pm, so aim to arrive by mid-afternoon.
+- **The afternoon after a morning at the falls**. Confirm the closing time first, and aim to arrive by early afternoon.
 - **A rainy day**, when the park's open trails are less appealing.
 
 Pair it with other stops on the town side of the river:
@@ -88,11 +81,11 @@ Small regional museums in Argentina run on modest staff and simple systems, so a
 - **Carry Argentine pesos in cash.** Card machines aren't a given at small venues, and Brazilian reais or dollars may not be accepted. Fees and any donations are posted on site, so check there rather than relying on figures from elsewhere.
 - **Greet staff with "Buen día"** as you walk in. Ask "¿Se puede sacar fotos?" before raising a camera, because photo rules vary by collection.
 - **Ask questions.** Staff in places like this often know the forest personally and will explain pieces if you show interest. Basic Spanish goes further than English here.
-- **Don't arrive near closing.** Showing up at 4:45pm for a 5pm close leaves you no time. Hours can also change around holidays, so confirm the current schedule first.
+- **Don't arrive near closing.** Showing up just before closing leaves you no time. Hours can also change around holidays, so confirm the current schedule first.
 
 ## Getting there from town
 
-The address is simply listed as Puerto Iguazú, Misiones, so pin the exact location on a map app before you set out.
+The museum is at Km 5, at the entrance to the Santuario Santa María del Iguazú.
 
 Remises (local radio taxis) and app cars are the easiest option from the centre. Agree on the fare or check the meter before you leave. The red laterite soil of Misiones turns roadsides to mud after rain, so if you plan to walk any distance, wear shoes you don't mind staining.
 

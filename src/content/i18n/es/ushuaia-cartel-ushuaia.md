@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: ushuaia-cartel-ushuaia
-srcHash: '344aa30ad3a8'
+srcHash: '0b0369020db6'
 title: 'Cartel de Ushuaia: guía de viaje (4.8★)'
 description: El Cartel de Ushuaia es un letrero al aire libre con el nombre de la ciudad, situado en la calle Luis Pedro Fique de Ushuaia (Tierra del Fuego), y la parada obligada para la foto del «fin del mundo». Tiene una valoración de 4.8★ (3,709 reseñas). Aquí encontrará qué opinan los visitantes, el horario y algunos consejos.
 quickAnswer: En la calle Luis Pedro Fique de Ushuaia (Tierra del Fuego) se alza el Cartel de Ushuaia, un letrero al aire libre que forma con grandes letras el nombre de la ciudad y que se ha convertido en la parada clásica para la foto del «fin del mundo». Puede visitarlo a cualquier hora y ponerse delante del cartel no cuesta nada. Como suele haber que esperar un poco a que las letras queden libres, conviene reservarle entre 15 y 20 minutos y aprovechar para pasear junto a la bahía.
 faq:
   - q: ¿Dónde se encuentra exactamente el Cartel de Ushuaia?
-    a: Está en la calle Luis Pedro Fique, en Ushuaia. La mayoría de los visitantes llegan bajando a pie desde la avenida San Martín hacia la bahía. Muy cerca, en la costanera, se encuentran el Muelle Turístico y el Museo Marítimo y del Presidio.
+    a: Está en la calle Luis Pedro Fique, en Ushuaia. La mayoría de los visitantes llegan bajando a pie desde la avenida San Martín hacia la bahía. Muy cerca, en la costanera, se encuentra el Muelle Turístico.
   - q: ¿Cuál es el mejor momento para fotografiar el cartel?
     a: Como es un letrero al aire libre, puede visitarlo a cualquier hora. Las tardes de verano ofrecen una luz larga que se prolonga hasta muy tarde. A primera hora de la mañana suele haber menos gente que cuando llegan los pasajeros de los cruceros y salen las excursiones. Si al pasar ve las montañas despejadas, haga la foto enseguida, porque el tiempo cambia muy rápido.
   - q: ¿Cuánto tiempo conviene dedicarle?
@@ -15,7 +15,7 @@ faq:
   - q: ¿Suele haber mucha gente?
     a: Es una de las paradas fotográficas más famosas de Ushuaia, así que encontrará a otros visitantes, sobre todo cuando hay barcos en el puerto. La gente se turna de forma espontánea y es frecuente que unos fotografíen a otros.
   - q: ¿Qué más hay cerca?
-    a: En la costa están el Muelle Turístico, punto de salida de las excursiones en barco por el canal Beagle, y el Museo Marítimo y del Presidio. Para comer y hacer compras, suba a la avenida San Martín. El Parque Nacional Tierra del Fuego y el Tren del Fin del Mundo quedan al oeste de la ciudad y requieren otra media jornada.
+    a: En la costa está el Muelle Turístico, punto de salida de las excursiones en barco por el canal Beagle. El Museo Marítimo y del Presidio está en la calle Yaganes. Para comer y hacer compras, suba a la avenida San Martín. El Parque Nacional Tierra del Fuego y el Tren del Fin del Mundo quedan al oeste de la ciudad y requieren otra media jornada.
 ---
 
 ## La prueba de que llegó al sur
@@ -31,7 +31,7 @@ Está en la calle Luis Pedro Fique. Desde el centro, la mayoría de los visitant
 Puntos de referencia cercanos:
 
 - **Muelle Turístico**: de aquí salen las excursiones en barco por el canal Beagle y hasta el faro Les Eclaireurs
-- **Museo Marítimo y del Presidio**: la antigua cárcel, hoy convertida en museo, queda a un corto paseo hacia el este por la costa
+- **Museo Marítimo y del Presidio**: la antigua cárcel, hoy convertida en museo, está al este del muelle, en la calle Yaganes
 - **Avenida Maipú**: la avenida costanera, ideal para caminar después por terreno llano
 
 Desde el Aeropuerto Internacional Malvinas Argentinas, el trayecto en taxi hasta la ciudad es breve. El Parque Nacional Tierra del Fuego y el Tren del Fin del Mundo se encuentran al oeste de la ciudad, por lo que es mejor dedicarles otra media jornada.

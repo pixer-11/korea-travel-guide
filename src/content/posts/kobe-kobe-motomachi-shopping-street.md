@@ -43,19 +43,19 @@ tags:
   - "old quarter"
 quickAnswer: "Kobe Motomachi Shopping Street is a long covered arcade in Kobe's Chuo Ward, running west from Motomachi Station (JR and Hanshin) toward Kobe Station, with Nankinmachi Chinatown just a block south. The street itself is open around the clock, but each shop keeps its own hours, so plan a daytime walk of 1–2 hours and pair it with Chinatown or the harbour."
 faq:
-  - q: "How do I get to Kobe Motomachi Shopping Street?"
-    a: "Take the JR Kobe Line or Hanshin Main Line to Motomachi Station and walk one block south to reach the east end. Kyukyoryuchi-Daimarumae and Minato Motomachi on the Kaigan Line subway also serve the street, and Kobe Station is near the west end."
-  - q: "Is the street open at night?"
-    a: "The arcade itself is a public street and open 24 hours. Shops and restaurants keep their own hours, though, and most close in the evening, so visit in the daytime if you want to shop."
-  - q: "How long should I spend there?"
-    a: "Walking the whole length without stopping takes about 20–30 minutes. Allow one to two hours if you want to browse, stop for coffee and pick up sweets."
-  - q: "What is nearby?"
-    a: "Nankinmachi (Chinatown) is directly south of the eastern blocks. Meriken Park and Kobe Port Tower are further south on the waterfront, the Former Foreign Settlement and Sannomiya are to the east, and Harborland is near the west end."
-  - q: "Can I shop tax-free?"
-    a: "Many larger shops and pharmacies on the street offer tax-free purchases for visitors. Bring your physical passport to the till."
+  - q: How do I get to Kobe Motomachi Shopping Street?
+    a: Take the JR Kobe Line or Hanshin Main Line to Motomachi Station and walk one block south to reach the east end. Kyukyoryuchi-Daimarumae and Minato Motomachi on the Kaigan Line subway also serve the street, and Kobe Station is near the west end.
+  - q: Is the street open at night?
+    a: The arcade itself is a public street and open 24 hours. Shops and restaurants keep their own hours, though, and most close in the evening, so visit in the daytime if you want to shop.
+  - q: How long should I spend there?
+    a: Walking the whole length without stopping takes about 20–30 minutes. Allow one to two hours if you want to browse, stop for coffee and pick up sweets.
+  - q: What is nearby?
+    a: Nankinmachi (Chinatown) is directly south of the eastern blocks. Meriken Park and Kobe Port Tower are further south on the waterfront, the Former Foreign Settlement and Sannomiya are to the east, and Harborland is near the west end.
+  - q: Can I shop tax-free?
+    a: Many larger shops and pharmacies on the street offer tax-free shopping for visitors. You pay the price with tax, then get the tax back after a customs check when you leave Japan. Bring your physical passport to the till.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A roof over twelve blocks
@@ -96,7 +96,7 @@ Bakeries and coffee shops show up regularly along the arcade. That fits Kobe's l
 The arcade is a working shopping street, so a few habits make the walk smoother.
 
 - **Eating while walking:** this is generally frowned upon in Japan. If you buy a snack from a counter, eat it beside the shop.
-- **Tax-free shopping:** many larger shops and pharmacies offer it at the till for visitors. Carry your physical passport, because a photo won't do.
+- **Tax-free shopping:** many larger shops and pharmacies offer it to visitors. You pay with tax at the till and get the tax back after a customs check when you leave Japan. Carry your physical passport, because a photo won't do.
 - **Payment:** cards and IC transit cards such as ICOCA work in many shops. Some small family-run stores and older counters still prefer cash.
 - **Bicycles:** locals ride through the arcade, and signs often ask riders to walk their bikes. Keep left and leave room when you stop to look at a window.
 - **Bags:** shop assistants often wrap purchases carefully. A quick "fukuro wa daijōbu desu" (no bag needed) is understood if you'd rather skip the packaging.

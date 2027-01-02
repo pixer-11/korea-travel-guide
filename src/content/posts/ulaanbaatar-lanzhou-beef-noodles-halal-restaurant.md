@@ -5,11 +5,6 @@ country: Mongolia
 region: Ulaanbaatar
 category: restaurant
 pubDate: '2026-10-14T13:02:11.439Z'
-gallery:
-  - url: https://upload.wikimedia.org/wikipedia/commons/b/b5/Lanzhou_Beef_Noodles_%28Seoul_Business_Center%29.jpg
-    credit: 'Photo: Chongkian / Wikimedia Commons (CC BY-SA 4.0)'
-    license: wikimedia
-    source: https://commons.wikimedia.org/wiki/File:Lanzhou_Beef_Noodles_(Seoul_Business_Center).jpg
 place:
   id: ChIJL8Z6WQCTll0RSYpY8KfTkDQ
   name: Lanzhou Beef Noodles (Halal restaurant)

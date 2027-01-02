@@ -1,6 +1,6 @@
 ---
 title: "Marina El Gouna: Hurghada Travel Guide (4.7★)"
-description: Marina El Gouna is the yacht harbour of El Gouna, the lagoon resort town on the Red Sea coast north of Hurghada, and the town's main place to eat, stroll and board boat trips. 4.7★ (1,544 reviews). What visitors say, hours, and tips.
+description: Marina El Gouna is a yacht harbour in El Gouna, the lagoon resort town on the Red Sea coast north of Hurghada, and a popular place to eat, stroll and board boat trips. 4.7★ (1,544 reviews). What visitors say, hours, and tips.
 country: "Egypt"
 region: "Hurghada"
 category: "attraction"
@@ -37,7 +37,7 @@ place:
 tags:
   - "hurghada"
   - "top attraction"
-quickAnswer: "Marina El Gouna is the yacht harbour of El Gouna, the lagoon resort town on the Red Sea coast north of Hurghada, and the town's main place to eat, stroll and board boat trips. Plan on an evening of two to three hours. Come before sunset so you can walk the quay in daylight and then stay on for dinner beside the moored boats."
+quickAnswer: Marina El Gouna is a yacht harbour in El Gouna, the lagoon resort town on the Red Sea coast north of Hurghada, and a popular place to eat, stroll and board boat trips. Plan on an evening of two to three hours. Come before sunset so you can walk the quay in daylight and then stay on for dinner beside the moored boats.
 faq:
   - q: How far is Marina El Gouna from Hurghada?
     a: El Gouna is roughly 20–25 km north of Hurghada along the coastal highway, usually around half an hour by taxi. It's a similar distance from Hurghada International Airport.
@@ -51,14 +51,14 @@ faq:
     a: Downtown El Gouna (Kafr El Gouna) is a few minutes away by tuk-tuk or shuttle. Boat trips to the offshore reefs for snorkelling and diving leave from the marina itself.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A harbour built into the lagoons
 
 Hulls and masts fill the view in every direction. Marina El Gouna sits at the edge of El Gouna, a planned resort town on the Red Sea coast. It is built around a web of man-made lagoons, a short drive north of central Hurghada.
 
-The marina is a ring of sheltered water lined with berths. Sailing yachts and motor cruisers tie up stern-first along pale stone quays. Behind them runs a continuous strip of restaurants, cafés and bars with tables pushed out toward the water. The low buildings are painted in the warm sand and ochre tones used across the whole town.
+The marina is a ring of sheltered water lined with berths. El Gouna has more than one, including Abu Tig, Fanadir and Abydos, so give your driver the name. Sailing yachts and motor cruisers tie up stern-first along pale stone quays. Behind them runs a continuous strip of restaurants, cafés and bars with tables pushed out toward the water. The low buildings are painted in the warm sand and ochre tones used across the whole town.
 
 This place is well known, not a secret. The reviews are consistently strong, and for many visitors staying in Hurghada it is the reason to make the trip north at all.
 

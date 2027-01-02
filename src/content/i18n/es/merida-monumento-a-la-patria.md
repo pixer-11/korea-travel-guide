@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: merida-monumento-a-la-patria
-srcHash: '963bd00d9c6d'
+srcHash: 'ed86c7caa34e'
 title: 'Monumento a la Patria: guía de viaje de Mérida (4.8★)'
 description: 'En una glorieta del Paseo de Montejo, en el Centro de Mérida, se alza el Monumento a la Patria, homenaje en piedra tallada a la historia de México obra del escultor colombiano Rómulo Rozo. 4.8★ (12,997 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En una glorieta del Paseo de Montejo, en el Centro de Mérida, se alza el Monumento a la Patria, un homenaje en piedra tallada a la historia de México que firmó el escultor colombiano Rómulo Rozo. No tiene reja y permanece abierto las 24 horas. Al anochecer se ilumina, así que conviene visitarlo por la tarde-noche o a primera hora de la mañana, cuando hace menos calor, y dedicarle entre 20 y 40 minutos.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre 20 y 40 minutos para rodearlo por completo y observar los paneles tallados. Si además piensa recorrer el Paseo de Montejo hasta el Palacio Cantón, reserve más tiempo.
   - q: ¿Qué representa en realidad el monumento?
-    a: El artista colombiano Rómulo Rozo lo talló en un estilo de inspiración maya como homenaje a la historia de México. Cientos de figuras abarcan desde la época prehispánica hasta el México moderno. En la cara frontal destaca el águila nacional y, en la posterior, la ceiba sagrada.
+    a: El artista colombiano Rómulo Rozo lo talló en un estilo de inspiración maya como homenaje a la historia de México. Cientos de figuras abarcan desde la época prehispánica hasta el México moderno. Busque la figura de una mujer indígena y, detrás de ella, en el lado norte, el águila nacional y la ceiba sagrada.
   - q: ¿Es buena parada para ir con niños o en bicicleta?
     a: Sí, aunque conviene llevar a los niños de la mano al cruzar, porque los coches circulan alrededor de la isleta. Los domingos por la mañana, la Biciruta cierra al tráfico parte del Paseo de Montejo, lo que facilita mucho llegar en bicicleta o a pie. Antes de ir, consulte el recorrido vigente.
 ---
@@ -30,8 +30,8 @@ En lugar de fotografiarlo desde un solo lado, conviene rodearlo por completo. Ci
 
 Durante el recorrido, vale la pena fijarse en estos detalles:
 
-- **El águila nacional**, en la cara frontal. Es el emblema del escudo de México, un águila posada sobre un nopal, labrada con el mismo estilo de inspiración maya.
-- **La ceiba**, en la cara posterior. Para los mayas era un árbol sagrado que unía el inframundo, la tierra y el cielo.
+- **El águila nacional**, en el lado norte, detrás de la figura de una mujer indígena. Es el emblema del escudo de México, un águila posada sobre un nopal, labrada con el mismo estilo de inspiración maya.
+- **La ceiba**, detrás del águila. Para los mayas era un árbol sagrado que unía el inframundo, la tierra y el cielo.
 - **El agua** de la base, que suaviza las líneas duras de la piedra y refleja la luz por la noche.
 - **Los rostros de perfil** a lo largo de los muros curvos. Muchos muestran la frente inclinada y los pesados ornamentos propios del arte maya clásico.
 

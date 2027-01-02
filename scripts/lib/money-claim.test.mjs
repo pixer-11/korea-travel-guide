@@ -231,3 +231,14 @@ test('낱말로 적은 금액은 `all` 에서만, 무게와 동사 won 은 빼�
   }
   for (const s of ['Buy a pound of mangoes.', 'A slice of pound cake.', 'The two won gold.', 'One dong in the bell tower.', 'A few people.']) assert.equal(all(s).length, 0, s);
 });
+
+// 01-02: 타임스스퀘어 공의 무게 "It weighs 12,350 pounds" 가 금액으로 읽혀, 발행 때마다 경고가
+// 나가고 지울 가격도 없는 글이 수리 모델로 보내졌다. 무게 예외가 validate-content 에만 걸려 있었다.
+test('a weight in pounds is not a price, while a bare pound amount still is', () => {
+  for (const s of ['It weighs 12,350 pounds.', 'The bell has a weight of 18,000 pounds.', 'Bags may weigh up to 50 pounds.']) {
+    assert.deepEqual(moneyClaims(s), [], s);
+  }
+  for (const s of ['700 pounds at the gate', 'about 700 Egyptian pounds', 'Your bag is weighed at the door. Entry is 700 pounds.']) {
+    assert.equal(moneyClaims(s).length, 1, s);
+  }
+});

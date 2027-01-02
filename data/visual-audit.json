@@ -5519,11 +5519,23 @@
   "reason": "publish gate: Shows hillside cave entrance, representative of Cave Hill Park",
   "at": "2026-10-10T07:42:43.575Z"
  },
+ "belfast-peace-wall-belfast\u0001https://upload.wikimedia.org/wikipedia/commons/1/15/The_Alexandra_Park_peace_wall%2C_Belfast_-_panoramio_%282%29.jpg": {
+  "slug": "belfast-peace-wall-belfast",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: the peace wall in Alexandra Park in north Belfast, not the one on Cupar Way",
+  "at": "2027-01-02T09:06:19.902Z"
+ },
  "belfast-peace-wall-belfast\u0001https://upload.wikimedia.org/wikipedia/commons/a/ad/The_Alexandra_Park_peace_wall%2C_Belfast_-_panoramio.jpg": {
   "slug": "belfast-peace-wall-belfast",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: the peace wall in Alexandra Park, two and a half kilometres away in north Belfast",
+  "at": "2027-01-02T08:20:30.745Z"
+ },
+ "belfast-peace-wall-belfast\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Cupar_Way_peace_line_-_geograph.org.uk_-_7901775.jpg/3840px-Cupar_Way_peace_line_-_geograph.org.uk_-_7901775.jpg": {
+  "slug": "belfast-peace-wall-belfast",
   "verdict": "MATCH",
-  "reason": "publish gate: Mural-covered dividing wall matches Belfast peace wall imagery",
-  "at": "2026-10-10T07:42:43.473Z"
+  "reason": "hand-reviewed: the painted peace wall on Cupar Way with the fence above it",
+  "at": "2027-01-02T08:20:30.799Z"
  },
  "belfast-st-george-s-market\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/St_Georges_Market%2C_Belfast%2C_July_2010_%2802%29.JPG/1920px-St_Georges_Market%2C_Belfast%2C_July_2010_%2802%29.JPG": {
   "slug": "belfast-st-george-s-market",
@@ -6850,9 +6862,15 @@
  },
  "brisbane-brisbane-riverwalk\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Skylines_of_Brisbane_in_winter_misty_morning_seen_from_Kangaroo_Point%2C_Queensland_04.jpg/1920px-Skylines_of_Brisbane_in_winter_misty_morning_seen_from_Kangaroo_Point%2C_Queensland_04.jpg": {
   "slug": "brisbane-brisbane-riverwalk",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: the city skyline seen from Kangaroo Point, the Riverwalk cannot be seen",
+  "at": "2027-01-02T08:20:39.839Z"
+ },
+ "brisbane-brisbane-riverwalk\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Riverwalk_New_Farm_from_Bowen_Tce_New_Farm_L1180021.jpg/3840px-Riverwalk_New_Farm_from_Bowen_Tce_New_Farm_L1180021.jpg": {
+  "slug": "brisbane-brisbane-riverwalk",
   "verdict": "MATCH",
-  "reason": "publish gate: Brisbane river skyline with riverwalk-side view, representative",
-  "at": "2026-09-28T17:00:20.994Z"
+  "reason": "hand-reviewed: the New Farm section of the Riverwalk on the water below the cliffs, seen from Bowen Terrace",
+  "at": "2027-01-02T08:20:39.896Z"
  },
  "brisbane-museum-of-brisbane\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Museum_of_Brisbane_at_the_Brisbane_City_Hall_L3.jpg/1920px-Museum_of_Brisbane_at_the_Brisbane_City_Hall_L3.jpg": {
   "slug": "brisbane-museum-of-brisbane",
@@ -8613,11 +8631,17 @@
   "reason": "patrol replace: Aged + Butchered signage visible, Canggu architecture/vegeta",
   "at": "2026-10-05T21:32:28.576Z"
  },
- "cannes-abbaye-de-lerins\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/%D0%9B%D0%B5%D1%80%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B5_%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%B0_%D0%B8_%D0%BC%D0%B0%D1%81%D1%81%D0%B8%D0%B2_%D0%AD%D1%81%D1%82%D0%B5%D1%80%D0%B5%D0%BB%D1%8C.jpg/1920px-%D0%9B%D0%B5%D1%80%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B5_%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%B0_%D0%B8_%D0%BC%D0%B0%D1%81%D1%81%D0%B8%D0%B2_%D0%AD%D1%81%D1%82%D0%B5%D1%80%D0%B5%D0%BB%D1%8C.jpg": {
+ "cannes-abbaye-de-lerins\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Monast%C3%A8res_de_L%C3%A9rins_%282014%29.JPG/3840px-Monast%C3%A8res_de_L%C3%A9rins_%282014%29.JPG": {
   "slug": "cannes-abbaye-de-lerins",
   "verdict": "MATCH",
-  "reason": "publish gate: Aerial view shows Lérins islands off Cannes coast",
-  "at": "2026-09-16T07:41:38.637Z"
+  "reason": "hand-reviewed: the abbey and its church tower seen from the fortified monastery on Saint-Honorat",
+  "at": "2027-01-02T08:20:35.373Z"
+ },
+ "cannes-abbaye-de-lerins\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/%D0%9B%D0%B5%D1%80%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B5_%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%B0_%D0%B8_%D0%BC%D0%B0%D1%81%D1%81%D0%B8%D0%B2_%D0%AD%D1%81%D1%82%D0%B5%D1%80%D0%B5%D0%BB%D1%8C.jpg/1920px-%D0%9B%D0%B5%D1%80%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B5_%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%B0_%D0%B8_%D0%BC%D0%B0%D1%81%D1%81%D0%B8%D0%B2_%D0%AD%D1%81%D1%82%D0%B5%D1%80%D0%B5%D0%BB%D1%8C.jpg": {
+  "slug": "cannes-abbaye-de-lerins",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: a distant view of the Lerins islands from the mainland hills, the abbey cannot be seen",
+  "at": "2027-01-02T08:20:35.294Z"
  },
  "cannes-autour-d-un-livre\u0001https://upload.wikimedia.org/wikipedia/commons/9/9c/Librairie_Autour_d%27un_livre..._Rue_Jean-Jaur%C3%A8s_%28Cannes%29_en_avril_2023.JPG": {
   "slug": "cannes-autour-d-un-livre",
@@ -14304,6 +14328,12 @@
   "verdict": "MATCH",
   "reason": "patrol replace: Trendy plated food, modern wooden table, Gold Coast style",
   "at": "2026-11-28T01:35:42.367Z"
+ },
+ "gold-coast-cafe-gold-coast\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Blue-faced_honeyeaters_enjoy_cakes_in_a_cafe%2C_Gold_Coast%2C_2025%2C_02.jpg/3840px-Blue-faced_honeyeaters_enjoy_cakes_in_a_cafe%2C_Gold_Coast%2C_2025%2C_02.jpg": {
+  "slug": "gold-coast-cafe-gold-coast",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: birds on a table at another café on the Gold Coast",
+  "at": "2027-01-02T09:06:19.856Z"
  },
  "gold-coast-cafe-gold-coast\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Cafe_at_Griffith_University_Gold_Coast_Campus.jpg/3840px-Cafe_at_Griffith_University_Gold_Coast_Campus.jpg": {
   "slug": "gold-coast-cafe-gold-coast",
@@ -22540,6 +22570,12 @@
   "reason": "Surreal illustration, not Krabi forest or venue",
   "at": "2026-07-25T02:45:26.845Z"
  },
+ "krabi-into-the-forest\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Krabi_Urban_Forest_03.jpg/3840px-Krabi_Urban_Forest_03.jpg": {
+  "slug": "krabi-into-the-forest",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: Krabi Urban Forest in Krabi Town, 13 km from this café",
+  "at": "2027-01-02T09:06:19.797Z"
+ },
  "krabi-kodam-kitchen-branch-1\u0001https://fastly.4sqi.net/img/general/original/3535474_Meq_6n1EN8s3FtzpnbjL1WvJmgPjiaSu1wWVfEHkIug.jpg": {
   "slug": "krabi-kodam-kitchen-branch-1",
   "verdict": "MATCH",
@@ -23922,11 +23958,17 @@
   "reason": "publish gate: Green mountain landscape matches Lantau South Country Park scenery",
   "at": "2026-08-31T15:14:38.700Z"
  },
- "lantau-island-ngong-ping-village\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Ngong_Ping_360_Cable_Car_and_HKG_2021-09.jpg/1920px-Ngong_Ping_360_Cable_Car_and_HKG_2021-09.jpg": {
+ "lantau-island-ngong-ping-village\u0001https://upload.wikimedia.org/wikipedia/commons/8/85/HK_Ngong_Ping_Village_and_Tian_Tan_Buddha.jpg": {
   "slug": "lantau-island-ngong-ping-village",
   "verdict": "MATCH",
-  "reason": "publish gate: Ngong Ping cable car with Lantau/HK airport view",
-  "at": "2026-09-24T07:40:40.024Z"
+  "reason": "hand-reviewed: the main street of Ngong Ping Village with the Big Buddha on the hill behind it",
+  "at": "2027-01-02T09:06:19.748Z"
+ },
+ "lantau-island-ngong-ping-village\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Ngong_Ping_360_Cable_Car_and_HKG_2021-09.jpg/1920px-Ngong_Ping_360_Cable_Car_and_HKG_2021-09.jpg": {
+  "slug": "lantau-island-ngong-ping-village",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: the cable car above the airport, the village cannot be seen",
+  "at": "2027-01-02T09:06:19.699Z"
  },
  "lantau-island-po-lin-monastery-restaurant\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/HK_%E9%A6%99%E6%B8%AF_%E9%9B%A2%E5%B3%B6_Islands_District_%E5%A4%A7%E5%B6%BC%E5%B1%B1_Lantau_Island_%E6%98%82%E5%9D%AA_Ngong_Ping_%E5%A4%A7%E8%8C%85%E8%93%AC_Tai_Mao_Pun_%E5%AF%B6%E8%93%AE%E7%A6%AA%E5%AF%BA_Po_Lin_Monastery_%E9%BD%8B%E5%A0%82_Vegetarian_Restaurant_April_2023_Px3_10.jpg/3840px-thumbnail.jpg": {
   "slug": "lantau-island-po-lin-monastery-restaurant",
@@ -37169,9 +37211,9 @@
  },
  "rishikesh-rishikesh-view-point\u0001https://upload.wikimedia.org/wikipedia/commons/9/9b/Rishikesh_rafting_point.jpg": {
   "slug": "rishikesh-rishikesh-view-point",
-  "verdict": "MATCH",
-  "reason": "publish gate: Scenic river valley view matching viewpoint attraction in Rishikesh",
-  "at": "2026-11-24T07:44:12.316Z"
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: Rafting point on the Ganges 2.5 km away (30.1203, 78.3655), not the lookout on Neergarh Waterfall Road",
+  "at": "2027-01-02T07:57:07.006Z"
  },
  "rishikesh-triveni-ghat\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Ganga_Arti_At_Triveni_Ghat_In_Rishikesh.jpg/3840px-Ganga_Arti_At_Triveni_Ghat_In_Rishikesh.jpg": {
   "slug": "rishikesh-triveni-ghat",
@@ -47687,6 +47729,12 @@
   "verdict": "MISMATCH",
   "reason": "patrol reject: Manuscript painting/illustration, not a real photo",
   "at": "2026-10-22T00:22:04.275Z"
+ },
+ "ulaanbaatar-lanzhou-beef-noodles-halal-restaurant\u0001https://upload.wikimedia.org/wikipedia/commons/b/b5/Lanzhou_Beef_Noodles_%28Seoul_Business_Center%29.jpg": {
+  "slug": "ulaanbaatar-lanzhou-beef-noodles-halal-restaurant",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: another branch in the Seoul Business Center, not the one by Peace Bridge",
+  "at": "2027-01-02T09:06:19.957Z"
  },
  "ulaanbaatar-lanzhou-beef-noodles-halal-restaurant\u0001https://upload.wikimedia.org/wikipedia/commons/f/fa/Lanzhou_Beef_Noodles_%28S%C3%BCkhbaatar%2C_Ulaanbaatar%29.jpg": {
   "slug": "ulaanbaatar-lanzhou-beef-noodles-halal-restaurant",

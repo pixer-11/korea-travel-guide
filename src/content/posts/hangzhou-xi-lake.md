@@ -50,7 +50,7 @@ faq:
     a: Look for West Lake vinegar fish and beggar's chicken at restaurants along Hubin Road, and sample fresh longjing green tea, grown in the nearby hills, at tea houses around Meijiawu village.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -61,11 +61,11 @@ West Lake has been eulogized by Chinese poets, painters, and emperors for over a
 
 Hangzhou East Railway Station is the main arrival point if you're coming by high-speed rail from Shanghai (roughly 45 minutes to 1.5 hours depending on the train). From Hangzhou East, take Metro Line 1 straight to Longxiangqiao Station, a few minutes' walk from the lake's eastern shore, or simply take a taxi/rideshare directly to the lake (about 25-30 minutes, traffic permitting).
 
-If you're staying centrally, the lake is walkable from the Wulin Square and Hefang Street/Wushan areas. There's no single "front door", most visitors enter near Yinbin Road on the north shore or Nanshan Road on the east/south shore, both lined with hotels and restaurants.
+If you're staying centrally, the lake is walkable from the Wulin Square and Hefang Street/Wushan areas. There's no single "front door", most visitors enter near Beishan Road on the north shore or Nanshan Road on the east/south shore, both lined with hotels and restaurants.
 
 ## What to see and do
 
-The classic move is walking or renting a shared bike along the Su Causeway (Sudi) or Bai Causeway (Baidi), two historic tree-lined paths that cut across the water and connect to Solitary Hill (Gushan). From Gushan you get one of the best panoramic views of the lake and can visit the Zhejiang Provincial Museum, which has typically been free to enter. Check current opening days and any reservation requirements before you go.
+The classic move is walking or renting a shared bike along the Su Causeway (Sudi) or Bai Causeway (Baidi), two historic tree-lined paths that cut across the water. The Bai Causeway leads onto Solitary Hill (Gushan). From Gushan you get one of the best panoramic views of the lake and can visit the Zhejiang Provincial Museum, which has typically been free to enter. Check current opening days and any reservation requirements before you go.
 
 Boats (small electric ferries or hand-paddled sampans) run out to Xiaoying Island, home of the "Three Pools Mirroring the Moon", the scene printed on the back of the 1-yuan banknote. Nearby, Leifeng Pagoda offers a rebuilt tower with an elevator and lake views, tied to the White Snake legend. On the west side, Lingyin Temple, one of China's ten most famous Buddhist temples, sits at the base of forested hills and is worth 1-2 hours alone, including the rock carvings at nearby Feilai Peak.
 

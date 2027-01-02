@@ -61,7 +61,7 @@ faq:
   - q: When is the quietest time to visit Wonderland Sculpture?
     a: On weekends, the quietest window is 7am–11am. Try not to arrive between 4pm and 11pm on weekends, when the plaza is busiest and people line up for photos inside the head. The forecast has no weekday data.
   - q: How do I get to Wonderland Sculpture by public transit?
-    a: Take the CTrain Red or Blue Line to City Hall / Bow Valley College station on 7 Ave SE. From there it's a short walk north to the plaza of The Bow tower at 110 6 Ave SE.
+    a: Take the CTrain Red or Blue Line to City Hall / Bow Valley College station on 7 Ave SE. From there it's a short walk west and north to the plaza of The Bow tower at 110 6 Ave SE. Eastbound trains also stop at Centre Street station, which is closer.
   - q: Can you go inside the Wonderland sculpture?
     a: Yes. There are openings at the base, so you can step into the hollow wire head and look up through the mesh at The Bow tower. Take your turn and move on so others can get the shot too.
   - q: How long should I spend at Wonderland?
@@ -70,7 +70,7 @@ faq:
     a: It's an outdoor sculpture on a public plaza, so you can go at any hour. Weekend evenings are the busiest time, so for a calm visit, go early on a weekend morning.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A face made of air
@@ -85,7 +85,7 @@ The sculpture is at 110 6 Ave SE, on the east side of the downtown core. The Bow
 
 Getting there is easy:
 
-- **CTrain:** City Hall / Bow Valley College station on 7 Ave SE is a short walk south. Red and Blue Line trains both stop there.
+- **CTrain:** City Hall / Bow Valley College station on 7 Ave SE is a short walk southeast. Red and Blue Line trains both stop there, and eastbound trains also stop at the closer Centre Street station.
 - **On foot from Stephen Avenue:** walk north from 8 Ave SW to 6 Ave and turn east. It takes a few minutes.
 - **From the Calgary Tower:** head north on Centre Street.
 

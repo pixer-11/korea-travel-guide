@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: jiufen-jiufen-old-street
-srcHash: '8e17bcd04df4'
+srcHash: 'c3294d1dce53'
 title: 'la calle vieja de Jiufen: guía de viaje de Jiufen'
-description: La calle vieja de Jiufen es un laberinto empinado de casas de té, puestos de comida y miradores entre montaña y mar, engalanado con farolillos, en el distrito de Ruifang, a unos 45-60 minutos de Taipéi.
-quickAnswer: 'La calle vieja de Jiufen es un laberinto empinado de casas de té, puestos de comida y miradores entre montaña y mar, engalanado con farolillos, en el distrito de Ruifang, a unos 45-60 minutos de Taipéi. Es extremadamente popular, así que conviene ir un día entre semana por la mañana o aprovechar el resplandor de los farolillos al atardecer después de las 5 de la tarde en día laborable: las tardes de fin de semana se llenan hasta los topes. Calcule entre 2 y 3 horas, principalmente a pie, y lleve efectivo para los puestos.'
+description: La calle vieja de Jiufen es un laberinto en plena ladera de casas de té, puestos de comida y miradores entre montaña y mar, engalanado con farolillos, en el distrito de Ruifang, a unos 45-60 minutos de Taipéi.
+quickAnswer: 'La calle vieja de Jiufen es un laberinto en plena ladera de casas de té, puestos de comida y miradores entre montaña y mar, engalanado con farolillos, en el distrito de Ruifang, a unos 45-60 minutos de Taipéi. Es extremadamente popular, así que conviene ir un día entre semana por la mañana o aprovechar el resplandor de los farolillos al atardecer después de las 5 de la tarde en día laborable: las tardes de fin de semana se llenan hasta los topes. Calcule entre 2 y 3 horas, principalmente a pie, y lleve efectivo para los puestos.'
 faq:
   - q: ¿Cómo se llega a Jiufen desde Taipéi?
     a: Se puede tomar el autobús directo 1062 desde la estación de metro Zhongxiao Fuxing (entre una hora y una hora y media), o bien el tren hasta la estación de Ruifang y desde allí un autobús local o un taxi para los últimos 15-20 minutos de subida.
@@ -20,7 +20,7 @@ faq:
 
 El callejón se anuncia antes de que uno lo vea: un embudo de farolillos rojos colgados tan juntos en lo alto que la luz del día apenas se filtra en manchas, y debajo, un río lento de gente que avanza arrastrando los pies junto a puestos que venden bolitas de taro, sopa de bolas de pescado y calamar a la parrilla en pinchos.
 
-Se trata de la calle Jishan, la columna vertebral de la calle vieja de Jiufen (Jiufen Old Street), empinada de verdad: escalones de piedra pulidos por décadas de pisadas, tan estrechos que dos personas con paraguas deben girarse de lado para cruzarse.
+Se trata de la calle Jishan, la columna vertebral de la calle vieja de Jiufen (Jiufen Old Street), que sube suavemente por la ladera y es tan estrecha que dos personas con paraguas deben girarse de lado para cruzarse.
 
 Jiufen trepa por la ladera de una montaña en el distrito de Ruifang, en la ciudad de Nuevo Taipéi, y esa geografía vertical lo es todo. Las viejas casas de té se apilan sobre pilotes de madera colgados de la pendiente, con ventanas que enmarcan una vista que cae hasta el mar de la China Oriental. En una tarde despejada se distingue la línea de la costa curvándose hacia Keelung; en una tarde de neblina, el pueblo entero desaparece entre las nubes y los farolillos se convierten en la única nota de color, la escena que la mayoría imagina al pensar en Jiufen (y el motivo por el que se lo asocia constantemente, aunque de forma imprecisa, con El viaje de Chihiro).
 

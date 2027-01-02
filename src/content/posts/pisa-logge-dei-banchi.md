@@ -71,21 +71,21 @@ faq:
   - q: When is the quietest time to visit Logge dei Banchi?
     a: On weekends, the quietest window is 7am to 8am. Try not to come between 11am and 11pm on Saturdays and Sundays, when crowds from Corso Italia fill the arcade.
   - q: How do I get there from Pisa Centrale station?
-    a: Walk north up Corso Italia for about 15 minutes. The loggia is on the left at Via di Banchi 5, just before Ponte di Mezzo.
+    a: Walk north up Corso Italia for about 15 minutes. The loggia is on the left, just before Ponte di Mezzo.
   - q: Is it open at night?
     a: Yes. It's an open-sided public arcade, so you can walk in at any hour. The riverfront beside it makes a good evening stroll.
   - q: How long should I spend there?
-    a: Ten to fifteen minutes is enough for the arcade itself. Add time for Palazzo Gambacorti opposite and a walk along the Lungarno.
+    a: Ten to fifteen minutes is enough for the arcade itself. Add time for Palazzo Gambacorti next door and a walk along the Lungarno.
   - q: Is it far from the Leaning Tower?
     a: It is about a 20-minute walk. Cross Ponte di Mezzo and follow Borgo Stretto north to Piazza dei Miracoli.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A Medici trading hall on the river
 
-Most visitors walk straight through it. Logge dei Banchi stands at the southern foot of Ponte di Mezzo, facing Palazzo Gambacorti, Pisa's town hall, across Piazza XX Settembre. Ferdinando I de' Medici commissioned it in the early 1600s as a covered market for the city's silk and wool traders. The design is credited to Bernardo Buontalenti.
+Most visitors walk straight through it. Logge dei Banchi stands at the southern foot of Ponte di Mezzo, on Piazza XX Settembre, joined by an overhead passage to Palazzo Gambacorti, Pisa's town hall. Ferdinando I de' Medici commissioned it in the early 1600s as a covered market for the city's silk and wool traders. The design is credited to Bernardo Buontalenti.
 
 The name records that use. *Banchi* were the counters and benches where merchants and money-changers did business. What you walk into today is a grid of broad stone arches on heavy square pillars. It is open on every side, so the Arno light reaches the paving and the river breeze passes straight through. An upper storey was added later, and it sits over the arcade.
 
@@ -95,7 +95,7 @@ It sits between Pisa's two big arrivals.
 
 - **From Pisa Centrale:** walk north along Corso Italia, the pedestrian shopping street. The loggia is on your left, just before the bridge, about 15 minutes on foot.
 - **From Piazza dei Miracoli:** head south through Borgo Stretto, cross Ponte di Mezzo, and it is directly ahead. Allow roughly 20 minutes.
-- **Nearby:** Palazzo Gambacorti is opposite. The Lungarno promenades run both ways along the river, and Borgo Stretto's arcaded street is just over the bridge.
+- **Nearby:** Palazzo Gambacorti is right beside it. The Lungarno promenades run both ways along the river, and Borgo Stretto's arcaded street is just over the bridge.
 
 Ten to fifteen minutes covers the arches themselves. It works best as a pause on the walk between the station and the Tower rather than a trip of its own.
 
@@ -110,7 +110,7 @@ It is a public space, not a monument behind a gate. There's no ticket and no doo
 
 ## When the bridge takes over
 
-Its position matters most in June. The Gioco del Ponte, Pisa's historic tug-of-war between the two halves of the city, is fought on Ponte di Mezzo on the last Saturday of the month. The loggia sits right at the southern end of that contest.
+Its position matters most in June. The Gioco del Ponte, Pisa's historic contest in which the two halves of the city push a cart along a track, is fought on Ponte di Mezzo on the last Saturday of the month. The loggia sits right at the southern end of that contest.
 
 Earlier in June, on the 16th, the Luminara lights the riverfront buildings with thousands of small lamps. The Lungarno beside the loggia becomes one of the busiest viewing stretches. On either date, arrive early or expect to watch from the back.
 

@@ -1,6 +1,6 @@
 ---
 title: "Hac Sá Long Chao Kok Coastal Trail: Hac Sa Travel Guide"
-description: The Hac Sá Long Chao Kok Coastal Trail is a short shoreline hike that starts at the eastern end of Hac Sa beach on Coloane, Macau, and follows the granite coast out to the Long Chao Kok headland. 4.6★ (171 reviews). What visitors say, hours, and tips.
+description: The Hac Sá Long Chao Kok Coastal Trail is a short shoreline hike that starts at the south-western end of Hac Sa beach on Coloane, Macau, and follows the granite coast out to the Long Chao Kok headland. 4.6★ (171 reviews). What visitors say, hours, and tips.
 country: "Macau"
 region: "Hac Sa"
 category: "hidden-gem"
@@ -40,10 +40,10 @@ place:
 tags:
   - "hac sa"
   - "hidden gem"
-quickAnswer: "The Hac Sá Long Chao Kok Coastal Trail is a short shoreline hike that starts at the eastern end of Hac Sa beach on Coloane, Macau, and follows the granite coast out to the Long Chao Kok headland. The path never closes, but the best time is a dry, cool morning between October and December. Go in daylight, bring water, and plan on an easy hour or two with stops."
+quickAnswer: The Hac Sá Long Chao Kok Coastal Trail is a short shoreline hike that starts at the south-western end of Hac Sa beach on Coloane, Macau, and follows the granite coast out to the Long Chao Kok headland. The path never closes, but the best time is a dry, cool morning between October and December. Go in daylight, bring water, and plan on an easy hour or two with stops.
 faq:
   - q: How do I get to the Hac Sá Long Chao Kok Coastal Trail?
-    a: Take bus 21A or 26A to the Hac Sa Beach stop on Coloane, then walk to the eastern end of the beach, where the trail leaves the sand. Check current routes on the DSAT site before you travel. Taxis can be hard to find for the return trip.
+    a: Take bus 21A or 26A to the Hac Sa Beach stop on Coloane, then walk to the south-western end of the beach, where the trail leaves the sand. Check current routes on the DSAT site before you travel. Taxis can be hard to find for the return trip.
   - q: When is the best time to hike it?
     a: October to December brings the driest air, the clearest views and the most comfortable temperatures. Summer is hot and humid, and it's also typhoon season, so start early if you go then. The trail has no closing time, but it is unlit, so walk it in daylight.
   - q: How long does the walk take?
@@ -54,14 +54,14 @@ faq:
     a: Hac Sa beach and the Hac Sa Sports and Recreation Park are right at the trailhead, and Fernando's Portuguese restaurant is on the beach. Coloane Village, with the Chapel of St. Francis Xavier and the original Lord Stow's Bakery, is a short ride west.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Where the Black Sand Gives Out
 
 Hac Sa means "black sand." That dark beach is where this walk begins.
 
-Head to the eastern end of the beach, past the last of the swimmers and parasols. The sand gives way to rock, and a path climbs off into scrub and granite. That path is the Hac Sá Long Chao Kok Coastal Trail. In Chinese it is 黑沙龍爪角海岸徑, a name worth saving on your phone for asking directions.
+Head to the south-western end of the beach, past the last of the swimmers and parasols. The sand gives way to rock, and a path climbs off into scrub and granite. That path is the Hac Sá Long Chao Kok Coastal Trail. In Chinese it is 黑沙龍爪角海岸徑, a name worth saving on your phone for asking directions.
 
 It is still one of the quieter corners of Macau. Most visitors to Coloane come for the beach, the village and the egg tarts. Few carry on around the headland. Expect birdsong, waves on rock, and the occasional jogger, not tour groups.
 
@@ -71,7 +71,7 @@ The trailhead sits at the far southeastern edge of Coloane. That makes it one of
 
 - **By bus:** routes 21A and 26A run to the Hac Sa Beach stop. Check the DSAT route maps first, because services do change.
 - **By taxi:** ask for Hac Sa beach (黑沙海灘). Taxis are thin on the ground out here, so think about how you'll get back before you set off.
-- **On foot from the stop:** walk down to the sand, turn left with the sea on your right, and keep going to the end of the beach.
+- **On foot from the stop:** walk down to the sand, turn right with the sea on your left, and keep going to the end of the beach.
 
 From Cotai, the bus ride runs down past Coloane's wooded hills, which is part of the point. You get a sense of how green this end of Macau stays.
 

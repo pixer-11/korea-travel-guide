@@ -1,6 +1,6 @@
 ---
 title: 'Dogo Onsen Main Building: Matsuyama Travel Guide (4.2★)'
-description: Dogo Onsen Main Building in Matsuyama's Dogo district is a three-storey wooden bathhouse from 1894, open daily 6:00am to 11:00pm, a short walk from Dogo Onsen tram station. 4.2★ (16,763 reviews). What visitors say, hours, and tips.
+description: Dogo Onsen Main Building in Matsuyama's Dogo district is a three-storey wooden bathhouse from 1894, open 6:00am to 11:00pm, a short walk from Dogo Onsen tram station. 4.2★ (16,763 reviews). What visitors say, hours, and tips.
 country: Japan
 region: Matsuyama
 category: attraction
@@ -71,26 +71,26 @@ place:
 tags:
   - matsuyama
   - old quarter
-quickAnswer: Dogo Onsen Main Building in Matsuyama's Dogo district is a three-storey wooden bathhouse from 1894, open daily 6:00am to 11:00pm, a short walk from Dogo Onsen tram station. Typical foot traffic puts the quieter windows at 7am–10am and 10pm–11pm on weekdays and 7am–9am and 10pm–11pm on weekends. The weekend crush runs 12pm–9pm, so if you go on a Saturday or Sunday, aim for the early morning or late evening.
+quickAnswer: Dogo Onsen Main Building in Matsuyama's Dogo district is a three-storey wooden bathhouse from 1894, open 6:00am to 11:00pm, a short walk from Dogo Onsen tram station. Typical foot traffic puts the quieter windows at 7am–10am and 10pm–11pm on weekdays and 7am–9am and 10pm–11pm on weekends. The weekend crush runs 12pm–9pm, so if you go on a Saturday or Sunday, aim for the early morning or late evening.
 faq:
   - q: When is the quietest time to visit Dogo Onsen Main Building?
     a: Typical foot traffic shows 7am–10am and 10pm–11pm as the quieter windows on weekdays and 7am–9am and 10pm–11pm on weekends. Avoid weekends between 12pm and 9pm, which is the busiest stretch. Early morning after the 6am opening or late evening are the calmest choices.
   - q: What are the opening hours?
-    a: It's open daily from 6:00am to 11:00pm, including weekends. Ticket sales stop before closing, so arrive with time to spare.
+    a: It's open from 6:00am to 11:00pm, weekends included, apart from one cleaning day each December. The rest-hall courses close at 10pm, with last tickets at 9pm, or 8.30pm for the third-floor rooms.
   - q: How do I get there from central Matsuyama?
-    a: Take the Iyotetsu tram to Dogo Onsen Station at the end of the line. From there, walk about five minutes through the Dogo Haikara-dori shopping arcade to 5-6 Dogoyunomachi.
+    a: Take the Iyotetsu tram to Dogo Onsen Station at the end of the line. From there, it is about a three-minute walk through the Dogo Haikara-dori shopping arcade to 5-6 Dogoyunomachi.
   - q: How long should I spend there?
     a: Allow 60–90 minutes for a bath and time in the second-floor rest hall. Allow longer if you book a private third-floor room or join the Yushinden walk-through.
   - q: What else is nearby?
     a: Within walking distance you'll find the modern Asuka-no-Yu annex, Tsubaki-no-Yu, the Botchan Karakuri Clock, Isaniwa Shrine and Dogo Park. Matsuyama Castle is a short tram ride away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-10'
+updatedDate: '2027-01-02'
 ---
 
 ## A bathhouse with a drum on its roof
 
-Look up first. On top of the tiled, layered roofs sits the Shinrokaku, a small glassed tower with a red-capped white heron on its peak. A taiko drum inside is struck at 6am, noon and 6pm, and the sound carries over the arcade below.
+Look up first. On top of the tiled, layered roofs sits the Shinrokaku, a small tower with red glass windows and a white heron on its peak. A taiko drum inside is struck at 6am, noon and 6pm, and the sound carries over the arcade below.
 
 The building dates to 1894. Its dark timber, paper screens and stacked gables made it the first public bathhouse named an Important Cultural Property in Japan. Long preservation works ran from 2019, and the full building reopened in 2024.
 
@@ -109,11 +109,11 @@ You'll find public baths, tea and snacks, and private rooms. Inside, the buildin
 - **Second-floor rest hall:** an open tatami room where you lounge in a cotton yukata afterwards, with tea and a sweet.
 - **Third-floor private rooms:** small tatami rooms for the top course. They are limited and go first.
 
-Ask about a look at the Yushinden on the way out. It is the private bath wing built in 1899 for the imperial family, and you see it on a guided walk-through, not as a place to bathe. Current courses and prices are posted at the ticket window and on the official Dogo Onsen site.
+The Yushinden is the private bath wing built in 1899 for the imperial family, and you look around it rather than bathe there. The Tama-no-Yu courses include a self-guided look, and there is also a separate guided viewing from 9am to 5pm. Current courses and prices are posted at the ticket window and on the official Dogo Onsen site.
 
 ## Getting in without the weekend scrum
 
-The doors are open 6:00am–11:00pm every day of the week. Typical foot traffic marks 7am–10am and 10pm–11pm as the quieter windows on weekdays and 7am–9am and 10pm–11pm on weekends. Don't turn up on a weekend between 12pm and 9pm. That's when queues spill toward the arcade and the rest halls fill.
+The doors are open 6:00am–11:00pm all week, apart from one cleaning day each December. Typical foot traffic marks 7am–10am and 10pm–11pm as the quieter windows on weekdays and 7am–9am and 10pm–11pm on weekends. Don't turn up on a weekend between 12pm and 9pm. That's when queues spill toward the arcade and the rest halls fill.
 
 Two moves work well. You can be there for the 6am drum and the first bathers. Or you can come after dinner, when day-trippers have gone back to central Matsuyama. Ticket sales end before the 11pm close, so don't push it to the last minute.
 
@@ -131,7 +131,7 @@ Tattoo rules at Japanese baths change, so check the official site before you go 
 
 ## Getting there and what's next door
 
-Take the Iyotetsu tram to Dogo Onsen Station, the end of the line, from central Matsuyama or JR Matsuyama Station. The retro Botchan Ressha, a replica of the old steam train, also runs here on some services. From the platform, walk through the covered Dogo Haikara-dori arcade for about five minutes. It ends at the bathhouse.
+Take the Iyotetsu tram to Dogo Onsen Station, the end of the line, from central Matsuyama or JR Matsuyama Station. The retro Botchan Ressha, a replica of the old steam train, also runs here on some services. From the platform, walk through the covered Dogo Haikara-dori arcade for about three minutes. It ends at the bathhouse.
 
 Give the bath and rest hall 60–90 minutes, and longer if you've booked a private room. Then use the time:
 

@@ -72,6 +72,7 @@ faq:
     a: "The Cathedral of Macau is at the top of the same lane. Senado Square, St Dominic's Church and the Ruins of St Paul's are all within about a ten-minute walk."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## Grey Brick on Travessa da Sé
@@ -107,7 +108,7 @@ From the square, follow the signs uphill towards the Cathedral (Sé). The mansio
 
 ## Moving Through the House Quietly
 
-The house works as a self-guided walk. Expect a doorway, a front hall and then the courtyards one after another. Ask at the entrance if a guided visit is running that day. Check the official Macao Cultural Affairs Bureau site or the entrance board for current entry details.
+The house works as a self-guided walk. Expect a doorway, a front hall and then the courtyards one after another. Guided tours in Cantonese or Mandarin run on Saturdays, Sundays and holidays, with up to 10 people each. Check the official Macao Cultural Affairs Bureau site or the entrance board for current entry details.
 
 A few habits that make the visit go smoothly:
 
@@ -122,7 +123,7 @@ Cantonese is the main language here, Portuguese is official, and staff in touris
 
 The weekend pattern is clear. From 11am to 6pm on Saturdays and Sundays is the busiest part of the week, and that's every weekend hour except the first one. If a weekend is your only option, be at the door at 10am, when it opens, and you'll have the courtyards before the Senado Square crowds spread up the lane.
 
-On weekdays you can be more relaxed, but plan around Monday, when the house is closed. The hours stay the same Tuesday to Sunday, 10am to 6pm, so leave enough time and don't turn up at 5:45pm. Mid-morning on a weekday is a sensible default, and the light wells get good daylight for photos then.
+On weekdays you can be more relaxed, but plan around Monday, when the house is closed. The hours are the same from Tuesday to Sunday, 10am to 6pm, but no one is let in after 5:30pm. Mid-morning on a weekday is a sensible default, and the light wells get good daylight for photos then.
 
 ## Around the Corner
 
@@ -130,7 +131,7 @@ The mansion fits into a half-day walk around the historic centre. All of these a
 
 - **Cathedral of Macau (Sé):** at the top of the same lane, on the Largo da Sé
 - **Senado Square:** a few minutes downhill, with the Leal Senado Building and the Holy House of Mercy
-- **St Dominic's Church:** the yellow Baroque church at the top end of the square
+- **St Dominic's Church:** the yellow Baroque church at the top end of the square; it was closed for works in 2026, so check before planning to go inside
 - **Ruins of St Paul's:** about ten minutes' walk north through the shopping lanes, with the Mount Fortress above
 
 A good route is to start at Lou Kau Mansion at 10am, climb to the Cathedral, then go back down through Senado Square towards St Paul's. That way you see the merchant house before the busy midday hours.

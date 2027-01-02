@@ -72,7 +72,7 @@ heroImage:
   focus:
     x: 50
     'y': 50
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## The whole coast from one ridge
@@ -88,7 +88,7 @@ It's a short stop. Allow 15–30 minutes, or longer if you've brought a camera a
 The lookout is at 274 Scarborough Street, South Bay, Kaikōura 7300. That's a short drive uphill from the town centre and the Esplanade.
 
 - **By car:** Kaikōura sits on State Highway 1, roughly two and a half hours north of Christchurch and about two hours south of Picton. Follow the signs up Scarborough Street from town.
-- **By train:** the Coastal Pacific stops at Kaikōura station. From there it's a steep walk uphill, or a short taxi ride.
+- **By train:** the Coastal Pacific stops at Kaikōura station, but it runs only from September to April. From there it's a steep walk uphill, or a short taxi ride.
 - **On foot:** if you're fit, walking up from the Esplanade gives you views that open up as you climb.
 
 ## Choosing your hour

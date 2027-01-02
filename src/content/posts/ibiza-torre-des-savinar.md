@@ -1,6 +1,6 @@
 ---
 title: "Torre des Savinar: Ibiza Travel Guide (4.7★)"
-description: Torre des Savinar is a round stone watchtower from the 1750s on the cliffs above Cala d'Hort in Sant Josep de sa Talaia, on Ibiza's south-west coast, looking straight out at Es Vedrà. 4.7★ (704 reviews). What visitors say, hours, and tips.
+description: Torre des Savinar is a round stone watchtower from the 1750s on the cliffs above Cala d'Hort in Sant Josep de sa Talaia, on Ibiza's south-west coast, looking straight out at Es Vedrà. 4.7★ (704 reviews). Signposted paths have led up to it since 2026.
 country: "Spain"
 region: "Ibiza"
 category: "attraction"
@@ -20,75 +20,63 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/4d4449bc14aa8cfa38cc643d"
 place:
-  id: "ChIJpwwY4n9NmRIRRHoZ6k4aAZg"
-  name: "Torre des Savinar"
-  address: "07839 Sant Josep de sa Talaia, Balearic Islands, Spain"
+  id: ChIJpwwY4n9NmRIRRHoZ6k4aAZg
+  name: Torre des Savinar
+  address: 07839 Sant Josep de sa Talaia, Balearic Islands, Spain
   rating: 4.7
   userRatingsTotal: 704
-  googleMapsUrl: "https://maps.google.com/?cid=10953064694979066436&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=10953064694979066436&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 38.8743088
   lng: 1.2283743
-  openingHours:
-    - "Monday: Open 24 hours"
-    - "Tuesday: Open 24 hours"
-    - "Wednesday: Open 24 hours"
-    - "Thursday: Open 24 hours"
-    - "Friday: Open 24 hours"
-    - "Saturday: Open 24 hours"
-    - "Sunday: Open 24 hours"
+  hoursOmitted: The walk to the tower is closed, see the guide
 tags:
   - "ibiza"
   - "viewpoint"
-quickAnswer: Torre des Savinar is a round stone watchtower from the 1750s on the cliffs above Cala d'Hort in Sant Josep de sa Talaia, on Ibiza's south-west coast, looking straight out at Es Vedrà. Park on the track below and walk up through the pines. Come for sunset, bring a torch for the walk back, and check for fire-risk closures before you go.
+quickAnswer: Torre des Savinar is a round stone watchtower from the 1750s on the cliffs above Cala d'Hort in Sant Josep de sa Talaia, on Ibiza's south-west coast, looking straight out at Es Vedrà. Since March 2026 signposted paths have led to it. The famous clifftop viewpoint nearby, often called Mirador de Es Vedrà, was fenced off by its owners in 2025, so keep to the marked route or watch Es Vedrà from the beach at Cala d'Hort.
 faq:
   - q: How do I get to Torre des Savinar?
-    a: Drive from Sant Josep de sa Talaia towards Cala d'Hort and take the signed dirt track. Park on the track, then walk about 20–30 minutes along a stony path through the pines to the tower.
+    a: Drive from Sant Josep towards Cala d'Hort, then walk. Since March 2026 signposted paths marked out by the Balearic government have led to the tower. Keep to them, because much of the land is private and the old clifftop viewpoint is fenced off.
   - q: When is the best time to visit?
-    a: Sunset, when the sun drops behind Es Vedrà. Get there well before it to claim a spot, and bring a torch because the path down is dark soon after. The site is open day and night, but check for seasonal or fire-risk closures.
+    a: Sunset is the classic time for Es Vedrà. Bring a torch for the stony walk back, or watch from the beach at Cala d'Hort, which has an easier view.
   - q: How long should I allow?
-    a: About 1–2 hours for the walk and time at the top. Allow several more hours if you add the steep path down to Sa Pedrera (Atlantis).
+    a: Under two hours is enough for the walk and the view. The signposted paths in the area add up to 2.8 km, and the ground is stony.
   - q: Can I go inside the tower?
-    a: Treat it as a monument to see from outside. The draw is the cliff-top view of Es Vedrà and Es Vedranell, not the inside of the tower.
+    a: No. It's a protected monument and is closed to visitors, so you see it from outside.
   - q: What's nearby?
-    a: Sa Pedrera (Atlantis) is directly below and reached by a difficult path. Cala d'Hort beach and its restaurants are just down the road, and Cala Vadella and Cala Carbó are a short drive away.
+    a: Sa Pedrera (Atlantis) lies below the cliffs. Cala d'Hort beach and its restaurants are just down the road, and Cala Vadella and Cala Carbó are a short drive away.
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-28'
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A stone drum above Es Vedrà
 
-The tower is a squat cylinder of rough local stone on the edge of a cliff. It went up in the 1750s as one of the defence towers Ibiza built to spot pirate ships coming in, and that's why it gets the nickname Torre del Pirata. From here the sea drops away and Es Vedrà rises straight ahead, with its smaller sister islet Es Vedranell beside it.
+The tower is a squat cylinder of rough local stone on the edge of a cliff. It went up in the 1750s as one of the defence towers Ibiza built to spot pirate ships coming in, and that's why it gets the nickname Torre del Pirata. The name Savinar comes from *savina*, the Ibizan word for juniper. The tower looks straight out over the sea to Es Vedrà, with its smaller sister islet Es Vedranell beside it.
 
-There are no rails, no kiosk and no signboards worth reading. What you get is the tower, the wind and a bare rock platform. Most visitors face west and wait for the sun to sink behind the island.
+It's a protected monument and is closed to visitors, so you see it from outside.
 
-It stays a quieter find compared with the Cala d'Hort viewpoints below. Plan on 1–2 hours including the walk.
+## Getting up there
 
-## The walk up from the track
+The tower sits in the municipality of Sant Josep de sa Talaia, off the road between Sant Josep village and Cala d'Hort. Much of the land around it is private. In February 2025 the owners blocked the car parks with rocks and fenced off the way to the best-known clifftop viewpoint, s'Era des Mataret, which maps often call Mirador de Es Vedrà. In summer 2026 that viewpoint was still closed.
 
-The tower sits in the municipality of Sant Josep de sa Talaia, off the road between Sant Josep village and Cala d'Hort. A signed turn leads onto a dirt track, where cars park along the verge or in a rough clearing.
+Since March 2026 there has been a proper route for walkers. The Balearic government marked out 2.8 km of signposted paths, with information boards and rope-and-post barriers, and they lead to the tower and to the Racó de sa Pedrera. Follow the signs and don't cross a fence. The ground is stony and climbs a little, so wear proper shoes and carry water.
 
-From there it's a walk of about 20–30 minutes along a stony path through pine and juniper. The tower's name comes from *savina*, the Ibizan word for juniper. The path is uneven but not technical.
+## Parking at Cala d'Hort
 
-- **Footwear:** trainers with grip at the very least. Loose stones roll underfoot.
-- **Light:** a head torch or a charged phone. The path back is fully dark within half an hour of sunset.
-- **Water:** there's nothing to buy at the top.
-- **Car:** you need one, or a taxi from Sant Josep. Buses don't run up the track.
+Cala d'Hort has no regular bus, so most people drive, and parking is the hard part. The main car park was shut for much of the 2026 season. In June 2026 the town hall agreed to open two free ones, one of them at the junction with the road to Cala Vadella. The arrangement has changed from year to year, so check before you go, and don't leave your car along the road.
 
-## Sunset etiquette on the cliff edge
+## Sunset facing Es Vedrà
 
-Sunset is the main event, so the platform fills up in the hour before. Arriving well ahead gets you a flat rock with a clear line to Es Vedrà. Arriving late means peering over shoulders. The site is open at all hours. It's open countryside, though, so check locally for any seasonal access limits or fire-risk closures.
+Sunset is the main event here. If you watch it from the tower, bring a torch for the way back. The beach at Cala d'Hort is the easier place to see it from.
 
 - **No fires, no cigarettes.** In summer the pine slopes are extremely dry, and wildfire is a real threat on Ibiza.
-- **Keep the noise down.** People come up for the silence. Speakers are frowned on.
-- **Leave the stones where they are.** Stacking rock towers damages the fragile cliff ground. You'll see the habit near here, but don't add to it.
-- **Stay back from the edge.** The rock crumbles, there's no barrier and the drop is sheer.
-- **Start down together.** Once the sun is gone, most people leave at once. Walking with the group gives you extra torchlight on the rough stretches.
+- **Respect the fences.** The closed viewpoint is private land inside a nature reserve.
+- **Leave the stones where they are.** Stacking rock towers damages fragile ground.
 
 ## Sa Pedrera and Cala d'Hort below
 
-A steep, scrambling path drops from near the tower to Sa Pedrera, better known as Atlantis. It's an old seaside quarry where stone was cut, traditionally said to be for the walls of Dalt Vila. Today it's a maze of square-cut ledges and tidal pools. The climb back up is hard going, so allow a few hours and don't attempt it in heat or fading light.
+Below the tower lies Sa Pedrera, better known as Atlantis. It's an old seaside quarry where stone was cut, traditionally said to be for the walls of Dalt Vila. Today it's a maze of square-cut ledges and tidal pools. The way down is steep and risky, so don't treat it as a stroll.
 
-The easier pairing is Cala d'Hort, the beach facing Es Vedrà just down the road. Its waterfront restaurants make a natural stop before you head up. Cala Vadella and Cala Carbó are both a short drive away if you'd rather swim first and walk up for the evening.
+Cala d'Hort, the beach facing Es Vedrà, is just down the road. Its waterfront restaurants make a natural stop. Cala Vadella and Cala Carbó are both a short drive away if you want a different beach.

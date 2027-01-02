@@ -1,6 +1,6 @@
 ---
 title: 'Parque General San Martín: Mendoza Travel Guide (4.8★)'
-description: Parque General San Martín is Mendoza's huge Charles Thays-designed park, entered through wrought-iron gates on Avenida Emilio Civit. 4.8★ (62,813 reviews). What visitors say, hours, and tips.
+description: Parque General San Martín is Mendoza's huge Charles Thays-designed park, entered through cast-iron gates on Avenida Emilio Civit. 4.8★ (62,813 reviews). What visitors say, hours, and tips.
 country: Argentina
 region: Mendoza
 category: attraction
@@ -45,12 +45,7 @@ place:
 tags:
   - mendoza
   - park
-quickAnswer: >-
-  Parque General San Martín is Mendoza's huge Charles Thays-designed park,
-  entered through wrought-iron gates on Av. Emilio Civit about 2km west of the
-  city centre. Give it half a day: walk the lake and rose garden, then climb
-  Cerro de la Gloria for the Andes monument and views back over the city. Go in
-  daylight. Spring and autumn are the most comfortable seasons.
+quickAnswer: 'Parque General San Martín is Mendoza''s huge Charles Thays-designed park, entered through cast-iron gates on Av. Emilio Civit about 2km west of the city centre. Give it half a day: walk the lake and rose garden, then climb Cerro de la Gloria for the Andes monument and views back over the city. Go in daylight. Spring and autumn are the most comfortable seasons.'
 faq:
   - q: How do I get to Parque General San Martín from downtown Mendoza?
     a: From Plaza Independencia, walk west along Av. Sarmiento and then Av. Emilio Civit. It takes about 25 minutes and ends at the iron park gates (Av. Emilio Civit 701). A taxi or ride-hailing app can take you closer to the lake or up towards Cerro de la Gloria.
@@ -67,9 +62,9 @@ draft: false
 updatedDate: '2027-01-02'
 ---
 
-## Through the English gates
+## Through the great gates
 
-The park starts at a set of ornate wrought-iron gates. These are the Portones del Parque at the end of Av. Emilio Civit, imported from England in the early 1900s, and the Fuente de los Continentes fountain sits just inside them. Beyond, plane trees and long, straight promenades lined with statues run west towards the foothills.
+The park starts at a set of ornate cast-iron gates. These are the Portones del Parque at the end of Av. Emilio Civit, made in Glasgow, bought in Paris and put up in the early 1900s. The Fuente de los Continentes fountain stands in front of the rose garden. Beyond the gates, plane trees and long, straight promenades lined with statues run west towards the foothills.
 
 French-Argentine landscape architect Charles Thays laid the park out from 1896. It is enormous, nearly 400 hectares on the city's western edge, about 300 of them planted. Like Mendoza's streets, it is kept green by irrigation channels in a desert climate. Don't plan to see it all on foot in one go.
 
@@ -81,7 +76,7 @@ The main sights form a loose line from the gates to the foothills:
 - **The Rosedal:** the rose garden beside the lake, with formal beds and pergolas. It is best from late spring into summer.
 - **Teatro Griego Frank Romero Day:** the open-air amphitheatre carved into the hillside. It hosts the main show of the Fiesta Nacional de la Vendimia, the grape-harvest festival, in early March.
 - **Cerro de la Gloria:** the hill topped by the bronze Monumento al Ejército de los Andes, which celebrates San Martín's 1817 crossing of the Andes. The friezes show the campaign, and the summit looks out over the city.
-- **Ecoparque:** the former zoo, now run as a wildlife rescue and conservation centre.
+- **Ecoparque:** the former zoo, now run as a wildlife rescue and conservation centre. Check how visits work before you go.
 
 The climb up Cerro de la Gloria is the most tiring part. It is a winding road with little shade, so carry water in summer.
 

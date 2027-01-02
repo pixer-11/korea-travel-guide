@@ -88,7 +88,7 @@ faq:
       Basilica is a short uphill walk or funicular ride from the quay.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -101,7 +101,7 @@ Locals cycle it, run it, or just sit on the low stone wall with a sandwich. It's
 
 The stretch along Quai Fulchiron sits in the 5th arrondissement, right below Vieux Lyon and the Fourvière hill. The nearest metro is Vieux Lyon on Line D. From there it's a two-minute walk down to the water.
 
-If you're coming from Bellecour or the Presqu'île, cross the Saône on the Pont Bonaparte or Pont Maréchal Juin and you'll land almost directly on the quay. Vélo'v bike stations are dotted along the route if you'd rather cover more ground on two wheels.
+If you're coming from Bellecour or the Presqu'île, cross the Saône on the Pont Bonaparte and you'll land at the northern end of Quai Fulchiron. Vélo'v bike stations are dotted along the route if you'd rather cover more ground on two wheels.
 
 ## What to see and do
 
@@ -112,7 +112,7 @@ A few things worth building into your walk:
 - The traboules and old facades of Vieux Lyon, just a few steps inland
 - The Passerelle Saint-Georges and Passerelle du Palais de Justice, pedestrian footbridges with river views in both directions
 - Riverside benches and grassy patches near Quai Fulchiron, popular for picnics on warm evenings
-- Bouquinistes and small stalls that occasionally set up along the banks
+- The Sunday art market on Quai Romain Rolland, just north of Quai Fulchiron, and the booksellers across the river on Quai de la Pêcherie
 
 In summer, the quay becomes an open-air lounge after dark, with people gathered on the paving stones well past sunset.
 
@@ -130,7 +130,7 @@ Treat it as a walk, not a sight to check off. Locals use these quays as a daily 
 
 - Go early on weekdays (7–8am) for near-empty paths and soft light on the water
 - No entry fee and no set hours, so there's nothing to book or queue for
-- Bring your own coffee or picnic, as stalls only occasionally set up along the banks
+- Bring your own coffee or picnic for a stop by the water
 - Pair the walk with a coffee stop in Vieux Lyon rather than expecting cafés riverside
 - Watch for cyclists. The path is shared, and locals move fast on it
 

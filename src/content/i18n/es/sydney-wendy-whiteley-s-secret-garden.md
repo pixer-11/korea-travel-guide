@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sydney-wendy-whiteley-s-secret-garden
-srcHash: '0fa0198f27b2'
+srcHash: '9f9909acdeb6'
 title: 'Jardín Secreto de Wendy Whiteley: guía de viaje de Sídney (4.8★)'
 description: 'En Lavender Bay, North Sydney, junto a Luna Park y a unos 10 minutos a pie de la estación de Milsons Point, se encuentra el Jardín Secreto de Wendy Whiteley, un jardín público gratuito que nunca cierra. Valoración de 4.8★ (3,711 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Jardín Secreto de Wendy Whiteley (Wendy Whiteley's Secret Garden) es un jardín público de acceso gratuito y abierto a todas horas. Está en Lavender Bay, North Sydney, al lado de Luna Park y a unos 10 minutos a pie de la estación de Milsons Point. La mayor afluencia se registra los fines de semana entre las 9am y las 6pm; si va entre semana, o bien temprano o a última hora durante el fin de semana, tendrá los bancos y los atisbos del puerto casi solo para usted. Calcule entre 45 minutos y una hora, o algo más si lleva comida para un pícnic.
@@ -45,7 +45,7 @@ La vegetación es frondosa y algo salvaje; aquí no hay los arriates formales de
 - Zonas de césped en la parte baja, ideales para extender la manta de pícnic
 - En lo alto de la loma, la casa de los Whiteley, cuya vista pintó Brett Whiteley una y otra vez
 
-Por el borde del jardín pasan los trenes que van y vienen de Milsons Point, y su traqueteo forma parte de la banda sonora del lugar.
+Por el borde del jardín discurre una línea de tren que solo se usa para estacionar trenes y formar a las tripulaciones.
 
 ## Cómo evitar las aglomeraciones del fin de semana
 
@@ -69,8 +69,8 @@ Los fotógrafos suelen dirigirse a las zonas de césped de abajo, donde el puert
 
 ## Media jornada en la orilla norte
 
-El jardín encaja a la perfección en una tarde tranquila por este lado del puerto. **Luna Park** queda a pocos minutos a pie, y su cara de entrada de los años treinta merece una foto aunque no suba a ninguna atracción.
+El jardín encaja a la perfección en una tarde tranquila por este lado del puerto. **Luna Park** queda a pocos minutos a pie, y la cara sonriente de su entrada merece una foto aunque no suba a ninguna atracción.
 
 Caminando hacia el oeste desde Lavender Bay se llega a **McMahons Point** y a la **reserva de Blues Point** (Blues Point Reserve), desde donde se disfruta de una de las vistas más amplias y despejadas del Puente de la Bahía y de la Ópera. Al este de Milsons Point, en las calles de **Kirribilli**, hay cafeterías para tomar algo después.
 
-Si el jardín le despierta la curiosidad por el hombre que pintó esta bahía, visite el **Brett Whiteley Studio**, en Surry Hills, al otro lado del puerto. Este antiguo almacén, conservado tal cual, era el estudio donde trabajaba, y aporta la mitad que le falta a la vista desde Lavender Street.
+Si el jardín le despierta la curiosidad por el hombre que pintó esta bahía, visite el **Brett Whiteley Studio**, en Surry Hills, al otro lado del puerto. Este antiguo almacén, conservado tal cual, era el estudio donde trabajaba, y aporta la mitad que le falta a la vista desde Lavender Street. El estudio abre de jueves a domingo.

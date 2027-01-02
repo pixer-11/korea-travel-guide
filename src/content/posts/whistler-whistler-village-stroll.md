@@ -54,7 +54,7 @@ faq:
     a: The Whistler Village Gondola, Olympic Plaza, the Audain Art Museum and the Squamish Lil'wat Cultural Centre are all within walking distance, and the paved Valley Trail runs through the area.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A street with no cars, built for ski boots
@@ -65,7 +65,7 @@ Most visitors use it to get somewhere else: the gondola, the hotel, dinner. That
 
 ## Getting onto the Stroll
 
-From Vancouver, the drive north on Highway 99, the Sea-to-Sky Highway, takes about two hours in normal conditions. Coach services and BC Transit's Whistler buses drop passengers at the Gateway Loop, which sits right at the village edge. Step off and you're a minute from the Stroll.
+From Vancouver, the drive north on Highway 99, the Sea-to-Sky Highway, takes about two hours in normal conditions. Coach services drop passengers at the Gateway Loop, and BC Transit's Whistler buses use the Gondola Transit Exchange. Both are in the village. Step off and you're a minute from the Stroll.
 
 Driving in? The public day lots off Blackcomb Way are the usual choice for visitors who aren't staying in the village. Rates and payment rules are posted at the lots and on the Resort Municipality of Whistler website. Once you've parked, everything here is on foot.
 

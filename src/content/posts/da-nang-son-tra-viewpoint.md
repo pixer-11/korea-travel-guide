@@ -33,16 +33,16 @@ tags:
   - "viewpoint"
 quickAnswer: Son Tra Viewpoint is a small, moderately priced coffee stop in the Son Tra area of Da Nang, listed under the plus code 4835+97. The view is the reason to come, and so far few visitors know about it. Paste the plus code into Grab or Google Maps rather than searching the name, and check opening hours before you ride out, because none are published.
 faq:
-  - q: "How do I get to Son Tra Viewpoint?"
-    a: "Paste the plus code 4835+97, Son Tra, Da Nang into Grab or Google Maps. Searching by name can send you to other lookouts on the peninsula with similar names. A Grab car is the easiest option if you aren't confident riding a scooter on steep roads."
-  - q: "What are the opening hours?"
-    a: "No hours are published. Check the Google Maps listing or ask your driver to call ahead before you make the climb."
-  - q: "When is the best time of year to go?"
-    a: "The drier months, roughly February to August, give the clearest views. From September to December, rain and low cloud often cover the peninsula."
-  - q: "How long should I spend there?"
-    a: "45 minutes to an hour at the café. Allow 3–4 hours if you add Linh Ung Pagoda and Ban Co Peak."
-  - q: "What else is nearby?"
-    a: "Linh Ung Pagoda with its Lady Buddha statue, Ban Co Peak, and the forest roads where red-shanked douc langurs live are all on the Son Tra Peninsula. My Khe Beach is just to the south."
+  - q: How do I get to Son Tra Viewpoint?
+    a: Paste the plus code 4835+97, Son Tra, Da Nang into Grab or Google Maps. Searching by name can send you to other lookouts on the peninsula with similar names. A Grab car is the easiest option, as scooters are not allowed on the routes up to Ban Co Peak.
+  - q: What are the opening hours?
+    a: No hours are published for the café. Visits to the peninsula run from 7:30am to 6:30pm from March to September and to 5:30pm from October to February. Check the Google Maps listing or ask your driver to call ahead.
+  - q: When is the best time of year to go?
+    a: The drier months, roughly February to August, give the clearest views. From September to December, rain and low cloud often cover the peninsula.
+  - q: How long should I spend there?
+    a: 45 minutes to an hour at the café. Allow 3–4 hours if you add Linh Ung Pagoda and Ban Co Peak.
+  - q: What else is nearby?
+    a: Linh Ung Pagoda with its Lady Buddha statue, Ban Co Peak, and the forest roads where red-shanked douc langurs live are all on the Son Tra Peninsula. My Khe Beach is just to the south.
 aiGenerated: true
 draft: false
 updatedDate: '2027-01-02'
@@ -63,7 +63,7 @@ The menu, seating and specialities are the shop's business, so look at what's on
 
 The plus code is what gets you there. If you search by name, the map apps can send you to the peninsula's other lookouts, which carry similar names. Paste **4835+97, Son Tra** into Google Maps or Grab instead.
 
-From the beach hotels along My Khe, Son Tra starts just to the north. Getting there is a short Grab car or motorbike ride. The peninsula roads climb hard and switch back often. If you aren't used to riding a scooter on steep, wet bends, book a driver. On the way back down, downhill braking is the usual trouble.
+From the beach hotels along My Khe, Son Tra starts just to the north. Getting there is a short Grab car or motorbike ride, but scooters are not allowed on the routes up to Ban Co Peak. The peninsula roads climb hard and switch back often. If you aren't used to riding a motorbike on steep, wet bends, book a driver. On the way back down, downhill braking is the usual trouble.
 
 ## Pairing it with the rest of Son Tra
 
@@ -81,4 +81,4 @@ Order before you sit down, or wait for staff to come to your table. Smaller caf�
 
 Bring Vietnamese dong in small notes. Many cafés now also show a bank QR code at the till, but foreign cards often can't use it. Tipping isn't expected. Rounding up is fine.
 
-Timing matters more than usual. From roughly September to December, the rainy season can hide the peninsula in cloud, which spoils the reason you came. The drier months, from about February to August, give clearer views. Earlier in the day you also miss the worst heat on the ride up. Hours aren't listed anywhere, so message the shop on Google Maps or ask your Grab driver to call ahead. That beats climbing all the way up to a closed door.
+Timing matters more than usual. From roughly September to December, the rainy season can hide the peninsula in cloud, and visits to the peninsula may be suspended in dangerous weather. The drier months, from about February to August, give clearer views. Earlier in the day you also miss the worst heat on the ride up. Hours aren't listed anywhere, so message the shop on Google Maps or ask your Grab driver to call ahead. That beats climbing all the way up to a closed door.

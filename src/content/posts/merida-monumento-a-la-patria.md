@@ -59,7 +59,7 @@ faq:
   - q: How long should I spend there?
     a: Allow 20 to 40 minutes to walk the full circle and look at the carved panels. Add more time if you're combining it with a walk down Paseo de Montejo past Palacio Cantón.
   - q: What is the monument actually showing?
-    a: Colombian artist Rómulo Rozo carved it as a homage to Mexican history in a Maya-inspired style. Hundreds of figures cover the pre-Hispanic era through to modern Mexico. Look for the national eagle on the front and the sacred ceiba tree on the reverse.
+    a: Colombian artist Rómulo Rozo carved it as a homage to Mexican history in a Maya-inspired style. Hundreds of figures cover the pre-Hispanic era through to modern Mexico. Look for the figure of an Indigenous woman, and behind her, on the north side, the national eagle and the sacred ceiba tree.
   - q: Is it a good stop with kids or on a bike?
     a: Yes, but hold children's hands when crossing, because traffic circles the island. On Sunday mornings the Biciruta closes parts of Paseo de Montejo to cars, which makes cycling or walking there much easier. Check the current route before you go.
 aiGenerated: true
@@ -79,8 +79,8 @@ Plan to walk the full circle rather than shooting it from one side. Hundreds of 
 
 Worth looking for as you go:
 
-- **The national eagle** on the front face. It's Mexico's coat-of-arms emblem, an eagle on a cactus, carved in the same Maya-inspired style.
-- **The ceiba tree** on the reverse side. The Maya held the ceiba sacred as the tree linking the underworld, the earth and the sky.
+- **The national eagle** on the north side, behind the figure of an Indigenous woman. It's Mexico's coat-of-arms emblem, an eagle on a cactus, carved in the same Maya-inspired style.
+- **The ceiba tree** behind the eagle. The Maya held the ceiba sacred as the tree linking the underworld, the earth and the sky.
 - **The water** at the base, which softens the stone's hard lines and catches the light at night.
 - **The faces in profile** along the curved walls. Many have the sloping foreheads and heavy ornaments of classic Maya art.
 

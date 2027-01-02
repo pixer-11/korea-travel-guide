@@ -1,9 +1,6 @@
 ---
 title: 'Jiufen Old Street: Travel Guide'
-description: >-
-  Jiufen Old Street is a steep, lantern-lined maze of tea houses, food stalls,
-  and mountain-sea viewpoints in Ruifang District, about 45–60 minutes from
-  Taipei.
+description: Jiufen Old Street is a lantern-lined hillside maze of tea houses, food stalls, and mountain-sea viewpoints in Ruifang District, about 45–60 minutes from Taipei.
 country: Taiwan
 region: Jiufen
 category: attraction
@@ -26,40 +23,38 @@ gallery:
 place:
   id: ChIJcZT7-hdFXTQR0qekplqCFV8
   name: Jiufen Old Street
-  address: 'Jishan St, Ruifang District, New Taipei City, Taiwan 224'
+  address: Jishan St, Ruifang District, New Taipei City, Taiwan 224
   rating: 4.3
   userRatingsTotal: 109968
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=6851525733968553938&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=6851525733968553938&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 25.109807699999998
   lng: 121.8452102
   phone: +886 2 2406 3270
-  openingHours:
-    - 'Monday: 10:00 AM – 8:00 PM'
-    - 'Tuesday: 10:00 AM – 8:00 PM'
-    - 'Wednesday: 10:00 AM – 8:00 PM'
-    - 'Thursday: 10:00 AM – 8:00 PM'
-    - 'Friday: 10:00 AM – 8:00 PM'
-    - 'Saturday: 10:00 AM – 8:00 PM'
-    - 'Sunday: 10:00 AM – 8:00 PM'
   busyness:
     updated: '2026-12-28'
-    weekdayQuiet: [10, 11]
-    weekdayBusy: [16, 17, 18]
-    weekendQuiet: [10, 11]
-    weekendBusy: [14, 15, 16, 17, 18]
-    venueId: 'ven_38564643716c706b657130525154584664682d37545a634a496843'
+    weekdayQuiet:
+      - 10
+      - 11
+    weekdayBusy:
+      - 16
+      - 17
+      - 18
+    weekendQuiet:
+      - 10
+      - 11
+    weekendBusy:
+      - 14
+      - 15
+      - 16
+      - 17
+      - 18
+    venueId: ven_38564643716c706b657130525154584664682d37545a634a496843
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - jiufen
   - top attraction
-quickAnswer: >-
-  Jiufen Old Street is a steep, lantern-lined maze of tea houses, food stalls,
-  and mountain-sea viewpoints in Ruifang District, about 45–60 minutes from
-  Taipei. It's extremely popular, so go on a weekday morning or catch the
-  early-evening lantern glow after 5pm on a weekday. Weekend afternoons are
-  packed shoulder-to-shoulder. Plan for 2–3 hours, mostly on foot, with cash for
-  the stalls.
+quickAnswer: Jiufen Old Street is a lantern-lined hillside maze of tea houses, food stalls, and mountain-sea viewpoints in Ruifang District, about 45–60 minutes from Taipei. It's extremely popular, so go on a weekday morning or catch the early-evening lantern glow after 5pm on a weekday. Weekend afternoons are packed shoulder-to-shoulder. Plan for 2–3 hours, mostly on foot, with cash for the stalls.
 faq:
   - q: How do I get to Jiufen from Taipei?
     a: Take the direct 1062 bus from MRT Zhongxiao Fuxing Station (an hour to an hour and a half), or ride the train to Ruifang Station and transfer to a local bus or taxi for the final 15-20 minutes uphill.
@@ -73,10 +68,10 @@ faq:
     a: Yes, many visitors pair it in one day with Shifen (sky lanterns) and Houtong (cat village), both reachable via the same rail line or by joining a day-tour minivan from Taipei.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
-The alley announces itself before you see it: a funnel of red lanterns strung so tightly overhead that daylight comes through in patches, and underneath, a slow-moving river of people shuffling past stalls selling taro balls, fish ball soup, and grilled squid on sticks. This is Jishan Street, the spine of Jiufen Old Street, and it's steep, stone steps worn smooth by decades of feet, narrow enough that two people with umbrellas have to turn sideways to pass.
+The alley announces itself before you see it: a funnel of red lanterns strung so tightly overhead that daylight comes through in patches, and underneath, a slow-moving river of people shuffling past stalls selling taro balls, fish ball soup, and grilled squid on sticks. This is Jishan Street, the spine of Jiufen Old Street, and it climbs gently along the hillside, narrow enough that two people with umbrellas have to turn sideways to pass.
 
 Jiufen climbs the side of a mountain in New Taipei City's Ruifang District, and that vertical geography is the whole point. Old teahouses stack on wooden stilts above the slope, their windows framing a view that drops to the East China Sea. On a clear afternoon you can see the coastline curve away toward Keelung; on a misty one, the whole town disappears into cloud and the lanterns become the only source of color, which is the scene most people picture when they think of Jiufen (and the reason it's constantly, if inaccurately, linked to Spirited Away).
 

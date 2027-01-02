@@ -1,6 +1,6 @@
 ---
 title: "Lac Beauvert: Jasper Travel Guide (4.8★)"
-description: Lac Beauvert is a small glacier-green lake a short drive east of the Jasper townsite, along Old Fort Point Road, with the Fairmont Jasper Park Lodge on its shore. 4.8★ (286 reviews). What visitors say, hours, and tips.
+description: Lac Beauvert is a small glacier-green lake a short drive east of the Jasper townsite, with the Fairmont Jasper Park Lodge on its shore. 4.8★ (286 reviews). What visitors say, hours, and tips.
 country: "Canada"
 region: "Jasper"
 category: "attraction"
@@ -39,10 +39,10 @@ place:
 tags:
   - "jasper"
   - "top attraction"
-quickAnswer: Lac Beauvert is a small glacier-green lake a short drive east of the Jasper townsite, along Old Fort Point Road, with the Fairmont Jasper Park Lodge on its shore. Walk the flat loop around the water early or late in the day for a quiet shoreline, or when the sun is higher for the strongest colour. Allow 1–2 hours and carry a valid Parks Canada pass.
+quickAnswer: Lac Beauvert is a small glacier-green lake a short drive east of the Jasper townsite, with the Fairmont Jasper Park Lodge on its shore. Walk the flat loop around the water early or late in the day for a quiet shoreline, or when the sun is higher for the strongest colour. Allow 1–2 hours and carry a valid Parks Canada pass.
 faq:
   - q: How do I get to Lac Beauvert from Jasper town?
-    a: Drive or cycle east across the Athabasca River toward Old Fort Point and follow the signs for the Fairmont Jasper Park Lodge. The drive is about ten minutes.
+    a: By car, take Maligne Road off Highway 16 and follow the signs for the Fairmont Jasper Park Lodge, about ten minutes. The road past Old Fort Point to the lake is closed to cars from late October to late June, but you can cycle it all year.
   - q: How long should I spend at Lac Beauvert?
     a: Allow 1–2 hours to walk the flat shoreline loop at an easy pace with photo stops. If you add Lac Annette, Lac Edith or Old Fort Point, make it a half day.
   - q: Do I need a pass to visit Lac Beauvert?
@@ -53,7 +53,7 @@ faq:
     a: The lodge's restaurants and patios welcome non-guests. Keep to the marked paths through the grounds, stay off the golf course, and ask at the front desk about any seasonal rentals.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Green water, log lodge
@@ -62,13 +62,13 @@ The name tells you what to look for. *Beauvert* means "beautiful green" in Frenc
 
 It's a quieter stop than the big-name lakes on the Maligne Road. Most Jasper itineraries skip it, so you can often walk a long stretch of shoreline with only a few other people.
 
-## Getting to Old Fort Point Road
+## Getting to the lake
 
-From the Jasper townsite, head east across the Athabasca River toward Old Fort Point and follow the signs for the lodge. The drive takes about ten minutes. Cyclists use the same route, and it makes an easy ride from town.
+From the Jasper townsite, drive out on Highway 16, turn onto Maligne Road and follow the signs for the lodge, about ten minutes. The road past Old Fort Point to the lake is closed to cars from late October to late June. Cyclists can use it all year.
 
-- **Address:** Old Fort Point Rd, Jasper National Park, AB
+- **Address:** Old Lodge Road (Fairmont Jasper Park Lodge), Jasper, AB
 - **Park pass:** required for anyone stopping inside Jasper National Park. Buy it at the Parks Canada visitor centre in town or online, where the current rates are posted.
-- **Nearby:** Lac Annette and Lac Edith sit just to the north, and the Old Fort Point trailhead is on the road you came in on.
+- **Nearby:** Lac Annette and Lac Edith sit just to the north, and the Old Fort Point trailhead is on Old Fort Point Road.
 
 ## Walking the shoreline
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-sebastian-plaza-de-la-constitucion-san-sebastian
-srcHash: '0b7585c40919'
+srcHash: '3a575d1a5675'
 title: 'Plaza de la Constitución: guía de viaje de San Sebastián (4.5★)'
 description: 'En plena Parte Vieja de San Sebastián, a pocos pasos al norte de la Alameda del Boulevard, se encuentra la Plaza de la Constitución, su plaza mayor porticada. 4.5★ (147 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En plena Parte Vieja de San Sebastián, a pocos pasos al norte de la Alameda del Boulevard, se encuentra la Plaza de la Constitución, su plaza mayor porticada. Merece la visita por los balcones numerados que conserva de cuando se celebraban corridas de toros, y es un buen punto de partida para ir de pintxos. Si viaja en torno al 20 de enero, tenga en cuenta que la Tamborrada arranca aquí a medianoche.
@@ -26,7 +26,7 @@ La plaza que hoy se ve es una reconstrucción. En 1813 las tropas aliadas incend
 
 ## El edificio del reloj
 
-Preside la plaza una fachada con reloj, la del antiguo ayuntamiento. Con el tiempo, el consistorio se trasladó al antiguo casino, junto a los jardines de Alderdi Eder, y este edificio acoge ahora una biblioteca municipal. Es imposible pasarlo por alto, ya que su frontal es el único que rompe la sucesión de balcones.
+Preside la plaza una fachada con reloj, la del antiguo ayuntamiento. Con el tiempo, el consistorio se trasladó al antiguo casino, junto a los jardines de Alderdi Eder, y el edificio de la plaza fue la biblioteca municipal de 1951 a 2000 y más tarde pasó a albergar oficinas del departamento de cultura de la ciudad. Es imposible pasarlo por alto, ya que su frontal es el único que rompe la sucesión de balcones.
 
 Toda la planta baja está porticada, algo muy práctico con el clima de la costa vasca: puede rodear la plaza entera a cubierto, y bajo muchos de los arcos se abren directamente bares de pintxos.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dresden-golden-rider
-srcHash: 'bd7e3348a5e9'
+srcHash: '1d3e66016e39'
 title: 'Jinete Dorado: guía de viaje de Dresde (4.6★)'
 description: En plena Neustadt de Dresde, sobre la Neustädter Markt y en el extremo norte del puente de Augusto (Augustusbrücke), se alza el Jinete Dorado (Goldener Reiter). Con una valoración de 4.6★ (13,589 reseñas), repasamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: El Jinete Dorado (Goldener Reiter) se encuentra en la Neustädter Markt, en la Neustadt de Dresde, justo donde termina por el norte el puente de Augusto (Augustusbrücke). Esta estatua ecuestre dorada de Augusto el Fuerte ocupa una plaza abierta a la que se puede acudir a cualquier hora. Los momentos más tranquilos son de 7am–8am entre semana y de 7am–9am los fines de semana. Conviene evitar en cambio los fines de semana de 12pm–9pm, cuando la plaza alcanza su máxima afluencia.
@@ -75,7 +75,7 @@ En tranvía, bájese en **Neustädter Markt**, parada de las líneas 3, 4, 7 y 9
 
 La estatua es un buen punto de partida. Hacia el norte se extiende la Hauptstraße, un amplio bulevar peatonal bordeado de plátanos. A medio camino se encuentra la Iglesia de los Tres Reyes (Dreikönigskirche), cuya torre se puede subir. La avenida desemboca en la Albertplatz, ya en el límite de la Äußere Neustadt, con sus bares y los patios de la Kunsthofpassage.
 
-En sentido contrario, puede bajar hasta las praderas del Elba en la orilla de la Neustadt. Desde allí se contempla el perfil urbano que pintó Canaletto: de izquierda a derecha, la Hofkirche, la Semperoper detrás y, al otro lado del agua, la cúpula de la Frauenkirche. Si va después de ver la estatua, entenderá por qué Augusto situó su ciudad a orillas de este río.
+En sentido contrario, puede bajar hasta las praderas del Elba en la orilla de la Neustadt. Desde allí se contempla el perfil urbano que pintó Canaletto: al otro lado del agua, de izquierda a derecha, la cúpula de la Frauenkirche, la Hofkirche y la Semperoper. Si va después de ver la estatua, entenderá por qué Augusto situó su ciudad a orillas de este río.
 
 Otros lugares cercanos que merecen una visita:
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hangzhou-xi-lake
-srcHash: 'f87b2a7f5c69'
+srcHash: '2502e29a1eaf'
 title: 'Lago Xi: Guía de viaje de Hangzhou'
 description: El Lago del Oeste (Xī Hú, a veces transliterado como "Xi Lake") es el corazón de agua dulce de Hangzhou y Patrimonio de la Humanidad por la UNESCO, ideal para explorar a pie o en bicicleta.
 quickAnswer: 'El Lago del Oeste (Xī Hú, a veces transliterado como "Xi Lake") es el corazón de agua dulce de Hangzhou y Patrimonio de la Humanidad por la UNESCO, ideal para explorar a pie o en bicicleta por su sendero costero de 15 km, o en barco hasta las islas del centro. Dedícale al menos medio día, o un día completo si quieres rodear todo el lago y subir a una de las colinas cercanas; ve al amanecer o justo antes del atardecer para evitar las multitudes de turistas más numerosas. La entrada a los parques junto al lago y a las calzadas es gratuita: solo se paga por los paseos en barco, algunos lugares como la Pagoda Leifeng, o el alquiler de bicicletas.'
@@ -28,11 +28,11 @@ Los locales lo valoran muy bien (4,7 estrellas en más de 1.100 reseñas), no po
 
 La estación de tren de Hangzhou East (Hangzhou East Railway Station) es el principal punto de llegada si viajas en tren de alta velocidad desde Shanghái (entre 45 minutos y 1,5 horas aproximadamente, según el tren). Desde Hangzhou East, toma la Línea 1 del metro directamente hasta la estación Longxiangqiao, a unos minutos a pie de la orilla oriental del lago, o simplemente toma un taxi/rideshare directamente hasta el lago (unos 25-30 minutos, según el tráfico).
 
-Si te alojas en el centro, se puede llegar al lago caminando desde las zonas de Wulin Square y Hefang Street/Wushan. No hay una "entrada principal" única: la mayoría de los visitantes entran cerca de Yinbin Road, en la orilla norte, o de Nanshan Road, en la orilla este/sur, ambas rodeadas de hoteles y restaurantes.
+Si te alojas en el centro, se puede llegar al lago caminando desde las zonas de Wulin Square y Hefang Street/Wushan. No hay una "entrada principal" única: la mayoría de los visitantes entran cerca de Beishan Road, en la orilla norte, o de Nanshan Road, en la orilla este/sur, ambas rodeadas de hoteles y restaurantes.
 
 ## Qué ver y hacer
 
-Lo clásico es caminar o alquilar una bicicleta compartida y recorrer la Calzada Su (Sudi) o la Calzada Bai (Baidi), dos senderos históricos bordeados de árboles que cruzan el agua y conectan con la Colina Solitaria (Gushan). Desde Gushan se obtiene una de las mejores vistas panorámicas del lago, y se puede visitar gratuitamente el Museo Provincial de Zhejiang (Zhejiang Provincial Museum).
+Lo clásico es caminar o alquilar una bicicleta compartida y recorrer la Calzada Su (Sudi) o la Calzada Bai (Baidi), dos senderos históricos bordeados de árboles que cruzan el agua. La Calzada Bai lleva a la Colina Solitaria (Gushan). Desde Gushan se obtiene una de las mejores vistas panorámicas del lago, y se puede visitar gratuitamente el Museo Provincial de Zhejiang (Zhejiang Provincial Museum).
 
 Hay barcos (pequeños ferris eléctricos o sampanes a remo) que salen hacia la Isla Xiaoying (Xiaoying Island), sede de los "Tres Estanques que Reflejan la Luna", la escena impresa en el reverso del billete de 1 yuan. Cerca de allí, la Pagoda Leifeng (Leifeng Pagoda) ofrece una torre reconstruida con ascensor y vistas al lago, vinculada a la leyenda de la Serpiente Blanca.
 

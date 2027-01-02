@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: inverness-ness-islands
-srcHash: '423ec7121424'
+srcHash: 'a0cfe9cd0c8d'
 title: 'Ness Islands: guía de viaje de Inverness (4,8★)'
-description: 'Las Ness Islands forman una cadena de islas arboladas en mitad del río Ness, en Inverness. Unas pasarelas victorianas las unen con ambas orillas, y se llega en unos 15–20 minutos a pie desde el centro, hacia el sur, por Ness Bank o Ness Walk. Valoración de 4,8★ (1307 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En pleno río Ness, a su paso por Inverness, se encadenan las Ness Islands, unas islas cubiertas de bosque que unas pasarelas victorianas conectan con las dos orillas. Desde el centro de la ciudad se tarda unos 15–20 minutos en llegar a pie, siempre hacia el sur, por Ness Bank o por Ness Walk. No hace falta entrada ni hay verjas, y el lugar está abierto las 24 horas. Para recorrer el circuito junto al río conviene reservar aproximadamente una hora; si quiere subir además al tren en miniatura del cercano Whin Park, necesitará algo más.
+description: 'Las Ness Islands forman una cadena de islas arboladas en mitad del río Ness, en Inverness. Unas pasarelas las unen con ambas orillas, y se llega en unos 15–20 minutos a pie desde el centro, hacia el sur, por Ness Bank o Ness Walk. Valoración de 4,8★ (1307 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En pleno río Ness, a su paso por Inverness, se encadenan las Ness Islands, unas islas cubiertas de bosque que unas pasarelas conectan con las dos orillas. Desde el centro de la ciudad se tarda unos 15–20 minutos en llegar a pie, siempre hacia el sur, por Ness Bank o por Ness Walk. No hace falta entrada ni hay verjas, y el lugar está abierto las 24 horas. Para recorrer el circuito junto al río conviene reservar aproximadamente una hora; si quiere subir además al tren en miniatura del cercano Whin Park, necesitará algo más.
 faq:
   - q: ¿Cómo se llega a las Ness Islands desde el centro de Inverness?
     a: 'Desde el Ness Bridge, camine hacia el sur por cualquiera de las dos orillas: Ness Bank por el lado este o Ness Walk por el oeste. Por el camino verá la catedral de Inverness y el teatro Eden Court. A paso tranquilo, se llega en unos 15–20 minutos.'
@@ -22,7 +22,7 @@ faq:
 
 El paseo de ida ya forma parte de la visita. En pleno centro de Inverness, a partir del Ness Bridge, basta con seguir el curso del río hacia el sur, ya sea por Ness Bank (orilla este) o por Ness Walk (orilla oeste). Quien elija la orilla oeste pasará primero ante la arenisca roja de la catedral de Inverness y después ante el teatro Eden Court. A paso tranquilo, la primera pasarela aparece al cabo de unos 15–20 minutos.
 
-Las islas son franjas de bosque largas y estrechas que dividen el río en varios canales. Unas pasarelas de hierro de época victoriana las conectan entre sí y con ambas orillas. Los senderos son de grava, con raíces que asoman del suelo y bancos orientados hacia el agua.
+Las islas son franjas de bosque largas y estrechas que dividen el río en varios canales. Unas pasarelas las conectan entre sí y con ambas orillas. Los puentes victorianos que daban acceso a las islas se sustituyeron en 1988. Los senderos son de grava, con raíces que asoman del suelo y bancos orientados hacia el agua.
 
 ## Agua, árboles y un pequeño tren
 

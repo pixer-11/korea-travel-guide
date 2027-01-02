@@ -50,10 +50,10 @@ faq:
   - q: How long should I spend here?
     a: Two to three hours covers a solid loop of shopping and street food; add 20–30 minutes if you want to walk over to nearby Myeongdong Cathedral.
   - q: What else is nearby?
-    a: Myeongdong Cathedral is a short walk south, and Lotte Department Store Main Branch and Shinsegae Department Store sit at the edges of the district for duty-free shopping.
+    a: Myeongdong Cathedral is a short walk east, and Lotte Department Store Main Branch and Shinsegae Department Store sit at the edges of the district for duty-free shopping.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -75,7 +75,7 @@ The main street food scene comes alive on the central pedestrian lane, where car
 
 For shopping, the beauty aisle is the main draw: Korean skincare and cosmetics brands cluster here with multiple storefronts each, often stocked with tourist-exclusive gift sets and frequent promotional giveaways (samples, mini masks) at checkout. It's worth asking, as staff sometimes offer these unprompted to foreign visitors. Bigger anchors like Lotte Department Store Main Branch and Shinsegae Department Store sit at the edges of the district and are useful for duty-free shopping or a break from the street crowd.
 
-A few minutes' walk south brings you to **Myeongdong Cathedral**, Seoul's first Gothic-style Catholic cathedral, completed in 1898, a quiet architectural counterpoint to the retail bustle and worth 15–20 minutes if you want a change of pace.
+A few minutes' walk east brings you to **Myeongdong Cathedral**, Seoul's first Gothic-style Catholic cathedral, completed in 1898, a quiet architectural counterpoint to the retail bustle and worth 15–20 minutes if you want a change of pace.
 
 ## When to go
 

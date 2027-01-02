@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ayutthaya-wat-phra-si-sanphet
-srcHash: 'c9a75e90e2c3'
+srcHash: 'c41bcc9b2ede'
 title: 'Wat Phra Si Sanphet: Guía de viaje de Ayutthaya (4.7★)'
 description: 'Wat Phra Si Sanphet es esa silueta de tres chedis que probablemente ya haya visto en cualquier foto de Ayutthaya: el corazón ceremonial del antiguo palacio real, hoy convertido en un amplio campo de ruinas de ladrillo en el borde de la isla histórica de Ayutthaya. 4.7★ (13.880 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: 'Wat Phra Si Sanphet es esa silueta de tres chedis que probablemente ya haya visto en cualquier foto de Ayutthaya: el corazón ceremonial del antiguo palacio real, hoy convertido en un amplio campo de ruinas de ladrillo en el borde de la isla histórica de Ayutthaya. Dedíquele entre 45 y 60 minutos, y venga justo a la apertura o después de media tarde para evitar los autobuses de turistas; combínelo con el cercano Wihan Phra Mongkhon Bophit, justo al lado. Los fines de semana la afluencia es mayor entre las 10:00 y las 17:00, así que conviene evitar esa franja, aunque el recinto abre de 8:00 a 18:00 todos los días.'
@@ -13,12 +13,12 @@ faq:
   - q: ¿Cómo se llega a Wat Phra Si Sanphet desde Bangkok?
     a: Tome un tren o una furgoneta hasta Ayutthaya (unos 75-90 minutos) y desde allí un tuk-tuk o una bicicleta alquilada para cruzar hasta la isla histórica donde se encuentra el templo, a 15-20 minutos en trayecto desde el centro de la ciudad, cerca de la estación de tren.
   - q: ¿Qué debo ponerme para la visita?
-    a: 'Cubra hombros y rodillas: se trata de un antiguo templo real y se espera vestimenta recatada. Use calzado fácil de quitar, ya que en algunas zonas puede pedirse ir descalzo.'
+    a: 'Cubra hombros y rodillas: se trata de un antiguo templo real y se espera vestimenta recatada.'
   - q: ¿Qué otros lugares cercanos merece la pena combinar con esta visita?
     a: Justo al lado se encuentra el Wihan Phra Mongkhon Bophit, con un gran Buda sentado, y tanto Wat Mahathat como Wat Ratchaburana están a un corto trayecto en bicicleta o tuk-tuk, dentro del Parque Histórico de Ayutthaya.
 ---
 
-Los tres chedis se ven antes que cualquier otra cosa. Se elevan en línea por encima de las copas de los árboles a medida que uno se acerca desde la calle Naresuan (Naresuan Road), con su forma de campana y su color de terracota envejecida, y solo al cruzar la puerta y pisar el campo abierto de lo que fueron los terrenos del palacio se entiende la escala real de lo que queda en pie.
+Los tres chedis se ven antes que cualquier otra cosa. Se elevan en línea por encima de las copas de los árboles a medida que uno se acerca desde la calle Naresuan (Naresuan Road), con su forma de campana, y solo al cruzar la puerta y pisar el campo abierto de lo que fueron los terrenos del palacio se entiende la escala real de lo que queda en pie.
 
 No hay techo ni apenas muros: solo plataformas de ladrillo, imágenes de Buda sin cabeza y los restos de columnas que alguna vez sostuvieron las salas del templo real.
 
@@ -52,7 +52,7 @@ Ir temprano por la mañana también significa una luz más suave y temperaturas 
 
 ## Cómo visitarlo como un local
 
-Compre la entrada en la taquilla de acceso y cuente con que la fila avance despacio cuando llegan grupos turísticos en bloque. La vestimenta importa: este sigue siendo un antiguo sitio real y sagrado, así que hay que cubrir hombros y rodillas, y como en la puerta no se alquilan prendas para cubrirse, es mejor resolverlo antes de llegar. Use calzado fácil de quitar, ya que algunas plataformas piden ir descalzo.
+Compre la entrada en la taquilla de acceso y cuente con que la fila avance despacio cuando llegan grupos turísticos en bloque. La vestimenta importa: este sigue siendo un antiguo sitio real y sagrado, así que hay que cubrir hombros y rodillas, y como en la puerta no se alquilan prendas para cubrirse, es mejor resolverlo antes de llegar. Use calzado cómodo para caminar sobre ladrillo antiguo.
 
 El error más común entre quienes visitan el lugar por primera vez es tratarlo como una parada fotográfica de cinco minutos y correr hacia la siguiente ruina. Conviene ir despacio, recorrer todo el circuito, y así se notarán detalles de ladrillo y fragmentos de Buda que la mayoría pasa por alto en su prisa por llegar al punto fotográfico de los tres chedis.
 

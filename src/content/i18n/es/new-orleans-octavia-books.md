@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: new-orleans-octavia-books
-srcHash: 'ca0f91864149'
+srcHash: '339842f51e8b'
 title: 'Octavia Books: Guía de viaje de Nueva Orleans (4.8★)'
-description: Octavia Books es una pequeña librería independiente y cuidada al detalle en el barrio Uptown de Nueva Orleans (New Orleans), cerca de la línea del tranvía y a poca distancia a pie del Garden District. 4.8★ (476 reseñas). Lo que dicen los visitantes, horarios y consejos.
-quickAnswer: Octavia Books es una pequeña librería independiente y cuidada al detalle en el barrio Uptown de Nueva Orleans, cerca de la línea del tranvía y a poca distancia a pie del Garden District. Está más tranquila entre semana de 10am a 11am, o los fines de semana desde las 4pm hasta el cierre (a las 6pm los sábados y a las 5pm los domingos). Evita el sábado y domingo de mediodía a 4pm, cuando hay más gente. Calcula entre 30 y 45 minutos, más si hay algún evento con autores.
+description: Octavia Books es una librería independiente y cuidada al detalle en el barrio Uptown de Nueva Orleans (New Orleans), cerca de la línea del tranvía y río arriba del Garden District. 4.8★ (476 reseñas). Lo que dicen los visitantes, horarios y consejos.
+quickAnswer: Octavia Books es una librería independiente y cuidada al detalle en el barrio Uptown de Nueva Orleans, cerca de la línea del tranvía y río arriba del Garden District. Está más tranquila entre semana de 10am a 11am, o los fines de semana desde las 4pm hasta el cierre (a las 6pm los sábados y a las 5pm los domingos). Evita el sábado y domingo de mediodía a 4pm, cuando hay más gente. Calcula entre 30 y 45 minutos, más si hay algún evento con autores.
 faq:
   - q: ¿Cómo llego a Octavia Books sin coche?
     a: Toma el tranvía de St. Charles Avenue y camina unas cuadras hacia Magazine Street, o usa un servicio de coche compartido — está a unos 15–20 minutos del French Quarter.
@@ -24,17 +24,17 @@ No te vas a topar con este lugar por casualidad. Octavia Books se encuentra en u
 
 El letrero es modesto: un escaparate sencillo repleto de las recomendaciones del personal. Al entrar, las estanterías que llegan hasta el techo, los cálidos pisos de madera y las tarjetas de recomendación escritas a mano dejan claro de inmediato que esto no es una cadena.
 
-Con 4.8 estrellas en cientos de reseñas, es una de las librerías pequeñas más queridas de la ciudad, aunque la mayoría de los visitantes nunca hayan oído hablar de ella.
+Con 4.8 estrellas en cientos de reseñas, es una de las librerías independientes más queridas de la ciudad, aunque la mayoría de los visitantes nunca hayan oído hablar de ella.
 
 ## Cómo llegar
 
-La dirección es 513 Octavia St, justo donde se cruza con Magazine Street: un corredor de boutiques y cafés que vale la pena recorrer de todos modos. Está a pocas cuadras de la línea del tranvía de St. Charles Avenue, a un paseo fácil o un corto trayecto en coche compartido desde el Garden District.
+La dirección es 513 Octavia St, cerca de Magazine Street: un corredor de boutiques y cafés que vale la pena recorrer de todos modos. Está a pocas cuadras de la línea del tranvía de St. Charles Avenue, río arriba del Garden District.
 
 Si te hospedas en el centro (Downtown) o en el French Quarter, calcula entre 15 y 20 minutos en coche, o una combinación de tranvía y una breve caminata. No hay estacionamiento propio, así que espera dar algunas vueltas para encontrar sitio en la calle, algo que suele ser manejable fuera de las horas pico.
 
 ## Qué encontrarás dentro
 
-La selección es pequeña pero muy bien curada. Esta es una tienda escogida a mano, no un almacén. Encontrarás amplias estanterías de literatura sureña, historia de Nueva Orleans y ficción favorita del personal, además de una sólida sección infantil y de autores locales.
+La selección está muy bien curada. Esta es una tienda escogida a mano, no un almacén. Encontrarás amplias estanterías de literatura sureña, historia de Nueva Orleans y ficción favorita del personal, además de una sólida sección infantil y de autores locales.
 
 - Primeras ediciones firmadas de eventos con autores anteriores
 - Una mesa dedicada a no ficción de Luisiana/Nueva Orleans
@@ -56,7 +56,7 @@ El tramo de mayor afluencia es el sábado y el domingo entre mediodía y las 4pm
 Ven una mañana entre semana si puedes. De 10am a 11am está realmente tranquila, y el personal tiene más tiempo para conversar sobre recomendaciones. Este es un lugar donde los libreros realmente leen lo que venden, así que pregunta.
 
 - Se paga con tarjeta o efectivo; ambos son habituales, no hace falta reserva para curiosear
-- Consulta con antelación el calendario de eventos de la tienda. Las firmas de libros pueden llenar el pequeño espacio disponible
+- Consulta con antelación el calendario de eventos de la tienda. Las firmas de libros pueden llenar el espacio disponible
 - Si hay una lectura, llega de 10 a 15 minutos antes; los asientos son limitados y no se reservan con entrada
 - Compra local: las mesas de no ficción de Luisiana y ficción local son la verdadera especialidad de la tienda
 
@@ -66,6 +66,6 @@ Como es un sitio poco conocido en lugar de una parada imprescindible, a menudo r
 
 ## Qué visitar cerca
 
-Magazine Street en sí es el complemento natural, bordeada de tiendas de antigüedades, mostradores de po-boy y tiendas de diseño local durante cuadras en ambas direcciones. Las mansiones del Garden District y el Lafayette Cemetery No. 1 están a un corto trayecto en tranvía si quieres dedicarle una tarde entera.
+Magazine Street en sí es el complemento natural, bordeada de tiendas de antigüedades, mostradores de po-boy y tiendas de diseño local durante cuadras en ambas direcciones. Las mansiones del Garden District y el Lafayette Cemetery No. 1 están a un corto trayecto en tranvía si quieres dedicarle una tarde entera. El cementerio solo se puede visitar en una visita guiada.
 
 Para un bocado ligero después de la visita, los cafés cercanos de Magazine Street están pensados para los locales, no para los autobuses turísticos — otra razón por la que este rincón de Uptown premia un ritmo más pausado.

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: kolkata-kolkata-rajbari
-srcHash: 'fbe9ee8b7dbc'
+srcHash: '031105fce898'
 title: Kolkata Rajbari：加尔各答南城孟加拉菜馆就餐指南（4.6★）
 description: Kolkata Rajbari位于加尔各答南部卡利加特（Kalighat）的Jatin Das Road，店面宽敞，氛围轻松，主打咖喱、米饭和其他孟加拉传统菜，价位中等。这家店评分4.6★（17,459条评价），本文汇总了食客评价、营业时间和实用建议。
 quickAnswer: Kolkata Rajbari位于加尔各答南部卡利加特（Kalighat）的Jatin Das Road，店面宽敞，氛围轻松，主打咖喱、米饭和其他孟加拉传统菜，价位中等。每天12:00–23:00营业。这家店人气很旺，建议中午一开门就到；如果店家接受预订，最好提前订位。
@@ -65,7 +65,7 @@ faq:
 
 在这里吃午饭，很适合安排进加尔各答南城一日游。可以搭配以下任意一处：
 
-- **卡利女神庙（Kalighat Kali Temple）**：加尔各答最重要的印度教圣地之一，位于餐厅西南方向约一公里处。早上是信众前来朝拜（darshan）的时间，最好在午饭前去。
+- **卡利女神庙（Kalighat Kali Temple）**：加尔各答最重要的印度教圣地之一，距餐厅约一公里。早上是信众前来朝拜（darshan）的时间，最好在午饭前去。
 - **拉宾德拉湖（Rabindra Sarobar）**：位于餐厅南边的一大片湖。很多人在湖边小路上散步，饭后去走走，正好消化消化羊肉。
 - **Lake Market**：就在附近的Rash Behari Avenue上，卖鱼、卖花，也能体验加尔各答人的日常采买。
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nazca-nazca-spider
-srcHash: 'a029d0e892d9'
+srcHash: '86150f1baf46'
 title: 'La Araña de Nazca: guía de viaje'
 description: La Araña es uno de los geoglifos de las Líneas de Nazca y se encuentra en pleno desierto, junto a la Carretera Panamericana (PE-1S), a las afueras de la ciudad de Nazca, en Perú. No se puede llegar a ella a pie.
 quickAnswer: La Araña es uno de los geoglifos de las Líneas de Nazca y se encuentra en pleno desierto, junto a la Carretera Panamericana (PE-1S), a las afueras de la ciudad de Nazca, en Perú. No se puede llegar a ella a pie. Para contemplarla hay que subir a una de las avionetas turísticas que despegan del aeródromo de Nazca, a ser posible en un vuelo matutino, cuando el aire está más tranquilo.
@@ -61,7 +61,7 @@ Si prefiere no volar, puede ver las Manos y el Árbol desde el mirador junto a l
 
 Los investigadores llevan décadas debatiendo sobre la función de las líneas. Entre las teorías figuran calendarios astronómicos, senderos rituales y ruegos para pedir agua en uno de los lugares más áridos del planeta. En el caso concreto de la Araña, se ha sugerido que representa un tipo de araña propia de la Amazonía, muy lejos de esta costa. Conviene tomarlo como una interpretación más y no como una respuesta definitiva.
 
-El mejor contexto se encuentra en tierra, en la propia ciudad. El Museo María Reiche lleva el nombre de la matemática alemana que dedicó décadas a cartografiar y proteger las líneas. En la ciudad también se ofrece una charla en un planetario que aborda las teorías astronómicas; ambas propuestas merecen una velada.
+El mejor contexto se encuentra en tierra. El Museo María Reiche, a unos 27 km al norte de la ciudad de Nazca, lleva el nombre de la matemática alemana que dedicó décadas a cartografiar y proteger las líneas. En la ciudad también se ofrece una charla en un planetario que aborda las teorías astronómicas y que merece una velada.
 
 ## Un día completo en la pampa
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-myeongdong-shopping-street
-srcHash: 'f4c1c830061b'
+srcHash: '1f12d0af4eb8'
 title: 'Calle comercial de Myeongdong: guía de viaje de Seúl'
 description: Myeongdong es el mayor distrito de compras callejeras y comida callejera de Seúl, concentrado en una cuadrícula compacta a pocos minutos de las estaciones de Euljiro o Myeongdong.
 quickAnswer: Myeongdong es el mayor distrito de compras callejeras y comida callejera de Seúl, concentrado en una cuadrícula compacta a pocos minutos de las estaciones de metro de Euljiro o Myeongdong. La calle está más llena de 11:00 a 20:00, más o menos, todos los días, así que ve después de las 20:00 para comprar cosméticos y probar tteokbokki, hotteok y brochetas con más espacio. Reserva de 2 a 3 horas, más si quieres una comida completa sentado o una escapada a la Catedral de Myeongdong.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo debería quedarme aquí?
     a: De dos a tres horas cubren un buen recorrido de compras y comida callejera; añade de 20 a 30 minutos si quieres caminar hasta la cercana Catedral de Myeongdong.
   - q: ¿Qué más hay cerca?
-    a: La Catedral de Myeongdong está a un corto paseo hacia el sur, y la sede principal de Lotte Department Store y Shinsegae Department Store se encuentran en los límites del distrito, ideales para compras libres de impuestos.
+    a: La Catedral de Myeongdong está a un corto paseo hacia el este, y la sede principal de Lotte Department Store y Shinsegae Department Store se encuentran en los límites del distrito, ideales para compras libres de impuestos.
 ---
 
 ## Por qué ir
@@ -39,7 +39,7 @@ En cuanto a las compras, el pasillo de belleza es el gran atractivo: las marcas 
 
 Los grandes almacenes ancla, como la sede principal de Lotte Department Store y Shinsegae Department Store, se encuentran en los límites del distrito y son útiles para compras libres de impuestos o para descansar del bullicio de la calle.
 
-A pocos minutos a pie hacia el sur se llega a la **Catedral de Myeongdong**, la primera catedral católica de estilo gótico de Seúl, terminada en 1898, un contrapunto arquitectónico tranquilo frente al bullicio comercial y que merece 15-20 minutos si quieres un cambio de ritmo.
+A pocos minutos a pie hacia el este se llega a la **Catedral de Myeongdong**, la primera catedral católica de estilo gótico de Seúl, terminada en 1898, un contrapunto arquitectónico tranquilo frente al bullicio comercial y que merece 15-20 minutos si quieres un cambio de ritmo.
 
 ## Cuándo ir
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: incheon-eurwangni-beach
-srcHash: '9fea000fbe8e'
+srcHash: '1c7eee15626e'
 title: 'Playa Eurwangni: Guía de viaje de Incheon (4,4★)'
 description: 'Cerca del Aeropuerto Internacional de Incheon se extiende una amplia franja de arena clara y suavemente curvada: la playa de Eurwangni, lo bastante cercana para una escapada de medio día durante una escala, y lo bastante tranquila como para sentirse un pueblo costero antes que una playa urbana. 4,4★ (138 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Cerca del Aeropuerto Internacional de Incheon se extiende una amplia franja de arena clara y suavemente curvada: la playa de Eurwangni, lo bastante cercana para una escapada de medio día durante una escala, y lo bastante tranquila como para sentirse un pueblo costero antes que una playa urbana. Conviene ir en la mañana de un día laborable o bastante antes de la puesta de sol, que es cuando hay menos gente, y llevar efectivo para los puestos de mariscos junto a la orilla. Se llega fácilmente en taxi o autobús desde el aeropuerto en 20-30 minutos, lo que la convierte en una de las playas más convenientes de Corea para un "recién aterrizado, ¿por qué no?".'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo conviene planear para la visita?
     a: Al menos una o dos horas permiten disfrutar de la arena, comer algo en un puesto de mariscos y ver la puesta de sol; tratarla como una parada rápida le resta valor a la experiencia.
   - q: ¿Se puede combinar con algo cercano?
-    a: 'Sí: la playa Wangsan queda justo al sur por un sendero costero, lo que la convierte en un complemento fácil para una salida de medio día, sobre todo si ya se está cerca del aeropuerto.'
+    a: 'Sí: la playa Wangsan queda justo al norte, lo que la convierte en un complemento fácil para una salida de medio día, sobre todo si ya se está cerca del aeropuerto.'
 ---
 
 ## Por qué ir
@@ -36,7 +36,7 @@ Con la dirección 16-15 Yongyuseo-ro 302beon-gil, cualquier taxista llegará dir
 
 ## Qué ver y hacer
 
-La atracción principal es la playa misma: lo bastante amplia como para encontrar arena libre incluso en un día concurrido. Se puede caminar por la orilla hacia el sur, hasta la playa Wangsan, su vecina más tranquila, conectada por un sendero costero ideal para un paseo sin prisa.
+La atracción principal es la playa misma: lo bastante amplia como para encontrar arena libre incluso en un día concurrido. La playa Wangsan, su vecina más tranquila, queda justo al norte.
 
 Buena parte de la orilla está bordeada de pinos, que ofrecen sombra para quienes llevan una manta y una nevera portátil para hacer un picnic. En los meses más cálidos se instalan alquileres de motos acuáticas y banana boats junto al agua, y sencillos puestos de mariscos venden mariscos a la parrilla, calamar seco y cerveza fría justo al borde de la arena.
 

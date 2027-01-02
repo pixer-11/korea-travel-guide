@@ -5,15 +5,6 @@ country: "India"
 region: "Rishikesh"
 category: "attraction"
 pubDate: "2026-11-24T07:44:13.294Z"
-heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/9/9b/Rishikesh_rafting_point.jpg"
-  credit: "Photo: Goel.tushar042 / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Rishikesh_rafting_point.jpg"
-  via: "act"
-  focus:
-    x: 50
-    y: 50
 gallery: []
 place:
   id: "ChIJJRCLCPsWCTkR2yiQBZpQg1I"
@@ -44,6 +35,7 @@ aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-24'
 updatedDate: '2026-12-25'
+photoless: true
 ---
 
 ## A pause on the Neergarh road

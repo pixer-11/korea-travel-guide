@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: york-york-city-walls
-srcHash: '76292d7137b3'
+srcHash: '077f9b5c98f0'
 title: 'Murallas de York: guía de viaje (4.7★)'
 description: Las murallas de York rodean el centro de la ciudad y pueden recorrerse desde las 8am hasta el anochecer sin necesidad de entrada. Con una valoración de 4.7★ (2,715 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: Las murallas de York (York City Walls) rodean el centro de la ciudad y pueden recorrerse desde las 8am hasta el anochecer, sin necesidad de entrada. Entre semana están tranquilas a cualquier hora. Los fines de semana conviene evitar la franja de 11am a 6pm, cuando el estrecho paseo registra más afluencia. Si tiene que elegir un tramo, quédese con el que une Bootham Bar y Monk Bar, desde el que se contempla la catedral de York (York Minster).
@@ -22,7 +22,7 @@ faq:
 
 El camino discurre a la misma altura que las chimeneas de York. A sus pies, el tráfico se abre paso por las puertas de piedra por las que antaño pasaban apretados los carros. A un lado se extienden patios traseros y tejados de casas adosadas; al otro, desciende un talud de hierba que en primavera se cubre de narcisos.
 
-La piedra, una caliza magnesiana de tono claro, es en su mayor parte medieval. Solo cerca de la mitad del recorrido sigue el trazado de la fortaleza que los romanos fundaron aquí en el año 71 d. C. El parapeto resulta más bajo de lo que uno imagina, y en muchos tramos el lado interior no tiene protección alguna: la ciudad se abre a su lado a cada paso.
+La piedra, una caliza magnesiana de tono claro, es en su mayor parte medieval. Los romanos fundaron aquí una fortaleza en el año 71 d. C., y las murallas actuales siguen el trazado de cerca de la mitad de sus muros. El parapeto resulta más bajo de lo que uno imagina, y en muchos tramos el lado interior no tiene protección alguna: la ciudad se abre a su lado a cada paso.
 
 ## Las murallas, de puerta en puerta
 
@@ -43,7 +43,7 @@ Más amplio y tranquilo es el sector suroeste, en torno a Micklegate. Pasa por e
 
 ## Cuándo ir
 
-Las puertas suelen abrir a las 8am todos los días excepto el día de Navidad y cierran al anochecer. El ayuntamiento empieza a cerrar las puertas con llave a las 3:30pm de noviembre a enero, a las 4:30pm en febrero, a las 5:30pm en marzo, a las 7:30pm en abril, a las 8pm en mayo y agosto, a las 9pm en junio y julio, a las 6pm o 7pm en septiembre y a las 5pm en octubre. Tarda alrededor de una hora en completar la ronda. Entre semana hay poca gente, así que cualquier momento es bueno. Los fines de semana la situación cambia: procure no subir entre las 11am y las 6pm los sábados y domingos, porque en los tramos donde solo cabe una persona se forman colas lentas.
+Las puertas suelen abrir a las 8am todos los días excepto el día de Navidad y cierran al anochecer. El ayuntamiento empieza a cerrar las puertas con llave entre las 3:30pm, en pleno invierno, y las 9pm, en junio y julio, según la época del año. Tarda alrededor de una hora en completar la ronda. Entre semana hay poca gente, así que cualquier momento es bueno. Los fines de semana la situación cambia: procure no subir entre las 11am y las 6pm los sábados y domingos, porque en los tramos donde solo cabe una persona se forman colas lentas.
 
 Si empieza a las 8am un fin de semana, tendrá el tramo de la catedral casi para usted solo. El ayuntamiento también cierra las murallas cuando soplan vientos muy fuertes o cuando hay hielo o nieve y los peldaños desgastados se vuelven resbaladizos.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: whistler-olympic-rings
-srcHash: 'ae122729bcc0'
+srcHash: '4d6fdf56472d'
 title: 'Anillos Olímpicos de Whistler: guía de viaje (4.7★)'
 description: Los Anillos Olímpicos de Whistler se encuentran en la plaza olímpica de Whistler (Whistler Olympic Plaza), en 4163 Village Stroll, a poca distancia a pie de las telecabinas Village y Blackcomb. Con 4.7★ (642 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En 4163 Village Stroll, dentro de la plaza olímpica de Whistler (Whistler Olympic Plaza), se alzan los Anillos Olímpicos, a pocos pasos de las telecabinas Village y Blackcomb. El lugar está abierto las 24 horas. Los fines de semana hay menos gente de 7am a 8am y de 12pm a 1pm, mientras que de 1pm a 11pm se registra la mayor afluencia. Conviene, por tanto, fotografiarlos temprano o a la hora del almuerzo.
@@ -31,7 +31,7 @@ Ninguna carretera llega directamente hasta los anillos. Como Whistler Village es
 - **Desde Vancouver:** unas dos horas de viaje hacia el norte por la autopista 99, conocida como Sea-to-Sky Highway.
 - **Estacionamiento:** los estacionamientos municipales Day Lots se encuentran en las afueras de la villa. Las tarifas figuran en las máquinas de pago.
 - **Desde las telecabinas:** las bases de Whistler y Blackcomb quedan a pocos minutos a pie.
-- **En autobús:** el transporte público local tiene parada en Whistler Village Gateway Loop, a un breve paseo.
+- **En autobús:** los autobuses locales usan el Gondola Transit Exchange, en la villa, a un breve paseo.
 
 ## La foto perfecta sin multitudes
 

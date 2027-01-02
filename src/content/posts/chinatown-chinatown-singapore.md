@@ -26,32 +26,24 @@ gallery:
 place:
   id: ChIJQ37YS3MZ2jEReqrALU2hEew
   name: Chinatown Singapore
-  address: '75 Pagoda St, Singapore 059234'
+  address: 75 Pagoda St, Singapore 059234
   rating: 4.4
   userRatingsTotal: 8417
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=17010554620407229050&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=17010554620407229050&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 1.2834283
   lng: 103.8444521
   phone: +65 6221 5115
-  openingHours:
-    - 'Monday: 10:00 AM – 10:00 PM'
-    - 'Tuesday: 10:00 AM – 10:00 PM'
-    - 'Wednesday: 10:00 AM – 10:00 PM'
-    - 'Thursday: 10:00 AM – 10:00 PM'
-    - 'Friday: 10:00 AM – 10:00 PM'
-    - 'Saturday: 10:00 AM – 10:00 PM'
-    - 'Sunday: 10:00 AM – 10:00 PM'
+  hoursOmitted: Hours change with the season, see the guide
 tags:
   - marina bay
   - local market
-quickAnswer: Chinatown Singapore sits at 75 Pagoda St in the heart of Chinatown, a 20-minute walk or three MRT stops from Marina Bay. It's a well-visited market district, not a secret, so the move is timing your visit around the 10am–10pm hours rather than expecting empty lanes. Come for the temples and street stalls on Pagoda, Trengganu and Smith Streets, and pair it with an evening walk back to Marina Bay for the skyline.
+quickAnswer: Chinatown Singapore sits at 75 Pagoda St in the heart of Chinatown, a 20-minute walk or three MRT stops from Marina Bay. It's a well-visited market district, not a secret, so time your visit well rather than expecting empty lanes. The streets are public, and shops, stalls and temples keep their own hours. Come for the temples and street stalls on Pagoda, Trengganu and Smith Streets, and pair it with an evening walk back to Marina Bay for the skyline.
 faq:
   - q: Where exactly is Chinatown Singapore in relation to Marina Bay?
     a: It's at 75 Pagoda St, about a 20-minute walk from the Marina Bay waterfront, or three stops on the Downtown Line to Bayfront for Marina Bay Sands.
   - q: What's the best time to avoid crowds?
-    a: Weekday mornings shortly after the 10am opening are calmest; weekends and evenings draw the heaviest foot traffic, especially on Pagoda and Trengganu Streets.
+    a: Weekday mornings around 10am are calmest; weekends and evenings draw the heaviest foot traffic, especially on Pagoda and Trengganu Streets.
   - q: How do I get there by MRT?
     a: Take the Downtown or North East Line to Chinatown MRT station and use Exit A for Pagoda Street, or Telok Ayer station on the Downtown Line for Thian Hock Keng and Club Street.
   - q: How much time should I plan for a visit?
@@ -67,7 +59,7 @@ updatedDate: '2027-01-02'
 
 Chinatown Singapore is five linked neighborhoods, not one street. Pagoda, Trengganu, Temple and Smith Streets form the shopping spine; Ann Siang and Club Street sit uphill with restored shophouses.
 
-The whole district runs 10am to 10pm daily, every day of the week, no exceptions listed. Stalls along Pagoda Street sell fans, silk, lanterns and souvenir T-shirts under a covered walkway, so rain doesn't stop the shopping.
+The streets have no closing time, but shops, stalls and temples keep their own hours: Sri Mariamman Temple, for one, opens 6am to 12pm and 6pm to 9pm (9:15pm on Fridays). Stalls along Pagoda Street sell fans, silk, lanterns and souvenir T-shirts under a covered walkway, so rain doesn't stop the shopping.
 
 Anchor stops: Buddha Tooth Relic Temple on South Bridge Road, Sri Mariamman Temple (Singapore's oldest Hindu temple) on the same street, and Thian Hock Keng on Telok Ayer Street, one of the city's oldest Hokkien temples.
 
@@ -79,7 +71,7 @@ Telok Ayer MRT (Downtown Line) is the better exit if you're heading straight for
 
 ## Reading the crowds
 
-This is a very popular market district, so don't expect a quiet find. Weekday mornings right after the 10am opening are calmest, before tour groups and lunch-hour office crowds arrive.
+This is a very popular market district, so don't expect a quiet find. Weekday mornings around 10am are calmest, before tour groups and lunch-hour office crowds arrive.
 
 Evenings bring the district's other identity: the temples glow against the shophouse facades, but foot traffic peaks then too.
 

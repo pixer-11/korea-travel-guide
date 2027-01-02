@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kutaisi-colchis-fountain
-srcHash: '1733604635bf'
+srcHash: 'fc0d6937a41d'
 title: 'Fuente de la Cólquida: guía de viaje de Kutaisi (4.7★)'
 description: 'En pleno centro de Kutaisi (Georgia), la Fuente de la Cólquida preside la plaza de David el Constructor. Valoración de 4.7★ con 4,326 reseñas: opiniones de visitantes, horarios y consejos.'
 quickAnswer: En pleno centro de Kutaisi (Georgia), la Fuente de la Cólquida preside la plaza de David el Constructor. Sus figuras doradas reproducen antiguos objetos colquídeos, en su mayoría hallados en el yacimiento arqueológico de Vani. Como la plaza está abierta a todas horas, puede acercarse gratis cuando quiera y completar la visita con el Puente Blanco y el Bazar Verde, ambos a pocos minutos a pie.
@@ -22,7 +22,7 @@ faq:
 
 El oro abunda en la plaza principal de Kutaisi. En el centro de la plaza de David el Constructor (Davit Aghmashenebeli Square) se alza la Fuente de la Cólquida, rodeada por el tráfico que gira sin cesar a su alrededor. Sobre los bordes escalonados de piedra que dominan los estanques se yerguen animales y figuras humanas dorados, y cada uno de ellos reproduce a gran escala un pequeño objeto colquídeo.
 
-La mayoría de los originales salieron a la luz en Vani, la antigua ciudad de la Cólquida situada al oeste de Kutaisi. Fue precisamente la orfebrería local la que llevó al mito griego a enviar hasta aquí a Jasón y los argonautas en busca del vellocino de oro. A Kutaisi se la identifica a menudo con Ea, la legendaria capital de la Cólquida, y la fuente plasma ese vínculo en metal.
+La mayoría de los originales salieron a la luz en Vani, la antigua ciudad de la Cólquida situada al suroeste de Kutaisi. Fue precisamente la orfebrería local la que llevó al mito griego a enviar hasta aquí a Jasón y los argonautas en busca del vellocino de oro. A Kutaisi se la identifica a menudo con Ea, la legendaria capital de la Cólquida, y la fuente plasma ese vínculo en metal.
 
 ## Cómo leer las estatuas
 
@@ -43,7 +43,7 @@ La fuente es el punto de partida ideal para recorrer el centro de Kutaisi. Todo 
 - **Bazar Verde**, el mercado central, a pocas manzanas.
 - **Catedral de Bagrati**, en la colina del otro lado del río. Se sube por una cuesta empinada, aunque también se llega en un trayecto corto en taxi.
 
-Desde el Aeropuerto Internacional David el Constructor de Kutaisi, a unos 20 km al oeste, salen autobuses y taxis hacia el centro. Basta con pedir la fuente o «Shadrevani» para que los conductores sepan adónde ir. En la fuente sobran quince o veinte minutos; si después sigue hacia Bagrati y el mercado, reserve media jornada.
+Desde el Aeropuerto Internacional de Kutaisi, a unos 20 km al oeste, salen autobuses y taxis hacia el centro. Basta con pedir la fuente o «Shadrevani» para que los conductores sepan adónde ir. En la fuente sobran quince o veinte minutos; si después sigue hacia Bagrati y el mercado, reserve media jornada.
 
 ## Hasta la Kolkhetis Shadrevani
 

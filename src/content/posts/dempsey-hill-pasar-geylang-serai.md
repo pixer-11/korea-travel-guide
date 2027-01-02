@@ -65,7 +65,7 @@ faq:
     a: It stays relatively under-the-radar for tourists. Weekday mornings before 9am are calmest; weekends and Ramadan season bring the biggest crowds.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## A market that plays by its own rules
 
@@ -75,9 +75,9 @@ That distance is actually the point. Where Dempsey trades in restored military b
 
 ## Why it's worth the detour
 
-The building itself is a landmark: a two-storey complex with a distinctive tiered roof echoing traditional Malay kampong architecture, built to replace the original market that burned down decades ago.
+The building itself is a landmark: a two-storey complex with a distinctive tiered roof echoing traditional Malay kampong architecture, the result of a rebuild that began in 2006 and was completed in 2009.
 
-Downstairs is a proper wet market, fishmongers shouting over buckets of prawns, spice vendors with sacks of dried chilli and cumin, fabric stalls selling batik and songket. Upstairs is a hawker centre serving some of the city's more traditional Malay and Indonesian food.
+Downstairs is a proper wet market, fishmongers shouting over buckets of prawns, spice vendors with sacks of dried chilli and cumin. The complex also has stalls selling batik and songket. Upstairs is a hawker centre serving some of the city's more traditional Malay and Indonesian food.
 
 It's rated well by those who do find it, and it stays refreshingly under the radar compared to Singapore's bigger tourist-facing markets.
 
@@ -90,11 +90,11 @@ Come hungry, because the upstairs food centre is the real draw for most visitors
 - **Kueh** stalls selling colourful glutinous rice snacks by the piece
 - Fresh **durian** in season from vendors just outside
 
-Downstairs, the fabric and spice sections are worth a slow walk even if you're not buying. The colours and smells alone are a sensory hit you won't get in a mall.
+The fabric and spice stalls are worth a slow walk even if you're not buying. The colours and smells alone are a sensory hit you won't get in a mall.
 
 ## Getting there
 
-The market sits right by Paya Lebar MRT station, a short walk from Exit E or the connected Paya Lebar Quarter mall.
+The market is a short walk from Paya Lebar MRT station and the connected Paya Lebar Quarter mall.
 
 If you're coming from Dempsey Hill, factor in the crosstown trip: a taxi or ride-share is more direct than public transport if you're short on time. Many visitors pair it with a wander through the surrounding Geylang Serai neighbourhood, including the former Malay Village site nearby and Wisma Geylang Serai.
 

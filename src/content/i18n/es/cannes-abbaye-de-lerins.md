@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cannes-abbaye-de-lerins
-srcHash: '7d038c7e3c5c'
+srcHash: 'fd49a59ac6cc'
 title: 'Abadía de Lérins: Guía de Viaje de Cannes (4.7★)'
 description: 'La Abadía de Lérins se encuentra en la Isla de San Honorato (Île Saint-Honorat), la más pequeña de las dos islas de Lérins frente a Cannes, a la que solo se puede llegar en un ferry de 15-20 minutos desde el Vieux Port de Cannes. 4.7★ (1.426 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La Abadía de Lérins se encuentra en la Isla de San Honorato (Île Saint-Honorat), la más pequeña de las dos islas de Lérins frente a Cannes, a la que solo se puede llegar en un ferry de 15-20 minutos desde el Vieux Port de Cannes. Los monjes viven allí desde el siglo V, y la torre monasterio fortificada que se alza en la costa empezó a construirse en el siglo XI. Conviene tomar el primer barco del día, sobre todo los fines de semana, cuando la afluencia aumenta rápidamente a partir de las 11:00.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuánto tiempo hay que reservar para la visita?
     a: Conviene calcular entre dos y tres horas para dar la vuelta a la isla a pie y ver la iglesia abacial, las capillas y la torre fortificada. Los senderos son llanos y la isla mide unos 1,5 km de largo y 400 m de ancho.
   - q: ¿Hay algún lugar donde comer o comprar algo en la isla?
-    a: Sí. El restaurante La Tonnelle solo sirve almuerzos y en la tienda de los monjes se venden su propio vino y un licor de hierbas llamado Lerina. En la isla no hay cajero automático.
+    a: Hay una tienda, pero conviene llevar algo de comer. El restaurante La Tonnelle dice en su propia página que está cerrado, con la reapertura aplazada y sin fecha. En la tienda de los monjes se venden su propio vino y un licor de hierbas llamado Lerina. En la isla no hay cajero automático.
 ---
 
 ## Cómo llegar a la isla
@@ -44,7 +44,7 @@ Al tratarse de un monasterio en funcionamiento y no de una atracción turística
 
 ## Cómo visitar respetando a los monjes
 
-Este es un lugar de culto, no un destino de playa. Conviene vestir con recato, sin trajes de baño ni hombros al descubierto, especialmente si se piensa entrar en las capillas o en la iglesia abacial. Los visitantes son bienvenidos a la misa, que suele celebrarse a las 11:25 de lunes a sábado y a las 9:50 los domingos.
+Este es un lugar de culto, no un destino de playa. Conviene vestir con recato, sin trajes de baño ni hombros al descubierto, especialmente si se piensa entrar en las capillas o en la iglesia abacial. Los visitantes son bienvenidos a la misa. Las páginas oficiales indican las 11:25 o las 11:30 de martes a sábado y las 9:50 o las 10:00 los domingos, así que conviene confirmarlo con la abadía. Según sus avisos, la misa del lunes es a las 7:45, antes del primer barco.
 
 Las voces se oyen a distancia en los alrededores de la abadía, así que conviene hablar en voz baja. Algunas zonas del monasterio, al estar en funcionamiento, están vedadas a los visitantes; la señalización marca el límite con claridad, y vale la pena respetarlo en lugar de cruzarlo por conseguir una foto.
 

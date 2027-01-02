@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kampot-bokor-hill-station
-srcHash: '3f616a53fd64'
+srcHash: '4632050cc7f7'
 title: 'Bokor Hill Station: guía de viaje de Kampot (4,3★)'
 description: 'Bokor Hill Station se alza en lo alto de la montaña Bokor, a una hora en coche desde la ciudad de Kampot, dentro del Parque Nacional Preah Monivong (Bokor). 4,3★ (3.004 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Bokor Hill Station se alza en lo alto de la montaña Bokor, a una hora en coche desde la ciudad de Kampot, dentro del Parque Nacional Preah Monivong (Bokor). Merece la pena ir por las ruinas envueltas en niebla de la antigua estación colonial francesa, por el restaurado Bokor Palace Hotel y por las amplias vistas sobre el golfo de Tailandia. Conviene reservar medio día o un día completo, y llegar temprano antes de que las nubes cubran el paisaje.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el mejor momento del día para visitarlo?
     a: Lo mejor es ir por la mañana. Las nubes y la niebla suelen cubrir la meseta a partir de primera hora de la tarde y pueden bloquear por completo las vistas costeras.
   - q: ¿Cuál es la mejor época del año para visitarlo?
-    a: La temporada seca (aproximadamente de noviembre a abril) ofrece las vistas más despejadas. Conviene visitarlo en temporada de lluvias (de junio a octubre) si el objetivo es ver la cascada Popokvil con agua.
+    a: La temporada seca (aproximadamente de noviembre a abril) ofrece las vistas más despejadas. Conviene visitarlo en temporada de lluvias (de mayo a octubre) si el objetivo es ver la cascada Popokvil con agua.
   - q: ¿Hay que pagar entrada?
     a: Las normas han ido cambiando con el tiempo, así que conviene confirmar in situ el coste actual de entrada al parque o al lugar, en lugar de dar por hecho que es gratuito.
 ---
@@ -36,7 +36,7 @@ El Palacio Negro, la residencia en ruinas que perteneció al rey Sihanouk, está
 
 Otras paradas que vale la pena incluir en la visita:
 
-- **La cascada Popokvil**: a poca distancia de la carretera principal, en un pequeño desvío; se ve en su mejor momento en temporada de lluvias (aproximadamente de junio a octubre), cuando realmente lleva agua
+- **La cascada Popokvil**: a poca distancia de la carretera principal, en un pequeño desvío; se ve en su mejor momento en temporada de lluvias (aproximadamente de mayo a octubre), cuando realmente lleva agua
 - **Wat Sampov Pram**: una pagoda en lo alto de la colina con estatuas budistas y vistas panorámicas
 - **El nuevo complejo con casino Thansur Bokor**: moderno y algo discordante junto a las ruinas, pero que merece un vistazo precisamente por ese contraste
 

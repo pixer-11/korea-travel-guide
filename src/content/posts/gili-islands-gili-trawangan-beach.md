@@ -1,6 +1,6 @@
 ---
 title: 'Gili Trawangan Beach: Gili Islands Travel Guide (4.6★)'
-description: Gili Trawangan's main beach strip is best at sunrise (calm, empty, glassy water) or right at sunset, when the sun goes down toward Bali and Mount Agung. Midday sun and midweek boat arrivals are the main crowds to dodge. 4.6★ (234 reviews). What visitors say, hours, and tips.
+description: Gili Trawangan's main beach strip, on the east side, is best at sunrise (calm, empty, glassy water); for sunset toward Bali and Mount Agung, cross to the west side. Midday sun and midweek boat arrivals are the main crowds to dodge. 4.6★ (234 reviews). What visitors say, hours, and tips.
 country: Indonesia
 region: Gili Islands
 category: hidden-gem
@@ -36,7 +36,7 @@ place:
 tags:
   - gili islands
   - hidden gem
-quickAnswer: Gili Trawangan's main beach strip is best at sunrise (calm, empty, glassy water) or right at sunset, when the sun goes down toward Bali and Mount Agung. Midday sun and midweek boat arrivals are the main crowds to dodge. There's no traffic on the island (no cars, no motorbikes), so plan on walking, cycling, or a horse cart (cidomo) to reach quieter stretches north and east of the harbor.
+quickAnswer: Gili Trawangan's main beach strip, on the east side, is best at sunrise (calm, empty, glassy water); for sunset toward Bali and Mount Agung, cross to the west side. Midday sun and midweek boat arrivals are the main crowds to dodge. There's no traffic on the island (no cars, no motorbikes), so plan on walking, cycling, or a horse cart (cidomo) to reach quieter stretches north and east of the harbor.
 faq:
   - q: How do I get to Gili Trawangan Beach?
     a: By boat only — fast boats from Bali (Padang Bai or Serangan) take 1.5–2 hours, or public boats from Bangsal harbor near Pemenang on Lombok take under an hour. There are no cars or motorbikes on the island, so plan to walk, cycle, or take a cidomo horse cart from the harbor.
@@ -50,10 +50,10 @@ faq:
     a: Yes, Gili Meno and Gili Air are both a short public boat ride away and make an easy day trip or overnight add-on from Trawangan.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
-You feel the difference the moment you step off the boat: no engines, no horns, just the crunch of sand under bare feet and the clop of a cidomo horse cart somewhere behind you. Gili Trawangan runs on no motorized traffic at all, and that single fact shapes everything about how the beach feels.
+You feel the difference the moment you step off the boat: no engines, no horns, just the crunch of sand under bare feet and the clop of a cidomo horse cart somewhere behind you. Gili Trawangan allows no cars or motorbikes, and that single fact shapes everything about how the beach feels.
 
 ## Why this beach, not just any Gili
 
@@ -65,7 +65,7 @@ The sand is pale and fine, the shallows a clear turquoise that shelves gently be
 
 There's no airport on Trawangan, so you reach it by boat from Bali (Padang Bai or Serangan) or from Lombok's Bangsal harbor near Pemenang.
 
-Fast boats from Bali take around 1.5–2 hours, while public boats from Bangsal are cheaper and take under an hour. Once you land at the harbor, everything on the island is on foot, bicycle, or cidomo. There is no other option.
+Fast boats from Bali take around 1.5–2 hours, while public boats from Bangsal are cheaper and take under an hour. Once you land at the harbor, everything on the island is on foot, bicycle, or cidomo.
 
 Budget 10–20 minutes walking from the harbor to reach the main beach stretch near Jl. Pantai Gili Trawangan.
 

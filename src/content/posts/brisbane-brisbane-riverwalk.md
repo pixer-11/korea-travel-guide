@@ -9,15 +9,13 @@ region: Brisbane
 category: attraction
 pubDate: '2026-09-28T17:00:35.983Z'
 heroImage:
-  url: >-
-    https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Skylines_of_Brisbane_in_winter_misty_morning_seen_from_Kangaroo_Point%2C_Queensland_04.jpg/1920px-Skylines_of_Brisbane_in_winter_misty_morning_seen_from_Kangaroo_Point%2C_Queensland_04.jpg
-  credit: 'Photo: Chris Olszewski / Wikimedia Commons (CC BY-SA 4.0)'
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Riverwalk_New_Farm_from_Bowen_Tce_New_Farm_L1180021.jpg/3840px-Riverwalk_New_Farm_from_Bowen_Tce_New_Farm_L1180021.jpg
+  credit: 'Photo: John Robert McPherson / Wikimedia Commons (CC BY-SA 4.0)'
   license: wikimedia
-  source: >-
-    https://commons.wikimedia.org/wiki/File:Skylines_of_Brisbane_in_winter_misty_morning_seen_from_Kangaroo_Point,_Queensland_04.jpg
+  source: https://commons.wikimedia.org/wiki/File:Riverwalk_New_Farm_from_Bowen_Tce_New_Farm_L1180021.jpg
   focus:
     x: 50
-    'y': 45
+    'y': 55
 gallery:
   - url: >-
       https://upload.wikimedia.org/wikipedia/commons/7/79/Riverwalk_Brisbane_at_South_Brisbane%2C_Queensland.jpg
