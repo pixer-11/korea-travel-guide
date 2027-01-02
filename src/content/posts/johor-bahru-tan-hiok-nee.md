@@ -81,7 +81,7 @@ Driving is harder. Parking in the old town means narrow streets and street-side 
 
 ## Temple, museum and the rest of the old grid
 
-This street works best as part of a loop. A few minutes away on Jalan Trus is the **Johor Bahru Old Chinese Temple**. Five Chinese dialect groups built it together in the nineteenth century, and it's still in active use, with incense coils hanging from the rafters.
+This street works best as part of a loop. A few minutes away on Jalan Trus is the **Johor Bahru Old Chinese Temple**. It was founded in the nineteenth century by the Ngee Heng society, which Tan Hiok Nee led, and it became a symbol of unity among the town's Chinese dialect groups. It's still in active use, with incense coils hanging from the rafters.
 
 The **Johor Bahru Chinese Heritage Museum**, on Jalan Ibrahim, tells the story behind this street. You'll find the kangchu system, the gambier trade and the early migrant communities there, and it's worth seeing either before or after your walk. Check its opening days before you go.
 

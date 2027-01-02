@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: fujairah-al-bithnah-fort
-srcHash: '8b608bf74972'
+srcHash: 'ffd8c4694b3c'
 title: 'Fuerte de Al-Bithnah: guía de viaje de Fujairah (4,3★)'
-description: 'El fuerte de Al-Bithnah es una pequeña fortificación del siglo XVIII construida en piedra y adobe, situada unos 20 minutos tierra adentro desde la ciudad de Fujairah, abierta todos los días de 8:00 a 18:00. 4,3★ (332 reseñas): lo que opinan los visitantes, horarios y consejos.'
-quickAnswer: El fuerte de Al-Bithnah es una pequeña fortificación del siglo XVIII construida en piedra y adobe, situada unos 20 minutos tierra adentro desde la ciudad de Fujairah, y abre todos los días de 8:00 a 18:00. La visita solo requiere entre 20 y 30 minutos y, como rara vez hay aglomeraciones, cualquier momento dentro de ese horario funciona bien; eso sí, la mañana temprano es la mejor opción si quieres aprovechar la luz y evitar el calor. Combínalo con el yacimiento arqueológico de la tumba de Bithnah, cercano, para completar una excursión de medio día.
+description: 'El fuerte de Al-Bithnah es una fortificación del siglo XVII construida con roca, coral y adobe, situada unos 20 minutos tierra adentro desde la ciudad de Fujairah, abierta todos los días de 8:00 a 18:00. 4,3★ (332 reseñas): lo que opinan los visitantes, horarios y consejos.'
+quickAnswer: El fuerte de Al-Bithnah es una fortificación del siglo XVII construida con roca, coral y adobe, situada unos 20 minutos tierra adentro desde la ciudad de Fujairah, y abre todos los días de 8:00 a 18:00. La visita solo requiere entre 20 y 30 minutos y, como rara vez hay aglomeraciones, cualquier momento dentro de ese horario funciona bien; eso sí, la mañana temprano es la mejor opción si quieres aprovechar la luz y evitar el calor. Combínalo con el yacimiento arqueológico de la tumba de Bithnah, cercano, para completar una excursión de medio día.
 faq:
   - q: ¿Cuánto tiempo conviene dedicar al fuerte de Al-Bithnah?
-    a: Con unos 20 a 30 minutos basta para recorrer el exterior, subir a la torre y disfrutar de las vistas del wadi. Es un lugar compacto, no un destino para pasar medio día por sí solo.
+    a: Con unos 20 a 30 minutos basta para recorrer el exterior, ver el interior y disfrutar de las vistas del wadi. Es un lugar compacto, no un destino para pasar medio día por sí solo.
   - q: ¿Cuál es el horario de apertura?
     a: El fuerte abre todos los días de la semana, de 8:00 a 18:00. El horario es el mismo los siete días, aunque conviene confirmarlo antes de desplazarse, ya que puede sufrir cambios.
   - q: ¿Cómo se llega al fuerte de Al-Bithnah desde la ciudad de Fujairah?
@@ -18,21 +18,21 @@ faq:
     a: El yacimiento arqueológico de Bithnah, que alberga una singular tumba antigua en forma de T, se encuentra muy cerca y combina bien con el fuerte para completar una excursión de medio día.
 ---
 
-Al dejar la carretera principal y entrar en el pueblo de Al-Bithnah, el fuerte aparece casi sin previo aviso: una torre achaparrada de color arena que se alza sobre un afloramiento rocoso encima de un lecho de wadi seco. No hay taquilla ni aglomeraciones, tampoco autobuses turísticos esperando en la puerta. Solo el fuerte, las montañas al fondo y el murmullo apacible del pueblo con su ritmo cotidiano.
+Al dejar la carretera principal y entrar en el pueblo de Al-Bithnah, el fuerte aparece casi sin previo aviso: una torre de color arena, de unos 20 metros de altura, que se alza sobre un lecho de wadi seco. No hay taquilla ni aglomeraciones, tampoco autobuses turísticos esperando en la puerta. Solo el fuerte, las montañas al fondo y el murmullo apacible del pueblo con su ritmo cotidiano.
 
 ## Un fuerte que de verdad vigilaba el camino
 
-No se trata de una ruina ceremonial. El fuerte de Al-Bithnah domina el valle de Wadi Ham desde el siglo XVIII, cuando custodiaba la histórica ruta que conectaba la costa de Fujairah con el interior de los Emiratos. Basta con situarse en su base para entenderlo: la torre ofrece una línea de visión despejada a lo largo del wadi en ambas direcciones.
+No se trata de una ruina ceremonial. Los Sharqiyin, gobernantes de Fujairah, levantaron el fuerte de Al-Bithnah en el siglo XVII. Custodiaba la histórica ruta que, a lo largo de Wadi Ham, conectaba la costa de Fujairah con el interior de los Emiratos. Basta con situarse en su base para entenderlo: la torre ofrece una línea de visión despejada a lo largo del wadi en ambas direcciones.
 
-La construcción, de piedra y adobe, ha adquirido con el paso del tiempo una textura casi geológica, como si el fuerte hubiera brotado de la ladera en lugar de haber sido levantado sobre ella. Torreones circulares refuerzan las esquinas, y estrechas troneras defensivas perforan los muros a intervalos regulares.
+La construcción, de roca, coral y adobe, ha adquirido con el paso del tiempo una textura casi geológica, como si el fuerte hubiera brotado de la ladera en lugar de haber sido levantado sobre ella. La torre principal tiene tres plantas y, en lo alto, ocho aberturas redondas por las que los guardias podían apuntar cañones y fusiles en todas direcciones. En el lado norte se levanta una torre más pequeña. La última restauración terminó en septiembre de 2012.
 
 ## Qué encontrarás dentro
 
 El interior es compacto —no estamos ante un complejo palaciego extenso— y precisamente ahí radica parte de su encanto. Puedes esperar:
 
-- Una torre central a la que se puede subir para contemplar los palmerales y el wadi
-- Muros perimetrales gruesos con estrechas aberturas de tiro
-- Una distribución del patio que deja entrever su función como puesto de vigilancia y guarnición, más que como vivienda
+- La torre principal, con su anillo de aberturas redondas en lo alto
+- Una puerta de no más de un metro de altura: hay que agacharse para entrar
+- El «patio del fuerte» (*Sahn Al-Qal'a*), la sala que se abre nada más cruzar la puerta
 - Montañas de fondo por casi todos los costados, especialmente llamativas con la luz de primera hora de la mañana o del atardecer
 
 Calcula entre 20 y 30 minutos para la visita. No es un lugar que exija horas enteras, pero el entorno merece un paseo pausado por el exterior antes de entrar.
@@ -55,7 +55,7 @@ Dicho esto, el verdadero factor a tener en cuenta aquí es el sol de los Emirato
 
 Conviene tratarlo como una parada tranquila, no como el gran atractivo del viaje, que es como suelen disfrutarlo quienes lo visitan. Llega temprano, a ser posible cerca de la apertura a las 8:00, tanto por la calidad de la luz como para adelantarte al calor que se acumula al mediodía en el patio, sin apenas sombra.
 
-- Usa calzado con buen agarre: la base rocosa y las escaleras del interior de la torre no están pulidas ni cuentan con barandillas
+- Usa calzado cerrado y con buen agarre
 - Viste con modestia, como corresponde en cualquier sitio patrimonial de los Emiratos
 - Combina la visita con el yacimiento de la tumba de Bithnah en lugar de plantearla como una excursión aislada
 - No apresures el paseo exterior: la relación del fuerte con el wadi y las montañas es la verdadera recompensa, no solo las salas interiores

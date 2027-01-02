@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: cappadocia-zelve-open-air-museum
-srcHash: 'b4d8d547116e'
+srcHash: 'f999d689d2d5'
 title: 'Museo al Aire Libre de Zelve: Guía de Viaje de Capadocia (4.7★)'
-description: 'Cerca de Avanos, en Capadocia, el Museo al Aire Libre de Zelve es un extenso pueblo trogloditas abandonado que se extiende por tres valles, habitado por comunidades cristianas y musulmanas hasta 1924. 4.7★ (10.472 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'Cerca de Avanos, en Capadocia, el Museo al Aire Libre de Zelve es un extenso pueblo trogloditas abandonado que se extiende por tres valles, habitado por comunidades cristianas y musulmanas hasta 1924. Abre todos los días a las 8:00 y cierra a las 19:00 de abril a septiembre y a las 17:00 de octubre a marzo. Los fines de semana se llena entre las 10:00 y las 17:00, así que conviene ir a primera hora de la mañana o, en verano, después de las 17:00 para tener algo de espacio. Calcule entre 1,5 y 2 horas y lleve calzado resistente: esto es una caminata entre rocas, no un simple paseo.'
+description: 'Cerca de Avanos, en Capadocia, el Museo al Aire Libre de Zelve es un extenso pueblo trogloditas abandonado que se extiende por tres valles, habitado hasta 1952. 4.7★ (10.472 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: 'Cerca de Avanos, en Capadocia, el Museo al Aire Libre de Zelve es un extenso pueblo trogloditas abandonado que se extiende por tres valles, habitado hasta 1952. Abre todos los días a las 8:00 y cierra a las 19:00 de abril a septiembre y a las 17:00 de octubre a marzo. Los fines de semana se llena entre las 10:00 y las 17:00, así que conviene ir a primera hora de la mañana o, en verano, después de las 17:00 para tener algo de espacio. Calcule entre 1,5 y 2 horas y lleve calzado resistente: esto es una caminata entre rocas, no un simple paseo.'
 faq:
   - q: ¿Cuánto tiempo hay que dedicarle al Museo al Aire Libre de Zelve?
     a: Calcule entre 1,5 y 2 horas. Es un sitio grande e irregular que se extiende por tres valles, y recorrerlo en menos de una hora significa perderse el túnel, la mezquita y las capillas laterales.
@@ -22,7 +22,7 @@ faq:
 
 La mayoría de los sitios trogloditas de Capadocia se sienten cuidados, casi escenificados. Zelve no.
 
-Aquí se camina por un pueblo que estuvo habitado hasta 1924, cuando las últimas familias, cristianas y musulmanas, que durante siglos habían compartido estos acantilados, fueron reubicadas porque la roca se había vuelto demasiado inestable. Lo que queda son tres valles que convergen entre sí, salpicados de viviendas excavadas, establos, una mezquita y capillas, todo abandonado a mitad de su vida útil y dejado a merced de su propio ritmo de deterioro.
+Aquí se camina por un pueblo que estuvo habitado hasta 1952, cuando los últimos habitantes fueron trasladados al nuevo pueblo de Yeni Zelve, a 2 km, porque la roca ya no era segura. Lo que queda son tres valles que convergen entre sí, salpicados de viviendas excavadas, establos, una mezquita y capillas, todo abandonado a mitad de su vida útil y dejado a merced de su propio ritmo de deterioro.
 
 Aquí no hay reconstrucción ni retoques. Y ese es precisamente su encanto.
 
@@ -61,7 +61,7 @@ Zelve forma parte firme del circuito de autobuses turísticos, así que no se tr
 - **Use calzado adecuado.** Se trata de un terreno rocoso, irregular y polvoriento, no de un suelo de museo pavimentado: mejor zapatillas deportivas o de senderismo que sandalias.
 - **Evite el cuello de botella de los tours guiados.** Los visitantes independientes pueden demorarse en los valles laterales, más tranquilos, mientras los grupos de autobús se mantienen en el camino principal: aléjese un poco de la multitud, hacia la izquierda o la derecha, para tener más espacio.
 - **El error más común:** recorrerlo todo en 30 minutos por venir incluido en un tour de medio día. Dedíquele al menos 90 minutos, ya que los pasajes más pequeños y las capillas laterales se pasan por alto fácilmente si se va con prisa.
-- **No suba donde las vallas indiquen lo contrario.** La roca es realmente blanda y sigue erosionándose; precisamente eso fue lo que vació el pueblo en 1924.
+- **No suba donde las vallas indiquen lo contrario.** La roca es realmente blanda y sigue erosionándose; precisamente eso fue lo que vació el pueblo en 1952.
 
 ## Paradas cercanas que vale la pena combinar
 

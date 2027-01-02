@@ -47,12 +47,12 @@ faq:
     a: They change with the season. The 39th snow sculpture expo opened on December 27, 2026 and runs from 9am to 5pm, with last entry at 4:30pm. For summer hours, check the official site or a Chinese booking app. Ticket prices are posted at the gate and on the official booking pages.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## An island named in a song
 
-Most Chinese visitors already know this place before they arrive. A popular 1980s song, "On Sun Island" (太阳岛上), made Taiyangdao a byword for summer leisure across the country. The name stuck, and so did the image of picnics on the grass beside the Songhua River.
+Most Chinese visitors already know this place before they arrive. A 1979 song, "On Sun Island" (太阳岛上), made Taiyangdao a byword for summer leisure across the country. The name stuck, and so did the image of picnics on the grass beside the Songhua River.
 
 On the ground it is a long, flat sweep of parkland on the river's north bank. The address is Taiyang Dadao, Sun Avenue, in Songbei District. You get lawns, willow-lined lakes and wooden villas in the Russian style, all a world away from the stone facades of Daoli on the far bank.
 

@@ -1,6 +1,6 @@
 ---
 title: 'Al-Bithnah Fort: Fujairah Travel Guide (4.3★)'
-description: Al-Bithnah Fort is a small 18th-century stone-and-mud-brick fort about 20 minutes inland from Fujairah city, open daily 8am–6pm. 4.3★ (332 reviews). What visitors say, hours, and tips.
+description: Al-Bithnah Fort is a 17th-century fort of rock, coral and mud brick about 20 minutes inland from Fujairah city, open daily 8am–6pm. 4.3★ (332 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Fujairah
 category: attraction
@@ -34,10 +34,10 @@ place:
 tags:
   - fujairah
   - historic site
-quickAnswer: Al-Bithnah Fort is a small 18th-century stone-and-mud-brick fort about 20 minutes inland from Fujairah city, open daily 8am–6pm. It takes only 20-30 minutes to see, and since it's rarely crowded, any time in that window works. Early morning is best if you want the light and heat on your side. Pair it with the nearby Bithnah archaeological tomb site for a fuller half-day trip.
+quickAnswer: Al-Bithnah Fort is a 17th-century fort of rock, coral and mud brick about 20 minutes inland from Fujairah city, open daily 8am–6pm. It takes only 20-30 minutes to see, and since it's rarely crowded, any time in that window works. Early morning is best if you want the light and heat on your side. Pair it with the nearby Bithnah archaeological tomb site for a fuller half-day trip.
 faq:
   - q: How long should I spend at Al-Bithnah Fort?
-    a: About 20 to 30 minutes is enough to walk the exterior, climb the tower, and take in the wadi views. It's a compact site, not a half-day destination on its own.
+    a: About 20 to 30 minutes is enough to walk the exterior, look around inside, and take in the wadi views. It's a compact site, not a half-day destination on its own.
   - q: What are the opening hours?
     a: The fort is open every day of the week, 8:00 AM to 6:00 PM. Hours are consistent across all seven days, but it's worth confirming before you drive out since schedules can change.
   - q: How do I get to Al-Bithnah Fort from Fujairah city?
@@ -59,21 +59,21 @@ heroImage:
     'y': 40
 updatedDate: '2027-01-02'
 ---
-You come off the main road into Al-Bithnah village and the fort appears almost without warning, a squat, sand-colored tower rising off a rocky outcrop above a dry wadi bed. There's no ticket booth crowd, no tour buses idling out front. Just the fort, the mountains behind it, and the low hum of the village going about its day.
+You come off the main road into Al-Bithnah village and the fort appears almost without warning, a sand-colored tower about 20 meters high above a dry wadi bed. There's no ticket booth crowd, no tour buses idling out front. Just the fort, the mountains behind it, and the low hum of the village going about its day.
 
 ## A fort that actually watched the road
 
-This isn't a ceremonial ruin. Al-Bithnah Fort has held a dominating position over the Wadi Ham valley since the 1700s, guarding the historic route that once connected Fujairah's coast to the interior of the Emirates. Standing at its base, you understand immediately why: the tower commands a clear line of sight down the wadi in both directions.
+This isn't a ceremonial ruin. The Sharqiyin, the rulers of Fujairah, built Al-Bithnah Fort in the 17th century. It guarded the historic route along Wadi Ham that connected Fujairah's coast to the interior of the Emirates. Standing at its base, you understand immediately why: the tower commands a clear line of sight down the wadi in both directions.
 
-The structure is built from stone and mud-brick, materials that have weathered into a texture that looks almost geological, like the fort grew out of the hillside rather than being built on it. Round watchtowers anchor the corners, and narrow defensive slits pierce the walls at intervals.
+The structure is built from rock, coral and mud brick, materials that have weathered into a texture that looks almost geological, like the fort grew out of the hillside rather than being built on it. The main tower has three floors, with eight round openings at the top that let guards aim cannons and rifles in every direction. A smaller tower stands on the northern side. The latest restoration was finished in September 2012.
 
 ## What you'll actually see
 
 Inside, the fort is compact. This is not a sprawling palace complex, and that's part of its appeal. Expect:
 
-- A central tower you can climb for views over the palm groves and wadi
-- Thick perimeter walls with narrow firing slits
-- A courtyard layout that hints at the fort's role as a lookout and garrison post rather than a residence
+- The main tower, with its ring of round openings near the top
+- A gate no more than a meter high, so stoop as you go in
+- The Courtyard of the Fort (*Sahn Al-Qal'a*), the hall just inside the gate
 - Mountain backdrops on nearly every side, especially striking in early morning or late afternoon light
 
 Give it 20 to 30 minutes on-site. It's not a place that demands hours, but the setting rewards a slow walk around the exterior before you go in.
@@ -96,7 +96,7 @@ That said, the UAE sun is the real factor here, not foot traffic. Aim for the fi
 
 Treat this as a quiet detour, not a headline stop. That's how it's mostly used by people who do visit. Arrive early, ideally close to the 8am opening, both for the light and to beat any midday heat building up in the exposed courtyard.
 
-- Wear shoes with grip, the rocky base and stairs inside the tower aren't polished or railed
+- Wear closed shoes with a good grip
 - Dress modestly, as you would at any heritage site in the Emirates
 - Combine it with the Bithnah tomb site rather than treating it as a standalone trip
 - Don't rush the exterior walk, the fort's relationship to the wadi and mountains is the real payoff, not just the interior rooms

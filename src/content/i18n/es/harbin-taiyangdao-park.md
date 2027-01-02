@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: harbin-taiyangdao-park
-srcHash: '9bfbf5b38380'
+srcHash: '6fa8f99953a2'
 title: 'Parque Taiyangdao: guía de viaje de Harbin'
 description: El parque Taiyangdao, más conocido como isla del Sol (太阳岛), se encuentra en la orilla norte del río Songhua, en el distrito de Songbei de Harbin, frente a la calle Central.
 quickAnswer: El parque Taiyangdao, más conocido como isla del Sol (太阳岛), se encuentra en la orilla norte del río Songhua, en el distrito de Songbei de Harbin, justo enfrente de la calle Central. Si le interesa la exposición de esculturas de nieve, la época ideal es enero o febrero; si prefiere el césped verde y las vistas al río, vaya entre junio y septiembre. Reserve medio día para la visita y consulte el horario oficial antes de ir, ya que varía según la temporada.
@@ -20,7 +20,7 @@ faq:
 
 ## Una isla que nació de una canción
 
-La mayoría de los visitantes chinos ya conocen este lugar antes de pisarlo. En los años ochenta, una canción muy popular, «En la isla del Sol» (太阳岛上), convirtió Taiyangdao en sinónimo de ocio veraniego en todo el país. El nombre caló, y con él la imagen de los pícnics sobre la hierba a orillas del Songhua.
+La mayoría de los visitantes chinos ya conocen este lugar antes de pisarlo. Una canción de 1979, «En la isla del Sol» (太阳岛上), convirtió Taiyangdao en sinónimo de ocio veraniego en todo el país. El nombre caló, y con él la imagen de los pícnics sobre la hierba a orillas del Songhua.
 
 Sobre el terreno, el parque es una extensa franja de llanura ajardinada en la margen norte del río, con dirección en la avenida del Sol (Taiyang Dadao), en el distrito de Songbei. Allí le esperan praderas, lagos bordeados de sauces y villas de madera de estilo ruso, en las antípodas de las fachadas de piedra del distrito de Daoli, en la otra orilla.
 

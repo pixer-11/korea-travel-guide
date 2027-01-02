@@ -64,7 +64,7 @@ faq:
     a: Yes, most visitors pair it with Phnom Sampov, home to a bat cave and the killing caves, since Phnom Sampov lies southwest of town and the bamboo train southeast, so allow time for the drive between them.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -83,7 +83,7 @@ At the far end, the cart stops near a small cluster of stalls. This is where the
 
 ## Getting there
 
-The bamboo train starts a few kilometers outside central Battambang, southeast of town at O Dambong village. There's no public bus route to it, so your options are:
+The bamboo train starts a few kilometers outside central Battambang, southeast of town at O Dambong village. A second, purpose-built bamboo train runs near Phnom Banan, more than 20 km from town, so tell your driver which one you want. There's no public bus route to O Dambong, so your options are:
 
 - Tuk-tuk from town (easiest, most drivers know it as "norry" or "bamboo train")
 - Rented motorbike or bicycle if you're comfortable navigating unpaved sections

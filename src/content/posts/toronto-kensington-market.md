@@ -45,7 +45,7 @@ faq:
     a: "Chinatown runs along Spadina Avenue on the market's eastern edge. The Art Gallery of Ontario and Grange Park are a short walk east on Dundas Street West, and the University of Toronto is just north of College Street."
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## A neighbourhood of front porches turned shopfronts
@@ -58,7 +58,7 @@ The streets are narrow and the sidewalks narrower. Augusta Avenue, Kensington Av
 
 ## How the market got its many accents
 
-The area began as a working-class district of Jewish immigrants in the early 1900s. For decades Torontonians called it the Jewish Market, and the street trade spilled out of houses and onto the curb.
+The first houses went up in the 1880s for Irish and Scottish labourers, and in the early 1900s Jewish immigrants moved in. For decades Torontonians called it the Jewish Market, and the street trade spilled out of houses and onto the curb.
 
 Later waves layered on top. Portuguese, Caribbean, Chinese, Latin American and other communities each left shops behind, which is why a cheese counter, a spice merchant and an empanada window can share one block. Parks Canada designated Kensington Market a National Historic Site in 2006, recognising exactly this mix of immigrant commerce.
 

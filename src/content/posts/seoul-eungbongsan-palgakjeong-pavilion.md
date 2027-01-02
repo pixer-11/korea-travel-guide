@@ -56,12 +56,12 @@ faq:
     a: Seongsu-dong's cafés and Seoul Forest are close by. You can also walk along the Han River and Jungnangcheon before climbing up for sunset.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A hill built for looking south
 
-Eungbongsan is short and steep. The hill is only a few dozen metres high, mostly granite. It rises straight out of the apartment blocks of Seongdong-gu, right where the Jungnangcheon stream runs into the Han River. Because it sits on that bend, the summit gets an unusually wide view of the river.
+Eungbongsan is short and steep. The hill is only about 95 metres high, mostly granite. It rises straight out of the apartment blocks of Seongdong-gu, right where the Jungnangcheon stream runs into the Han River. Because it sits on that bend, the summit gets an unusually wide view of the river.
 
 At the top is Palgakjeong, which simply means "octagonal pavilion". It's a traditional timber structure with painted eaves, raised on a stone base. From there you look across the water to the towers of Gangnam. Dongho Bridge and Seongsu Bridge cross the river below you. On a clear evening you can also pick out Lotte World Tower to the southeast and N Seoul Tower on Namsan to the west.
 

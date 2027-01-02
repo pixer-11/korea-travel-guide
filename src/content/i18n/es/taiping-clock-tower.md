@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: taiping-clock-tower
-srcHash: '3a1076d4ed35'
+srcHash: 'c3d19d863f9d'
 title: 'Torre del Reloj de Taiping: guía de viaje (4.3★)'
-description: 'Levantada en 1890 en el casco antiguo de Taiping (Perak), la Torre del Reloj es un hito colonial que fue comisaría de policía y hoy alberga un centro de información turística. 4.3★ (200 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Levantada en 1890 en el casco antiguo de Taiping (Perak), la Torre del Reloj es un hito colonial que en su día fue comisaría de policía y que hoy alberga un centro de información turística. Con 20–30 minutos basta para contemplar el exterior y pasar por el mostrador de información; después puede seguir a pie por las antiguas calles de casas-tienda o acercarse a los Jardines del Lago. El exterior puede verse a cualquier hora, pero conviene consultar el horario propio del centro de información antes de organizar la visita en torno a él.
+description: 'Levantada en 1891 en el casco antiguo de Taiping (Perak), la Torre del Reloj es un hito colonial que fue comisaría de policía y hoy alberga un centro de información turística. 4.3★ (200 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: Levantada en 1891 en el casco antiguo de Taiping (Perak), la Torre del Reloj es un hito colonial que en su día fue comisaría de policía y que hoy alberga un centro de información turística. Con 20–30 minutos basta para contemplar el exterior y pasar por el mostrador de información; después puede seguir a pie por las antiguas calles de casas-tienda o acercarse a los Jardines del Lago. El exterior puede verse a cualquier hora, pero conviene consultar el horario propio del centro de información antes de organizar la visita en torno a él.
 faq:
   - q: ¿Cuánto tiempo hace falta para visitar la Torre del Reloj de Taiping?
     a: Con unos 20–30 minutos basta para ver el exterior y pasar por el centro de información turística. Lo ideal es tomarla como punto de partida de un paseo de media jornada por el casco antiguo.
@@ -20,7 +20,7 @@ faq:
 
 ## Una torre que marcaba la hora del pueblo
 
-El reloj de Taiping lleva funcionando desde 1890. Por aquel entonces la ciudad vivía en plena fiebre del estaño, y el distrito de Larut acababa de dejar atrás años de enfrentamientos entre sociedades mineras rivales. En semejante contexto, una comisaría con un reloj público tenía todo el sentido: a la vista de todos quedaban la hora y también el orden.
+La primera torre del reloj de Taiping se levantó aquí en madera en 1881, y en 1891 la sustituyó un edificio de ladrillo. Por aquel entonces la ciudad vivía en plena fiebre del estaño, y el distrito de Larut acababa de dejar atrás años de enfrentamientos entre sociedades mineras rivales. En semejante contexto, una comisaría con un reloj público tenía todo el sentido: a la vista de todos quedaban la hora y también el orden.
 
 Hace tiempo que el edificio dejó de acoger a la policía. Hoy alberga un centro de información turística, de modo que el lugar que antaño vigilaba a los recién llegados ahora les ayuda a orientarse.
 

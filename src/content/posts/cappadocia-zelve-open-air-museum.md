@@ -1,6 +1,6 @@
 ---
 title: 'Zelve Open Air Museum: Cappadocia Travel Guide (4.7★)'
-description: Zelve Open Air Museum, near Avanos in Cappadocia, is a sprawling abandoned cave village of three valleys, occupied by mixed Christian and Muslim communities until 1924. 4.7★ (10,472 reviews). What visitors say, hours, and tips.
+description: Zelve Open Air Museum, near Avanos in Cappadocia, is a sprawling abandoned cave village of three valleys, inhabited until 1952. 4.7★ (10,472 reviews). What visitors say, hours, and tips.
 country: Turkey
 region: Cappadocia
 category: attraction
@@ -58,7 +58,7 @@ place:
 tags:
   - cappadocia
   - museum
-quickAnswer: Zelve Open Air Museum, near Avanos in Cappadocia, is a sprawling abandoned cave village of three valleys, occupied by mixed Christian and Muslim communities until 1924. It opens at 8am every day and closes at 7pm from April to September and at 5pm from October to March. Weekends get packed 10am–5pm, so aim for early morning or, in summer, after 5pm for space to breathe. Budget 1.5–2 hours and wear sturdy shoes. This is a scramble, not a stroll.
+quickAnswer: Zelve Open Air Museum, near Avanos in Cappadocia, is a sprawling abandoned cave village of three valleys, inhabited until 1952. It opens at 8am every day and closes at 7pm from April to September and at 5pm from October to March. Weekends get packed 10am–5pm, so aim for early morning or, in summer, after 5pm for space to breathe. Budget 1.5–2 hours and wear sturdy shoes. This is a scramble, not a stroll.
 faq:
   - q: How long should I spend at Zelve Open Air Museum?
     a: Plan for 1.5 to 2 hours. It's a large, uneven site across three valleys, and rushing through in under an hour means missing the tunnel, mosque, and side chapels.
@@ -72,14 +72,14 @@ faq:
     a: Sturdy closed-toe shoes for scrambling over uneven rock, and a flashlight or phone light for the darker cave interiors and the connecting tunnel.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Zelve is different
 
 Most of Cappadocia's cave sites feel curated. Zelve doesn't.
 
-You're walking into a village that people actually lived in until 1924, when the last residents, Christian and Muslim families who'd shared these cliffs for centuries, were relocated because the rock had become too unstable. What's left are three converging valleys pocked with carved-out homes, stables, a mosque, and chapels, all abandoned mid-life and left to crumble at their own pace.
+You're walking into a village that people actually lived in until 1952, when the last residents were moved to the new village of Yeni Zelve, 2 km away, because the rock was no longer safe. What's left are three converging valleys pocked with carved-out homes, stables, a mosque, and chapels, all abandoned mid-life and left to crumble at their own pace.
 
 There's no reconstruction here, no polish. That's the appeal.
 
@@ -118,7 +118,7 @@ Zelve is firmly on the tour-bus circuit now, so this isn't an undiscovered corne
 - **Wear real shoes.** You'll be scrambling over uneven, dusty rock. Wear trainers or hiking shoes, not sandals.
 - **Skip the guided-tour bottleneck.** Independent visitors can linger in the quieter side valleys while bus groups stick to the main path. Wander left or right of the crowd for space.
 - **The common mistake:** rushing through in 30 minutes because it's bundled into a half-day tour. Give it at least 90 minutes. The smaller passages and side chapels are easy to miss if you're moving fast.
-- **Don't climb where fencing suggests otherwise.** The rock is genuinely soft and still eroding; that's exactly what emptied the village in 1924.
+- **Don't climb where fencing suggests otherwise.** The rock is genuinely soft and still eroding; that's exactly what emptied the village in 1952.
 
 ## Nearby stops worth combining
 

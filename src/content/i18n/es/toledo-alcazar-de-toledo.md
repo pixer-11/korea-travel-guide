@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toledo-alcazar-de-toledo
-srcHash: '0a3a7e5f9b4a'
+srcHash: '9f2a87cbe34c'
 title: 'Alcázar de Toledo: Guía de viaje (4,6★)'
 description: 'El Alcázar de Toledo corona el punto más alto del casco antiguo toledano: una fortaleza de granito de planta cuadrada que hoy alberga el Museo del Ejército. 4,6★ (40.698 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Alcázar de Toledo corona el punto más alto del casco antiguo toledano: una fortaleza de granito de planta cuadrada que hoy alberga el Museo del Ejército. Por lo general, abre de martes a domingo, de 10:00 a 17:00, y cierra los lunes. Registra su mayor afluencia los fines de semana entre las 11:00 y las 17:00, por lo que lo mejor es visitarlo a la hora de apertura. Conviene reservar entre dos y tres horas para recorrer las colecciones del museo, teniendo en cuenta que las salas dedicadas a la Restauración de la Monarquía y al siglo XX están cerradas por obras de renovación.'
@@ -20,7 +20,7 @@ faq:
 
 El Alcázar se deja ver mucho antes de llegar hasta él: un bloque de piedra clara y perfil cuadrado que domina la cresta más alta de la ciudad, visible desde la estación de tren, desde los puentes y desde casi cualquier punto del valle del Tajo. Los romanos construyeron Toledo alrededor de esta colina, y todos los poderes que vinieron después —visigodos, musulmanes, reyes castellanos— levantaron aquí su fortaleza.
 
-Lo que se conserva hoy es, en gran parte, una reconstrucción del siglo XVI ordenada por Carlos V, aunque los muros se han reparado y reconstruido varias veces desde entonces, sobre todo tras quedar el edificio destruido en 1936.
+Carlos V mandó reconstruir la fortaleza en el siglo XVI, pero la mayor parte de lo que hoy se ve se levantó entre 1939 y 1957, después de que el asedio de 1936 dejara el edificio gravemente dañado.
 
 Ese asedio es, para muchos españoles, la razón por la que el nombre les resulta familiar. Las fuerzas nacionales resistieron aquí durante dos meses en plena Guerra Civil, mientras las tropas republicanas sitiaban el edificio y lo reducían a ruinas a fuerza de bombardeos. La sala H6, dedicada al siglo XX, y la H5, dedicada a la Restauración de la Monarquía, están cerradas por obras de renovación y aún no se ha anunciado la fecha de reapertura.
 

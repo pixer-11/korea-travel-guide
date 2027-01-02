@@ -1,6 +1,6 @@
 ---
 title: 'Plaza de Armas: Arequipa Travel Guide (4.7★)'
-description: 'Plaza de Armas is the main square of Arequipa''s historic centre: arcaded white stone on three sides and the Basilica Cathedral filling the whole fourth. 4.7★ (52,593 reviews). What visitors say, hours, and tips.'
+description: 'Plaza de Armas is the main square of Arequipa''s historic centre: stone arcades on three sides and the Basilica Cathedral filling the whole fourth. 4.7★ (52,593 reviews). What visitors say, hours, and tips.'
 country: Peru
 region: Arequipa
 category: attraction
@@ -46,7 +46,7 @@ place:
 tags:
   - arequipa
   - historic site
-quickAnswer: 'Plaza de Armas is the main square of Arequipa''s historic centre: arcaded white stone on three sides and the Basilica Cathedral filling the whole fourth. Come early on a clear morning, when El Misti stands behind the cathedral towers. Give it an hour, then see La Compañía, just off the southeast corner, and walk a few blocks north to Santa Catalina Monastery.'
+quickAnswer: 'Plaza de Armas is the main square of Arequipa''s historic centre: stone arcades on three sides and the Basilica Cathedral filling the whole fourth. Come early on a clear morning, when El Misti stands behind the cathedral towers. Give it an hour, then see La Compañía, just off the southeast corner, and walk a few blocks north to Santa Catalina Monastery.'
 faq:
   - q: When is the best time of day to visit Plaza de Armas in Arequipa?
     a: Morning usually gives the clearest view of El Misti behind the cathedral, because cloud can build over the volcanoes later in the day. Come back after dark to see the cathedral facade floodlit. The square is public space, open day and night.
@@ -65,7 +65,7 @@ updatedDate: '2027-01-02'
 
 ## White stone, three volcanoes
 
-Everything here is built from sillar. That is the pale volcanic tuff that gives Arequipa its nickname, La Ciudad Blanca, and in strong highland sun the whole square glows off-white. Palms and lawns fill the middle, cut by paths that meet at a bronze fountain.
+The cathedral is built from sillar, while the arcades are made of granite. Sillar is the pale volcanic tuff that gives Arequipa its nickname, La Ciudad Blanca, and in strong highland sun the whole square glows off-white. Palms and lawns fill the middle, cut by paths that meet at a bronze fountain.
 
 Look past the cathedral roofline and you see where the stone came from. El Misti's cone rises behind the towers, with Chachani to one side and Pichu Pichu to the other. The square dates to the city's founding in 1540. It sits at the centre of the historic district UNESCO listed as a World Heritage Site in 2000.
 

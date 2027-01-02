@@ -1,8 +1,6 @@
 ---
 title: 'Jebel Jais: Ras Al Khaimah Travel Guide'
-description: >-
-  Jebel Jais, the UAE's tallest peak (about 1,934m), sits in Wadi Shehah roughly
-  1.5 hours from Dubai and 45 minutes from Ras Al Khaimah city.
+description: Jebel Jais, home to the UAE's highest point (about 1,892m), sits in Wadi Shehah roughly 1.5 hours from Dubai and 45 minutes from Ras Al Khaimah city.
 country: United Arab Emirates
 region: Ras Al Khaimah
 category: hidden-gem
@@ -46,7 +44,7 @@ place:
 tags:
   - ras al khaimah
   - hidden gem
-quickAnswer: Jebel Jais, the UAE's tallest peak (about 1,934m), sits in Wadi Shehah roughly 1.5 hours from Dubai and 45 minutes from Ras Al Khaimah city. Come for the mountain viewpoints along a paved road with hairpin turns. Plan a half-day for the drive and views, and book mountain access in advance. Jais Flight, the world's longest zip line at 2.83km, and the Jais Sledder are closed, with no reopening dates announced.
+quickAnswer: Jebel Jais, home to the UAE's highest point (about 1,892m), sits in Wadi Shehah roughly 1.5 hours from Dubai and 45 minutes from Ras Al Khaimah city. Come for the mountain viewpoints along a paved road with hairpin turns. Plan a half-day for the drive and views, and book mountain access in advance. Jais Flight, the world's longest zip line at 2.83km, and the Jais Sledder are closed, with no reopening dates announced.
 faq:
   - q: How do I get to Jebel Jais without a car?
     a: There's no public transit up the mountain, so options are a rental car, taxi, or a booked day-tour transfer from Dubai or Ras Al Khaimah city.
@@ -59,12 +57,12 @@ faq:
   - q: What else is nearby?
     a: Ras Al Khaimah city (old fort museum, corniche) is about 45 minutes away, and the emirate's beach resorts pair well for a two-day mountain-and-coast trip.
 aiGenerated: true
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-Jebel Jais is the highest point in the UAE, part of the Hajar Mountains range that separates Ras Al Khaimah's coastline from the interior desert. The draw isn't a single monument but the mountain itself: a switchback road climbing to around 1,680 metres of paved elevation, dramatic limestone cliffs, and a noticeably cooler climate than the coast, often 10–15°C lower than sea level in RAK.
+Jebel Jais has the highest point in the UAE, although its summit lies just across the border in Oman. It's part of the Hajar Mountains range that separates Ras Al Khaimah's coastline from the interior desert. The draw isn't a single monument but the mountain itself: a switchback road climbing to around 1,680 metres of paved elevation, dramatic limestone cliffs, and a noticeably cooler climate than the coast, often 10–15°C lower than sea level in RAK.
 
 Jebel Jais is one of the emirate's main attractions, so expect company, especially on weekends.
 

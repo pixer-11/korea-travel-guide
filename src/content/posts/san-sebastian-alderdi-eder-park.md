@@ -71,31 +71,18 @@ tags:
 quickAnswer: 'Alderdi Eder Park lies by San Sebastián''s old town, right where Playa de la Concha meets the Ayuntamiento (old casino building). It''s open 24 hours, free to enter, and best seen early: quietest 7–8am weekdays, 7–9am weekends, before the crowds pack in from 11am to 11pm on weekends. Budget 20–30 minutes on your way to or from La Concha.'
 faq:
   - q: Is Alderdi Eder Park free to visit?
-    a: >-
-      Yes, it's a public park with no entrance fee, open 24 hours every day. The
-      carousel inside runs on its own separate daytime schedule.
+    a: Yes, it's a public park with no entrance fee, open 24 hours every day. The carousel inside runs on its own separate daytime schedule.
   - q: When is the quietest time to visit?
-    a: >-
-      Weekdays between 7am and 8am, or weekends between 7am and 9am. Weekends
-      from 11am to 11pm are the busiest window, so avoid that stretch if you
-      want breathing room.
+    a: Weekdays between 7am and 8am, or weekends between 7am and 9am. Weekends from 11am to 11pm are the busiest window, so avoid that stretch if you want breathing room.
   - q: How long should I spend here?
-    a: >-
-      Most visitors pass through in 5 to 30 minutes on the way between the old
-      town, the Ayuntamiento, and Playa de la Concha.
+    a: Most visitors pass through in 5 to 30 minutes on the way between the old town, the Ayuntamiento, and Playa de la Concha.
   - q: What's nearby?
-    a: >-
-      Playa de la Concha beach is right at the park's edge, San Sebastián's old
-      town (Parte Vieja) is a five-minute walk, and the funicular up Monte
-      Igueldo is a short walk further along the bay.
+    a: Playa de la Concha beach is right at the park's edge, San Sebastián's old town (Parte Vieja) is a five-minute walk, and the funicular up Monte Igueldo is at the far end of the bay, about 30 minutes' walk along the seafront.
   - q: Is it good for kids?
-    a: >-
-      Yes, there's a small carousel near the seafront side, but it operates
-      during daytime hours only, so it won't be running if you visit at the
-      quiet early-morning times.
+    a: Yes, there's a small carousel near the seafront side, but it operates during daytime hours only, so it won't be running if you visit at the quiet early-morning times.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 ## What you're looking at
 
@@ -122,7 +109,7 @@ Midday in high summer means shade is scarce; the tamarisk trees give some cover,
 Treat Alderdi Eder as a five-to-thirty-minute add-on, not a standalone outing. There's no entry fee and nothing to book, so the only real decision is timing.
 
 - Pair it with a Concha beach walk: exit park side, follow the promenade west
-- Combine with the Ayuntamiento's exterior and the nearby funicular to Monte Igueldo, a short walk further along the bay
+- Combine with the Ayuntamiento's exterior, or follow the seafront for about 30 minutes to the funicular up Monte Igueldo at the far end of the bay
 - Skip bringing food to eat on the lawns; it's a passage space, not a picnic park, and benches fill fast on weekends
 - If travelling with young kids, time your visit around the carousel's daytime hours rather than early morning, since the ride doesn't keep the same hours as the park
 

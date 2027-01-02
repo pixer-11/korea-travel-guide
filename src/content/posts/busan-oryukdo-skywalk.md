@@ -1,6 +1,6 @@
 ---
 title: 'Oryukdo Skywalk: Busan Travel Guide (4.3★)'
-description: Oryukdo Skywalk is a free glass-floored cantilever platform in Nam-gu, Busan, jutting 11 meters out over the sea toward Oryukdo island. 4.3★ (11,310 reviews). What visitors say, hours, and tips.
+description: Oryukdo Skywalk is a free glass-floored cantilever platform in Nam-gu, Busan, jutting 11 meters out over the sea toward the Oryukdo islets. 4.3★ (11,310 reviews). What visitors say, hours, and tips.
 country: South Korea
 region: Busan
 category: attraction
@@ -49,7 +49,7 @@ place:
 tags:
   - busan
   - waterfront
-quickAnswer: Oryukdo Skywalk is a free glass-floored cantilever platform in Nam-gu, Busan, jutting 11 meters out over the sea toward Oryukdo island. It opens from 9am to 6pm from October to May and from 9am to 7pm from June to September, with last entry ten minutes before closing. It's busiest on weekends between 10am and 6pm, so a weekday right at opening is your calmest bet. Budget 30–45 minutes, and pair it with a walk along the nearby coastal trail.
+quickAnswer: Oryukdo Skywalk is a free glass-floored cantilever platform in Nam-gu, Busan, jutting 11 meters out over the sea toward the Oryukdo islets. It opens from 9am to 6pm from October to May and from 9am to 7pm from June to September, with last entry ten minutes before closing. It's busiest on weekends between 10am and 6pm, so a weekday right at opening is your calmest bet. Budget 30–45 minutes, and pair it with a walk along the nearby coastal trail.
 faq:
   - q: How much does it cost to visit Oryukdo Skywalk?
     a: Admission is free. There's no ticket booth or reservation system. You just arrive, put on the compulsory protective overshoes and walk onto the deck.
@@ -63,7 +63,7 @@ faq:
     a: Igidae Park's coastal cliff trail is right alongside the Skywalk, and Oryukdo SkyPark with its lighthouse-shaped observatory is a short walk away — both make good add-ons to the visit.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go

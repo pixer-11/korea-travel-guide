@@ -81,7 +81,7 @@ updatedDate: '2027-01-02'
 
 You don't need to look for cars here, because there aren't any. The lanes are paved in brick and run between red-brick warehouses with tall chimneys and painted signage. Gooderham & Worts opened the distillery in 1832, and by the late 1800s it was among the largest in the world. It closed in 1990 and reopened in 2003 as a pedestrian district.
 
-The result is often described as North America's best-preserved collection of Victorian industrial architecture. Trinity Street and Gristmill Lane are the main spines. Film crews use the place all the time; *Chicago* and several *X-Men* scenes were shot on these lanes. Allow 1.5–3 hours, longer if you're staying to eat or catch a show.
+The result is often described as North America's best-preserved collection of Victorian industrial architecture. Trinity Street, Distillery Lane and Tank House Lane are the main spines. Film crews use the place all the time; *Chicago* and several *X-Men* scenes were shot on these lanes. Allow 1.5–3 hours, longer if you're staying to eat or catch a show.
 
 ## What fills the old buildings
 

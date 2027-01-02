@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tokyo-ueno-park
-srcHash: 'd9edb7efe37c'
+srcHash: 'ec1f59361857'
 title: 'Parque de Ueno: guía de viaje de Tokio (4,4★)'
 description: 'El parque de Ueno, en el distrito de Taito (Tokio), abre todos los días de 5:00 a 23:00 y reúne en un solo espacio verde la mayor concentración de museos de la ciudad, un zoológico y un estanque con alquiler de barcas. 4,4★ (35.708 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El parque de Ueno, en el distrito de Taito (Tokio), abre todos los días de 5:00 a 23:00 y reúne en un solo espacio verde la mayor concentración de museos de la ciudad, un zoológico y un estanque con alquiler de barcas. Las horas más tranquilas son las primeras de la mañana, hasta eso de las 7:00, tanto entre semana como en fin de semana; la afluencia de fin de semana se concentra entre las 10:00 y las 18:00, sobre todo bajo los cerezos a finales de marzo y principios de abril. Calcule medio día si combina el parque con la visita a un solo museo, y un día completo si además quiere ver el zoológico. El zoológico de Ueno ya no tiene pandas gigantes: los dos últimos salieron hacia China el 27 de enero de 2026.'
@@ -44,7 +44,7 @@ El alquiler de barcas funciona por orden de llegada en el embarcadero situado a 
 
 ## La temporada de los cerezos, y por qué aquí es distinta
 
-Más de mil cerezos bordean el paseo peatonal principal del parque de Ueno, y son la razón principal de sus aglomeraciones. Durante unas dos semanas, entre finales de marzo y principios de abril, el paseo se convierte en un túnel de flores, con lonas azules extendidas bajo los árboles para las fiestas de hanami, que se prolongan desde el mediodía hasta bien entrada la noche.
+El parque de Ueno tiene unos 800 cerezos, alrededor de 1.200 si se cuentan los del santuario y los templos vecinos, y la floración a lo largo del paseo peatonal principal es la razón principal de sus aglomeraciones. Durante unas dos semanas, entre finales de marzo y principios de abril, el paseo se convierte en un túnel de flores, con lonas azules extendidas bajo los árboles para las fiestas de hanami, que se prolongan desde el mediodía hasta bien entrada la noche.
 
 Si quiere ver los cerezos sin la multitud, llegue justo a la apertura. Las puertas del parque abren desde las 5 de la mañana, mucho antes que los museos o el zoológico, así que quienes madrugan disfrutan de un paseo tranquilo y envuelto en bruma que no se parece en nada a las fotos tomadas a las 2 de la tarde. A media mañana de un fin de semana, en plena floración, por ese mismo camino se avanza hombro con hombro.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: konya-alaaddin-hill-park
-srcHash: '4c34a3ea69c9'
+srcHash: '6f982f22f75d'
 title: 'Parque de la Colina de Alaaddin: Guía de viaje de Konya (4.4★)'
 description: 'El Parque de la Colina de Alaaddin (Alaaddin Tepesi) es un parque situado sobre un montículo en pleno corazón del distrito de Selçuklu, en Konya, donde se alzan la mezquita selyúcida de Alaaddin y un pequeño fragmento del antiguo palacio selyúcida. 4.4★ (26.597 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'El Parque de la Colina de Alaaddin (Alaaddin Tepesi) es un parque situado sobre un montículo en pleno corazón del distrito de Selçuklu, en Konya, donde se alzan la mezquita selyúcida de Alaaddin y un pequeño fragmento del antiguo palacio selyúcida. Permanece abierto las 24 horas, la entrada es gratuita y lo mejor es visitarlo temprano: las mañanas de fin de semana entre las 7:00 y las 10:00 son las más tranquilas, antes de que los bancos y senderos se llenen a partir del mediodía. Conviene dedicarle entre 30 y 60 minutos, idealmente combinados con un paseo hasta el cercano Museo de Mevlana.'
@@ -49,7 +49,7 @@ El parque nunca cierra —está abierto las 24 horas todos los días—, así qu
 
 Las primeras horas de la mañana suelen ser las más tranquilas, con los senderos casi vacíos y una luz suave, ideal para fotografiar la mezquita. Más avanzado el día, y especialmente los fines de semana, la colina se llena de familias locales, estudiantes y grupos de picnic, por lo que conviene esperar un ambiente más animado y ruidoso que contemplativo.
 
-La primavera y el principio del otoño son las estaciones más agradables en cuanto al clima: los veranos en Konya son calurosos y secos, y este montículo expuesto y con poca sombra los hace sentir aún más intensos, mientras que los inviernos pueden ser muy fríos por el viento que baja de la meseta.
+La primavera y el principio del otoño son las estaciones más agradables en cuanto al clima: los veranos en Konya son calurosos y secos, mientras que los inviernos pueden ser muy fríos por el viento que baja de la meseta.
 
 ## Cómo visitarlo como un local
 

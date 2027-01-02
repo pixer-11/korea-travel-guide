@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: st-lazarus-quarter-st-lazarus-church
-srcHash: '73e821f4dec3'
+srcHash: 'ac484b2a9f39'
 title: 'Iglesia de San Lázaro: guía de viaje del barrio de San Lázaro (4.3★)'
 description: En el Adro de São Lazaro, en pleno barrio de San Lázaro de Macao, se alza la Iglesia de San Lázaro. Con una valoración de 4.3★ (205 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
-quickAnswer: En el Adro de São Lazaro, en pleno barrio de San Lázaro de Macao, se alza la Iglesia de San Lázaro (St. Lazarus' Church). Su parroquia se fundó en la década de 1550, y el edificio actual se renovó a finales del siglo XIX. Abre todos los días de 8:30am a 12pm y de nuevo de 3pm a 6pm. Conviene organizar la visita teniendo en cuenta el cierre del mediodía y completarla con un paseo sin prisas por las callejuelas empedradas de los alrededores.
+quickAnswer: En el Adro de São Lazaro, en pleno barrio de San Lázaro de Macao, se alza la Iglesia de San Lázaro (St. Lazarus' Church). Su parroquia se fundó en la década de 1550, y la iglesia se reconstruyó por completo en 1885. Abre todos los días de 8:30am a 12pm y de nuevo de 3pm a 6pm. Conviene organizar la visita teniendo en cuenta el cierre del mediodía y completarla con un paseo sin prisas por las callejuelas empedradas de los alrededores.
 faq:
   - q: ¿Cuál es el horario de la Iglesia de San Lázaro?
     a: Abre todos los días de 8:30am a 12pm y de 3pm a 6pm. Entre el mediodía y las 3pm permanece cerrada, así que planifique la visita teniendo en cuenta esa pausa.
@@ -22,13 +22,13 @@ faq:
 
 Aquí la plaza tiene tanto interés como la propia iglesia. La Iglesia de San Lázaro (St. Lazarus' Church) da al Adro de São Lazaro, un pequeño atrio pavimentado al que se llega por las calles empedradas y en cuesta del barrio de San Lázaro. La mayoría de quienes visitan Macao nunca suben hasta aquí desde la Plaza del Senado (Senado Square), y precisamente en eso reside su encanto.
 
-Con raíces que se remontan a la década de 1550, la parroquia es una de las fundaciones católicas más antiguas de Macao. El edificio que hoy se contempla es fruto de una renovación de finales del siglo XIX. De ahí su aspecto pulcro y sobrio, que contrasta con el dramatismo barroco de las Ruinas de San Pablo (Ruins of St. Paul's).
+Con raíces que se remontan a la década de 1550, la parroquia es una de las fundaciones católicas más antiguas de Macao. El edificio que hoy se contempla data de 1885, cuando la iglesia se reconstruyó por completo. De ahí su aspecto pulcro y sobrio, que contrasta con el dramatismo barroco de las Ruinas de San Pablo (Ruins of St. Paul's).
 
 ## Claves para entender la iglesia y su barrio
 
 Conviene empezar por el entorno. Durante los primeros siglos de la ciudad, este barrio quedaba fuera del antiguo núcleo urbano, y el nombre de la iglesia revela su pasado: Lázaro era el patrón de los enfermos. Históricamente, la zona estuvo vinculada a la atención de los leprosos.
 
-Tras la renovación quedó una iglesia parroquial de dimensiones modestas, sin pretensiones monumentales. La visita al interior será breve:
+Tras la reconstrucción quedó una iglesia parroquial de dimensiones modestas, sin pretensiones monumentales. La visita al interior será breve:
 
 - una única nave que se abarca de un vistazo desde la puerta
 - el altar como principal punto de atención

@@ -94,7 +94,7 @@ On a warm afternoon the courtyard fills up fast, with people standing three deep
 
 ## Yards of ale, a famous non-inhalation and Morse
 
-The Turf collects stories, and it's happy to tell them. The best known involves Bob Hawke, later Prime Minister of Australia. As a Rhodes Scholar in Oxford in the 1950s, he downed a yard of ale (two and a half pints) in about eleven seconds. Pub lore says it happened here, and the claim gets repeated every time someone holds a long glass.
+The Turf collects stories, and it's happy to tell them. The best known involves Bob Hawke, later Prime Minister of Australia. As a Rhodes Scholar in Oxford in the 1950s, he downed a yard of ale (two and a half pints) in about eleven seconds. Pub lore says it happened here, although a historian has shown that the pub had no connection with the record.
 
 The second story belongs to another Rhodes Scholar, Bill Clinton. Local legend places his famous "didn't inhale" moment in the Turf's yard.
 

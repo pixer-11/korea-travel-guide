@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kobe-kobe-nunobiki-herb-gardens-ropeway
-srcHash: '52c9df18979b'
+srcHash: '1dbf51d5bdfb'
 title: 'Jardines de Hierbas Nunobiki de Kobe y su teleférico: guía de viaje (4,5★)'
 description: 'Los Jardines de Hierbas Nunobiki de Kobe, junto con su teleférico, se asientan en las laderas del monte Rokko, sobre la estación de Shin-Kobe, a la que se llega en una cabina que sube en unos diez minutos. 4,5★ (7.566 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Los Jardines de Hierbas Nunobiki de Kobe y su teleférico se asientan en las laderas del monte Rokko, sobre la estación de Shin-Kobe, a la que se llega en una cabina que sube en unos diez minutos. Los fines de semana la afluencia aumenta entre las 10:00 y las 16:00. Desde finales de diciembre hasta mediados de marzo, los jardines abren todos los días de 10:00 a 17:00. En 2027, tanto los jardines como el teleférico cerrarán por inspección del 22 de enero al 19 de febrero. Calcula entre dos y tres horas para la visita, incluyendo la subida y la bajada.
@@ -28,7 +28,7 @@ Las cabinas, de paredes acristaladas, ofrecen vistas despejadas sobre el puerto 
 
 ## Qué hay realmente en los jardines
 
-Doce áreas temáticas se escalonan por la ladera, conectadas por senderos y por un segundo teleférico, más corto, que enlaza las secciones superior e inferior. Entre ellas hay campos de lavanda, una rosaleda, un invernadero de hierbas tropicales y una zona de estilo mediterráneo con olivos.
+Doce áreas temáticas se escalonan por la ladera, conectadas por senderos, y el teleférico tiene una estación intermedia entre la base y la cima. Entre esas áreas hay campos de lavanda, una rosaleda, un invernadero de hierbas tropicales y una zona de estilo mediterráneo con olivos.
 
 En primavera (abril-mayo) florecen rosas y tulipanes; en verano predominan la lavanda y las especies mediterráneas; en otoño el protagonismo pasa a la salvia y los cosmos. El invierno ofrece menos color, aunque el invernadero mantiene plantas durante todo el año.
 

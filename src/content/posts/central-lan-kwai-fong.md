@@ -71,11 +71,11 @@ faq:
       and D'Aguilar Street.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 ## A lane that tilts uphill
 
-Lan Kwai Fong is built on a slope. The short, L-shaped lane climbs from D'Aguilar Street toward Wyndham Street. Its cobbled paving, bar terraces and ground-floor counters open straight onto the pavement, and on busy nights nobody stays behind the doorways.
+Lan Kwai Fong is built on a slope. The short, L-shaped lane leaves D'Aguilar Street, climbs, and meets it again higher up. Its cobbled paving, bar terraces and ground-floor counters open straight onto the pavement, and on busy nights nobody stays behind the doorways.
 
 The Chinese name, 蘭桂坊, pairs orchid (lan) and osmanthus (kwai) with fong, an old word for a lane or square. Don't let the name fool you into picturing a garden. What you get is neon, stacked signage and a crowd holding drinks in the middle of the road.
 

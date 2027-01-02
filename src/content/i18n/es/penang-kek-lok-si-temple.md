@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: penang-kek-lok-si-temple
-srcHash: '591296db797d'
+srcHash: '1c49b21ea1ea'
 title: 'Templo Kek Lok Si: Guía de Viaje de Penang (4.4★)'
 description: 'El templo Kek Lok Si, en Ayer Itam, es el complejo budista más grande de Malasia, abierto todos los días de 8:30 a 17:30, y realmente merece entre 2 y 3 horas de visita. 4.4★ (15,424 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El templo Kek Lok Si, en Ayer Itam, es el complejo budista más grande de Malasia, abierto todos los días de 8:30 a 17:30, y realmente merece entre 2 y 3 horas de visita. Conviene llegar justo a la apertura para adelantarse a los autobuses turísticos, subir en el funicular inclinado hasta la gigantesca estatua de Kuan Yin, y calcular por separado las pequeñas tarifas de entrada de la pagoda y del funicular, ya que no existe un único boleto que lo cubra todo.
@@ -36,7 +36,7 @@ Desde el punto de bajada, un mercado cubierto con puestos de recuerdos y vendedo
 
 ## Qué ver
 
-Empiece por la base, donde está la Pagoda Ban Po (de los Diez Mil Budas), una torre de siete niveles que combina el diseño octogonal chino con la corona tailandesa; subirla tiene un pequeño costo aparte, pero a cambio ofrece vistas sobre los tejados de Ayer Itam.
+Empiece por la base, donde está la Pagoda Ban Po (de los Diez Mil Budas), una torre de siete niveles con una base octogonal china, un cuerpo intermedio tailandés y una corona birmana; subirla tiene un pequeño costo aparte, pero a cambio ofrece vistas sobre los tejados de Ayer Itam.
 
 Desde allí, el camino serpentea entre terrazas con santuarios más pequeños, estanques de tortugas y corredores con ruedas de oración, hasta llegar al funicular inclinado que evita el tramo más empinado hacia la estatua de Kuan Yin.
 

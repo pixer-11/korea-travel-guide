@@ -52,10 +52,10 @@ faq:
     a: Weekday mornings, shortly after the 8am opening, are the quietest. Weekend afternoons see the most visitors around the courtyard and main paths.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
-You come around the corner from Place Marc Elder and the ground just drops away, a wide, grassy trench circling the château's granite walls, sunk below street level like the city forgot it was there. This is the Douves du Château, the old dry moat of the Château des Ducs de Bretagne, and it's one of those Nantes spots that photographs of the castle rarely show you.
+You come around the corner from Place Marc Elder and the ground just drops away, a wide, grassy trench circling the château's granite walls, sunk below street level like the city forgot it was there. This is the Douves du Château, the old moat of the Château des Ducs de Bretagne, and it's one of those Nantes spots that photographs of the castle rarely show you.
 
 ## Why the moat, not just the castle
 

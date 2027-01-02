@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: munich-english-garden
-srcHash: '29d4938fdcbf'
+srcHash: 'ccbf6fbd3efa'
 title: 'Jardín Inglés: guía de viaje de Múnich (4.7★)'
 description: Al norte del casco antiguo de Múnich, entre Schwabing y el Isar, se extiende el Jardín Inglés (Englischer Garten), un inmenso parque del siglo XVIII que alberga la ola surfeable del Eisbach, la cervecería al aire libre de la Torre China y el Seehaus, a orillas del lago. Con 4.7★ (69,743 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: Al norte del casco antiguo de Múnich, entre Schwabing y el Isar, se extiende el Jardín Inglés (Englischer Garten), un inmenso parque del siglo XVIII. En su interior se encuentran la ola surfeable del Eisbach, la cervecería al aire libre de la Torre China y el Seehaus, junto al lago. Los fines de semana, la franja más tranquila va de 7am a 8am, mientras que entre las 11am y las 9pm hay mucha afluencia. Conviene, por tanto, madrugar si se quieren disfrutar los senderos y las vistas desde el Monopteros. Para llegar a la zona central del parque, lo más práctico es bajarse en las estaciones Universität o Giselastraße de las líneas U3/U6; al extremo sur se puede ir a pie desde Odeonsplatz.
@@ -18,11 +18,11 @@ faq:
     a: Sí. En las cervecerías bávaras tradicionales, como las de la Torre China o la del lago, está permitido sacar su propia merienda en las mesas de autoservicio sin mantel. Las mesas con mantel o servicio de camarero están reservadas a quienes consumen lo que ofrece el local, y la bebida se compra siempre en el mostrador.
 ---
 
-## Praderas donde antaño hacían instrucción los soldados
+## Praderas que nacieron como huertos de soldados
 
 Lo ideal es empezar por el extremo sur e ir avanzando hacia el norte. En apenas diez minutos, el ruido de la ciudad desaparece por completo. Los caminos de grava discurren entre amplias praderas de césped segado, salpicadas de bosquecillos de hayas y robles centenarios y atravesadas por pequeños arroyos derivados del Isar. Cuando aprieta el calor, las orillas se llenan de gente tumbada sobre sus toallas.
 
-El parque se inauguró en 1789. Lo concibió para el príncipe elector de Baviera Benjamin Thompson, que más tarde recibiría el título de conde de Rumford, y fue Friedrich Ludwig von Sckell quien modeló el paisaje. Sckell se inspiró en el estilo paisajista inglés, de ahí el nombre del parque. Aquí no hay setos recortados ni parterres geométricos: la naturaleza parece crecer a su aire, sin plan alguno.
+El parque se empezó a crear en 1789, a partir de un proyecto de huertos militares donde los soldados aprenderían agricultura, y se inauguró oficialmente en 1792. Lo concibió para el príncipe elector de Baviera Benjamin Thompson, que más tarde recibiría el título de conde de Rumford, y fue Friedrich Ludwig von Sckell quien modeló el paisaje. Sckell se inspiró en el estilo paisajista inglés, de ahí el nombre del parque. Aquí no hay setos recortados ni parterres geométricos: la naturaleza parece crecer a su aire, sin plan alguno.
 
 Hoy en día, el parque se extiende a lo largo de buena parte de la ribera occidental del Isar, y suele decirse que supera en tamaño al Central Park de Nueva York. Sus 78km de caminos son perfectos para ir en bicicleta o salir a correr. Recorrerlo entero de norte a sur lleva varias horas, así que es mejor elegir una o dos zonas que intentar abarcarlo todo.
 

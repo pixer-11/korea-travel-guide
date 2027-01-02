@@ -73,12 +73,12 @@ faq:
     a: East Gate (Yingxi Gate), the moat walkway, the Hsinchu Municipal Image Museum and the City God Temple, with its meatball and rice noodle stalls, are all within about fifteen minutes on foot.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## A city office that now shows art
 
-The gallery's main draw is the building itself. It is a two-storey Japanese-era civic building from the 1920s, put up as the city's administrative office when Taiwan was under Japanese rule. You can still read its official past in the symmetrical front, the tall windows and the formal entrance facing Zhongyang Road.
+The gallery's main draw is the building itself. It is a two-storey civic building from the 1920s, put up as the town's administrative office when Taiwan was under Japanese rule. You can still read its official past in the symmetrical front, the tall windows and the formal entrance facing Zhongyang Road.
 
 Today it's the Hsinchu City Art Gallery, known in Mandarin as 新竹市美術館. From 2007 it was called the Art Gallery and Reclamation Hall (開拓館), after the settlement and development of the Hsinchu area, and in 2016 it became the Art Gallery alone. Very few visitors plan a whole day around the place, so it is a calm stop between the station and the old town.
 

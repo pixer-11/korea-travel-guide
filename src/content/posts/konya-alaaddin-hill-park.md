@@ -81,7 +81,7 @@ faq:
     a: Take the Konya tram to the Alaaddin stop, or walk about 10–15 minutes uphill from the Mevlana Museum.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -112,7 +112,7 @@ The park never closes, it's open 24 hours every day, so timing is really about c
 
 Early mornings tend to be the quietest, with the paths nearly empty and good soft light for photos of the mosque. Later in the day and on weekends, the hill fills with local families, students, and picnicking groups, so expect a livelier, noisier atmosphere rather than a contemplative one.
 
-Spring and early autumn are the most comfortable seasons weather-wise, Konya's summers get hot and dry on this exposed, largely shade-thin mound, and winters can be sharply cold with wind off the plateau.
+Spring and early autumn are the most comfortable seasons weather-wise, Konya's summers get hot and dry, and winters can be sharply cold with wind off the plateau.
 
 ## How to visit like a local
 

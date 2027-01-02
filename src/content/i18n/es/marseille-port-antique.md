@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: marseille-port-antique
-srcHash: 'af4c3c575623'
+srcHash: '33685926d75e'
 title: 'Port Antique: Guía de viaje de Marsella'
 description: El Jardin des Vestiges (Port Antique) es un pequeño parque hundido detrás del centro comercial Centre Bourse, en el primer distrito (1er arrondissement) de Marsella, donde puedes acercarte directamente a las auténticas murallas griegas y a un tramo de calzada romana, todo situado por debajo del nivel de la calle en un tranquilo rincón verde.
 quickAnswer: El Jardin des Vestiges (Port Antique) es un pequeño parque hundido detrás del centro comercial Centre Bourse, en el primer distrito (1er arrondissement) de Marsella, donde puedes acercarte directamente a las auténticas murallas griegas y a un tramo de calzada romana, todo situado por debajo del nivel de la calle en un tranquilo rincón verde. Abre de martes a domingo, de 9:30 a 18:00 (cerrado los lunes), y basta con 20-30 minutos para visitarlo; puedes incluirlo en un paseo desde el Vieux-Port hasta Le Panier. Las tardes de fin de semana son cuando más gente hay, así que empezar más temprano te dejará el lugar más tranquilo.
@@ -20,7 +20,7 @@ faq:
 
 Bajas un pequeño tramo de escalones desde la Rue Henri Barbusse, pasas junto al costado del centro comercial Centre Bourse, y el ruido del tráfico simplemente desaparece. Abajo tienes un césped hundido salpicado de piedra: una línea curva de enormes bloques de piedra caliza, las rodadas desgastadas de una calzada pavimentada, el muñón de una torre. Visto desde la barandilla de arriba no parece gran cosa, y por eso mucha gente pasa de largo sin fijarse.
 
-Sin embargo, una vez dentro, resulta evidentemente antiguo, de una manera que es difícil fingir: son fragmentos de las fortificaciones griegas y las obras portuarias de Massalia, el asentamiento que fundaron aquí hacia el año 600 a. C. marineros focenses procedentes de Asia Menor, además de un tramo de calzada romana construido siglos después, cuando la ciudad se convirtió en puerto romano.
+Sin embargo, una vez dentro, resulta evidentemente antiguo, de una manera que es difícil fingir: son fragmentos de las fortificaciones griegas de Massalia, el asentamiento que fundaron aquí hacia el año 600 a. C. marineros focenses procedentes de Asia Menor, además de muelles portuarios y un tramo de calzada de la posterior ciudad romana.
 
 Marsella se proclama la ciudad más antigua de Francia, y este trozo de césped es lo más parecido que encontrarás a una prueba física de ello.
 

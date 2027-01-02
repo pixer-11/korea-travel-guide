@@ -122,7 +122,7 @@ faq:
       worth an hour or two.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 Ueno Park sits directly above Ueno Station, which means most visitors arrive by accident on their way to somewhere else and end up staying for hours. The park spreads across a former Kan'ei-ji temple estate, and that history is still visible in the scattered pagodas, stone lanterns, and shrine gates tucked between the museum buildings. At 4.4 stars from close to 35,000 reviews, it's one of the most reviewed green spaces in the country, and on any given Saturday it feels like it.
@@ -145,7 +145,7 @@ Renting a boat is first-come, first-served at the boathouse on the pond's edge. 
 
 ## Cherry blossom season, and why it's different here
 
-Ueno Park is lined with over a thousand cherry trees along its main pedestrian boulevard, and this is the single biggest driver of the park's crowds. For roughly two weeks in late March to early April, the walkway becomes a tunnel of blossom with blue tarps spread beneath the trees for hanami parties that run from lunchtime into the evening.
+Ueno Park has some 800 cherry trees, about 1,200 with those of the neighbouring shrine and temples, and the blossom along its main pedestrian boulevard is the single biggest driver of the park's crowds. For roughly two weeks in late March to early April, the walkway becomes a tunnel of blossom with blue tarps spread beneath the trees for hanami parties that run from lunchtime into the evening.
 
 If you want the trees without the density of people, come right at opening. The park's gates function from 5am, well before the museums or the zoo open, so early risers get a quiet, mist-lit boulevard that looks nothing like the photos taken at 2pm. By late morning on a weekend during peak bloom, this same path is shoulder to shoulder.
 

@@ -66,12 +66,7 @@ place:
 tags:
   - strasbourg
   - park
-quickAnswer: >-
-  Parc de l'Orangerie is Strasbourg's grandest city park, tucked at the
-  northeastern edge of the European quarter near the European Parliament. It's
-  open daily 7am to 8pm, and the calmest window is 7am–11am on both weekdays and
-  weekends, before the 1pm–7pm weekend crush. Come for the storks, the boating
-  lake, and the 17th-century layout, and budget 90 minutes to half a day.
+quickAnswer: Parc de l'Orangerie is Strasbourg's grandest city park, tucked at the northeastern edge of the European quarter near the European Parliament. It's open daily 7am to 8pm, and the calmest window is 7am–11am on both weekdays and weekends, before the 1pm–7pm weekend crush. Come for the storks and the boating lake, and budget 90 minutes to half a day.
 faq:
   - q: What are the opening hours for Parc de l'Orangerie?
     a: Daily, 7am to 8pm.
@@ -85,12 +80,12 @@ faq:
     a: No, the park itself is free to enter. Visits to MICADO, the animal behaviour centre that replaced the small farm, require advance registration. Boat rentals on the lake and the terrace restaurant are paid extras.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## What you're actually walking into
 
-Parc de l'Orangerie grew from an avenue laid out in 1692 by Marshal d'Huxelles, the town's military commander, and was reshaped in the English landscape style between 1830 and 1848. The pavilion at its center was built between 1804 and 1807 and still carries Empress Josephine's name. Storks nest here year-round in open-air enclosures, a deliberate nod to Alsace's regional symbol, and you'll hear them clacking their beaks before you spot the nests in the treetops.
+Parc de l'Orangerie grew from an avenue laid out in 1692 by Marshal d'Huxelles, the town's military commander, and was reshaped in the English landscape style between 1830 and 1848. The pavilion at its center, built between 1804 and 1807, burned down in 1968 and was rebuilt to look the same. It still carries Empress Josephine's name. Storks nest here year-round in open-air enclosures, a deliberate nod to Alsace's regional symbol, and you'll hear them clacking their beaks before you spot the nests in the treetops.
 
 The park spreads across roughly 26 hectares, with a boating lake at its heart where you can rent a rowboat by the hour. Water birds, mostly ducks and swans, cluster along the banks near the café terrace. The former small farm towards the northern end became MICADO, an animal behaviour education centre, on 28 February 2026. You must register in advance at sortiesnature.org for visits on the first Sunday and third Wednesday of each month or during selected school holidays.
 

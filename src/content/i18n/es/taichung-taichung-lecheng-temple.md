@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: taichung-taichung-lecheng-temple
-srcHash: '34e22aeb3614'
+srcHash: '139d2345d3f3'
 title: 'Templo Lecheng de Taichung: Guía de viaje (4,8★)'
-description: 'El Templo Lecheng se encuentra en la calle Hanxi, en el distrito East de Taichung, abierto todos los días de 6:30 a 22:00, y merece una visita de 30 a 45 minutos para admirar sus vigas talladas, columnas de dragones y salas de culto escalonadas. 4,8★ (10.949 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Templo Lecheng se encuentra en la calle Hanxi, en el distrito East de Taichung, abierto todos los días de 6:30 a 22:00, y merece una visita de 30 a 45 minutos para admirar sus vigas talladas, columnas de dragones y salas de culto escalonadas. Suele haber bastante afluencia, así que conviene llegar justo a la apertura o después de las 19:00 para evitar la aglomeración de los fines de semana entre las 9:00 y las 19:00. La entrada es gratuita; basta con llevar algo de dinero suelto para el incienso o las ofrendas si se desea participar.
+description: 'El Templo Lecheng es un templo dedicado a Mazu en la calle Hanxi, en el distrito East de Taichung, abierto todos los días de 6:30 a 22:00, y merece una visita de 30 a 45 minutos para admirar sus vigas talladas, columnas de dragones y salas de culto escalonadas. 4,8★ (10.949 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Templo Lecheng es un templo dedicado a Mazu en la calle Hanxi, en el distrito East de Taichung, abierto todos los días de 6:30 a 22:00, y merece una visita de 30 a 45 minutos para admirar sus vigas talladas, columnas de dragones y salas de culto escalonadas. Suele haber bastante afluencia, así que conviene llegar justo a la apertura o después de las 19:00 para evitar la aglomeración de los fines de semana entre las 9:00 y las 19:00. La entrada es gratuita; basta con llevar algo de dinero suelto para el incienso o las ofrendas si se desea participar.
 faq:
   - q: ¿Cuánto cuesta visitar el Templo Lecheng?
     a: La entrada es gratuita. Si se enciende incienso o se hace una ofrenda, es costumbre dejar una pequeña donación voluntaria, aunque no es obligatoria.
@@ -26,7 +26,7 @@ En el interior, lo que perdura en la memoria es la densidad de los detalles. Las
 
 ## Qué encontrará realmente
 
-No se trata de un santuario de una sola sala, sino de un complejo religioso en pleno funcionamiento, con salas dedicadas a varias deidades bajo un mismo techo.
+Es un templo dedicado a Mazu, la diosa del mar, conocida aquí como la Mazu de Hanxi, y se remonta a 1753. No se trata de un santuario de una sola sala: bajo el mismo techo hay altares dedicados a muchas otras deidades.
 
 - Elaborados trabajos de jiannian (mosaico de porcelana cortada) a lo largo de las crestas del tejado
 - Varias salas de altar, cada una consagrada a un dios distinto

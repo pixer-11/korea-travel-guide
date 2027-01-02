@@ -75,13 +75,13 @@ faq:
     a: San Agustin Church, Manila Cathedral, and Casa Manila museum are all within walking distance inside Intramuros, making it easy to combine into a half-day walking itinerary.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 You enter through a stone gate carved with a relief of Santiago Matamoros, St. James the Moor-slayer astride his horse, and the noise of Intramuros' traffic drops away almost immediately. Thick walls of adobe stone, blackened in patches by centuries of tropical rain, rise up on either side. This is Fort Santiago, the citadel the Spanish built in 1571 at the mouth of the Pasig River, and it still carries the weight of everything that happened inside it: colonial rule, Japanese occupation, and the final days of the man Filipinos consider their national hero.
 
 ## Why go
 
-Fort Santiago isn't just a photogenic ruin. It's the place where José Rizal spent his last night before his execution in 1896, and where thousands of civilians and POWs were held and killed during the Japanese occupation of WWII. The Rizal Shrine, housed in what was once part of the fort's barracks, holds his personal effects, letters, and the room where he wrote his final poem.
+Fort Santiago isn't just a photogenic ruin. It's the place where José Rizal spent his last night before his execution in 1896, and where prisoners were held, and hundreds of them killed, during the Japanese occupation in WWII. The Rizal Shrine, housed in what was once part of the fort's barracks, holds his personal effects, letters, and the room where he wrote his final poem.
 
 Bronze footsteps set into the pavement trace the start of his walk from his cell, a simple but genuinely affecting detail that turns an abstract history lesson into something physical you can follow with your own feet. He was executed outside the fort at Bagumbayan Field, now Luneta, on 30 December 1896.
 

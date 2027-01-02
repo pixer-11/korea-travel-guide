@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: tiong-bahru-hortpark
-srcHash: '0c3d7f2d6a3b'
+srcHash: '4cab94517bf6'
 title: 'HortPark: Guía de viaje de Tiong Bahru (4,5★)'
-description: 'HortPark, en Tiong Bahru, es un parque de jardinería de 23 hectáreas, gratuito, ubicado junto a Alexandra Road y abierto todos los días de 6:00 a 23:00. 4,5★ (3.296 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: HortPark, en Tiong Bahru, es un parque de jardinería de 23 hectáreas, gratuito, ubicado junto a Alexandra Road y abierto todos los días de 6:00 a 23:00. Es conocido sobre todo por sus jardines temáticos de demostración, una tienda de artículos de jardinería y un restaurante europeo escondido entre la vegetación. Entre semana hay poca gente. Los fines de semana la afluencia aumenta rápidamente entre las 10:00 y las 21:00, por lo que conviene visitarlo temprano por la mañana o al final del día.
+description: 'HortPark es un parque de jardinería gratuito ubicado junto a Alexandra Road, al oeste de Tiong Bahru, y abierto todos los días de 6:00 a 23:00. 4,5★ (3.296 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: HortPark es un parque de jardinería gratuito ubicado junto a Alexandra Road, al oeste de Tiong Bahru, y abierto todos los días de 6:00 a 23:00. Es conocido sobre todo por sus jardines temáticos de demostración, una tienda de artículos de jardinería y un restaurante europeo escondido entre la vegetación. Entre semana hay poca gente. Los fines de semana la afluencia aumenta rápidamente entre las 10:00 y las 21:00, por lo que conviene visitarlo temprano por la mañana o al final del día.
 faq:
   - q: ¿La entrada a HortPark es gratuita?
     a: Sí, recorrer a pie los jardines temáticos y los terrenos del parque es gratis. Solo se paga si se compra en la tienda de jardinería o se come en el restaurante europeo del recinto.

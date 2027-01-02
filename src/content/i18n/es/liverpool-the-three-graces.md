@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: liverpool-the-three-graces
-srcHash: 'fc67e8ddec93'
+srcHash: 'cabfe30abbb2'
 title: 'Las Tres Gracias: guía de viaje de Liverpool (4.8★)'
 description: 'En Pier Head, en pleno frente fluvial de Liverpool y a pocos minutos a pie de la estación de James Street (Merseyrail), se alzan juntos el Royal Liver Building, el Cunard Building y el Port of Liverpool Building: las Tres Gracias. Con una valoración de 4.8★ (108 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos.'
 quickAnswer: 'Las Tres Gracias son tres edificios contiguos que se levantan en Pier Head, junto al río, en el frente fluvial de Liverpool: el Royal Liver Building, el Cunard Building y el Port of Liverpool Building. Desde la estación de James Street (Merseyrail) se llega en un breve paseo. Recorrer la fachada no cuesta nada y puede hacerse a cualquier hora. Reserve entre 30 y 45 minutos para verlas a pie y suba después a un ferri del Mersey: desde el agua se obtiene la mejor vista de las tres.'
@@ -20,7 +20,7 @@ faq:
 
 ## Tres edificios, un solo perfil urbano
 
-Sitúese sobre el granito de Pier Head y mire hacia tierra firme. A orillas del Mersey se alinean, codo con codo, tres bloques de oficinas eduardianos. Cada uno lo mandó construir una empresa distinta con un mismo propósito: impresionar a quien llegara en barco. Juntos forman las Tres Gracias, y siguen componiendo la imagen que casi todo el mundo tiene en la cabeza cuando piensa en Liverpool.
+Sitúese sobre el granito de Pier Head y mire hacia tierra firme. A orillas del Mersey se alinean, codo con codo, tres bloques de oficinas eduardianos. Cada uno lo mandó construir una organización distinta con un mismo propósito: impresionar a quien llegara en barco. Juntos forman las Tres Gracias, y siguen componiendo la imagen que casi todo el mundo tiene en la cabeza cuando piensa en Liverpool.
 
 Los tres se levantaron entre 1903 y 1917, cuando este era uno de los puertos con más tráfico del mundo. Todos están catalogados como patrimonio protegido, y el Royal Liver Building ostenta el grado I, el más alto. De 2004 a 2021 constituyeron el núcleo del sitio Patrimonio de la Humanidad «Liverpool, puerto mercantil marítimo», hasta que la UNESCO le retiró esa distinción a causa de las nuevas construcciones en el frente fluvial.
 
@@ -32,7 +32,7 @@ Se suceden de norte a sur. Una vez aprendido el orden, resulta imposible confund
 - **Cunard Building** (terminado en 1917): el hermano del medio, de volumen compacto. Imita un palazzo italiano y está revestido de una clara piedra de Portland. Aquí tuvo su sede central la naviera Cunard, y en otro tiempo los pasajeros acudían a él para reservar sus travesías.
 - **Port of Liverpool Building** (terminado en 1907): el de la cúpula y el más antiguo de los tres. Albergaba la Junta de Muelles y Puerto del Mersey (Mersey Docks and Harbour Board), el organismo que gestionaba los muelles.
 
-Aunque comparten explanada, nunca terminan de armonizar del todo. Y precisamente ahí está la gracia: tres compañías rivales intentaban superarse unas a otras.
+Aunque comparten explanada, nunca terminan de armonizar del todo. Y precisamente ahí está la gracia: tres organizaciones distintas levantaron aquí cada una su propia sede.
 
 ## Bella, Bertie y los relojes
 

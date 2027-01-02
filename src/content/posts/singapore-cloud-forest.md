@@ -62,12 +62,12 @@ faq:
     a: Yes, it's fully indoors and climate-controlled, making it one of the best rainy-day options in Singapore compared to outdoor Gardens attractions like the Supertree Grove.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-You step through the glass doors and the temperature drops ten degrees in seconds. The air turns damp and cool, like early morning in a highland cloud forest, which is exactly the point. Cloud Forest is the smaller of Gardens by the Bay's two conservatories, but it's the one that stops people mid-sentence. A 35-metre waterfall crashes down the centre of the dome, and mist machines pump a fine, cool fog across an artificial mountain wrapped in orchids, ferns, pitcher plants, and mosses drawn from tropical highlands between 1,000 and 3,500 metres elevation, places most visitors will never actually climb to. The roar of falling water follows you the entire way up.
+You step through the glass doors and the temperature drops ten degrees in seconds. The air turns damp and cool, like early morning in a highland cloud forest, which is exactly the point. Cloud Forest is the smaller of Gardens by the Bay's two conservatories, but it's the one that stops people mid-sentence. A 35-metre waterfall crashes down the centre of the dome, and mist machines pump a fine, cool fog across an artificial mountain wrapped in orchids, ferns, pitcher plants, and mosses drawn from cool tropical highlands, places most visitors will never actually climb to. The roar of falling water follows you the entire way up.
 
 ## Getting there
 

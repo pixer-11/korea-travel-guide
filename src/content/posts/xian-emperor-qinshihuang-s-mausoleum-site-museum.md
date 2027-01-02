@@ -45,12 +45,12 @@ faq:
     a: Go early on a weekday in spring (April–May) or autumn (September–October) to avoid tour-group crowds and extreme summer heat. Tickets are checked from 8:30am until 5pm between 16 March and 15 November, and until 4:30pm in the winter months.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-This site protects one of the most important archaeological finds of the 20th century: thousands of life-sized clay soldiers, horses, and chariots buried around 210 BCE to guard Emperor Qin Shi Huang, China's first unifier, in the afterlife. Discovered accidentally by farmers digging a well in 1974, the pits reveal individually sculpted faces, armor detail, and battle formations that took an estimated 700,000 laborers decades to complete.
+This site protects one of the most important archaeological finds of the 20th century: thousands of life-sized clay soldiers, horses, and chariots buried around 210 BCE to guard Emperor Qin Shi Huang, China's first unifier, in the afterlife. Discovered accidentally by farmers digging a well in 1974, the pits reveal individually sculpted faces, armor detail, and battle formations. The whole mausoleum project is said to have involved 700,000 conscripted workers.
 
 With a 4.6 rating across more than 8,000 reviews, it's consistently ranked among the top reasons travelers visit Xi'an at all. This isn't a staged photo-op. It's a working excavation site you walk through on raised platforms above the actual dig.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: singapore-cloud-forest
-srcHash: '334040ffee04'
+srcHash: 'c938fa85d856'
 title: 'Cloud Forest: guía de viaje de Singapur'
 description: Cloud Forest es el invernadero abovedado de Gardens by the Bay (18 Marina Gardens Dr), construido alrededor de una cascada interior de 35 metros y una montaña envuelta en niebla con plantas tropicales de altura.
 quickAnswer: Cloud Forest es el invernadero abovedado de Gardens by the Bay (18 Marina Gardens Dr), construido alrededor de una cascada interior de 35 metros y una montaña envuelta en niebla con plantas tropicales de altura. Con más de 31.500 reseñas y una calificación de 4.8, es una de las atracciones más visitadas de Singapur, así que conviene llegar un día de semana justo a la hora de apertura, a las 9am, para recorrer el sendero de la montaña antes de que lleguen los grupos turísticos. Calcula entre 60 y 90 minutos, y combínalo con el Flower Dome vecino usando el mismo ticket.
@@ -22,7 +22,7 @@ faq:
 
 Apenas cruzas las puertas de vidrio, la temperatura baja diez grados en cuestión de segundos: el aire se vuelve húmedo y fresco, como una mañana temprana en un bosque nuboso de altura, que es justo la sensación que se buscó recrear. Cloud Forest es el más pequeño de los dos invernaderos de Gardens by the Bay, pero es el que deja a la gente con la palabra en la boca.
 
-Una cascada de 35 metros cae por el centro de la cúpula, mientras máquinas de niebla lanzan una fina bruma fresca sobre una montaña artificial cubierta de orquídeas, helechos, plantas carnívoras y musgos traídos de zonas tropicales de altura, entre los 1.000 y los 3.500 metros sobre el nivel del mar, lugares a los que la mayoría de los visitantes jamás llegará a subir en la vida real. El rugido del agua que cae te acompaña durante toda la subida.
+Una cascada de 35 metros cae por el centro de la cúpula, mientras máquinas de niebla lanzan una fina bruma fresca sobre una montaña artificial cubierta de orquídeas, helechos, plantas carnívoras y musgos traídos de frescas zonas tropicales de altura, lugares a los que la mayoría de los visitantes jamás llegará a subir en la vida real. El rugido del agua que cae te acompaña durante toda la subida.
 
 ## Cómo llegar
 

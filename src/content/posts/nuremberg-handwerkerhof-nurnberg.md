@@ -70,12 +70,12 @@ faq:
   - q: How long should I spend there?
     a: 30–60 minutes covers the shops. Allow longer if you sit down for a plate of Rostbratwurst.
   - q: Is the Handwerkerhof medieval?
-    a: No. It was built in 1971 for Dürer's 500th anniversary as a re-created artisans' courtyard, inside the genuinely old Königstor bastion and city wall.
+    a: No. It was built in 1971 for Dürer's 500th anniversary as a re-created artisans' courtyard, inside the old city's former weapons yard (Waffenhof) by the Königstor, in the shelter of the genuinely old city wall.
   - q: What is nearby?
     a: Walk north up Königstraße to St. Lorenz, the Hauptmarkt and the Kaiserburg. The Germanisches Nationalmuseum is a short walk west along the inside of the wall.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Inside the Königstor walls

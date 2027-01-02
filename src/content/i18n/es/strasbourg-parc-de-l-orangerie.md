@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: strasbourg-parc-de-l-orangerie
-srcHash: 'c0e417841aab'
+srcHash: '5161031c35cf'
 title: 'Parc de l''Orangerie: Guía de viaje de Estrasburgo (4,6★)'
 description: 'El Parc de l''Orangerie es el parque urbano más grandioso de Estrasburgo, situado en el extremo noreste del barrio europeo, cerca del Parlamento Europeo. 4,6★ (19.899 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: El Parc de l'Orangerie es el parque urbano más grandioso de Estrasburgo, situado en el extremo noreste del barrio europeo, cerca del Parlamento Europeo. Abre todos los días de 7:00 a 20:00, y el momento más tranquilo es de 7:00 a 11:00 tanto entre semana como los fines de semana, antes de la avalancha del fin de semana entre las 13:00 y las 19:00. Vale la pena venir por las cigüeñas, el lago de botes y el trazado del siglo XVII; conviene reservar entre 90 minutos y medio día para la visita.
+quickAnswer: El Parc de l'Orangerie es el parque urbano más grandioso de Estrasburgo, situado en el extremo noreste del barrio europeo, cerca del Parlamento Europeo. Abre todos los días de 7:00 a 20:00, y el momento más tranquilo es de 7:00 a 11:00 tanto entre semana como los fines de semana, antes de la avalancha del fin de semana entre las 13:00 y las 19:00. Vale la pena venir por las cigüeñas y el lago de botes; conviene reservar entre 90 minutos y medio día para la visita.
 faq:
   - q: ¿Cuál es el horario del Parc de l'Orangerie?
     a: Abre todos los días de 7:00 a 20:00.
@@ -20,7 +20,7 @@ faq:
 
 ## Qué encontrarás realmente al llegar
 
-El Parc de l'Orangerie surgió a partir de una avenida trazada en 1692 por el mariscal d'Huxelles, comandante militar de la ciudad, y fue remodelado al estilo del jardín paisajista inglés entre 1830 y 1848. El pabellón central se construyó entre 1804 y 1807 y todavía lleva el nombre de la emperatriz Josefina. Durante todo el año anidan aquí cigüeñas en recintos al aire libre, un guiño deliberado al símbolo regional de Alsacia, y antes de distinguir los nidos en las copas de los árboles ya se las oye entrechocar el pico.
+El Parc de l'Orangerie surgió a partir de una avenida trazada en 1692 por el mariscal d'Huxelles, comandante militar de la ciudad, y fue remodelado al estilo del jardín paisajista inglés entre 1830 y 1848. El pabellón central, construido entre 1804 y 1807, se quemó en 1968 y fue reconstruido con el mismo aspecto. Todavía lleva el nombre de la emperatriz Josefina. Durante todo el año anidan aquí cigüeñas en recintos al aire libre, un guiño deliberado al símbolo regional de Alsacia, y antes de distinguir los nidos en las copas de los árboles ya se las oye entrechocar el pico.
 
 El parque se extiende a lo largo de unas 26 hectáreas, con un lago de botes en el centro donde es posible alquilar una barca de remos por horas. A lo largo de las orillas, cerca de la terraza de la cafetería, se reúnen aves acuáticas, sobre todo patos y cisnes. La antigua granja situada hacia el extremo norte se convirtió el 28 de febrero de 2026 en MICADO, un centro educativo dedicado al comportamiento animal. Para visitarlo el primer domingo y el tercer miércoles de cada mes o durante determinados periodos de vacaciones escolares, hay que inscribirse con antelación en sortiesnature.org.
 

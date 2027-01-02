@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sydney-wendy-whiteley-s-secret-garden
-srcHash: '772b0d03a2fd'
+srcHash: '0fa0198f27b2'
 title: 'Jardín Secreto de Wendy Whiteley: guía de viaje de Sídney (4.8★)'
 description: 'En Lavender Bay, North Sydney, junto a Luna Park y a unos 10 minutos a pie de la estación de Milsons Point, se encuentra el Jardín Secreto de Wendy Whiteley, un jardín público gratuito que nunca cierra. Valoración de 4.8★ (3,711 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Jardín Secreto de Wendy Whiteley (Wendy Whiteley's Secret Garden) es un jardín público de acceso gratuito y abierto a todas horas. Está en Lavender Bay, North Sydney, al lado de Luna Park y a unos 10 minutos a pie de la estación de Milsons Point. La mayor afluencia se registra los fines de semana entre las 9am y las 6pm; si va entre semana, o bien temprano o a última hora durante el fin de semana, tendrá los bancos y los atisbos del puerto casi solo para usted. Calcule entre 45 minutos y una hora, o algo más si lleva comida para un pícnic.
@@ -20,7 +20,7 @@ faq:
 
 ## Un jardín nacido en terrenos ferroviarios
 
-Hoy en día, eso de «secreto» ya no le hace mucha justicia: cada año son miles las personas que bajan por las escaleras desde Lavender Street. Sin embargo, en sus orígenes fue el proyecto personal de una sola mujer. Tras la muerte de su marido, el pintor Brett Whiteley, Wendy Whiteley se puso en 1992 a limpiar los terrenos ferroviarios que había bajo su casa, entonces llenos de basura.
+Hoy en día, eso de «secreto» ya no le hace mucha justicia: cada año son miles las personas que bajan por las escaleras desde Lavender Street. Sin embargo, en sus orígenes fue el proyecto personal de una sola mujer. Tras la muerte de su exmarido, el pintor Brett Whiteley, Wendy Whiteley se puso en 1992 a limpiar los terrenos ferroviarios que había bajo su casa, entonces llenos de basura.
 
 Durante décadas no abandonó la tarea, y siguió adelante incluso después de que su hija Arkie falleciera en 2001. Los terrenos continúan siendo propiedad de las autoridades ferroviarias del estado. En 2015, el gobierno de Nueva Gales del Sur los arrendó al Ayuntamiento de North Sydney, que los protege como jardín público.
 

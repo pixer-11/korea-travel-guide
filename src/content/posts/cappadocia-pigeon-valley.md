@@ -47,7 +47,7 @@ faq:
     a: Uçhisar Castle sits at one end of the valley, Göreme's otogar and Open Air Museum are near the other, and Love Valley and Rose Valley are a short drive away for additional hikes.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 heroImage:
   url: >-
     https://fastly.4sqi.net/img/general/original/26593171_RtWCxU92bRMVlDKmkrIBoBL75mRCnQZDtFxB_5AtC7Q.jpg
@@ -74,7 +74,7 @@ There's no train or metro in Cappadocia; most visitors base themselves in Görem
 
 The trail itself is the main attraction, descending overall from Uçhisar toward Göreme through a narrow gorge flanked by tall rock walls riddled with dovecotes and old cave dwellings. Look for carved doorways and window frames higher up the cliffs, remnants of dwellings once used as cellars, animal shelters, or storage. Wildflowers and small orchards line parts of the route in spring.
 
-Roughly midway, side paths branch toward Uçhisar Castle, the tallest natural viewpoint in the region, worth combining with the walk if you have time and energy. Near the Göreme end, the valley opens up with views toward Göreme's own fairy chimney clusters and the town's rooftops. Budget 1.5 to 2 hours for the one-way walk at an unhurried pace, longer if you stop often for photos.
+At the Uçhisar end stands Uçhisar Castle, the tallest natural viewpoint in the region, worth combining with the walk if you have time and energy. Near the Göreme end, the valley opens up with views toward Göreme's own fairy chimney clusters and the town's rooftops. Budget 1.5 to 2 hours for the one-way walk at an unhurried pace, longer if you stop often for photos.
 
 ## When to go
 

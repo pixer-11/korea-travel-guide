@@ -46,12 +46,12 @@ faq:
     a: "Allow 30–45 minutes to walk the frontage and see the memorials. Add a ferry crossing, the Museum of Liverpool and the Royal Albert Dock next door and it can fill most of a day."
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-02'
 ---
 
 ## Three buildings, one skyline
 
-Stand on the granite of Pier Head and look inland. Three Edwardian office blocks sit shoulder to shoulder along the Mersey, each built by a different company to impress anyone arriving by ship. Together they are the Three Graces, and they still make the picture most people mean when they say "Liverpool".
+Stand on the granite of Pier Head and look inland. Three Edwardian office blocks sit shoulder to shoulder along the Mersey, each built by a different organisation to impress anyone arriving by ship. Together they are the Three Graces, and they still make the picture most people mean when they say "Liverpool".
 
 All three went up between 1903 and 1917, when this was one of the busiest ports in the world. Each one is listed, and the Royal Liver Building is Grade I. From 2004 to 2021 they formed the centrepiece of the Liverpool Maritime Mercantile City World Heritage Site, until UNESCO removed the status over waterfront development.
 
@@ -63,7 +63,7 @@ The order runs north to south. Once you know it, you won't mix them up.
 - **Cunard Building** (completed 1917): the boxy middle sibling, styled like an Italian palazzo and faced in pale Portland stone. It was the head office of the Cunard shipping line, and passengers once booked their crossings here.
 - **Port of Liverpool Building** (completed 1907): the domed one, the oldest of the three. It housed the Mersey Docks and Harbour Board, which ran the docks.
 
-They share a plaza but never quite match. That mismatch is the point. Three rival companies were each trying to outdo the others.
+They share a plaza but never quite match. That mismatch is the point. Three different organisations each put up a headquarters of their own here.
 
 ## Bella, Bertie and the clocks
 

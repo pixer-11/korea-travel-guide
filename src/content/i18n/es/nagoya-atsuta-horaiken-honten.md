@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nagoya-atsuta-horaiken-honten
-srcHash: 'a27fff28edeb'
+srcHash: '373f3eef6b66'
 title: 'Atsuta Hōraiken Honten: dónde comer en Nagoya'
 description: Junto al santuario Atsuta Jingu, en Nagoya, el Atsuta Hōraiken Honten es la cuna del hitsumabushi. El plato consiste en anguila asada y glaseada con soja, servida sobre arroz, que se come de tres maneras distintas.
 quickAnswer: Junto al santuario Atsuta Jingu, en Nagoya, el Atsuta Hōraiken Honten es la cuna del hitsumabushi. El plato consiste en anguila asada y glaseada con soja, servida sobre arroz, que se come de tres maneras distintas. Cuente con hacer cola, porque el local principal no admite reservas de solo mesa ni para el almuerzo ni para la cena. La cuenta será algo elevada para lo habitual en la ciudad, y la comida completa dura entre 45 y 60 minutos. Lo ideal es llegar con apetito y temprano, y completar la visita con un paseo por el Atsuta Jingu.
@@ -50,6 +50,6 @@ En Japón, la anguila se asocia tradicionalmente al verano, en especial al día 
 
 ## Alrededores y consejos
 
-Aproveche la comida para visitar el Atsuta Jingu, prácticamente pegado al restaurante. Merece al menos una hora por su camino de acceso arbolado, su sala del tesoro y sus santuarios secundarios. Es una de las visitas con más encanto de la zona de Nagoya. El honten es un restaurante tradicional con servicio en mesa, y en parte del edificio se come sentado sobre tatami. Por eso se presta más a un almuerzo sin prisas que a un bocado rápido entre tren y tren.
+Aproveche la comida para visitar el Atsuta Jingu. Merece al menos una hora por su camino de acceso arbolado, su sala del tesoro y sus santuarios secundarios. Es una de las visitas con más encanto de la zona de Nagoya. El honten es un restaurante tradicional con servicio en mesa, y en parte del edificio se come sentado sobre tatami. Por eso se presta más a un almuerzo sin prisas que a un bocado rápido entre tren y tren.
 
 En los restaurantes consolidados de esta categoría se suele aceptar tanto efectivo como los principales medios de pago. Aun así, conviene llevar algo de dinero en metálico por si falla el sistema. Si la cola le desanima, Hōraiken tiene otros dos restaurantes en Nagoya con el mismo hitsumabushi: uno junto al santuario Atsuta Jingu y otro en los grandes almacenes Matsuzakaya, en Sakae. Aun así, el honten sigue siendo el local principal.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nantes-douves-du-chateau
-srcHash: '5da1cfcc3c35'
+srcHash: 'e8317fc22853'
 title: 'Douves du Château: guía de viaje de Nantes (4,5★)'
 description: 'Las Douves du Château son el foso de césped que rodea el Château des Ducs de Bretagne, en el centro de Nantes, y se pueden recorrer gratis todos los días de 8:00 a 19:00 h, o hasta las 20:00 h en julio y agosto. 4,5★ (374 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Las Douves du Château son el foso de césped que rodea el Château des Ducs de Bretagne, en el centro de Nantes, y se pueden recorrer gratis todos los días de 8:00 a 19:00 h, o hasta las 20:00 h en julio y agosto. Es una forma poco conocida de ver las murallas del castillo sin pagar la entrada al museo del interior, y resulta más tranquila a primera hora de la mañana, antes de que se llene el patio. Calcule entre 20 y 30 minutos para recorrerlo, o más si se queda un rato tumbado en el césped.
@@ -18,7 +18,7 @@ faq:
     a: Las mañanas entre semana, poco después de la apertura a las 8:00 h, son las más tranquilas. Las tardes de fin de semana son las que concentran más visitantes en el patio y los senderos principales.
 ---
 
-Al doblar la esquina desde Place Marc Elder, el suelo se hunde de repente: una amplia zanja de césped rodea las murallas de granito del castillo, hundida bajo el nivel de la calle, como si la ciudad se hubiera olvidado de que estaba ahí. Se trata de las Douves du Château, el antiguo foso seco del Château des Ducs de Bretagne, uno de esos rincones de Nantes que rara vez aparecen en las fotos habituales del castillo.
+Al doblar la esquina desde Place Marc Elder, el suelo se hunde de repente: una amplia zanja de césped rodea las murallas de granito del castillo, hundida bajo el nivel de la calle, como si la ciudad se hubiera olvidado de que estaba ahí. Se trata de las Douves du Château, el antiguo foso del Château des Ducs de Bretagne, uno de esos rincones de Nantes que rara vez aparecen en las fotos habituales del castillo.
 
 ## Por qué bajar al foso y no quedarse solo en el castillo
 

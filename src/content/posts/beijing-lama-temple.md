@@ -59,9 +59,9 @@ faq:
     a: No. The temple hands out incense free of charge and asks visitors not to bring any. Three sticks at a time is the custom. Light them at the burners in the courtyards and don't carry them into the halls.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
-Yonghegong, known in English as the Lama Temple, is the largest and most complete Tibetan Buddhist monastery outside Tibet proper still functioning inside a major Chinese city. It began in 1694 as a residence for court officials, later became the boyhood home of the Yongzheng Emperor, and was converted to a lamasery in 1744. That imperial pedigree explains the yellow-glazed roof tiles, normally reserved for the palace, and the scale of the halls that follow one after another down a long north-south axis.
+Yonghegong, known in English as the Lama Temple, is the largest and most complete Tibetan Buddhist monastery outside Tibet proper still functioning inside a major Chinese city. It began in 1694 as a residence for court officials, later became the home of the future Yongzheng Emperor while he was a prince, and was converted to a lamasery in 1744. That imperial pedigree explains the yellow-glazed roof tiles, normally reserved for the palace, and the scale of the halls that follow one after another down a long north-south axis.
 
 You enter from the south through a sequence of gates and courtyards that get progressively grander, a deliberate architectural build-up mirroring the Forbidden City's own layout a couple of kilometers south. Incense smoke drifts across the courtyards from large bronze burners where visitors light bundles of sticks before each hall. The smell of sandalwood and the murmur of chanting from resident monks give the place a working-temple atmosphere rather than a museum one.
 

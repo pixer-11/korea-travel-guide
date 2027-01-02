@@ -83,13 +83,13 @@ faq:
     a: It sits in the mid-range to slightly pricier bracket for Mumbai dining, reflecting its location and history rather than being a budget eatery. Expect to pay more than at a local dhaba but less than at a five-star hotel restaurant.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-19'
+updatedDate: '2027-01-02'
 ---
 You smell Leopold Cafe before you fully clock its sign (toasted bread, frying batter, the sweetish tang of Kingfisher on tap) drifting out onto Colaba Causeway where taxi horns and tailors touting "good price, sir" compete for your attention. Push through the door and the street noise drops half a register. Inside it's high-ceilinged and cavernous, all wood-paneled booths, ceiling fans turning lazily overhead, and mirrors that have watched three generations of Mumbai regulars, backpackers, and off-duty sailors argue over the check.
 
 ## Why it's worth the stop
 
-Leopold has been pouring drinks since 1871, which makes it older than most nations currently sending it tourists. The menu is a time capsule of colonial-era Bombay cosmopolitanism: Continental grills sit next to Chinese-style chili chicken and Parsi-inflected Indian classics, and the bar pours everything from fresh lime soda to whisky and cocktails. It's not subtle and it's not trying to be. It's a working cafe that happens to be historic, not a museum piece.
+Leopold was founded in 1871, first as a wholesale cooking oil store, which makes it older than most nations currently sending it tourists. The menu is a time capsule of colonial-era Bombay cosmopolitanism: Continental grills sit next to Chinese-style chili chicken and Parsi-inflected Indian classics, and the bar pours everything from fresh lime soda to whisky and cocktails. It's not subtle and it's not trying to be. It's a working cafe that happens to be historic, not a museum piece.
 
 Bullet-hole scars in the wall and a small plaque are quiet reminders of the 2008 terror attacks, which Leopold survived and reopened from within days, and that resilience is part of why Mumbaikars still hold it in real affection alongside the tourist crowds.
 
@@ -113,4 +113,4 @@ Weekends turn heavy from 3pm through 11pm, when tour groups, date-night couples,
 
 Leopold is firmly on the tourist trail now (it's one of the most-visited cafes in the city, not a hidden find), so the real local move is timing, not secrecy. Regulars who want a relaxed sit go early, order breakfast or a mid-morning coffee, and leave before the lunch rush builds. Payment is overwhelmingly by card or UPI mobile payment these days, though cash still works fine; a modest rounding-up or small tip left on the table is standard, not a fixed percentage.
 
-There's no real reservation system for casual visits, you queue at the door during peak hours and are seated as tables free up, so a party of two moves faster than a party of six. The etiquette mistake most first-timers make is treating it purely as a photo-op tied to the 2008 attacks; locals see it first as a functioning, century-and-a-half-old cafe, so read the small memorial plaque respectfully, then settle in and order like everyone else. Say "Leopold" and any cab or auto driver in South Mumbai knows exactly where to drop you.
+There's no real reservation system for casual visits, you queue at the door during peak hours and are seated as tables free up, so a party of two moves faster than a party of six. The etiquette mistake most first-timers make is treating it purely as a photo-op tied to the 2008 attacks; locals see it first as a working cafe in a business that goes back a century and a half, so read the small memorial plaque respectfully, then settle in and order like everyone else. Say "Leopold" and any cab or auto driver in South Mumbai knows exactly where to drop you.

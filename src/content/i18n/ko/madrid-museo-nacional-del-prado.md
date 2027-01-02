@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: madrid-museo-nacional-del-prado
-srcHash: '41fab7a8732a'
+srcHash: 'fbc2fee2038e'
 title: '프라도 미술관(Museo Nacional del Prado): 마드리드 여행 가이드'
 description: 프라도 미술관은 마드리드를 대표하는 미술관으로, 벨라스케스의 "시녀들(Las Meninas)", 고야의 "검은 그림(Black Paintings)" 연작, 그리고 세계 최고 수준의 엘 그레코 컬렉션을 소장하고 있습니다.
 quickAnswer: 프라도 미술관은 마드리드를 대표하는 미술관으로, 벨라스케스의 "시녀들(Las Meninas)", 고야의 "검은 그림(Black Paintings)" 연작, 그리고 세계 최고 수준의 엘 그레코 컬렉션을 소장하고 있습니다. 칼레 펠리페 4세(Calle Felipe IV)에 있는 헤로니모스(Jerónimos) 입구로 들어가고, 최소 2.5~3시간은 여유를 두고, 줄을 서지 않으려면 온라인으로 시간대별 입장권을 미리 예약하세요. 가장 한산하게 둘러보려면 평일 오전 개관 시각에 맞춰 방문하세요.
@@ -20,7 +20,7 @@ faq:
 
 ## 왜 가야 할까
 
-마드리드 레티로(Retiro) 지구에 위치한 프라도 국립미술관(Museo Nacional del Prado)은 12세기부터 19세기에 이르는 유럽 회화의 가장 깊이 있는 컬렉션 중 하나를 소장하고 있습니다. 이곳의 명성은 세 명의 스페인 거장에서 비롯됩니다. 디에고 벨라스케스(Diego Velázquez)의 "시녀들(Las Meninas)"은 전시실 하나를 통째로 차지할 만큼 상징적인 작품으로, 서양 미술사에서 가장 많이 분석된 그림 중 하나로 꼽힙니다. 프란시스코 고야(Francisco Goya)의 작품은 경쾌한 태피스트리 밑그림부터 참혹한 "검은 그림(Black Paintings)" 연작과 "1808년 5월 3일(The Third of May 1808)"에 이르기까지 그의 화업 전반을 아우릅니다.
+마드리드 레티로(Retiro) 지구에 위치한 프라도 국립미술관(Museo Nacional del Prado)은 12세기부터 20세기 초에 이르는 유럽 회화의 가장 깊이 있는 컬렉션 중 하나를 소장하고 있습니다. 이곳의 명성은 세 명의 스페인 거장에서 비롯됩니다. 디에고 벨라스케스(Diego Velázquez)의 "시녀들(Las Meninas)"은 전시실 하나를 통째로 차지할 만큼 상징적인 작품으로, 서양 미술사에서 가장 많이 분석된 그림 중 하나로 꼽힙니다. 프란시스코 고야(Francisco Goya)의 작품은 경쾌한 태피스트리 밑그림부터 참혹한 "검은 그림(Black Paintings)" 연작과 "1808년 5월 3일(The Third of May 1808)"에 이르기까지 그의 화업 전반을 아우릅니다.
 
 엘 그레코(El Greco)의 길쭉하고 신비로운 인물상들은 여러 전시실을 채우고 있습니다. 스페인 회화 외에도 보스(Bosch)의 "쾌락의 정원(The Garden of Earthly Delights)", 티치아노(Titian), 루벤스(Rubens), 반 데르 베이던(van der Weyden) 등 플랑드르 및 이탈리아 회화 소장품 역시 그 자체로 주요 미술관 하나를 세울 수 있을 만큼 탄탄합니다.
 

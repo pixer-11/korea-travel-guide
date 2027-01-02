@@ -98,10 +98,10 @@ faq:
       online saves queueing at the door, particularly on weekends.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
-You see the Alcázar long before you reach it: a square-cut block of pale stone on the city's highest ridge, visible from the train station, from the bridges, from almost anywhere in the Tagus valley below. Toledo was built around this hill by the Romans, and every power that followed, Visigoths, Moors, Castilian kings, put a fortress here. What stands now is largely a 16th-century rebuild ordered by Charles V, though the walls have been patched and rebuilt again since, most extensively after the building was gutted in 1936.
+You see the Alcázar long before you reach it: a square-cut block of pale stone on the city's highest ridge, visible from the train station, from the bridges, from almost anywhere in the Tagus valley below. Toledo was built around this hill by the Romans, and every power that followed, Visigoths, Moors, Castilian kings, put a fortress here. Charles V had the fortress rebuilt in the 16th century, but most of what stands now went up between 1939 and 1957, after the siege of 1936 left the building badly damaged.
 
 That siege is the reason many Spaniards know the name at all. Nationalist forces held out here for two months during the Civil War while Republican troops besieged and shelled the building to ruins. Gallery H6, which covers the 20th century, is closed for renovation together with H5 on the Restoration of the Monarchy, and no reopening date has been announced.
 

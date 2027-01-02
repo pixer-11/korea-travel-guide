@@ -1,6 +1,6 @@
 ---
 title: "Clock Tower: Taiping Travel Guide (4.3★)"
-description: The Clock Tower in Taiping, Perak, is a colonial landmark dating to 1890 that once served as a police station and now houses a visitor information centre in the old town. 4.3★ (200 reviews). What visitors say, hours, and tips.
+description: The Clock Tower in Taiping, Perak, is a colonial landmark dating to 1891 that once served as a police station and now houses a visitor information centre in the old town. 4.3★ (200 reviews). What visitors say, hours, and tips.
 country: "Malaysia"
 region: "Taiping"
 category: "hidden-gem"
@@ -36,7 +36,7 @@ place:
 tags:
   - "taiping"
   - "old quarter"
-quickAnswer: "The Clock Tower in Taiping, Perak, is a colonial landmark dating to 1890 that once served as a police station and now houses a visitor information centre in the old town. Spend 20–30 minutes on the exterior and the information desk, then walk on to Taiping's old shophouse streets or head out to the Lake Gardens. You can see the outside at any hour, but check the information centre's own hours before you plan around it."
+quickAnswer: The Clock Tower in Taiping, Perak, is a colonial landmark dating to 1891 that once served as a police station and now houses a visitor information centre in the old town. Spend 20–30 minutes on the exterior and the information desk, then walk on to Taiping's old shophouse streets or head out to the Lake Gardens. You can see the outside at any hour, but check the information centre's own hours before you plan around it.
 faq:
   - q: How long do I need at the Taiping Clock Tower?
     a: About 20–30 minutes covers the exterior and a stop at the visitor information centre. Use it as the starting point for a half-day walk through the old town.
@@ -50,12 +50,12 @@ faq:
     a: The old town shophouses surround it. The Larut Matang Hawker Centre and the Perak Museum are nearby, and the Taiping Lake Gardens and Taiping Zoo are a short drive away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A tower that kept the town's time
 
-Taiping's clock has been ticking since 1890. The town was booming on tin back then, and the Larut district had just come through years of fighting between rival mining societies. In that context a police station with a public clock made perfect sense: you could see the hour, and you could see order.
+Taiping's first clock tower went up here in wood in 1881, and a brick building replaced it in 1891. The town was booming on tin back then, and the Larut district had just come through years of fighting between rival mining societies. In that context a police station with a public clock made perfect sense: you could see the hour, and you could see order.
 
 The building has since stopped housing police. It now holds a visitor information centre, so the place that once watched over newcomers now helps them find their way.
 

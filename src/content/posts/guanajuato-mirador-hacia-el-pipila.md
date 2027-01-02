@@ -66,11 +66,11 @@ faq:
     a: Teatro Juárez and Jardín de la Unión are at the foot of the hill. The Basilica, the University of Guanajuato and the Alhóndiga de Granaditas, the building El Pípila set on fire, are all within walking distance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## A torch-bearer over the rooftops
 
-The statue faces the city, so you see its back as you climb. El Pípila is carved in pinkish cantera stone, a torch raised in one fist. Juan José de los Reyes Martínez, a miner, is remembered for strapping a stone slab to his back on 28 September 1810. With that shield he reached the door of the Alhóndiga de Granaditas and set it alight.
+The statue faces the city, and you can see it from the centre below. El Pípila is carved in pinkish cantera stone, a torch raised in one fist. Juan José de los Reyes Martínez, a miner, is remembered for strapping a stone slab to his back on 28 September 1810. With that shield he reached the door of the Alhóndiga de Granaditas and set it alight.
 
 That act paved the way for the first major insurgent victory of the War of Independence. The monument honours it from the slope of Cerro de San Miguel. Below the terrace railing, the whole centre packs into one ravine:
 

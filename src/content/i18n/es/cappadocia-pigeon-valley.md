@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cappadocia-pigeon-valley
-srcHash: '2f25b2c34295'
+srcHash: 'c5f3889351a1'
 title: 'Valle de las Palomas: Guía de viaje de Capadocia'
 description: El Valle de las Palomas (Güvercinlik Vadisi) une Uçhisar y Göreme mediante un sendero de 4 km de dificultad moderada que atraviesa un cañón salpicado de palomares excavados en la blanda roca volcánica.
 quickAnswer: El Valle de las Palomas (Güvercinlik Vadisi) une Uçhisar y Göreme mediante un sendero de 4 km de dificultad moderada que atraviesa un cañón salpicado de palomares excavados en la blanda roca volcánica. Entra desde el mirador situado bajo el Castillo de Uçhisar o desde el extremo de Göreme cerca de la estación de autobuses, calcula entre 1,5 y 2 horas de ida, y ve a primera hora de la mañana o última de la tarde para evitar tanto el calor como las multitudes de los tours.
@@ -36,7 +36,7 @@ En Capadocia no hay tren ni metro; la mayoría de los visitantes se alojan en G�
 
 El propio sendero es la principal atracción. Desde Uçhisar hacia Göreme, el recorrido es en general descendente y atraviesa un estrecho desfiladero flanqueado por altas paredes rocosas repletas de palomares y antiguas viviendas rupestres. Fíjate en las puertas y marcos de ventanas tallados en lo alto de los acantilados, restos de viviendas que en su día se usaron como bodegas, refugios para animales o almacenes. En primavera, flores silvestres y pequeños huertos bordean parte del recorrido.
 
-Aproximadamente a mitad de camino, senderos secundarios se desvían hacia el Castillo de Uçhisar, el mirador natural más alto de la región, que vale la pena combinar con la caminata si tienes tiempo y energía. Cerca del extremo de Göreme, el valle se abre y ofrece vistas hacia los propios grupos de chimeneas de hadas de Göreme y los tejados del pueblo. Calcula entre 1,5 y 2 horas para la caminata de ida a un ritmo tranquilo, más si te detienes a menudo para hacer fotos.
+En el extremo de Uçhisar se alza el Castillo de Uçhisar, el mirador natural más alto de la región, que vale la pena combinar con la caminata si tienes tiempo y energía. Cerca del extremo de Göreme, el valle se abre y ofrece vistas hacia los propios grupos de chimeneas de hadas de Göreme y los tejados del pueblo. Calcula entre 1,5 y 2 horas para la caminata de ida a un ritmo tranquilo, más si te detienes a menudo para hacer fotos.
 
 ## Cuándo ir
 

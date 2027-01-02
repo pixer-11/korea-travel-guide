@@ -1,6 +1,6 @@
 ---
 title: 'Pulverturm: Where to Eat in Dresden (4.6★)'
-description: Pulverturm is a sit-down restaurant at An der Frauenkirche 12 in Dresden-Altstadt, serving hearty Saxon dishes in the vaults of a centuries-old building a few steps from the Frauenkirche on Neumarkt. 4.6★ (5,085 reviews). What visitors say, hours, and tips.
+description: Pulverturm is a sit-down restaurant at An der Frauenkirche 12 in Dresden-Altstadt, serving hearty Saxon dishes in the cellar vaults of the rebuilt Coselpalais, a few steps from the Frauenkirche on Neumarkt. 4.6★ (5,085 reviews). What visitors say, hours, and tips.
 country: Germany
 region: Dresden
 category: restaurant
@@ -57,7 +57,7 @@ place:
 tags:
   - dresden
   - local restaurant
-quickAnswer: Pulverturm is a sit-down restaurant at An der Frauenkirche 12 in Dresden-Altstadt, serving hearty Saxon dishes in the vaults of a centuries-old building a few steps from the Frauenkirche on Neumarkt. It is on the pricier side and very popular, so book ahead. Avoid weekends from 2pm to 10pm, the busiest stretch, and note it is closed on Wednesdays.
+quickAnswer: Pulverturm is a sit-down restaurant at An der Frauenkirche 12 in Dresden-Altstadt, serving hearty Saxon dishes in the cellar vaults of the rebuilt Coselpalais, a few steps from the Frauenkirche on Neumarkt. It is on the pricier side and very popular, so book ahead. Avoid weekends from 2pm to 10pm, the busiest stretch, and note it is closed on Wednesdays.
 faq:
   - q: When is the quietest time to visit Pulverturm?
     a: 'The forecast flags no standout quiet hour; the busiest stretch is 2pm to 10pm on weekends (6pm to 9pm on weekdays). Try to avoid it. On Saturday and Sunday the restaurant opens at 11am, so a late-morning lunch arrives before that peak. Weekday lunch from noon on Monday, Tuesday or Thursday is another option outside it.'
@@ -70,13 +70,13 @@ faq:
   - q: What is there to see nearby?
     a: The Frauenkirche is next door. The Fürstenzug, Brühlsche Terrasse and Albertinum are a few minutes' walk away. The Residenzschloss, Zwinger and Semperoper are around 10 minutes west on foot.
 aiGenerated: true
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## A table beside the Frauenkirche
 
 The address does most of the selling here. Pulverturm sits at An der Frauenkirche 12, so the sandstone dome of Dresden's most photographed church is just outside the door. Neumarkt fills the space between them, with its rebuilt baroque facades in pastel ochre and cream.
 
-The name points back to the city's old fortifications, where a powder tower once guarded this corner of the Altstadt. Today the building's age is part of the meal. Expect an old-fashioned dining room in a centuries-old structure, set up for a long lunch or a full evening.
+The name points back to the city's old fortifications, where a powder tower once guarded this corner of the Altstadt. Remains of that tower and an 18th-century vault survive in the cellar, although the palace above was destroyed in 1945 and only finished again in 2000. Expect an old-fashioned dining room, set up for a long lunch or a full evening.
 
 ## What lands on the table
 

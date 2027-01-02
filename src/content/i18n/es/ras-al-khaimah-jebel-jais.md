@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: ras-al-khaimah-jebel-jais
-srcHash: '99a1a490e5cd'
+srcHash: 'c8215fab2df1'
 title: 'Jebel Jais: Guía de viaje de Ras Al Khaimah'
-description: El Jebel Jais, el pico más alto de los Emiratos Árabes Unidos (unos 1.934 m), se encuentra en Wadi Shehah, aproximadamente a 1,5 horas de Dubái y 45 minutos de la ciudad de Ras Al Khaimah.
-quickAnswer: El Jebel Jais, el pico más alto de los Emiratos Árabes Unidos (unos 1.934 m), se encuentra en Wadi Shehah, aproximadamente a 1,5 horas de Dubái y 45 minutos de la ciudad de Ras Al Khaimah. Ven por los miradores de montaña que encontrarás a lo largo de una carretera asfaltada con curvas de herradura. Calcula medio día para el trayecto en coche y las vistas, y reserva con antelación el acceso a la montaña. Jais Flight, la tirolina más larga del mundo con 2,83 km, y Jais Sledder están cerrados y aún no se han anunciado las fechas de reapertura.
+description: El Jebel Jais, que alberga el punto más alto de los Emiratos Árabes Unidos (unos 1.892 m), se encuentra en Wadi Shehah, aproximadamente a 1,5 horas de Dubái y 45 minutos de la ciudad de Ras Al Khaimah.
+quickAnswer: El Jebel Jais, que alberga el punto más alto de los Emiratos Árabes Unidos (unos 1.892 m), se encuentra en Wadi Shehah, aproximadamente a 1,5 horas de Dubái y 45 minutos de la ciudad de Ras Al Khaimah. Ven por los miradores de montaña que encontrarás a lo largo de una carretera asfaltada con curvas de herradura. Calcula medio día para el trayecto en coche y las vistas, y reserva con antelación el acceso a la montaña. Jais Flight, la tirolina más larga del mundo con 2,83 km, y Jais Sledder están cerrados y aún no se han anunciado las fechas de reapertura.
 faq:
   - q: ¿Cómo llego a Jebel Jais sin coche?
     a: No hay transporte público que suba a la montaña, así que las opciones son alquilar un coche, tomar un taxi o reservar un traslado con un tour de un día desde Dubái o la ciudad de Ras Al Khaimah.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-El Jebel Jais es el punto más alto de los Emiratos Árabes Unidos, parte de la cordillera de las Montañas Hajar (Hajar Mountains) que separa la costa de Ras Al Khaimah del desierto del interior. El atractivo no es un monumento en concreto, sino la montaña en sí: una carretera en zigzag que asciende hasta unos 1.680 metros de altitud asfaltada, acantilados de piedra caliza impresionantes y un clima notablemente más fresco que el de la costa, a menudo entre 10 y 15 °C por debajo del nivel del mar en RAK.
+En el Jebel Jais se encuentra el punto más alto de los Emiratos Árabes Unidos, aunque su cumbre queda al otro lado de la frontera, en Omán. La montaña forma parte de la cordillera de las Montañas Hajar (Hajar Mountains) que separa la costa de Ras Al Khaimah del desierto del interior. El atractivo no es un monumento en concreto, sino la montaña en sí: una carretera en zigzag que asciende hasta unos 1.680 metros de altitud asfaltada, acantilados de piedra caliza impresionantes y un clima notablemente más fresco que el de la costa, a menudo entre 10 y 15 °C por debajo del nivel del mar en RAK.
 
 Jebel Jais es una de las principales atracciones del emirato, así que cuenta con encontrar a otros visitantes, sobre todo los fines de semana.
 

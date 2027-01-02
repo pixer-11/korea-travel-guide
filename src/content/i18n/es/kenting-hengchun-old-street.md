@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kenting-hengchun-old-street
-srcHash: '160d6fc0472b'
+srcHash: '58c821194803'
 title: 'Calle Vieja de Hengchun: guía de viaje de Kenting (4,2★)'
 description: 'La Calle Vieja de Hengchun es la hilera de puestos de comida que recorre la calle Zhongshan, dentro del casco amurallado de Hengchun, unos 20 minutos en coche al norte de la calle principal de Kenting. 4,2★ (4.666 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Calle Vieja de Hengchun es la hilera de puestos de comida que recorre la calle Zhongshan, dentro del casco amurallado de Hengchun, unos 20 minutos en coche al norte de la calle principal de Kenting. Es una vía pública y cada establecimiento tiene su propio horario. Conviene ir a probar bocados callejeros y a pasear hasta las puertas de la muralla de la era Qing; si además se quiere aprovechar el mercado nocturno cercano, lo mejor es planear la visita para un domingo por la noche.
@@ -15,12 +15,12 @@ faq:
   - q: ¿Hay un mercado nocturno en la Calle Vieja de Hengchun?
     a: Cerca se instala un mercado nocturno los domingos, así que el domingo por la noche es el mejor momento para ir si se quieren aprovechar tanto los comercios de la calle vieja como los puestos adicionales del mercado.
   - q: ¿Qué más se puede ver cerca de la Calle Vieja de Hengchun?
-    a: Las murallas de la era Qing y sus cuatro puertas están a poca distancia a pie. Hengchun se amuralló en 1875, y sus puertas se cuentan entre las mejor conservadas de Taiwán. Conviene reservar una hora adicional para recorrer el circuito completo.
+    a: Las murallas de la era Qing y sus cuatro puertas están a poca distancia a pie. Hengchun se amuralló entre 1875 y 1879, y sus puertas se cuentan entre las mejor conservadas de Taiwán. Conviene reservar una hora adicional para ir a pie de una puerta a otra.
 ---
 
 ## Una calle de comida dentro de una ciudad amurallada
 
-El gobierno Qing amuralló Hengchun en 1875. Las murallas todavía rodean el casco antiguo, y sus cuatro puertas se cuentan entre las más completas de Taiwán. La Calle Vieja de Hengchun recorre la calle Zhongshan dentro de ese recinto. Es una calle comercial en pleno funcionamiento: fachadas bajas, toldos sobre la acera, escúters aparcados con el morro hacia el bordillo y puestos de comida que abren directamente a la calle.
+El gobierno Qing amuralló Hengchun entre 1875 y 1879. Aproximadamente la mitad de la muralla sigue en pie, y sus cuatro puertas se cuentan entre las más completas de Taiwán. La Calle Vieja de Hengchun recorre la calle Zhongshan dentro de ese recinto. Es una calle comercial en pleno funcionamiento: fachadas bajas, toldos sobre la acera, escúters aparcados con el morro hacia el bordillo y puestos de comida que abren directamente a la calle.
 
 No hay que confundirla con la calle principal de Kenting, que se llena de gente de playa al caer la noche. Hengchun es un municipio de verdad, y aquí se come donde realmente vive y compra la península. Es una calle conocida y bien valorada, así que hay que contar con compañía. Simplemente no es la franja turística de Kenting.
 

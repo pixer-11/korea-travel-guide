@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: nuremberg-handwerkerhof-nurnberg
-srcHash: '1b7a70eff6ea'
+srcHash: '2b7b47310564'
 title: 'Handwerkerhof de Núremberg: guía de viaje (4.6★)'
 description: 'El Handwerkerhof es un patio artesanal amurallado del casco antiguo de Núremberg, situado en Königstraße 82, tras la puerta de Königstor y justo enfrente de la estación central (Hauptbahnhof). Tiene una valoración de 4.6★ (6,906 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Handwerkerhof es un patio artesanal amurallado del casco antiguo de Núremberg. Se encuentra en Königstraße 82, tras la puerta de Königstor, justo enfrente de la estación central (Hauptbahnhof). Calcule entre 30 y 60 minutos para recorrer sus tiendas de pan de jengibre, peltre y vidrio, y reserve más tiempo si quiere tomar un plato de salchichas de Núremberg (Nürnberger Rostbratwurst). El patio abre de lunes a sábado de 8am a 10pm, y los domingos de 8am a 8pm. Las tiendas abren de lunes a sábado de 11am a 6pm.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Entre 30 y 60 minutos bastan para recorrer las tiendas. Si piensa sentarse a comer un plato de Rostbratwurst, reserve algo más de tiempo.
   - q: ¿Es medieval el Handwerkerhof?
-    a: No. Se construyó en 1971, con motivo del 500 aniversario de Durero, como recreación de un patio de artesanos. Eso sí, se encuentra dentro del baluarte de Königstor y de la muralla, que son auténticamente antiguos.
+    a: No. Se construyó en 1971, con motivo del 500 aniversario de Durero, como recreación de un patio de artesanos, dentro del antiguo patio de armas (Waffenhof) de la ciudad vieja, junto a la Königstor, al abrigo de la muralla, que es auténticamente antigua.
   - q: ¿Qué hay cerca?
     a: Subiendo por la Königstraße hacia el norte se llega a la iglesia de San Lorenzo (St. Lorenz), al Hauptmarkt y al castillo imperial (Kaiserburg). El Museo Nacional Germánico (Germanisches Nationalmuseum) queda a poca distancia hacia el oeste, siguiendo la cara interior de la muralla.
 ---

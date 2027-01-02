@@ -69,7 +69,7 @@ faq:
     a: The loop has climbs and steps, and the cave stairs can be slippery, so wear closed shoes. Everyone must stay on the boardwalk, because the ground beside it can hide boiling water.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## A geothermal valley you reach by boat
@@ -95,7 +95,7 @@ Artist's Palette is a wide, flat area dotted with small boiling pools and vents.
 
 ## Down into Ruatapu Cave
 
-The cave gives the park its name. Ruatapu is one of only a few geothermal caves in the world. Steps lead down into its mouth, where ferns grow on the damp rock walls.
+Ruatapu is one of only a few geothermal caves in the world. Steps lead down into its mouth, where ferns grow on the damp rock walls.
 
 At the bottom lies a small, clear green pool. Its traditional name, Waiwhakaata, is usually translated as "pool of mirrors". The light drops off quickly as you go down, and the steps can be slick with condensation. Take them slowly.
 

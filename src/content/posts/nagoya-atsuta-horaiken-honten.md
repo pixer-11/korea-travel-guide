@@ -67,7 +67,7 @@ faq:
   - q: What's the best time of year to visit?
     a: Spring and autumn tend to have shorter waits; midsummer, especially around the day of the ox in late July, is the traditional eel-eating season and the busiest, priciest time to go.
 aiGenerated: true
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -93,6 +93,6 @@ The honten closes on Wednesdays and the second and fourth Thursdays of each mont
 
 ## Nearby & tips
 
-Combine the meal with Atsuta Jingu, which merits an hour or more for its forested approach, treasure hall, and side shrines. It's one of the most atmospheric shrine visits in the Nagoya area and sits essentially next door. Because the honten is a sit-down, traditional-style restaurant with tatami seating in parts of the building, it's better suited to a leisurely lunch than a quick bite between trains.
+Combine the meal with Atsuta Jingu, which merits an hour or more for its forested approach, treasure hall, and side shrines. It's one of the most atmospheric shrine visits in the Nagoya area. Because the honten is a sit-down, traditional-style restaurant with tatami seating in parts of the building, it's better suited to a leisurely lunch than a quick bite between trains.
 
 Cash and major payment methods are generally accepted at established restaurants of this caliber, but carrying some cash is still a sensible backup in case of system outages. If the wait looks discouraging, Hōraiken has two other restaurants in Nagoya that serve the same hitsumabushi, one beside Atsuta Jingu and one in the Matsuzakaya department store in Sakae. The honten is still the main shop.

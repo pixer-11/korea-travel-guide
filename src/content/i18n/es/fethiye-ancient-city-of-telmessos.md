@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: fethiye-ancient-city-of-telmessos
-srcHash: '6bfec4883ea6'
+srcHash: 'cabad9f7ec69'
 title: 'Ciudad antigua de Telmessos: guía de viaje de Fethiye (4,5★)'
 description: 'Justo encima de la Fethiye actual, talladas en el acantilado sobre Kesikkapı, se encuentran las tumbas rupestres de Telmessos. Abren todos los días y se recorren fácilmente en 30-45 minutos. 4,5★ (1,006 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Justo encima de la Fethiye actual, talladas en el acantilado sobre Kesikkapı, están las tumbas rupestres de Telmessos. Abren todos los días y se recorren fácilmente en 30-45 minutos. El sitio abre a las 8:30 y cierra a las 19:30 de abril a octubre y a las 17:30 de noviembre a marzo. Conviene ir entre semana antes de las 14:00 (o antes de las 13:00 los fines de semana) para tener las escalinatas de piedra casi para uno solo antes de que lleguen los grupos turísticos y el calor de la tarde.
@@ -22,7 +22,7 @@ faq:
 
 Telmessos se divisa antes incluso de llegar. Basta con subir por cualquiera de las callejuelas que trepan desde el puerto de Fethiye para que la vista tropiece con aberturas rectangulares y negras recortadas en la piedra caliza clara: columnas y frontones esculpidos directamente en la roca, como la fachada de un templo pegada a un acantilado.
 
-Se trata de tumbas rupestres licias, algunas de ellas del siglo IV a.C., construidas para una ciudad —Telmessos— cuyo nombre usaban griegos y licios mucho antes de que existiera "Fethiye". La más famosa, la Tumba de Amintas, luce una fachada de estilo jónico con columnas acanaladas, como un pequeño templo suspendido en el aire.
+Se trata de tumbas rupestres licias, algunas de ellas del siglo IV a.C., construidas para Telmessos, una ciudad que los licios llamaban Telebehi, mucho antes de que existiera el nombre "Fethiye". La más famosa, la Tumba de Amintas, luce una fachada de estilo jónico con columnas acanaladas, como un pequeño templo suspendido en el aire.
 
 Aquí no hay taquilla abarrotada ni colas interminables, y solo el entorno —el acantilado, el pueblo y el mar extendiéndose abajo— ya justifica la breve subida.
 
@@ -52,7 +52,7 @@ La media tarde también funciona, si no importa compartir la escalinata, y adem�
 
 ## Cómo visitarlo como un local
 
-Telmessos no es una ruina vallada con entrada formal ni taquilla: está entretejida en la ladera sobre el pueblo, y los propios habitantes lo tratan como un telón de fondo tranquilo más que como una parada obligada de la lista turística. Precisamente por eso, una visita temprana se siente relajada y no impostada.
+Telmessos no es una única ruina vallada: está entretejida en la ladera sobre el pueblo, y los propios habitantes lo tratan como un telón de fondo tranquilo más que como una parada obligada de la lista turística. Precisamente por eso, una visita temprana se siente relajada y no impostada.
 
 - **El momento**: si es posible, conviene llegar justo a la hora de apertura un día entre semana, porque lo más probable es tener la Tumba de Amintas para uno solo a la hora de las fotos
 - **Combínalo**: el teatro antiguo y el bazar del puerto están a un corto paseo, así que conviene combinarlos con la visita para que la subida se sienta parte de un paseo más largo y no una parada aislada

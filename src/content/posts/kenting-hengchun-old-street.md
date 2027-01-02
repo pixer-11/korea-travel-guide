@@ -40,15 +40,15 @@ faq:
   - q: Is there a night market on Hengchun Old Street?
     a: A Sunday night market sets up nearby, so Sunday evening is the best time to go if you want both the old street shops and extra market stalls.
   - q: What else is there to see near Hengchun Old Street?
-    a: The Qing-era city walls and their four gates are a short walk away. Hengchun was walled in 1875, and the gates are among the best preserved in Taiwan. Plan an extra hour to walk the circuit.
+    a: The Qing-era city walls and their four gates are a short walk away. Hengchun was walled between 1875 and 1879, and the gates are among the best preserved in Taiwan. Plan an extra hour to walk from gate to gate.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## A food street inside a walled town
 
-The Qing government walled Hengchun in 1875. The walls still ring the old town, and their four gates are among the most complete in Taiwan. Hengchun Old Street runs along Zhongshan Road inside that circuit. It's a working commercial street: low shopfronts, awnings over the pavement, scooters parked nose-to-kerb and food counters opening straight onto the road.
+The Qing government walled Hengchun between 1875 and 1879. About half of the wall still stands, and its four gates are among the most complete in Taiwan. Hengchun Old Street runs along Zhongshan Road inside that circuit. It's a working commercial street: low shopfronts, awnings over the pavement, scooters parked nose-to-kerb and food counters opening straight onto the road.
 
 Don't confuse it with Kenting Main Street, which fills with beach crowds after dark. Hengchun is a proper township, and here you eat where the peninsula actually lives and shops. It's well known and well reviewed, so expect company. It just isn't the Kenting resort strip.
 

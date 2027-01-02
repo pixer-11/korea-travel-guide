@@ -79,7 +79,7 @@ faq:
     a: Yes, Mui Wo village, a short walk from the sand, has casual Cantonese seafood spots, noodle shops, and cafés geared toward cyclists and hikers, generally budget-friendly to mid-range.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
 ## Why Silvermine Bay is worth the ferry ride
 
@@ -99,7 +99,7 @@ You can also reach Mui Wo by bus or taxi from Tung Chung, on the other side of L
 
 ## What you'll find on the sand
 
-The beach itself is long and gently curved, with soft grey-gold sand and a shallow, calm bay that's genuinely good for swimming, not just wading. The swimming area is inside shark nets, and lifeguards are on duty daily from April to October. A red flag goes up when heavy rain has spoiled the water or the nets are being repaired. Stay out of the water then.
+The beach itself is about 210 metres long and gently curved, with soft grey-gold sand and a shallow, calm bay that's genuinely good for swimming, not just wading. The swimming area is inside shark nets, and lifeguards are on duty daily from April to October. A red flag goes up when heavy rain has spoiled the water or the nets are being repaired. Stay out of the water then.
 
 Behind the sand runs a paved promenade shaded by trees, popular with joggers and cyclists in the early morning. Changing rooms, showers, and toilets sit at the beach's edge, functional rather than fancy.
 

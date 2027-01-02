@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: xian-emperor-qinshihuang-s-mausoleum-site-museum
-srcHash: 'f2061bfe32ea'
+srcHash: '18b396294263'
 title: 'Museo del Sitio del Mausoleo del Emperador Qin Shi Huang: Guía de viaje de Xi''an'
 description: El Museo del Sitio del Mausoleo del Emperador Qin Shi Huang —más conocido como el Ejército de Terracota— se encuentra en el distrito de Lintong, a unas 1.5 horas (40km) al este del centro de Xi'an.
 quickAnswer: El Museo del Sitio del Mausoleo del Emperador Qin Shi Huang —más conocido como el Ejército de Terracota— se encuentra en el distrito de Lintong, a unas 1.5 horas (40km) al este del centro de Xi'an. Todos los visitantes deben reservar en línea y con antelación una entrada con horario fijo a su nombre real. Los visitantes extranjeros deben llevar el pasaporte que usaron para hacer la reserva. Planea medio día, con unas 1.5 horas para las tres fosas de excavación y otras 1.5 horas para el Jardín de Lishan, donde están las carrozas de bronce. Deja la Fosa 1 para el final para apreciar en toda su magnitud el impresionante espectáculo del ejército en formación.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Este sitio protege uno de los hallazgos arqueológicos más importantes del siglo XX: miles de soldados, caballos y carrozas de arcilla de tamaño real, enterrados alrededor del año 210 a. C. para custodiar en la otra vida al emperador Qin Shi Huang, el primer unificador de China. Descubiertas por accidente por unos agricultores que cavaban un pozo en 1974, las fosas revelan rostros esculpidos individualmente, detalles de armaduras y formaciones de batalla que tomaron a un estimado de 700,000 trabajadores décadas en completar.
+Este sitio protege uno de los hallazgos arqueológicos más importantes del siglo XX: miles de soldados, caballos y carrozas de arcilla de tamaño real, enterrados alrededor del año 210 a. C. para custodiar en la otra vida al emperador Qin Shi Huang, el primer unificador de China. Descubiertas por accidente por unos agricultores que cavaban un pozo en 1974, las fosas revelan rostros esculpidos individualmente, detalles de armaduras y formaciones de batalla. Se dice que en el conjunto de las obras del mausoleo participaron 700,000 trabajadores reclutados a la fuerza.
 
 Con una calificación de 4.6 en más de 8,000 reseñas, se ubica constantemente entre las principales razones por las que los viajeros visitan Xi'an — esto no es un montaje para fotos, sino un sitio de excavación en funcionamiento que se recorre sobre plataformas elevadas por encima de la excavación real.
 

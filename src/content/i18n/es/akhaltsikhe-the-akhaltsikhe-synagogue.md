@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: akhaltsikhe-the-akhaltsikhe-synagogue
-srcHash: '615aa6c06b23'
+srcHash: '98299ea72fc1'
 title: 'La sinagoga de Ajaltsije: guía de viaje'
 description: En Ajaltsije, capital de la región georgiana de Samtsje-Yavajeti, se conserva una sinagoga que es una de las últimas huellas materiales de la comunidad judía que antaño llenaba la ciudad.
 quickAnswer: En Ajaltsije, capital de la región georgiana de Samtsje-Yavajeti, se conserva una sinagoga que es una de las últimas huellas materiales de la comunidad judía que antaño llenaba la ciudad. Es una parada tranquila que pasa inadvertida para la mayoría de quienes visitan la fortaleza de Rabati. No hay un horario fijo de visitas y la sala de oración puede estar cerrada con llave. Calcule una visita breve, de 20–40 minutos, y prepárese para buscar a la persona que la custodia.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicarle?
     a: Cuente con 20–40 minutos, además de cierto tiempo de espera si necesita encontrar a alguien que le abra el edificio. Se combina sin dificultad con la fortaleza de Rabati en el mismo día.
   - q: ¿Se puede visitar en sábado?
-    a: Es mejor evitar el periodo que va del viernes por la tarde hasta el anochecer del sábado, así como las festividades judías. Se trata del Shabat, cuando el edificio se destina al culto y no procede hacer visitas ni tomar fotografías. Lo ideal es acudir de día entre semana.
+    a: Es mejor evitar el periodo que va del viernes por la tarde hasta el anochecer del sábado, así como las festividades judías. Se trata del Shabat. Hoy la sinagoga está prácticamente inactiva, ya que la comunidad judía de la ciudad se ha marchado, pero sigue siendo una casa de oración. Lo ideal es acudir de día entre semana.
   - q: ¿Qué más hay cerca?
     a: En la propia ciudad se encuentra la fortaleza de Rabati. Unos 60 km al sur está el monasterio rupestre de Vardzia, y el monasterio de Sapara queda a poca distancia en coche, ya en las colinas. Por la carretera de regreso a Tiflis, a cerca de una hora, se halla la ciudad balneario de Borjomi.
 ---
@@ -28,7 +28,7 @@ Este edificio es uno de los testimonios más antiguos que se conservan de la vid
 
 Durante siglos hubo judíos en Ajaltsije, una ciudad comercial situada en la antigua frontera entre los reinos georgianos y el mundo otomano. Su comunidad fue durante mucho tiempo una de las mayores de Georgia y contaba con calles, comerciantes y casas de oración propios.
 
-A lo largo del siglo XX, y en especial a partir de la década de 1970, la mayor parte de los judíos georgianos emigró a Israel. En Ajaltsije apenas quedaron unas pocas familias. La sinagoga, en cambio, resistió cuando buena parte de aquel mundo desapareció, y por eso vale la pena desviarse para verla, por breve que sea la visita.
+A lo largo del siglo XX, y en especial a partir de la década de 1970, la mayor parte de los judíos georgianos emigró a Israel. La comunidad de Ajaltsije también se marchó, y hoy la sinagoga está prácticamente inactiva. La sinagoga, en cambio, resistió cuando buena parte de aquel mundo desapareció, y por eso vale la pena desviarse para verla, por breve que sea la visita.
 
 Antes de ir, resulta útil leer algo sobre los judíos georgianos. Sus tradiciones difieren de las asquenazíes, y convivieron con los cristianos georgianos durante bastante más de mil años. Con ese contexto, una sala silenciosa se convierte en un lugar que realmente se puede interpretar.
 
@@ -80,4 +80,4 @@ Lo más sensato es visitar primero Rabati y hacer después una breve parada en l
 
 El periodo más cómodo para recorrer esta región va de finales de primavera a principios de otoño. Las carreteras hacia Vardzia y los pueblos de montaña están despejadas, y los días son lo bastante largos para verlo todo.
 
-En invierno, Samtsje-Yavajeti es una región fría y con nieve. A la sinagoga, al ser una parada breve, apenas le afecta, pero las horas de luz son escasas. Entre semana y de día es cuando resulta más fácil encontrar a alguien que abra el edificio. Evite los viernes por la tarde y los sábados, en que se reserva a su función original.
+En invierno, Samtsje-Yavajeti es una región fría y con nieve. A la sinagoga, al ser una parada breve, apenas le afecta, pero las horas de luz son escasas. Entre semana y de día es cuando resulta más fácil encontrar a alguien que abra el edificio. Evite los viernes por la tarde y los sábados por respeto al Shabat.

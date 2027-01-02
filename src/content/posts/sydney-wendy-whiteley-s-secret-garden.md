@@ -70,12 +70,12 @@ heroImage:
   focus:
     x: 50
     'y': 50
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A garden grown on railway land
 
-The "secret" in the name isn't really true anymore. Thousands of people now come down the steps from Lavender Street every year. It began as one woman's private project. In 1992, after the death of her husband, the painter Brett Whiteley, Wendy Whiteley started clearing the rubbish-strewn railway land below their home.
+The "secret" in the name isn't really true anymore. Thousands of people now come down the steps from Lavender Street every year. It began as one woman's private project. In 1992, after the death of her former husband, the painter Brett Whiteley, Wendy Whiteley started clearing the rubbish-strewn railway land below their home.
 
 She kept at it for decades, and the work continued after their daughter Arkie died in 2001. The land still belongs to the state rail authorities. In 2015 the NSW government leased it to North Sydney Council, which protects it as a public garden.
 

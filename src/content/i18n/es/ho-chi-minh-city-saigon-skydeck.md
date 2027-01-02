@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ho-chi-minh-city-saigon-skydeck
-srcHash: '10348af60929'
+srcHash: '8149996cb2fb'
 title: 'Saigon Skydeck: Guía de viaje de Ciudad Ho Chi Minh (4,4★)'
 description: 'El Saigon Skydeck ocupa el piso 49 de la Torre Financiera Bitexco, en 36 Hồ Tùng Mậu, abierto todos los días de 9:30 a 21:30. 4,4★ (12.769 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Saigon Skydeck ocupa el piso 49 de la Torre Financiera Bitexco, en 36 Hồ Tùng Mậu, y abre todos los días de 9:30 a 21:30. Conviene ir un día de semana entre las 10:00 y las 15:00 para evitar las multitudes, o llegar justo a la apertura, cuando la luz es más limpia y los cristales están casi vacíos de gente. Calcule alrededor de una hora, o más si se queda un rato en alguno de los locales de EON de los pisos superiores.
@@ -20,7 +20,7 @@ faq:
 
 Solo el trayecto en ascensor ya deja claro que este edificio va en serio. Se entra en una cabina de espejos en el vestíbulo de Bitexco y, con los oídos taponándose, se sube 49 pisos en menos de un minuto; al abrirse las puertas aparece una plataforma silenciosa y climatizada, envuelta en cristal.
 
-La Torre Financiera Bitexco es el hito más reconocible del perfil urbano de Ciudad Ho Chi Minh desde su apertura en 2010, con su forma curva inspirada en el loto y un helipuerto en la parte superior que sobresale como la proa de un barco. El Saigon Skydeck ocupa el piso 49, bastante por debajo de ese helipuerto, pero lo suficientemente alto como para que el río Saigón se curve abajo como una cinta y los tejados del Distrito 1 parezcan una maqueta en miniatura.
+La Torre Financiera Bitexco es el hito más reconocible del perfil urbano de Ciudad Ho Chi Minh desde su apertura en 2010, con su forma curva inspirada en el loto y un helipuerto que sobresale del piso 52 como la proa de un barco. El Saigon Skydeck ocupa el piso 49, tres pisos por debajo de ese helipuerto, y está lo suficientemente alto como para que el río Saigón se curve abajo como una cinta y los tejados del Distrito 1 parezcan una maqueta en miniatura.
 
 ## Lo que se ve realmente
 

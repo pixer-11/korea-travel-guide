@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-din-tai-fung-101
-srcHash: '205282a04c37'
+srcHash: '8f5490ac8d41'
 title: 'Din Tai Fung 101: Dónde comer en Taipéi'
 description: Esta sucursal de Din Tai Fung está en el sótano del centro comercial Taipéi 101 (Taipei 101), en el distrito de Xinyi, lo que la convierte en la parada natural para almorzar o cenar después de la torre o de los centros comerciales de los alrededores.
 quickAnswer: 'Esta sucursal de Din Tai Fung está en el sótano del centro comercial Taipéi 101 (Taipei 101), en el distrito de Xinyi, lo que la convierte en la parada natural para almorzar o cenar después de la torre o de los centros comerciales de los alrededores. Abre todos los días de 10:45 a 20:30, pero conviene ir justo a la apertura en un día de semana (10:45–12:00) o justo a la apertura del sábado/domingo (10:45–11:45) si quieres evitar la cola, ya que las tardes de 13:00 hasta el cierre los fines de semana se convierten en una espera larga. De todos modos hay que contar con esperar, sea cual sea el horario: es una de las sucursales de Din Tai Fung más concurridas de la ciudad de forma constante.'
@@ -26,7 +26,7 @@ Bajas las escaleras desde la calle y la transformación es inmediata: mostradore
 
 ## Qué pedir
 
-Los xiaolongbao (dumplings de sopa) son la razón de ser del local: de masa fina, rellenos de cerdo, con un bolsillo de caldo hirviendo que se supone hay que apoyar en una cuchara, pinchar con un palillo y sorber antes de comerlos enteros. Además de la versión clásica de cerdo, busca el xiaolongbao de hueva de cangrejo y cerdo si está en la carta, además de los wontons de gamba y cerdo en aceite picante, los pan-fried pork buns (bollos de cerdo dorados a la sartén) y un plato de judías verdes salteadas con ajo para contrarrestar la untuosidad.
+Los xiaolongbao (dumplings de sopa) son la razón para venir: de masa fina, rellenos de cerdo, con un bolsillo de caldo hirviendo que se supone hay que apoyar en una cuchara, pinchar con un palillo y sorber antes de comerlos enteros. Además de la versión clásica de cerdo, busca el xiaolongbao de hueva de cangrejo y cerdo si está en la carta, además de los wontons de gamba y cerdo en aceite picante, los pan-fried pork buns (bollos de cerdo dorados a la sartén) y un plato de judías verdes salteadas con ajo para contrarrestar la untuosidad.
 
 Las raciones vienen en pequeñas cestas de vapor, así que pedir dos o tres variedades de dumplings más un acompañamiento de verduras y un bol de sopa para dos personas es una cantidad razonable.
 

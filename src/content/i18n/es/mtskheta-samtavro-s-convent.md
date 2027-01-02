@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mtskheta-samtavro-s-convent
-srcHash: 'cbc39cbf8ca8'
+srcHash: '81ce58b9b909'
 title: 'Convento de Samtavro: guía de viaje de Mtsjeta (4.9★)'
 description: El convento de Samtavro está en el norte de Mtsjeta, a pocos minutos a pie de la catedral de Svetitsjoveli. Tiene una valoración de 4.9★ (3,234 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: El convento de Samtavro está en el norte de Mtsjeta, a pocos minutos a pie de la catedral de Svetitsjoveli. Es un convento de monjas en activo. En su recinto reposan el rey Mirian III y la reina Nana, se alza la pequeña iglesia vinculada a santa Nino y se encuentra la tumba de san Gabriel, un monje muy venerado. La visita lleva entre 45 y 90 minutos. Suele abrir de 9am a 7pm y para entrar se exige vestimenta recatada.
@@ -22,7 +22,7 @@ faq:
 
 Antes que monumento, Samtavro es un convento con vida propia. El recinto está rodeado de gruesos muros de piedra, y tras ellos las monjas celebran a diario sus oficios. Los huertos, los senderos y los candeleros no son un simple decorado: forman parte de la esencia del lugar.
 
-La iglesia principal es la de la Transfiguración, un templo de cúpula sobre planta de cruz que data del siglo XI. Por fuera muestra muros de piedra maciza y sin adornos. En el interior, unas pinturas murales restauradas cubren las paredes, y los iconos dorados recogen la escasa luz que entra por las estrechas ventanas. Como sigue siendo un lugar de oración, lo normal es que durante la visita haya fieles encendiendo velas y besando los iconos.
+La iglesia principal es la de la Transfiguración, un templo de cúpula sobre planta de cruz que data del siglo XI. Por fuera, sus muros son de piedra amarilla y marrón, con ricas tallas en los lados sur y norte. En el interior quedan fragmentos de pinturas murales en la cúpula y el altar, y los iconos dorados recogen la luz de las ventanas. Como sigue siendo un lugar de oración, lo normal es que durante la visita haya fieles encendiendo velas y besando los iconos.
 
 ## Por qué Samtavro es tan importante para los georgianos
 

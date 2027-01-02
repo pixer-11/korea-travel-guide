@@ -54,12 +54,12 @@ faq:
     a: "The Acquario di Genova, the Bigo panoramic lift, the Galata Museo del Mare, Piazza Banchi and the Cattedrale di San Lorenzo are all a short walk away."
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 Genoa's harbour and its old town meet along one broad strip of paving, and that strip is Piazza Caricamento. On one side are masts, the Aquarium and Renzo Piano's white Bigo crane. On the other, tall painted buildings rise over a deep line of arches. Overhead, a concrete road carries traffic past on stilts.
 
-The name is literal. *Caricamento* means "loading", and this was where cargo came off and went onto the ships. The goods have gone and the square is still a working crossroads. It is a place you pass through on your way to somewhere else, and it rewards you for slowing down.
+The name is literal. *Caricamento* means "loading", and the name dates from 1854, when the square became the railway terminus for the port's goods. The goods have gone and the square is still a working crossroads. It is a place you pass through on your way to somewhere else, and it rewards you for slowing down.
 
 ## A square built for cargo
 

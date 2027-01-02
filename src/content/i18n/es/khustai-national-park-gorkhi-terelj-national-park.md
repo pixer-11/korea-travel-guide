@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: khustai-national-park-gorkhi-terelj-national-park
-srcHash: '148a1a6f005e'
+srcHash: '79355331acac'
 title: 'Parque Nacional Gorkhi-Terelj: guía de viaje (4.6★)'
 description: El Parque Nacional Gorkhi-Terelj se extiende entre colinas de granito al noreste de Ulán Bator. Cómo llegar, qué ver en un día y cómo es pasar la noche en un campamento de yurtas.
 quickAnswer: El Parque Nacional Gorkhi-Terelj se extiende entre colinas de granito al noreste de Ulán Bator, a unos 50–70 km del centro. Se viene por la Roca de la Tortuga, el Templo de Meditación Aryabal, los paseos a caballo y una noche en un campamento de yurtas. Se puede ir cualquier día de la semana; los fines de semana hay más gente, porque es cuando salen las familias de la capital. Da para una excursión de un día, pero es mejor quedarse una noche.
@@ -30,7 +30,7 @@ Lo que la mayoría de los visitantes viene a ver:
 - **Roca de la Tortuga (Melkhii Khad):** junto a la carretera principal se alza esta formación de granito, cuyo parecido con una tortuga es realmente asombroso.
 - **Templo de Meditación Aryabal:** se trata de un templo budista construido en la ladera de una colina. Se llega cruzando una pasarela y subiendo después una larga escalinata flanqueada por carteles con enseñanzas.
 - **Los ríos Tuul y Terelj:** entre sus canales trenzados y sus orillas de grava, uno puede sentarse rodeado de colinas.
-- **Las aguas termales** por las que es conocido el parque. Pregunte en su campamento o a su conductor cuáles son accesibles en esta temporada.
+- **Las aguas termales de Yestii:** manantiales naturales muy río arriba, casi 100 km más allá de los campamentos turísticos. Pregunte en su campamento o a su conductor si es posible llegar.
 
 ## De camino: el jinete de acero
 

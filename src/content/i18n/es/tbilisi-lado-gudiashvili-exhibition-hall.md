@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-lado-gudiashvili-exhibition-hall
-srcHash: '849dae1baba1'
+srcHash: '4e24b549f6fa'
 title: 'Sala de Exposiciones Lado Gudiashvili: guía de viaje de Tiflis'
 description: 'Esta pequeña galería de arte del casco antiguo de Tiflis está en la calle Lado Gudiashvili, 11, a un breve paseo cuesta abajo desde la plaza de la Libertad y su estación de metro. Valoración de 4.8★ (100 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la calle Lado Gudiashvili, 11, en pleno casco antiguo de Tiflis (Tbilisi), se encuentra la Sala de Exposiciones Lado Gudiashvili, una pequeña galería de arte situada a un breve paseo cuesta abajo desde la plaza de la Libertad y la estación de metro del mismo nombre. Abre de martes a domingo, de 11am a 7pm, y cierra los lunes. Basta con dedicarle entre 30 y 60 minutos, y la visita se completa muy bien con los frescos que Gudiashvili pintó en la iglesia de Kashveti, en la avenida Rustaveli.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: A la mayoría de los visitantes les basta con entre 30 minutos y una hora. Quien quiera ver más obra de Gudiashvili puede sumar la iglesia de Kashveti y la Galería Nacional, ambas en la avenida Rustaveli, y convertir la visita en un paseo de media jornada.
   - q: ¿Dónde más puede verse obra de Lado Gudiashvili en Tiflis?
-    a: En la iglesia de Kashveti, en la avenida Rustaveli, se conservan los frescos que pintó a finales de la década de 1940. También en Rustaveli, la Galería Nacional Dimitri Shevardnadze expone a los modernistas georgianos junto a Niko Pirosmani.
+    a: En la iglesia de Kashveti, en la avenida Rustaveli, se conservan los frescos que pintó en 1946. También en Rustaveli, la Galería Nacional Dimitri Shevardnadze expone a los modernistas georgianos junto a Niko Pirosmani.
   - q: ¿Suele haber mucha gente?
     a: Se trata de una galería pequeña y tranquila ante la que muchos visitantes de Tiflis pasan de largo, de modo que las aglomeraciones rara vez son un problema. El error más habitual es presentarse un lunes, día en que permanece cerrada.
 ---
@@ -24,7 +24,7 @@ Desde la plaza de la Libertad, la calle Lado Gudiashvili desciende hacia el Tifl
 
 Conviene empezar por el hombre que da nombre a la calle. Lado Gudiashvili (1896–1980) pintó mujeres estilizadas de aire onírico, extraños animales a medio camino entre lo real y lo mitológico y las tabernas bohemias del antiguo Tiflis. Basta con ver unos pocos lienzos para reconocer su estilo al instante: trazo fluido, rostros de ojos almendrados y una atmósfera que oscila entre el cuento popular y el cabaret.
 
-Pasó la década de 1920 en París, rodeado de los pintores de Montparnasse, antes de regresar a la Georgia soviética. Aquel regreso tuvo un precio. A finales de la década de 1940 pintó frescos en el interior de la iglesia de Kashveti, un gesto arriesgado para un artista soviético, y como consecuencia perdió su puesto de profesor y su carné del Partido. Conocer esta historia cambia por completo la manera de mirar los cuadros que cuelgan de las paredes.
+Pasó la década de 1920 en París, rodeado de los pintores de Montparnasse, antes de regresar a la Georgia soviética. Aquel regreso tuvo un precio. En 1946 pintó frescos en el interior de la iglesia de Kashveti, un gesto arriesgado para un artista soviético, y como consecuencia perdió su puesto de profesor y su carné del Partido. Conocer esta historia cambia por completo la manera de mirar los cuadros que cuelgan de las paredes.
 
 ## El interior de la sala
 
@@ -52,7 +52,7 @@ La apertura a las 11 de la mañana se presta a una mañana sin prisas: desayune 
 
 Este es el mejor motivo para venir: contemplar aquí los lienzos del pintor y después caminar hasta la iglesia que le costó la carrera. La iglesia de San Jorge de Kashveti se alza en la avenida Rustaveli, frente al antiguo edificio del Parlamento, a unos quince minutos a pie cuesta arriba desde la sala de exposiciones.
 
-Una vez dentro de Kashveti, levante la vista hacia los frescos que pintó a finales de la década de 1940. Después, siga por Rustaveli hasta la Galería Nacional Dimitri Shevardnadze, que forma parte del Museo Nacional de Georgia. En sus salas se exponen obras de los contemporáneos de Gudiashvili y también de Niko Pirosmani, cuyas pinturas naíf de las posadas del antiguo Tiflis influyeron en toda la generación que lo rodeaba.
+Una vez dentro de Kashveti, levante la vista hacia los frescos que pintó en 1946. Después, siga por Rustaveli hasta la Galería Nacional Dimitri Shevardnadze, que forma parte del Museo Nacional de Georgia. En sus salas se exponen obras de los contemporáneos de Gudiashvili y también de Niko Pirosmani, cuyas pinturas naíf de las posadas del antiguo Tiflis influyeron en toda la generación que lo rodeaba.
 
 Siguiendo este orden, el recorrido ocupa cómodamente media jornada:
 

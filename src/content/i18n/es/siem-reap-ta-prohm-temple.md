@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: siem-reap-ta-prohm-temple
-srcHash: 'e3122014769f'
+srcHash: '124fe43c29af'
 title: 'Templo de Ta Prohm: Guía de viaje de Siem Reap (4,8★)'
 description: 'El templo de Ta Prohm, en Siem Reap, es la ruina devorada por la selva que hizo famosa Tomb Raider; abre todos los días de 7:30 a 17:30 y está incluido en el pase del Parque Arqueológico de Angkor. 4,8★ (14.835 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El templo de Ta Prohm, en Siem Reap, es la ruina devorada por la selva que hizo famosa Tomb Raider, y abre todos los días de 7:30 a 17:30 dentro del pase del Parque Arqueológico de Angkor. Es un lugar muy popular, así que conviene ir a primera hora de la mañana o al final de la tarde para evitar lo peor de las multitudes de autobuses turísticos. Reserva entre 45 y 60 minutos para recorrer sus pasillos derrumbados y fotografiar las raíces de las ceibas y los ficus estranguladores.
@@ -41,7 +41,7 @@ Entra por la puerta este si quieres seguir el flujo principal de visitantes, o p
 Dentro, no te pierdas:
 
 - La famosa puerta cubierta de raíces cerca del santuario central, el rincón más fotografiado y también el más concurrido
-- El Salón de las Bailarinas, donde aún se distinguen los relieves tallados de apsaras sobre columnas derrumbadas
+- El Salón de las Bailarinas, con sus relieves tallados de apsaras, cuya renovación se completó en 2022
 - Galerías estrechas donde las raíces de los árboles han partido los dinteles en dos
 - Patios laterales apartados de la ruta principal, donde el sonido de la selva (cigarras, cantos de aves, la humedad goteando) supera al ruido de la multitud
 

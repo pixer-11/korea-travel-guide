@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-orleans-napoleon-house
-srcHash: '7c15cd4788c2'
+srcHash: '7bd9eb4c1c9c'
 title: 'Napoleon House: dónde comer en Nueva Orleans'
 description: Napoleon House, en el 500 de Chartres St, en el Barrio Francés (French Quarter), es el lugar ideal para probar una muffaletta y un Pimm's Cup en un patio interior desgastado y de tonos sepia que lleva sirviendo desde 1914.
 quickAnswer: 'Napoleon House, en el 500 de Chartres St, en el Barrio Francés (French Quarter), es el lugar ideal para probar una muffaletta y un Pimm''s Cup en un patio interior desgastado y de tonos sepia que lleva sirviendo desde 1914. Abre todos los días de 11am a 10pm, y como suele estar realmente concurrido, lo mejor es ir a almorzar temprano en un día de semana en lugar de enfrentarse al ajetreo del fin de semana de 3pm a 8pm. Reserva al menos una hora para disfrutarlo con calma: este es un lugar para sentarse y quedarse, no solo para comer rápido.'
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Se viene a Napoleon House menos por un plato en concreto que por el propio espacio. El edificio data de 1797, y la identidad actual, la de una casa criolla convertida en restaurante, se consolidó hacia 1914; las paredes lo delatan: yeso que se desprende en parches lentos y deliberados, retratos al óleo oscurecidos por el paso del tiempo, una pátina que ningún diseñador podría fingir.
+Se viene a Napoleon House menos por un plato en concreto que por el propio espacio. El edificio data de 1797, la familia Impastato se hizo cargo de él en 1914 y las paredes lo delatan: yeso que se desprende en parches lentos y deliberados, retratos al óleo oscurecidos por el paso del tiempo, una pátina que ningún diseñador podría fingir.
 
 De los altavoces sale música clásica en voz baja en lugar de jazz o pop, algo que al principio desconcierta y luego cobra todo el sentido: este lugar siempre ha funcionado a su propio ritmo.
 

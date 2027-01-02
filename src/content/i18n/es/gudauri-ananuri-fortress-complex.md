@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gudauri-ananuri-fortress-complex
-srcHash: '0a92c3e14e1f'
+srcHash: '7844f1cbd11e'
 title: 'Complejo fortificado de Ananuri: guía de viaje desde Gudauri (4.6★)'
 description: El complejo fortificado de Ananuri se alza sobre el embalse de Zhinvali, junto a la Carretera Militar Georgiana. Queda a unos 45 km al sur de Gudauri y a unos 72 km al norte de Tiflis, así que resulta una parada cómoda entre ambas. Con una valoración de 4.6★ (16,154 reseñas), aquí encontrará las opiniones de los visitantes, el horario y varios consejos.
 quickAnswer: El complejo fortificado de Ananuri se alza sobre el embalse de Zhinvali, junto a la Carretera Militar Georgiana. Está a unos 45 km al sur de Gudauri y a unos 72 km al norte de Tiflis, de modo que es fácil detenerse allí en el trayecto entre una y otra. Calcule entre 45 y 90 minutos para la visita. Abre de 9am–8pm. Hay menos gente entre semana de 3pm a 8pm; conviene evitar los fines de semana entre las 10am y las 3pm, cuando llegan los grupos organizados.
@@ -39,7 +39,7 @@ Antes de entrar en la iglesia mayor, rodéela para ver sus muros exteriores. La 
 
 Fíjese en la gran cruz tallada que brota de unas vides, símbolo georgiano vinculado a santa Nino. A su alrededor aparecen figuras y animales, y en la cara norte la piedra está labrada con un motivo que imita una cuerda. En el interior, los frescos se han oscurecido por el humo de las velas y se han perdido en parte.
 
-Al lado se levanta la Iglesia del Salvador, más pequeña y antigua, y en torno a ambas se disponen el campanario y las murallas. Dedique al menos veinte minutos a los relieves: la mayoría de los visitantes pasa de largo camino del mirador.
+Al lado se levanta una iglesia más pequeña y antigua, y en torno a ambas se disponen el campanario y las murallas. Dedique al menos veinte minutos a los relieves: la mayoría de los visitantes pasa de largo camino del mirador.
 
 ## La subida a Sheupovari, la torre que no se rindió
 

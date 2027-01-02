@@ -87,11 +87,11 @@ faq:
       French Quarter.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
-You come to Napoleon House less for a single dish and more for the room itself. The building dates to 1797, with the current Creole-cottage-turned-restaurant identity taking hold around 1914, and the walls show it, plaster peeling in slow, deliberate patches, oil portraits gone dark with age, a patina no designer could fake. Classical music plays low over the speakers instead of jazz or pop, which throws you off at first and then makes total sense: this place has always run on its own clock.
+You come to Napoleon House less for a single dish and more for the room itself. The building dates to 1797, the Impastato family took it over in 1914, and the walls show it, plaster peeling in slow, deliberate patches, oil portraits gone dark with age, a patina no designer could fake. Classical music plays low over the speakers instead of jazz or pop, which throws you off at first and then makes total sense: this place has always run on its own clock.
 
 It's one of the most photographed interiors in the French Quarter, and deservedly so, but it earns its reputation on food and atmosphere both, not just Instagram angles.
 

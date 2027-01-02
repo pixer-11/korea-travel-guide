@@ -66,7 +66,7 @@ faq:
     a: Around 1.5 to 2 hours is enough to see the main tombs, the rose garden, the bonsai section and the lake at an unhurried pace.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -77,7 +77,7 @@ It's not a quiet secret. This is one of the most-visited green spaces in the cap
 
 ## What you'll actually see
 
-The two big domed structures are Bara Gumbad and the Sheesh Gumbad, both unmarked graves from the Lodhi period, sitting close together near the garden's center. Walk the winding paths further and you'll hit Muhammad Shah's Tomb, an octagonal structure ringed by chhatris, dating to the Sayyid dynasty of the 1440s.
+The two big domed structures are Bara Gumbad and the Sheesh Gumbad, both from the Lodhi period, sitting close together near the garden's center. The Sheesh Gumbad holds graves nobody has identified for certain; Bara Gumbad has no grave inside and is often described as a gateway to the mosque beside it. Walk the winding paths further and you'll hit Muhammad Shah's Tomb, an octagonal structure ringed by chhatris, dating to the Sayyid dynasty of the 1440s.
 
 Beyond the monuments, the park has:
 - A rose garden that peaks with blooms in winter (December–February)

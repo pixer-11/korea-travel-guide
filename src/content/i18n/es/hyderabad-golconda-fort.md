@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hyderabad-golconda-fort
-srcHash: '3c708b39f8d5'
+srcHash: '132961e616c0'
 title: 'Fuerte de Golconda: Guía de viaje de Hyderabad'
 description: El Fuerte de Golconda es la ciudadela en lo alto de una colina de Hyderabad de la era Qutb Shahi, abierta todos los días de 9am a 5pm, con 87 baluartes, ruinas de palacios y un sistema acústico de aplauso y eco que asciende hasta el Baradari en la cima.
 quickAnswer: El Fuerte de Golconda es la ciudadela en lo alto de una colina de Hyderabad de la era Qutb Shahi, abierta todos los días de 9am a 5pm, con 87 baluartes, ruinas de palacios y un sistema acústico de aplauso y eco que asciende hasta el Baradari en la cima. Reserva de dos a tres horas, usa calzado adecuado para caminar por el granito en la subida, y llega lo más cerca posible de las 9am. Este es uno de los monumentos más visitados de la ciudad y las rampas y escaleras se llenan rápido después de media mañana. Combínalo con el espectáculo nocturno de luces y sonido si quieres que te cuenten la historia del fuerte en la oscuridad.
@@ -18,7 +18,7 @@ faq:
     a: Es uno de los monumentos más visitados de Hyderabad, así que hay que esperar aglomeraciones hacia el final de la mañana y los fines de semana; llegar cerca de la apertura a las 9am es la mejor forma de verlo con más espacio.
 ---
 
-Sientes Golconda antes de verlo por completo. En la entrada de la ciudadela interior, las puertas de madera de Bala Hisar Darwaza tienen púas de hierro para frenar a los elefantes de guerra. Al otro lado, el camino asciende sobre el granito que siglos de pisadas han dejado liso.
+Sientes Golconda antes de verlo por completo. En la muralla más exterior, la Fateh Darwaza está erizada de enormes púas de hierro, colocadas para impedir que los elefantes de guerra la echaran abajo. Pasada la Bala Hisar Darwaza, la puerta de la ciudadela interior, el camino asciende sobre el granito que siglos de pisadas han dejado liso.
 
 Párate bajo la cúpula justo después de la puerta y da un aplauso: el sonido está diseñado para rebotar hacia arriba a través de la estructura hasta el pabellón Bala Hissar, a casi un kilómetro de distancia y 130 metros más alto, el sistema original de alerta temprana del fuerte ante un peligro que se acercaba o la llegada de la realeza. Los guías todavía lo demuestran constantemente, y nunca deja de sonar un poco imposible.
 

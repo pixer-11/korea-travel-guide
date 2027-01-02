@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: johor-bahru-tan-hiok-nee
-srcHash: '734c1888fa86'
+srcHash: '09547e76b57b'
 title: 'Tan Hiok Nee: guía de viaje de Johor Bahru'
 description: En el casco antiguo de Bandar Johor Bahru, a pocos minutos a pie del paso fronterizo de la Causeway y de JB Sentral, se encuentra Tan Hiok Nee, una breve calle histórica de casas-tienda de antes de la guerra.
 quickAnswer: 'En el casco antiguo de Bandar Johor Bahru, a pocos minutos a pie del paso fronterizo de la Causeway y de JB Sentral, se encuentra Tan Hiok Nee, una breve calle histórica de casas-tienda de antes de la guerra. Bastan una o dos horas para recorrerla a pie, y conviene sumar a la visita dos lugares muy próximos: el Antiguo Templo Chino de Johor Bahru y el Museo del Patrimonio Chino. Lo ideal es ir temprano, antes de que apriete el calor y de que las tiendas se llenen de gente.'
@@ -50,7 +50,7 @@ Ir en coche resulta más complicado. En el casco antiguo las calles son estrecha
 
 ## El templo, el museo y el resto del casco antiguo
 
-Lo ideal es integrar esta calle en un recorrido circular. A pocos minutos, en Jalan Trus, se alza el **Antiguo Templo Chino de Johor Bahru**. Lo construyeron conjuntamente cinco grupos dialectales chinos en el siglo XIX y sigue en pleno uso, con espirales de incienso colgadas de las vigas.
+Lo ideal es integrar esta calle en un recorrido circular. A pocos minutos, en Jalan Trus, se alza el **Antiguo Templo Chino de Johor Bahru**. Lo fundó en el siglo XIX la sociedad Ngee Heng, que dirigía Tan Hiok Nee, y se convirtió en un símbolo de unidad entre los grupos dialectales chinos de la ciudad. Sigue en pleno uso, con espirales de incienso colgadas de las vigas.
 
 En Jalan Ibrahim, el **Museo del Patrimonio Chino de Johor Bahru** cuenta la historia que hay detrás de esta calle: el sistema kangchu, el comercio del gambir y las primeras comunidades de inmigrantes. Vale la pena visitarlo antes o después del paseo, aunque conviene comprobar qué días abre.
 

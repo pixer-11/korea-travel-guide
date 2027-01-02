@@ -62,13 +62,13 @@ faq:
     a: The ancient theater of Telmessos and the old town bazaar are both a short walk downhill, making it easy to combine into one outing.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
 You spot Telmessos before you reach it. Climb any of the narrow streets above Fethiye's harbor and your eye catches rectangular black openings punched into the pale limestone, columns and pediments carved straight into the rock like a temple front glued to a cliff.
 
-These are Lycian rock tombs, some dating back to the 4th century BC, built for a city whose name, Telmessos, the Greeks and Lycians used long before "Fethiye" existed. The most famous, the Amyntas Tomb, has an Ionic-style facade with fluted columns, like a mini temple hanging in mid-air.
+These are Lycian rock tombs, some dating back to the 4th century BC, built for Telmessos, a city the Lycians called Telebehi, long before the name "Fethiye" existed. The most famous, the Amyntas Tomb, has an Ionic-style facade with fluted columns, like a mini temple hanging in mid-air.
 
 There's no ticket booth crowd, no long queue, and the setting alone (cliff, town, sea sprawled out below) makes the short climb worth it.
 
@@ -98,7 +98,7 @@ Late afternoon works too if you don't mind sharing the staircase, and the softer
 
 ## How to visit like a local
 
-Telmessos isn't a fenced-off, ticketed ruin with a formal entrance process. It's woven into the hillside above the town, and locals treat it as a quiet backdrop rather than a checklist stop. That's part of what makes an early visit feel unhurried rather than staged.
+Telmessos isn't one fenced-off ruin. It's woven into the hillside above the town, and locals treat it as a quiet backdrop rather than a checklist stop. That's part of what makes an early visit feel unhurried rather than staged.
 
 - **Timing**: go right at opening on a weekday if you can. You'll likely have the Amyntas Tomb to yourself for photos
 - **Combine it**: pair the visit with the ancient theater and the harbor bazaar, both a short walk away, so the climb feels like part of a longer stroll rather than a single stop

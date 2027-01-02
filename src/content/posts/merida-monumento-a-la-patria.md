@@ -64,18 +64,18 @@ faq:
     a: Yes, but hold children's hands when crossing, because traffic circles the island. On Sunday mornings the Biciruta closes parts of Paseo de Montejo to cars, which makes cycling or walking there much easier. Check the current route before you go.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A History Lesson Carved in the Middle of Traffic
 
-Cars swing around it all day. In the centre of a roundabout on Paseo de Montejo, Mérida's grand boulevard, a low circular wall of pale carved stone rises out of the traffic. Up close it turns into a crowd of figures, faces and symbols. Together they tell Mexico's story in a style borrowed from ancient Maya relief carving.
+Cars swing around it all day. In the centre of a roundabout on Paseo de Montejo, Mérida's grand boulevard, a half-circle of pale carved stone, 14 metres high and 40 metres across, rises out of the traffic. Up close it turns into a crowd of figures, faces and symbols. Together they tell Mexico's story in a style borrowed from ancient Maya relief carving.
 
 Colombian artist Rómulo Rozo designed it, and the work took him years. It was inaugurated in the 1950s. Rozo settled in Mérida and stayed for the rest of his life. It's the most-photographed piece of public art on the Paseo, and the steady stream of visitors shows it.
 
 ## Reading the Stone Panel by Panel
 
-Plan to walk the full circle rather than shooting it from one side. The monument is round, so its story wraps around you. Hundreds of carved figures run from the pre-Hispanic world through conquest and independence to modern Mexico. The angular, stacked faces echo the carving at sites like Uxmal and Chichén Itzá, a couple of hours' drive away.
+Plan to walk the full circle rather than shooting it from one side. Hundreds of carved figures run from the pre-Hispanic world through conquest and independence to modern Mexico. The angular, stacked faces echo the carving at sites like Uxmal and Chichén Itzá, a couple of hours' drive away.
 
 Worth looking for as you go:
 

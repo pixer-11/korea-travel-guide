@@ -60,11 +60,11 @@ faq:
     a: It's short but steep, mostly uneven stone stairs with railings. Reasonably fit walkers manage it easily, but wear proper shoes since the steps can get slippery when wet.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
-You don't climb Elephant Mountain for solitude, you climb it for the single most photographed skyline shot in Taiwan. From a cluster of granite boulders on the ridge, Taipei 101 rises directly across the valley, close enough that you can pick out the lights blinking on its spire as the sky turns orange behind it. It's a short, punishing staircase and a big payoff, which is exactly why it's become the city's signature after-work and sunset ritual for both residents and every visitor with a phone camera.
+You don't climb Elephant Mountain for solitude, you climb it for the single most photographed skyline shot in Taiwan. From a cluster of sandstone boulders on the ridge, Taipei 101 rises directly across the valley, close enough that you can pick out the lights blinking on its spire as the sky turns orange behind it. It's a short, punishing staircase and a big payoff, which is exactly why it's become the city's signature after-work and sunset ritual for both residents and every visitor with a phone camera.
 
 ## Getting there
 

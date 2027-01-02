@@ -2,7 +2,7 @@
 lang: es
 slug: macau-5-days
 sourceHash: 81208b6d582175951f7d0a84d392210db6650358
-sourceText: f13f0eafc0685764c97e6b95ff3f0644f82105fa
+sourceText: 41bc5c38babfe0b36742652a24f6e589529a1c23
 title: 'Macao en 5 días: resorts de Cotai, el patrimonio de Barra, la Colina de Guía y Coloane'
 description: Dedique cinco días a conocer Macao. Recorra los resorts de Cotai, pasee junto al lago y por las colinas de Barra y suba a la fortaleza de la Colina de Guia. En Coloane, visite las playas, los parques y los templos de la aldea.
 quickAnswer: Dedique el primer día a los canales y las galerías de Cotai. El segundo, contemple Macao desde la torre y recorra Barra a pie. El tercero, camine desde el mercado hasta la Colina de Guia. Reserve los dos últimos días para Coloane, primero para el sendero costero y la playa, y después para los pandas, los templos de la aldea y el Parque de Hac Sa.
@@ -34,7 +34,7 @@ whys:
   cotai-londoner-galleries: Desde el restaurante solo hay unos minutos a pie hasta esta pequeña galería. Recibe pocas visitas, así que por la tarde podrá ver la exposición con calma.
   barra-macau-tower-convention-and-entertainment-center: Mire a través de los paneles de cristal del suelo del mirador para ver el lago y los coches que circulan por la calzada. Por la mañana suele haber menos gente en la torre.
   barra-chapel-of-our-lady-of-penha: Después de subir a pie desde la Torre de Macao, descanse junto a la capilla de la cima y contemple el Lago Nam Van, los puentes y Taipa.
-  barra-lilau-square: Al bajar de la Colina de Penha, descanse un rato en la pequeña plaza que rodea el antiguo manantial de Lilau. La Casa del Mandarín está justo al lado.
+  barra-lilau-square: Al bajar de la Colina de Penha, descanse un rato en la pequeña plaza que lleva el nombre del antiguo manantial de Lilau. La Casa del Mandarín está justo al lado.
   barra-mandarin-s-house: Junto a la Plaza de Lilau se encuentra esta residencia familiar restaurada. Dedique una hora y media a conocer la arquitectura doméstica tradicional de Guangdong antes de ir al Templo de A-Ma.
   macau-a-ma-temple: A poca distancia a pie de la Casa del Mandarín encontrará este templo de 1488 dedicado a A-Ma, diosa del mar. Suba sin prisa por los estrechos senderos de la ladera.
   macau-red-market: Acérquese temprano para recorrer los puestos antes de que llegue la gente. El mercado de productos frescos sigue funcionando en un edificio art déco de 1936.

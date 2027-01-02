@@ -59,14 +59,14 @@ faq:
     a: Hengchun's Old Town walls and its other surviving gates (East, West and North) are within walking or short driving distance, along with local eateries in Hengchun town.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why it's worth the stop
 
 You spot it before you even mean to. Driving south toward Kenting's beaches, the road suddenly splits around a stone-and-brick arch sitting squarely in a traffic circle, cars and scooters flowing past it on both sides.
 
-That's Hengchun South Gate, one of four original gates built in 1875 to defend the walled town of Hengchun. It's the most photographed of the four because of exactly this: a 19th-century fortification doing daily battle with modern traffic.
+That's Hengchun South Gate, one of four original gates built between 1875 and 1879 to defend the walled town of Hengchun. It's the most photographed of the four because of exactly this: a 19th-century fortification doing daily battle with modern traffic.
 
 You don't need a ticket or a plan here. It's a five-minute photo stop that happens to sit on the route almost everyone driving into Kenting already takes.
 

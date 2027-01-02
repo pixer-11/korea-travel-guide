@@ -61,7 +61,7 @@ faq:
     a: The temple sits right on the lake's bike loop and shuttle route, close to Shuishe Village's restaurants and the boat piers used for cross-lake trips to Xuanguang Temple and Ita Thao.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Wenwu Temple earns the climb
@@ -82,7 +82,7 @@ Each terrace gives you a reason to stop that isn't just catching your breath. Tu
 
 At the base, two stone lions guard the entrance gate, worn smooth where visitors touch them for luck. Incense smoke drifts across the lower courtyard, curling up past red lanterns strung between the eaves.
 
-Inside the halls, dim light filters through carved wooden screens onto altars crowded with offerings, fruit, flowers, the occasional folded paper note. The ceiling beams are painted in fading blues and golds, a century of humidity softening the colors.
+Inside the halls, dim light filters through carved wooden screens onto altars crowded with offerings, fruit, flowers, the occasional folded paper note. The ceiling beams are painted in blues and golds, part of a temple that was rebuilt and completed in 1975.
 
 Don't rush past the side terraces:
 

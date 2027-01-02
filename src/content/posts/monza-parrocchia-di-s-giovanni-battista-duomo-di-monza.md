@@ -1,6 +1,6 @@
 ---
 title: "Parrocchia di S. Giovanni Battista Duomo di Monza: Travel Guide"
-description: The Parrocchia di S. Giovanni Battista Duomo di Monza is Monza's cathedral, on Piazza Duomo in the old centre, a 15-minute walk from Monza station, and home to the Iron Crown of Lombardy. 4.7★ (6,385 reviews). What visitors say, hours, and tips.
+description: The Parrocchia di S. Giovanni Battista Duomo di Monza is Monza's main church, often called its cathedral, on Piazza Duomo in the old centre, a 15-minute walk from Monza station, and home to the Iron Crown of Lombardy. 4.7★ (6,385 reviews). What visitors say, hours, and tips.
 country: "Italy"
 region: "Monza"
 category: "attraction"
@@ -52,7 +52,7 @@ place:
 tags:
   - "monza"
   - "night view"
-quickAnswer: The Parrocchia di S. Giovanni Battista Duomo di Monza is Monza's cathedral, on Piazza Duomo in the old centre, a 15-minute walk from Monza station, and home to the Iron Crown of Lombardy. It opens 7:30am–12pm and 3pm–6pm, with a midday closure. Weekends are busiest from 9am to 12pm and 3pm to 6pm, so on a Saturday or Sunday the 7:30am opening is the calmer time to visit the church alone.
+quickAnswer: The Parrocchia di S. Giovanni Battista Duomo di Monza is Monza's main church, often called its cathedral, on Piazza Duomo in the old centre, a 15-minute walk from Monza station, and home to the Iron Crown of Lombardy. It opens 7:30am–12pm and 3pm–6pm, with a midday closure. Weekends are busiest from 9am to 12pm and 3pm to 6pm, so on a Saturday or Sunday the 7:30am opening is the calmer time to visit the church alone.
 faq:
   - q: When is the quietest time to visit Monza Cathedral?
     a: Weekends are typically busiest from 9am–12pm and 3pm–6pm. On a Saturday or Sunday, arrive when the church opens at 7:30am, before those busy hours begin. Weekdays are generally the easier choice.
@@ -66,14 +66,14 @@ faq:
     a: Allow 30–45 minutes for the church, plus at least an hour and a half for Theodelinda's Chapel and the treasury. The Arengario is a short walk away, and the Villa Reale and Parco di Monza are further north.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Striped Marble on Piazza Duomo
 
-Start with the facade, from the middle of the square. Bands of white and dark green marble run across it in the Lombard Gothic style. The 14th-century front is credited to Matteo da Campione, with a large rose window at its centre.
+Start with the facade, from the middle of the square. Bands of white and dark green marble run across its Gothic front. The 14th-century front is credited to Matteo da Campione, with a large rose window at its centre.
 
-To the left stands the tall brick bell tower, a late 16th-century addition attributed to Pellegrino Tibaldi. Brick against polished stone tells you this church was built in stages. The first church here was founded at the end of the 6th century by Theodelinda, the Lombard queen who still runs through Monza's history.
+To the left stands the tall brick bell tower, erected in 1606 to a design attributed to Pellegrino Tibaldi. Brick against polished stone tells you this church was built in stages. The first church here was founded at the end of the 6th century by Theodelinda, the Lombard queen who still runs through Monza's history.
 
 Inside, the nave is darker and richer than the striped front suggests. There is gilding, painted vaults and side chapels running toward the altar. This is a centuries-old church with ornate frescoes and a treasury of relics, and the parish still uses it every day.
 

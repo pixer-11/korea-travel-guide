@@ -73,7 +73,7 @@ heroImage:
   focus:
     x: 45
     'y': 35
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 ## Why this branch, specifically
 
@@ -83,7 +83,7 @@ Walk down the stairs from street level and the transformation is immediate: fluo
 
 ## What to order
 
-The xiaolongbao (soup dumplings) are the reason the name exists, thin-skinned, pork-filled, holding a scalding pocket of broth that you're meant to rest on a spoon, nick with a chopstick, and sip before eating whole. Beyond the classic pork version, look for the crab roe and pork xiaolongbao if it's on the menu, plus the shrimp and pork wontons in chili oil, the pan-fried pork buns, and a plate of stir-fried green beans with garlic to cut the richness.
+The xiaolongbao (soup dumplings) are the reason to come, thin-skinned, pork-filled, holding a scalding pocket of broth that you're meant to rest on a spoon, nick with a chopstick, and sip before eating whole. Beyond the classic pork version, look for the crab roe and pork xiaolongbao if it's on the menu, plus the shrimp and pork wontons in chili oil, the pan-fried pork buns, and a plate of stir-fried green beans with garlic to cut the richness.
 
 Portions come in small steamer baskets, so ordering two or three dumpling varieties plus a vegetable side and a bowl of soup for two people is a reasonable spread.
 

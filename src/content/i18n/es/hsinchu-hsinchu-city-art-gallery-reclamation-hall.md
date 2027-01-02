@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hsinchu-hsinchu-city-art-gallery-reclamation-hall
-srcHash: '9b5a2cbffa8b'
+srcHash: '6d05a921f085'
 title: 'Museo de Arte de Hsinchu y Sala de la Colonización: guía de viaje'
 description: En la calle Zhongyang, en el distrito Este de Hsinchu, el Museo de Arte de la ciudad y la Sala de la Colonización quedan a un paseo de la estación de tren y del antiguo foso de la Puerta Este. Con 4.3★ (1,444 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos.
 quickAnswer: En la calle Zhongyang (Zhongyang Road), dentro del distrito Este de Hsinchu, se encuentran el Museo de Arte de la ciudad y la Sala de la Colonización (Hsinchu City Art Gallery & Reclamation Hall). Desde la estación de tren de Hsinchu y desde el antiguo foso que rodea la Puerta Este se llega cómodamente a pie. Abre de martes a domingo, de 9am a 5pm, y cierra los lunes. Los fines de semana conviene llegar entre las 9am y las 10am y marcharse antes de las 12pm, ya que la franja de mayor afluencia es la tarde, de 12pm a 5pm.
@@ -20,7 +20,7 @@ faq:
 
 ## De oficina municipal a sala de arte
 
-Más que las obras expuestas, el gran atractivo del museo es el propio edificio. Se trata de una construcción cívica de dos plantas levantada en los años veinte del siglo pasado, durante el dominio japonés de Taiwán, para albergar la administración de la ciudad. Su pasado oficial todavía se intuye en la fachada simétrica, en los ventanales altos y en la solemne entrada que mira a la calle Zhongyang.
+Más que las obras expuestas, el gran atractivo del museo es el propio edificio. Se trata de una construcción cívica de dos plantas levantada en los años veinte del siglo pasado, durante el dominio japonés de Taiwán, para albergar la administración del pueblo. Su pasado oficial todavía se intuye en la fachada simétrica, en los ventanales altos y en la solemne entrada que mira a la calle Zhongyang.
 
 Hoy acoge el Museo de Arte de la Ciudad de Hsinchu, cuyo nombre en mandarín es 新竹市美術館. Desde 2007 se llamó Museo de Arte y Sala de la Colonización (開拓館), en alusión al asentamiento y desarrollo de la región de Hsinchu, y en 2016 pasó a ser únicamente Museo de Arte. Como muy pocos visitantes le dedican un día entero, resulta una parada tranquila entre la estación y el casco antiguo.
 

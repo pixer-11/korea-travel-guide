@@ -39,12 +39,12 @@ faq:
   - q: How long should I spend there?
     a: Plan on 20–40 minutes, plus some waiting time if you need to find someone to open the building. It pairs easily with Rabati Castle on the same day.
   - q: Can I visit on Saturday?
-    a: Avoid Friday evening through Saturday nightfall, and Jewish holidays too. That's Shabbat, when the building is used for worship and tours or photography aren't appropriate. Weekday daytimes work best.
+    a: Avoid Friday evening through Saturday nightfall, and Jewish holidays too. That's Shabbat. The synagogue is practically inactive today, since the town's Jewish community has moved away, but it's still a house of prayer. Weekday daytimes work best.
   - q: What else is nearby?
     a: Rabati Castle is in town. The Vardzia cave monastery is about 60 km south, Sapara Monastery is a short drive into the hills, and the spa town of Borjomi is about an hour away on the road back to Tbilisi.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## A prayer hall that outlived most of its congregation
 
@@ -56,7 +56,7 @@ You're visiting one of the oldest surviving markers of Georgian Jewish life in t
 
 Jews lived in Akhaltsikhe for centuries. They were part of a trading town on the old frontier between the Georgian kingdoms and the Ottoman world. For a long time the community was one of the largest in Georgia, with its own streets, merchants and houses of prayer.
 
-During the twentieth century, and especially from the 1970s onward, most Georgian Jews emigrated to Israel. Akhaltsikhe's community shrank to a handful of families. The synagogue survived when much of that world didn't, which is why it's worth a detour even though it takes so little time.
+During the twentieth century, and especially from the 1970s onward, most Georgian Jews emigrated to Israel. Akhaltsikhe's community moved away too, and the synagogue is practically inactive today. The synagogue survived when much of that world didn't, which is why it's worth a detour even though it takes so little time.
 
 Before you go, it helps to read a little about Georgian Jews. Their traditions are distinct from Ashkenazi ones, and they lived alongside Georgian Christians for well over a thousand years. Knowing that turns a quiet room into something you can actually read.
 
@@ -108,4 +108,4 @@ A sensible plan is to see Rabati first, then make a brief stop at the synagogue.
 
 Late spring through early autumn is the easiest time to visit this region. Roads to Vardzia and the mountain villages are clear, and days are long enough to fit everything in.
 
-In winter, Samtskhe-Javakheti gets cold and snowy. The synagogue itself is a short stop and isn't affected much, but daylight is limited. Weekday daytimes are the most reliable for finding someone who can open the building. Avoid Friday evenings and Saturdays, when it's reserved for its original purpose.
+In winter, Samtskhe-Javakheti gets cold and snowy. The synagogue itself is a short stop and isn't affected much, but daylight is limited. Weekday daytimes are the most reliable for finding someone who can open the building. Avoid Friday evenings and Saturdays out of respect for Shabbat.

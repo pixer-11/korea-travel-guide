@@ -71,7 +71,7 @@ faq:
       many visitors pair both into one half-day trip.
 aiGenerated: true
 draft: false
-updatedDate: '2026-10-29'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -92,7 +92,7 @@ From the drop-off point, a covered market of souvenir stalls and snack vendors l
 
 ## What to see
 
-Start at the base with the Ban Po (Ten Thousand Buddhas) Pagoda, a seven-tier tower mixing Chinese octagonal and Thai crown designs, climbing it costs a small separate fee and rewards you with views over Ayer Itam's rooftops.
+Start at the base with the Ban Po (Ten Thousand Buddhas) Pagoda, a seven-tier tower with a Chinese octagonal base, a Thai middle tier and a Burmese crown; climbing it costs a small separate fee and rewards you with views over Ayer Itam's rooftops.
 
 From there, wind up through terraces of smaller shrines, turtle ponds, and prayer-wheel corridors before reaching the inclined lift that saves you the steepest climb to the Kuan Yin statue.
 

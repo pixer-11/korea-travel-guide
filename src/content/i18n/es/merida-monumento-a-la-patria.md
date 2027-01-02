@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: merida-monumento-a-la-patria
-srcHash: 'c70eb3535edb'
+srcHash: '963bd00d9c6d'
 title: 'Monumento a la Patria: guía de viaje de Mérida (4.8★)'
 description: 'En una glorieta del Paseo de Montejo, en el Centro de Mérida, se alza el Monumento a la Patria, homenaje en piedra tallada a la historia de México obra del escultor colombiano Rómulo Rozo. 4.8★ (12,997 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En una glorieta del Paseo de Montejo, en el Centro de Mérida, se alza el Monumento a la Patria, un homenaje en piedra tallada a la historia de México que firmó el escultor colombiano Rómulo Rozo. No tiene reja y permanece abierto las 24 horas. Al anochecer se ilumina, así que conviene visitarlo por la tarde-noche o a primera hora de la mañana, cuando hace menos calor, y dedicarle entre 20 y 40 minutos.
@@ -20,13 +20,13 @@ faq:
 
 ## Una lección de historia tallada en pleno tráfico
 
-Los coches lo rodean durante todo el día. En el centro de una glorieta del Paseo de Montejo, la gran avenida de Mérida, emerge entre el tráfico un muro circular y bajo de piedra clara labrada. Visto de cerca, se convierte en una multitud de figuras, rostros y símbolos que, en conjunto, narran la historia de México con un estilo tomado de los antiguos relieves mayas.
+Los coches lo rodean durante todo el día. En el centro de una glorieta del Paseo de Montejo, la gran avenida de Mérida, emerge entre el tráfico un semicírculo de piedra clara labrada, de 14 metros de alto y 40 de ancho. Visto de cerca, se convierte en una multitud de figuras, rostros y símbolos que, en conjunto, narran la historia de México con un estilo tomado de los antiguos relieves mayas.
 
 Lo diseñó el artista colombiano Rómulo Rozo, que tardó años en terminarlo. Se inauguró en la década de 1950. Rozo se instaló en Mérida y allí vivió el resto de su vida. Es la obra de arte público más fotografiada del Paseo, como demuestra el incesante ir y venir de visitantes.
 
 ## Cómo leer la piedra, panel por panel
 
-En lugar de fotografiarlo desde un solo lado, conviene rodearlo por completo. Como el monumento es circular, su relato lo envuelve a uno. Cientos de figuras talladas recorren el mundo prehispánico, la conquista y la independencia hasta llegar al México moderno. Los rostros angulosos y superpuestos recuerdan los relieves de sitios como Uxmal y Chichén Itzá, que quedan a un par de horas en coche.
+En lugar de fotografiarlo desde un solo lado, conviene rodearlo por completo. Cientos de figuras talladas recorren el mundo prehispánico, la conquista y la independencia hasta llegar al México moderno. Los rostros angulosos y superpuestos recuerdan los relieves de sitios como Uxmal y Chichén Itzá, que quedan a un par de horas en coche.
 
 Durante el recorrido, vale la pena fijarse en estos detalles:
 

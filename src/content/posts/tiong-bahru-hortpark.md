@@ -1,6 +1,6 @@
 ---
 title: 'HortPark: Tiong Bahru Travel Guide (4.5★)'
-description: HortPark in Tiong Bahru is a free, 23-hectare gardening park just off Alexandra Road, open daily from 6am to 11pm. 4.5★ (3,296 reviews). What visitors say, hours, and tips.
+description: HortPark is a free gardening park just off Alexandra Road, west of Tiong Bahru, open daily from 6am to 11pm. 4.5★ (3,296 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Tiong Bahru
 category: attraction
@@ -64,7 +64,7 @@ place:
 tags:
   - tiong bahru
   - park
-quickAnswer: HortPark in Tiong Bahru is a free, 23-hectare gardening park just off Alexandra Road, open daily from 6am to 11pm. It's best known for its themed demonstration gardens, a gardening retail shop, and a European restaurant tucked among the greenery. Weekdays are quiet. On weekends the crowds build fast between 10am and 9pm, so an early or late visit works best.
+quickAnswer: HortPark is a free gardening park just off Alexandra Road, west of Tiong Bahru, open daily from 6am to 11pm. It's best known for its themed demonstration gardens, a gardening retail shop, and a European restaurant tucked among the greenery. Weekdays are quiet. On weekends the crowds build fast between 10am and 9pm, so an early or late visit works best.
 faq:
   - q: Is HortPark free to enter?
     a: Yes, walking through the themed gardens and grounds is free. You only pay if you shop at the gardening retail store or eat at the on-site European restaurant.
@@ -78,7 +78,7 @@ faq:
     a: Yes, it sits at one end of the Southern Ridges trail, which connects to Mount Faber, Telok Blangah Hill Park, and Kent Ridge Park, making it a natural start or end point for a longer walk.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 HortPark sits on a sloped stretch of land off Hyderabad Road, wedged between the Alexandra Arch and the start of the Southern Ridges trail system. It doesn't look like a typical Singapore park from the entrance: no single sweeping lawn, but a series of themed garden "rooms" stepped down the hillside, each demonstrating a different landscaping style. That layout is deliberate. This is the National Parks Board's hub for home gardening ideas, and it's built to be walked slowly, plot by plot.
 

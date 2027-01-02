@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: beijing-lama-temple
-srcHash: '2d9877f1d55e'
+srcHash: 'fa06c88af9c4'
 title: 'Templo de los Lamas: Guía de viaje de Pekín (4,7★)'
 description: 'El Templo de los Lamas (Yonghegong) se encuentra en Yonghegong Dajie, en el noreste de Dongcheng, justo junto a la parada de metro que lleva su mismo nombre. 4,7★ (1.317 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Templo de los Lamas (Yonghegong) se encuentra en Yonghegong Dajie, en el noreste de Dongcheng, justo junto a la parada de metro que lleva su mismo nombre. Abre todos los días a las 9:00 y cierra a las 17:00, antes en invierno. La entrada se reserva con antelación por WeChat. Las horas más tranquilas son justo a la apertura y después de las 15:30. Conviene reservar entre 90 minutos y dos horas para recorrer los cinco salones principales sin sentirse apresurado.
@@ -18,7 +18,7 @@ faq:
     a: No. El templo reparte incienso gratis y pide que no se lleve de fuera. Lo habitual es encender tres varillas a la vez en los quemadores de los patios, sin entrar con ellas encendidas en los salones.
 ---
 
-Yonghegong, conocido en español como el Templo de los Lamas, es el monasterio budista tibetano más grande y mejor conservado que sigue en funcionamiento fuera del Tíbet propiamente dicho, dentro de una gran ciudad china. Comenzó en 1694 como residencia de funcionarios de la corte, más tarde fue el hogar de infancia del emperador Yongzheng y en 1744 se convirtió en lamasería.
+Yonghegong, conocido en español como el Templo de los Lamas, es el monasterio budista tibetano más grande y mejor conservado que sigue en funcionamiento fuera del Tíbet propiamente dicho, dentro de una gran ciudad china. Comenzó en 1694 como residencia de funcionarios de la corte, más tarde fue la residencia del futuro emperador Yongzheng cuando era príncipe y en 1744 se convirtió en lamasería.
 
 Ese linaje imperial explica las tejas de vidriado amarillo del techo, normalmente reservadas al palacio, así como la escala de los salones que se suceden unos tras otros a lo largo de un largo eje norte-sur.
 

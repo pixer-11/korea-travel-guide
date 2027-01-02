@@ -1,6 +1,6 @@
 ---
 title: 'Phuket Thai Hua Museum: Travel Guide (4.0★)'
-description: The Thai Hua Museum sits inside a beautifully restored 1934 Sino-Portuguese mansion in Phuket Old Town, telling the story of the Baba (Peranakan) Chinese community through room after room of photographs, tin-mining tools, and family heirlooms. 4.0★ (1,126 reviews). What visitors say, hours, and tips.
+description: The Thai Hua Museum sits inside a beautifully restored Sino-Portuguese school building in Phuket Old Town, telling the story of the Baba (Peranakan) Chinese community through room after room of photographs, tin-mining tools, and family heirlooms. 4.0★ (1,126 reviews). What visitors say, hours, and tips.
 country: Thailand
 region: Phuket
 category: attraction
@@ -37,7 +37,7 @@ place:
 tags:
   - phuket
   - museum
-quickAnswer: The Thai Hua Museum sits inside a beautifully restored 1934 Sino-Portuguese mansion in Phuket Old Town, telling the story of the Baba (Peranakan) Chinese community through room after room of photographs, tin-mining tools, and family heirlooms. Give it 45–75 minutes, wear something you can slip off shoes in if you visit the tea room, and pair it with a walk down Thalang and Dibuk roads afterward. It's an easy, low-cost stop, best tackled mid-morning before the Old Town heat and crowds build.
+quickAnswer: The Thai Hua Museum sits inside a beautifully restored Sino-Portuguese school building in Phuket Old Town, telling the story of the Baba (Peranakan) Chinese community through room after room of photographs, tin-mining tools, and family heirlooms. Give it 45–75 minutes, wear something you can slip off shoes in if you visit the tea room, and pair it with a walk down Thalang and Dibuk roads afterward. It's an easy, low-cost stop, best tackled mid-morning before the Old Town heat and crowds build.
 faq:
   - q: How much time should I budget for the Thai Hua Museum?
     a: Plan for 45 to 75 minutes — enough to walk all the galleries around the courtyard and sit for a drink at the café without feeling rushed.
@@ -46,20 +46,20 @@ faq:
   - q: What's the best time of day to visit?
     a: Morning, an hour or two after opening, is best — Old Town heats up fast by midday and the museum's courtyard café is quieter earlier in the day.
   - q: Is the museum worth it if I'm not into history museums?
-    a: The building itself (a restored 1934 Sino-Portuguese mansion with a central airwell courtyard) is worth seeing even for visitors who skim the exhibits, and the on-site café makes it easy to enjoy without committing to a deep history lesson.
+    a: The building itself (a restored Sino-Portuguese school building with a central airwell courtyard) is worth seeing even for visitors who skim the exhibits, and the on-site café makes it easy to enjoy without committing to a deep history lesson.
   - q: What else is nearby I can combine with this visit?
     a: It's an easy walk to other Old Town landmarks like the Phuket Philatelic Museum, Shrine of Serene Light, and the colorful shophouse streets of Thalang, Dibuk, and Romanee, all part of the same Sino-Portuguese heritage district.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-01'
+updatedDate: '2027-01-02'
 ---
 ## Why the Thai Hua Museum matters
 
-Long before Phuket meant beach resorts, it meant tin. In the 19th century, waves of Hokkien and Teochew Chinese migrants arrived to work the mines, and their descendants built the shophouse-and-mansion architecture that still defines Old Phuket Town. The Thai Hua Museum, housed in a mansion built in 1934 as the Thai Hua School, is the place that explains all of this in one visit, not as a dry history lecture, but through the personal objects, photographs, and trades of the families who shaped the island.
+Long before Phuket meant beach resorts, it meant tin. In the 19th century, waves of Hokkien and Teochew Chinese migrants arrived to work the mines, and their descendants built the shophouse-and-mansion architecture that still defines Old Phuket Town. The Thai Hua Museum, housed in a building put up in 1934 as the Thai Hua School, is the place that explains all of this in one visit, not as a dry history lecture, but through the personal objects, photographs, and trades of the families who shaped the island.
 
 ## What the building itself tells you
 
-You feel the story before you read a single placard. The structure is classic Sino-Portuguese: thick masonry walls painted a soft ochre-yellow, deep-green shuttered windows, and an open central courtyard designed to pull air and light down through the middle of the house, a "chim chae" airwell you'll recognize if you've walked past any of the grander old shophouses on Thalang Road.
+You feel the story before you read a single placard. The structure is classic Sino-Portuguese: thick masonry walls painted a soft ochre-yellow, deep-green shuttered windows, and an open central courtyard designed to pull air and light down through the middle of the building, a "chim chae" airwell you'll recognize if you've walked past any of the grander old shophouses on Thalang Road.
 
 Ceiling fans turn slowly overhead in high-ceilinged rooms, and the tiled floors underfoot are original, worn smooth in patches by decades of foot traffic when this was still a working school.
 
@@ -71,7 +71,7 @@ One gallery is dedicated to Peranakan cuisine and customs, another to the langua
 
 ## The courtyard café
 
-At the center of the mansion is a small coffee shop that spills into the courtyard. A genuinely pleasant spot to sit under the airwell with an iced coffee or Thai tea before or after the galleries. It's shaded, quieter than the street outside, and a good place to flip through a guidebook or just let the mansion's stillness settle in before you head back into Old Town's bustle.
+At the center of the building is a small coffee shop that spills into the courtyard. A genuinely pleasant spot to sit under the airwell with an iced coffee or Thai tea before or after the galleries. It's shaded, quieter than the street outside, and a good place to flip through a guidebook or just let the building's stillness settle in before you head back into Old Town's bustle.
 
 ## Getting there and timing your visit
 

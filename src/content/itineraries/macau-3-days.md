@@ -40,7 +40,7 @@ itinerary:
           transit: false
       - slug: barra-lilau-square
         slot: afternoon
-        why: Walk downhill from the chapel and you'll reach a little square built around the old Lilau spring. Spend half an hour here before heading next door to Mandarin's House.
+        why: Walk downhill from the chapel and you'll reach a little square named after the old Lilau spring. Spend half an hour here before heading next door to Mandarin's House.
         dwellMin: 30
         walkToNext:
           km: 0

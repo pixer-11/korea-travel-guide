@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bremen-bremen-cathedral
-srcHash: '0513956a188d'
+srcHash: '291ae233d3cb'
 title: 'Catedral de Bremen: guía de viaje (4.7★)'
 description: La catedral de Bremen (St. Petri Dom) se alza en la Plaza del Mercado (Marktplatz) del casco antiguo, junto al Ayuntamiento y la estatua de Roland, a dos minutos a pie de la parada de tranvía Domsheide. Con 4.7★ (4,121 reseñas), le contamos qué opinan los visitantes, sus horarios y algunos consejos.
 quickAnswer: En pleno casco antiguo de Bremen, la catedral (St. Petri Dom) ocupa un lado de la Plaza del Mercado (Marktplatz), junto al Ayuntamiento y la estatua de Roland. Desde la parada de tranvía Domsheide se llega caminando en dos minutos. Para recorrer la nave, las criptas románicas, el museo catedralicio, las momias del Bleikeller y la torre sur, reserve entre una y dos horas. Tanto el Bleikeller como la torre cierran en invierno. Abre de lunes a sábado de 10am–5pm, y los domingos de 11:30am–5pm, una vez terminado el culto matinal.
@@ -18,7 +18,7 @@ faq:
     a: Para ver la nave, las criptas, el museo, el Bleikeller y la torre calcule entre 1–2 horas; si solo visita la nave, bastan unos 30 minutos. En la misma plaza se encuentran el Ayuntamiento, la estatua de Roland y la escultura de los Músicos de Bremen. La Böttcherstraße y el barrio del Schnoor quedan a pocos minutos a pie.
 ---
 
-Sobre el extremo oriental de la Plaza del Mercado (Marktplatz) de Bremen se elevan dos torres de ladrillo oscuro rematadas por agujas de cobre verde. La torre norte conserva parte de su estructura medieval. La primera iglesia se fundó en 789 y la construcción de la actual catedral comenzó tras el incendio de 1041. Entre 1888 y 1893 se reconstruyeron por completo la torre sur y parte de la torre norte, tras siglos de incendios y derrumbes.
+Sobre el extremo oriental de la Plaza del Mercado (Marktplatz) de Bremen se elevan dos altas torres rematadas por agujas de cobre verde. La torre norte conserva parte de su estructura medieval. La primera iglesia se fundó en 789 y la construcción de la actual catedral comenzó tras el incendio de 1041. Entre 1888 y 1893 se reconstruyeron por completo la torre sur y parte de la torre norte, tras siglos de incendios y derrumbes.
 
 Precisamente esa mezcla es lo que justifica la visita. En un solo edificio conviven criptas románicas, una nave gótica, cantería decimonónica y un sótano con cuerpos momificados. Y, por si fuera poco, se puede subir a la torre para contemplar a sus pies todo el casco antiguo.
 

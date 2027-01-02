@@ -54,7 +54,7 @@ faq:
     a: Combine it with the Irtysh embankment, the Annunciation Cathedral, the Mashkhur Zhusup Mosque and the Chekhov Drama Theatre, all in central Pavlodar.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2027-01-02'
 ---
 
 ## A province in a few rooms
@@ -67,7 +67,7 @@ This is a quieter find. It has few tour groups and no queue at the ticket desk. 
 
 ## What the halls cover
 
-A regional *krayevedchesky* museum in Kazakhstan tries to tell everything about one place, and this one follows that pattern. Its nine permanent halls take you through broad themes rather than a single collection:
+A regional *krayevedchesky* museum in Kazakhstan tries to tell everything about one place, and this one follows that pattern. Its permanent halls take you through broad themes rather than a single collection:
 
 - **Deep time:** the Irtysh banks around Pavlodar hold Gusiny Perelet, a well-known fossil site of ancient steppe animals, including the three-toed horse *Hipparion*.
 - **Archaeology:** traces of the Bronze Age and nomadic peoples who crossed this steppe.

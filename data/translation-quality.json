@@ -2282,7 +2282,7 @@
   "at": "2026-12-28T07:41:24.773Z"
  },
  "es/fujairah-fujairah-fort": {
-  "hash": "b13609799852",
+  "hash": "7543a3edc887",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -2576,7 +2576,7 @@
   "at": "2026-12-27T03:14:35.601Z"
  },
  "es/gyeongju-hwangnidan-gil": {
-  "hash": "21c7362da809",
+  "hash": "4fd9433ad817",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -2625,7 +2625,7 @@
   "at": "2026-08-29T15:21:23.930Z"
  },
  "es/ha-long-bay-sung-sot-cave": {
-  "hash": "d2cc9166ed17",
+  "hash": "990cec635dc5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -4445,7 +4445,7 @@
   "at": "2026-08-15T03:28:13.114Z"
  },
  "es/marseille-port-antique": {
-  "hash": "17c1a6ee8e83",
+  "hash": "2849fd6869b5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -4641,7 +4641,7 @@
   "at": "2026-08-15T08:45:53.099Z"
  },
  "es/mumbai-leopold-cafe": {
-  "hash": "e27164967b99",
+  "hash": "ee479f71eba8",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -4655,7 +4655,7 @@
   "at": "2026-08-20T08:26:28.125Z"
  },
  "es/nagoya-atsuta-horaiken-honten": {
-  "hash": "5dedbd4ddb82",
+  "hash": "a15e2f49ae20",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -4865,7 +4865,7 @@
   "at": "2026-08-15T10:39:32.568Z"
  },
  "es/new-orleans-napoleon-house": {
-  "hash": "4cb666ab0f30",
+  "hash": "d198de3bfb15",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -5908,7 +5908,7 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "es/san-sebastian-haizearen-orrazia": {
-  "hash": "d443d0c99033",
+  "hash": "75bd3d2cd8eb",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -6447,7 +6447,7 @@
   "at": "2026-08-15T03:36:12.911Z"
  },
  "es/singapore-cloud-forest": {
-  "hash": "c1118447bdd0",
+  "hash": "acd433e7bb16",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -6587,7 +6587,7 @@
   "at": "2026-08-15T03:36:54.967Z"
  },
  "es/sun-moon-lake-year-of-steps-at-wenwu-temple": {
-  "hash": "c5272ae37780",
+  "hash": "9ffe5129f6ab",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -6664,7 +6664,7 @@
   "at": "2026-08-15T03:36:58.239Z"
  },
  "es/suzhou-classical-gardens-of-suzhou": {
-  "hash": "8bb60b43fc3b",
+  "hash": "6f7355c1df02",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -7273,7 +7273,7 @@
   "at": "2026-08-15T03:39:59.614Z"
  },
  "es/xian-emperor-qinshihuang-s-mausoleum-site-museum": {
-  "hash": "aaa1f8b42035",
+  "hash": "c20ca793495b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -9548,7 +9548,7 @@
   "at": "2026-12-28T07:41:24.773Z"
  },
  "ja/fujairah-fujairah-fort": {
-  "hash": "e96ebff9deb2",
+  "hash": "b3cbed40fdb9",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -9821,7 +9821,7 @@
   "at": "2026-12-27T03:14:35.601Z"
  },
  "ja/gyeongju-hwangnidan-gil": {
-  "hash": "cef86e138171",
+  "hash": "1ee59027f7c0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -9870,7 +9870,7 @@
   "at": "2026-08-29T15:21:35.019Z"
  },
  "ja/ha-long-bay-sung-sot-cave": {
-  "hash": "ff5076d287bb",
+  "hash": "b9dc74f9bd56",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -11620,7 +11620,7 @@
   "at": "2026-08-15T06:28:07.265Z"
  },
  "ja/marseille-port-antique": {
-  "hash": "50971542caef",
+  "hash": "c73ccec0067b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -11816,7 +11816,7 @@
   "at": "2026-12-27T20:22:30.269Z"
  },
  "ja/nagoya-atsuta-horaiken-honten": {
-  "hash": "654c8e8a9a02",
+  "hash": "18f2352d802a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -12012,7 +12012,7 @@
   "at": "2026-08-15T03:02:05.917Z"
  },
  "ja/new-orleans-napoleon-house": {
-  "hash": "79751a1baf5d",
+  "hash": "c891e8b3bd5c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -13020,7 +13020,7 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "ja/san-sebastian-haizearen-orrazia": {
-  "hash": "69c53f015ed6",
+  "hash": "8f721a4a0e44",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -13531,7 +13531,7 @@
   "at": "2026-08-15T03:08:46.139Z"
  },
  "ja/singapore-cloud-forest": {
-  "hash": "b8decd72b320",
+  "hash": "05a1de19d5b3",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -13657,7 +13657,7 @@
   "at": "2026-08-15T03:09:34.381Z"
  },
  "ja/sun-moon-lake-year-of-steps-at-wenwu-temple": {
-  "hash": "5de8d049ab36",
+  "hash": "84e8d1bf3944",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -13734,7 +13734,7 @@
   "at": "2026-08-15T03:09:45.383Z"
  },
  "ja/suzhou-classical-gardens-of-suzhou": {
-  "hash": "5805503afa0c",
+  "hash": "cffb814575ca",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -14294,7 +14294,7 @@
   "at": "2026-08-15T06:32:36.264Z"
  },
  "ja/xian-emperor-qinshihuang-s-mausoleum-site-museum": {
-  "hash": "7deb117f1360",
+  "hash": "ae513380998e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -16065,7 +16065,7 @@
   "at": "2026-09-21T08:01:49.047Z"
  },
  "ko/cappadocia-pigeon-valley": {
-  "hash": "a4978733ce4f",
+  "hash": "c5f1cefca820",
   "score": 1,
   "registerBreak": false,
   "worst": "여름철에는 오전 9시 이전이나 일몰 전 두 시간이 한낮의 더위와 일출 열기구를 보기 위해 전망대에 몰리는 인파를 모두 피할 수 있는 최적의",
@@ -16898,7 +16898,7 @@
   "at": "2026-12-28T07:41:24.773Z"
  },
  "ko/fujairah-fujairah-fort": {
-  "hash": "e46f1ef7fa35",
+  "hash": "843f8a55e330",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -17108,7 +17108,7 @@
   "at": "2026-12-27T03:14:35.601Z"
  },
  "ko/gyeongju-hwangnidan-gil": {
-  "hash": "927cdbd925b9",
+  "hash": "d44bc414c374",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -17143,7 +17143,7 @@
   "at": "2026-10-12T07:11:38.913Z"
  },
  "ko/ha-long-bay-sung-sot-cave": {
-  "hash": "269c5980ce96",
+  "hash": "3edbb31ed735",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -18732,7 +18732,7 @@
   "at": "2026-08-15T02:26:22.786Z"
  },
  "ko/marseille-port-antique": {
-  "hash": "d0daecc89ee6",
+  "hash": "50d2b3692d0f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -18928,14 +18928,14 @@
   "at": "2026-08-15T10:32:57.623Z"
  },
  "ko/mumbai-leopold-cafe": {
-  "hash": "19a4d42a3ac2",
+  "hash": "e769ff3c2403",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T20:22:30.269Z"
  },
  "ko/nagoya-atsuta-horaiken-honten": {
-  "hash": "61f69ce39c02",
+  "hash": "4df82c4cf556",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -19159,7 +19159,7 @@
   "at": "2026-08-15T02:28:44.040Z"
  },
  "ko/new-orleans-napoleon-house": {
-  "hash": "0dc49c3907c2",
+  "hash": "db90ae9df21e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -20160,7 +20160,7 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "ko/san-sebastian-haizearen-orrazia": {
-  "hash": "f81ffe98ecdc",
+  "hash": "58d5329389bb",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -20650,7 +20650,7 @@
   "at": "2026-08-15T02:37:29.825Z"
  },
  "ko/singapore-cloud-forest": {
-  "hash": "1923a0a8511e",
+  "hash": "277d64e46fd2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -20769,7 +20769,7 @@
   "at": "2026-08-15T02:38:08.013Z"
  },
  "ko/sun-moon-lake-year-of-steps-at-wenwu-temple": {
-  "hash": "cfbd3a1cf594",
+  "hash": "9e955d455800",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -20846,7 +20846,7 @@
   "at": "2026-08-15T02:38:41.647Z"
  },
  "ko/suzhou-classical-gardens-of-suzhou": {
-  "hash": "d5fe4ccf9be5",
+  "hash": "3a9bbf34180e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -21427,7 +21427,7 @@
   "at": "2026-08-15T02:42:39.357Z"
  },
  "ko/xian-emperor-qinshihuang-s-mausoleum-site-museum": {
-  "hash": "0acdcabe228d",
+  "hash": "9af203526263",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -23520,7 +23520,7 @@
   "at": "2026-12-28T07:41:24.773Z"
  },
  "zh/fujairah-fujairah-fort": {
-  "hash": "171a3e9ec86b",
+  "hash": "923068ae2b66",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -23786,7 +23786,7 @@
   "at": "2026-12-27T03:14:35.601Z"
  },
  "zh/gyeongju-hwangnidan-gil": {
-  "hash": "c6c159004c7e",
+  "hash": "fe10cbf406a6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -23828,7 +23828,7 @@
   "at": "2026-08-29T15:22:51.477Z"
  },
  "zh/ha-long-bay-sung-sot-cave": {
-  "hash": "8b25f00dc8fc",
+  "hash": "52beaa5a70eb",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25522,7 +25522,7 @@
   "at": "2026-08-15T04:03:41.624Z"
  },
  "zh/marseille-port-antique": {
-  "hash": "5b3c095320b9",
+  "hash": "e666734c2bf4",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -25725,7 +25725,7 @@
   "at": "2026-12-27T09:08:19.226Z"
  },
  "zh/nagoya-atsuta-horaiken-honten": {
-  "hash": "fa7ccff810c9",
+  "hash": "c4b2b4f213a0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -26894,7 +26894,7 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "zh/san-sebastian-haizearen-orrazia": {
-  "hash": "0f41add02c8d",
+  "hash": "37baf2870433",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -27405,7 +27405,7 @@
   "at": "2026-08-15T04:14:24.500Z"
  },
  "zh/singapore-cloud-forest": {
-  "hash": "95971db1be8c",
+  "hash": "b5094ea29a78",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -27503,7 +27503,7 @@
   "at": "2026-08-15T10:53:58.642Z"
  },
  "zh/sun-moon-lake-year-of-steps-at-wenwu-temple": {
-  "hash": "7392dbd1359d",
+  "hash": "1e2d228b1f0e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -27580,7 +27580,7 @@
   "at": "2026-08-15T04:15:39.794Z"
  },
  "zh/suzhou-classical-gardens-of-suzhou": {
-  "hash": "7389a5f28fc0",
+  "hash": "f1209c495262",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -28147,7 +28147,7 @@
   "at": "2026-08-15T07:07:45.593Z"
  },
  "zh/xian-emperor-qinshihuang-s-mausoleum-site-museum": {
-  "hash": "79e80709e905",
+  "hash": "fcc826bbf3ca",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -34006,7 +34006,7 @@
   "at": "2026-10-12T12:40:26.691Z"
  },
  "ko/johor-bahru-tan-hiok-nee": {
-  "hash": "c5f202a24dfd",
+  "hash": "a3675bec5c3e",
   "score": 1,
   "registerBreak": false,
   "worst": "거리 이름에 이미 역사가 담겨 있습니다.",
@@ -34237,7 +34237,7 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/kaohsiung-kaohsiung-city-temple-of-confucius": {
-  "hash": "1f822352b08f",
+  "hash": "f6c94997350d",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -36897,7 +36897,7 @@
   "at": "2026-10-28T08:26:16.471Z"
  },
  "ko/akhaltsikhe-the-akhaltsikhe-synagogue": {
-  "hash": "378cab087df3",
+  "hash": "692d80f39112",
   "score": 1,
   "registerBreak": false,
   "worst": "이 건물이 지닌 의미는 한때 그 주변에 있던 것들에서 나옵니다.",
@@ -43540,7 +43540,7 @@
   "at": "2026-12-27T09:57:11.674Z"
  },
  "es/monza-parrocchia-di-s-giovanni-battista-duomo-di-monza": {
-  "hash": "e1f3e72a9505",
+  "hash": "8b92ab573e27",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -43554,7 +43554,7 @@
   "at": "2026-12-27T09:57:11.674Z"
  },
  "ja/monza-parrocchia-di-s-giovanni-battista-duomo-di-monza": {
-  "hash": "29ba441bf59d",
+  "hash": "ee09158206a5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -43568,7 +43568,7 @@
   "at": "2026-12-27T09:57:11.674Z"
  },
  "ko/monza-parrocchia-di-s-giovanni-battista-duomo-di-monza": {
-  "hash": "6f061dbeda59",
+  "hash": "34543b3570b6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -43582,7 +43582,7 @@
   "at": "2026-12-27T09:57:11.674Z"
  },
  "zh/monza-parrocchia-di-s-giovanni-battista-duomo-di-monza": {
-  "hash": "393ae6f796a6",
+  "hash": "612d938cd5ee",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -44002,7 +44002,7 @@
   "at": "2026-12-22T07:33:01.082Z"
  },
  "es/new-delhi-lodhi-garden": {
-  "hash": "cccb819f4e4b",
+  "hash": "5229e3ee1435",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -44016,7 +44016,7 @@
   "at": "2026-12-22T07:33:11.178Z"
  },
  "ja/new-delhi-lodhi-garden": {
-  "hash": "eb3c3a1a330b",
+  "hash": "ad4d711ef463",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -44030,7 +44030,7 @@
   "at": "2026-12-22T07:33:13.184Z"
  },
  "ko/new-delhi-lodhi-garden": {
-  "hash": "34f6cc5d712f",
+  "hash": "bc6bd156978e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -44450,7 +44450,7 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/new-orleans-napoleon-house": {
-  "hash": "4d46afaf803c",
+  "hash": "9eba9faa5d64",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -48741,28 +48741,28 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/munich-english-garden": {
-  "hash": "5725732a0e67",
+  "hash": "0336b0ebf8d9",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/munich-english-garden": {
-  "hash": "a8991039e6ce",
+  "hash": "8e3d4fb4b49a",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/munich-english-garden": {
-  "hash": "1132f0809ca9",
+  "hash": "97d0e355065c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/munich-english-garden": {
-  "hash": "63b2ef798941",
+  "hash": "9791290075b5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -49322,21 +49322,21 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/taichung-taichung-lecheng-temple": {
-  "hash": "9ef352339f5e",
+  "hash": "c9b1867293b5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/taichung-taichung-lecheng-temple": {
-  "hash": "39b0f10d5604",
+  "hash": "30d64434541e",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/taichung-taichung-lecheng-temple": {
-  "hash": "9681b20dffc5",
+  "hash": "226356d0a5d7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -49406,28 +49406,28 @@
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ko/tiong-bahru-hortpark": {
-  "hash": "0058b6667f9e",
+  "hash": "b0fe91efa9a0",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "ja/tiong-bahru-hortpark": {
-  "hash": "abc5bbf8681d",
+  "hash": "16dd01153a9b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "es/tiong-bahru-hortpark": {
-  "hash": "5728d83e98e3",
+  "hash": "c354ab0bf05c",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T08:59:22.967Z"
  },
  "zh/tiong-bahru-hortpark": {
-  "hash": "760cc5ba0ab3",
+  "hash": "26b8d9c25b7b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -53410,42 +53410,42 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/kobe-kobe-nunobiki-herb-gardens-ropeway": {
-  "hash": "bf0ed7291a10",
+  "hash": "cd647ba44976",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:37:53.144Z"
  },
  "ja/kobe-kobe-nunobiki-herb-gardens-ropeway": {
-  "hash": "45452a8df04e",
+  "hash": "b3bc86f9a614",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:37:53.144Z"
  },
  "es/kobe-kobe-nunobiki-herb-gardens-ropeway": {
-  "hash": "98334f36253f",
+  "hash": "99e5f85f7dff",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:37:53.144Z"
  },
  "zh/kobe-kobe-nunobiki-herb-gardens-ropeway": {
-  "hash": "9268bc37b0c2",
+  "hash": "60c1b5acb857",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T05:37:53.144Z"
  },
  "ko/kvareli-gremi-s-archangels-complex": {
-  "hash": "0ff665d21ae4",
+  "hash": "3011fd09fce3",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/kvareli-gremi-s-archangels-complex": {
-  "hash": "57c4a01024f0",
+  "hash": "18bf285ae1ab",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -53459,7 +53459,7 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/kvareli-gremi-s-archangels-complex": {
-  "hash": "b42a8c8245e8",
+  "hash": "9a7a3f6120e8",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -53585,28 +53585,28 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/nantes-douves-du-chateau": {
-  "hash": "a40e6ada49f0",
+  "hash": "a8d72fc139a2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/nantes-douves-du-chateau": {
-  "hash": "c28205025851",
+  "hash": "8349752955e6",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:00:47.783Z"
  },
  "es/nantes-douves-du-chateau": {
-  "hash": "6861f4b4121e",
+  "hash": "0a7e00566b96",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/nantes-douves-du-chateau": {
-  "hash": "e51a7188371f",
+  "hash": "389f0a255a6f",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -54131,28 +54131,28 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ko/taupo-orakei-korako-geothermal-park-cave": {
-  "hash": "0eee9f19d337",
+  "hash": "1680ce1e5569",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/taupo-orakei-korako-geothermal-park-cave": {
-  "hash": "e4997d83e712",
+  "hash": "14b6c6904398",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:00:47.783Z"
  },
  "es/taupo-orakei-korako-geothermal-park-cave": {
-  "hash": "e4cf35ec1397",
+  "hash": "83e7b329d9b7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T17:00:47.783Z"
  },
  "zh/taupo-orakei-korako-geothermal-park-cave": {
-  "hash": "697d21a83dc4",
+  "hash": "3c7ac8942915",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -55867,28 +55867,28 @@
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ko/toronto-the-distillery-historic-district": {
-  "hash": "758a4f94ea8d",
+  "hash": "27cd2247d310",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "ja/toronto-the-distillery-historic-district": {
-  "hash": "b76223f8f6c4",
+  "hash": "a76c0aa09358",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "es/toronto-the-distillery-historic-district": {
-  "hash": "e89b9c2d2c88",
+  "hash": "4472d58681ed",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T19:16:13.174Z"
  },
  "zh/toronto-the-distillery-historic-district": {
-  "hash": "a7c07e53523a",
+  "hash": "aa0a26d0d2f3",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -59087,28 +59087,28 @@
   "at": "2026-12-28T07:41:24.773Z"
  },
  "ko/harbin-taiyangdao-park": {
-  "hash": "5d5d29f5d784",
+  "hash": "e3ac40b46d81",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:41:24.773Z"
  },
  "ja/harbin-taiyangdao-park": {
-  "hash": "22e520a2099e",
+  "hash": "e7ab3048dea3",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:41:24.773Z"
  },
  "es/harbin-taiyangdao-park": {
-  "hash": "e0f9d8d168f3",
+  "hash": "f75a7593b728",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:41:24.773Z"
  },
  "zh/harbin-taiyangdao-park": {
-  "hash": "6c3a7d169185",
+  "hash": "ff191466efcf",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -59136,21 +59136,21 @@
   "at": "2026-12-28T07:26:55.270Z"
  },
  "ja/kaohsiung-kaohsiung-city-temple-of-confucius": {
-  "hash": "1013585ebab7",
+  "hash": "eacbe660dc97",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:26:55.270Z"
  },
  "es/kaohsiung-kaohsiung-city-temple-of-confucius": {
-  "hash": "835bf1db7e0a",
+  "hash": "235449975935",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-28T07:26:55.270Z"
  },
  "zh/kaohsiung-kaohsiung-city-temple-of-confucius": {
-  "hash": "21253fd3018b",
+  "hash": "6f5ae3dd252b",
   "score": 1,
   "registerBreak": false,
   "worst": "",

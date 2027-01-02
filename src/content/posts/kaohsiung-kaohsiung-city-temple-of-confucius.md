@@ -61,13 +61,7 @@ place:
 tags:
   - kaohsiung
   - historic site
-quickAnswer: >-
-  The Kaohsiung City Temple of Confucius sits beside Lotus Lake in Zuoying
-  District, open Tuesday to Sunday 9am–5pm and closed Mondays. Plan on 45–60
-  minutes to walk the courtyards, bronze reliefs, and Ming-style rooflines, then
-  combine it with the Dragon and Tiger Pagodas a short walk around the lake.
-  Weekends run busy all day (9am–5pm), so a weekday morning is your best bet for
-  a quieter visit.
+quickAnswer: The Kaohsiung City Temple of Confucius sits beside Lotus Lake in Zuoying District, open Tuesday to Sunday 9am–5pm and closed Mondays. Plan on 45–60 minutes to walk the courtyards, bronze reliefs, and Song-style rooflines, then combine it with the Dragon and Tiger Pagodas a short walk around the lake. Weekends run busy all day (9am–5pm), so a weekday morning is your best bet for a quieter visit.
 faq:
   - q: What are the opening hours?
     a: >-
@@ -94,7 +88,7 @@ faq:
       easy combined half-day loop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go

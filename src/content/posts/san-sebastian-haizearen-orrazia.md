@@ -56,7 +56,7 @@ place:
 tags:
   - san sebastian
   - hidden gem
-quickAnswer: 'Haizearen Orrazia ("The Comb of the Wind") sits at the far western end of Ondarreta beach, where the promenade dead-ends into the rocks below Monte Igueldo. It''s free, unstaffed, and open all day and night, so the real trick is timing: go before 9am to have the iron claws and the crashing surf mostly to yourself, since midday, early evenings and weekends draw the heaviest crowds. Budget 20–30 minutes there, more if you walk the full length of La Concha and Ondarreta to reach it.'
+quickAnswer: 'Haizearen Orrazia ("The Comb of the Wind") sits at the far western end of Ondarreta beach, where the promenade dead-ends into the rocks below Monte Igueldo. It''s free, unstaffed, and open all day and night, so the real trick is timing: go before 9am to have the steel claws and the crashing surf mostly to yourself, since midday, early evenings and weekends draw the heaviest crowds. Budget 20–30 minutes there, more if you walk the full length of La Concha and Ondarreta to reach it.'
 faq:
   - q: How do I get to Haizearen Orrazia (Comb of the Wind)?
     a: Walk the seafront promenade from La Concha/Ondarreta beach (about 30–40 minutes from the Old Town), or take a bus running toward Ondarreta/Igueldo, which drops you a few minutes' walk away. It sits right at the base of the Monte Igueldo funicular.
@@ -69,14 +69,14 @@ faq:
   - q: What's nearby worth combining with the visit?
     a: Ondarreta beach, the Miramar Palace gardens, and the Monte Igueldo funicular and viewpoint are all within a 10-minute walk.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-You feel the change before you see it. Walking west along Ondarreta, the manicured promenade (joggers, prams, ice-cream cones) starts to thin out, the buildings give way to bare cliff, and the wind, funneled between Monte Igueldo and the open Atlantic, suddenly has real weight behind it. That's the point. Eduardo Chillida placed his three rust-red iron claws exactly where the sea narrows and the swell piles up against the rocks, so the sculptures don't just sit in the landscape, they seem to be wrestling with it.
+You feel the change before you see it. Walking west along Ondarreta, the manicured promenade (joggers, prams, ice-cream cones) starts to thin out, the buildings give way to bare cliff, and the wind, funneled between Monte Igueldo and the open Atlantic, suddenly has real weight behind it. That's the point. Eduardo Chillida placed his three rust-red steel claws exactly where the sea narrows and the swell piles up against the rocks, so the sculptures don't just sit in the landscape, they seem to be wrestling with it.
 
-Two are anchored just offshore, half-submerged, and one is bolted into the paved lookout itself. On a rough day, spray comes right up over the railing and soaks the metal dark.
+All three are fixed into natural rocks at the edge of the sea, just beyond the paved lookout. On a rough day, spray comes right up over the railing and soaks the metal dark.
 
 Chillida, San Sebastián's most famous sculptor, finished the piece in 1977 after roughly a decade of planning with an engineer to make sure the forms could survive the Atlantic. It's since become one of the most photographed things in the city, genuinely one of the most-visited and most-reviewed sights in San Sebastián, so don't expect to have it to yourself in high season.
 
@@ -88,13 +88,13 @@ If you'd rather not walk both ways, city buses running along the seafront (lines
 
 ## What you'll actually see
 
-Up close, the claw-like forms are bigger and rougher than photos suggest, thick, riveted iron plates, pitted and streaked with rust, deliberately left to weather rather than polished. The two seaward pieces sit on rock outcrops and are partly swallowed by waves at high tide; the third, set into the stone plaza, has become an informal bench and photo perch.
+Up close, the claw-like forms are bigger and rougher than photos suggest, thick steel, pitted and streaked with rust, deliberately left to weather rather than polished. In the paving beside them are blow-holes, and when a swell runs the sea pushes air and water up through them.
 
-There's no ticket booth, no signage beyond a small plaque, no gift shop, just the paved lookout, a curved stone wall that doubles as seating, and the open Atlantic stretching to the horizon. Low winter light or an incoming storm suits the piece far better than a flat blue-sky noon; the drama Chillida built into the ironwork needs weather to read properly.
+There's no ticket booth, no signage beyond a small plaque, no gift shop, just the paved lookout, a curved stone wall that doubles as seating, and the open Atlantic stretching to the horizon. Low winter light or an incoming storm suits the piece far better than a flat blue-sky noon; the drama Chillida built into the steel needs weather to read properly.
 
 ## When to go
 
-Because it's an open-air public sculpture with no gate, it's accessible 24 hours a day, every day of the week. There's genuinely no wrong hour by the rules, only a wrong hour by the crowds. Sunrise is the calmest and most photogenic time, with soft raking light on the rust-colored iron and far fewer people in your shot. The light before sunset is just as good, but you share it with the evening walkers.
+Because it's an open-air public sculpture with no gate, it's accessible 24 hours a day, every day of the week. There's genuinely no wrong hour by the rules, only a wrong hour by the crowds. Sunrise is the calmest and most photogenic time, with soft raking light on the rust-colored steel and far fewer people in your shot. The light before sunset is just as good, but you share it with the evening walkers.
 
 Midday in summer, especially weekends, brings tour groups walking the promenade from La Concha, so the little viewing plaza can feel genuinely packed. Storm season (autumn through winter) is when the sculpture earns its reputation, with waves breaking dramatically over the rocks, just stay behind the railings, as the swell here is stronger than it looks.
 

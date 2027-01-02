@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: naples-mercato-pignasecca
-srcHash: 'd504e1ec8450'
+srcHash: '3f8d5433a36a'
 title: 'Mercato Pignasecca: guía de viaje de Nápoles (4,4★)'
-description: 'El Mercato Pignasecca es el mercado al aire libre más antiguo de Nápoles, encajado entre los Quartieri Spagnoli y Via Toledo, en la zona de Montesanto. 4,4★ (350 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: El Mercato Pignasecca es el mercado al aire libre más antiguo de Nápoles, encajado entre los Quartieri Spagnoli y Via Toledo, en la zona de Montesanto. Se trata de un mercado de barrio pensado para el día a día de los vecinos, no una parada turística, así que conviene ir por la mañana, cuando los puestos están más llenos y el pescado más fresco. Calcule media hora para recorrerlo, más si se detiene a comer en alguno de los puestos de fritura del camino.
+description: 'El Mercato Pignasecca es uno de los mercados al aire libre más antiguos de Nápoles, encajado entre los Quartieri Spagnoli y Via Toledo, en la zona de Montesanto. 4,4★ (350 reseñas): qué dicen los visitantes, horarios y consejos.'
+quickAnswer: El Mercato Pignasecca es uno de los mercados al aire libre más antiguos de Nápoles, encajado entre los Quartieri Spagnoli y Via Toledo, en la zona de Montesanto. Se trata de un mercado de barrio pensado para el día a día de los vecinos, no una parada turística, así que conviene ir por la mañana, cuando los puestos están más llenos y el pescado más fresco. Calcule media hora para recorrerlo, más si se detiene a comer en alguno de los puestos de fritura del camino.
 faq:
   - q: ¿Dónde está exactamente el Mercato Pignasecca?
     a: Se encuentra en Piazza Pignasecca, 3, en el distrito de Montesanto, en Nápoles, entre Via Toledo y los Quartieri Spagnoli.
@@ -20,7 +20,7 @@ faq:
 
 Nápoles tiene tres grandes mercados históricos, y Pignasecca es el que queda más cerca del centro, encajado entre las calles que separan Via Toledo de los Quartieri Spagnoli. A diferencia del tramo de Via Toledo dedicado a los souvenirs, a apenas dos minutos de distancia, aquí es donde los vecinos de Montesanto compran de verdad lo que van a cenar.
 
-El nombre significa "palo seco" o "reseco", y una explicación popular lo relaciona con un árbol que existió en el lugar y que terminó secándose, aunque nadie ha podido demostrarlo con certeza. Sea cual sea su origen, el mercado funciona en este mismo terreno al menos desde el siglo XVII, lo que lo convierte en el más antiguo de los mercados al aire libre de Nápoles.
+Una explicación popular relaciona el nombre con un pino solitario (*pigna* en napolitano) que se alzaba en el lugar y se secó, aunque nadie ha podido demostrarlo con certeza. Sea cual sea su origen, este es uno de los mercados más antiguos de Nápoles.
 
 ## La disposición: primero la plaza, luego los callejones
 

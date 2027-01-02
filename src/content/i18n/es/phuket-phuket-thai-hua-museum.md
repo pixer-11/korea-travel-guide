@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: phuket-phuket-thai-hua-museum
-srcHash: '235cb00b6627'
+srcHash: 'd61453b24db0'
 title: 'Museo Thai Hua de Phuket: Guía de viaje (4.0★)'
-description: 'El Museo Thai Hua se encuentra en una mansión sino-portuguesa de 1934 bellamente restaurada en el Casco Antiguo de Phuket (Phuket Old Town), y cuenta la historia de la comunidad china baba (peranakan) a través de sala tras sala de fotografías, herramientas de la minería del estaño y objetos familiares. 4.0★ (1.126 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo Thai Hua se encuentra en una mansión sino-portuguesa de 1934 bellamente restaurada en el Casco Antiguo de Phuket (Phuket Old Town), y cuenta la historia de la comunidad china baba (peranakan) a través de sala tras sala de fotografías, herramientas de la minería del estaño y objetos familiares. Dedícale entre 45 y 75 minutos, lleva algo fácil de quitar si visitas la sala de té, ya que tendrás que descalzarte, y combínalo con un paseo por las calles Thalang y Dibuk después. Es una parada sencilla y económica, ideal para media mañana, antes de que aprieten el calor y las multitudes en el Casco Antiguo.
+description: 'El Museo Thai Hua se encuentra en un edificio escolar sino-portugués bellamente restaurado en el Casco Antiguo de Phuket (Phuket Old Town), y cuenta la historia de la comunidad china baba (peranakan) a través de sala tras sala de fotografías, herramientas de la minería del estaño y objetos familiares. 4.0★ (1.126 reseñas): qué dicen los visitantes, horarios y consejos.'
+quickAnswer: El Museo Thai Hua se encuentra en un edificio escolar sino-portugués bellamente restaurado en el Casco Antiguo de Phuket (Phuket Old Town), y cuenta la historia de la comunidad china baba (peranakan) a través de sala tras sala de fotografías, herramientas de la minería del estaño y objetos familiares. Dedícale entre 45 y 75 minutos, lleva algo fácil de quitar si visitas la sala de té, ya que tendrás que descalzarte, y combínalo con un paseo por las calles Thalang y Dibuk después. Es una parada sencilla y económica, ideal para media mañana, antes de que aprieten el calor y las multitudes en el Casco Antiguo.
 faq:
   - q: ¿Cuánto tiempo debo reservar para el Museo Thai Hua?
     a: 'Calcula entre 45 y 75 minutos: suficiente para recorrer todas las salas alrededor del patio y sentarte a tomar algo en el café sin sentirte apurado.'
@@ -13,18 +13,18 @@ faq:
   - q: ¿Cuál es el mejor momento del día para visitarlo?
     a: 'La mañana, una o dos horas después de la apertura, es lo mejor: el Casco Antiguo se calienta rápido hacia el mediodía y el café del patio del museo está más tranquilo temprano en el día.'
   - q: ¿Vale la pena el museo si no me interesan los museos de historia?
-    a: El edificio en sí (una mansión sino-portuguesa restaurada de 1934 con un patio central tipo pozo de aire) merece la pena verlo incluso para quienes solo echan un vistazo rápido a las exhibiciones, y la cafetería del lugar hace que sea fácil disfrutarlo sin comprometerse a una lección profunda de historia.
+    a: El edificio en sí (una antigua escuela sino-portuguesa restaurada, con un patio central tipo pozo de aire) merece la pena verlo incluso para quienes solo echan un vistazo rápido a las exhibiciones, y la cafetería del lugar hace que sea fácil disfrutarlo sin comprometerse a una lección profunda de historia.
   - q: ¿Qué más hay cerca que pueda combinar con esta visita?
     a: Se puede caminar fácilmente hasta otros lugares emblemáticos del Casco Antiguo, como el Museo Filatélico de Phuket (Phuket Philatelic Museum), el Santuario de la Luz Serena (Shrine of Serene Light) y las coloridas calles de casas-tienda de Thalang, Dibuk y Romanee, todas parte del mismo distrito patrimonial sino-portugués.
 ---
 
 ## Por qué importa el Museo Thai Hua
 
-Mucho antes de que Phuket significara resorts de playa, significaba estaño. En el siglo XIX, oleadas de inmigrantes chinos hokkien y teochew llegaron para trabajar en las minas, y sus descendientes construyeron la arquitectura de casas-tienda (shophouses) y mansiones que todavía define el Casco Antiguo de Phuket (Old Phuket Town). El Museo Thai Hua, instalado en una mansión construida en 1934 como la Escuela Thai Hua, es el lugar que explica todo esto en una sola visita, no como una árida lección de historia, sino a través de los objetos personales, fotografías y oficios de las familias que dieron forma a la isla.
+Mucho antes de que Phuket significara resorts de playa, significaba estaño. En el siglo XIX, oleadas de inmigrantes chinos hokkien y teochew llegaron para trabajar en las minas, y sus descendientes construyeron la arquitectura de casas-tienda (shophouses) y mansiones que todavía define el Casco Antiguo de Phuket (Old Phuket Town). El Museo Thai Hua, instalado en un edificio levantado en 1934 como la Escuela Thai Hua, es el lugar que explica todo esto en una sola visita, no como una árida lección de historia, sino a través de los objetos personales, fotografías y oficios de las familias que dieron forma a la isla.
 
 ## Lo que el propio edificio te cuenta
 
-Sientes la historia antes de leer un solo cartel. La estructura es de estilo sino-portugués clásico: gruesos muros de mampostería pintados de un suave amarillo ocre, ventanas con persianas verde oscuro y un patio central abierto diseñado para atraer aire y luz hacia el centro de la casa: un pozo de aire o "chim chae" que reconocerás si has pasado junto a alguna de las grandes casas-tienda antiguas de la calle Thalang.
+Sientes la historia antes de leer un solo cartel. La estructura es de estilo sino-portugués clásico: gruesos muros de mampostería pintados de un suave amarillo ocre, ventanas con persianas verde oscuro y un patio central abierto diseñado para atraer aire y luz hacia el centro del edificio: un pozo de aire o "chim chae" que reconocerás si has pasado junto a alguna de las grandes casas-tienda antiguas de la calle Thalang.
 
 Los ventiladores de techo giran despacio en salas de techos altos, y los suelos de baldosa bajo tus pies son originales, desgastados y pulidos en algunos tramos por décadas de tránsito de cuando esto todavía era una escuela en funcionamiento.
 
@@ -38,7 +38,7 @@ Una sala está dedicada a la gastronomía y las costumbres peranakan, y otra a l
 
 ## El café del patio
 
-En el centro de la mansión hay una pequeña cafetería que se extiende hacia el patio, un rincón realmente agradable para sentarse bajo el pozo de aire con un café helado o un té tailandés, antes o después de recorrer las salas. Está a la sombra, es más tranquilo que la calle de afuera, y es un buen lugar para hojear una guía o simplemente dejar que la quietud de la mansión te envuelva antes de volver al bullicio del Casco Antiguo.
+En el centro del edificio hay una pequeña cafetería que se extiende hacia el patio, un rincón realmente agradable para sentarse bajo el pozo de aire con un café helado o un té tailandés, antes o después de recorrer las salas. Está a la sombra, es más tranquilo que la calle de afuera, y es un buen lugar para hojear una guía o simplemente dejar que la quietud del edificio te envuelva antes de volver al bullicio del Casco Antiguo.
 
 ## Cómo llegar y cuándo planificar la visita
 

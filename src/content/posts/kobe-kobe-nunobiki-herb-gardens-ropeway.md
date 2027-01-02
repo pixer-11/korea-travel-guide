@@ -64,7 +64,7 @@ faq:
     a: Shin-Kobe Station and the Kitano foreign residences district (Kitanochō) are both within easy walking or short transit distance for a combined half-day.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Getting up the mountain
@@ -77,7 +77,7 @@ Glass-walled cabins give clear views back over Kobe's harbor and the Akashi Kaik
 
 ## What's actually in the gardens
 
-Twelve themed garden areas terrace down the hillside, connected by paths and a second, shorter ropeway shuttle between upper and lower sections. Expect lavender fields, a rose garden, a glasshouse of tropical herbs, and a Mediterranean-style area with olive trees.
+Twelve themed garden areas terrace down the hillside, connected by paths, and the ropeway has a middle station between the base and the summit. Expect lavender fields, a rose garden, a glasshouse of tropical herbs, and a Mediterranean-style area with olive trees.
 
 Spring (April to May) brings roses and tulips, summer brings lavender and Mediterranean blooms, and autumn brings salvia and cosmos. Winter is thinner but the glasshouse stays planted year-round.
 

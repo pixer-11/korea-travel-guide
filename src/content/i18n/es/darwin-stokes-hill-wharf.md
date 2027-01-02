@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: darwin-stokes-hill-wharf
-srcHash: '543484eb4a3e'
+srcHash: 'd1f894c2fe85'
 title: 'Stokes Hill Wharf: guía de viaje de Darwin (4.4★)'
 description: En pleno Darwin Waterfront, en 45 Stokes Hill Rd (Darwin City), se encuentra Stokes Hill Wharf. Con una valoración de 4.4★ (3,212 reseñas), le contamos qué opinan los visitantes, los horarios y algunos consejos prácticos.
 quickAnswer: En el Darwin Waterfront, en 45 Stokes Hill Rd (Darwin City), se encuentra Stokes Hill Wharf, un muelle histórico que sigue en activo. Cuenta con una plataforma de pesca, restaurantes informales, un centro turístico y amplias vistas sobre el puerto. El muelle en sí está abierto las 24 horas. Si busca tranquilidad, vaya entre semana de 11am a 12pm; los fines de semana, de 5pm a 9pm, es cuando más gente hay, así que conviene evitar esa franja.
@@ -36,7 +36,7 @@ La marea también importa a los pescadores, que suelen alinearse en la barandill
 
 ## Donde empezó para muchos el bombardeo de Darwin
 
-Es su historia lo que invita a detenerse en este muelle. El 19 de febrero de 1942, aviones japoneses atacaron Darwin, y el puerto fue su objetivo principal. Los barcos amarrados junto al muelle recibieron impactos, y el carguero *Neptuna*, que transportaba explosivos, estalló causando la muerte de muchas personas en la zona portuaria.
+Es su historia lo que invita a detenerse en este muelle. El 19 de febrero de 1942, aviones japoneses atacaron Darwin, y el puerto fue su objetivo principal. Los barcos amarrados junto al muelle que había aquí entonces recibieron impactos, y el carguero *Neptuna*, que transportaba explosivos, estalló causando la muerte de muchas personas en la zona portuaria. El muelle actual se terminó en 1956.
 
 El centro turístico del muelle es el Royal Flying Doctor Service Tourist Facility. Sus exposiciones abordan tanto la labor de los médicos voladores en el interior australiano como los bombardeos de 1942. Si le interesa la historia bélica, reserve al menos una hora.
 

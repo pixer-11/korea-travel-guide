@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kvareli-gremi-s-archangels-complex
-srcHash: 'af1b0772ff8f'
+srcHash: '125c28a9d357'
 title: 'Complejo de los Arcángeles de Gremi: guía de viaje de Kvareli (4.8★)'
 description: En lo alto de una colina junto a la carretera Telavi–Kvareli, en el municipio de Kvareli (Kajetia), se alza el Complejo de los Arcángeles de Gremi. Con 4.8★ y 1,511 reseñas, le contamos qué opinan los visitantes, el horario y algunos consejos.
 quickAnswer: En lo alto de una colina junto a la carretera Telavi–Kvareli, en el municipio de Kvareli (Kajetia), se alza el Complejo de los Arcángeles de Gremi. De la que fuera capital real en el siglo XVI solo se conservan la iglesia de ladrillo de los Arcángeles y una torre real, que alberga un pequeño museo. El museo de la torre abre de martes a domingo y cierra los lunes. Calcule entre 1 y 1,5 horas de visita y confirme el horario antes de ir.
@@ -22,7 +22,7 @@ En mitad de la llanura del valle de Alazani se levanta una colina solitaria, y e
 
 ## La ciudad que dejó atrás el sah Abbás
 
-Gremi no fue un monasterio, sino una capital. Desde mediados del siglo XV acogió la corte del reino de Kajetia. Contaba con residencia real, mercados, baños y un barrio de mercaderes que se beneficiaba del comercio de la Ruta de la Seda a su paso por el este de Georgia.
+Gremi no fue un monasterio, sino una capital. En los siglos XVI y XVII acogió la corte del reino de Kajetia. Contaba con residencia real, mercados, baños y un barrio de mercaderes que se beneficiaba del comercio de la Ruta de la Seda a su paso por el este de Georgia.
 
 En 1615, los ejércitos del sah Abbás I de Persia la saquearon. La ciudad nunca se reconstruyó y la corte se trasladó a Telavi. Los arqueólogos han localizado los restos de la ciudad baja en los campos que rodean la colina, pero lo único que hoy se puede recorrer es la ciudadela fortificada de la cima.
 

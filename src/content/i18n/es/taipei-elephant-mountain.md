@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taipei-elephant-mountain
-srcHash: 'd7ddb4e90672'
+srcHash: '53772e354077'
 title: 'Montaña del Elefante: guía de viaje de Taipéi'
 description: 'La Montaña del Elefante (Xiangshan) es la caminata corta más popular de Taipéi: una empinada subida de escalones de 20 a 40 minutos en el distrito de Xinyi que termina en miradores de roca con vistas al Taipéi 101.'
 quickAnswer: 'La Montaña del Elefante (Xiangshan) es la caminata corta más popular de Taipéi: una empinada subida de escalones de 20 a 40 minutos en el distrito de Xinyi que termina en miradores de roca con vistas al Taipéi 101. Está abierta las 24 horas, pero conviene llegar antes de las 16:30-17:00 para asegurarse un lugar sobre las rocas antes del atardecer, o ir al amanecer si prefieres la vista sin las multitudes. Partes del sendero están cerradas por obras hasta el 13 de abril de 2027, así que sigue las señales de desvío. Toma la Línea Roja del metro (MRT) hasta la estación Xiangshan, Salida 2, y sigue las señales cuesta arriba.'
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-No se sube a la Montaña del Elefante en busca de soledad, sino para conseguir la foto de skyline más fotografiada de Taiwán. Desde un grupo de rocas de granito sobre la cresta, el Taipéi 101 se alza justo al otro lado del valle, tan cerca que se distinguen las luces parpadeando en su aguja mientras el cielo se tiñe de naranja detrás.
+No se sube a la Montaña del Elefante en busca de soledad, sino para conseguir la foto de skyline más fotografiada de Taiwán. Desde un grupo de rocas de arenisca sobre la cresta, el Taipéi 101 se alza justo al otro lado del valle, tan cerca que se distinguen las luces parpadeando en su aguja mientras el cielo se tiñe de naranja detrás.
 
 Es una escalinata corta pero exigente, y la recompensa es enorme; precisamente por eso se ha convertido en el ritual de atardecer favorito de la ciudad, tanto para los residentes que salen del trabajo como para cualquier visitante con una cámara de teléfono.
 

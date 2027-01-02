@@ -41,7 +41,7 @@ place:
 tags:
   - "st. lazarus quarter"
   - "St. Lazarus Church"
-quickAnswer: "St. Lazarus' Church stands on the Adro de São Lazaro in Macau's St. Lazarus Quarter. Its parish dates to the 1550s and the building was renovated in the late 1800s. It is open daily from 8:30am to 12pm and again from 3pm to 6pm, so plan around the midday closure and pair it with a slow walk through the surrounding cobbled lanes."
+quickAnswer: St. Lazarus' Church stands on the Adro de São Lazaro in Macau's St. Lazarus Quarter. Its parish dates to the 1550s and the church was completely rebuilt in 1885. It is open daily from 8:30am to 12pm and again from 3pm to 6pm, so plan around the midday closure and pair it with a slow walk through the surrounding cobbled lanes.
 faq:
   - q: What are St. Lazarus' Church's opening hours?
     a: It is open every day from 8:30am to 12pm and from 3pm to 6pm. It closes between noon and 3pm, so time your visit around that gap.
@@ -55,20 +55,20 @@ faq:
     a: Quiet photos without flash are generally fine outside service times. During Mass, stay at the back and put the camera away.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## A churchyard at the top of the lanes
 
 The square is the destination here as much as the church. St. Lazarus' Church faces the Adro de São Lazaro, a small paved forecourt that opens off the sloping, cobbled streets of the St. Lazarus Quarter. Most visitors to Macau never climb this far from Senado Square. That is the appeal.
 
-The parish is one of the oldest Catholic foundations in Macau, with roots in the 1550s. The building you see now comes from a renovation in the late 1800s. That gives it a neat, restrained look next to the Baroque drama of the Ruins of St. Paul's.
+The parish is one of the oldest Catholic foundations in Macau, with roots in the 1550s. The building you see now dates from 1885, when the church was completely rebuilt. That gives it a neat, restrained look next to the Baroque drama of the Ruins of St. Paul's.
 
 ## Reading the church and its quarter
 
 Start with the setting. In the city's early centuries, this neighbourhood sat beyond the old core, and the church's name points to its past: Lazarus was the patron of the sick. The area was historically tied to care for lepers.
 
-The renovation left a compact parish church rather than a showpiece. Expect a short visit inside:
+The rebuilding left a compact parish church rather than a showpiece. Expect a short visit inside:
 
 - a single nave you can take in from the doorway
 - the altar as the main focal point

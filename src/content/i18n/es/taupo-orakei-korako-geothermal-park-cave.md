@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taupo-orakei-korako-geothermal-park-cave
-srcHash: '1f248f9fa073'
+srcHash: '33608b8fffbc'
 title: 'Parque Geotérmico y Cueva de Orakei Korako: guía de viaje de Taupō'
 description: 'A orillas del lago Ohakuri y a una media hora en coche al norte de Taupō se encuentra el Parque Geotérmico y Cueva de Orakei Korako. 4.7★ (2,258 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A orillas del lago Ohakuri, a una media hora en coche al norte de Taupō, se encuentra el Parque Geotérmico y Cueva de Orakei Korako. Se llega tras una breve travesía en barco. Después, un circuito de pasarelas recorre terrazas de sílice, géiseres, pozas de barro y la cueva de Ruatapu. Abre a las 8am todos los días excepto el día de Navidad. El último ferri de ida sale a las 4pm y el último de vuelta, a las 5pm. Si busca tranquilidad, llegue entre las 8am y las 10am; los fines de semana, evite la franja de 11am–3pm.
@@ -41,7 +41,7 @@ La Paleta del Artista (Artist's Palette) es una amplia explanada salpicada de pe
 
 ## El descenso a la cueva de Ruatapu
 
-El parque debe su nombre a esta cueva. Ruatapu es una de las pocas cuevas geotérmicas que existen en el mundo. Unos escalones bajan hasta su boca, donde crecen helechos sobre las húmedas paredes de roca.
+Ruatapu es una de las pocas cuevas geotérmicas que existen en el mundo. Unos escalones bajan hasta su boca, donde crecen helechos sobre las húmedas paredes de roca.
 
 En el fondo descansa una pequeña poza de agua verde y cristalina. Su nombre tradicional, Waiwhakaata, suele traducirse como «poza de los espejos». A medida que se desciende, la luz disminuye rápidamente y la condensación puede volver resbaladizos los escalones, así que conviene bajar despacio.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: san-sebastian-alderdi-eder-park
-srcHash: 'f6daa10c7ac8'
+srcHash: 'b71d22188c90'
 title: 'Parque de Alderdi Eder: Guía de Viaje de San Sebastián (4,6★)'
 description: 'El parque de Alderdi Eder está junto al casco antiguo de San Sebastián, justo donde la playa de la Concha se encuentra con el Ayuntamiento (antiguo edificio del casino). 4,6★ (17.781 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El parque de Alderdi Eder se encuentra junto al casco antiguo de San Sebastián, justo donde la playa de la Concha se une con el Ayuntamiento (antiguo edificio del casino). Está abierto las 24 horas, la entrada es gratuita y lo mejor es visitarlo temprano: los momentos de mayor tranquilidad son entre las 7 y las 8 de la mañana entre semana, y entre las 7 y las 9 los fines de semana, antes de que llegue la afluencia de gente que se prolonga de 11 de la mañana a 11 de la noche los fines de semana. Calcula entre 20 y 30 minutos de camino hacia o desde La Concha.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo debería dedicarle?
     a: La mayoría de los visitantes lo recorren en un intervalo de 5 a 30 minutos, de camino entre el casco antiguo, el Ayuntamiento y la playa de la Concha.
   - q: ¿Qué hay cerca?
-    a: La playa de la Concha está justo al borde del parque, el casco antiguo de San Sebastián (Parte Vieja) queda a cinco minutos caminando, y el funicular que sube al Monte Igueldo se encuentra un poco más allá, siguiendo la bahía.
+    a: La playa de la Concha está justo al borde del parque, el casco antiguo de San Sebastián (Parte Vieja) queda a cinco minutos caminando, y el funicular que sube al Monte Igueldo está en el extremo opuesto de la bahía, a unos 30 minutos a pie por el paseo marítimo.
   - q: ¿Es un buen lugar para ir con niños?
     a: Sí, hay un pequeño carrusel cerca del lado del mar, aunque solo funciona en horario diurno, por lo que no estará en marcha si se visita el parque en las horas tranquilas de la mañana.
 ---
@@ -45,7 +45,7 @@ Al mediodía, en pleno verano, la sombra escasea. Los tamariscos ofrecen algo de
 Conviene tratar Alderdi Eder como un complemento de cinco a treinta minutos, no como una excursión en sí misma. No hay entrada que pagar ni nada que reservar, así que la única decisión real es el momento del día.
 
 - Combínalo con un paseo por la playa de la Concha: sal por el lado del parque y sigue el paseo marítimo hacia el oeste
-- Súmalo a una visita al exterior del Ayuntamiento y al funicular cercano que sube al Monte Igueldo, un poco más allá siguiendo la bahía
+- Combínalo con una visita al exterior del Ayuntamiento, o sigue el paseo marítimo unos 30 minutos hasta el funicular del Monte Igueldo, en el extremo opuesto de la bahía
 - Evita llevar comida para comer en el césped; es un espacio de paso, no un parque para pícnic, y los bancos se llenan rápido los fines de semana
 - Si viajas con niños pequeños, organiza la visita en torno al horario diurno del carrusel en lugar de a primera hora de la mañana, ya que la atracción no sigue el mismo horario que el parque
 

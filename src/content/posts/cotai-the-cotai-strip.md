@@ -63,14 +63,14 @@ faq:
     a: Taipa Village, with its lanes around Rua do Cunha and the Taipa Houses-Museum, is just to the north. Coloane village and Hac Sa beach are a short taxi ride south, and the LRT takes you from Lotus station to Hengqin station at the port.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 Stand on the footbridge over Estrada do Istmo after sunset and turn slowly. On one side, a half-scale Eiffel Tower is lit gold. Behind you, a full-size replica of Big Ben glows in front of The Londoner. Across the road, the steel lattice of Morpheus has a hole cut through its middle. None of this land existed a generation ago, and the buildings seem to know it.
 
 ## Land that used to be sea
 
-Cotai is reclaimed ground. The name joins **Co**loane and **Tai**pa, the two islands whose shallow channel was filled in from the 1990s onward. The resorts arrived in the 2000s, starting with The Venetian Macao in 2007. Today the strip is one of the densest clusters of integrated resorts anywhere.
+Cotai is reclaimed ground. The name joins **Co**loane and **Tai**pa, the two islands whose shallow channel was filled in from the 1990s onward. The resorts arrived in the 2000s: the Grand Waldo in 2006, then The Venetian Macao in 2007. Today the strip is one of the densest clusters of integrated resorts anywhere.
 
 That history explains the layout. The road is wide, straight and flat. The resorts are enormous, set back behind driveways, so a building that looks next door can take ten minutes to reach on foot. Treat the strip as a set of linked indoor worlds rather than a street you stroll along.
 

@@ -1,6 +1,6 @@
 ---
 title: 'My Son: Da Nang Travel Guide (4.5★)'
-description: My Son is a cluster of crumbling red-brick Hindu temples built by the Champa kingdom between the 4th and 14th centuries, about 1.5 hours southwest of Da Nang or 40 minutes from Hoi An. 4.5★ (13,228 reviews). What visitors say, hours, and tips.
+description: My Son is a cluster of crumbling red-brick Hindu temples built by the Champa kingdom between the 4th and 13th centuries, about 1.5 hours southwest of Da Nang or 40 minutes from Hoi An. 4.5★ (13,228 reviews). What visitors say, hours, and tips.
 country: Vietnam
 region: Da Nang
 category: attraction
@@ -57,7 +57,7 @@ place:
 tags:
   - da nang
   - historic site
-quickAnswer: My Son is a cluster of crumbling red-brick Hindu temples built by the Champa kingdom between the 4th and 14th centuries, about 1.5 hours southwest of Da Nang or 40 minutes from Hoi An. It's open daily 6am–5pm; go right at opening or after 3pm to dodge the tour-bus crush that peaks 9am–1pm on weekends. Budget half a day including transit, and wear real shoes. The ground is uneven jungle and broken stone.
+quickAnswer: My Son is a cluster of crumbling red-brick Hindu temples built by the Champa kingdom between the 4th and 13th centuries, about 1.5 hours southwest of Da Nang or 40 minutes from Hoi An. It's open daily 6am–5pm; go right at opening or after 3pm to dodge the tour-bus crush that peaks 9am–1pm on weekends. Budget half a day including transit, and wear real shoes. The ground is uneven jungle and broken stone.
 faq:
   - q: How do I get to My Son from Da Nang?
     a: It's about a 1.5-hour drive southwest, either by joining a group tour with van pickup, hiring a private car, or riding a motorbike if you're comfortable on rural roads. Most Da Nang-based tours also swing through Hoi An.
@@ -71,11 +71,11 @@ faq:
     a: Closed, sturdy shoes for uneven brick and dirt paths, a hat and water since shade is limited among the towers, and cash in Vietnamese dong for entrance fees and any small vendors on site.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 ## Why My Son matters
 
-Long before Hoi An's lanterns or Da Nang's beaches drew a single tourist, this valley was the religious heart of the Champa kingdom. My Son served as a spiritual capital for nearly a thousand years, from the 4th century into the 14th. What's left is a cluster of brick towers, sunk into a jungle bowl ringed by mountains, carved with dancers, deities and serpents that have survived monsoons, moss and a war.
+Long before Hoi An's lanterns or Da Nang's beaches drew a single tourist, this valley was the religious heart of the Champa kingdom. My Son served as a spiritual capital for nearly a thousand years, from the 4th century into the 13th. What's left is a cluster of brick towers, sunk into a jungle bowl ringed by mountains, carved with dancers, deities and serpents that have survived monsoons, moss and a war.
 
 ## Getting there
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kenting-hengchun-south-gate
-srcHash: '7a2a3195e3ef'
+srcHash: 'c1f0934b8ebe'
 title: 'Puerta Sur de Hengchun: Guía de viaje a Kenting (4,3★)'
 description: 'La Puerta Sur de Hengchun (恆春南門) es una de las cuatro puertas de la dinastía Qing que aún se conservan en Hengchun, situada en medio de una concurrida rotonda en la carretera de acceso a Kenting. 4,3★ (2.590 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Puerta Sur de Hengchun (恆春南門) es una de las cuatro puertas de la dinastía Qing que aún se conservan en Hengchun, situada en medio de una concurrida rotonda en la carretera de acceso a Kenting. La entrada es gratuita, permanece abierta las 24 horas y merece una parada de 15 a 20 minutos; el mejor momento es al atardecer, cuando queda iluminada contra el cielo. La mayoría de los visitantes la combina con un paseo por las murallas del casco antiguo de Hengchun, a poca distancia a pie.
@@ -22,7 +22,7 @@ faq:
 
 La ves antes incluso de buscarla. Mientras se conduce hacia el sur, en dirección a las playas de Kenting, la carretera se abre de repente alrededor de un arco de piedra y ladrillo que ocupa el centro exacto de una rotonda, con coches y motos circulando a ambos lados.
 
-Se trata de la Puerta Sur de Hengchun, una de las cuatro puertas originales construidas en 1875 para defender la ciudad amurallada de Hengchun. Es la más fotografiada de las cuatro precisamente por eso: una fortificación del siglo XIX que lidia a diario con el tráfico moderno.
+Se trata de la Puerta Sur de Hengchun, una de las cuatro puertas originales construidas entre 1875 y 1879 para defender la ciudad amurallada de Hengchun. Es la más fotografiada de las cuatro precisamente por eso: una fortificación del siglo XIX que lidia a diario con el tráfico moderno.
 
 Aquí no se necesita entrada ni plan alguno. Es una parada fotográfica de cinco minutos que, además, se encuentra en la misma ruta que ya recorre casi todo el que se dirige a Kenting.
 

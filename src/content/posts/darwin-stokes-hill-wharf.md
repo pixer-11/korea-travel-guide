@@ -69,7 +69,7 @@ faq:
     a: The Royal Flying Doctor Service Tourist Facility is on the wharf itself. The WWII Oil Storage Tunnels and the Darwin Waterfront lagoons are a short walk away, and Smith Street Mall is about 15–20 minutes on foot.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## A wharf that still works for a living
@@ -90,7 +90,7 @@ The tide matters to the anglers too. They usually line the rails when the water 
 
 ## Where the Bombing of Darwin began for many
 
-The wharf's history is the reason to slow down here. On 19 February 1942, Japanese aircraft attacked Darwin, and the harbour was the main target. Ships alongside the wharf were hit. The cargo ship *Neptuna*, carrying explosives, blew up in an explosion that killed many people at the waterfront.
+The wharf's history is the reason to slow down here. On 19 February 1942, Japanese aircraft attacked Darwin, and the harbour was the main target. Ships alongside the wharf that stood here then were hit. The cargo ship *Neptuna*, carrying explosives, blew up in an explosion that killed many people at the waterfront. The present wharf was completed in 1956.
 
 The wharf's tourist facility is the Royal Flying Doctor Service Tourist Facility. Its exhibits cover the Flying Doctor's work in the outback and the 1942 raids. Give it an hour or more if the war history interests you.
 

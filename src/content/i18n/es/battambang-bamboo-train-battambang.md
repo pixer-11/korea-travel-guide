@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: battambang-bamboo-train-battambang
-srcHash: '4182076adce4'
+srcHash: '2d7d705e98cf'
 title: 'Tren de Bambú: Guía de Viaje a Battambang (4.0★)'
 description: 'El Tren de Bambú (norry) funciona a diario de 7:30 a 17:30 en un tramo de vía férrea antigua a las afueras de Battambang. 4.0★ (1.059 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Tren de Bambú (norry) funciona a diario de 7:30 a 17:30 en un tramo de vía férrea antigua a las afueras de Battambang. Conviene ir por la mañana, antes de que apriete el calor, y hay que contar con una tarifa por persona para el trayecto de ida y vuelta. Calcule entre una hora y 90 minutos en total, incluida la parada al final del recorrido. Tiene una valoración sólida de 4.0, aunque se trata de una atracción bastante peculiar y tranquila, no de esas imprescindibles que atraen multitudes.
@@ -34,7 +34,7 @@ Al final del trayecto, el carro se detiene junto a un pequeño grupo de puestos.
 
 ## Cómo llegar
 
-El tren de bambú arranca a pocos kilómetros del centro de Battambang, al sureste de la ciudad, en el pueblo de O Dambong. No existe ninguna línea de autobús público que llegue hasta allí, así que las opciones son:
+El tren de bambú arranca a pocos kilómetros del centro de Battambang, al sureste de la ciudad, en el pueblo de O Dambong. Cerca de Phnom Banan, a más de 20 km de la ciudad, funciona un segundo tren de bambú construido expresamente, así que conviene decirle al conductor cuál de los dos se quiere. No existe ninguna línea de autobús público que llegue hasta O Dambong, así que las opciones son:
 
 - Tuk-tuk desde la ciudad (la opción más sencilla; la mayoría de los conductores lo conocen como "norry" o "bamboo train")
 - Moto o bicicleta de alquiler, si se tiene soltura para circular por tramos sin asfaltar

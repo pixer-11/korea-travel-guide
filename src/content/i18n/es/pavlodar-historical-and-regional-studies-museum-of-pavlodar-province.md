@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: pavlodar-historical-and-regional-studies-museum-of-pavlodar-province
-srcHash: '8f705607c32f'
+srcHash: '29a0590044e5'
 title: 'Museo de Historia y Estudios Regionales de la Provincia de Pávlodar: guía de viaje'
 description: En pleno centro de Pávlodar (Kazajistán), en la calle Astana 149, el Museo de Historia y Estudios Regionales de la Provincia de Pávlodar es el mejor lugar para comprender la estepa del Irtish, desde sus animales fósiles hasta la industria soviética. 4.7★ (308 reseñas). Opiniones de los visitantes, horarios y consejos.
 quickAnswer: En pleno centro de Pávlodar (Kazajistán), en la calle Astana 149, se encuentra el Museo de Historia y Estudios Regionales de la Provincia de Pávlodar, el mejor lugar para comprender la estepa del Irtish, desde sus animales fósiles hasta la industria soviética. Abre de martes a domingo, de 10:00 a 18:00, y cierra los lunes. Conviene reservar entre 1,5 y 2 horas para la visita y, si va en un día festivo, mirar antes la web del museo.
@@ -28,7 +28,7 @@ Se trata de un hallazgo tranquilo, sin apenas grupos organizados ni colas en la 
 
 ## Qué abarcan las salas
 
-Los museos regionales *krayevedchesky* de Kazajistán aspiran a contarlo todo sobre un lugar concreto, y este sigue ese modelo. Más que una colección única, sus nueve salas permanentes proponen un recorrido por grandes temas:
+Los museos regionales *krayevedchesky* de Kazajistán aspiran a contarlo todo sobre un lugar concreto, y este sigue ese modelo. Más que una colección única, sus salas permanentes proponen un recorrido por grandes temas:
 
 - **Tiempos remotos:** a orillas del Irtish, cerca de Pávlodar, se halla Gusiny Perelet, un conocido yacimiento con fósiles de antiguos animales de la estepa, entre ellos el *Hipparion*, un caballo de tres dedos.
 - **Arqueología:** vestigios de la Edad del Bronce y de los pueblos nómadas que recorrieron esta estepa.

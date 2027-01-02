@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guanajuato-mirador-hacia-el-pipila
-srcHash: 'e4e0972684b3'
+srcHash: 'bc90d9dbf8c0'
 title: 'Mirador Hacia El Pipila: guía de viaje de Guanajuato (4.7★)'
 description: 'En la ladera que domina la Zona Centro de Guanajuato se alza el Mirador Hacia El Pipila, donde la gigantesca estatua de piedra del héroe de la Independencia contempla desde lo alto las casas de colores y las cúpulas de la ciudad. 4.7★ (876 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'En la ladera que domina la Zona Centro de Guanajuato se alza el Mirador Hacia El Pipila, donde la gigantesca estatua de piedra de El Pípila, héroe de la Independencia, contempla desde lo alto las casas de colores y las cúpulas de la ciudad. Los fines de semana, los momentos más tranquilos son de 7am–9am y de 3pm–4pm. Conviene evitar la franja de 9am–1pm, así como las horas de mayor afluencia por la tarde y la noche: de 7pm–8pm y de 10pm–11pm.'
@@ -20,7 +20,7 @@ faq:
 
 ## Un portador de antorcha sobre los tejados
 
-Como la estatua mira hacia la ciudad, durante la subida solo se le ve la espalda. Tallado en cantera de tono rosado, El Pípila sostiene una antorcha en alto con el puño. Se recuerda al minero Juan José de los Reyes Martínez porque el 28 de septiembre de 1810 se ató una losa de piedra a la espalda. Protegido por ella, llegó hasta la puerta de la Alhóndiga de Granaditas y le prendió fuego.
+La estatua mira hacia la ciudad y se puede ver desde el centro, abajo. Tallado en cantera de tono rosado, El Pípila sostiene una antorcha en alto con el puño. Se recuerda al minero Juan José de los Reyes Martínez porque el 28 de septiembre de 1810 se ató una losa de piedra a la espalda. Protegido por ella, llegó hasta la puerta de la Alhóndiga de Granaditas y le prendió fuego.
 
 Con aquella hazaña comenzó la primera gran victoria insurgente de la Guerra de Independencia, que el monumento conmemora desde la falda del Cerro de San Miguel. Al pie de la barandilla de la terraza, todo el centro se apiña en una misma cañada:
 

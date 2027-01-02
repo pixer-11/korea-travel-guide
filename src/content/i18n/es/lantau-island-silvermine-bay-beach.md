@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lantau-island-silvermine-bay-beach
-srcHash: '1dfacd9ec14c'
+srcHash: 'fe833f88d584'
 title: 'Silvermine Bay Beach: guía de viaje de la isla de Lantau (4.1★)'
 description: 'Silvermine Bay Beach (Mui Wo) es una playa de arena tranquila en la isla de Lantau, a la que se llega fácilmente en ferry desde Central, en Hong Kong. Es ideal para pasar medio día nadando, paseando por el malecón y comiendo después en el pueblo de Mui Wo. 4.1★ (1,688 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Silvermine Bay Beach (Mui Wo) es una playa de arena tranquila en la isla de Lantau, a la que se llega fácilmente en ferry desde Central, en Hong Kong. Es ideal para pasar medio día nadando, paseando por el malecón y comiendo después en el pueblo de Mui Wo. Conviene ir un día entre semana, entre las 7 y las 8 de la mañana, cuando la arena está más tranquila; los fines de semana se mantiene concurrida desde la 1pm hasta las 11pm.
@@ -36,7 +36,7 @@ También se puede llegar a Mui Wo en autobús o en taxi desde Tung Chung, al otr
 
 ## Qué encontrará en la arena
 
-La playa es larga, de curva suave, con arena fina de tono gris dorado y una bahía poco profunda y tranquila que realmente sirve para nadar, no solo para mojarse los pies. La zona de baño queda dentro de las redes contra tiburones y hay socorristas todos los días de abril a octubre. Cuando las lluvias fuertes estropean el agua o se reparan las redes, se iza la bandera roja. Esos días no entre en el agua.
+La playa mide unos 210 metros de largo y tiene una curva suave, con arena fina de tono gris dorado y una bahía poco profunda y tranquila que realmente sirve para nadar, no solo para mojarse los pies. La zona de baño queda dentro de las redes contra tiburones y hay socorristas todos los días de abril a octubre. Cuando las lluvias fuertes estropean el agua o se reparan las redes, se iza la bandera roja. Esos días no entre en el agua.
 
 Detrás de la arena corre un malecón pavimentado y sombreado por árboles, muy frecuentado por corredores y ciclistas a primera hora de la mañana. En el borde de la playa hay vestuarios, duchas y baños, funcionales pero sin lujos.
 

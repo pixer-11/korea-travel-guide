@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: arequipa-plaza-de-armas-arequipa
-srcHash: 'ffc5c86a8a7e'
+srcHash: '1716540c7115'
 title: 'Plaza de Armas: guía de viaje de Arequipa (4.7★)'
-description: La Plaza de Armas es la plaza principal del centro histórico de Arequipa. Tres de sus lados están rodeados de portales de piedra blanca y la Basílica Catedral ocupa el cuarto entero. Tiene una valoración de 4.7★ (52,593 reseñas). Aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
-quickAnswer: La Plaza de Armas es la plaza principal del centro histórico de Arequipa. Tres de sus lados están rodeados de portales de piedra blanca y la Basílica Catedral ocupa el cuarto entero. Lo ideal es llegar temprano, en una mañana despejada, cuando el Misti asoma detrás de las torres de la catedral. Con una hora basta para recorrerla. Después, conviene visitar la iglesia de La Compañía, justo al salir de la plaza por la esquina sureste, y caminar unas pocas cuadras hacia el norte hasta el Monasterio de Santa Catalina.
+description: La Plaza de Armas es la plaza principal del centro histórico de Arequipa. Tres de sus lados están rodeados de portales de piedra y la Basílica Catedral ocupa el cuarto entero. Tiene una valoración de 4.7★ (52,593 reseñas). Aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
+quickAnswer: La Plaza de Armas es la plaza principal del centro histórico de Arequipa. Tres de sus lados están rodeados de portales de piedra y la Basílica Catedral ocupa el cuarto entero. Lo ideal es llegar temprano, en una mañana despejada, cuando el Misti asoma detrás de las torres de la catedral. Con una hora basta para recorrerla. Después, conviene visitar la iglesia de La Compañía, justo al salir de la plaza por la esquina sureste, y caminar unas pocas cuadras hacia el norte hasta el Monasterio de Santa Catalina.
 faq:
   - q: ¿Cuál es el mejor momento del día para visitar la Plaza de Armas de Arequipa?
     a: Por la mañana el Misti suele verse con más nitidez detrás de la catedral, porque con el paso de las horas pueden formarse nubes sobre los volcanes. Al anochecer conviene volver para ver iluminada la fachada de la catedral. La plaza es un espacio público abierto de día y de noche.
@@ -20,7 +20,7 @@ faq:
 
 ## Piedra blanca y tres volcanes
 
-Aquí todo está construido con sillar. Esta toba volcánica de tono claro es la que le ha dado a Arequipa el apodo de la Ciudad Blanca. Bajo el intenso sol de altura, la plaza entera adquiere un brillo blanquecino. En el centro hay palmeras y jardines, atravesados por senderos que convergen en una pila de bronce.
+La catedral está construida con sillar, mientras que los portales son de granito. El sillar, una toba volcánica de tono claro, es lo que le ha dado a Arequipa el apodo de la Ciudad Blanca. Bajo el intenso sol de altura, la plaza entera adquiere un brillo blanquecino. En el centro hay palmeras y jardines, atravesados por senderos que convergen en una pila de bronce.
 
 Basta con mirar más allá del tejado de la catedral para descubrir el origen de esa piedra. Detrás de las torres se alza el cono del Misti, flanqueado a un lado por el Chachani y al otro por el Pichu Pichu. La plaza se trazó en 1540, cuando se fundó la ciudad. Hoy es el corazón del centro histórico que la UNESCO declaró Patrimonio de la Humanidad en 2000.
 

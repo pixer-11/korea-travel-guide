@@ -63,7 +63,7 @@ faq:
     a: It's about a 20-minute tuk-tuk or car ride from central Siem Reap; most visitors combine it with Angkor Thom and Angkor Wat in one trip.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Ta Prohm stops you mid-step
@@ -89,7 +89,7 @@ Enter from the east gate if you want to walk with the crowd flow, or ask your dr
 Inside, look for:
 
 - The famous root-covered doorway near the central sanctuary, the most photographed spot and the most congested
-- The Hall of Dancers, its carved apsara reliefs still visible on collapsed pillars
+- The Hall of Dancers, with its carved apsara reliefs, where a renovation was completed in 2022
 - Narrow galleries where tree roots have split lintels clean in half
 - Quiet side courtyards away from the main path, where the jungle sound (cicadas, birdsong, dripping humidity) is louder than the crowd
 

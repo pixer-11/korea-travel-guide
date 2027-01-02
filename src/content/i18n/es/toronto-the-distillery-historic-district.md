@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-the-distillery-historic-district
-srcHash: '9f0e6af0d799'
+srcHash: '8760ff7ee51c'
 title: 'Distillery Historic District: guía de viaje de Toronto'
 description: Al este del centro de Toronto, en 55 Mill St, el Distillery Historic District reúne almacenes victorianos de ladrillo en un entramado de calles sin coches. Con 4.6★ (26,898 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En 55 Mill St, al este del centro de Toronto, el Distillery Historic District forma un entramado peatonal de almacenes victorianos de ladrillo. Sus edificios albergan galerías, tiendas, cafeterías y restaurantes. De lunes a viernes, la franja más tranquila va de 10am a 11am, y los jueves y viernes también de 8pm a 9pm. Conviene evitar los fines de semana entre 1pm y 9pm, cuando más gente recorre sus calles.
@@ -22,7 +22,7 @@ faq:
 
 Aquí no hace falta mirar a ambos lados antes de cruzar: los coches no tienen acceso. Las calles, empedradas con ladrillo, discurren entre almacenes rojos de altas chimeneas y letreros pintados a mano. Gooderham & Worts fundó la destilería en 1832, y a finales del siglo XIX ya figuraba entre las mayores del mundo. Cerró en 1990 y, en 2003, volvió a abrir sus puertas convertida en zona peatonal.
 
-Se considera a menudo el conjunto de arquitectura industrial victoriana mejor conservado de Norteamérica. Sus dos ejes principales son Trinity Street y Gristmill Lane. No es raro toparse con un rodaje: en estas calles se filmaron *Chicago* y varias escenas de *X-Men*. Calcule entre 1.5 y 3 horas de visita, y algo más si piensa comer o asistir a una función.
+Se considera a menudo el conjunto de arquitectura industrial victoriana mejor conservado de Norteamérica. Sus ejes principales son Trinity Street, Distillery Lane y Tank House Lane. No es raro toparse con un rodaje: en estas calles se filmaron *Chicago* y varias escenas de *X-Men*. Calcule entre 1.5 y 3 horas de visita, y algo más si piensa comer o asistir a una función.
 
 ## Qué ocupa hoy los viejos edificios
 

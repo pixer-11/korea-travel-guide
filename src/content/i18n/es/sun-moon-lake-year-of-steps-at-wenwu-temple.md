@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sun-moon-lake-year-of-steps-at-wenwu-temple
-srcHash: '339f1da07a8d'
+srcHash: 'c62121b22090'
 title: 'Un año de escalones en el Templo Wenwu: guía de viaje del Lago del Sol y la Luna'
 description: 'El Templo Wenwu se alza sobre un promontorio en la orilla norte del Lago del Sol y la Luna, con sus puertas rojas y doradas escalonadas sobre un largo tramo de escalones desde el que se ve el lago durante toda la subida. 4.5★ (3.640 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Templo Wenwu se alza sobre un promontorio en la orilla norte del Lago del Sol y la Luna, con sus puertas rojas y doradas escalonadas sobre un largo tramo de escalones desde el que se ve el lago durante toda la subida. La escalinata «Un año de escalones» abre todos los días del año de 9:00 a 17:00, mientras que el templo está abierto las 24 horas. Para subir con más tranquilidad, lo mejor es ir entre semana. Los fines de semana la gente empieza a llegar en cuanto abre la escalinata a las 9:00 y hay aglomeraciones hasta las 17:00, cuando cierra. Calcula entre 45 y 60 minutos y combina la visita con un paseo en bicicleta o una excursión en barco desde el embarcadero de Shuishe.
@@ -36,7 +36,7 @@ Cada terraza da un motivo para detenerse que va más allá de recuperar el alien
 
 En la base, dos leones de piedra custodian la puerta de entrada, pulidos por el roce de los visitantes que los tocan para atraer la suerte. El humo del incienso flota sobre el patio inferior y se enrosca entre los faroles rojos colgados bajo los aleros.
 
-Dentro de los salones, una luz tenue se filtra a través de biombos de madera tallada e ilumina altares repletos de ofrendas: frutas, flores y, de vez en cuando, alguna nota de papel doblada. Las vigas del techo están pintadas en azules y dorados desvaídos, suavizados por un siglo de humedad.
+Dentro de los salones, una luz tenue se filtra a través de biombos de madera tallada e ilumina altares repletos de ofrendas: frutas, flores y, de vez en cuando, alguna nota de papel doblada. Las vigas del techo están pintadas en azules y dorados y forman parte de un templo que fue reconstruido y terminado en 1975.
 
 No pases de largo por las terrazas laterales:
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-one-world-observatory
-srcHash: 'f4fd6b393afa'
+srcHash: 'f34548f92aab'
 title: 'One World Observatory: Guía de viaje de Nueva York (4.7★)'
 description: One World Observatory se encuentra en los pisos 100-102 de One World Trade Center, en Lower Manhattan, al que se accede mediante un ascensor de alta velocidad que forma parte de la experiencia en sí. 4.7★ (26,890 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: One World Observatory se encuentra en los pisos 100-102 de One World Trade Center, en Lower Manhattan, al que se accede mediante un ascensor de alta velocidad que forma parte de la experiencia en sí. Compra las entradas con horario asignado en línea con antelación, procura ir durante la primera hora tras la apertura o la última hora antes del atardecer para encontrar las filas más cortas y la mejor luz, y reserva entre 1.5 y 2 horas para la visita completa.
@@ -26,7 +26,7 @@ Ese trayecto en ascensor —llamado "Sky Pod"— está diseñado como una experi
 
 ## Cómo llegar
 
-One World Trade Center se levanta en 117 West St, en Lower Manhattan, en el sitio de las Torres Gemelas originales. El acceso más sencillo en metro es la estación Fulton St, servida por las líneas A, C, J, Z, 2, 3, 4 y 5, que te deja casi directamente debajo del complejo del WTC a través de pasajes subterráneos.
+One World Trade Center se levanta en 117 West St, en Lower Manhattan, en la esquina noroeste del recinto del World Trade Center. El acceso más sencillo en metro es la estación Fulton St, servida por las líneas A, C, J, Z, 2, 3, 4 y 5, que te deja casi directamente debajo del complejo del WTC a través de pasajes subterráneos.
 
 La estación World Trade Center del tren E está incluso más cerca, y sale a la superficie justo en el Oculus, el centro de transporte con forma de ala contiguo que vale la pena ver aunque no vayas a tomar un tren allí. Desde cualquiera de las dos paradas, la entrada al observatorio queda a poca distancia caminando, bien señalizada una vez que estás dentro del complejo.
 

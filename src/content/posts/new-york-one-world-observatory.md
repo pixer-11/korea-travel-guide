@@ -80,7 +80,7 @@ faq:
       ferry terminal are a short walk or bus ride south.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -91,7 +91,7 @@ That elevator ride, called the "Sky Pod", is engineered as an experience in its 
 
 ## Getting there
 
-One World Trade Center stands at 117 West St in Lower Manhattan, on the site of the original Twin Towers. The easiest subway approach is the Fulton St station, served by the A, C, J, Z, 2, 3, 4, and 5 lines, which lets out almost directly beneath the WTC complex via underground passageways. The E train's World Trade Center station is even closer, surfacing right at the Oculus, the winged transit hub next door that's worth a look even if you're not catching a train there. From either stop, the observatory entrance is a short walk, clearly signed once you're inside the complex.
+One World Trade Center stands at 117 West St in Lower Manhattan, on the northwest corner of the World Trade Center site. The easiest subway approach is the Fulton St station, served by the A, C, J, Z, 2, 3, 4, and 5 lines, which lets out almost directly beneath the WTC complex via underground passageways. The E train's World Trade Center station is even closer, surfacing right at the Oculus, the winged transit hub next door that's worth a look even if you're not catching a train there. From either stop, the observatory entrance is a short walk, clearly signed once you're inside the complex.
 
 ## What to see and do
 

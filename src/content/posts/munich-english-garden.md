@@ -75,14 +75,14 @@ faq:
     a: Yes. In traditional Bavarian beer gardens such as those at the Chinese Tower and on the lake, you can bring a picnic to the bare self-service tables. Tables with cloths or table service are for buying from the house, and drinks are bought at the counter.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
-## Meadows Where Soldiers Once Drilled
+## Meadows That Began as Soldiers' Gardens
 
 Start at the southern tip and walk north. Within ten minutes the city noise is gone. You are on gravel paths running between wide, mown meadows, with stands of old beech and oak and small streams cut off from the Isar. On hot days the banks fill with people lying on towels.
 
-The park opened in 1789. Benjamin Thompson, later Count Rumford, planned it for the Bavarian elector, and Friedrich Ludwig von Sckell shaped the landscape. Sckell copied the English landscape style, which gave the park its name. Here nature looks loose and unplanned, with no clipped hedges or formal parterres.
+The park was begun in 1789, out of a plan for military gardens where soldiers would learn farming, and it was officially opened in 1792. Benjamin Thompson, later Count Rumford, planned it for the Bavarian elector, and Friedrich Ludwig von Sckell shaped the landscape. Sckell copied the English landscape style, which gave the park its name. Here nature looks loose and unplanned, with no clipped hedges or formal parterres.
 
 Today the park stretches far up the Isar's west bank, and it is commonly described as bigger than New York's Central Park. It has 78km of paths for cycling and jogging. A full north-to-south walk takes several hours, so choose one or two areas instead of trying to see it all.
 

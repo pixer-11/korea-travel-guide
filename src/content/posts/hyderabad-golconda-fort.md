@@ -81,9 +81,9 @@ faq:
       to see it with more breathing room.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2027-01-02'
 ---
-You feel Golconda before you see all of it. At the entrance to the inner citadel, the wooden doors of Bala Hisar Darwaza are studded with spikes to stop war elephants. Beyond them, the path climbs over granite worn smooth by centuries of footsteps. Stand under the dome just inside the gate and clap once.
+You feel Golconda before you see all of it. In the outermost wall, the Fateh Darwaza is studded with giant iron spikes, put there to stop war elephants from battering it down. Beyond the Bala Hisar Darwaza, the gate of the inner citadel, the path climbs over granite worn smooth by centuries of footsteps. Stand under the dome just inside the gate and clap once.
 
 The sound is engineered to ricochet up through the structure to the Bala Hissar pavilion nearly a kilometre away and 130 metres higher, the fort's original early-warning system for approaching danger or a royal arrival. Guides still demonstrate it constantly, and it never stops sounding slightly impossible.
 

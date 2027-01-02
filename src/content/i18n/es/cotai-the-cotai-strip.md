@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cotai-the-cotai-strip
-srcHash: '7c01a6965017'
+srcHash: '46a496c286eb'
 title: 'Cotai Strip: guía de viaje (4.7★)'
 description: 'En Cotai (Macao), a lo largo de la Estrada do Istmo, se alinean los gigantescos complejos de hoteles y casinos que forman el Cotai Strip, cuyo mejor momento llega al anochecer, con las fachadas iluminadas. 4.7★ (289 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En Cotai (Macao), a lo largo de la Estrada do Istmo, se alinean los gigantescos complejos de hoteles y casinos que forman el Cotai Strip. Conviene visitarlo al anochecer, cuando se iluminan las fachadas. Está abierto las 24 horas. Para recorrer a pie The Venetian, The Parisian, The Londoner y City of Dreams, reserve una velada de tres a cinco horas. Puede llegar en los autobuses lanzadera gratuitos de los complejos o en el metro ligero de la línea de Taipa (Taipa Line).
@@ -22,7 +22,7 @@ Al caer el sol, súbase a la pasarela peatonal que cruza la Estrada do Istmo y g
 
 ## Una tierra que antes era mar
 
-Cotai se levanta sobre terrenos ganados al mar. Su nombre une **Co**loane y **Tai**pa, las dos islas separadas por un canal poco profundo que empezó a rellenarse en la década de 1990. Los complejos turísticos llegaron en los años 2000, empezando por The Venetian Macao en 2007. Hoy, esta franja reúne una de las mayores concentraciones de complejos integrados del mundo.
+Cotai se levanta sobre terrenos ganados al mar. Su nombre une **Co**loane y **Tai**pa, las dos islas separadas por un canal poco profundo que empezó a rellenarse en la década de 1990. Los complejos turísticos llegaron en los años 2000: el Grand Waldo en 2006 y, después, The Venetian Macao en 2007. Hoy, esta franja reúne una de las mayores concentraciones de complejos integrados del mundo.
 
 Esa historia explica su trazado. La avenida es ancha, recta y llana. Los complejos, enormes, quedan retranqueados tras sus accesos para vehículos, de modo que llegar a pie a un edificio que parece contiguo puede llevar diez minutos. Más que una calle por la que pasear, el Strip es un conjunto de mundos interiores conectados entre sí.
 

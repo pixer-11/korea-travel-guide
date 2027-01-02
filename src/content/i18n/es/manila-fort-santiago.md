@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: manila-fort-santiago
-srcHash: '200a24e8f9da'
+srcHash: 'df6e66fd716d'
 title: 'Fuerte de Santiago: Guía de viaje de Manila'
 description: El Fuerte de Santiago, la antigua ciudadela española en la punta de Intramuros, en Manila, cierra todos los días a las 10pm y se explora mejor en las dos primeras horas tras la apertura, antes de que lleguen los autobuses turísticos y las multitudes nocturnas.
 quickAnswer: El Fuerte de Santiago, la antigua ciudadela española en la punta de Intramuros, en Manila, cierra todos los días a las 10pm y se explora mejor en las dos primeras horas tras la apertura, antes de que lleguen los autobuses turísticos y las multitudes nocturnas. Reserva entre 1.5 y 2 horas para recorrer las murallas, visitar el museo del Santuario de Rizal y seguir el primer tramo del último recorrido de José Rizal por el fuerte. Es muy popular, así que procura ir entre las 8 y las 11am en días de semana o entre las 8 y las 10am los fines de semana, y evita la avalancha del fin de semana entre las 3pm y las 10pm.
@@ -22,7 +22,7 @@ Entras por una puerta de piedra tallada con un relieve de Santiago Matamoros —
 
 ## Por qué ir
 
-El Fuerte de Santiago no es solo una ruina fotogénica: es el lugar donde José Rizal pasó su última noche antes de su ejecución en 1896, y donde miles de civiles y prisioneros de guerra fueron retenidos y ejecutados durante la ocupación japonesa en la Segunda Guerra Mundial. El Santuario de Rizal (Rizal Shrine), instalado en lo que antes formaba parte de los cuarteles del fuerte, conserva sus efectos personales, sus cartas y la habitación donde escribió su último poema.
+El Fuerte de Santiago no es solo una ruina fotogénica: es el lugar donde José Rizal pasó su última noche antes de su ejecución en 1896, y donde se encerró a prisioneros, cientos de los cuales fueron asesinados, durante la ocupación japonesa en la Segunda Guerra Mundial. El Santuario de Rizal (Rizal Shrine), instalado en lo que antes formaba parte de los cuarteles del fuerte, conserva sus efectos personales, sus cartas y la habitación donde escribió su último poema.
 
 Unas huellas de bronce incrustadas en el pavimento marcan el inicio del camino que recorrió al salir de su celda, un detalle sencillo pero realmente conmovedor que convierte una lección de historia abstracta en algo tangible que puedes recorrer con tus propios pies. Lo ejecutaron fuera del fuerte, en el campo de Bagumbayan, hoy Luneta, el 30 de diciembre de 1896.
 

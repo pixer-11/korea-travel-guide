@@ -47,12 +47,12 @@ faq:
   - q: How long should I spend there?
     a: Most visitors need 30 minutes to an hour. To see more of Gudiashvili's work, add Kashveti Church and the National Gallery on Rustaveli Avenue for a half-day walk.
   - q: Where can I see more of Lado Gudiashvili's work in Tbilisi?
-    a: Kashveti Church on Rustaveli Avenue has the frescoes he painted in the late 1940s. The Dimitri Shevardnadze National Gallery on Rustaveli shows Georgian modernists alongside Niko Pirosmani.
+    a: Kashveti Church on Rustaveli Avenue has the frescoes he painted in 1946. The Dimitri Shevardnadze National Gallery on Rustaveli shows Georgian modernists alongside Niko Pirosmani.
   - q: Is it busy?
     a: It is a small, quiet gallery that many visitors to Tbilisi walk past, so crowds are rarely a problem. The more common mistake is arriving on a Monday, when it is closed.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-02'
 ---
 
 Lado Gudiashvili Street drops away from Freedom Square into older Tbilisi: carved wooden balconies, uneven paving, plaster in a dozen shades of ochre. Number 11 is easy to miss. Behind the door is an exhibition hall named for one of Georgia's most distinctive twentieth-century painters, and it is the sort of place you can still have nearly to yourself.
@@ -61,7 +61,7 @@ Lado Gudiashvili Street drops away from Freedom Square into older Tbilisi: carve
 
 Start with the man on the street sign. Lado Gudiashvili (1896–1980) painted elongated, dreamlike women, strange half-mythical animals and the bohemian taverns of old Tiflis. His style is instantly recognisable once you have seen a few canvases. The line is fluid, the faces almond-eyed, the mood somewhere between folk tale and cabaret.
 
-He spent the 1920s in Paris among the Montparnasse painters before returning to Soviet Georgia. That return came at a price. After he painted frescoes inside Kashveti Church in the late 1940s, a risky act for a Soviet artist, he lost his teaching post and his Party membership. Knowing this story makes the work on the walls read very differently.
+He spent the 1920s in Paris among the Montparnasse painters before returning to Soviet Georgia. That return came at a price. After he painted frescoes inside Kashveti Church in 1946, a risky act for a Soviet artist, he lost his teaching post and his Party membership. Knowing this story makes the work on the walls read very differently.
 
 ## Inside the hall
 
@@ -89,7 +89,7 @@ The 11am opening suits a slow morning. Have breakfast in Sololaki, wander down G
 
 This is the best reason to come. You can see the painter's canvases here and then walk to the church that cost him his career. Kashveti Church of St George stands on Rustaveli Avenue, opposite the old Parliament building. It is roughly fifteen minutes uphill on foot from the exhibition hall.
 
-Inside Kashveti, look up at the frescoes he painted in the late 1940s. Then carry on along Rustaveli to the Dimitri Shevardnadze National Gallery, part of the Georgian National Museum. Its rooms hold work by Gudiashvili's contemporaries as well as Niko Pirosmani, whose naive paintings of old Tiflis inns influenced the generation around him.
+Inside Kashveti, look up at the frescoes he painted in 1946. Then carry on along Rustaveli to the Dimitri Shevardnadze National Gallery, part of the Georgian National Museum. Its rooms hold work by Gudiashvili's contemporaries as well as Niko Pirosmani, whose naive paintings of old Tiflis inns influenced the generation around him.
 
 Done in that order, it makes an easy half-day:
 

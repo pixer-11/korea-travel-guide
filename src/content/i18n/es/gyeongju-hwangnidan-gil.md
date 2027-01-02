@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gyeongju-hwangnidan-gil
-srcHash: '8f52175f6e87'
+srcHash: '2be87e09caef'
 title: Hwangnidan-gil en Gyeongju
 description: Hwangnidan-gil es la calle más de moda de Gyeongju, llena de cafeterías, tiendas de alquiler de hanbok y boutiques, ubicada en un tranquilo barrio residencial de casas bajas a poca distancia a pie al sur del conjunto de tumbas de Daereungwon y del observatorio Cheomseongdae.
 quickAnswer: 'Hwangnidan-gil es la calle más de moda de Gyeongju, llena de cafeterías, tiendas de alquiler de hanbok y boutiques, ubicada en un tranquilo barrio residencial de casas bajas a poca distancia a pie al sur del conjunto de tumbas de Daereungwon y del observatorio Cheomseongdae. Planea pasar medio día paseando: alquila un hanbok, explora los callejones en busca de cafeterías independientes instaladas en hanok reconvertidos y combina la visita con un paseo al atardecer alrededor de las tumbas reales iluminadas que hay cerca. Gyeongju no tiene metro, así que se llega en autobús o taxi desde la terminal de autobuses o desde la estación de Gyeongju, donde para el KTX fuera del centro.'
@@ -22,7 +22,7 @@ faq:
 
 Hwangnidan-gil surgió de un tranquilo rincón residencial en Hwangnam-dong y, en el espacio de pocos años, se convirtió en la respuesta de Gyeongju a los barrios de Ikseon-dong o Yeonnam-dong en Seúl: un conjunto de callejones estrechos flanqueados por cafeterías independientes, tiendas de postres, pequeñas galerías y estudios de alquiler de hanbok, muchos instalados en hanok renovados de una sola planta y casas coreanas antiguas.
 
-El propio nombre es una combinación: "Hwangnam" (el barrio) más "-dan-gil", un sufijo que las ciudades coreanas usan ahora para cualquier calle que se haya convertido en un destino moderno y fotogénico para Instagram (como ocurre con Garosu-dan-gil en Seúl).
+El propio nombre es una combinación de "Hwangnam" (el barrio) y Gyeongnidan-gil, una calle de Seúl.
 
 Lo que hace que merezca la pena parar aquí no es un monumento en concreto, sino el ambiente: techos de tejas bajos, pequeños escaparates y una escala genuinamente paseable que contrasta con los sitios históricos más monumentales de Gyeongju, a apenas unos minutos de distancia.
 

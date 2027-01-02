@@ -1,6 +1,6 @@
 ---
 title: 'Lilau Square: Barra Travel Guide (4.2★)'
-description: Lilau Square in Barra, Macau is a small, open-all-hours plaza built around the old Lilau spring, part of the UNESCO-listed Historic Centre of Macao. 4.2★ (177 reviews). What visitors say, hours, and tips.
+description: Lilau Square in Barra, Macau is a small, open-all-hours plaza named after the old Lilau spring, part of the UNESCO-listed Historic Centre of Macao. 4.2★ (177 reviews). What visitors say, hours, and tips.
 country: Macau
 region: Barra
 category: hidden-gem
@@ -44,7 +44,7 @@ place:
 tags:
   - barra
   - Lilau Square
-quickAnswer: Lilau Square in Barra, Macau is a small, open-all-hours plaza built around the old Lilau spring, part of the UNESCO-listed Historic Centre of Macao. Plan on 15 to 30 minutes and pair it with the Mandarin's House next door (closed Wednesdays) and A-Ma Temple a short walk downhill.
+quickAnswer: Lilau Square in Barra, Macau is a small, open-all-hours plaza named after the old Lilau spring, part of the UNESCO-listed Historic Centre of Macao. Plan on 15 to 30 minutes and pair it with the Mandarin's House next door (closed Wednesdays) and A-Ma Temple a short walk downhill.
 faq:
   - q: How do I get to Lilau Square?
     a: >-
@@ -70,11 +70,11 @@ faq:
       Temple are a short walk downhill, and St. Lawrence's Church is uphill.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## A spring the city was built around
 
-Largo do Lilau is small enough to cross in twenty steps. Pastel Portuguese-era houses frame it, and big trees shade the paving. The centrepiece is the Lilau spring, now a fountain set into a wall. For centuries it was one of the main sources of fresh water on the peninsula.
+Largo do Lilau is small enough to cross in twenty steps. Pastel Portuguese-era houses frame it, and big trees shade the paving. The centrepiece is a fountain set into a wall. The old Lilau spring itself still exists, on higher ground close by rather than in the square. For centuries the spring was one of the main sources of fresh water on the peninsula.
 
 This was one of the first neighbourhoods Portuguese settlers lived in. The square sits inside the Historic Centre of Macao, inscribed by UNESCO in 2005. There's no gate or ticket booth, and the plaza is open 24 hours. Most visitors walk past on their way to A-Ma Temple, so it usually feels much quieter than Senado Square.
 

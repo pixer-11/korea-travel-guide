@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: san-sebastian-haizearen-orrazia
-srcHash: '8dbe0398a9ba'
+srcHash: '61b49be2cac6'
 title: 'Haizearen Orrazia: Guía de viaje de San Sebastián'
 description: Haizearen Orrazia ("El Peine del Viento") se encuentra en el extremo occidental de la playa de Ondarreta, donde el paseo marítimo termina en las rocas bajo el Monte Igueldo.
-quickAnswer: 'Haizearen Orrazia ("El Peine del Viento") se encuentra en el extremo occidental de la playa de Ondarreta, donde el paseo marítimo termina en las rocas bajo el Monte Igueldo. Es gratuito, no tiene personal y está abierto todo el día y toda la noche, así que el verdadero truco está en el momento: ve antes de las 9:00 para tener las garras de hierro y el oleaje casi para ti solo, ya que el mediodía, el final de la tarde y los fines de semana atraen a las multitudes más grandes. Calcula entre 20 y 30 minutos allí, más si caminas todo el recorrido de La Concha y Ondarreta para llegar hasta él.'
+quickAnswer: 'Haizearen Orrazia ("El Peine del Viento") se encuentra en el extremo occidental de la playa de Ondarreta, donde el paseo marítimo termina en las rocas bajo el Monte Igueldo. Es gratuito, no tiene personal y está abierto todo el día y toda la noche, así que el verdadero truco está en el momento: ve antes de las 9:00 para tener las garras de acero y el oleaje casi para ti solo, ya que el mediodía, el final de la tarde y los fines de semana atraen a las multitudes más grandes. Calcula entre 20 y 30 minutos allí, más si caminas todo el recorrido de La Concha y Ondarreta para llegar hasta él.'
 faq:
   - q: ¿Cómo se llega a Haizearen Orrazia (El Peine del Viento)?
     a: Camina por el paseo marítimo desde la playa de La Concha/Ondarreta —unos 30-40 minutos desde el Casco Viejo— o toma un autobús que vaya hacia Ondarreta/Igueldo, que te deja a pocos minutos a pie. Se encuentra justo en la base del funicular del Monte Igueldo.
@@ -20,9 +20,9 @@ faq:
 
 ## Por qué ir
 
-Sientes el cambio antes de verlo. Caminando hacia el oeste por Ondarreta, el paseo cuidado —corredores, cochecitos, helados— empieza a despoblarse, los edificios dan paso al acantilado desnudo, y el viento, canalizado entre el Monte Igueldo y el Atlántico abierto, cobra de repente un peso real. Ese es precisamente el punto. Eduardo Chillida colocó sus tres garras de hierro rojo óxido exactamente donde el mar se estrecha y el oleaje se acumula contra las rocas, de modo que las esculturas no solo reposan en el paisaje: parecen estar forcejeando con él.
+Sientes el cambio antes de verlo. Caminando hacia el oeste por Ondarreta, el paseo cuidado —corredores, cochecitos, helados— empieza a despoblarse, los edificios dan paso al acantilado desnudo, y el viento, canalizado entre el Monte Igueldo y el Atlántico abierto, cobra de repente un peso real. Ese es precisamente el punto. Eduardo Chillida colocó sus tres garras de acero rojo óxido exactamente donde el mar se estrecha y el oleaje se acumula contra las rocas, de modo que las esculturas no solo reposan en el paisaje: parecen estar forcejeando con él.
 
-Dos están ancladas justo frente a la costa, semisumergidas, y una tercera está atornillada al propio mirador pavimentado. En un día de mar agitado, la espuma llega hasta la barandilla y empapa el metal, oscureciéndolo.
+Las tres están fijadas en rocas naturales al borde del mar, justo más allá del mirador pavimentado. En un día de mar agitado, la espuma llega hasta la barandilla y empapa el metal, oscureciéndolo.
 
 Chillida, el escultor más famoso de San Sebastián, terminó la obra en 1977 tras aproximadamente una década de planificación con un ingeniero para asegurarse de que las formas resistieran el Atlántico. Desde entonces se ha convertido en una de las cosas más fotografiadas de la ciudad —genuinamente uno de los lugares más visitados y con más reseñas de San Sebastián—, así que no esperes tenerlo para ti solo en temporada alta.
 
@@ -34,13 +34,13 @@ Si prefieres no caminar de ida y vuelta, los autobuses urbanos que recorren el p
 
 ## Lo que realmente verás
 
-De cerca, las formas en garra son más grandes y más rugosas de lo que sugieren las fotos: gruesas placas de hierro remachadas, picadas y con vetas de óxido, deliberadamente dejadas a la intemperie en lugar de pulidas. Las dos piezas orientadas al mar reposan sobre afloramientos rocosos y quedan parcialmente cubiertas por las olas en marea alta; la tercera, incrustada en la plaza de piedra, se ha convertido en un banco y punto de fotos informal.
+De cerca, las formas en garra son más grandes y más rugosas de lo que sugieren las fotos: acero grueso, picado y con vetas de óxido, deliberadamente dejado a la intemperie en lugar de pulido. En el pavimento junto a ellas hay bufaderos y, cuando hay mar de fondo, el mar empuja aire y agua hacia arriba a través de ellos.
 
-No hay taquilla, ni señalización más allá de una pequeña placa, ni tienda de recuerdos: solo el mirador pavimentado, un muro de piedra curvo que también sirve de asiento, y el Atlántico abierto extendiéndose hasta el horizonte. La luz tenue de invierno o una tormenta que se aproxima le sientan mucho mejor a la obra que un mediodía de cielo azul despejado; el dramatismo que Chillida imprimió en el hierro necesita mal tiempo para apreciarse de verdad.
+No hay taquilla, ni señalización más allá de una pequeña placa, ni tienda de recuerdos: solo el mirador pavimentado, un muro de piedra curvo que también sirve de asiento, y el Atlántico abierto extendiéndose hasta el horizonte. La luz tenue de invierno o una tormenta que se aproxima le sientan mucho mejor a la obra que un mediodía de cielo azul despejado; el dramatismo que Chillida imprimió en el acero necesita mal tiempo para apreciarse de verdad.
 
 ## Cuándo ir
 
-Al ser una escultura pública al aire libre sin verja, se puede visitar las 24 horas del día, todos los días de la semana —realmente no hay una mala hora según las normas, solo una mala hora según las multitudes. El amanecer es el momento más tranquilo y fotogénico, con una luz suave y rasante sobre el hierro oxidado y mucha menos gente en tu foto. La luz de antes de la puesta de sol es igual de buena, pero la compartes con quienes salen a pasear por la tarde.
+Al ser una escultura pública al aire libre sin verja, se puede visitar las 24 horas del día, todos los días de la semana —realmente no hay una mala hora según las normas, solo una mala hora según las multitudes. El amanecer es el momento más tranquilo y fotogénico, con una luz suave y rasante sobre el acero oxidado y mucha menos gente en tu foto. La luz de antes de la puesta de sol es igual de buena, pero la compartes con quienes salen a pasear por la tarde.
 
 El mediodía en verano, especialmente los fines de semana, trae grupos turísticos caminando por el paseo desde La Concha, así que la pequeña plaza-mirador puede llegar a sentirse realmente abarrotada. La temporada de tormentas (de otoño a invierno) es cuando la escultura se gana su fama, con olas rompiendo de forma espectacular sobre las rocas; eso sí, mantente detrás de las barandillas, ya que el oleaje aquí es más fuerte de lo que parece.
 

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: fujairah-fujairah-fort
-srcHash: 'd0083efb7bde'
+srcHash: 'ac13b36b2511'
 title: 'Fuerte de Fujairah: Guía de viaje'
-description: El Fuerte de Fujairah es el fuerte en pie más antiguo de los Emiratos Árabes Unidos, construido entre 1500 y 1550 d. C. sobre un afloramiento rocoso en Al Sharyah, justo al lado del Museo de Fujairah.
-quickAnswer: El Fuerte de Fujairah (Fujairah Fort) es el fuerte en pie más antiguo de los Emiratos Árabes Unidos, construido entre 1500 y 1550 d. C. sobre un afloramiento rocoso en Al Sharyah, justo al lado del Museo de Fujairah. Calcula entre 30 y 45 minutos para recorrer los terrenos y subir hacia las torres; ve a primera hora de la mañana o justo antes de la puesta de sol para evitar el calor y aprovechar la mejor luz para las fotos. Combina bien con el Heritage Village (Aldea del Patrimonio) situado a sus pies y con el museo de al lado, así que reserva medio día para todo el conjunto.
+description: El Fuerte de Fujairah es uno de los fuertes más antiguos de los Emiratos Árabes Unidos, construido entre 1500 y 1550 d. C. sobre un afloramiento rocoso en Al Sharyah, justo al lado del Museo de Fujairah.
+quickAnswer: El Fuerte de Fujairah (Fujairah Fort) es uno de los fuertes más antiguos de los Emiratos Árabes Unidos, construido entre 1500 y 1550 d. C. sobre un afloramiento rocoso en Al Sharyah, justo al lado del Museo de Fujairah. Calcula entre 30 y 45 minutos para recorrer los terrenos y subir hacia las torres; ve a primera hora de la mañana o justo antes de la puesta de sol para evitar el calor y aprovechar la mejor luz para las fotos. Combina bien con el Heritage Village (Aldea del Patrimonio) situado a sus pies y con el museo de al lado, así que reserva medio día para todo el conjunto.
 faq:
   - q: ¿Cuánto tiempo debería planear pasar en el Fuerte de Fujairah?
     a: La mayoría de los visitantes pasa entre 30 y 45 minutos en el fuerte propiamente dicho; reserva medio día si además visitas el Museo de Fujairah y el Heritage Village contiguos.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-El Fuerte de Fujairah (Fujairah Fort) está considerado ampliamente como el fuerte más antiguo de los Emiratos Árabes Unidos, construido entre 1500 y 1550 d. C. mucho antes que los demás fuertes costeros del país. Se alza sobre un afloramiento rocoso natural que domina Al Sharyah, lo que le confería una posición defensiva privilegiada para vigilar el acceso desde las montañas Hajar hacia la costa.
+El Fuerte de Fujairah (Fujairah Fort) figura entre los fuertes más antiguos y grandes de los Emiratos Árabes Unidos y fue construido entre 1500 y 1550 d. C. Se alza sobre un afloramiento rocoso natural que domina Al Sharyah, lo que le confería una posición defensiva privilegiada para vigilar el acceso desde las montañas Hajar hacia la costa.
 
 La estructura está construida con materiales locales (piedra, adobe y coral) y su silueta de tres torres circulares unidas por gruesos muros defensivos es una de las vistas más fotografiadas de la ciudad de Fujairah. No se trata de un fuerte convertido en pieza de museo perfectamente cuidada; buena parte de su atractivo reside en que todavía parece una fortificación en funcionamiento que ha resistido cinco siglos, incluidos los disparos de cañón de principios del siglo XX.
 
@@ -40,7 +40,7 @@ Al pie de la colina, el Heritage Village contiguo recrea un asentamiento tradici
 
 Los meses más frescos de los EAU, aproximadamente de noviembre a marzo, hacen que subir a las torres del fuerte resulte mucho más cómodo, ya que la roca expuesta apenas ofrece sombra. Dentro del día, las mejores franjas horarias son a primera hora de la mañana (poco después de la apertura) o la hora previa a la puesta de sol — tanto por haber menos afluencia de gente como por la luz cálida sobre los muros de piedra, que queda especialmente bien en fotos.
 
-Las visitas en verano (de junio a septiembre) son posibles, pero la piedra expuesta y la falta de sombra hacen que el mediodía resulte muy duro; si tienes que ir en verano, procura hacerlo en la primera o última hora del horario de apertura. Confirma el horario actual antes de ir, ya que puede variar en torno a los días festivos y el Ramadán.
+Las visitas en verano (de junio a septiembre) son posibles, pero la piedra expuesta y la falta de sombra hacen que el mediodía resulte muy duro; si tienes que ir en verano, procura hacerlo en la primera o última hora del horario de apertura. El fuerte abre todos los días de 8:00 a 18:00. Confírmalo antes de ir, ya que el horario puede variar en torno a los días festivos y el Ramadán.
 
 ## Cómo visitarlo como un local
 

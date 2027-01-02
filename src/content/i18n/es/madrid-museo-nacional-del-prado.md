@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: madrid-museo-nacional-del-prado
-srcHash: '41fab7a8732a'
+srcHash: 'fbc2fee2038e'
 title: 'Museo Nacional del Prado: Guía de viaje de Madrid'
 description: El Prado es el museo de arte imprescindible de Madrid, hogar de "Las Meninas" de Velázquez, las "Pinturas negras" de Goya y una de las mejores colecciones de El Greco del mundo.
 quickAnswer: El Prado es el museo de arte imprescindible de Madrid, hogar de "Las Meninas" de Velázquez, las "Pinturas negras" de Goya y una de las mejores colecciones de El Greco del mundo. Entra por la puerta de los Jerónimos, en la calle Felipe IV, reserva al menos 2,5-3 horas y compra las entradas con hora fija por internet con antelación para evitar colas. Para disfrutar de la visita con la mayor tranquilidad posible, ve entre semana por la mañana, justo a la hora de apertura.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-El Museo Nacional del Prado, en el barrio del Retiro de Madrid, alberga una de las colecciones de pintura europea más profundas del mundo, que abarca desde el siglo XII hasta el XIX. Su reputación se apoya en tres maestros españoles: Diego Velázquez, cuyas "Las Meninas" presiden toda una sala y siguen siendo una de las pinturas más analizadas del arte occidental; Francisco Goya, representado a lo largo de toda su carrera, desde sus alegres cartones para tapices hasta las desgarradoras "Pinturas negras" y "El tres de mayo de 1808"; y El Greco, cuyas figuras alargadas y místicas llenan varias salas.
+El Museo Nacional del Prado, en el barrio del Retiro de Madrid, alberga una de las colecciones de pintura europea más profundas del mundo, que abarca desde el siglo XII hasta principios del XX. Su reputación se apoya en tres maestros españoles: Diego Velázquez, cuyas "Las Meninas" presiden toda una sala y siguen siendo una de las pinturas más analizadas del arte occidental; Francisco Goya, representado a lo largo de toda su carrera, desde sus alegres cartones para tapices hasta las desgarradoras "Pinturas negras" y "El tres de mayo de 1808"; y El Greco, cuyas figuras alargadas y místicas llenan varias salas.
 
 Más allá del canon español, los fondos flamencos e italianos del Prado —"El jardín de las delicias" de El Bosco, Tiziano, Rubens, van der Weyden— son lo bastante sólidos como para sostener por sí solos grandes museos.
 

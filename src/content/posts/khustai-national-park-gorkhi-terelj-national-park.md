@@ -52,7 +52,7 @@ faq:
     a: The Chinggis Khaan Equestrian Statue at Tsonjin Boldog makes an easy stop on the road between the city and the park. Khustai National Park, home of the takhi, is a separate overnight trip west of Ulaanbaatar.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-02'
 ---
 ## Rock, river and larch
 
@@ -67,7 +67,7 @@ What most people come to see:
 - **Turtle Rock (Melkhii Khad):** a granite outcrop that really does look like a tortoise, right beside the main road.
 - **Aryabal Meditation Temple:** a Buddhist temple on a hillside. You reach it over a footbridge, then climb a long stairway lined with signboards carrying teachings.
 - **The Tuul and Terelj rivers:** braided channels and gravel banks where you can sit with the hills all around you.
-- **The hot springs** the park is known for. Ask your camp or driver which ones are reachable this season.
+- **The Yestii hot springs:** natural springs far upstream, nearly 100 km beyond the tourist camps. Ask your camp or driver whether they can be reached.
 
 ## On the way: the steel horseman
 

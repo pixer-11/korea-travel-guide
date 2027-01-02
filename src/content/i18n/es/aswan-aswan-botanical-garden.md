@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: aswan-aswan-botanical-garden
-srcHash: '4aa810d68e38'
+srcHash: 'ef92670df1ad'
 title: 'Jardín Botánico de Asuán: guía de viaje (4.4★)'
 description: 'El Jardín Botánico de Asuán ocupa toda la isla Kitchener, en pleno Nilo y justo al oeste de la isla Elefantina. 4.4★ (2,436 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'El Jardín Botánico de Asuán ocupa toda la isla Kitchener, situada en el Nilo justo al oeste de la isla Elefantina. Solo se llega en barco: en faluca o en lancha desde la Corniche, o con un breve trayecto desde Elefantina. Abre de 8am a 5pm. Los momentos más tranquilos son de 8am a 11am entre semana y de 8am a 9am los fines de semana, así que conviene salir temprano.'
@@ -26,7 +26,7 @@ Desde la Corniche se divisa, al otro lado del río, una estrecha franja verde en
 
 ## El legado de Kitchener
 
-En la década de 1890 la isla fue cedida a lord Kitchener, que entonces estaba al mando del ejército egipcio. Él la convirtió en su jardín privado e hizo traer plantas de la India, del Sudeste Asiático y de otras regiones de África. En la zona todavía se la conoce por su nombre, isla Kitchener, mientras que su nombre árabe, Geziret el-Nabatat, significa «isla de las Plantas».
+La isla le fue concedida a lord Kitchener durante sus años en Egipto. Él la convirtió en su jardín privado e hizo traer plantas de la India, del Sudeste Asiático y de otras regiones de África. En la zona todavía se la conoce por su nombre, isla Kitchener, mientras que su nombre árabe, Geziret el-Nabatat, significa «isla de las Plantas».
 
 Hoy el Estado la gestiona como jardín botánico. Aun así, su trazado conserva el aire de una finca particular cuidada con esmero durante décadas:
 

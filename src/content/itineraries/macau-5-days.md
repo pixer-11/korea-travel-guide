@@ -65,7 +65,7 @@ itinerary:
           transit: false
       - slug: barra-lilau-square
         slot: afternoon
-        why: On the way down from Penha Hill, take a breather in the little square built around the old Lilau spring. Mandarin's House is just next door.
+        why: On the way down from Penha Hill, take a breather in the little square named after the old Lilau spring. Mandarin's House is just next door.
         dwellMin: 30
         walkToNext:
           km: 0

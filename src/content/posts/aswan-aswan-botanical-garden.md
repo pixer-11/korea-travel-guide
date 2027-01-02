@@ -74,7 +74,7 @@ faq:
     a: Elephantine Island is right next door. The Tombs of the Nobles at Qubbet el-Hawa, the Aga Khan Mausoleum and the Monastery of St Simeon are all on the west bank, and one boat trip can link them up. The mausoleum's interior is closed to the public, so you see it from outside. The Nubian Museum is back on the east bank.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## An island you reach under sail
 
@@ -84,7 +84,7 @@ From the Corniche you look across the river at a low strip of green between Elep
 
 ## What Kitchener left behind
 
-In the 1890s the island was handed to Lord Kitchener, then commanding the Egyptian army. He turned it into a private garden and had plants shipped in from India, Southeast Asia and other parts of Africa. Locally it still goes by his name, Kitchener's Island, and the Arabic name Geziret el-Nabatat means "Island of Plants".
+The island was given to Lord Kitchener during his years in Egypt. He turned it into a private garden and had plants shipped in from India, Southeast Asia and other parts of Africa. Locally it still goes by his name, Kitchener's Island, and the Arabic name Geziret el-Nabatat means "Island of Plants".
 
 The state now runs it as a botanical garden. The layout still feels like a private estate that someone tended for decades:
 

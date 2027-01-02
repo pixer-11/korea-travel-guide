@@ -2,7 +2,7 @@
 lang: zh
 slug: macau-5-days
 sourceHash: 81208b6d582175951f7d0a84d392210db6650358
-sourceText: f13f0eafc0685764c97e6b95ff3f0644f82105fa
+sourceText: 41bc5c38babfe0b36742652a24f6e589529a1c23
 title: 澳门5日游：路氹度假村、妈阁历史风貌、东望洋山与路环
 description: 用5天逛澳门，从路氹的度假村走到妈阁的湖畔和山丘，再登上东望洋山看炮台，最后去路环逛海滩、公园和村里的庙宇。
 quickAnswer: 第一天逛路氹的运河和艺术馆。第二天登上澳门旅游塔俯瞰市区，再步行游览妈阁。第三天从市场一路走到东望洋山。最后两天留给路环，先走海岸步道、逛海滩，隔天再看大熊猫，探访村里的庙宇，到黑沙公园休息。
@@ -34,7 +34,7 @@ whys:
   cotai-londoner-galleries: 午饭后走几分钟就能到这间小艺术馆。来这里的游客不多，下午可以安安静静地看展。
   barra-macau-tower-convention-and-entertainment-center: 透过观景台的玻璃地板往下看，湖面和堤道上来往的车辆就在脚下。上午登塔，游客通常少一些。
   barra-chapel-of-our-lady-of-penha: 从澳门旅游塔一路走上山，到了山顶的小教堂旁不妨歇歇脚，眺望南湾湖、跨海大桥和氹仔。
-  barra-lilau-square: 从西望洋山下来，在围着亚婆井老泉修建的小广场上歇歇脚。旁边就是郑家大屋。
+  barra-lilau-square: 从西望洋山下来，在因亚婆井老泉而得名的小广场上歇歇脚。旁边就是郑家大屋。
   barra-mandarin-s-house: 亚婆井前地旁就是这座修复后的广式大宅。去妈阁庙之前，留一个半小时细看传统岭南民居的格局。
   macau-a-ma-temple: 从郑家大屋步行不远，就到了这座始建于1488年、供奉海神妈祖的庙宇。沿着山坡上的小径慢慢往上走就好。
   macau-red-market: 这座建于1936年的装饰艺术风格建筑里，至今仍是生鲜市场。早上趁人还不多，慢慢逛逛各个摊位。

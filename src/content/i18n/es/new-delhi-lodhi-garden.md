@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-delhi-lodhi-garden
-srcHash: 'eb9a5bc57191'
+srcHash: 'bdfdc9930593'
 title: 'Jardín Lodhi: guía de viaje de Nueva Delhi (4.6★)'
 description: 'En pleno centro de Delhi, el Jardín Lodhi ocupa 36 hectáreas salpicadas de tumbas de las épocas sayyid y lodhi, levantadas en los siglos XV y XVI. Conviene ir nada más abrir, antes de que lleguen el calor y la gente. 4.6★ (59,138 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno centro de Delhi, el Jardín Lodhi ocupa 36 hectáreas salpicadas de tumbas de las épocas sayyid y lodhi, levantadas en los siglos XV y XVI. Lo ideal es llegar nada más abrir, antes de que aprieten el calor y las multitudes. La entrada es gratuita y el jardín abre todos los días de 5am a 8pm de abril a septiembre y de 6am a 8pm de octubre a marzo. Entre semana, la franja más tranquila va de 7am a 10am. Los fines de semana se llena enseguida a partir de la 1pm, así que merece la pena organizarse para madrugar.
@@ -26,7 +26,7 @@ No se trata de ningún rincón secreto. Es uno de los espacios verdes más visit
 
 ## Qué verá realmente
 
-Las dos grandes construcciones abovedadas son el Bara Gumbad y el Sheesh Gumbad. Ambas son tumbas anónimas del periodo lodhi y se encuentran muy cerca una de otra, hacia el centro del jardín. Si sigue avanzando por los senderos sinuosos, llegará a la Tumba de Muhammad Shah. Este edificio octogonal, rodeado de chhatris, data de la dinastía sayyid y se remonta a la década de 1440.
+Las dos grandes construcciones abovedadas son el Bara Gumbad y el Sheesh Gumbad. Ambas son del periodo lodhi y se encuentran muy cerca una de otra, hacia el centro del jardín. El Sheesh Gumbad alberga tumbas que nadie ha identificado con certeza; el Bara Gumbad no tiene ninguna tumba en su interior y a menudo se describe como la puerta de entrada a la mezquita contigua. Si sigue avanzando por los senderos sinuosos, llegará a la Tumba de Muhammad Shah. Este edificio octogonal, rodeado de chhatris, data de la dinastía sayyid y se remonta a la década de 1440.
 
 Además de los monumentos, el parque cuenta con:
 - Una rosaleda que alcanza su máximo esplendor en invierno (diciembre–febrero)

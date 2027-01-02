@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: central-lan-kwai-fong
-srcHash: '8f74394fde33'
+srcHash: 'c5a4a0029273'
 title: 'Lan Kwai Fong: guía de viaje de Central (4.2★)'
 description: 'A poca distancia a pie al este de Sheung Wan, Lan Kwai Fong concentra la vida nocturna más intensa de Central: bares, discotecas y restaurantes se suceden en una callejuela en pendiente con forma de L y en la vecina D''Aguilar Street. 4.2★ (10,381 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'A poca distancia a pie al este de Sheung Wan, Lan Kwai Fong concentra la vida nocturna más intensa de Central: bares, discotecas y restaurantes se suceden en una callejuela en pendiente con forma de L y en la vecina D''Aguilar Street. Las calles están abiertas las 24 horas, pero cada bar fija su propio horario, así que conviene consultarlo antes de ir. Es una zona muy concurrida. Si busca sitio para sentarse, llegue a primera hora de la noche; si prefiere el bullicio completo de la fiesta callejera, venga tarde un fin de semana.'
@@ -20,7 +20,7 @@ faq:
 
 ## Una callejuela cuesta arriba
 
-Lan Kwai Fong se asienta sobre una ladera. Su breve trazado en forma de L sube desde D'Aguilar Street hacia Wyndham Street. Sobre el empedrado se abren directamente las terrazas de los bares y las barras de los bajos, y en las noches de mayor afluencia nadie se queda tras las puertas.
+Lan Kwai Fong se asienta sobre una ladera. Su breve trazado en forma de L parte de D'Aguilar Street, sube y vuelve a encontrarse con ella más arriba. Sobre el empedrado se abren directamente las terrazas de los bares y las barras de los bajos, y en las noches de mayor afluencia nadie se queda tras las puertas.
 
 El nombre chino, 蘭桂坊, une la orquídea (lan) y el osmanto (kwai) con fong, término antiguo para designar una callejuela o una plaza. Pero no se deje llevar por el nombre e imagine un jardín: lo que encontrará son luces de neón, rótulos amontonados y una multitud que bebe en plena calzada.
 

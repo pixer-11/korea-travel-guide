@@ -56,9 +56,9 @@ faq:
     a: Allow 1–2 hours for the nave, crypts, museum, Bleikeller and tower, or about 30 minutes for the nave alone. The Town Hall, the Roland statue and the Town Musicians statue are right on the square. Böttcherstraße and the Schnoor quarter are a few minutes' walk away.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
-Two dark-brick towers with green copper spires rise over the eastern edge of Bremen's Marktplatz. Parts of the north tower date back to the Middle Ages. The first church here dates to 789. Work on the present cathedral began after a fire in 1041. Between 1888 and 1893, builders reconstructed the south tower and rebuilt part of the north tower after centuries of damage.
+Two tall towers with green copper spires rise over the eastern edge of Bremen's Marktplatz. Parts of the north tower date back to the Middle Ages. The first church here dates to 789. Work on the present cathedral began after a fire in 1041. Between 1888 and 1893, builders reconstructed the south tower and rebuilt part of the north tower after centuries of damage.
 
 That mix is the reason to come. Inside one building you get Romanesque crypts, a Gothic nave, 19th-century stonework and a cellar of mummified bodies. You also get a tower climb with the whole old town below you.
 

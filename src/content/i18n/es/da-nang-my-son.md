@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: da-nang-my-son
-srcHash: '32f6d5893979'
+srcHash: '523fbd5c1658'
 title: 'My Son: guía de viaje desde Da Nang (4.5★)'
-description: 'My Son es un conjunto de templos hinduistas de ladrillo rojo, ya erosionados por el tiempo, construidos por el reino de Champa entre los siglos IV y XIV, a unos 40 minutos de Hoi An o 1.5 horas al suroeste de Da Nang. 4.5★ (13,228 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: My Son es un conjunto de templos hinduistas de ladrillo rojo, ya erosionados por el tiempo, construidos por el reino de Champa entre los siglos IV y XIV, a unos 40 minutos de Hoi An o 1.5 horas al suroeste de Da Nang. Abre todos los días de 6am a 5pm; conviene llegar justo a la apertura o después de las 3pm para evitar la avalancha de autobuses turísticos que se concentra entre las 9am y la 1pm los fines de semana. Calcule medio día, contando el traslado, y use calzado adecuado, ya que el terreno es selva irregular y piedra rota.
+description: 'My Son es un conjunto de templos hinduistas de ladrillo rojo, ya erosionados por el tiempo, construidos por el reino de Champa entre los siglos IV y XIII, a unos 40 minutos de Hoi An o 1.5 horas al suroeste de Da Nang. 4.5★ (13,228 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: My Son es un conjunto de templos hinduistas de ladrillo rojo, ya erosionados por el tiempo, construidos por el reino de Champa entre los siglos IV y XIII, a unos 40 minutos de Hoi An o 1.5 horas al suroeste de Da Nang. Abre todos los días de 6am a 5pm; conviene llegar justo a la apertura o después de las 3pm para evitar la avalancha de autobuses turísticos que se concentra entre las 9am y la 1pm los fines de semana. Calcule medio día, contando el traslado, y use calzado adecuado, ya que el terreno es selva irregular y piedra rota.
 faq:
   - q: ¿Cómo llego a My Son desde Da Nang?
     a: El trayecto en auto hacia el suroeste toma alrededor de 1.5 horas. Puede sumarse a un tour grupal con recogida en van, contratar un auto privado o ir en moto si se siente cómodo en carreteras rurales. La mayoría de los tours que salen de Da Nang también pasan por Hoi An.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué My Son es importante
 
-Mucho antes de que los faroles de Hoi An o las playas de Da Nang atrajeran a un solo turista, este valle ya era el corazón religioso del reino de Champa. Durante casi mil años, desde el siglo IV hasta el XIV, My Son funcionó como capital espiritual. Lo que queda hoy es un conjunto de torres de ladrillo hundidas en una cuenca selvática rodeada de montañas, talladas con bailarinas, deidades y serpientes que han sobrevivido a los monzones, al musgo y a una guerra.
+Mucho antes de que los faroles de Hoi An o las playas de Da Nang atrajeran a un solo turista, este valle ya era el corazón religioso del reino de Champa. Durante casi mil años, desde el siglo IV hasta el XIII, My Son funcionó como capital espiritual. Lo que queda hoy es un conjunto de torres de ladrillo hundidas en una cuenca selvática rodeada de montañas, talladas con bailarinas, deidades y serpientes que han sobrevivido a los monzones, al musgo y a una guerra.
 
 ## Cómo llegar
 

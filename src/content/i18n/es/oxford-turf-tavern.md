@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: oxford-turf-tavern
-srcHash: 'b4bb58675894'
+srcHash: '43bdbbac7f77'
 title: 'Turf Tavern: guía de viaje de Oxford (4.5★)'
 description: En pleno centro de Oxford, en Bath Place, se esconde el pub Turf Tavern, al que se llega por estrechos callejones que parten de Holywell Street y New College Lane, junto al Puente de los Suspiros. Con 4.5★ (7,340 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: En pleno centro de Oxford, en Bath Place, se esconde el pub Turf Tavern, al que se llega por estrechos callejones que parten de Holywell Street y New College Lane, junto al Puente de los Suspiros. Sirve cerveza tradicional de barril y los platos clásicos de taberna, y su jardín se extiende al pie de la antigua muralla de la ciudad. Los momentos más tranquilos son los días laborables de 11am–2pm y a partir de las 10pm. Conviene evitar los fines de semana entre la 1pm y las 9pm, cuando registra la mayor afluencia.
@@ -34,7 +34,7 @@ En las tardes de calor el patio se llena enseguida, y frente a las ventanillas d
 
 ## Yardas de cerveza, una célebre calada sin tragar y el inspector Morse
 
-El Turf colecciona anécdotas y las cuenta encantado. La más conocida tiene como protagonista a Bob Hawke, que más tarde sería primer ministro de Australia. Cuando estudiaba en Oxford como becario Rhodes, en la década de 1950, se bebió una yarda de cerveza (dos pintas y media) en unos once segundos. Según la tradición del pub, la hazaña ocurrió aquí, y la historia vuelve a contarse cada vez que alguien levanta uno de esos vasos alargados.
+El Turf colecciona anécdotas y las cuenta encantado. La más conocida tiene como protagonista a Bob Hawke, que más tarde sería primer ministro de Australia. Cuando estudiaba en Oxford como becario Rhodes, en la década de 1950, se bebió una yarda de cerveza (dos pintas y media) en unos once segundos. Según la tradición del pub, la hazaña ocurrió aquí, aunque un historiador ha demostrado que el pub no tuvo ninguna relación con el récord.
 
 La segunda anécdota pertenece a otro becario Rhodes, Bill Clinton. La leyenda local sitúa en el patio del Turf su famoso episodio del «no llegué a inhalar».
 

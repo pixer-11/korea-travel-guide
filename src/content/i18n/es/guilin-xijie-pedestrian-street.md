@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: guilin-xijie-pedestrian-street
-srcHash: '6886829255f6'
+srcHash: '274d29abd677'
 title: 'Calle Peatonal Xijie: Guía de Viaje de Guilin (4.1★)'
-description: 'Xijie (calle Oeste) es el antiguo núcleo peatonal de Yangshuo: un callejón empedrado de fachadas de las dinastías Ming y Qing convertidas en cafés, bares y puestos de artesanía, encajado entre el río Li y los picos kársticos. 4.1★ (259 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'Xijie (calle Oeste) es el antiguo núcleo peatonal de Yangshuo: un callejón empedrado de fachadas de las dinastías Ming y Qing convertidas en cafés, bares y puestos de artesanía, encajado entre el río Li y los picos kársticos. En realidad pertenece al condado de Yangshuo, dentro del área metropolitana de Guilin, a una hora u hora y media en autobús o coche desde la ciudad de Guilin. Calcula entre 2 y 3 horas tranquilas, más si te quedas a tomar una cerveza junto al río al atardecer.'
+description: 'Xijie (calle Oeste) es el antiguo núcleo peatonal de Yangshuo: un callejón empedrado de casas antiguas, algunas de las dinastías Ming y Qing, convertidas en cafés, bares y puestos de artesanía, encajado entre el río Li y los picos kársticos. 4.1★ (259 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: 'Xijie (calle Oeste) es el antiguo núcleo peatonal de Yangshuo: un callejón empedrado de casas antiguas, algunas de las dinastías Ming y Qing, convertidas en cafés, bares y puestos de artesanía, encajado entre el río Li y los picos kársticos. En realidad pertenece al condado de Yangshuo, dentro del área metropolitana de Guilin, a una hora u hora y media en autobús o coche desde la ciudad de Guilin. Calcula entre 2 y 3 horas tranquilas, más si te quedas a tomar una cerveza junto al río al atardecer.'
 faq:
   - q: ¿Cómo llego a Xijie desde la ciudad de Guilin?
     a: Toma un autobús desde la estación de autobuses de larga distancia de Guilin hasta Yangshuo (unos 70-90 minutos) y luego camina o toma un taxi entre 10 y 15 minutos hasta Xijie. Muchos visitantes prefieren llegar en un crucero por el río Li, que atraca a poca distancia a pie de la calle.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Xijie no es una "calle antigua" fabricada para turistas: lo es de verdad. Hay registros de un mercado en este lugar desde la dinastía Sui, y el callejón empedrado que existe hoy todavía discurre entre fachadas de ladrillo centenarias, ahora ocupadas por teterías, panaderías y bares en lugar de comerciantes de arroz.
+Xijie no es una "calle antigua" fabricada para turistas: lo es de verdad. Hay registros de un mercado en este lugar desde la dinastía Sui, y el callejón empedrado pasa junto a casas antiguas, en su mayoría de décadas y no de siglos, ahora ocupadas por teterías, panaderías y bares en lugar de comerciantes de arroz.
 
 Lo que hace especial el lugar es su entorno. Las torres de piedra caliza kárstica se alzan justo detrás de los tejados, así que hasta un paseo de cinco minutos parece transcurrir sobre un decorado, con un paisaje por el que en otro sitio pagarías un crucero fluvial para verlo.
 
@@ -34,7 +34,7 @@ Desde allí, un paseo de 10 a 15 minutos o un taxi corto llevan hasta la propia 
 
 La calle en sí es la atracción principal: lo mejor es pasear sin prisa, más que ir marcando lugares de una lista.
 
-- Fachadas comerciales de las dinastías Ming y Qing, hoy ocupadas por tiendas en lugar de museos
+- Fachadas de casas antiguas, algunas de las dinastías Ming y Qing, hoy ocupadas por tiendas en lugar de museos
 - Terrazas junto al río Li, en el extremo este de la calle, con los picos kársticos como telón de fondo
 - Bocados locales como el pescado a la cerveza (啤酒鱼) y los fideos de arroz rellenos, que se venden en pequeños puestos
 - Puestos de artesanía y textiles con batik, bordados y caligrafía

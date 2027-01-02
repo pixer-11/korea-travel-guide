@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: genoa-piazza-caricamento
-srcHash: '560c73022b6f'
+srcHash: '90bb175b57a9'
 title: 'Piazza Caricamento: guía de viaje de Génova (4.2★)'
 description: 'Piazza Caricamento es la plaza abierta del antiguo frente portuario de Génova, donde el Porto Antico se encuentra con el centro histórico medieval, a poca distancia a pie de la estación de metro San Giorgio. 4.2★ (331 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: Piazza Caricamento es la plaza abierta del antiguo frente portuario de Génova, donde el Porto Antico se encuentra con el centro histórico medieval, a poca distancia a pie de la estación de metro San Giorgio. Es un espacio público abierto las 24 horas. Dedícale entre 30 y 60 minutos para ver el Palazzo San Giorgio, los soportales de Sottoripa y probar un cucurucho de pescado frito, y luego sigue camino hacia el Acuario o sube por Via San Lorenzo hasta la catedral.
@@ -20,7 +20,7 @@ faq:
 
 El puerto de Génova y su casco antiguo se encuentran a lo largo de una amplia franja empedrada: esa franja es Piazza Caricamento. A un lado se alzan los mástiles de los barcos, el Acuario y la blanca grúa Bigo diseñada por Renzo Piano. Al otro, edificios altos y pintados se elevan sobre una profunda hilera de arcos. Por encima, una carretera de hormigón sobre pilares deja pasar el tráfico.
 
-El nombre es literal. *Caricamento* significa "carga", y aquí era donde las mercancías subían y bajaban de los barcos. Las mercancías ya no están, pero la plaza sigue siendo un cruce de caminos en pleno funcionamiento. Es un lugar de paso hacia otro destino, y recompensa a quien se detiene un momento.
+El nombre es literal. *Caricamento* significa "carga", y el nombre data de 1854, cuando la plaza pasó a ser la terminal ferroviaria de las mercancías del puerto. Las mercancías ya no están, pero la plaza sigue siendo un cruce de caminos en pleno funcionamiento. Es un lugar de paso hacia otro destino, y recompensa a quien se detiene un momento.
 
 ## Una plaza construida para la carga
 

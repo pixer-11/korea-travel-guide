@@ -2,7 +2,7 @@
 lang: zh
 slug: macau-3-days
 sourceHash: 0faedc51f474ff8fa807efc83d820559a30a9a1c
-sourceText: c0b3f23faa4f1d36073c9b3b1c36d56332a28066
+sourceText: 671dabd868060247a14d678bc33cfcfc79178f06
 title: 澳门三日游：妈阁历史街区、路氹度假村与路环海岸
 description: 从西湾湖畔的澳门旅游塔俯瞰市区，再探访妈阁的圣堂、老宅和庙宇。第二天逛路氹的室内水道和艺廊，第三天去路环看大熊猫，漫步黑沙海滩。
 quickAnswer: 第一天从澳门旅游塔出发，登上西望洋山参观圣堂，再经亚婆井前地下山，依次游览郑家大屋和妈阁庙。第二天逛澳门威尼斯人，在Chelsea Garden简单吃顿午餐，下午去伦敦人艺廊看展。第三天上午游览妈祖文化村和大熊猫馆，下午沿水库散步，再去黑沙海滩和黑沙公园。
@@ -27,7 +27,7 @@ days:
 whys:
   barra-macau-tower-convention-and-entertainment-center: 趁上午塔里人少，乘电梯登上观景台。透过脚下的玻璃地板，可以俯看西湾湖和堤道上来往的车辆。
   barra-chapel-of-our-lady-of-penha: 游览澳门旅游塔后，登上西望洋山，看看这座1935年重建的小教堂。下午留出一小时参观圣堂，眺望南湾湖、跨海大桥和氹仔。
-  barra-lilau-square: 从圣堂沿坡往下走，就到了围绕老泉眼而建的亚婆井前地。在这座小广场上待半小时，再去旁边的郑家大屋。
+  barra-lilau-square: 从圣堂沿坡往下走，就到了因老泉眼而得名的亚婆井前地。在这座小广场上待半小时，再去旁边的郑家大屋。
   barra-mandarin-s-house: 从亚婆井前地走一分钟，就到了这座修复后的广式家族大宅。宅院很大，留出一个半小时慢慢参观，再往下走去妈阁庙。
   macau-a-ma-temple: 从郑家大屋往下走8分钟，就到了依山而建的妈阁庙，这座庙始建于1488年，供奉海神妈祖。周末下午，山坡上的狭窄小径往往比较拥挤。
   cotai-the-venetian-macao: 在彩绘天幕下，看看贡多拉沿着室内水道缓缓驶过。想拍照时少些路人入镜，就一早过来。

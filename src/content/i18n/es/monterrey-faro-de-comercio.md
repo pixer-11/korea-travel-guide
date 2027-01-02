@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: monterrey-faro-de-comercio
-srcHash: 'd7dcada1a582'
+srcHash: 'a5a31bcae6db'
 title: 'Faro del Comercio: guía de viaje de Monterrey (4.3★)'
 description: 'Esbelto monumento de concreto anaranjado, el Faro del Comercio se alza en la Macroplaza, en el límite occidental del Barrio Antiguo, en pleno centro de Monterrey. 4.3★ (123 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En la Macroplaza, en el límite occidental del Barrio Antiguo y en pleno centro de Monterrey, se alza el Faro del Comercio, un esbelto monumento de concreto anaranjado. Lo diseñó Luis Barragán en 1984 y se concibió para lanzar rayos láser sobre la ciudad por la noche. Como es una escultura al aire libre, puede acercarse a ella a cualquier hora. Bastan de 15 a 30 minutos para verla, así que conviene combinarla con la Catedral y con una velada en el Barrio Antiguo.
 faq:
   - q: ¿Dónde se encuentra exactamente el Faro del Comercio en Monterrey?
-    a: Se alza en la Macroplaza, justo detrás de la Catedral Metropolitana de Monterrey, en el límite occidental del Barrio Antiguo, dentro del Centro. La parada más cercana es la estación Zaragoza, de la Línea 2 del Metro.
+    a: Se alza en la Macroplaza, frente a la Catedral Metropolitana de Monterrey, en el límite occidental del Barrio Antiguo, dentro del Centro. La parada más cercana es la estación Zaragoza, de la Línea 2 del Metro.
   - q: ¿Se puede entrar o subir al Faro del Comercio?
     a: No. Es una escultura monumental maciza, sin acceso para el público. Se contempla desde la plaza y, al estar al aire libre, puede verse a cualquier hora.
   - q: ¿Sigue funcionando el láser por la noche?
@@ -22,7 +22,7 @@ faq:
 
 Pese a su nombre, el Faro del Comercio no tiene nada de faro convencional. Se trata de una losa alta de concreto anaranjado y caras planas que, con unos 70 metros de altura, brota directamente del pavimento de la Macroplaza. Vista de perfil, apenas es una línea. De frente, en cambio, se convierte en un muro de color recortado contra la silueta gris del Cerro de la Silla.
 
-Se levanta justo detrás de la Catedral Metropolitana de Monterrey. La piedra clara y la fachada barroca del templo conviven así con un monolito modernista desprovisto de todo ornamento, sin que nadie haya intentado armonizar ambos estilos. Como la mayoría de los visitantes se dedica a fotografiar la catedral, el Faro suele recibir mucha menos atención de la que merece.
+Se levanta en la Macroplaza, frente a la Catedral Metropolitana de Monterrey. La piedra clara y la fachada barroca del templo conviven así con un monolito modernista desprovisto de todo ornamento, sin que nadie haya intentado armonizar ambos estilos. Como la mayoría de los visitantes se dedica a fotografiar la catedral, el Faro suele recibir mucha menos atención de la que merece.
 
 ## El homenaje de Barragán al comercio
 
@@ -44,7 +44,7 @@ Al anochecer la torre se ilumina, y bajo la luz artificial el anaranjado adquier
 
 El Faro se encuentra en una de las plazas públicas más grandes del mundo, lo que facilita trazar un recorrido a pie. Muy cerca quedan:
 
-- **La Catedral Metropolitana de Monterrey**, justo a su lado
+- **La Catedral Metropolitana de Monterrey**, justo enfrente
 - **El Palacio Municipal**, sede del ayuntamiento, que da a la plaza
 - **El MARCO (Museo de Arte Contemporáneo)**, en el extremo sur, cerca de la catedral
 - **El Barrio Antiguo**, casco viejo de calles empedradas con bares y galerías, situado inmediatamente al este

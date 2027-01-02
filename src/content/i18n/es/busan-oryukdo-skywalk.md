@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: busan-oryukdo-skywalk
-srcHash: 'e3c4c8c6e835'
+srcHash: '98feb7851600'
 title: 'Oryukdo Skywalk: guía de viaje de Busan (4.3★)'
-description: 'El Oryukdo Skywalk es una plataforma voladiza de piso de vidrio, gratuita, en Nam-gu (Busan), que se proyecta 11 metros sobre el mar hacia la isla Oryukdo. 4.3★ (11.310 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Oryukdo Skywalk es una plataforma voladiza de piso de vidrio, gratuita, en Nam-gu (Busan), que se proyecta 11 metros sobre el mar hacia la isla Oryukdo. De octubre a mayo abre de 9:00 a 18:00 y de junio a septiembre, de 9:00 a 19:00, con último acceso diez minutos antes del cierre. Los fines de semana entre las 10:00 y las 18:00 es cuando más gente hay, así que la mejor opción para evitar aglomeraciones es ir un día de semana justo a la apertura. Calcula entre 30 y 45 minutos, e ídealmente combínalo con un paseo por el sendero costero cercano.
+description: 'El Oryukdo Skywalk es una plataforma voladiza de piso de vidrio, gratuita, en Nam-gu (Busan), que se proyecta 11 metros sobre el mar hacia los islotes Oryukdo. 4.3★ (11.310 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Oryukdo Skywalk es una plataforma voladiza de piso de vidrio, gratuita, en Nam-gu (Busan), que se proyecta 11 metros sobre el mar hacia los islotes Oryukdo. De octubre a mayo abre de 9:00 a 18:00 y de junio a septiembre, de 9:00 a 19:00, con último acceso diez minutos antes del cierre. Los fines de semana entre las 10:00 y las 18:00 es cuando más gente hay, así que la mejor opción para evitar aglomeraciones es ir un día de semana justo a la apertura. Calcula entre 30 y 45 minutos, e idealmente combínalo con un paseo por el sendero costero cercano.
 faq:
   - q: ¿Cuánto cuesta visitar el Oryukdo Skywalk?
     a: La entrada es gratuita. No hay taquilla ni sistema de reservas. Simplemente llegas, te pones los cubrezapatos protectores de uso obligatorio y pasas a la plataforma.

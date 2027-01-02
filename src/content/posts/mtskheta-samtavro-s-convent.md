@@ -59,14 +59,14 @@ faq:
     a: Svetitskhoveli Cathedral is a short walk away in the town centre. Jvari Monastery stands on the hill across the Aragvi river. Both are part of the same UNESCO World Heritage listing as Samtavro.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Stone walls, a working convent
 
 Samtavro is a working convent first. It's a monument second. Thick stone walls run around the compound, and behind them the nuns keep up a daily round of services. Their gardens, paths and candle stands are part of the place, not a backdrop to it.
 
-The main church is the Church of the Transfiguration, a cross-domed building from the 11th century. Its outer walls are plain, heavy stone. Inside, restored wall paintings cover the surfaces, and gilded icons catch whatever light comes through the narrow windows. It's still a place of prayer, so you'll usually find people lighting candles and kissing icons while you're there.
+The main church is the Church of the Transfiguration, a cross-domed building from the 11th century. Its outer walls are built of yellow and brown stone, with rich carving on the southern and northern sides. Inside, fragments of wall paintings remain in the dome and the altar, and gilded icons catch the light from the windows. It's still a place of prayer, so you'll usually find people lighting candles and kissing icons while you're there.
 
 ## Why Samtavro matters to Georgians
 

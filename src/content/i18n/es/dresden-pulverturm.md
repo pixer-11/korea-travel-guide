@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: dresden-pulverturm
-srcHash: '48d463656015'
+srcHash: '4b3fcde3a377'
 title: 'Pulverturm: dónde comer en Dresde (4.6★)'
-description: 'En An der Frauenkirche 12, en pleno Dresden-Altstadt, el Pulverturm sirve contundentes platos sajones con servicio en mesa. Ocupa las bóvedas de un edificio de varios siglos situado a pocos pasos de la Frauenkirche, en el Neumarkt. 4.6★ (5,085 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En An der Frauenkirche 12, en pleno Dresden-Altstadt, el Pulverturm sirve contundentes platos sajones con servicio en mesa. Ocupa las bóvedas de un edificio de varios siglos situado a pocos pasos de la Frauenkirche, en el Neumarkt. Sus precios son algo elevados y tiene muchísima demanda, así que conviene reservar. Los fines de semana, entre las 14:00 y las 22:00, se llena más que nunca, por lo que es mejor evitar esa franja. Tenga en cuenta también que los miércoles cierra.
+description: 'En An der Frauenkirche 12, en pleno Dresden-Altstadt, el Pulverturm sirve contundentes platos sajones con servicio en mesa. Ocupa las bóvedas del sótano del reconstruido Coselpalais, a pocos pasos de la Frauenkirche, en el Neumarkt. 4.6★ (5,085 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En An der Frauenkirche 12, en pleno Dresden-Altstadt, el Pulverturm sirve contundentes platos sajones con servicio en mesa. Ocupa las bóvedas del sótano del reconstruido Coselpalais, a pocos pasos de la Frauenkirche, en el Neumarkt. Sus precios son algo elevados y tiene muchísima demanda, así que conviene reservar. Los fines de semana, entre las 14:00 y las 22:00, se llena más que nunca, por lo que es mejor evitar esa franja. Tenga en cuenta también que los miércoles cierra.
 faq:
   - q: ¿Cuál es el momento más tranquilo para ir al Pulverturm?
     a: La previsión no marca ninguna franja tranquila; la de mayor afluencia es la de los fines de semana de 14:00 a 22:00 (entre semana, de 18:00 a 21:00), así que procure evitarla. Los sábados y domingos el restaurante abre a las 11:00, de modo que un almuerzo a última hora de la mañana se adelanta a ese pico. Otra alternativa para esquivarlo es comer entre semana a partir del mediodía, ya sea lunes, martes o jueves.
@@ -22,7 +22,7 @@ faq:
 
 Aquí la ubicación lo es casi todo. Al salir por la puerta del Pulverturm, situado en An der Frauenkirche 12, se encuentra uno de inmediato con la cúpula de arenisca de la iglesia más fotografiada de Dresde. Entre ambos edificios se extiende el Neumarkt, con sus fachadas barrocas reconstruidas en tonos pastel ocre y crema.
 
-El nombre, que significa «torre de la pólvora», remite a las antiguas fortificaciones de la ciudad, pues en este rincón del casco antiguo se alzaba en su día un polvorín defensivo. Hoy la antigüedad del edificio forma parte de la experiencia. El comedor, de aire tradicional, ocupa una construcción con varios siglos de historia y resulta ideal para un almuerzo sin prisas o una velada completa.
+El nombre, que significa «torre de la pólvora», remite a las antiguas fortificaciones de la ciudad, pues en este rincón del casco antiguo se alzaba en su día un polvorín defensivo. En el sótano se conservan restos de aquella torre y una bóveda del siglo XVIII, aunque el palacio que se alzaba encima fue destruido en 1945 y no volvió a estar terminado hasta 2000. El comedor, de aire tradicional, resulta ideal para un almuerzo sin prisas o una velada completa.
 
 ## Qué se sirve en la mesa
 

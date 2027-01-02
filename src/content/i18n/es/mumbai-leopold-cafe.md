@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mumbai-leopold-cafe
-srcHash: '0080b59a1397'
+srcHash: '75a9c387283d'
 title: 'Leopold Cafe: Guía de viaje de Mumbai (4.2★)'
 description: 'Leopold Cafe es el histórico bar-restaurante de 1871 situado en Colaba Causeway, abierto todos los días de 7:30 a. m. a 12:30 a. m., donde se sirve de todo, desde tortillas hasta butter chicken y cerveza fría, bajo ventiladores de techo que giran despacio y paredes cubiertas de espejos. 4.2★ (33,226 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Leopold Cafe es el histórico bar-restaurante de 1871 situado en Colaba Causeway, abierto todos los días de 7:30 a. m. a 12:30 a. m., donde se sirve de todo, desde tortillas hasta butter chicken y cerveza fría, bajo ventiladores de techo que giran despacio y paredes cubiertas de espejos. Los fines de semana, de 3 p. m. a 11 p. m., es cuando más gente hay, así que si quieres conseguir mesa sin esperar, ve entre las 7:30 a. m. y el mediodía, cualquier día de la semana. Calcula entre 45 y 90 minutos para la visita, o más si te instalas con una bebida a observar el ir y venir de Colaba Causeway.
@@ -22,7 +22,7 @@ Antes de ver siquiera el cartel, ya se huele Leopold Cafe: pan tostado, masa fri
 
 ## Por qué vale la pena la parada
 
-Leopold sirve tragos desde 1871, lo que lo hace más antiguo que la mayoría de los países que hoy le envían turistas. El menú es una cápsula del tiempo del cosmopolitismo de la Bombay colonial: las parrilladas al estilo continental conviven con el pollo picante de estilo chino y los clásicos indios con toque parsi, mientras la barra sirve desde lima soda fresca hasta whisky y cócteles. No busca ser sutil ni lo pretende: es un café en funcionamiento que, de paso, resulta histórico, no una pieza de museo.
+Leopold se fundó en 1871, al principio como almacén mayorista de aceite de cocina, lo que lo hace más antiguo que la mayoría de los países que hoy le envían turistas. El menú es una cápsula del tiempo del cosmopolitismo de la Bombay colonial: las parrilladas al estilo continental conviven con el pollo picante de estilo chino y los clásicos indios con toque parsi, mientras la barra sirve desde lima soda fresca hasta whisky y cócteles. No busca ser sutil ni lo pretende: es un café en funcionamiento que, de paso, resulta histórico, no una pieza de museo.
 
 Las marcas de balas en la pared y una pequeña placa recuerdan, sin estridencias, los atentados terroristas de 2008, que Leopold sobrevivió y tras los cuales reabrió apenas días después. Esa capacidad de resistir es, en parte, la razón por la que los propios habitantes de Mumbai le siguen teniendo verdadero cariño, más allá de las multitudes de turistas.
 
@@ -50,6 +50,6 @@ Leopold está firmemente instalado en el circuito turístico: es uno de los caf�
 
 Hoy en día, la gran mayoría paga con tarjeta o con UPI (pago móvil), aunque el efectivo también funciona sin problema; dejar el vuelto o una propina modesta sobre la mesa es lo habitual, sin que exista un porcentaje fijo.
 
-No hay un sistema real de reservas para visitas informales: en las horas pico se hace fila en la puerta y se asigna mesa a medida que se liberan, así que una pareja consigue sitio más rápido que un grupo de seis. El error de etiqueta más común entre quienes visitan por primera vez es tratar el lugar únicamente como una foto vinculada a los atentados de 2008; para los locales, es ante todo un café en funcionamiento con siglo y medio de historia.
+No hay un sistema real de reservas para visitas informales: en las horas pico se hace fila en la puerta y se asigna mesa a medida que se liberan, así que una pareja consigue sitio más rápido que un grupo de seis. El error de etiqueta más común entre quienes visitan por primera vez es tratar el lugar únicamente como una foto vinculada a los atentados de 2008; para los locales, es ante todo un café en funcionamiento, parte de un negocio con siglo y medio de historia.
 
 Lo apropiado es leer la pequeña placa conmemorativa con respeto y luego acomodarse a pedir como cualquiera. Basta con decir "Leopold" para que cualquier taxista o conductor de auto-rickshaw en el sur de Mumbai sepa exactamente dónde dejarte.

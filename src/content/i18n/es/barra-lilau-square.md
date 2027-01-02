@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: barra-lilau-square
-srcHash: '898ecea1a9f8'
+srcHash: '054d5a749038'
 title: 'Plaza de Lilau: guía de viaje de Barra (4.2★)'
-description: 'En el barrio de Barra, en Macao, la Plaza de Lilau es una pequeña plaza abierta a todas horas que rodea el antiguo manantial de Lilau y forma parte del Centro Histórico de Macao, declarado Patrimonio de la Humanidad por la UNESCO. 4.2★ (177 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En el barrio de Barra, en Macao, la Plaza de Lilau es una pequeña plaza abierta a todas horas. Se formó alrededor del antiguo manantial de Lilau y pertenece al Centro Histórico de Macao, declarado Patrimonio de la Humanidad por la UNESCO. Con 15 a 30 minutos basta para recorrerla. Puede combinar la visita con la Casa del Mandarín, que está al lado (cierra los miércoles), y con el Templo de A-Ma, a un breve paseo cuesta abajo.
+description: 'En el barrio de Barra, en Macao, la Plaza de Lilau es una pequeña plaza abierta a todas horas que toma su nombre del antiguo manantial de Lilau y forma parte del Centro Histórico de Macao, declarado Patrimonio de la Humanidad por la UNESCO. 4.2★ (177 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: En el barrio de Barra, en Macao, la Plaza de Lilau es una pequeña plaza abierta a todas horas. Toma su nombre del antiguo manantial de Lilau y pertenece al Centro Histórico de Macao, declarado Patrimonio de la Humanidad por la UNESCO. Con 15 a 30 minutos basta para recorrerla. Puede combinar la visita con la Casa del Mandarín, que está al lado (cierra los miércoles), y con el Templo de A-Ma, a un breve paseo cuesta abajo.
 faq:
   - q: ¿Cómo se llega a la Plaza de Lilau?
     a: Desde la Plaza del Senado hay unos 20 minutos a pie hacia el sur por las callejuelas antiguas, pasando junto a la Iglesia de San Lorenzo. Si viene de Taipa, tome el metro ligero (LRT) hasta la estación de Barra, junto al Templo de A-Ma, y suba unos minutos a pie.
@@ -20,7 +20,7 @@ faq:
 
 ## Un manantial en torno al cual creció la ciudad
 
-El Largo do Lilau es tan pequeño que se cruza en veinte pasos. Lo rodean casas de tonos pastel de la época portuguesa, y unos árboles frondosos dan sombra al empedrado. En el centro de todo está el manantial de Lilau, convertido hoy en una fuente empotrada en un muro. Durante siglos fue una de las principales fuentes de agua dulce de la península.
+El Largo do Lilau es tan pequeño que se cruza en veinte pasos. Lo rodean casas de tonos pastel de la época portuguesa, y unos árboles frondosos dan sombra al empedrado. En el centro de todo hay una fuente empotrada en un muro. El antiguo manantial de Lilau todavía existe, pero no en la plaza, sino en un punto más alto muy cercano. Durante siglos, el manantial fue una de las principales fuentes de agua dulce de la península.
 
 Este fue uno de los primeros barrios donde se asentaron los colonos portugueses. La plaza forma parte del Centro Histórico de Macao, inscrito por la UNESCO en 2005. No hay verja ni taquilla, y se puede visitar las 24 horas. Como la mayoría de los visitantes solo la atraviesan de camino al Templo de A-Ma, suele estar mucho más tranquila que la Plaza del Senado.
 

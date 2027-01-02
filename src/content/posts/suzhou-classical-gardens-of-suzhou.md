@@ -1,6 +1,6 @@
 ---
 title: 'Classical Gardens of Suzhou: Travel Guide'
-description: The "Classical Gardens of Suzhou" is a UNESCO World Heritage designation covering nine separate historic gardens scattered around the old city, not one single site. The most visit-worthy are the Humble Administrator's Garden (Zhuozheng Yuan), Lingering Garden (Liu Yuan), and Master of the Nets Garden (Wangshi Yuan).
+description: The "Classical Gardens of Suzhou" is a UNESCO World Heritage designation covering nine separate historic gardens, eight in Suzhou and one in the nearby town of Tongli, not one single site. The most visit-worthy are the Humble Administrator's Garden (Zhuozheng Yuan), Lingering Garden (Liu Yuan), and Master of the Nets Garden (Wangshi Yuan).
 country: China
 region: Suzhou
 category: attraction
@@ -54,7 +54,7 @@ place:
 tags:
   - suzhou
   - Suzhou Classical Gardens
-quickAnswer: The "Classical Gardens of Suzhou" is a UNESCO World Heritage designation covering nine separate historic gardens scattered around the old city, not one single site. The most visit-worthy are the Humble Administrator's Garden (Zhuozheng Yuan), Lingering Garden (Liu Yuan), and Master of the Nets Garden (Wangshi Yuan). Plan on visiting two or three in a day rather than trying to see all nine, budget 1–1.5 hours per garden, and go early morning on a weekday to beat tour groups. Most are open year-round, but spring (March–May) and autumn (September–November) show off the pavilions and rockeries at their best.
+quickAnswer: The "Classical Gardens of Suzhou" is a UNESCO World Heritage designation covering nine separate historic gardens, eight in Suzhou and one in the nearby town of Tongli, not one single site. The most visit-worthy are the Humble Administrator's Garden (Zhuozheng Yuan), Lingering Garden (Liu Yuan), and Master of the Nets Garden (Wangshi Yuan). Plan on visiting two or three in a day rather than trying to see all nine, budget 1–1.5 hours per garden, and go early morning on a weekday to beat tour groups. Most are open year-round, but spring (March–May) and autumn (September–November) show off the pavilions and rockeries at their best.
 faq:
   - q: Is the "Classical Gardens of Suzhou" one ticketed site?
     a: No, it's a UNESCO World Heritage designation covering nine separate gardens around Suzhou. Each has its own entrance and ticket; there's no single combined pass covering all of them.
@@ -68,7 +68,7 @@ faq:
     a: Spring (March–May) and autumn (September–November) offer the most pleasant weather and best scenery; go on weekday mornings to avoid the heaviest tour-group crowds.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 

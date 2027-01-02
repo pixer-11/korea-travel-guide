@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-eungbongsan-palgakjeong-pavilion
-srcHash: '8b003b4302ff'
+srcHash: '28f3861cb202'
 title: 'Pabellón Palgakjeong de Eungbongsan: guía de viaje de Seúl (4.6★)'
 description: En lo alto de Eungbongsan, una pequeña colina rocosa de Geumho-dong (Seongdong-gu, Seúl), se alza el pabellón Palgakjeong, una estructura octogonal de madera que ofrece una de las mejores vistas nocturnas gratuitas del río Han. Con 4.6★ (1,544 reseñas), aquí encontrará opiniones de los visitantes, horarios y consejos.
 quickAnswer: En lo alto de Eungbongsan, una pequeña colina rocosa de Geumho-dong, en el distrito de Seongdong-gu (Seúl), se alza el pabellón Palgakjeong. Esta estructura octogonal de madera es uno de los mejores lugares gratuitos de la ciudad para contemplar el río Han de noche. Para llegar, tome la línea Gyeongui–Jungang hasta la estación Eungbong y suba a pie durante unos 15 minutos. Lo ideal es llegar poco antes de la puesta de sol, para ver el paisaje con luz natural y después iluminado, o bien a comienzos de abril, cuando la forsitia tiñe de amarillo toda la colina.
@@ -20,7 +20,7 @@ faq:
 
 ## Una colina hecha para mirar al sur
 
-Eungbongsan es una colina baja pero empinada, de apenas unas decenas de metros de altura y casi toda de granito. Surge de golpe entre los bloques de viviendas de Seongdong-gu, justo donde el arroyo Jungnangcheon desemboca en el río Han. Gracias a su posición en ese meandro, desde la cima se domina el río con una amplitud poco común.
+Eungbongsan es una colina baja pero empinada, de apenas unos 95 metros de altura y casi toda de granito. Surge de golpe entre los bloques de viviendas de Seongdong-gu, justo donde el arroyo Jungnangcheon desemboca en el río Han. Gracias a su posición en ese meandro, desde la cima se domina el río con una amplitud poco común.
 
 En lo más alto se encuentra Palgakjeong, nombre que significa sencillamente «pabellón octogonal». Se trata de una construcción tradicional de madera con aleros pintados, levantada sobre una base de piedra. Desde allí, la mirada cruza el agua hasta los rascacielos de Gangnam, mientras los puentes de Dongho y Seongsu atraviesan el río a sus pies. Si la tarde está despejada, también se distinguen la Lotte World Tower al sureste y la N Seoul Tower, sobre el monte Namsan, al oeste.
 

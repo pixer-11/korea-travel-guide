@@ -45,26 +45,26 @@ tags:
   - "old quarter"
 quickAnswer: "Faro de Comercio is a slim orange concrete monument on the Macroplaza, at the western edge of Barrio Antiguo in central Monterrey. Luis Barragán designed it in 1984, and it is built to send laser beams across the city at night. It's an outdoor sculpture you can walk up to at any hour, and 15–30 minutes is enough, so pair it with the Cathedral and an evening in Barrio Antiguo."
 faq:
-  - q: "Where exactly is Faro de Comercio in Monterrey?"
-    a: "It stands on the Macroplaza right behind the Catedral Metropolitana de Monterrey, at the western edge of Barrio Antiguo in the Centro district. Zaragoza station on Metro Line 2 is the closest stop."
-  - q: "Can you go inside or up the Faro de Comercio?"
-    a: "No. It's a solid monumental sculpture with no public access. You view it from the plaza, and since it's open-air it can be seen at any hour."
-  - q: "Does the laser still shine at night?"
-    a: "The tower was built to project laser beams across the city at night, but it doesn't run every evening. Count on seeing the floodlit tower and treat the laser as a bonus if it's on."
-  - q: "How long should I spend there?"
-    a: "15 to 30 minutes covers it. Most people combine it with the cathedral, MARCO, Paseo Santa Lucía or dinner in Barrio Antiguo."
-  - q: "Who designed the Faro de Comercio?"
-    a: "Luis Barragán, working with Raúl Ferrera. It was completed in 1984 for the centenary of Monterrey's Chamber of Commerce."
+  - q: Where exactly is Faro de Comercio in Monterrey?
+    a: It stands on the Macroplaza facing the Catedral Metropolitana de Monterrey, at the western edge of Barrio Antiguo in the Centro district. Zaragoza station on Metro Line 2 is the closest stop.
+  - q: Can you go inside or up the Faro de Comercio?
+    a: No. It's a solid monumental sculpture with no public access. You view it from the plaza, and since it's open-air it can be seen at any hour.
+  - q: Does the laser still shine at night?
+    a: The tower was built to project laser beams across the city at night, but it doesn't run every evening. Count on seeing the floodlit tower and treat the laser as a bonus if it's on.
+  - q: How long should I spend there?
+    a: 15 to 30 minutes covers it. Most people combine it with the cathedral, MARCO, Paseo Santa Lucía or dinner in Barrio Antiguo.
+  - q: Who designed the Faro de Comercio?
+    a: Luis Barragán, working with Raúl Ferrera. It was completed in 1984 for the centenary of Monterrey's Chamber of Commerce.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## An orange blade beside the cathedral
 
 Faro de Comercio is not built like a lighthouse. It is a tall, flat-sided slab of orange concrete, roughly 70 metres high, rising straight out of the paving of the Macroplaza. Seen side-on it is almost a line. From the front it is a wall of colour against the grey ridge of the Cerro de la Silla.
 
-It stands right behind the Catedral Metropolitana de Monterrey. The cathedral's pale stone and baroque façade sit next to a modernist monolith with no ornament at all. Nobody tries to blend the two. Most visitors are photographing the cathedral, so the Faro often gets far less attention than it deserves.
+It stands on the Macroplaza, facing the Catedral Metropolitana de Monterrey. The cathedral's pale stone and baroque façade sit next to a modernist monolith with no ornament at all. Nobody tries to blend the two. Most visitors are photographing the cathedral, so the Faro often gets far less attention than it deserves.
 
 ## Barragán's tribute to commerce
 
@@ -86,7 +86,7 @@ The tower is lit in the evening, and the orange reads very differently under art
 
 The Faro sits on one of the largest public squares in the world, so it is easy to string together a walking loop. Nearby, on foot:
 
-- **Catedral Metropolitana de Monterrey**, directly beside it
+- **Catedral Metropolitana de Monterrey**, directly opposite it
 - **Palacio Municipal**, the city hall that faces the plaza
 - **MARCO (Museo de Arte Contemporáneo)**, at the southern end near the cathedral
 - **Barrio Antiguo**, the old quarter of cobbled streets, bars and galleries just east

@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: ha-long-bay-sung-sot-cave
-srcHash: '461a87933457'
+srcHash: 'aa75a0c18751'
 title: 'Cueva Sung Sot: Guía de viaje de la bahía de Ha Long'
-description: La cueva Sung Sot (Sorpresa), en la isla Bo Hon, en la bahía de Ha Long, es la cueva más grande y más visitada de la bahía, a la que solo se llega en barco, normalmente como parada en un crucero de un día o en un itinerario nocturno en junco.
-quickAnswer: La cueva Sung Sot (Sorpresa), en la isla Bo Hon, en la bahía de Ha Long, es la cueva más grande y más visitada de la bahía, a la que solo se llega en barco, normalmente como parada en un crucero de un día o en un itinerario nocturno en junco. Reserva entre 45 y 60 minutos para recorrer a pie las dos cámaras conectadas por escaleras de piedra iluminadas, y ve a primera hora de la mañana o a última de la tarde para evitar la avalancha de grupos turísticos. Está en la Ruta 2, una de las rutas turísticas establecidas de la bahía, así que comprueba que tu crucero incluya Sung Sot antes de reservar.
+description: La cueva Sung Sot (Sorpresa), en la isla Bo Hon, en la bahía de Ha Long, es una de las cuevas más grandes y visitadas de la bahía, y solo se llega a ella en barco, normalmente como parada en un crucero de un día o en un itinerario nocturno en junco.
+quickAnswer: La cueva Sung Sot (Sorpresa), en la isla Bo Hon, en la bahía de Ha Long, es una de las cuevas más grandes y visitadas de la bahía, y solo se llega a ella en barco, normalmente como parada en un crucero de un día o en un itinerario nocturno en junco. Reserva entre 45 y 60 minutos para recorrer a pie las dos cámaras conectadas por escaleras de piedra iluminadas, y ve a primera hora de la mañana o a última de la tarde para evitar la avalancha de grupos turísticos. Está en la Ruta 2, una de las rutas turísticas establecidas de la bahía, así que comprueba que tu crucero incluya Sung Sot antes de reservar.
 faq:
   - q: ¿Cómo se llega a la cueva Sung Sot?
     a: Solo en barco, como parte de un crucero de un día por la bahía de Ha Long o de un tour nocturno en junco que zarpe desde el muelle de Tuan Chau o Bai Chay, en la ciudad de Ha Long. Es una parada de la Ruta 2, una de las rutas turísticas establecidas de la bahía, y a menudo se combina con la isla Ti Top.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-La cueva Sung Sot —cuyo nombre se traduce como "Cueva de la Sorpresa"— se ha ganado su reputación de 4.5 estrellas como la caverna kárstica más grande y espectacular de la bahía de Ha Long. Exploradores franceses la documentaron por primera vez en 1901, y sigue siendo el referente con el que se compara cualquier otra cueva de la bahía.
+La cueva Sung Sot —cuyo nombre se traduce como "Cueva de la Sorpresa"— se ha ganado su reputación de 4.5 estrellas como una de las cavernas kársticas más grandes y espectaculares de la bahía de Ha Long. Exploradores franceses la documentaron por primera vez en 1901, y sigue siendo el referente con el que se compara cualquier otra cueva de la bahía.
 
 La cueva abarca más de 10.000 metros cuadrados en total, pero lo que la distingue no es solo su tamaño. Se divide en dos cámaras bien diferenciadas y el paso de una a otra está pensado para lograr el máximo efecto teatral. Un pasaje bajo y estrecho se abre de pronto a una sala inmensa, cuyo techo está salpicado de estalactitas iluminadas con luces de colores cambiantes.
 

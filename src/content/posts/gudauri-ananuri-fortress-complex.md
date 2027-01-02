@@ -79,7 +79,7 @@ faq:
     a: 45–90 minutes covers the Church of the Assumption's carved façades, the smaller church, the climb up Sheupovari tower and a walk down to the reservoir.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 Stone walls run down a grassy slope to turquoise water, and two church domes rise inside them. The Zhinvali Reservoir laps almost at the foot of the fortress. Cars on the Georgian Military Road slow on the bend right above it, and most of them pull in.
@@ -103,7 +103,7 @@ Go round to the outside walls of the larger church before you go in. The Church 
 
 Look for a large carved cross growing out of grapevines, the Georgian symbol tied to Saint Nino. There are figures and animals around it, and on the north side the stone is cut in a pattern like rope. Inside, the frescoes are darkened by candle smoke and partly lost.
 
-Next to it stands the smaller, older Church of the Saviour, and around them both are the bell tower and the walls. Give the carvings at least twenty minutes. Most visitors walk past them on the way to the view.
+Next to it stands a smaller, older church, and around them both are the bell tower and the walls. Give the carvings at least twenty minutes. Most visitors walk past them on the way to the view.
 
 ## Climbing Sheupovari, the tower that didn't surrender
 

@@ -62,7 +62,7 @@ It was built for summer visitors. In the 1890s Mar del Plata was turning into th
 The design came from Pedro Benoit, the architect also tied to the planning of La Plata. He chose the neo-Gothic style then popular across Europe. Look for these features:
 
 - Pointed arches over the doors and windows
-- A single tall central tower and spire, visible from blocks away
+- A tall central tower topped by a cross, with matching towers on either side
 - Buttressed side walls running the length of the nave
 - A main façade that faces the plaza head-on
 

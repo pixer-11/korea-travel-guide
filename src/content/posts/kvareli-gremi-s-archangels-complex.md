@@ -48,14 +48,14 @@ faq:
     a: Nekresi Monastery is nearby. Kvareli has the Ilia Chavchavadze house museum, tunnel wineries and Lake Kvareli. Telavi has the Batonis Tsikhe fortress. Do Gremi early, before any wine tastings.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 A single hill rises from the flat floor of the Alazani Valley, and the whole of a royal city now fits on it. A curtain wall runs around the top. Behind it are a domed brick church and a squat, multi-storey tower. Below, along the road, cars pull into a small lay-by. Grapevines run off toward the Greater Caucasus on the far side of the valley.
 
 ## The town Shah Abbas left behind
 
-Gremi was a capital, not a monastery. From the mid-15th century it was the seat of the Kingdom of Kakheti. It had a royal residence, markets, baths and a merchants' quarter strung along the Silk Road trade through eastern Georgia.
+Gremi was a capital, not a monastery. In the 16th and 17th centuries it was the seat of the Kingdom of Kakheti. It had a royal residence, markets, baths and a merchants' quarter strung along the Silk Road trade through eastern Georgia.
 
 In 1615 the armies of Shah Abbas I of Persia sacked it. The town was never rebuilt, and the court moved on to Telavi. Archaeologists have traced the lower town in the fields around the hill, but what you can walk through today is the fortified citadel on top.
 

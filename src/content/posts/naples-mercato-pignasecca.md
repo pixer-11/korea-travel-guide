@@ -1,9 +1,6 @@
 ---
 title: 'Mercato Pignasecca: Naples Travel Guide (4.4★)'
-description: >-
-  Mercato Pignasecca is Naples' oldest open-air market, tucked between the
-  Quartieri Spagnoli and Via Toledo in the Montesanto area. 4.4★ (350 reviews).
-  What visitors say, hours, and tips.
+description: Mercato Pignasecca is one of Naples' oldest open-air markets, tucked between the Quartieri Spagnoli and Via Toledo in the Montesanto area. 4.4★ (350 reviews). What visitors say, hours, and tips.
 country: Italy
 region: Naples
 category: hidden-gem
@@ -39,12 +36,7 @@ place:
 tags:
   - naples
   - local market
-quickAnswer: >-
-  Mercato Pignasecca is Naples' oldest open-air market, tucked between the
-  Quartieri Spagnoli and Via Toledo in the Montesanto area. It's a working
-  neighbourhood market rather than a tourist stop, so go in the morning when the
-  stalls are fullest and the fish is freshest. Budget half an hour to wander,
-  longer if you stop to eat at one of the fry stalls along the way.
+quickAnswer: Mercato Pignasecca is one of Naples' oldest open-air markets, tucked between the Quartieri Spagnoli and Via Toledo in the Montesanto area. It's a working neighbourhood market rather than a tourist stop, so go in the morning when the stalls are fullest and the fish is freshest. Budget half an hour to wander, longer if you stop to eat at one of the fry stalls along the way.
 faq:
   - q: Where exactly is Mercato Pignasecca?
     a: >-
@@ -74,12 +66,12 @@ faq:
       shopping than tour groups.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
 
 Naples has three big historic markets and Pignasecca is the one closest to the centre, wedged into the streets between Via Toledo and the Quartieri Spagnoli. Unlike the souvenir stretch of Via Toledo two minutes away, this is where people from Montesanto actually buy dinner.
 
-The name means "dry stick" or "dried up," and one popular explanation ties it to a tree that once stood on the site and withered, though nobody can prove it definitively. Whatever its origin, the market has been trading on this same ground since at least the 1600s, making it the oldest of Naples' open-air markets.
+One popular explanation ties the name to a lone pine (*pigna* in Neapolitan) that stood on the site and dried up, though nobody can prove it definitively. Whatever its origin, this is one of the oldest markets in Naples.
 
 ## The layout: piazza first, then the alleys
 

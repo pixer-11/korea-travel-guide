@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-kensington-market
-srcHash: 'd84a72afced8'
+srcHash: '6df236e4f784'
 title: 'Kensington Market: guía de viaje de Toronto (4.5★)'
 description: 'En pleno centro de Toronto, junto a Chinatown, Kensington Market forma una pequeña cuadrícula de calles estrechas y comerciales delimitada por Spadina Avenue, Bathurst Street, College Street y Dundas Street West. 4.5★ (426 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno centro de Toronto, junto a Chinatown, Kensington Market forma una pequeña cuadrícula de calles estrechas y comerciales delimitada por Spadina Avenue, Bathurst Street, College Street y Dundas Street West. Para llegar, tome el tranvía 510 Spadina o el 505 Dundas. Calcule entre dos y tres horas para recorrerlo a pie y, si prefiere las calles sin coches, venga en verano un domingo peatonal (Pedestrian Sunday).
@@ -28,7 +28,7 @@ Las calles son estrechas, y las aceras, todavía más. Augusta Avenue, Kensingto
 
 ## Cómo el mercado reunió tantos acentos
 
-A principios del siglo XX la zona era un barrio obrero de inmigrantes judíos. Durante décadas, los vecinos de Toronto lo llamaron el Mercado Judío, y el comercio salía de las casas hasta invadir el bordillo.
+Las primeras casas se levantaron en la década de 1880 para trabajadores irlandeses y escoceses, y a principios del siglo XX se instalaron inmigrantes judíos. Durante décadas, los vecinos de Toronto lo llamaron el Mercado Judío, y el comercio salía de las casas hasta invadir el bordillo.
 
 Con el tiempo llegaron nuevas oleadas. Las comunidades portuguesa, caribeña, china y latinoamericana, entre otras, fueron dejando sus propias tiendas, y por eso en una misma manzana pueden convivir un mostrador de quesos, un vendedor de especias y una ventanilla de empanadas. En 2006, Parks Canada declaró Kensington Market Sitio Histórico Nacional precisamente en reconocimiento a esta mezcla de comercio inmigrante.
 

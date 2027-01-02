@@ -1,8 +1,6 @@
 ---
 title: 'Fujairah Fort: Travel Guide'
-description: >-
-  Fujairah Fort is the oldest standing fort in the UAE, built between 1500 and
-  1550 CE on a rocky outcrop in Al Sharyah, right next to the Fujairah Museum.
+description: Fujairah Fort is one of the oldest forts in the UAE, built between 1500 and 1550 CE on a rocky outcrop in Al Sharyah, right next to the Fujairah Museum.
 country: United Arab Emirates
 region: Fujairah
 category: attraction
@@ -25,30 +23,24 @@ place:
   address: 48QP+FRQ بجوار متحف - Al Sharyah - Fujairah - United Arab Emirates
   rating: 4.4
   userRatingsTotal: 2796
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=12352422005674639885&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=12352422005674639885&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 25.1387011
   lng: 56.3371047
   phone: +971 9 223 9201
   openingHours:
-    - 'Monday: 8:00 AM – 5:00 PM'
-    - 'Tuesday: 8:00 AM – 5:00 PM'
-    - 'Wednesday: 8:00 AM – 5:00 PM'
-    - 'Thursday: 8:00 AM – 5:00 PM'
-    - 'Friday: 8:00 AM – 5:00 PM'
-    - 'Saturday: 8:00 AM – 5:00 PM'
-    - 'Sunday: 8:00 AM – 5:00 PM'
+    - 'Monday: 8:00 AM – 6:00 PM'
+    - 'Tuesday: 8:00 AM – 6:00 PM'
+    - 'Wednesday: 8:00 AM – 6:00 PM'
+    - 'Thursday: 8:00 AM – 6:00 PM'
+    - 'Friday: 8:00 AM – 6:00 PM'
+    - 'Saturday: 8:00 AM – 6:00 PM'
+    - 'Sunday: 8:00 AM – 6:00 PM'
+  hoursSource: https://tourism.fujairah.ae/destinations/fujairah-fort
 tags:
   - fujairah
   - top attraction
-quickAnswer: >-
-  Fujairah Fort is the oldest standing fort in the UAE, built between 1500 and
-  1550 CE on a rocky outcrop in Al Sharyah, right next to the Fujairah Museum.
-  Plan on 30-45 minutes to walk the grounds and climb toward the towers; go in
-  the early morning or just before sunset to avoid the heat and get the best
-  light for photos. It pairs naturally with the Heritage Village at its base and
-  the museum next door, so budget half a day for the whole cluster.
+quickAnswer: Fujairah Fort is one of the oldest forts in the UAE, built between 1500 and 1550 CE on a rocky outcrop in Al Sharyah, right next to the Fujairah Museum. Plan on 30-45 minutes to walk the grounds and climb toward the towers; go in the early morning or just before sunset to avoid the heat and get the best light for photos. It pairs naturally with the Heritage Village at its base and the museum next door, so budget half a day for the whole cluster.
 faq:
   - q: How long should I plan to spend at Fujairah Fort?
     a: Most visitors spend 30-45 minutes at the fort itself; budget half a day if you also visit the adjoining Fujairah Museum and Heritage Village.
@@ -62,12 +54,12 @@ faq:
     a: Al Bidyah Mosque (about 30 minutes north), the Fujairah Corniche, and the beaches around Al Aqah make good pairings for a fuller day out.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-Fujairah Fort is widely regarded as the oldest fort in the United Arab Emirates, constructed between 1500 and 1550 CE, well before the country's other coastal forts were built. It sits on a natural rock outcrop overlooking Al Sharyah, giving it a commanding defensive position that once guarded the approach from the Hajar Mountains to the coast. The structure is built from local materials (stone, mud-brick, and coral), and its silhouette of three round towers connected by thick defensive walls is one of the most photographed sights in Fujairah city.
+Fujairah Fort is among the oldest and largest forts in the United Arab Emirates, constructed between 1500 and 1550 CE. It sits on a natural rock outcrop overlooking Al Sharyah, giving it a commanding defensive position that once guarded the approach from the Hajar Mountains to the coast. The structure is built from local materials (stone, mud-brick, and coral), and its silhouette of three round towers connected by thick defensive walls is one of the most photographed sights in Fujairah city.
 
 It's not a manicured museum-piece fort; much of its appeal is that it still looks like a working fortification that has weathered five centuries, cannon fire from the early 20th century included.
 
@@ -85,7 +77,7 @@ At the base of the hill, the adjoining Heritage Village recreates a traditional 
 
 ## When to go
 
-The UAE's cooler months, roughly November through March, make climbing the fort's towers far more comfortable, since there's little shade on the exposed rock. Within the day, early morning (soon after opening) or the hour before sunset are best, both for lighter foot traffic and for the warm light on the stone walls, which photographs particularly well. Summer visits (June–September) are possible but the exposed stone and lack of shade make midday brutal; if you must go in summer, aim for the first or last hour of opening hours. Confirm current opening hours before you go, since they can shift around public holidays and Ramadan.
+The UAE's cooler months, roughly November through March, make climbing the fort's towers far more comfortable, since there's little shade on the exposed rock. Within the day, early morning (soon after opening) or the hour before sunset are best, both for lighter foot traffic and for the warm light on the stone walls, which photographs particularly well. Summer visits (June–September) are possible but the exposed stone and lack of shade make midday brutal; if you must go in summer, aim for the first or last hour of opening hours. The fort is open daily from 8am to 6pm. Check before you go, since the hours can shift around public holidays and Ramadan.
 
 ## How to visit like a local
 

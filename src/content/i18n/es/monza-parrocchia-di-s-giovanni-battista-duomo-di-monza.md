@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: monza-parrocchia-di-s-giovanni-battista-duomo-di-monza
-srcHash: 'bfd0015f1797'
+srcHash: '1f87197a2654'
 title: 'Parrocchia di S. Giovanni Battista Duomo di Monza: guía de viaje'
-description: 'Catedral de Monza, situada en la Piazza Duomo del casco antiguo y a 15 minutos a pie de la estación, la Parrocchia di S. Giovanni Battista Duomo di Monza custodia la Corona Férrea de Lombardía. Valoración de 4.7★ (6,385 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La Parrocchia di S. Giovanni Battista Duomo di Monza es la catedral de Monza. Se alza en la Piazza Duomo, en pleno casco antiguo, a 15 minutos a pie de la estación, y en ella se conserva la Corona Férrea de Lombardía. Abre de 7:30am a 12pm y de 3pm a 6pm, con cierre a mediodía. Los fines de semana, las horas de mayor afluencia van de 9am a 12pm y de 3pm a 6pm. Por eso, si va en sábado o domingo y solo quiere visitar la iglesia, el momento más tranquilo es a las 7:30am, cuando abre.
+description: 'Iglesia principal de Monza, a menudo llamada su catedral, la Parrocchia di S. Giovanni Battista Duomo di Monza se encuentra en la Piazza Duomo del casco antiguo, a 15 minutos a pie de la estación, y custodia la Corona Férrea de Lombardía. Valoración de 4.7★ (6,385 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: La Parrocchia di S. Giovanni Battista Duomo di Monza es la iglesia principal de Monza, a menudo llamada su catedral. Se alza en la Piazza Duomo, en pleno casco antiguo, a 15 minutos a pie de la estación, y en ella se conserva la Corona Férrea de Lombardía. Abre de 7:30am a 12pm y de 3pm a 6pm, con cierre a mediodía. Los fines de semana, las horas de mayor afluencia van de 9am a 12pm y de 3pm a 6pm. Por eso, si va en sábado o domingo y solo quiere visitar la iglesia, el momento más tranquilo es a las 7:30am, cuando abre.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar la catedral de Monza?
     a: Los fines de semana suele haber más gente de 9am a 12pm y de 3pm a 6pm. Si va en sábado o domingo, preséntese a las 7:30am, cuando abre la iglesia y aún no ha empezado la afluencia. Por lo general, entre semana la visita resulta más cómoda.
@@ -20,9 +20,9 @@ faq:
 
 ## Mármol a franjas en la Piazza Duomo
 
-Lo primero es contemplar la fachada desde el centro de la plaza. La recorren bandas horizontales de mármol blanco y verde oscuro, al más puro estilo gótico lombardo. Este frente del siglo XIV, presidido por un gran rosetón, se atribuye a Matteo da Campione.
+Lo primero es contemplar la fachada desde el centro de la plaza. Bandas de mármol blanco y verde oscuro recorren su frente gótico. Este frente del siglo XIV, presidido por un gran rosetón, se atribuye a Matteo da Campione.
 
-A la izquierda se levanta el alto campanario de ladrillo, añadido a finales del siglo XVI y atribuido a Pellegrino Tibaldi. El contraste entre el ladrillo y la piedra pulida revela que el templo se construyó por fases. La primera iglesia de este lugar la fundó a finales del siglo VI Teodolinda, la reina longobarda cuya figura sigue presente en toda la historia de Monza.
+A la izquierda se levanta el alto campanario de ladrillo, erigido en 1606 según un diseño atribuido a Pellegrino Tibaldi. El contraste entre el ladrillo y la piedra pulida revela que el templo se construyó por fases. La primera iglesia de este lugar la fundó a finales del siglo VI Teodolinda, la reina longobarda cuya figura sigue presente en toda la historia de Monza.
 
 El interior resulta más oscuro y suntuoso de lo que hace pensar la fachada rayada. Dorados, bóvedas pintadas y capillas laterales acompañan al visitante hasta el altar. Es una iglesia con siglos de historia, frescos de rica ornamentación y un tesoro de reliquias, y la parroquia sigue utilizándola a diario.
 
