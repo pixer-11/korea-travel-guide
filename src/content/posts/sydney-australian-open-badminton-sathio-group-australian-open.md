@@ -1,6 +1,6 @@
 ---
-title: 'Australian Open Badminton (Sathio Group Australian Open): Dates, Tickets & Venue (Sydney)'
-description: The Australian Open Badminton (Sathio Group Australian Open) 2027 dates are November 16–21, and the venue is the State Sports Centre in Sydney Olympic Park, Sydney.
+title: 'Australian Open Badminton: Dates, Tickets & Venue (Sydney)'
+description: The Australian Open Badminton 2027 dates are November 16–21, and the venue is the State Sports Centre in Sydney Olympic Park, Sydney.
 country: Australia
 region: Sydney
 category: event
@@ -28,35 +28,36 @@ gallery: []
 tags:
   - sydney
   - event
-quickAnswer: The Australian Open Badminton (Sathio Group Australian Open) 2027 dates are November 16–21, and the venue is the State Sports Centre in Sydney Olympic Park, Sydney. It is a BWF World Tour Super 500 event organised by Badminton Australia, and tickets and the draw schedule are published on badmintonoceania.org.
+quickAnswer: The Australian Open Badminton 2027 dates are November 16–21, and the venue is the State Sports Centre in Sydney Olympic Park, Sydney. It is a BWF World Tour Super 500 event organised by Badminton Australia.
 faq:
   - q: When is the 2027 Australian Open Badminton?
-    a: The 2027 Sathio Group Australian Open dates are November 16–21, 2027. The programme covers six days, with the medal matches on the final day.
+    a: The 2027 Australian Badminton Open dates are November 16–21, 2027. The programme covers six days, with the finals on the last day.
   - q: Where is the venue and how do I get there?
-    a: The venue is the State Sports Centre in Sydney Olympic Park, Homebush. Most fans take the train to Olympic Park station on the T7 line, changing at Lidcombe, then walk about 10–15 minutes. River ferries also stop at Sydney Olympic Park wharf, which is farther from the hall.
+    a: The venue is the State Sports Centre, known as the Quaycentre, in Sydney Olympic Park, Homebush. Most fans take the train to Olympic Park station on the T7 line, changing at Lidcombe, then walk about 10–15 minutes. River ferries also stop at Sydney Olympic Park wharf, which is farther from the hall.
   - q: Where are tickets and the schedule published?
-    a: Badminton Australia publishes the ticket links, order of play and schedule on badmintonoceania.org. Ticket prices are on the official ticketing page.
+    a: Badminton Oceania, the regional body, lists the tournament on badmintonoceania.org. Ticket prices are on the official ticketing page.
   - q: What level of tournament is it?
     a: It is a BWF World Tour Super 500 event. Ranked international players compete for titles in men's and women's singles, men's and women's doubles, and mixed doubles.
   - q: What is there to do nearby between sessions?
     a: Bicentennial Park's wetland boardwalks beside Homebush Bay are a short walk from the sporting precinct. Cafés line Olympic Boulevard, and Parramatta is close by for a sit-down dinner.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-03'
 ---
 
 ## Six days, five events, one hall
 
 Start with the sound, not the scoreboard. A shuttle smashed at full speed leaves the racket with a sharp crack. Inside an indoor arena that crack comes from several courts at once, mixed with the squeak of shoes and umpires calling the score.
 
-The 2027 Sathio Group Australian Open covers six days, November 16–21. It sits at Super 500 level on the BWF World Tour, the mid-tier band of the circuit. That level pulls in ranked international players chasing points for the season-ending World Tour Finals. Five titles are decided: men's singles, women's singles, men's doubles, women's doubles and mixed doubles.
+The 2027 Australian Badminton Open covers six days, November 16–21. It sits at Super 500 level on the BWF World Tour, the mid-tier band of the circuit. That level pulls in ranked international players chasing points for the season-ending World Tour Finals. Five titles are decided: men's singles, women's singles, men's doubles, women's doubles and mixed doubles.
 
 ## The State Sports Centre at Sydney Olympic Park
 
-The venue for all six days is the State Sports Centre, the tournament's established home in Sydney Olympic Park. The precinct is about 15 kilometres west of the CBD, on the Parramatta River at Homebush Bay. It is the same park built for the 2000 Olympics, so it was laid out with big crowds and rail access in mind.
+The venue for all six days is the State Sports Centre, known as the Quaycentre, the tournament's established home in Sydney Olympic Park. The precinct is about 15 kilometres west of the CBD, on the Parramatta River at Homebush Bay. It is the same park built for the 2000 Olympics, so it was laid out with big crowds and rail access in mind.
 
 The centre is an indoor hall with tiered seating around the main floor. That suits badminton. A shuttle drifts in any breeze, so play needs a sealed room with steady air.
 
-In the early rounds several courts run side by side. You can pick a seat and watch two or three matches at once. As the draw narrows, the action moves onto fewer courts, and the final day focuses on the medal matches.
+In the early rounds several courts run side by side. You can pick a seat and watch two or three matches at once. As the draw narrows, the action moves onto fewer courts, and the last day is for the finals.
 
 ## Getting out to Homebush
 
@@ -81,7 +82,7 @@ On multi-court days, many regulars pick one end of the stand to keep two courts 
 
 ## Tickets, schedule and the draw
 
-Badminton Australia publishes the ticket links, daily schedule and order of play on badmintonoceania.org, the regional site that carries the tournament. The BWF also posts draws and live scores for every World Tour event through its own tournament software. Fans watching one player usually keep that open on their phones.
+Badminton Oceania, the regional body, lists the tournament on badmintonoceania.org. The BWF posts draws and live scores for every World Tour event through its own tournament software. Fans watching one player usually keep that open on their phones.
 
 Prices and ticket types appear on the official ticketing page. Fans who want the biggest names on court usually choose the weekend, when the semi-finals and finals happen. Fans who want quantity and value usually come midweek, when the hall is full of matches.
 

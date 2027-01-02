@@ -46,13 +46,13 @@ faq:
   - q: Is there an entrance fee?
     a: No official ticket price is widely published; it functions as an informal viewpoint rather than a managed attraction, so bring some cash in case there's a small donation collection or a nearby snack stall.
   - q: What's the best time of day to visit?
-    a: Arrive about 90 minutes before sunset (typically between 5:30-6:15 pm year-round due to Flores' equatorial location) for the best light over the bay and islands. Avoid midday when shade is limited and haze can obscure the view.
+    a: Arrive about 90 minutes before sunset (typically between 5:45 and 6:30 pm year-round due to Flores' equatorial location) for the best light over the bay and islands. Avoid midday when shade is limited and haze can obscure the view.
   - q: How long should I plan to stay?
     a: Most visitors spend 45-90 minutes here. Enough time to enjoy the sunset and take photos before heading back before full dark.
   - q: Is it worth combining with other stops nearby?
     a: Yes, since it's on the Tanjung Bunga coastal road, it pairs well with a broader scenic loop around the cape, and you can continue back toward Labuan Bajo's harbor-front restaurants for dinner afterward.
 aiGenerated: true
-updatedDate: '2026-12-13'
+updatedDate: '2027-01-03'
 ---
 
 ## Why go
@@ -81,7 +81,7 @@ Plan on 45-90 minutes: enough time to walk up, settle into the shelter, watch th
 
 ## When to go
 
-Late afternoon, roughly 90 minutes before sunset, is the sweet spot, enough time to settle in before the sky starts changing color. Flores sits close to the equator, so sunset timing stays fairly consistent year-round (typically between 5:30 and 6:15 pm), but it's worth checking the local time before you head out. The dry season (April to October) gives the clearest skies and least chance of rain disrupting the view; the wet season (November to March) can bring dramatic cloud formations but also sudden downpours.
+Late afternoon, roughly 90 minutes before sunset, is the sweet spot, enough time to settle in before the sky starts changing color. Flores sits close to the equator, so sunset timing stays fairly consistent year-round (typically between 5:45 and 6:30 pm), but it's worth checking the local time before you head out. The dry season (April to October) gives the clearest skies and least chance of rain disrupting the view; the wet season (November to March) can bring dramatic cloud formations but also sudden downpours.
 
 Avoid midday visits, the hillside offers little shade outside the pondok itself, and the haze can mute the island views that make the spot worth the trip.
 

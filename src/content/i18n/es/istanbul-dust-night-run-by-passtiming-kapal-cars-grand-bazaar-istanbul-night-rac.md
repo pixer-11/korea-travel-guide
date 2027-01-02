@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-dust-night-run-by-passtiming-kapal-cars-grand-bazaar-istanbul-night-rac
-srcHash: '0c3aa2a78146'
+srcHash: '1082ca5657d6'
 title: 'DUST Night Run by PassTiming (carrera nocturna del Kapalıçarşı/Gran Bazar de Estambul): fechas, inscripciones y recorrido (Estambul)'
 description: La fecha de la DUST Night Run by PassTiming (carrera nocturna del Kapalıçarşı/Gran Bazar de Estambul) en esta edición es el 20 de diciembre de 2026. El recorrido rodea la plaza de Çemberlitaş y el Gran Bazar, en el distrito estambulí de Fatih.
 quickAnswer: La fecha de la DUST Night Run by PassTiming (carrera nocturna del Kapalıçarşı/Gran Bazar de Estambul) en esta edición es el 20 de diciembre de 2026, y su escenario son la plaza de Çemberlitaş y las calles del Gran Bazar, en el distrito estambulí de Fatih. De las inscripciones y los dorsales se ocupa la organizadora, PassTiming. Las dos estaciones más próximas, Çemberlitaş y Beyazıt-Kapalıçarşı, son paradas del tranvía T1.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Abre el Gran Bazar el día de la carrera?
     a: Por tradición, el Gran Bazar cierra los domingos, y el 20 de diciembre de 2026 cae en domingo. Lo normal es encontrar las puertas y las persianas bajadas, de modo que las calles de alrededor están mucho más tranquilas que entre semana.
   - q: ¿Qué tiempo hace en Estambul en diciembre para correr de noche?
-    a: Suele hacer fresco y humedad, y la lluvia es frecuente. Anochece antes de las 5 de la tarde. Los corredores acostumbran a vestirse por capas, a llevar una prenda seca para después y a elegir zapatillas con buen agarre para los adoquines mojados y los raíles del tranvía.
+    a: Suele hacer fresco y humedad, y la lluvia es frecuente. Anochece poco después de las 6 de la tarde. Los corredores acostumbran a vestirse por capas, a llevar una prenda seca para después y a elegir zapatillas con buen agarre para los adoquines mojados y los raíles del tranvía.
   - q: ¿Qué se puede hacer cerca después de la carrera?
     a: En Divanyolu abundan los locales de kebab y las lokantas donde reponer fuerzas, y el salep es la bebida caliente clásica del invierno. Santa Sofía, la Mezquita Azul, el Çemberlitaş Hamamı y la Mezquita de Süleymaniye quedan a poca distancia a pie.
 ---
@@ -44,7 +44,7 @@ El bazar se construyó en las décadas de 1450 y 1460, bajo el reinado de Mehmed
 
 ## Las noches de diciembre en la península histórica
 
-A finales de diciembre, Estambul es una ciudad fresca y húmeda donde la lluvia es frecuente. Como el sol se pone antes de las 5 de la tarde, la carrera transcurre entera bajo la luz de las farolas y los escaparates, que tiñen de naranja la piedra mojada.
+A finales de diciembre, Estambul es una ciudad fresca y húmeda donde la lluvia es frecuente. Como el sol se pone hacia las 5:40 de la tarde, la carrera transcurre entera bajo la luz de las farolas y los escaparates, que tiñen de naranja la piedra mojada.
 
 En las carreras nocturnas de invierno, los corredores suelen vestirse por capas para ir quitándoselas en la salida y llevan una prenda seca para después. También eligen zapatillas con cierto agarre, porque los adoquines pulidos y los raíles del tranvía resbalan con la humedad. Divanyolu discurre por una suave loma de la que las calles laterales caen en fuerte pendiente, así que el recorrido tiene repechos cortos y no es llano.
 

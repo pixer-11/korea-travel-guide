@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: goyang-bruno-mars-live-in-korea
-srcHash: '0908da2fe7f5'
+srcHash: 'c4c6e9879088'
 title: 'Bruno Mars Live in Korea: fechas, entradas y recinto (Goyang)'
 description: Bruno Mars Live in Korea consta de seis noches en el Estadio de Goyang, en el distrito de Ilsan, los días 21, 22, 25, 26, 29 y 30 de mayo de 2027.
-quickAnswer: Bruno Mars Live in Korea consta de seis noches en el Estadio de Goyang (Goyang Stadium), situado en el distrito de Ilsan, los días 21, 22, 25, 26, 29 y 30 de mayo de 2027. Son sus primeros conciertos en Corea en unos cuatro años. Las entradas y el calendario de la gira se publican en brunomars.com/tour.
+quickAnswer: Bruno Mars Live in Korea consta de seis noches en el Estadio de Goyang (Goyang Stadium), situado en el distrito de Ilsan, los días 21, 22, 25, 26, 29 y 30 de mayo de 2027. Son sus primeros conciertos en Corea en unos cuatro años. Las entradas se venden solo en NOL Ticket, la hora de inicio es las 19:45 y la edad mínima es de 7 años. El calendario de la gira está en brunomars.com/tour.
 faq:
   - q: ¿Cuáles son las fechas de Bruno Mars Live in Korea?
     a: Las fechas en Goyang son el 21, 22, 25, 26, 29 y 30 de mayo de 2027. Las seis noches son en el Estadio de Goyang, en la provincia de Gyeonggi.
   - q: ¿Dónde se venden las entradas para los conciertos de Goyang?
-    a: Los enlaces de venta y el calendario de la gira se publican en brunomars.com/tour, la página oficial de la gira del artista. Los precios y los planos de asientos figuran en las páginas de venta enlazadas desde allí.
+    a: NOL Ticket es el único punto de venta para las noches de Goyang, y la edad mínima es de 7 años. Todos los conciertos tienen la hora de inicio a las 19:45. El calendario de la gira está en brunomars.com/tour, la página oficial de la gira del artista.
   - q: ¿Cómo se llega al Estadio de Goyang desde Seúl?
     a: La mayoría de los asistentes toma la línea 3 del metro de Seúl hasta la estación de Daehwa, terminal de la línea en Ilsan. El estadio y el promotor publican la ruta a pie y cualquier transporte adicional previsto para las noches de concierto.
   - q: ¿Dónde suelen alojarse los asistentes?

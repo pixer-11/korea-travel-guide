@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: bangkok-view-rooftop-bangkok
-srcHash: '97c311609e6a'
+srcHash: 'be3afcf7389c'
 title: 'View Rooftop: Guía de viaje de Bangkok (4.8★)'
 description: 'View Rooftop está en el noveno piso del Novotel Bangkok Platinum Pratunam, un mirador discreto (no una de las torres gigantes de más de 60 pisos) que cambia altura por valor: tragos fríos, ambiente de bar de piscina y una vista panorámica del distrito textil de Pratunam. 4.8★ (2.421 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'View Rooftop está en el noveno piso del Novotel Bangkok Platinum Pratunam, un mirador discreto (no una de las torres gigantes de más de 60 pisos) que cambia altura por valor: tragos fríos, ambiente de bar de piscina y una vista panorámica del distrito textil de Pratunam. Ve justo antes del atardecer (aproximadamente entre las 5:30 y las 6:30pm según la temporada) para ver el cambio de luz sobre la ciudad antes de que llegue el gentío del hotel y del Platinum Fashion Mall, justo debajo. Presupuesta para una o dos bebidas de gama media. El bar abre todos los días a las 5:00pm.'
+quickAnswer: 'View Rooftop está en el noveno piso del Novotel Bangkok Platinum Pratunam, un mirador discreto (no una de las torres gigantes de más de 60 pisos) que cambia altura por valor: tragos fríos, ambiente de bar de piscina y una vista panorámica del distrito textil de Pratunam. Ve justo antes del atardecer (aproximadamente entre las 5:45 y las 6:50pm según la temporada) para ver el cambio de luz sobre la ciudad antes de que llegue el gentío del hotel y del Platinum Fashion Mall, justo debajo. Presupuesta para una o dos bebidas de gama media. El bar abre todos los días a las 5:00pm.'
 faq:
   - q: ¿Cómo llego a View Rooftop?
     a: Está en el noveno piso del Novotel Bangkok Platinum Pratunam, en Thanon Phetchaburi. La estación de BTS más cercana es Ratchathewi, a unos 8 minutos a pie, y también puedes llegar caminando desde Chit Lom por la pasarela elevada R Walk. Un Grab o taxi hasta el hotel es otra opción fácil.

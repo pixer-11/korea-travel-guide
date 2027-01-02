@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-ntx-2027-europe-tour-x-connect-paris
-srcHash: '711efcd19484'
+srcHash: '973b0f999874'
 title: 'NTX 2027 Europe Tour X:CONNECT Paris: fecha, entradas y recinto (París)'
 description: El concierto de NTX 2027 Europe Tour X:CONNECT en París es el miércoles 20 de enero de 2027 en el Alhambra, una pequeña sala de conciertos del distrito 10 de París, junto a la plaza de la República.
 quickAnswer: El concierto de NTX 2027 Europe Tour X:CONNECT en París es el miércoles 20 de enero de 2027 en el Alhambra, una pequeña sala de conciertos del distrito 10 de París, junto a la plaza de la República. NTX vende las entradas a través de su agencia y de la promotora de la gira. La parada de metro más cercana es Jacques Bonsergent, en la línea 5.
@@ -45,7 +45,7 @@ Lo que el público suele llevar:
 
 - Un lightstick oficial y una batería externa para el móvil
 - Un bolso pequeño, ya que las mochilas grandes ralentizan el registro y estorban en una pista abarrotada
-- Una prenda de abrigo para la espera en la calle, porque a finales de enero las tardes parisinas son frías y anochece hacia las 17:30
+- Una prenda de abrigo para la espera en la calle, porque a finales de enero las tardes parisinas son frías y anochece hacia las 18:00
 
 Se da por hecho que se salude con un «bonjour» al personal de seguridad, y el gesto se agradece mucho. Los cánticos de los fans suelen difundirse en cuentas de fans antes de la gira, y el público de París acostumbra a sabérselos. Las entradas para el concierto de París se venden en Shotgun, con dos modalidades de entrada general, la estándar y la de acceso anticipado. Los suplementos VIP que ofrece la plataforma no incluyen la entrada al concierto.
 

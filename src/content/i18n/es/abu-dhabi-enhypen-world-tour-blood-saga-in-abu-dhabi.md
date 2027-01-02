@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-dhabi-enhypen-world-tour-blood-saga-in-abu-dhabi
-srcHash: 'aaf7f389c223'
+srcHash: 'e7601b2e7d37'
 title: 'ENHYPEN World Tour ''Blood Saga'' en Abu Dabi: fecha, entradas y recinto (Abu Dabi)'
 description: La gira mundial 'Blood Saga' de ENHYPEN tiene una única fecha en Abu Dabi, el 2 de abril de 2027, en el Etihad Arena de la isla de Yas (Yas Island). Las entradas se venden a través de etihadarena.ae.
 quickAnswer: La gira mundial 'Blood Saga' de ENHYPEN tiene una única fecha en Abu Dabi, el 2 de abril de 2027, y el recinto es el Etihad Arena, en la isla de Yas (Yas Island). Las entradas se venden a través de etihadarena.ae. Se trata del primer concierto propio del grupo en Oriente Medio. Lo habitual entre los fans es llegar en taxi o con aplicaciones de transporte y comer en el paseo marítimo de Yas Bay, junto al recinto.
@@ -48,14 +48,14 @@ Tras el bis, la demanda de las aplicaciones de transporte se dispara. Muchos fan
 
 ## Dentro del recinto con ENGENE
 
-Un concierto de K-pop en un gran recinto tiene sus propias reglas, aunque no aparezcan impresas en la entrada. El Etihad Arena es un espacio totalmente cerrado y climatizado, de modo que el calor de abril no llega a las gradas. Quienes acuden con ropa ligera suelen llevar una prenda de abrigo para el interior, más fresco.
+Las normas de acceso figuran en la página del concierto del Etihad Arena: las puertas abren dos horas antes, no se permite volver a entrar y no se admiten bolsos de más de 30 x 30 x 15 cm, sin servicio de guardarropa. Los menores de 16 años deben ir con un adulto de 21 años o más, y la pista de pie es a partir de 12 años. El Etihad Arena es un espacio totalmente cerrado y climatizado, de modo que el calor de abril no llega a las gradas. Quienes acuden con ropa ligera suelen llevar una prenda de abrigo para el interior, más fresco.
 
 Así transcurre normalmente la noche:
 
 - **Barras luminosas:** la barra luminosa oficial de ENHYPEN es el accesorio de rigor. Ver un mar de ellas brillando al unísono forma parte del espectáculo.
 - **Cánticos de los fans:** en muchas canciones, ENGENE corea los nombres de los miembros y frases fijas en momentos concretos. Los fans los aprenden con las guías de cánticos que el fandom comparte en internet antes de cada fecha de la gira.
 - **Colas para el material oficial:** en la mayoría de las paradas de ENHYPEN, los puestos de productos oficiales acumulan colas horas antes de la apertura de puertas, y los artículos más populares pueden agotarse.
-- **Pago:** en casi todo Emiratos Árabes Unidos se aceptan tarjetas y pagos con el móvil, también en los mostradores del recinto.
+- **Pago:** el Etihad Arena solo acepta pagos sin contacto.
 
 El respeto a las costumbres locales se mantiene dentro del recinto. En Emiratos Árabes Unidos se espera una vestimenta razonablemente recatada en los espacios públicos. La mayoría de los fans acude con camisetas de la gira y ropa informal, algo que encaja sin problema en esa norma. Las reglas sobre grabación varían según el espectáculo, y la web del recinto recoge sus normas de acceso.
 

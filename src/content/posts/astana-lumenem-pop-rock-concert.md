@@ -42,6 +42,7 @@ faq:
     a: Most concert-goers take a taxi to the door, usually booked through Yandex Go. Mid-February nights in Astana often fall towards -20°C (-4°F), so few people walk far.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-03'
 ---
 
 ## Valentine's night, rewired
@@ -61,7 +62,7 @@ LUMENEM is a cover ensemble, and this programme covers a lot of ground. The arti
 
 Going from "Bohemian Rhapsody"-era Queen to System of a Down in one evening asks a lot of the arrangements. That stretch is the reason to go. The exact running order isn't public, so expect a rearranged songbook rather than a faithful tribute to one band.
 
-Covers work well in a room like this. The audience already knows the words, and a theatre's acoustics favour voices over sheer volume.
+Covers work well in a room like this. The audience already knows the tunes, and a theatre's acoustics reward detail over sheer volume.
 
 ## The stage at the Mambetov Theatre
 
@@ -101,7 +102,7 @@ The cloakroom queue is longest after the final song, when the whole hall leaves 
 
 A few more habits worth knowing:
 
-- **Language**: announcements and the ensemble's stage talk are likely to be in Russian or Kazakh. The songs themselves are in English.
+- **Language**: announcements and the ensemble's stage talk are likely to be in Russian or Kazakh.
 - **Paying**: cards are accepted almost everywhere in Astana. Locals mostly pay with the Kaspi app or contactless, including at the theatre buffet.
 - **Phones**: short clips during the big choruses are normal. Filming whole songs with the screen held up annoys the people behind you in a seated hall.
 - **Dress**: smart-casual is the norm in Kazakh theatres, even for a rock night. On Valentine's Day many couples dress up a little more.
@@ -110,10 +111,10 @@ A few more habits worth knowing:
 
 The concert is the main event, but February 14 in Astana is also a big night for restaurants. Couples who want dinner before or after the show tend to reserve, because tables fill on Valentine's Day.
 
-If you have a day in the city as well, the main sights on the left bank of the Esil river are easy to see in winter by taxi:
+If you have a day in the city as well, the main sights on both banks of the Esil river are easy to see in winter by taxi:
 
 - **Bayterek Tower**: the tall white-and-gold monument with an observation level in its golden sphere.
 - **Khan Shatyr**: the huge tent-shaped shopping and entertainment centre, warm inside even in deep frost.
-- **Nur-Astana Mosque** and the **Palace of Peace and Reconciliation** pyramid: both striking against snow.
+- **Nur-Astana Mosque** and, across the river on the right bank, the **Palace of Peace and Reconciliation** pyramid: both striking against snow.
 
 After dark the left bank is lit up, and a short taxi loop past Bayterek after the show suits a Valentine's evening. Look at it from the car window. At -20°C (-4°F) the view is enjoyed from somewhere heated.

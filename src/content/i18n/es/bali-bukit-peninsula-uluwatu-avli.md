@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bali-bukit-peninsula-uluwatu-avli
-srcHash: '698fe5ba5518'
+srcHash: '99f0d93238e7'
 title: AVLI en Bali
 description: AVLI es un nuevo restaurante griego moderno de 700 m² ubicado en Jalan Labuansait, en Uluwatu, dentro de la Península de Bukit en Bali, la misma calle que conduce hacia las playas de surf y los clubes en los acantilados de Uluwatu.
 quickAnswer: En Jalan Labuansait, en Uluwatu, dentro de la Península de Bukit de Bali, encontramos AVLI, un nuevo restaurante griego moderno de 700 m² situado sobre la misma calle que lleva hacia las playas de surf y los clubes en los acantilados de la zona. Diseñado por el estudio de arquitectura DA Bureau, se distingue como una de las pocas propuestas dedicadas a la cocina mediterránea y griega dentro de la concurrida escena gastronómica de alta gama de Bali. Al tratarse de una apertura reciente, conviene confirmar antes de ir el horario vigente, el menú y si es necesario reservar.
@@ -40,7 +40,7 @@ Por sus dimensiones considerables, el espacio está pensado tanto para cenas ín
 
 ## Cuándo ir
 
-El ritmo gastronómico y nocturno de Uluwatu alcanza su punto máximo alrededor del atardecer, entre las 5:30 y las 6:30 pm aproximadamente según la época del año, cuando los bares sobre los acantilados de esta zona se llenan de gente. Llegar a AVLI para una cena más temprana, sobre las 7 pm, puede significar disfrutar de un ambiente más tranquilo antes de que llegue el público que viene de tomar algo al atardecer en otros lugares.
+El ritmo gastronómico y nocturno de Uluwatu alcanza su punto máximo alrededor del atardecer, entre las 6:05 y las 6:50 pm aproximadamente según la época del año, cuando los bares sobre los acantilados de esta zona se llenan de gente. Llegar a AVLI para una cena más temprana, sobre las 7 pm, puede significar disfrutar de un ambiente más tranquilo antes de que llegue el público que viene de tomar algo al atardecer en otros lugares.
 
 En general, la temporada seca de Bali (de abril a octubre) es el período más cómodo para explorar el Bukit, ya que la lluvia interrumpe menos los desplazamientos en moto por Jalan Labuansait, aunque las visitas al restaurante en sí no dependen tanto del clima, dado que en Bali es habitual comer tanto en espacios interiores como exteriores.
 

@@ -30,7 +30,7 @@ Es un escape favorito de medio día para viajeros con sensibilidad por el diseñ
 
 Heyri se encuentra en Tanhyeon-myeon, Paju, a unos 30–35 km al noroeste de Seúl, sobre el mismo corredor que lleva hacia Imjingak y la zona fronteriza de la DMZ. No hay ninguna estación de metro en el pueblo, pero tienes varias opciones para llegar:
 
-- **Combinación de autobús y metro:** toma la Línea 3 del metro de Seúl hasta la estación de Daegok (Daegok Station) y luego haz transbordo a un autobús local (las rutas 021, 058 u otras similares que sirven Tanhyeon/Heyri); el trayecto desde Daegok dura unos 20–30 minutos según el tráfico.
+- **Combinación de autobús y metro:** toma la Línea 3 del metro de Seúl hasta la estación de Daegok (Daegok Station) y luego haz transbordo a un autobús local hacia Tanhyeon/Heyri. Han circulado las rutas 021 y 058, pero comprueba los números vigentes en Naver o Kakao Map. El trayecto desde Daegok dura unos 20–30 minutos según el tráfico.
 - **Autobús directo desde Seúl:** hay autobuses interurbanos o exprés que salen desde las zonas de Hapjeong o Sinchon hacia la parada de Tanhyeon/Heyri en Paju; comprueba los horarios vigentes, ya que las rutas se ajustan periódicamente.
 - **Coche o taxi:** conducir toma unos 40–50 minutos desde el centro de Seúl por la Jayuro (Freedom Road), y Heyri cuenta con amplio estacionamiento, lo que convierte al coche de alquiler o al taxi en la opción menos complicada para familias.
 

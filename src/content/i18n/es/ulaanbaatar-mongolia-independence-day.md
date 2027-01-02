@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ulaanbaatar-mongolia-independence-day
-srcHash: '50b41c5c5619'
+srcHash: 'b8f750ba6f1f'
 title: 'Día de la Independencia de Mongolia: fechas, entradas y lugar (Ulán Bator)'
 description: El 29 de diciembre de 2026, Ulán Bator celebra el Día de la Independencia de Mongolia, jornada en la que el Estado y la ciudadanía conmemoran el aniversario de la declaración de independencia de 1911.
 quickAnswer: El 29 de diciembre de 2026, Ulán Bator celebra el Día de la Independencia de Mongolia, jornada en la que el Estado y la ciudadanía conmemoran el aniversario de la declaración de independencia de 1911. Se trata de una conmemoración pública y de una fiesta nacional, no de un evento con entrada, por lo que no consta que existan entradas. El punto de encuentro natural es la plaza Sükhbaatar, situada frente al Palacio de Gobierno.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el lugar principal para vivir la jornada?
     a: El centro cívico de Ulán Bator es la plaza Sükhbaatar (plaza Gengis Kan), que se encuentra frente al Palacio de Gobierno, a un paso de la avenida de la Paz. Justo a su lado está el Museo Nacional de Mongolia.
   - q: ¿Qué frío hace en Ulán Bator a finales de diciembre?
-    a: Muchísimo. Ninguna capital nacional es tan fría como Ulán Bator, y durante el día lo habitual es que el termómetro marque bastante menos de 20 °C bajo cero. Además, en invierno es frecuente la contaminación, de modo que quienes pasan tiempo al aire libre suelen ir abrigados de pies a cabeza con plumón, calzar botas térmicas y llevar mascarilla.
+    a: Muchísimo. Ninguna capital nacional es tan fría como Ulán Bator. En diciembre las máximas rondan de media los 14 °C bajo cero, y de noche es habitual bajar de los 20 °C bajo cero. Además, en invierno es frecuente la contaminación, de modo que quienes pasan tiempo al aire libre suelen ir abrigados de pies a cabeza con plumón, calzar botas térmicas y llevar mascarilla.
   - q: ¿Abren las tiendas y las oficinas el 29 de diciembre?
     a: Por la fiesta cierran las oficinas públicas y los bancos. En cambio, muchas tiendas, cafeterías y restaurantes del centro abren aprovechando las compras de Año Nuevo, aunque el horario cambia de un establecimiento a otro.
 ---
@@ -38,7 +38,7 @@ Cada museo fija su propio horario para los festivos, que varía a lo largo del a
 
 ## Cómo vestirse en la capital más fría
 
-Ninguna capital nacional del planeta es tan fría como Ulán Bator, y a finales de diciembre el invierno está en su punto álgido. Durante el día lo habitual es que el termómetro marque bastante menos de 20 °C bajo cero. Cuando no corre el aire, el valle suele quedar cubierto por la contaminación invernal que generan el carbón y las estufas de los barrios de *ger*.
+Ninguna capital nacional del planeta es tan fría como Ulán Bator, y a finales de diciembre el invierno está en su punto álgido. En diciembre las máximas rondan de media los 14 °C bajo cero, y de noche es habitual bajar de los 20 °C bajo cero. Cuando no corre el aire, el valle suele quedar cubierto por la contaminación invernal que generan el carbón y las estufas de los barrios de *ger*.
 
 Quienes van a pasar un buen rato a la intemperie suelen llevar:
 

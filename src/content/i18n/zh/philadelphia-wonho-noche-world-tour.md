@@ -1,15 +1,15 @@
 ---
 lang: zh
 slug: philadelphia-wonho-noche-world-tour
-srcHash: 'e0ca95b56716'
+srcHash: 'a28f7410ac6a'
 title: 元虎（Wonho）NOCHE世界巡演费城站：日期、门票与场馆
 description: 元虎NOCHE世界巡演费城站日期为2027年1月27日（星期三）晚，是这位歌手北美多城巡演中的一站，北美巡演一直持续到2027年1月。
-quickAnswer: 元虎NOCHE世界巡演费城站日期为2027年1月27日，星期三晚上开唱。北美巡演途经多座城市，一直持续到2027年1月，费城是其中一站。场馆、入场时间和座位图都公布在费城站的售票页面上。前往观演的粉丝通常要考虑一月夜晚的严寒，也会提前规划好如何乘坐SEPTA地铁。
+quickAnswer: 元虎NOCHE世界巡演费城站日期为2027年1月27日，星期三晚上开唱。北美巡演途经多座城市，一直持续到2027年1月，费城是其中一站。场馆是位于费什敦（Fishtown）的Brooklyn Bowl Philadelphia。前往观演的粉丝通常要考虑一月夜晚的严寒，也会提前规划好如何乘坐SEPTA地铁。
 faq:
   - q: 元虎NOCHE世界巡演费城站是哪天？
     a: 日期为2027年1月27日，星期三。北美巡演途经多座城市，一直持续到2027年1月，费城是其中一站。
-  - q: 场馆和入场时间在哪里查看？
-    a: 费城站的售票页面上列有场馆和入场时间，座位图也在同一页面。
+  - q: 场馆在哪里，演出几点？
+    a: 场馆是费什敦的Brooklyn Bowl Philadelphia（1009 Canal Street），Live Nation页面上标注的演出时间为晚上8点。
   - q: 在费城一般怎么去看演唱会？
     a: 大多数粉丝乘坐SEPTA。布罗德街线（Broad Street Line，B线）沿北布罗德街（North Broad Street）运行，可直达南费城体育综合区（South Philadelphia Sports Complex）的NRG站（NRG Station）。市场-法兰克福线（Market-Frankford Line，L线）则横穿中城（Center City），通往费什敦（Fishtown）。外地粉丝如果坐火车来，会在第30街车站（30th Street Station）下车。
   - q: 天气大概怎样？
@@ -26,7 +26,7 @@ faq:
 
 ## 座位、门票及详细信息
 
-费城站的场馆、入场时间和座位图都公布在该站的售票页面上。
+费城站的场馆是费什敦的Brooklyn Bowl Philadelphia，Live Nation页面上标注的演出时间为晚上8点。
 
 韩流歌手在美国办个人巡演，票档一般分为以下几类：
 

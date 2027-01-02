@@ -27,7 +27,7 @@ gallery: []
 tags:
   - tbilisi
   - event
-quickAnswer: The Tbilisi Grand Slam (Judo) 2027 dates are March 26–28 in Tbilisi, Georgia. It is a top-tier stop on the International Judo Federation's World Judo Tour, and the IJF publishes the venue, schedule and ticket information at ijf.org. Expect three days of elite judo, a loud home crowd and strong teams from Japan and South Korea.
+quickAnswer: The Tbilisi Grand Slam (Judo) 2027 dates are March 26–28 in Tbilisi, Georgia. It is a top-tier stop on the International Judo Federation's World Judo Tour, and the IJF publishes the venue, schedule and ticket information at ijf.org. Expect three days of elite judo and a loud home crowd.
 faq:
   - q: What are the dates of the Tbilisi Grand Slam 2027?
     a: The 2027 dates are March 26–28, across three days of competition in Tbilisi, Georgia.
@@ -41,14 +41,14 @@ faq:
     a: Visitors typically pair the event with the Old Town, the sulphur baths of Abanotubani, the cable car up to the Narikala ridge and dinner along Rustaveli Avenue. Narikala Fortress itself is closed for restoration.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-03'
 ---
 
 ## Three days on the tatami
 
-The 2027 dates are March 26–28. A Grand Slam sits just below the World Championships and Olympics on the International Judo Federation's World Judo Tour. Results carry heavy ranking points, so top-ranked judoka travel for it.
+The 2027 dates are March 26–28. In the International Judo Federation's ranking system, a Grand Slam comes after the Olympics, the World Championships and the World Masters. Results carry heavy ranking points, so top-ranked judoka travel for it.
 
-Grand Slams usually spread the 14 weight categories, seven men's and seven women's, across the three days. Each day typically runs as preliminary rounds in one session and a final block in another, where the medal contests and podiums happen. The strong Japanese and South Korean contingents make the lighter categories especially deep.
+Grand Slams usually spread the 14 weight categories, seven men's and seven women's, across the three days. Each day typically runs as preliminary rounds in one session and a final block in another, where the medal contests and podiums happen.
 
 ## A judo crowd unlike most
 

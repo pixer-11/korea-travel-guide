@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: melbourne-f1-australian-grand-prix
-srcHash: 'c11a396766e2'
+srcHash: '8156cf008f9a'
 title: 'Gran Premio de Australia de F1: fechas, entradas y sede (Melbourne)'
 description: Las fechas del Gran Premio de Australia de F1 2027 son del 1 al 4 de abril, con sede en el circuito de Albert Park, en Melbourne.
 quickAnswer: Las fechas del Gran Premio de Australia de F1 2027 son del 1 al 4 de abril, y la sede es el circuito de Albert Park (Albert Park Circuit), en Melbourne. La Australian Grand Prix Corporation publica en grandprix.com.au las entradas, el horario de las sesiones y la información de transporte. Esta edición es el primer fin de semana con carrera Sprint de F1 en Australia, de modo que el sábado ofrece más competición que en años anteriores.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Dónde se compran las entradas?
     a: 'La Australian Grand Prix Corporation publica todas las modalidades de entrada en grandprix.com.au: acceso general, asientos en tribuna y hospitalidad. Los precios vigentes figuran en esa misma web.'
   - q: ¿Cómo llega la mayoría de los aficionados al circuito de Albert Park?
-    a: La mayoría va en tranvía. Varias líneas pasan junto a los límites del parque y en los días de carrera suele haber servicios adicionales. Mucha gente alojada en el centro de la ciudad o en St Kilda llega a pie. Los cortes de tráfico y la escasez de aparcamiento complican el acceso en coche. En la web del organizador se detallan las opciones de transporte para cada puerta.
+    a: La mayoría va en tranvía, y con la entrada se viaja gratis en los tranvías y trenes entre el centro y Albert Park. Varias líneas pasan junto a los límites del parque y en los días de carrera suele haber servicios adicionales. Mucha gente alojada en el centro de la ciudad o en St Kilda llega a pie. Los cortes de tráfico y la falta de aparcamiento público en el circuito complican el acceso en coche. En la web del organizador se detallan las opciones de transporte para cada puerta.
   - q: ¿Qué tiene de diferente un fin de semana Sprint?
     a: En un fin de semana Sprint hay menos entrenamientos libres y se añade una carrera corta, la Sprint, antes del Gran Premio principal. Así, el sábado deja de ser solo un día de clasificación y ofrece carreras de verdad con puntos en juego.
   - q: ¿Hay algo peculiar en el horario del día de la carrera?
@@ -58,7 +58,7 @@ La parte buena es una hora más de sueño tras un largo sábado en el circuito. 
 
 La mayoría de los aficionados llega al circuito en tranvía. La red de tranvías de Melbourne es una de las más grandes del mundo, y varias líneas pasan junto a los límites del parque. En los días de carrera suele haber servicios adicionales, y el organizador detalla en grandprix.com.au las opciones de transporte para cada puerta.
 
-Ir en coche es la opción más complicada, porque las calles que rodean el parque se cortan o se estrechan durante el evento y el aparcamiento en el interior es limitado. Mucha gente alojada en la ciudad va sencillamente a pie. Otros llegan desde St Kilda o South Melbourne por las calles que bordean el parque.
+Ir en coche es la opción más complicada, porque las calles que rodean el parque se cortan o se estrechan durante el evento y en el circuito no hay aparcamiento público. Mucha gente alojada en la ciudad va sencillamente a pie. Otros llegan desde St Kilda o South Melbourne por las calles que bordean el parque.
 
 El aeropuerto de Melbourne queda bastante alejado de la ciudad. El SkyBus lo comunica con la estación Southern Cross, en el centro, y desde allí se continúa en tranvía.
 
@@ -73,7 +73,7 @@ Algunas costumbres que comparten los asistentes veteranos:
 - **Protección solar.** En los taludes apenas hay sombra, y el sol australiano quema incluso en los días templados.
 - **Un asiento portátil o una manta.** Los taludes de césped se llenan, y un asiento bajo es mucho mejor que pasar horas de pie.
 
-En Australia se paga con tarjeta sin contacto prácticamente en todas partes, desde los puestos de comida hasta los tranvías, donde se viaja con la tarjeta myki. En los puestos de comida no se espera propina. Las colas para comer y para los aseos crecen en los intervalos entre sesiones, por lo que muchos aficionados comen mientras se disputa alguna carrera de apoyo.
+En Australia se paga con tarjeta sin contacto prácticamente en todas partes, también en los puestos de comida. Con la entrada se viaja gratis en los tranvías y trenes entre el centro y Albert Park. En los puestos de comida no se espera propina. Las colas para comer y para los aseos crecen en los intervalos entre sesiones, por lo que muchos aficionados comen mientras se disputa alguna carrera de apoyo.
 
 Las condiciones de acceso, incluido lo que se puede llevar al recinto, las establece el organizador y están publicadas en grandprix.com.au.
 

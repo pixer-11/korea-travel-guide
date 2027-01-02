@@ -14,17 +14,18 @@
 //
 // srcHash: the hash covers the body, so reflowing English alone would mark all
 // 3,172 translations stale and re-queue the whole corpus through the model. We
-// reflow the translations in the same pass and re-stamp their hash to the new
+// reflow the translations in the same pass and move their stamp to the new
 // English source — the same move resync-rating-badges.mjs makes. Re-queued: 0.
+// Only a translation that was current BEFORE the reflow: until 2027-01-03 every
+// one was stamped, which certified old translations as fresh (carrySrcHash).
 //
 // FRONTMATTER IS NEVER RE-SERIALISED. Only the body below the closing --- is
 // rewritten, plus the single srcHash line. Round-tripping YAML is what turned
 // hashes into floats and dates into 2001 before.
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import yaml from 'js-yaml';
 import { reflow, words } from '../src/lib/paragraphs.mjs';
-import { srcHashOf } from './lib/src-hash.mjs';
+import { carrySrcHash, srcHashOfPostFile } from './lib/src-hash.mjs';
 
 const POSTS = fileURLToPath(new URL('../src/content/posts/', import.meta.url));
 const I18N = fileURLToPath(new URL('../src/content/i18n/', import.meta.url));
@@ -79,24 +80,10 @@ for (const file of files) {
   // left a 185-word Japanese wall standing under an English paragraph that was
   // already fine.
 
-  let data;
-  try {
-    data = yaml.load(fm.replace(/^---\r?\n|\r?\n---\r?\n$/g, '')) ?? {};
-  } catch {
+  if (!srcHashOfPostFile(raw)) {
     console.warn(`  ! ${slug}: frontmatter unreadable, translations left alone`);
     continue;
   }
-  // Reproduce translate-posts.mjs EXACTLY: CRLF-normalised, trimmed body and
-  // only the five translated fields. Hash it any other way and every file this
-  // script touches looks stale on the next run — 3,172 re-translations bought
-  // by a stray newline.
-  const freshHash = srcHashOf({
-    title: data.title,
-    description: data.description,
-    quickAnswer: data.quickAnswer,
-    faq: data.faq,
-    body: newBody.replace(/\r\n/g, '\n').trim(),
-  });
 
   for (const lang of LANGS) {
     const p = `${I18N}${lang}/${file}`;
@@ -107,15 +94,9 @@ for (const file of files) {
     let [tfm, tbody] = tparts;
 
     const r = reflow(tbody);
-    // Only the one line, and only if it is already there — never invent a field.
-    // Match up to the line ending but not INTO it: a trailing \s* swallows the
-    // \r of a CRLF file and leaves one lone LF behind, which is how a file ends
-    // up with mixed line endings and a diff that touches every line later.
-    // QUOTED, always. A sha1 slice is hex, so one in ~50 comes out all digits
-    // ("459410162610") or in e-notation ("2437084843e1") and YAML hands Astro a
-    // number where the schema wants a string — the build dies on that one file.
-    // 20 of them appeared the first time this ran unquoted.
-    const stamped = tfm.replace(/^(srcHash:)[ \t]*['"]?[0-9a-f]{6,}['"]?[ \t]*(?=\r?\n)/m, `$1 '${freshHash}'`);
+    // Only the one line, only if it is already there, and only if it matched the
+    // English as it stood before this run.
+    const stamped = carrySrcHash(tfm, raw, fm + newBody);
     if (r.split === 0 && stamped === tfm) continue;
 
     stats.tr++;

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-bergfestival-2026
-srcHash: '9502bce2ef9a'
+srcHash: '98b988ebc675'
 title: 'BERGFESTival 2026: fechas, entradas y recinto (Estambul)'
 description: Del jueves 3 al domingo 6 de diciembre de 2026, Estambul acoge BERGFESTival 2026, un festival de música en directo de varios días.
 quickAnswer: 'Del jueves 3 al domingo 6 de diciembre de 2026, Estambul acoge BERGFESTival 2026, un festival de música en directo de varios días. El recinto, el programa y los enlaces de venta de entradas los publica la organización en su web oficial. Quienes viajan al festival suelen alojarse cerca de alguna línea de metro: en diciembre, las tardes en la ciudad son frías y húmedas, y ya oscurece a media tarde.'
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega a la ciudad desde el aeropuerto?
     a: Desde el Aeropuerto de Estambul, la línea M11 de metro llega hasta Gayrettepe, donde enlaza con la M2 en dirección a Taksim. Desde Sabiha Gökçen, la línea M4 de metro lleva hasta Kadıköy, en la orilla asiática.
   - q: ¿Qué tiempo hace a principios de diciembre?
-    a: Suele hacer fresco y humedad, con máximas de entre 8 y 13 grados centígrados, lluvias frecuentes y puesta de sol antes de las 5pm. Para recorrer las calles en cuesta conviene vestirse por capas y llevar calzado impermeable.
+    a: Suele hacer fresco y humedad, con máximas de entre 8 y 13 grados centígrados, lluvias frecuentes y puesta de sol hacia las 5:40pm. Para recorrer las calles en cuesta conviene vestirse por capas y llevar calzado impermeable.
   - q: ¿Dónde suelen alojarse quienes acuden al festival?
     a: Las bases más habituales son Beyoğlu, en torno a la avenida İstiklal, y Kadıköy, dos zonas con abundantes bares y música en directo. La mayoría se aloja en la misma orilla del Bósforo que el recinto para acortar los trayectos de madrugada.
 ---
@@ -22,7 +22,7 @@ faq:
 
 El festival se celebra de jueves a domingo. Entre el 3 y el 6 de diciembre de 2026, BERGFESTival 2026 ocupa en Estambul un fin de semana completo, precedido de dos noches entre semana.
 
-En esas fechas la ciudad está en temporada baja. Durante el día, los termómetros suelen marcar entre 8 y 13 grados centígrados, llueve a menudo y el sol se pone antes de las 5pm. A cambio, quien dedique las mañanas a hacer turismo encontrará colas más cortas en Santa Sofía, la Cisterna Basílica y el Palacio de Topkapı.
+En esas fechas la ciudad está en temporada baja. Durante el día, los termómetros suelen marcar entre 8 y 13 grados centígrados, llueve a menudo y el sol se pone hacia las 5:40pm. A cambio, quien dedique las mañanas a hacer turismo encontrará colas más cortas en Santa Sofía, la Cisterna Basílica y el Palacio de Topkapı.
 
 ## Entradas, recinto y programa
 

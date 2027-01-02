@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: cairo-cairo-international-fashion-textile-expo
-srcHash: '07973bb99502'
+srcHash: '3ceb703cf49f'
 title: 'Cairo International Fashion & Textile Expo: fechas, entradas y sede (El Cairo)'
-description: Las fechas de la Cairo International Fashion & Textile Expo (Cairo Fashion & Tex) son del 24 al 27 de marzo de 2027, y su sede es el Centro Internacional de Conferencias de El Cairo (Cairo International Convention Center), en la avenida Al Nasr de Ciudad Nasr (Nasr City), en El Cairo.
-quickAnswer: Las fechas de la Cairo International Fashion & Textile Expo (Cairo Fashion & Tex) son del 24 al 27 de marzo de 2027, y su sede es el Centro Internacional de Conferencias de El Cairo (Cairo International Convention Center), en la avenida Al Nasr de Ciudad Nasr (Nasr City), en El Cairo. Esta feria profesional de tejidos, hilados y prendas llega a su 83.ª edición. En su web oficial, el organizador publica el registro de visitantes y las condiciones de acceso.
+description: Las fechas de la Cairo International Fashion & Textile Expo (Cairo Fashion & Tex) son del 25 al 27 de marzo de 2027, y su sede es el Centro Internacional de Conferencias de El Cairo (Cairo International Convention Center), en la avenida Al Nasr de Ciudad Nasr (Nasr City), en El Cairo.
+quickAnswer: Las fechas de la Cairo International Fashion & Textile Expo (Cairo Fashion & Tex) son del 25 al 27 de marzo de 2027, y su sede es el Centro Internacional de Conferencias de El Cairo (Cairo International Convention Center), en la avenida Al Nasr de Ciudad Nasr (Nasr City), en El Cairo. Esta feria profesional de tejidos, hilados y prendas llega a su 83.ª edición. En su web oficial, el organizador publica el registro de visitantes y las condiciones de acceso.
 faq:
   - q: ¿Cuándo y dónde es la Cairo International Fashion & Textile Expo de 2027?
-    a: Las fechas de la 83.ª edición son del 24 al 27 de marzo de 2027, de miércoles a sábado. Su sede es el Centro Internacional de Conferencias de El Cairo, situado en la avenida Al Nasr de Ciudad Nasr, frente al Monumento al Soldado Desconocido.
+    a: Las fechas de la 83.ª edición son del 25 al 27 de marzo de 2027, de jueves a sábado. Su sede es el Centro Internacional de Conferencias de El Cairo, situado en la avenida Al Nasr de Ciudad Nasr, frente al Monumento al Soldado Desconocido.
   - q: ¿Cómo se llega al Centro Internacional de Conferencias de El Cairo?
     a: La mayoría de los visitantes toma un taxi o recurre a Uber o Careem. Con las carreteras despejadas, el trayecto desde el aeropuerto dura aproximadamente media hora. La línea 3 del metro da servicio a esta zona de la ciudad, aunque desde las paradas más próximas queda todavía una larga caminata o un breve trayecto en taxi.
   - q: ¿Está abierta la feria al público general?
@@ -18,13 +18,13 @@ faq:
     a: En la calle de los Fabricantes de Tiendas (Khayamiya), justo al sur de Bab Zuweila, hay talleres donde se cosen a mano paneles de aplicación. A poca distancia a pie hacia el norte se encuentran Jan el-Jalili (Khan el-Khalili) y la calle Al-Muizz, con sus puestos de telas y pañuelos.
 ---
 
-## Cuatro días de tejidos en Ciudad Nasr
+## Tres días de tejidos en Ciudad Nasr
 
-A esta cita la preceden ochenta y dos ediciones. La 83.ª Cairo International Fashion & Textile Expo, a la que el sector llama Cairo Fashion & Tex, abarca cuatro días: del 24 al 27 de marzo de 2027. Durante toda la feria, la sede es el Centro Internacional de Conferencias de El Cairo (Cairo International Convention Center), en Ciudad Nasr (Nasr City).
+A esta cita la preceden ochenta y dos ediciones. La 83.ª Cairo International Fashion & Textile Expo, a la que el sector llama Cairo Fashion & Tex, abarca tres días: del 25 al 27 de marzo de 2027. Durante toda la feria, la sede es el Centro Internacional de Conferencias de El Cairo (Cairo International Convention Center), en Ciudad Nasr (Nasr City).
 
 No es un desfile de pasarela, sino una feria profesional en plena actividad. En los estands de los expositores abundan los rollos de tela, los muestrarios, las muestras de hilo y los percheros con prendas terminadas. Los negocios de verdad se cierran en torno a una mesa, entre un comprador con su libreta y un representante comercial con su lista de precios.
 
-Conviene fijarse bien en el calendario. Como el 24 de marzo de 2027 cae en miércoles, la feria va de miércoles a sábado. El viernes 26 de marzo coincide con el fin de semana egipcio.
+Conviene fijarse bien en el calendario. Como el 25 de marzo de 2027 cae en jueves, la feria va de jueves a sábado. El viernes 26 de marzo coincide con el fin de semana egipcio.
 
 ## El centro de conferencias de la avenida Al Nasr
 

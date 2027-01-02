@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: kuala-lumpur-txt-tomorrow-x-together-world-tour-steal-the-wind
-srcHash: '32d9ba098b0d'
+srcHash: '023940ccc80a'
 title: 'Gira mundial ''Steal the Wind'' de TXT (Tomorrow X Together) en Kuala Lumpur: fecha, entradas y recinto'
-description: El sábado 13 de marzo de 2027 es la fecha de Kuala Lumpur en la gira mundial 'Steal the Wind' de TXT (Tomorrow X Together). El recinto, las entradas y el calendario de 2027 figuran en la información oficial del organizador.
-quickAnswer: El sábado 13 de marzo de 2027 es la fecha de Kuala Lumpur en la gira mundial 'Steal the Wind' de TXT (Tomorrow X Together). El recinto, las entradas y el calendario de 2027 figuran en la información oficial del organizador. Esta noche en la capital malasia forma parte de la quinta gira mundial del grupo, que pasa también por Kaohsiung y Yakarta.
+description: El sábado 13 de marzo de 2027 es la fecha de Kuala Lumpur en la gira mundial 'Steal the Wind' de TXT (Tomorrow X Together). El recinto es el Unifi Arena, en Bukit Jalil, y el organizador, iME Malaysia.
+quickAnswer: El sábado 13 de marzo de 2027 es la fecha de Kuala Lumpur en la gira mundial 'Steal the Wind' de TXT (Tomorrow X Together). El recinto es el Unifi Arena, en Bukit Jalil, y el organizador, iME Malaysia. Esta noche en la capital malasia forma parte de la quinta gira mundial del grupo, que pasa también por Kaohsiung y Yakarta.
 faq:
   - q: ¿Qué día actúa TXT en Kuala Lumpur dentro de la gira 'Steal the Wind'?
     a: El concierto de Kuala Lumpur, que forma parte de la quinta gira mundial de TXT, es el sábado 13 de marzo de 2027.
-  - q: ¿Dónde se encuentra la información sobre el recinto y las entradas del concierto de Kuala Lumpur?
-    a: En su web oficial, el organizador publica el recinto, el plano de asientos y los enlaces de venta. El cartel de la gira aparece en Weverse y en las redes sociales de TXT. Los grandes conciertos de K-pop de la ciudad suelen celebrarse en el Complejo Deportivo Nacional de Bukit Jalil (Bukit Jalil National Sports Complex), pero el recinto de este concierto es el que indica el organizador.
+  - q: ¿En qué recinto es el concierto de Kuala Lumpur?
+    a: El concierto es en el Unifi Arena, el pabellón cubierto del Complejo Deportivo Nacional de Bukit Jalil (Bukit Jalil National Sports Complex), que hasta marzo de 2026 se llamó Axiata Arena. El organizador es iME Malaysia, y el cartel de la gira aparece en Weverse y en las redes sociales de TXT.
   - q: ¿Qué otras ciudades incluye este tramo de la gira?
-    a: Además de Kuala Lumpur, 'Steal the Wind' pasa por Kaohsiung, en Taiwán, y por Yakarta, en Indonesia.
+    a: En Asia, 'Steal the Wind' tiene también fechas en Seúl, Macao, Japón, Kaohsiung, en Taiwán (6 y 7 de marzo de 2027), y Yakarta, en Indonesia (20 de marzo de 2027).
   - q: ¿Qué tiempo hace en Kuala Lumpur a mediados de marzo?
     a: Hace calor y mucha humedad. En marzo, en plena temporada entre monzones, son habituales las tormentas fuertes a última hora de la tarde. Quienes hacen cola al aire libre suelen llevar paraguas o chubasquero.
   - q: ¿Cómo suelen volver a casa los fans tras un gran concierto en Kuala Lumpur?
@@ -26,7 +26,7 @@ Con 'Steal the Wind', TOMORROW X TOGETHER emprende su quinta gira mundial. Soobi
 
 ## Fecha, entradas y recinto
 
-El único dato cerrado es la fecha: sábado 13 de marzo de 2027, en Kuala Lumpur. En su web oficial, el organizador publica el recinto, el plano de asientos y los enlaces de venta. Por su parte, los canales de TXT en Weverse y en redes sociales difunden los carteles de la gira con la lista de ciudades.
+La fecha es el sábado 13 de marzo de 2027 y el recinto, el Unifi Arena de Kuala Lumpur. El organizador es iME Malaysia. Por su parte, los canales de TXT en Weverse y en redes sociales difunden los carteles de la gira con la lista de ciudades.
 
 La venta de entradas de K-pop en Malasia suele tener algunas particularidades:
 
@@ -40,7 +40,7 @@ Cada categoría de asiento aparece con su precio en la plataforma de venta.
 
 Buena parte de los conciertos de K-pop en estadios y grandes pabellones de la ciudad han tenido como escenario el Complejo Deportivo Nacional de Bukit Jalil (Bukit Jalil National Sports Complex), al sur del centro. En él se encuentran tanto el Estadio Nacional como un gran pabellón cubierto. Justo al lado está la estación de Bukit Jalil del LRT, en la línea Sri Petaling.
 
-El recinto de este concierto es el que figura en la información del organizador; esta guía no da nada por supuesto. Si finalmente la cita es en Bukit Jalil, el complejo queda a unos 30 minutos en LRT desde KL Sentral o desde la zona de Bukit Bintang. Para comer y resguardarse antes de la apertura de puertas, puede tomar el autobús lanzadera desde la estación de LRT de Awan Besar hasta Pavilion Bukit Jalil.
+El concierto de TXT es en el Unifi Arena, el pabellón cubierto de ese complejo. El complejo queda a unos 30 minutos en LRT desde KL Sentral o desde la zona de Bukit Bintang. Para comer y resguardarse antes de la apertura de puertas, puede tomar el autobús lanzadera desde la estación de LRT de Awan Besar hasta Pavilion Bukit Jalil.
 
 ## Tormentas de tarde y el calendario de Hari Raya
 
@@ -65,7 +65,7 @@ Recargar durante el día la tarjeta Touch 'n Go en una estación ahorra tiempo d
 
 ## Kaohsiung, Yakarta y el resto de la gira
 
-Este tramo de 'Steal the Wind' anuncia tres ciudades: Kuala Lumpur, Kaohsiung, en el sur de Taiwán, y Yakarta. Algunos MOA de la región siguen al grupo en más de una parada. Entre Kuala Lumpur y Yakarta hay vuelos cortos de bajo coste, y el aeropuerto KLIA ofrece buenas conexiones con Taiwán.
+Kuala Lumpur es una de las varias paradas asiáticas de 'Steal the Wind' y en el calendario queda entre Kaohsiung, en el sur de Taiwán, y Yakarta. Algunos MOA de la región siguen al grupo en más de una parada. Entre Kuala Lumpur y Yakarta hay vuelos cortos de bajo coste, y el aeropuerto KLIA ofrece buenas conexiones con Taiwán.
 
 La lista completa de ciudades y su orden figuran en el cartel de la gira que TXT difunde en sus canales oficiales.
 

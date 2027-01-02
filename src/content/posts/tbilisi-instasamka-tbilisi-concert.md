@@ -32,10 +32,10 @@ gallery:
 tags:
   - tbilisi
   - event
-quickAnswer: The INSTASAMKA Tbilisi concert date is March 24, 2027, and the venue is Mtatsminda Hall in Tbilisi, Georgia. The show is part of the Russian rapper's European tour, with fan-favourite hits and new tracks. Door and start times are printed on each ticket. Tickets for Tbilisi concerts usually sell through local platforms such as tkt.ge.
+quickAnswer: The INSTASAMKA Tbilisi concert date is March 24, 2027, and the venue is Mtatsminda Hall in Tbilisi, Georgia. The show is part of the Russian rapper's world tour. Door and start times are printed on each ticket. Tickets for Tbilisi concerts usually sell through local platforms such as tkt.ge.
 faq:
   - q: When and where is the INSTASAMKA concert in Tbilisi?
-    a: The date is March 24, 2027, and the venue is Mtatsminda Hall in Tbilisi. It is a stop on her European tour.
+    a: The date is March 24, 2027, and the venue is Mtatsminda Hall in Tbilisi. It is a stop on her world tour.
   - q: What time do doors open?
     a: Door and start times are printed on the ticket. Standing fans typically arrive around doors to get a spot near the stage.
   - q: Do I need to understand Russian?
@@ -48,11 +48,12 @@ aiGenerated: true
 draft: false
 eventOffers:
   url: https://music.sphere.art/music/concerts/instasamka-2027-yerevan-copy-9e2a08
+updatedDate: '2027-01-03'
 ---
 
 ## March 24, 2027, Mtatsminda Hall
 
-One night, one city. The Tbilisi date is Wednesday, March 24, 2027, and the venue is Mtatsminda Hall. The show is a stop on INSTASAMKA's European tour.
+One night, one city. The Tbilisi date is Wednesday, March 24, 2027, and the venue is Mtatsminda Hall. The show is a stop on INSTASAMKA's world tour.
 
 The setlist mixes the tracks her fans already know with newer material. The running order isn't public, so expect both old and new songs. Door and start times are printed on the ticket itself.
 
@@ -60,7 +61,7 @@ The hall takes its name from Mtatsminda, the mountain that rises behind Tbilisi'
 
 ## Who you're seeing
 
-INSTASAMKA is the stage name of Darya Zoteeva. She is a Russian rapper who started out as a social-media personality. Her 2021 track "За деньги да" ("Za dengi da") went viral and made her one of the most-streamed young artists in Russian-language rap.
+INSTASAMKA is the stage name of Darya Zoteeva. She is a Russian rapper who started out as a social-media personality. Her 2022 track "За деньги да" ("Za dengi da") went viral and made her one of the most-streamed young artists in Russian-language rap.
 
 Her style is short, loud and built for phone screens: hard club beats, brash hooks and plenty of call-and-response. The lyrics are in Russian. In Tbilisi that's less of a barrier than you might think, because many people in the city understand Russian.
 

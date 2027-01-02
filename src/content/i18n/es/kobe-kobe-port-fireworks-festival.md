@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kobe-kobe-port-fireworks-festival
-srcHash: '9e740368830b'
+srcHash: '977a4f9b009e'
 title: 'Festival de Fuegos Artificiales del Puerto de Kobe: fechas, entradas y lugar (Kobe)'
 description: Se anunciaron varias noches para el Festival de Fuegos Artificiales del Puerto de Kobe, del 19 al 23 de octubre de 2026. Los fuegos se lanzaban sobre el puerto y podían verse gratis desde el paseo marítimo.
 quickAnswer: El Festival de Fuegos Artificiales del Puerto de Kobe tenía programadas varias noches sobre el puerto de la ciudad, del 19 al 23 de octubre de 2026, y desde el paseo marítimo se podía ver gratis. El puerto está a poca distancia a pie de las estaciones de Motomachi y Sannomiya. Las principales zonas para contemplar los fuegos son el césped del parque Meriken, alrededor de la Torre del Puerto, y los paseos entarimados de Harborland.
@@ -30,7 +30,7 @@ Las fechas anunciadas eran del **19 al 23 de octubre de 2026**. Ver los fuegos g
 
 Junto con las fechas no se anunció ni la hora de inicio ni el programa de cada noche. En Japón, los horarios de los fuegos artificiales suelen cambiar según el viento y el tiempo.
 
-A finales de octubre, en Kobe el sol se pone hacia las 5:30pm, de modo que los espectáculos empiezan ya de noche cerrada. Junto al agua refresca al anochecer, y aunque la tarde haya sido templada suele hacer falta una chaqueta ligera.
+A finales de octubre, en Kobe el sol se pone hacia las 5:20pm, de modo que los espectáculos empiezan ya de noche cerrada. Junto al agua refresca al anochecer, y aunque la tarde haya sido templada suele hacer falta una chaqueta ligera.
 
 ## Cómo llegar al paseo marítimo
 

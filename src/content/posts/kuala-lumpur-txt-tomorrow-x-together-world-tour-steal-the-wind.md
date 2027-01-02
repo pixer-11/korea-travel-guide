@@ -1,6 +1,6 @@
 ---
 title: 'TXT (Tomorrow X Together) World Tour ''Steal the Wind'': Dates, Tickets & Venue (Kuala Lumpur)'
-description: TXT (Tomorrow X Together) World Tour 'Steal the Wind' plays Kuala Lumpur on Saturday, March 13, 2027, and the dates, venue and tickets for 2027 sit with the tour organiser's official listing.
+description: TXT (Tomorrow X Together) World Tour 'Steal the Wind' plays Kuala Lumpur on Saturday, March 13, 2027, and the venue is Unifi Arena in Bukit Jalil, with iME Malaysia as the organiser.
 country: Malaysia
 region: Kuala Lumpur
 category: event
@@ -27,14 +27,14 @@ gallery: []
 tags:
   - kuala lumpur
   - event
-quickAnswer: TXT (Tomorrow X Together) World Tour 'Steal the Wind' plays Kuala Lumpur on Saturday, March 13, 2027, and the dates, venue and tickets for 2027 sit with the tour organiser's official listing. The KL night is one stop on the group's fifth world tour, which also visits Kaohsiung and Jakarta.
+quickAnswer: TXT (Tomorrow X Together) World Tour 'Steal the Wind' plays Kuala Lumpur on Saturday, March 13, 2027, and the venue is Unifi Arena in Bukit Jalil, with iME Malaysia as the organiser. The KL night is one stop on the group's fifth world tour, which also visits Kaohsiung and Jakarta.
 faq:
   - q: When does TXT play Kuala Lumpur on the 'Steal the Wind' tour?
     a: The Kuala Lumpur show takes place on Saturday, March 13, 2027, as part of TXT's fifth world tour.
-  - q: Where are the venue and ticket details for the KL show?
-    a: The organiser publishes the venue, seating map and ticket links on its official site. TXT's Weverse and social channels carry the tour poster. Big KL K-pop concerts have usually been held at the Bukit Jalil National Sports Complex, but the organiser's listing is where this show's venue appears.
+  - q: Which venue hosts the KL show?
+    a: The show is at Unifi Arena, the indoor arena in the Bukit Jalil National Sports Complex, called Axiata Arena until March 2026. iME Malaysia is the organiser, and TXT's Weverse and social channels carry the tour poster.
   - q: Which other cities are on this leg of the tour?
-    a: Along with Kuala Lumpur, 'Steal the Wind' also stops in Kaohsiung, Taiwan, and Jakarta, Indonesia.
+    a: In Asia, 'Steal the Wind' is also dated for Seoul, Macau, Japan, Kaohsiung in Taiwan (March 6 and 7, 2027) and Jakarta in Indonesia (March 20, 2027).
   - q: What is the weather like in Kuala Lumpur in mid-March?
     a: It's hot and humid, and heavy late-afternoon thunderstorms are common in the March inter-monsoon season. Fans queuing outdoors usually carry an umbrella or a poncho.
   - q: How do fans usually get home after a big concert in KL?
@@ -42,7 +42,8 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-03'
+eventVenue: Unifi Arena
 ---
 
 ## Five members, one Saturday in March
@@ -53,7 +54,7 @@ Kuala Lumpur gets its night on March 13, 2027. It falls on a Saturday, so fans f
 
 ## The date, the tickets and the venue
 
-The single fixed point here is the date: Saturday, March 13, 2027, in Kuala Lumpur. The organiser publishes the venue, seating map and ticket links on its official site. TXT's own channels on Weverse and social media carry tour posters with the city list.
+The show is dated Saturday, March 13, 2027, at Unifi Arena in Kuala Lumpur. iME Malaysia is the organiser. TXT's own channels on Weverse and social media carry tour posters with the city list.
 
 A few things K-pop ticketing in Malaysia usually involves:
 
@@ -67,7 +68,7 @@ The ticketing platform lists every seat category with its price.
 
 Most stadium and arena-scale K-pop concerts in KL have used the Bukit Jalil National Sports Complex, south of the city centre. The complex holds both the National Stadium and a large indoor arena. It sits beside Bukit Jalil LRT station on the Sri Petaling Line.
 
-The organiser's listing names the venue for this show; nothing here assumes it. If the night does land at Bukit Jalil, the complex is roughly 30 minutes by LRT from KL Sentral or the Bukit Bintang area. For a meal or shelter before doors, take the shuttle from Awan Besar LRT station to Pavilion Bukit Jalil.
+TXT's show is at Unifi Arena, the indoor arena of this complex. The complex is roughly 30 minutes by LRT from KL Sentral or the Bukit Bintang area. For a meal or shelter before doors, take the shuttle from Awan Besar LRT station to Pavilion Bukit Jalil.
 
 ## Afternoon storms and the Hari Raya calendar
 
@@ -92,7 +93,7 @@ Loading a Touch 'n Go card at a station during the day saves time at the ticket 
 
 ## Kaohsiung, Jakarta and the wider run
 
-Kuala Lumpur is one of three cities named with this leg of 'Steal the Wind', alongside Kaohsiung in southern Taiwan and Jakarta. Some MOA from the region follow the group across more than one stop. Short low-cost flights link KL with Jakarta, and KLIA has good connections to Taiwan.
+Kuala Lumpur is one of several Asian stops on 'Steal the Wind'. In the calendar it sits between Kaohsiung in southern Taiwan and Jakarta. Some MOA from the region follow the group across more than one stop. Short low-cost flights link KL with Jakarta, and KLIA has good connections to Taiwan.
 
 The full city list and its sequence are on the tour poster TXT shares through its official channels.
 

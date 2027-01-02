@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: astana-lumenem-pop-rock-concert
-srcHash: 'e0b2c27e58f3'
+srcHash: '55a4847f4d9d'
 title: 'Concierto LUMENEM POP/ROCK: fechas, entradas y recinto (Astaná)'
 description: El concierto LUMENEM POP/ROCK de Astaná tiene fecha el domingo 14 de febrero de 2027, en el Teatro Estatal de Drama y Comedia Azerbaizhan Mambetov.
 quickAnswer: El concierto LUMENEM POP/ROCK de Astaná tiene fecha el domingo 14 de febrero de 2027, en el Teatro Estatal de Drama y Comedia Azerbaizhan Mambetov (Azerbaizhan Mambetov State Theater of Drama and Comedy). Se trata de un espectáculo de versiones a cargo del conjunto LUMENEM, con canciones de Queen, Rihanna, Sia y System of a Down. Las entradas y toda la información del evento están en ticketon.kz, la principal plataforma de venta de entradas de Kazajistán.
@@ -35,7 +35,7 @@ LUMENEM es un conjunto de versiones, y este programa abarca un terreno muy ampli
 
 Pasar en una misma velada del Queen de la época de «Bohemian Rhapsody» a System of a Down exige mucho a los arreglos, y ese contraste es justamente lo que hace interesante la cita. El orden exacto de las canciones no se ha hecho público; cabe esperar, por tanto, un cancionero reelaborado más que un homenaje fiel a un solo grupo.
 
-Las versiones funcionan bien en una sala así. El público ya se sabe las letras, y la acústica de un teatro favorece las voces por encima del puro volumen.
+Las versiones funcionan bien en una sala así. El público ya conoce las melodías, y la acústica de un teatro favorece los matices por encima del puro volumen.
 
 ## El escenario del Teatro Mambetov
 
@@ -75,7 +75,7 @@ La cola del guardarropa alcanza su máxima longitud después de la última canci
 
 Otras costumbres que conviene conocer:
 
-- **Idioma**: es probable que los avisos y las intervenciones del conjunto sobre el escenario sean en ruso o en kazajo. Las canciones, en cambio, se interpretan en inglés.
+- **Idioma**: es probable que los avisos y las intervenciones del conjunto sobre el escenario sean en ruso o en kazajo.
 - **Pagos**: en Astaná se aceptan tarjetas prácticamente en todas partes. Los vecinos suelen pagar con la aplicación Kaspi o sin contacto, también en la cafetería del teatro.
 - **Móviles**: grabar fragmentos breves durante los grandes estribillos es lo normal. En una sala con butacas, filmar canciones enteras con la pantalla en alto molesta a quienes están detrás.
 - **Vestimenta**: en los teatros kazajos se impone un estilo arreglado pero informal, incluso en una noche de rock. Por San Valentín, muchas parejas se visten con algo más de esmero.
@@ -84,10 +84,10 @@ Otras costumbres que conviene conocer:
 
 El concierto es el plato fuerte, pero el 14 de febrero también es una gran noche para los restaurantes de Astaná. Las parejas que quieren cenar antes o después del espectáculo suelen reservar, porque el Día de San Valentín las mesas se llenan.
 
-Si además dispone de un día en la ciudad, los principales monumentos de la margen izquierda del río Esil se visitan cómodamente en taxi incluso en invierno:
+Si además dispone de un día en la ciudad, los principales monumentos de ambas márgenes del río Esil se visitan cómodamente en taxi incluso en invierno:
 
 - **Torre Bayterek**: el alto monumento blanco y dorado, con un mirador en el interior de su esfera dorada.
 - **Khan Shatyr**: el enorme centro comercial y de ocio con forma de tienda, cálido por dentro aun con las heladas más intensas.
-- **Mezquita Nur-Astana** y la pirámide del **Palacio de la Paz y la Reconciliación**: ambas resultan espectaculares sobre la nieve.
+- **Mezquita Nur-Astana** y, al otro lado del río, en la orilla derecha, la pirámide del **Palacio de la Paz y la Reconciliación**: ambas resultan espectaculares sobre la nieve.
 
 Al caer la noche, la margen izquierda se ilumina, y tras el concierto un breve recorrido en taxi junto a la Bayterek es el broche ideal para una velada de San Valentín. Contémplela desde la ventanilla del coche: a -20 °C, las vistas se disfrutan mejor desde un lugar con calefacción.

@@ -46,6 +46,6 @@ Conviene llegar antes de las 8:00 o, si el horario lo permite, cambiar la visita
 
 ## Orientarse como quien ya ha conducido por aquí
 
-Los guardas de la oficina de Niza y de las Maisons du Parc de cada valle (en Saint-Martin-Vésubie, Tende y Barcelonnette) reparten mapas de rutas gratuitos y saben qué refugios tienen camas libres esa noche. En julio y agosto conviene reservar los refugios de montaña con antelación, ya que se llenan rápido y, una vez en la ruta, no hay cobertura para hacerlo por teléfono. En la mayoría de los refugios y pequeños cafés de los valles se paga en efectivo, porque los datáfonos no siempre funcionan bien en altitud.
+Los guardas de la oficina de Niza y de las Maisons du Parc de cada valle (en Saint-Martin-Vésubie, Tende y Barcelonnette) reparten mapas de rutas gratuitos y saben qué refugios tienen camas libres esa noche. En julio y agosto conviene reservar los refugios de montaña con antelación, ya que se llenan rápido y, una vez en la ruta, no hay cobertura para hacerlo por teléfono.
 
 Conviene calzar botas preparadas para el pedregal, no zapatillas: incluso los paseos "fáciles" junto a los lagos cruzan tramos de granito suelto. La mayoría de las excursiones de un día duran entre cuatro y seis horas ida y vuelta, así que es mejor llevar la comida preparada que confiar en los servicios de las rutas, que suelen cerrar a última hora de la tarde.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lima-jungle-live-in-lima
-srcHash: '673150f5bb2d'
+srcHash: '8a7d7a76842b'
 title: 'Jungle en vivo en Lima: fechas, entradas y recinto (Lima)'
 description: El concierto de Jungle en Lima es el miércoles 24 de marzo de 2027 a las 21:00 en el Multiespacio Costa 21, frente al mar de San Miguel. Las entradas se venden en teleticket.com.pe.
 quickAnswer: El concierto de Jungle en Lima es el miércoles 24 de marzo de 2027 a las 21:00 en el Multiespacio Costa 21, frente al mar de San Miguel. Las entradas se venden en teleticket.com.pe. No pueden entrar menores de 10 años, y quienes tienen entre 10 y 17 necesitan ir con un adulto que tenga entrada para la misma zona. La mayoría del público llega directamente del trabajo, sorteando el tráfico limeño de la tarde, y vuelve a casa por la Costa Verde en un auto pedido por aplicación.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué ropa conviene llevar a un concierto en Costa 21 en marzo?
     a: A finales de marzo, las noches limeñas rondan los 20 °C, y en este recinto frente al mar sopla una brisa húmeda del Pacífico. Lo habitual es ir con ropa ligera para bailar y una prenda de abrigo adicional.
   - q: ¿Qué se puede hacer en los alrededores antes del concierto?
-    a: Arriba, en lo alto del acantilado de San Miguel, el centro comercial Plaza San Miguel resulta práctico para comer algo rápido. Más adelante por la Costa Verde, Miraflores y Barranco reúnen la mayor parte de los restaurantes de Lima, y es allí donde suelen alojarse los visitantes.
+    a: En la avenida La Marina, en San Miguel, el centro comercial Plaza San Miguel resulta práctico para comer algo rápido. Más adelante por la Costa Verde, Miraflores y Barranco reúnen la mayor parte de los restaurantes de Lima, y es allí donde suelen alojarse los visitantes.
 ---
 
 ## Una noche de soul en falsete a mitad de semana
@@ -70,6 +70,6 @@ El público limeño canta a pleno pulmón y se sabe las letras, incluso en ingl�
 
 Un concierto en miércoles obliga a organizar la cena en función del trayecto. Las cevicherías limeñas atienden sobre todo al mediodía, porque aquí el ceviche es un plato de día. Un ceviche antes del concierto encaja mejor si se tiene el día libre.
 
-Para cenar, en lo alto de San Miguel está el gran centro comercial Plaza San Miguel, con sus patios de comidas, una parada cómoda antes de bajar a la costa. Más al sur por la Costa Verde, Miraflores y Barranco concentran la mayoría de los restaurantes y bares de la ciudad. Los visitantes de Lima suelen alojarse en uno de esos dos distritos.
+Para cenar, en la avenida La Marina de San Miguel está el gran centro comercial Plaza San Miguel, con sus patios de comidas, una posible parada antes de bajar a la costa. Más al sur por la Costa Verde, Miraflores y Barranco concentran la mayoría de los restaurantes y bares de la ciudad. Los visitantes de Lima suelen alojarse en uno de esos dos distritos.
 
 Si el concierto es el motivo del viaje a Lima, conviene dedicarle el día entero. Almuerce un ceviche en Miraflores, pasee al atardecer por los parques del Malecón, en lo alto del acantilado, y después cruce la bahía hasta San Miguel para el concierto.

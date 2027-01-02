@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: bangkok-view-rooftop-bangkok
-srcHash: '97c311609e6a'
+srcHash: 'be3afcf7389c'
 title: View Rooftop：曼谷旅行指南（4.8★）
 description: View Rooftop 位于诺富特曼谷白金水门酒店（Novotel Bangkok Platinum Pratunam）9楼，是一处低调的观景点（并非那些60多层高的摩天大楼），以性价比取胜——冷饮、泳池吧氛围，以及俯瞰水门（Pratunam）成衣批发区的环幕天际线。4.8★（2,421条评价）。游客怎么说、开放时间及实用小贴士。
-quickAnswer: View Rooftop 位于诺富特曼谷白金水门酒店（Novotel Bangkok Platinum Pratunam）9楼，是一处低调的观景点（并非那些60多层高的摩天大楼），以性价比取胜——冷饮、泳池吧氛围，以及俯瞰水门（Pratunam）成衣批发区的环幕天际线。建议在日落前后（视季节大约傍晚5:30–6:30）前往，趁着酒店和楼下铂金时尚百货（Platinum Fashion Mall）的人潮涌入之前，欣赏城市光线的变化。预算方面，建议留给一两杯中档价位的饮品。酒吧每天傍晚5:00开门。
+quickAnswer: View Rooftop 位于诺富特曼谷白金水门酒店（Novotel Bangkok Platinum Pratunam）9楼，是一处低调的观景点（并非那些60多层高的摩天大楼），以性价比取胜——冷饮、泳池吧氛围，以及俯瞰水门（Pratunam）成衣批发区的环幕天际线。建议在日落前后（视季节大约傍晚5:45–6:50）前往，趁着酒店和楼下铂金时尚百货（Platinum Fashion Mall）的人潮涌入之前，欣赏城市光线的变化。预算方面，建议留给一两杯中档价位的饮品。酒吧每天傍晚5:00开门。
 faq:
   - q: 如何前往 View Rooftop？
     a: 它位于佩差汶里路（Thanon Phetchaburi）诺富特曼谷白金水门酒店（Novotel Bangkok Platinum Pratunam）的9楼。最近的BTS站是拉差贴威站（Ratchathewi），步行约8分钟，也可以从奇隆站（Chit Lom）沿R Walk空中步道走过来。乘坐Grab或出租车前往酒店也很方便。

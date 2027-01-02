@@ -10,15 +10,16 @@
 //
 // srcHash: the hash covers the body, so stripping English alone would mark
 // every translation stale and re-queue ~5,300 files through the model. We
-// strip the translations in the same pass and re-stamp their hash to the new
+// strip the translations in the same pass and move their stamp to the new
 // English source — exactly the move reflow-paragraphs.mjs makes. Re-queued: 0.
+// A translation that was already stale keeps its old stamp (carrySrcHash).
 //
 // FRONTMATTER IS NEVER RE-SERIALISED. Only the body below the closing --- is
 // rewritten, plus the single srcHash line.
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { stripBodyDisclosure } from './lib/body-disclosure.mjs';
-import { srcHashOfPostFile } from './lib/src-hash.mjs';
+import { carrySrcHash, srcHashOfPostFile } from './lib/src-hash.mjs';
 
 const POSTS = fileURLToPath(new URL('../src/content/posts/', import.meta.url));
 const I18N = fileURLToPath(new URL('../src/content/i18n/', import.meta.url));
@@ -63,8 +64,7 @@ for (const file of readdirSync(POSTS)) {
   if (!DRY) writeFileSync(path, newRaw);
   stats.en++;
 
-  const freshHash = srcHashOfPostFile(newRaw);
-  if (!freshHash) { console.warn(`  ! ${slug}: hash unreadable, translations left alone`); continue; }
+  if (!srcHashOfPostFile(newRaw)) { console.warn(`  ! ${slug}: hash unreadable, translations left alone`); continue; }
 
   for (const lang of LANGS) {
     const tp = `${I18N}${lang}/${file}`;
@@ -81,12 +81,7 @@ for (const file of readdirSync(POSTS)) {
       stats.guarded++;
       continue;
     }
-    // Quoted, always: a 12-hex slice comes out all-digits about one time in
-    // fifty, and YAML would hand Astro a number where the schema wants a string.
-    const stamped = tfm.replace(
-      /^(srcHash:)[ \t]*['"]?[0-9a-f]{6,}['"]?[ \t]*(?=\r?\n)/m,
-      `$1 '${freshHash}'`,
-    );
+    const stamped = carrySrcHash(tfm, raw, newRaw);
     if (!tr.removed && stamped === tfm) continue;
     if (!DRY) writeFileSync(tp, stamped + tr.body);
     stats.tr++;

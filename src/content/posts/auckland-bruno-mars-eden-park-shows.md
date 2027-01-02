@@ -1,6 +1,6 @@
 ---
 title: 'Bruno Mars Eden Park Shows: Dates, Tickets & Venue (Auckland)'
-description: The Bruno Mars Eden Park Shows in Auckland are on March 13, 14 and 16, 2027, at Eden Park in the suburb of Kingsland, and all three dates are sold out.
+description: The Bruno Mars Eden Park Shows in Auckland are on March 13, 14 and 16, 2027, at Eden Park in the suburb of Kingsland.
 country: New Zealand
 region: Auckland
 category: event
@@ -32,10 +32,10 @@ gallery:
 tags:
   - auckland
   - event
-quickAnswer: The Bruno Mars Eden Park Shows in Auckland are on March 13, 14 and 16, 2027, at Eden Park in the suburb of Kingsland, and all three dates are sold out. Most fans take the East West Line to Kingsland station and walk about five minutes to the stadium, because there is no general public parking on event nights.
+quickAnswer: The Bruno Mars Eden Park Shows in Auckland are on March 13, 14 and 16, 2027, at Eden Park in the suburb of Kingsland. Most fans take the East West Line to Kingsland station and walk about five minutes to the stadium, because there is no general public parking on event nights.
 faq:
   - q: What are the dates of the Bruno Mars Eden Park shows?
-    a: The dates are March 13, 14 and 16, 2027. All three are at Eden Park in Auckland, and there is no show on March 15. All three dates are sold out.
+    a: The dates are March 13, 14 and 16, 2027. All three are at Eden Park in Auckland, and there is no show on March 15.
   - q: How do I get to Eden Park for the concert?
     a: Most fans take the East West Line to Kingsland station and walk about five minutes to the stadium. Morningside station is also within walking distance, and buses run along Dominion Road and Sandringham Road. Nearby streets are resident-only parking on event days.
   - q: Is there parking at Eden Park?
@@ -49,12 +49,12 @@ draft: false
 eventOrganizer:
   name: Live Nation New Zealand
   url: https://www.livenation.co.nz/bruno-mars-tickets-adp147754
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-03'
 ---
 
 ## Three nights in Kingsland
 
-Eden Park is New Zealand's national stadium, and in March 2027 it belongs to Bruno Mars. The Auckland dates are March 13, 14 and 16, 2027. All three are stadium shows, and all three are sold out. There is no show on Monday, March 15.
+Eden Park is New Zealand's national stadium, and in March 2027 it belongs to Bruno Mars. The Auckland dates are March 13, 14 and 16, 2027. All three are stadium shows. There is no show on Monday, March 15.
 
 That gap matters if you are flying in. A Saturday ticket and a Tuesday ticket fall either side of a free day, so out-of-town fans often stretch the trip to cover both a show and a day in the city.
 

@@ -45,7 +45,7 @@ La señalización está en japonés e inglés en todo el recinto, y conviene pla
 
 ## Cuándo ir
 
-El museo abre de 9:30 a 17:00, con última entrada a las 16:30. Cierra los lunes o, si el lunes es festivo nacional, el martes siguiente, además de las fiestas de fin de año y Año Nuevo. Está previsto que cierre por reformas a partir del 10 de octubre de 2027 y aún no se ha anunciado la fecha de reapertura. Consulte la web oficial antes de planear una visita en torno a esa fecha. Los fines de semana hay bastante afluencia entre las 10:00 y las 17:00, y hacia media mañana ya suelen llenarse la sala textil familias y grupos turísticos.
+El museo abre de 9:30 a 17:00, con última entrada a las 16:30. Cierra los lunes o, si el lunes es festivo nacional, el martes siguiente, además de las fiestas de fin de año y Año Nuevo. Está previsto que cierre por reformas a partir del 10 de octubre de 2027 y aún no se ha anunciado la fecha de reapertura. Consulte la web oficial antes de planear una visita en torno a esa fecha. Los fines de semana hay bastante afluencia, y hacia media mañana ya suelen llenarse la sala textil familias y grupos turísticos.
 
 Si es posible, conviene venir un día laborable y llegar cerca de la apertura: así se disfrutan las demostraciones de los telares con más espacio para observar de verdad la maquinaria, en lugar de estirar el cuello por encima de otros visitantes. Calcule entre dos y tres horas, más si tiene inclinación por la mecánica y quiere leer todos los paneles.
 

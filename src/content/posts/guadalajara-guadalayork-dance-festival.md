@@ -37,7 +37,7 @@ faq:
     a: The Centro Histórico, with the Cathedral and Hospicio Cabañas and its Orozco murals, is the main daytime draw. Tlaquepaque is known for crafts and mariachi at El Parián, and Avenida Chapultepec is the go-to street for bars and dinner. Torta ahogada and birria are the local dishes.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-02'
+updatedDate: '2027-01-03'
 ---
 
 A dance festival inside a hotel feels different from one in a club. The lift, the lobby and the breakfast room fill with the same faces you were spinning with the night before. That is the format of Guadalayork: five days of Latin dance under one roof in Guadalajara, the capital of Jalisco.
@@ -91,7 +91,7 @@ That swing matters for dancers. You come out of a warm ballroom into air that ca
 
 Most international visitors land at Guadalajara International Airport, officially Miguel Hidalgo y Costilla (GDL). It sits south of the city, with direct flights from Mexico City, Cancún, Monterrey and several US hubs. Taxis from the airport use an authorised ticket booth inside the terminal, and ride-hailing apps such as Uber and DiDi operate across the metropolitan area.
 
-Inside the city, the Mi Macro bus corridors and the Tren Ligero light rail, with Lines 1, 2 and 3, cover the main axes. After a late social, most festival-goers take an app car rather than the metro. The trains stop running overnight.
+Inside the city, the Mi Macro bus corridors and the Tren Ligero light rail, with Lines 1 to 4, cover the main axes. After a late social, most festival-goers take an app car rather than the metro. The trains stop running overnight.
 
 ## Off the floor: Guadalajara by day
 

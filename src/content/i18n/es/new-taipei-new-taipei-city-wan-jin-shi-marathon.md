@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: new-taipei-new-taipei-city-wan-jin-shi-marathon
-srcHash: '6cbd12b0386f'
+srcHash: 'f4253bff421e'
 title: 'Maratón Wan Jin Shi de Nuevo Taipéi: fechas, entradas y sede (Nuevo Taipéi)'
 description: El Maratón Wan Jin Shi de Nuevo Taipéi es el domingo 21 de marzo de 2027. La salida y la meta están en el segundo aparcamiento de Pacific Construction, en el distrito de Wanli (Nuevo Taipéi).
-quickAnswer: El Maratón Wan Jin Shi de Nuevo Taipéi es el domingo 21 de marzo de 2027. La salida y la meta están en el segundo aparcamiento de Pacific Construction, en el distrito de Wanli (Nuevo Taipéi). Esta es la 25.ª edición de la prueba. En la web del organizador, wanjinshi-marathon.com.tw, figuran las inscripciones (las «entradas» de una carrera), las categorías y los detalles del día de la prueba. La web también incluye una sección de preguntas frecuentes.
+quickAnswer: El Maratón Wan Jin Shi de Nuevo Taipéi es el domingo 21 de marzo de 2027. La salida y la meta están en el segundo aparcamiento de Pacific Construction, en el distrito de Wanli (Nuevo Taipéi). Esta es la 25.ª edición de la prueba. Las inscripciones (las «entradas» de una carrera) estuvieron abiertas del 15 al 30 de octubre de 2026 y las plazas se asignaron por sorteo. En la web del organizador, wanjinshi-marathon.com.tw, figuran los detalles del día de la prueba. La web también incluye una sección de preguntas frecuentes.
 faq:
   - q: ¿Cuándo es el Maratón Wan Jin Shi de Nuevo Taipéi de 2027?
     a: La 25.ª edición es el domingo 21 de marzo de 2027. Los horarios de salida de cada categoría figuran en la web del organizador, wanjinshi-marathon.com.tw.
@@ -12,8 +12,8 @@ faq:
     a: Tanto la salida como la meta se sitúan en el segundo aparcamiento de Pacific Construction (太平洋建設第二停車場). Se encuentra en el distrito de Wanli, en la costa norte de Nuevo Taipéi.
   - q: ¿Cómo se llega a Wanli desde Taipéi?
     a: Ninguna línea de metro llega a Wanli. Desde Taipéi y desde Keelung hay autobuses interurbanos que recorren la carretera provincial 2, y el trayecto en coche dura alrededor de una hora. Muchos corredores pasan la noche anterior en Jinshan, en Keelung o en el propio Wanli. La información sobre el transporte del día de la carrera está en wanjinshi-marathon.com.tw.
-  - q: ¿Cómo me inscribo y dónde está el reglamento?
-    a: En wanjinshi-marathon.com.tw se recogen las inscripciones, las categorías, los tiempos de corte, las cuotas y la recogida de dorsales. La web cuenta además con una sección de preguntas frecuentes. Para ver la carrera desde el borde de la carretera, el público no necesita entrada.
+  - q: ¿Cómo fue la inscripción y dónde está el reglamento?
+    a: Las inscripciones estuvieron abiertas del 15 al 30 de octubre de 2026 y las plazas se asignaron por sorteo. Las pruebas son el maratón (42,195 km) y un recorrido de 10 km. En wanjinshi-marathon.com.tw figuran los tiempos de corte y la recogida de dorsales. La web cuenta además con una sección de preguntas frecuentes. Para ver la carrera desde el borde de la carretera, el público no necesita entrada.
   - q: ¿Qué se puede hacer en los alrededores después de la carrera?
     a: En Wanli están el Geoparque de Yehliu y la Bahía Verde. Jinshan ofrece aguas termales y su calle antigua, famosa por el pato estofado. En Shimen se encuentran el arco marino de la cueva de Shimen y el faro del cabo Fugui.
 ---
@@ -46,7 +46,7 @@ En la web del organizador, wanjinshi-marathon.com.tw, se publican el plan de tra
 
 ## Inscripciones, dorsales y letra pequeña
 
-Cuando se habla de un maratón, las «entradas» son en realidad las inscripciones. Para el Maratón Wan Jin Shi se tramitan a través de la web del organizador, wanjinshi-marathon.com.tw. Allí figuran las categorías, los tiempos de corte, las cuotas de inscripción y las normas para recoger el dorsal.
+Cuando se habla de un maratón, las «entradas» son en realidad las inscripciones. Para el Maratón Wan Jin Shi se tramitaron del 15 al 30 de octubre de 2026 en la web del organizador, wanjinshi-marathon.com.tw, y las plazas se asignaron por sorteo. Allí figuran las categorías, los tiempos de corte y las normas para recoger el dorsal.
 
 La web dispone también de una sección de preguntas frecuentes con las dudas más habituales de los corredores. Para ver la prueba no hace falta nada: el público se coloca sin más a lo largo de la carretera de la costa. Animar desde la cuneta es gratis y no requiere ningún pase.
 

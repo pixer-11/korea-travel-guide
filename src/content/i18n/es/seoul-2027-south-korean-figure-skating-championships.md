@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-2027-south-korean-figure-skating-championships
-srcHash: 'e1778d0f7d26'
+srcHash: '7d7fd75d1051'
 title: 'Campeonato de Corea del Sur de Patinaje Artístico 2027: fechas, entradas y sede (Seúl)'
 description: Las fechas del Campeonato de Corea del Sur de Patinaje Artístico 2027, el 81.º campeonato nacional, son del 7 al 10 de enero de 2027. La sede es la pista de hielo de Mokdong (Mokdong Ice Rink), en el distrito de Yangcheon-gu, en Seúl.
 quickAnswer: Las fechas del Campeonato de Corea del Sur de Patinaje Artístico 2027, que corresponde al 81.º campeonato nacional, son del 7 al 10 de enero de 2027. La sede es la pista de hielo de Mokdong (Mokdong Ice Rink), en Yangcheon-gu (Seúl). La Unión Coreana de Patinaje, entidad organizadora, publica en su web oficial el programa de sesiones y la información sobre las entradas. Lo habitual es llegar en metro hasta la estación de Omokgyo, en la línea 5.
@@ -12,8 +12,8 @@ faq:
     a: La estación de Omokgyo, en la línea 5, queda a poca distancia a pie de la pista. La línea 5 llega directamente desde el aeropuerto de Gimpo y desde el centro de Seúl. Desde el aeropuerto de Incheon, lo habitual es tomar el AREX hasta Gimpo y allí cambiar a la línea 5.
   - q: ¿Dónde se publican las entradas y el programa de sesiones?
     a: La Unión Coreana de Patinaje publica en su web oficial el horario, el orden de salida y la información sobre el acceso. La información actualizada sobre las entradas está en la web de la organización.
-  - q: ¿Qué días son los más importantes?
-    a: En las sesiones del fin de semana, el 9 y el 10 de enero, se disputan los programas libres y se deciden las puntuaciones. Esos resultados cuentan para la selección de cara a las competiciones internacionales.
+  - q: ¿Qué sesiones son las más importantes?
+    a: Las puntuaciones decisivas llegan con los programas libres, que siguen a los programas cortos. Esos resultados cuentan para la selección de cara a las competiciones internacionales.
   - q: ¿Qué ropa conviene llevar para ver patinaje en Mokdong?
     a: El pabellón se mantiene frío para conservar el hielo. Los espectadores habituales van con chaqueta acolchada y guantes, y algunos se llevan una manta para las sesiones más largas.
 ---
@@ -45,7 +45,7 @@ La mayoría del público llega en metro:
 
 En su web oficial, la Unión Coreana de Patinaje publica las fechas, el horario detallado de cada sesión y la información sobre el acceso. El orden de salida de cada segmento se decide por sorteo. Quienes siguen a un patinador concreto suelen organizar el día en función de ese orden, en lugar de quedarse a todo el programa.
 
-En las sesiones del fin de semana, el 9 y el 10 de enero, se disputan los programas libres y se deciden las puntuaciones. Para muchos visitantes, esos son los días imprescindibles. Las sesiones entre semana suelen ser más tranquilas y resultan ideales para seguir de cerca la categoría júnior.
+Las puntuaciones decisivas llegan con los programas libres, así que esas son las sesiones que muchos visitantes quieren ver. El horario de la Unión Coreana de Patinaje indica cuándo compite cada modalidad.
 
 ## Desde la grada, a la coreana
 

@@ -1,12 +1,12 @@
 ---
 title: 'Anyma at the Pyramids: Dates, Tickets & Venue (Giza)'
-description: Anyma at the Pyramids takes place on March 19, 2027 at the Great Pyramid of Giza, on the Giza Plateau at the western edge of Greater Cairo.
+description: Anyma at the Pyramids is dated March 19 and March 26, 2027, at the Great Pyramid of Giza, on the Giza Plateau at the western edge of Greater Cairo.
 country: Egypt
 region: Giza
 category: event
 pubDate: '2026-11-25'
 eventStartDate: '2027-03-19'
-eventEndDate: '2027-03-19'
+eventEndDate: '2027-03-26'
 eventRecurring: false
 eventVenue: Great Pyramid of Giza
 eventPerformer:
@@ -16,14 +16,14 @@ eventFactsAsked: true
 tags:
   - giza
   - event
-quickAnswer: Anyma at the Pyramids takes place on March 19, 2027 at the Great Pyramid of Giza, on the Giza Plateau at the western edge of Greater Cairo. The organiser publishes ticket links and venue details for the 2027 show on its official site. Most visitors stay in Giza or central Cairo and travel to the plateau by ride-hailing app or pre-arranged car.
+quickAnswer: Anyma at the Pyramids is dated March 19 and March 26, 2027, at the Great Pyramid of Giza, on the Giza Plateau at the western edge of Greater Cairo. Anyma's official page links to Fever and Ticket Egypt for tickets, and entry is for ages 21 and over. Most visitors stay in Giza or central Cairo, and standing ticket holders go to the Grand Egyptian Museum to board the event shuttle.
 faq:
   - q: When and where is Anyma at the Pyramids?
-    a: Anyma performs at the Great Pyramid of Giza, on the Giza Plateau at the western edge of Greater Cairo, on March 19, 2027.
-  - q: Where are tickets and venue details published?
-    a: The organiser publishes ticket links, venue details and entry rules on its official site.
+    a: Anyma performs at the Great Pyramid of Giza, on the Giza Plateau at the western edge of Greater Cairo, on March 19 and again on March 26, 2027. Jean-Michel Jarre joins both nights.
+  - q: Where are tickets sold, and who can enter?
+    a: Anyma's official page, anyma.com/giza, links to Fever and Ticket Egypt. Entry is for ages 21 and over, there is no re-entry, and Fever states that no tickets are sold at the door.
   - q: How do I get from central Cairo to the pyramids for the show?
-    a: Most people use Uber or Careem, or a pre-arranged driver. The trip from Downtown is roughly 15–20 km and can take from half an hour to over an hour in traffic. Giza metro station on Line 2 is too far from the plateau to walk.
+    a: Holders of standing and VIP standing tickets go to the Grand Egyptian Museum and board a shuttle there, while backstage and lounge ticket holders can drive to the pyramids. From the city, most people use Uber or Careem, or a pre-arranged driver. The trip from Downtown is roughly 15–20 km and can take from half an hour to over an hour in traffic. Giza metro station on Line 2 is too far from the plateau to walk.
   - q: What should I wear for a night concert at the pyramids in March?
     a: Desert evenings in March cool off noticeably, so attendees usually bring a jacket or extra layer. Closed shoes handle the sand and loose grit far better than sandals.
   - q: What else is near the venue?
@@ -41,11 +41,12 @@ heroImage:
     top: 32
     bottom: 40
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2027-01-03'
 ---
 
 ## A techno show in front of a 4,500-year-old tomb
 
-The setting is the whole point. Anyma performs at the Great Pyramid of Giza on March 19, 2027. The Great Pyramid is the largest of the three pyramids on the plateau, built for the pharaoh Khufu, and it is the last survivor of the ancient Seven Wonders.
+The setting is the whole point. Anyma performs at the Great Pyramid of Giza on March 19 and March 26, 2027, in a show called ÆDEN MILLENNIUM, with Jean-Michel Jarre on both nights. The Great Pyramid is the largest of the three pyramids on the plateau, built for the pharaoh Khufu, and it is the last survivor of the ancient Seven Wonders.
 
 The plateau is a limestone shelf of sand and rubble on the edge of the Western Desert. The city ends abruptly at its foot. The apartment blocks and rooftops of Nazlet el-Samman press right up against the ticket gates, so the show sits between a sprawling modern city and open desert.
 
@@ -53,7 +54,7 @@ The plateau is a limestone shelf of sand and rubble on the edge of the Western D
 
 Anyma is the solo project of Matteo Milleri, one half of the Italian duo Tale Of Us and a central figure on the Afterlife label. His shows are built around towering visuals: chrome figures, giant digital faces and slow cinematic builds timed to melodic techno.
 
-That style suits a backdrop made of 2.3 million stone blocks. The pyramids also have a long concert history. The Grateful Dead played at the foot of the Sphinx in 1978, and Jean-Michel Jarre staged his millennium show on the plateau in 1999. This date continues that line, with electronic music on the same monumental scale.
+That style suits a backdrop made of 2.3 million stone blocks. The pyramids also have a long concert history. The Grateful Dead played at the foot of the Sphinx in 1978, and Jean-Michel Jarre staged his millennium show on the plateau in 1999. These two nights continue that line, with electronic music on the same monumental scale.
 
 ## Reaching the plateau from Cairo
 
@@ -74,7 +75,7 @@ The Grand Egyptian Museum stands on the plateau's edge. It makes a natural dayti
 
 Most of the night is about the ground and the temperature. Desert nights in March turn cool after a warm day, so concertgoers usually bring a layer for after sunset. The surface is sand and loose grit, which is hard going in sandals and open shoes.
 
-At large plateau events, fans typically reach the area well before the music starts. The approach roads are narrow and traffic slows at the security checkpoints. Bag searches are standard at Egyptian monument sites.
+At large plateau events, fans typically reach the area well before the music starts. The approach roads are narrow and traffic slows at the security checkpoints. Doors are listed from 6pm to midnight, the event is listed to 3am, and there is no re-entry. Bag searches are standard at Egyptian monument sites, and the event's own rules bar sunglasses, face coverings and flags.
 
 ## Moving around Giza the way Cairenes do
 
@@ -82,4 +83,4 @@ Most of the daily friction in Giza is about money and approaches. Small payments
 
 The approaches to the pyramids are known for persistent touts offering camel rides, horse rides and "shortcuts." A firm, friendly *la shukran* ("no, thank you") while you keep walking is the usual response. Agree on a taxi fare before getting in, or use an app so the price is fixed.
 
-The organiser publishes the date, venue details and ticket links on its official site. That is the reference for entry rules and what is allowed through the gates.
+Anyma's official page carries both dates and links to Fever and Ticket Egypt. Those ticket pages are the reference for entry rules and what is allowed through the gates.

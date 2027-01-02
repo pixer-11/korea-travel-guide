@@ -33,12 +33,13 @@ faq:
   - q: Where is the main place to be on the day?
     a: Sükhbaatar Square (Chinggis Square), in front of the Government Palace and just off Peace Avenue, is the civic centre of Ulaanbaatar. The National Museum of Mongolia sits right beside it.
   - q: How cold is Ulaanbaatar in late December?
-    a: Very cold. Ulaanbaatar is the coldest national capital, and daytime temperatures commonly sit well below minus 20°C. Winter smog is also common, so people outdoors usually wear full down layers, insulated boots and a mask.
+    a: Very cold. Ulaanbaatar is the coldest national capital. December highs average about minus 14°C, and nights commonly fall below minus 20°C. Winter smog is also common, so people outdoors usually wear full down layers, insulated boots and a mask.
   - q: Are shops and offices open on December 29?
     a: Government offices and banks close for the holiday. Many shops, cafés and restaurants in the centre trade during the New Year shopping period, but hours vary from place to place.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-23'
+updatedDate: '2027-01-03'
 ---
 
 ## A winter date with 1911
@@ -61,7 +62,7 @@ Museums keep their own holiday schedules, which change through the year; each po
 
 ## Dressing for the coldest capital
 
-Ulaanbaatar is the coldest national capital on earth, and late December is deep winter. Daytime temperatures commonly sit well below minus 20°C. Winter smog from coal and ger-district stoves often hangs over the valley on still days.
+Ulaanbaatar is the coldest national capital on earth, and late December is deep winter. December highs average about minus 14°C, and nights commonly fall below minus 20°C. Winter smog from coal and ger-district stoves often hangs over the valley on still days.
 
 People standing outdoors for any length of time typically wear:
 

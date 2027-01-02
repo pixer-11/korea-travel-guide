@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: tbilisi-tbilisi-grand-slam-judo
-srcHash: '5b627660d1a7'
+srcHash: 'ae3f4e8abeb8'
 title: 'Tbilisi Grand Slam (judo): fechas, entradas y sede (Tiflis)'
 description: Las fechas del Tbilisi Grand Slam (judo) 2027 son del 26 al 28 de marzo, en Tiflis (Georgia).
-quickAnswer: Las fechas del Tbilisi Grand Slam (judo) 2027 son del 26 al 28 de marzo, en Tiflis (Georgia). Es una de las paradas de primer nivel del World Judo Tour de la Federación Internacional de Judo (IJF), que publica en ijf.org la sede, el programa y la información sobre las entradas. Lo que espera al público son tres días de judo de élite, una afición local muy ruidosa y potentes selecciones de Japón y Corea del Sur.
+quickAnswer: Las fechas del Tbilisi Grand Slam (judo) 2027 son del 26 al 28 de marzo, en Tiflis (Georgia). Es una de las paradas de primer nivel del World Judo Tour de la Federación Internacional de Judo (IJF), que publica en ijf.org la sede, el programa y la información sobre las entradas. Lo que espera al público son tres días de judo de élite y una afición local muy ruidosa.
 faq:
   - q: ¿Cuáles son las fechas del Tbilisi Grand Slam 2027?
     a: 'Las fechas de la edición de 2027 son del 26 al 28 de marzo: tres días de competición en Tiflis (Georgia).'
@@ -20,9 +20,9 @@ faq:
 
 ## Tres días sobre el tatami
 
-Las fechas de la edición de 2027 son del 26 al 28 de marzo. Dentro del World Judo Tour de la Federación Internacional de Judo, los Grand Slam ocupan el escalón inmediatamente inferior a los Campeonatos del Mundo y a los Juegos Olímpicos. Como sus resultados otorgan muchos puntos para la clasificación mundial, los judocas mejor situados en el ranking viajan hasta aquí para competir.
+Las fechas de la edición de 2027 son del 26 al 28 de marzo. En el sistema de clasificación de la Federación Internacional de Judo, los Grand Slam van después de los Juegos Olímpicos, los Campeonatos del Mundo y el World Masters. Como sus resultados otorgan muchos puntos para la clasificación mundial, los judocas mejor situados en el ranking viajan hasta aquí para competir.
 
-En un Grand Slam, las 14 categorías de peso (siete masculinas y siete femeninas) suelen repartirse entre los tres días. Por lo general, cada jornada consta de dos sesiones: en la primera se disputan las rondas preliminares y en el bloque final, las luchas por las medallas y los podios. Gracias a la fuerza de las delegaciones japonesa y surcoreana, el nivel de las categorías ligeras resulta especialmente alto.
+En un Grand Slam, las 14 categorías de peso (siete masculinas y siete femeninas) suelen repartirse entre los tres días. Por lo general, cada jornada consta de dos sesiones: en la primera se disputan las rondas preliminares y en el bloque final, las luchas por las medallas y los podios.
 
 ## Una afición de judo fuera de lo común
 

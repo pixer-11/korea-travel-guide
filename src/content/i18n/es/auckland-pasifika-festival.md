@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: auckland-pasifika-festival
-srcHash: 'c9ecbdf15251'
+srcHash: 'a66f9a03190c'
 title: 'Pasifika Festival: fechas, entradas y sede (Auckland)'
-description: El Pasifika Festival, presentado como el mayor festival polinesio del mundo, ocupa el Western Springs Park de Auckland los días 13 y 14 de marzo de 2027.
-quickAnswer: Presentado como el mayor festival polinesio del mundo, el Pasifika Festival ocupa el Western Springs Park de Auckland los días 13 y 14 de marzo de 2027. Son dos jornadas de música, danza, arte y gastronomía de las islas del Pacífico repartidas por los terrenos del parque, junto al lago. En su web oficial, la organización publica el programa, el plano del recinto y la información sobre entradas, si la hubiera.
+description: El Pasifika Festival, presentado como el mayor festival de culturas del Pacífico del mundo, ocupa el Western Springs Park de Auckland los días 13 y 14 de marzo de 2027.
+quickAnswer: Presentado como el mayor festival de culturas del Pacífico del mundo, el Pasifika Festival ocupa el Western Springs Park de Auckland los días 13 y 14 de marzo de 2027. Son dos jornadas de música, danza, arte y gastronomía de las islas del Pacífico repartidas por los terrenos del parque, junto al lago. La entrada es gratuita. En su web oficial, la organización publica el programa y la información del recinto.
 faq:
   - q: ¿Cuándo y dónde es el Pasifika Festival 2027?
     a: Las fechas de esta edición son el 13 y el 14 de marzo de 2027. La sede es el Western Springs Park, en Great North Road (Auckland), junto al Zoológico de Auckland (Auckland Zoo) y el MOTAT.
@@ -20,7 +20,7 @@ faq:
 
 ## Dos días, un parque y una docena de islas
 
-Las fechas del Pasifika Festival en 2027 son del 13 al 14 de marzo. Considerado el mayor festival polinesio del mundo, llena por completo el Western Springs Park, una hondonada verde de praderas y lago situada junto a Great North Road, en la zona oeste del centro de Auckland.
+Las fechas del Pasifika Festival en 2027 son del 13 al 14 de marzo. Considerado el mayor festival de culturas del Pacífico del mundo, llena por completo el Western Springs Park, una hondonada verde de praderas y lago situada junto a Great North Road, en la zona oeste del centro de Auckland.
 
 Lo que de verdad justifica la visita es su organización. Tradicionalmente, el recinto se divide en aldeas insulares, y cada una dispone de sus propios puestos de comida, mesas de artesanía y escenario. En ediciones anteriores han estado representadas, entre otras:
 
@@ -63,4 +63,4 @@ Los asistentes habituales suelen coincidir en ciertas costumbres:
 
 Las actuaciones tienen un hondo significado cultural. El público suele sentarse para verlas, deja libres los pasillos delante del escenario y pide permiso antes de fotografiar de cerca a los artistas. Un «talofa», un «mālō e lelei» o un «kia orana» en el puesto adecuado se recompensa con una sonrisa.
 
-En cuanto a las entradas, el acceso al festival ha sido tradicionalmente gratuito. En su web oficial, la organización publica las fechas, el plano del recinto y la información sobre entradas, si la hubiera.
+El acceso al festival es gratuito. En su web oficial, la organización publica las fechas y la información del recinto.

@@ -44,7 +44,7 @@ Unos paneles informativos (en francés, con algo de inglés) explican qué se es
 
 ## Cuándo ir
 
-El jardín mantiene un horario estable de martes a domingo, de 9:30 a 18:00, y permanece cerrado todo el día los lunes, así que no planees una escapada aquí en lunes. Los fines de semana, sobre todo entre las 10:00 y las 18:00, es cuando más gente hay, ya que el público del centro comercial de al lado se desborda hacia el jardín, así que si quieres tenerlo casi para ti solo, apunta a una mañana entre semana poco después de la apertura.
+El jardín mantiene un horario estable de martes a domingo, de 9:00 a 18:00, y permanece cerrado todo el día los lunes, así que no planees una escapada aquí en lunes. Los fines de semana, sobre todo entre las 10:00 y las 18:00, es cuando más gente hay, ya que el público del centro comercial de al lado se desborda hacia el jardín, así que si quieres tenerlo casi para ti solo, apunta a una mañana entre semana poco después de la apertura.
 
 Las mañanas de primavera y principios de otoño son agradables para quedarse un rato en un banco; a mediodía en pleno verano puede hacer calor, con poca sombra sobre la piedra.
 

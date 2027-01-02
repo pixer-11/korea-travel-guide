@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: monterrey-tecate-pa-l-norte-2027
-srcHash: '7de947228dfb'
+srcHash: 'ca4f6004f620'
 title: 'Tecate Pa''l Norte 2027: fechas, entradas y sede (Monterrey)'
 description: Tecate Pa'l Norte 2027 reúne tres días de música en Monterrey, del 26 al 28 de marzo de 2027. Su sede es el Parque Fundidora, la antigua siderúrgica convertida en parque al este del centro de la ciudad.
 quickAnswer: Tecate Pa'l Norte 2027 reúne tres días de música en Monterrey, del 26 al 28 de marzo de 2027. Su sede es el Parque Fundidora, la antigua siderúrgica convertida en parque al este del centro de la ciudad. La empresa organizadora, OCESA, publica las entradas y el programa en ticketmaster.com.mx. En el cartel del día inaugural figura el grupo de K-pop RIIZE.
@@ -46,7 +46,7 @@ A finales de marzo, los días en Monterrey suelen ser cálidos y las noches, má
 
 ## Entradas y programa
 
-OCESA vende las entradas a través de Ticketmaster México. La página del festival está en ticketmaster.com.mx, donde se publican los tipos de entrada, los precios y el programa de cada día. Pa'l Norte suele ofrecer tanto abonos de un día como de fin de semana completo, y en años anteriores también ha habido categorías preferentes.
+OCESA vende las entradas a través de Ticketmaster México. La página del festival está en ticketmaster.com.mx, donde se publican los tipos de entrada, los precios y el programa de cada día. Pa'l Norte suele ofrecer tanto abonos de un día como de fin de semana completo, y en años anteriores también ha habido categorías preferentes. Según las preguntas frecuentes del festival, no se puede volver a entrar una vez escaneada la entrada.
 
 En un evento de esta magnitud, la reventa es un riesgo conocido. Los aficionados suelen limitarse a la página de Ticketmaster y evitan a los vendedores de redes sociales, ya que en los grandes festivales mexicanos aparecen cada año pulseras falsas y entradas duplicadas.
 

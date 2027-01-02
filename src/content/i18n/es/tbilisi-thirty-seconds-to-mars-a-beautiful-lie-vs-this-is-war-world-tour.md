@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: tbilisi-thirty-seconds-to-mars-a-beautiful-lie-vs-this-is-war-world-tour
-srcHash: '44c62758f37a'
+srcHash: 'cdb4548a992b'
 title: 'Thirty Seconds to Mars en Tiflis con A Beautiful Lie vs This Is War World Tour: fecha, entradas y recinto'
 description: La gira A Beautiful Lie vs This Is War World Tour de Thirty Seconds to Mars tiene fecha en Tiflis (Tbilisi) el 27 de mayo de 2027. El escenario es el Rustavi International Motorpark, un circuito de carreras situado a las afueras de la ciudad de Rustavi, a unos 25km al sureste del centro de Tiflis.
 quickAnswer: La gira A Beautiful Lie vs This Is War World Tour de Thirty Seconds to Mars tiene fecha en Tiflis (Tbilisi) el 27 de mayo de 2027. El escenario es el Rustavi International Motorpark, un circuito de carreras situado a las afueras de la ciudad de Rustavi, a unos 25km al sureste del centro de Tiflis. Las entradas y sus precios figuran en la página de venta del promotor, y la mayoría del público se desplaza desde Tiflis en taxi por aplicación o en microbús.
@@ -30,7 +30,7 @@ La fecha en Tiflis es el 27 de mayo de 2027, y el recinto, el Rustavi Internatio
 
 El Rustavi International Motorpark es el principal circuito de automovilismo de Georgia. Se asienta sobre un terreno llano y seco en el extremo de Rustavi, una ciudad industrial al sureste de la capital. Su construcción original data de la época soviética, y hoy acoge pruebas de turismos y de drift.
 
-En un concierto, el amplio paddock y la recta principal dejan sitio de sobra para un gran público de pie. La sombra natural escasea. A finales de mayo, en el este de Georgia suele hacer calor durante el día y refresca al caer la noche; el sol se pone después de las 8:30 p. m. Por eso el público suele llevar una prenda ligera para la salida.
+En un concierto, el amplio paddock y la recta principal dejan sitio de sobra para un gran público de pie. La sombra natural escasea. A finales de mayo, en el este de Georgia suele hacer calor durante el día y refresca al caer la noche; el sol se pone hacia las 8:20 p. m. Por eso el público suele llevar una prenda ligera para la salida.
 
 ## Cómo llegar a Rustavi y volver
 

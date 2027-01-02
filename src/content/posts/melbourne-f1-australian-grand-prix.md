@@ -33,13 +33,14 @@ faq:
   - q: Where do I buy tickets?
     a: The Australian Grand Prix Corporation publishes all ticket options on grandprix.com.au, including general admission, grandstand seats and hospitality. Current prices are posted there.
   - q: How do most fans get to Albert Park Circuit?
-    a: Most fans travel by tram. Several routes run past the edges of the park, and extra services typically run on race days. Many people staying in the city centre or St Kilda walk in. Road closures and limited parking make driving difficult. The organiser's site lays out the transport options for each gate.
+    a: Most fans travel by tram, and ticket holders ride free on trams and trains between the city and Albert Park. Several routes run past the edges of the park, and extra services typically run on race days. Many people staying in the city centre or St Kilda walk in. Road closures and no public parking at the circuit make driving difficult. The organiser's site lays out the transport options for each gate.
   - q: What is different about a Sprint weekend?
     a: A Sprint weekend has less practice and adds a short Sprint race before the main Grand Prix, so Saturday carries real racing and points rather than only qualifying.
   - q: Is there anything unusual about race day timing?
     a: Yes. Victoria's daylight saving ends at 3am on the first Sunday of April, which in 2027 is April 4, the final day of the event. Clocks go back one hour overnight, so Sunday's session times are in the new local time.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-03'
 ---
 
 ## A racetrack that is a park the rest of the year
@@ -82,7 +83,7 @@ The upside is an extra hour of sleep after a long Saturday at the track. The cat
 
 Most fans reach the circuit by tram. Melbourne's tram network is one of the largest in the world, and several routes run past the edges of the park. Extra services typically run on race days, and the organiser lays out the transport options for each gate on grandprix.com.au.
 
-Driving in is the hard way. Roads around the park close or narrow for the event, and parking inside is limited. Plenty of people staying in the city simply walk. Others come from St Kilda or South Melbourne along the streets that border the park.
+Driving in is the hard way. Roads around the park close or narrow for the event, and there is no public parking at the circuit. Plenty of people staying in the city simply walk. Others come from St Kilda or South Melbourne along the streets that border the park.
 
 Melbourne Airport sits well outside the city. The SkyBus runs between the airport and Southern Cross Station in the city centre, and trams take over from there.
 
@@ -97,7 +98,7 @@ A few habits that experienced attendees share:
 - **Sun cover.** The banks have little shade, and the Australian sun burns even on mild days.
 - **A portable seat or rug.** Grass banks fill up, and a low seat gives you something better than standing for hours.
 
-Australia pays by tap almost everywhere, from food stalls to trams, where you travel on a myki card. Tipping is not expected at food stands. Queues for food and toilets swell in the gaps between sessions, so many fans eat while a support race is running.
+Australia pays by tap almost everywhere, including food stalls. Ticket holders travel free on trams and trains between the city and Albert Park. Tipping is not expected at food stands. Queues for food and toilets swell in the gaps between sessions, so many fans eat while a support race is running.
 
 The conditions of entry, including what you can carry in, are set by the organiser and published on grandprix.com.au.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: yokohama-green-expo-2027-yokohama
-srcHash: '2ff01be81b82'
+srcHash: 'febb94c95fb0'
 title: 'GREEN×EXPO 2027 (Yokohama): fechas, entradas y recinto'
 description: 'La GREEN×EXPO 2027 (Yokohama) es la Exposición Internacional de Horticultura. Sus fechas van del 19 de marzo al 26 de septiembre de 2027: 192 días en el antiguo Centro de Comunicaciones de Kamiseya, en Yokohama (prefectura de Kanagawa).'
 quickAnswer: La GREEN×EXPO 2027 (Yokohama) es la Exposición Internacional de Horticultura. Sus fechas van del 19 de marzo al 26 de septiembre de 2027, 192 días en total, y su sede es el antiguo Centro de Comunicaciones de Kamiseya (Kamiseya Communication Facility), en Yokohama (prefectura de Kanagawa). Para entrar hay que reservar día y hora en la web de entradas, ticket.expo2027yokohama.or.jp, y los autobuses lanzadera desde las cuatro estaciones más cercanas también se reservan.
@@ -52,7 +52,7 @@ La larga duración es la auténtica peculiaridad de esta exposición. Un mismo j
 
 Las entradas se venden por internet en ticket.expo2027yokohama.or.jp, la web oficial de venta del organizador, donde hay que crear una cuenta. La entrada de un día es más barata hasta el 18 de marzo de 2027. También hay pases de temporada para toda la exposición, pases de verano para julio y agosto y una entrada nocturna, para acceder a partir de las 17:00, que sale a la venta el 19 de marzo.
 
-Con la entrada no basta. Todos los visitantes reservan además el día y la hora de acceso en la web de entradas. La reserva se puede cambiar hasta tres veces, y se puede entrar en cualquier momento de ese día a partir de la hora reservada. Algunas exposiciones tienen su propia reserva, que se hace el mismo día y en la misma web.
+Con la entrada no basta. Todos los visitantes reservan además el día y la hora de acceso en la web de entradas. Salvo con los pases de temporada y de verano, la reserva se puede cambiar hasta tres veces. Se puede entrar en cualquier momento de ese día a partir de la hora reservada. Algunas exposiciones tienen su propia reserva, que se hace el mismo día y en la misma web.
 
 La web principal del organizador, expo2027yokohama.or.jp, recoge el plano del recinto, la información sobre los expositores y los datos de acceso. Las agencias de viajes autorizadas también venden entradas, pero las webs de reventa de terceros no forman parte del sistema oficial.
 

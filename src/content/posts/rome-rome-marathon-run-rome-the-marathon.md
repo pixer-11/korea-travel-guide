@@ -28,15 +28,16 @@ faq:
   - q: When is the Rome Marathon in 2027?
     a: The 2027 date is Sunday, March 14, 2027. The race starts on Via dei Fori Imperiali near the Colosseum and finishes at Circo Massimo.
   - q: Where do I register or buy a race entry?
-    a: Entries are sold through the official Run Rome The Marathon website. Entry fees, registration rules and bib collection details are posted there. No ticket is needed to watch from the pavement.
+    a: Entries are sold through the official Run Rome The Marathon website. Entry fees and registration rules are posted there. Bibs are collected in person at the Expo Village and are not sent by post. No ticket is needed to watch from the pavement.
   - q: How do I get to the start and finish?
     a: Use Metro Line B. Colosseo station is a short walk from the start on Via dei Fori Imperiali. Circo Massimo station, the next stop south, is beside the finish. Road closures on race morning make the metro the practical choice.
   - q: Do international runners need a medical certificate?
-    a: Competitive running events in Italy require a medical certificate for sport. The organiser explains the certificate and health-form process for foreign runners on the official Run Rome The Marathon website.
+    a: Competitive entrants need a medical certificate for athletics that meets Italian rules. The 2027 rules also let foreigners living abroad, aged 20 or older and not in a FIDAL or World Athletics club, run as non-competitive by accepting a disclaimer at registration, with a time but no placing.
   - q: What is there to see near the finish at Circo Massimo?
     a: The Palatine Hill and Roman Forum are right above the finish. The Aventine's orange garden and the Knights of Malta keyhole are a short walk uphill. Santa Maria in Cosmedin and the Bocca della Verità are at the western end of the old racetrack.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-03'
 ---
 
 ## A start line laid over the forums
@@ -54,7 +55,7 @@ The race doesn't sell spectator tickets. Watching from the pavement costs nothin
 Two points about entry fees and paperwork:
 
 - Entry fees are posted on the official site. They often vary by registration period, so the figure on the site is the one that counts.
-- In Italy, competitive running events require a medical certificate for sport. International runners usually go through the certificate and health-form process the organiser describes on its site.
+- In Italy, competitive running requires a medical certificate for athletics. Under the 2027 rules, foreigners living abroad who are 20 or older and not in a FIDAL or World Athletics club may instead run as non-competitive by accepting a disclaimer. They get a time but no placing.
 
 ## Basalt underfoot: the sampietrini question
 

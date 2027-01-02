@@ -23,7 +23,7 @@ heroImage:
 tags:
   - new taipei
   - event
-quickAnswer: The New Taipei City Wan Jin Shi Marathon takes place on Sunday, March 21, 2027, starting and finishing at the Pacific Construction Second Parking Lot in Wanli District, New Taipei. This is the race's 25th edition. Registration (the race's "tickets"), categories and race-day details are on the organiser's site, wanjinshi-marathon.com.tw, which also has an FAQ page.
+quickAnswer: The New Taipei City Wan Jin Shi Marathon takes place on Sunday, March 21, 2027, starting and finishing at the Pacific Construction Second Parking Lot in Wanli District, New Taipei. This is the race's 25th edition. Registration (the race's "tickets") ran from October 15 to 30, 2026, with places drawn by ballot. Race-day details are on the organiser's site, wanjinshi-marathon.com.tw, which also has an FAQ page.
 faq:
   - q: When is the 2027 New Taipei City Wan Jin Shi Marathon?
     a: The 25th edition takes place on Sunday, March 21, 2027. Start times by category are on the organiser's site, wanjinshi-marathon.com.tw.
@@ -31,12 +31,12 @@ faq:
     a: It starts and finishes at the Pacific Construction Second Parking Lot (太平洋建設第二停車場) in Wanli District, on New Taipei's north coast.
   - q: How do I get to Wanli from Taipei?
     a: No MRT line reaches Wanli. Intercity buses run along Provincial Highway 2 from Taipei and Keelung, and the drive takes around an hour. Many runners stay the night before in Jinshan, Keelung or Wanli. Race-day transport details are on wanjinshi-marathon.com.tw.
-  - q: How do I register, and where are the race rules?
-    a: Registration, race categories, cut-off times, fees and bib collection are all on wanjinshi-marathon.com.tw, which also has an FAQ page. Spectators don't need a ticket to watch from the roadside.
+  - q: How did registration work, and where are the race rules?
+    a: Registration ran from October 15 to 30, 2026, with places drawn by ballot. The races are the marathon (42.195 km) and a 10 km challenge. Cut-off times and bib collection are on wanjinshi-marathon.com.tw, which also has an FAQ page. Spectators don't need a ticket to watch from the roadside.
   - q: What is there to do nearby after the race?
     a: Yehliu Geopark and Green Bay are in Wanli. Jinshan has hot springs and Jinshan Old Street with its braised duck. Shimen has the Shimen Cave sea arch and the Fugui Cape lighthouse.
 aiGenerated: true
-updatedDate: '2026-12-01'
+updatedDate: '2027-01-03'
 eventVenue: Pacific Construction Second Parking Lot, Wanli District (太平洋建設第二停車場)
 eventVerifiedOn: '2026-12-01'
 ---
@@ -69,7 +69,7 @@ The organiser's site, wanjinshi-marathon.com.tw, carries the race-day transport 
 
 ## Entries, bibs and the fine print
 
-On a marathon page, "tickets" means race entries. Registration for the Wan Jin Shi Marathon goes through the organiser's site, wanjinshi-marathon.com.tw. That's where you'll find the race categories, cut-off times, entry fees and bib-collection rules.
+On a marathon page, "tickets" means race entries. Registration for the Wan Jin Shi Marathon ran from October 15 to 30, 2026 on the organiser's site, wanjinshi-marathon.com.tw, and places were drawn by ballot. The site is where you'll find the race categories, cut-off times and bib-collection rules.
 
 The site also has an FAQ page covering the questions runners ask most. You don't need anything to watch: spectators simply line the coast road. Cheering from the roadside costs nothing and needs no pass.
 

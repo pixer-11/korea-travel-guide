@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: sydney-australian-open-badminton-sathio-group-australian-open
-srcHash: '6d1f6352eec2'
-title: 'Abierto de Australia de Bádminton (Sathio Group Australian Open): fechas, entradas y sede (Sídney)'
-description: Las fechas de la edición de 2027 del Abierto de Australia de Bádminton (Sathio Group Australian Open) son del 16 al 21 de noviembre, y su sede es el State Sports Centre del Sydney Olympic Park, en Sídney.
-quickAnswer: Las fechas de la edición de 2027 del Abierto de Australia de Bádminton (Sathio Group Australian Open) son del 16 al 21 de noviembre, y su sede es el State Sports Centre del Sydney Olympic Park, en Sídney. Organizado por Badminton Australia, pertenece a la categoría Super 500 del BWF World Tour. Las entradas y el calendario del cuadro se publican en badmintonoceania.org.
+srcHash: '1968b50e7845'
+title: 'Abierto de Australia de Bádminton: fechas, entradas y sede (Sídney)'
+description: Las fechas de la edición de 2027 del Abierto de Australia de Bádminton son del 16 al 21 de noviembre, y su sede es el State Sports Centre del Sydney Olympic Park, en Sídney.
+quickAnswer: Las fechas de la edición de 2027 del Abierto de Australia de Bádminton son del 16 al 21 de noviembre, y su sede es el State Sports Centre del Sydney Olympic Park, en Sídney. Organizado por Badminton Australia, pertenece a la categoría Super 500 del BWF World Tour.
 faq:
   - q: ¿Cuándo es el Abierto de Australia de Bádminton 2027?
-    a: Las fechas del Sathio Group Australian Open 2027 son del 16 al 21 de noviembre de 2027. El programa abarca seis días y los partidos por las medallas se juegan en la última jornada.
+    a: Las fechas del Abierto de Australia de Bádminton 2027 son del 16 al 21 de noviembre de 2027. El programa abarca seis días y las finales se juegan en la última jornada.
   - q: ¿Dónde está la sede y cómo se llega?
-    a: La sede es el State Sports Centre, situado en el Sydney Olympic Park, en Homebush. La mayoría de los aficionados va en tren hasta la estación de Olympic Park, en la línea T7, con transbordo en Lidcombe, y desde allí camina unos 10–15 minutos. Los ferris fluviales también paran en el muelle de Sydney Olympic Park, aunque este queda más lejos del pabellón.
+    a: La sede es el State Sports Centre, conocido como Quaycentre, situado en el Sydney Olympic Park, en Homebush. La mayoría de los aficionados va en tren hasta la estación de Olympic Park, en la línea T7, con transbordo en Lidcombe, y desde allí camina unos 10–15 minutos. Los ferris fluviales también paran en el muelle de Sydney Olympic Park, aunque este queda más lejos del pabellón.
   - q: ¿Dónde se publican las entradas y el calendario?
-    a: Badminton Australia publica en badmintonoceania.org los enlaces de venta de entradas, el orden de juego y el calendario. Los precios figuran en la página oficial de venta de entradas.
+    a: Badminton Oceania, la federación regional, incluye el torneo en badmintonoceania.org. Los precios figuran en la página oficial de venta de entradas.
   - q: ¿Qué categoría tiene el torneo?
     a: Pertenece a la categoría Super 500 del BWF World Tour. Jugadores internacionales con ranking se disputan los títulos de individual masculino y femenino, dobles masculino y femenino, y dobles mixto.
   - q: ¿Qué se puede hacer en los alrededores entre sesiones?
@@ -22,15 +22,15 @@ faq:
 
 Antes que el marcador, lo primero que llama la atención es el sonido. Cuando un volante sale golpeado a toda velocidad en un remate, la raqueta emite un chasquido seco. En un pabellón cubierto, ese chasquido llega a la vez desde varias pistas y se mezcla con el chirrido de las zapatillas y la voz de los jueces cantando el tanteo.
 
-El Sathio Group Australian Open 2027 abarca seis días, del 16 al 21 de noviembre. Dentro del BWF World Tour ocupa la categoría Super 500, la franja intermedia del circuito. Esa categoría atrae a jugadores internacionales con ranking que buscan sumar puntos para las World Tour Finals de final de temporada. Se reparten cinco títulos: individual masculino, individual femenino, dobles masculino, dobles femenino y dobles mixto.
+El Abierto de Australia de Bádminton 2027 abarca seis días, del 16 al 21 de noviembre. Dentro del BWF World Tour ocupa la categoría Super 500, la franja intermedia del circuito. Esa categoría atrae a jugadores internacionales con ranking que buscan sumar puntos para las World Tour Finals de final de temporada. Se reparten cinco títulos: individual masculino, individual femenino, dobles masculino, dobles femenino y dobles mixto.
 
 ## El State Sports Centre del Sydney Olympic Park
 
-Durante los seis días, la sede es el State Sports Centre, el hogar habitual del torneo dentro del Sydney Olympic Park. El recinto se encuentra a unos 15 kilómetros al oeste del centro financiero, a orillas del río Parramatta, en la bahía de Homebush. Se trata del mismo parque construido para los Juegos Olímpicos de 2000, de modo que su diseño ya contemplaba grandes multitudes y un buen acceso en tren.
+Durante los seis días, la sede es el State Sports Centre, conocido como Quaycentre, el hogar habitual del torneo dentro del Sydney Olympic Park. El recinto se encuentra a unos 15 kilómetros al oeste del centro financiero, a orillas del río Parramatta, en la bahía de Homebush. Se trata del mismo parque construido para los Juegos Olímpicos de 2000, de modo que su diseño ya contemplaba grandes multitudes y un buen acceso en tren.
 
 El centro es un pabellón cubierto con gradas escalonadas alrededor de la pista principal, algo idóneo para el bádminton: como el volante se desvía con la menor corriente de aire, el juego exige un recinto cerrado y con el aire en calma.
 
-En las primeras rondas se juega en varias pistas a la vez, así que desde un mismo asiento pueden seguirse dos o tres partidos simultáneamente. A medida que avanza el cuadro, la competición se concentra en menos pistas, y la última jornada gira en torno a los partidos por las medallas.
+En las primeras rondas se juega en varias pistas a la vez, así que desde un mismo asiento pueden seguirse dos o tres partidos simultáneamente. A medida que avanza el cuadro, la competición se concentra en menos pistas, y la última jornada es la de las finales.
 
 ## Cómo llegar a Homebush
 
@@ -55,7 +55,7 @@ En las jornadas con varias pistas en juego, muchos habituales se sitúan en un e
 
 ## Entradas, calendario y cuadro
 
-Badminton Australia publica los enlaces de venta de entradas, el calendario diario y el orden de juego en badmintonoceania.org, el sitio regional que acoge la información del torneo. Por su parte, la BWF difunde los cuadros y los resultados en directo de todas las pruebas del World Tour mediante su propia plataforma de torneos, que los aficionados pendientes de un jugador concreto suelen tener abierta en el móvil.
+Badminton Oceania, la federación regional, incluye el torneo en badmintonoceania.org. Por su parte, la BWF difunde los cuadros y los resultados en directo de todas las pruebas del World Tour mediante su propia plataforma de torneos, que los aficionados pendientes de un jugador concreto suelen tener abierta en el móvil.
 
 Los precios y las modalidades de entrada figuran en la página oficial de venta de entradas. Quienes quieren ver en pista a las grandes figuras suelen escoger el fin de semana, cuando se disputan las semifinales y las finales. Quienes buscan cantidad de partidos a buen precio suelen acudir entre semana, cuando el pabellón rebosa de encuentros.
 

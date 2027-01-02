@@ -43,10 +43,10 @@ faq:
   - q: What should I wear to a March concert at Costa 21?
     a: Late March evenings in Lima are usually around 20°C (68°F), with a damp breeze off the Pacific at this seafront venue. Light clothes for dancing and one extra layer are what most people wear.
   - q: What is there to do nearby before the show?
-    a: Plaza San Miguel shopping centre is up on the clifftop in San Miguel and works for a quick meal. Miraflores and Barranco, further along the Costa Verde, have most of Lima's restaurants and are where visitors usually stay.
+    a: Plaza San Miguel shopping centre is on Avenida La Marina in San Miguel and works for a quick meal. Miraflores and Barranco, further along the Costa Verde, have most of Lima's restaurants and are where visitors usually stay.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-03'
 ---
 
 ## A midweek night of falsetto soul
@@ -101,6 +101,6 @@ Lima crowds sing loudly and know the words, even in English. For a band like Jun
 
 A Wednesday show means planning dinner around the commute. Lima's cevicherías mostly serve at lunchtime, because ceviche is a daytime dish here. A pre-concert ceviche fits best if you have the day free.
 
-For an evening meal, the clifftop of San Miguel has the large Plaza San Miguel shopping centre and its food courts, an easy stop before heading down to the coast. Further south along the Costa Verde, Miraflores and Barranco hold most of the city's restaurants and bars. Visitors to Lima usually stay in one of those two districts.
+For an evening meal, San Miguel has the large Plaza San Miguel shopping centre and its food courts on Avenida La Marina, a stop before heading down to the coast. Further south along the Costa Verde, Miraflores and Barranco hold most of the city's restaurants and bars. Visitors to Lima usually stay in one of those two districts.
 
 If the concert is your reason for being in Lima, plan a full day around it. Lunch on ceviche in Miraflores. Walk the Malecón clifftop parks at sunset. Then cross the bay to San Miguel for the show.

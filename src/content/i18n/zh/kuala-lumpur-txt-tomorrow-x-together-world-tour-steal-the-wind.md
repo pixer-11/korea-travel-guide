@@ -1,17 +1,17 @@
 ---
 lang: zh
 slug: kuala-lumpur-txt-tomorrow-x-together-world-tour-steal-the-wind
-srcHash: '32d9ba098b0d'
+srcHash: '023940ccc80a'
 title: TXT（Tomorrow X Together）“Steal the Wind”世界巡演吉隆坡站：日期、门票与场馆
-description: TXT（Tomorrow X Together）“Steal the Wind”世界巡演吉隆坡站的演出日期为2027年3月13日（星期六）。2027年的日期、场馆和门票信息以巡演主办方的官方公告为准。
-quickAnswer: TXT（Tomorrow X Together）“Steal the Wind”世界巡演吉隆坡站的演出日期为2027年3月13日（星期六）。2027年的日期、场馆和门票信息以巡演主办方的官方公告为准。这是该团第五次世界巡演，吉隆坡是其中一站，同一轮巡演还包括高雄和雅加达。
+description: TXT（Tomorrow X Together）“Steal the Wind”世界巡演吉隆坡站的演出日期为2027年3月13日（星期六）。场馆为武吉加里尔的Unifi Arena，主办方为iME Malaysia。
+quickAnswer: TXT（Tomorrow X Together）“Steal the Wind”世界巡演吉隆坡站的演出日期为2027年3月13日（星期六）。场馆为武吉加里尔的Unifi Arena，主办方为iME Malaysia。这是该团第五次世界巡演，吉隆坡是其中一站，同一轮巡演还包括高雄和雅加达。
 faq:
   - q: TXT“Steal the Wind”巡演吉隆坡站是哪一天？
     a: 吉隆坡站的演出日期为2027年3月13日（星期六），是TXT第五次世界巡演中的一站。
-  - q: 吉隆坡站的场馆和门票信息在哪里看？
-    a: 场馆、座位图和购票链接均由主办方在其官网公布，TXT的Weverse和社交媒体官方账号也发布了巡演海报。吉隆坡的大型K-pop演唱会以往通常在武吉加里尔国家体育馆（Bukit Jalil National Sports Complex）举办，但本场演出的场馆以主办方公告为准。
+  - q: 吉隆坡站在哪个场馆演出？
+    a: 场馆是Unifi Arena，即武吉加里尔国家体育馆（Bukit Jalil National Sports Complex）园区里的室内馆，2026年3月以前名为Axiata Arena。主办方为iME Malaysia，TXT的Weverse和社交媒体官方账号也发布了巡演海报。
   - q: 这一轮巡演还有哪些城市？
-    a: 除吉隆坡外，“Steal the Wind”还包括台湾高雄和印度尼西亚雅加达两站。
+    a: “Steal the Wind”的亚洲行程还包括首尔、澳门、日本、台湾高雄（2027年3月6日、7日）和印度尼西亚雅加达（2027年3月20日）。
   - q: 三月中旬的吉隆坡天气怎么样？
     a: 三月正值季风交替期，天气湿热，傍晚前后常有强雷雨。在户外排队的歌迷通常会带一把伞或一件雨衣。
   - q: 在吉隆坡看完大型演唱会，歌迷一般怎么回去？
@@ -26,7 +26,7 @@ faq:
 
 ## 日期、门票与场馆
 
-目前唯一确定的是日期：2027年3月13日（星期六），地点在吉隆坡。场馆、座位图和购票链接均由主办方在其官网公布。TXT也会在Weverse和各社交媒体官方账号上发布巡演海报，上面列有各站城市。
+演出日期为2027年3月13日（星期六），场馆为吉隆坡的Unifi Arena，主办方为iME Malaysia。TXT也会在Weverse和各社交媒体官方账号上发布巡演海报，上面列有各站城市。
 
 在马来西亚购买K-pop演唱会门票，通常会遇到以下几种情况：
 
@@ -40,7 +40,7 @@ faq:
 
 在吉隆坡，体育场级和大型室内馆级的K-pop演唱会，大多在市中心以南的武吉加里尔国家体育馆（Bukit Jalil National Sports Complex）举办。这片体育馆区既有国家体育场，也有一座大型室内馆，紧邻大城堡线（Sri Petaling Line）上的武吉加里尔（Bukit Jalil）轻快铁站。
 
-本场演出的场馆以主办方公告为准，本文不作任何预设。假如演出确实安排在武吉加里尔，从吉隆坡中环（KL Sentral）或武吉免登（Bukit Bintang）一带搭乘轻快铁过去，约需30分钟。入场前想去柏威年武吉加里尔购物中心（Pavilion Bukit Jalil）吃饭、避雨，可以从阿旺勿刹轻快铁站（Awan Besar）搭乘接驳巴士。
+TXT的演出场馆是园区里的室内馆Unifi Arena。从吉隆坡中环（KL Sentral）或武吉免登（Bukit Bintang）一带搭乘轻快铁过去，约需30分钟。入场前想去柏威年武吉加里尔购物中心（Pavilion Bukit Jalil）吃饭、避雨，可以从阿旺勿刹轻快铁站（Awan Besar）搭乘接驳巴士。
 
 ## 午后雷雨与开斋节假期
 
@@ -65,7 +65,7 @@ faq:
 
 ## 高雄、雅加达及其他站点
 
-“Steal the Wind”这一轮公布了三座城市：吉隆坡、台湾南部的高雄，以及雅加达。这一地区有些MOA会跟着组合连追好几站。吉隆坡与雅加达之间有短途廉价航班往来，吉隆坡国际机场（KLIA）飞往台湾的航线也很方便。
+吉隆坡是“Steal the Wind”亚洲行程中的一站，日程上排在台湾南部的高雄和雅加达之间。这一地区有些MOA会跟着组合连追好几站。吉隆坡与雅加达之间有短途廉价航班往来，吉隆坡国际机场（KLIA）飞往台湾的航线也很方便。
 
 完整的城市名单及先后顺序，见TXT在官方渠道发布的巡演海报。
 

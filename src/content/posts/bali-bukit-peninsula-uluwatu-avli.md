@@ -81,7 +81,7 @@ faq:
       drive.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-26'
+updatedDate: '2027-01-03'
 ---
 ## Why go
 
@@ -105,7 +105,7 @@ Expect a space built for both intimate dinners and larger groups, given the size
 
 ## When to go
 
-Uluwatu's dining and nightlife rhythm peaks around sunset, roughly 5:30–6:30pm depending on the season, when the clifftop bars along this stretch fill up. Arriving for an earlier dinner (around 7pm) at AVLI can mean a calmer room before the later crowd shifts in from sunset drinks elsewhere. Bali's dry season (April to October) is generally the easier time to explore the Bukit overall, with less rain disrupting scooter rides along Jalan Labuansait, though restaurant visits themselves aren't particularly weather-dependent given Bali's indoor-outdoor dining norm.
+Uluwatu's dining and nightlife rhythm peaks around sunset, roughly 6:05–6:50pm depending on the season, when the clifftop bars along this stretch fill up. Arriving for an earlier dinner (around 7pm) at AVLI can mean a calmer room before the later crowd shifts in from sunset drinks elsewhere. Bali's dry season (April to October) is generally the easier time to explore the Bukit overall, with less rain disrupting scooter rides along Jalan Labuansait, though restaurant visits themselves aren't particularly weather-dependent given Bali's indoor-outdoor dining norm.
 
 ## Nearby & practical tips
 

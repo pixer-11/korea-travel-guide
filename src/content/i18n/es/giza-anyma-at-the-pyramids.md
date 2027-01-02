@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: giza-anyma-at-the-pyramids
-srcHash: '700ab0979316'
+srcHash: '5640ef9e31ce'
 title: 'Anyma en las Pirámides: fechas, entradas y recinto (Guiza)'
-description: La fecha de Anyma en las Pirámides es el 19 de marzo de 2027, frente a la Gran Pirámide de Guiza, en la meseta que marca el límite occidental del Gran Cairo.
-quickAnswer: La fecha de Anyma en las Pirámides es el 19 de marzo de 2027, frente a la Gran Pirámide de Guiza, en la meseta que marca el límite occidental del Gran Cairo. En su web oficial, el organizador publica los enlaces de venta de entradas y la información del recinto para este espectáculo de 2027. La mayoría de los visitantes se aloja en Guiza o en el centro de El Cairo y llega a la meseta en un coche de aplicación de transporte o con un vehículo contratado de antemano.
+description: Las fechas de Anyma en las Pirámides son el 19 y el 26 de marzo de 2027, frente a la Gran Pirámide de Guiza, en la meseta que marca el límite occidental del Gran Cairo.
+quickAnswer: Las fechas de Anyma en las Pirámides son el 19 y el 26 de marzo de 2027, frente a la Gran Pirámide de Guiza, en la meseta que marca el límite occidental del Gran Cairo. La página oficial de Anyma enlaza con Fever y Ticket Egypt para las entradas, y el acceso es a partir de 21 años. La mayoría de los visitantes se aloja en Guiza o en el centro de El Cairo, y quienes tienen entrada de pie van al Gran Museo Egipcio para subir a la lanzadera del evento.
 faq:
   - q: ¿Cuándo y dónde es Anyma en las Pirámides?
     a: La actuación de Anyma tiene como escenario la Gran Pirámide de Guiza, en la meseta situada en el límite occidental del Gran Cairo, y su fecha es el 19 de marzo de 2027.
-  - q: ¿Dónde se publican las entradas y la información del recinto?
-    a: Los enlaces de venta de entradas, la información del recinto y las normas de acceso aparecen en la web oficial del organizador.
+  - q: ¿Dónde se venden las entradas y quién puede entrar?
+    a: La página oficial de Anyma, anyma.com/giza, enlaza con Fever y Ticket Egypt. El acceso es a partir de 21 años, no se permite volver a entrar y Fever indica que no hay venta en puerta.
   - q: ¿Cómo se llega a las pirámides desde el centro de El Cairo para ver el concierto?
-    a: Lo habitual es recurrir a Uber o Careem, o bien a un conductor contratado de antemano. Desde el centro (Downtown) hay entre 15 y 20 km aproximadamente, y con tráfico el trayecto dura desde media hora hasta más de una hora. La estación de metro de Guiza, en la línea 2, queda demasiado lejos de la meseta para ir a pie.
+    a: Quienes tienen entrada de pie o VIP de pie van al Gran Museo Egipcio y suben allí a una lanzadera, mientras que quienes tienen entrada de backstage o lounge pueden ir en coche hasta las pirámides. Desde la ciudad, lo habitual es recurrir a Uber o Careem, o bien a un conductor contratado de antemano. Desde el centro (Downtown) hay entre 15 y 20 km aproximadamente, y con tráfico el trayecto dura desde media hora hasta más de una hora. La estación de metro de Guiza, en la línea 2, queda demasiado lejos de la meseta para ir a pie.
   - q: ¿Qué ropa conviene para un concierto nocturno en las pirámides en marzo?
     a: En marzo, las noches del desierto refrescan bastante, así que los asistentes suelen llevar una chaqueta o una prenda de abrigo adicional. Sobre la arena y la gravilla suelta, el calzado cerrado resulta mucho más práctico que las sandalias.
   - q: ¿Qué más hay cerca del recinto?
@@ -20,7 +20,7 @@ faq:
 
 ## Un espectáculo de tecno ante una tumba de 4.500 años
 
-Aquí lo que importa es el escenario. El 19 de marzo de 2027 es la fecha de la actuación de Anyma frente a la Gran Pirámide de Guiza. Construida para el faraón Keops, es la mayor de las tres pirámides de la meseta y la única de las Siete Maravillas del mundo antiguo que sigue en pie.
+Aquí lo que importa es el escenario. El 19 y el 26 de marzo de 2027 son las fechas de Anyma frente a la Gran Pirámide de Guiza. El espectáculo se titula ÆDEN MILLENNIUM y Jean-Michel Jarre participa las dos noches. La Gran Pirámide, construida para el faraón Keops, es la mayor de las tres pirámides de la meseta y la única de las Siete Maravillas del mundo antiguo que sigue en pie.
 
 La meseta es una plataforma de piedra caliza cubierta de arena y cascotes, en el límite del Desierto Occidental. A sus pies, la ciudad se interrumpe de golpe: los bloques de viviendas y las azoteas de Nazlet el-Samman llegan hasta las mismas taquillas. El concierto queda así entre una inmensa metrópoli moderna y el desierto abierto.
 
@@ -28,7 +28,7 @@ La meseta es una plataforma de piedra caliza cubierta de arena y cascotes, en el
 
 Detrás de Anyma está Matteo Milleri, una de las dos mitades del dúo italiano Tale Of Us y figura central del sello Afterlife, que firma con este nombre su proyecto en solitario. Sus espectáculos giran en torno a unos visuales descomunales, con figuras cromadas, rostros digitales gigantes y lentos crescendos cinematográficos sincronizados con el tecno melódico.
 
-Ese estilo casa bien con un telón de fondo formado por 2,3 millones de bloques de piedra. Además, las pirámides tienen una larga tradición de conciertos. En 1978, Grateful Dead tocó al pie de la Esfinge, y en 1999 Jean-Michel Jarre montó en la meseta su espectáculo del milenio. Esta cita prolonga esa historia y traslada la música electrónica a la misma escala monumental.
+Ese estilo casa bien con un telón de fondo formado por 2,3 millones de bloques de piedra. Además, las pirámides tienen una larga tradición de conciertos. En 1978, Grateful Dead tocó al pie de la Esfinge, y en 1999 Jean-Michel Jarre montó en la meseta su espectáculo del milenio. Estas dos noches prolongan esa historia y trasladan la música electrónica a la misma escala monumental.
 
 ## Cómo llegar a la meseta desde El Cairo
 
@@ -49,7 +49,7 @@ En el borde de la meseta se alza el Gran Museo Egipcio, cuyas salas guardan los 
 
 Durante la velada, lo que más cuenta es el terreno y la temperatura. En marzo, a un día cálido le sigue una noche fresca en el desierto, por lo que el público suele llevar una prenda de abrigo para cuando se pone el sol. El suelo es de arena y gravilla suelta, muy incómodo para caminar con sandalias o calzado abierto.
 
-En los grandes eventos de la meseta, el público acostumbra a llegar a la zona mucho antes de que empiece la música. Las vías de acceso son estrechas y el tráfico se ralentiza en los controles de seguridad. En los monumentos egipcios, el registro de bolsos es la norma.
+En los grandes eventos de la meseta, el público acostumbra a llegar a la zona mucho antes de que empiece la música. Las vías de acceso son estrechas y el tráfico se ralentiza en los controles de seguridad. El horario de acceso anunciado va de las 18:00 a la medianoche, el del evento llega hasta las 3:00 y no se permite volver a entrar. En los monumentos egipcios, el registro de bolsos es la norma, y el reglamento del evento prohíbe las gafas de sol, las prendas que cubran la cara y las banderas.
 
 ## Moverse por Guiza como un cairota
 
@@ -57,4 +57,4 @@ En el día a día de Guiza, las pequeñas fricciones tienen que ver sobre todo c
 
 En los accesos a las pirámides abundan los gancheros insistentes que ofrecen paseos en camello o a caballo y supuestos «atajos». Lo habitual es responder con un *la shukran* («no, gracias») firme y amable sin dejar de caminar. Con los taxis, conviene pactar la tarifa antes de subir o recurrir a una aplicación para que el precio quede fijado.
 
-La fecha, la información del recinto y los enlaces de venta de entradas aparecen en la web oficial del organizador, que es la referencia para las normas de acceso y para saber qué se permite llevar al recinto.
+La página oficial de Anyma recoge las dos fechas y enlaza con Fever y Ticket Egypt. Esas páginas de venta son la referencia para las normas de acceso y para saber qué se permite llevar al recinto.

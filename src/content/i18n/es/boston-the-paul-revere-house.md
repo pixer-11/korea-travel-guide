@@ -60,7 +60,7 @@ La iglesia de Saint Stephen y la Old North Church, donde se colgaron los faroles
 
 ## Comprar entradas y recorrer la casa
 
-Los grupos de 10 personas o más deben reservar con antelación. Los grupos más pequeños pueden comprar las entradas en el pequeño edificio de acceso junto a la casa, donde los fines de semana por la tarde pueden formarse filas, ya que las habitaciones solo admiten a un número limitado de personas a la vez. En el mostrador se acepta tanto efectivo como tarjeta.
+Los grupos de 10 personas o más deben reservar con antelación. Los grupos más pequeños pueden comprar las entradas en el pequeño edificio de acceso junto a la casa, donde los fines de semana por la tarde pueden formarse filas, ya que las habitaciones solo admiten a un número limitado de personas a la vez.
 
 No existe una estructura estricta de visita guiada: se recorren las habitaciones al propio ritmo, siguiendo el flujo natural entre una sala y otra en lugar de una ruta señalizada. Puede tomar fotografías para uso personal en el patio al aire libre, pero está prohibido hacer fotos dentro de los edificios históricos, incluso sin flash.
 

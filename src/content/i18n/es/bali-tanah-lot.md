@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: bali-tanah-lot
-srcHash: 'f3761278d496'
+srcHash: '1b8c964291a4'
 title: 'Tanah Lot: Guía de viaje de Bali'
 description: Tanah Lot es un templo marino del siglo XVI, encaramado sobre un islote rocoso frente a la costa de la Regencía de Tabanan, a unos 45-60 minutos al noroeste de Seminyak/Canggu.
-quickAnswer: Tanah Lot es un templo marino del siglo XVI, encaramado sobre un islote rocoso frente a la costa de la Regencía de Tabanan, a unos 45-60 minutos al noroeste de Seminyak/Canggu. Ve al atardecer (aproximadamente entre las 5:30 y las 6:30 p.m., según la temporada), pero llega 2-3 horas antes para adelantarte a las multitudes de los autobuses turísticos y explorar los senderos del acantilado y los puestos del mercado cercanos. Con marea baja puedes cruzar caminando sobre la arena hasta la base de la roca, aunque el interior del templo está reservado para los fieles hindúes.
+quickAnswer: Tanah Lot es un templo marino del siglo XVI, encaramado sobre un islote rocoso frente a la costa de la Regencía de Tabanan, a unos 45-60 minutos al noroeste de Seminyak/Canggu. Ve al atardecer (aproximadamente entre las 6:05 y las 6:50 p.m., según la temporada), pero llega 2-3 horas antes para adelantarte a las multitudes de los autobuses turísticos y explorar los senderos del acantilado y los puestos del mercado cercanos. Con marea baja puedes cruzar caminando sobre la arena hasta la base de la roca, aunque el interior del templo está reservado para los fieles hindúes.
 faq:
   - q: ¿Cómo llego a Tanah Lot desde Seminyak o Ubud?
     a: Está a unos 45-60 minutos en coche desde Seminyak/Canggu (aproximadamente 20 km) y algo más desde Ubud. La mayoría de los visitantes van con conductor privado, en scooter alquilado o como parte de un tour organizado de día completo, ya que no hay autobús público directo.
   - q: ¿Cuál es el mejor momento para visitarlo y ver el atardecer?
-    a: Llega a media tarde (2-3 p.m.) para explorar antes de que se junte la multitud, y luego quédate para el atardecer, entre las 5:30 y las 6:30 p.m. aproximadamente, según la temporada. La temporada seca (abril-octubre) ofrece cielos despejados con más frecuencia.
+    a: Llega a media tarde (2-3 p.m.) para explorar antes de que se junte la multitud, y luego quédate para el atardecer, entre las 6:05 y las 6:50 p.m. aproximadamente, según la temporada. La temporada seca (abril-octubre) ofrece cielos despejados con más frecuencia.
   - q: ¿Pueden los visitantes entrar al templo?
     a: 'No: el santuario interior está reservado para los fieles hindúes. Los visitantes pueden caminar alrededor de la base de la roca con marea baja y explorar los acantilados, santuarios y el cercano Pura Batu Bolong.'
   - q: ¿Cuánto tiempo debo planear para la visita?
@@ -40,7 +40,7 @@ Busca también la cueva del manantial de agua dulce en la base del acantilado, q
 
 ## Cuándo ir
 
-El atardecer es el gran atractivo: el cielo sobre el mar suele alcanzar su punto máximo entre aproximadamente las 5:30 y las 6:30 p.m., según la temporada, mientras la roca del templo se convierte casi en una silueta. Pero este es también el momento en que confluyen los autobuses turísticos, así que los senderos del acantilado y las terrazas de observación se llenan de verdad.
+El atardecer es el gran atractivo: el cielo sobre el mar suele alcanzar su punto máximo entre aproximadamente las 6 y las 7 p.m., según la temporada, mientras la roca del templo se convierte casi en una silueta. Pero este es también el momento en que confluyen los autobuses turísticos, así que los senderos del acantilado y las terrazas de observación se llenan de verdad.
 
 Para una visita más tranquila, con luz más suave y menos multitud, llega a media mañana o a primera/media tarde (10 a.m.-2 p.m.), y luego márchate antes de la avalancha del atardecer o encuentra un buen lugar con anticipación y espera allí. La temporada seca (abril-octubre) ofrece atardeceres despejados con más frecuencia; la temporada de lluvias (noviembre-marzo) puede traer nubosidad que bloquee por completo el espectáculo. No programes tu visita para el Nyepi, el día del silencio de Bali, que suele caer en marzo. Durante 24 horas a partir de las 6 a.m., todo el mundo en la isla permanece bajo techo y todo está cerrado, incluidos los sitios turísticos.
 

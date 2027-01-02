@@ -1,10 +1,10 @@
 ---
 lang: zh
 slug: london-2027-tcs-london-marathon-elite-registration-period
-srcHash: '23221a8de72d'
-title: 2027年TCS伦敦马拉松（精英赛/报名期）：日期、门票与场地（伦敦）
-description: 2027年TCS伦敦马拉松（精英赛/报名期）在伦敦举行，日程为2027年4月24日（周六）至25日（周日）。这是该赛事首次分两天进行。
-quickAnswer: 2027年TCS伦敦马拉松（精英赛/报名期）在伦敦举行，日程为2027年4月24日（周六）至25日（周日），赛事首次分两天进行。起点设在格林尼治/布莱克希思（Greenwich/Blackheath），终点位于格林公园（Green Park）旁的林荫路（The Mall）。对跑者来说，参赛名额就相当于门票。名额和赛程均由伦敦马拉松赛事公司（London Marathon Events）在tcslondonmarathon.com上发布。在路边观赛则完全免费。
+srcHash: 'ebb88e4eff88'
+title: 2027年TCS伦敦马拉松：日期、门票与场地（伦敦）
+description: 2027年TCS伦敦马拉松在伦敦举行，日程为2027年4月24日（周六）至25日（周日）。这是该赛事首次分两天进行。
+quickAnswer: 2027年TCS伦敦马拉松在伦敦举行，日程为2027年4月24日（周六）至25日（周日），赛事首次分两天进行。起点设在格林尼治/布莱克希思（Greenwich/Blackheath），终点位于格林公园（Green Park）旁的林荫路（The Mall）。对跑者来说，参赛名额就相当于门票。名额和赛程均由伦敦马拉松赛事公司（London Marathon Events）在tcslondonmarathon.com上发布。在路边观赛则完全免费。
 faq:
   - q: 2027年TCS伦敦马拉松的比赛日期是哪天？
     a: 日程为2027年4月24日（周六）至25日（周日）。这是伦敦马拉松第一次分两天举办。每天的具体安排可在tcslondonmarathon.com上查阅。

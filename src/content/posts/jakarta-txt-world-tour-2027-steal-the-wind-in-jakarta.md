@@ -37,10 +37,10 @@ faq:
   - q: What should I bring on concert day?
     a: Bring your ticket, photo ID such as a passport or KTP (promoters commonly match names), a light stick and some rain cover for the outdoor queue in March. An e-wallet or e-money card also helps, because payment around Ancol leans cashless.
   - q: What is there to do near the venue?
-    a: Dufan, SeaWorld Ancol, Ocean Dream Samudra, the Ancol beaches and Pasar Seni are all inside the same resort as BCIS. Kota Tua, with Fatahillah Square and the Jakarta History Museum, is a short drive southwest.
+    a: Dufan, SeaWorld Ancol, Samudra Ancol, the Ancol beaches and Pasar Seni are all inside the same resort as BCIS. Kota Tua, with Fatahillah Square and the Jakarta History Museum, is a short drive southwest.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-03'
 ---
 
 ## Five members, one Saturday, a stadium by the sea
@@ -92,7 +92,7 @@ After the encore, everyone opens a ride-hailing app at the same moment. Many fan
 Many visitors build the concert into a longer stay. Ancol itself has enough for a full day.
 
 - **Dunia Fantasi (Dufan):** take Ancol's Wara-Wiri bus to the resort's theme park.
-- **SeaWorld Ancol and Ocean Dream Samudra:** the aquarium and marine show venues inside the same complex.
+- **SeaWorld Ancol and Samudra Ancol:** the aquarium and marine show venues inside the same complex.
 - **Ancol's beaches and Pasar Seni:** a seafront promenade, plus the art market with workshops and small galleries.
 - **Kota Tua:** old Batavia, a short drive southwest, centred on Fatahillah Square and the Jakarta History Museum.
 

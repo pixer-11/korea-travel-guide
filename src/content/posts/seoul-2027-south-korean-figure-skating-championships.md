@@ -34,12 +34,13 @@ faq:
     a: Omokgyo Station on Line 5 is a short walk from the rink. Line 5 runs directly from Gimpo Airport and central Seoul. From Incheon Airport, visitors usually take AREX to Gimpo and change to Line 5.
   - q: Where are tickets and the session schedule published?
     a: The Korean Skating Union publishes the timetable, skating order and admission details on its official site. The organiser's website carries the latest ticket information.
-  - q: Which days are the most important to watch?
-    a: The weekend sessions on January 9 and 10 carry the free skates and the deciding scores. Those results count toward selection for international competitions.
+  - q: Which sessions are the most important to watch?
+    a: The deciding scores come with the free skates, which follow the short programmes. Those results count toward selection for international competitions.
   - q: What should I wear to watch skating at Mokdong?
     a: The arena is kept cold for the ice. Regular spectators wear padded jackets and gloves, and some bring a blanket for longer sessions.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-03'
 ---
 
 ## Four days of skating in western Seoul
@@ -69,7 +70,7 @@ Most spectators come by subway:
 
 The Korean Skating Union publishes the dates, the session-by-session timetable and admission details on its official site. The draw sets the skating order within each segment. Fans who follow one skater usually plan their day around that start order rather than the whole programme.
 
-The weekend sessions, January 9 and 10, carry the free skates and the deciding scores. For many visitors those are the days to see. Mid-week sessions tend to feel more relaxed and suit anyone who wants to watch the junior field closely.
+The free skates carry the deciding scores, so those are the sessions many visitors want to see. The Korean Skating Union's timetable shows when each discipline skates.
 
 ## Watching from the stands, Korean style
 

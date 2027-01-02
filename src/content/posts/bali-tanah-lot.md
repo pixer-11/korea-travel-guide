@@ -43,43 +43,21 @@ place:
 tags:
   - bali
   - top attraction
-quickAnswer: >-
-  Tanah Lot is a 16th-century sea temple perched on a rock islet off Tabanan
-  Regency's coast, about 45-60 minutes northwest of Seminyak/Canggu. Go for
-  sunset (roughly 5:30-6:30pm depending on season), but arrive 2-3 hours early
-  to beat tour-bus crowds and explore the surrounding clifftop paths and market
-  stalls. At low tide you can walk across the sand to the base of the rock,
-  though the inner temple is reserved for Hindu worshippers.
+quickAnswer: Tanah Lot is a 16th-century sea temple perched on a rock islet off Tabanan Regency's coast, about 45-60 minutes northwest of Seminyak/Canggu. Go for sunset (roughly 6:05-6:50pm depending on season), but arrive 2-3 hours early to beat tour-bus crowds and explore the surrounding clifftop paths and market stalls. At low tide you can walk across the sand to the base of the rock, though the inner temple is reserved for Hindu worshippers.
 faq:
   - q: How do I get to Tanah Lot from Seminyak or Ubud?
-    a: >-
-      It's about 45-60 minutes by car from Seminyak/Canggu (roughly 20 km) and
-      slightly longer from Ubud. Most visitors go by private driver, rented
-      scooter, or as part of an organized day tour, since there's no direct
-      public bus.
+    a: It's about 45-60 minutes by car from Seminyak/Canggu (roughly 20 km) and slightly longer from Ubud. Most visitors go by private driver, rented scooter, or as part of an organized day tour, since there's no direct public bus.
   - q: What is the best time to visit for sunset?
-    a: >-
-      Arrive by mid-afternoon (2-3pm) to explore before the crowds build, then
-      stay for sunset around 5:30-6:30pm depending on the season. Dry season
-      (April-October) offers more reliable clear skies.
+    a: Arrive by mid-afternoon (2-3pm) to explore before the crowds build, then stay for sunset around 6:05-6:50pm depending on the season. Dry season (April-October) offers more reliable clear skies.
   - q: Can visitors go inside the temple?
-    a: >-
-      No, the inner sanctum is reserved for Hindu worshippers. Visitors can walk
-      around the base of the rock at low tide and explore the surrounding
-      cliffs, shrines, and Pura Batu Bolong nearby.
+    a: No, the inner sanctum is reserved for Hindu worshippers. Visitors can walk around the base of the rock at low tide and explore the surrounding cliffs, shrines, and Pura Batu Bolong nearby.
   - q: How much time should I plan for the visit?
-    a: >-
-      Plan on 1.5 to 2.5 hours to explore the market strip, the main temple and
-      Batu Bolong, or 2.5 to 4.5 hours if you arrive in mid-afternoon and stay
-      for sunset.
+    a: Plan on 1.5 to 2.5 hours to explore the market strip, the main temple and Batu Bolong, or 2.5 to 4.5 hours if you arrive in mid-afternoon and stay for sunset.
   - q: What else is nearby worth combining with Tanah Lot?
-    a: >-
-      Tanah Lot Beach's black sand shoreline is right there, and the Jatiluwih
-      rice terraces (a UNESCO World Heritage site) are about 45 minutes further
-      inland for a fuller day trip.
+    a: Tanah Lot Beach's black sand shoreline is right there, and the Jatiluwih rice terraces (a UNESCO World Heritage site) are about 45 minutes further inland for a fuller day trip.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-03'
 ---
 
 ## Why go
@@ -102,7 +80,7 @@ Local attendants near the base sometimes offer blessings with holy water for a d
 
 ## When to go
 
-Sunset is the obvious draw. The sky over the water typically peaks between about 5:30 and 6:30pm depending on the season, with the temple rock turning to near-silhouette. But this is also when tour buses converge, so the clifftop paths and viewing terraces get genuinely crowded. For a calmer visit with softer light and thinner crowds, arrive in the late morning or early-to-mid afternoon (10am-2pm), then either leave before the sunset rush or find a spot early and wait it out. Dry season (April-October) gives more reliable clear sunsets; rainy season (November-March) can mean cloud cover blocking the payoff entirely. Don't plan the visit for Nyepi, the Balinese day of silence, which usually falls in March. For 24 hours from 6am everyone on the island stays indoors and nothing opens, sights included.
+Sunset is the obvious draw. The sky over the water typically peaks between about 6 and 7pm depending on the season, with the temple rock turning to near-silhouette. But this is also when tour buses converge, so the clifftop paths and viewing terraces get genuinely crowded. For a calmer visit with softer light and thinner crowds, arrive in the late morning or early-to-mid afternoon (10am-2pm), then either leave before the sunset rush or find a spot early and wait it out. Dry season (April-October) gives more reliable clear sunsets; rainy season (November-March) can mean cloud cover blocking the payoff entirely. Don't plan the visit for Nyepi, the Balinese day of silence, which usually falls in March. For 24 hours from 6am everyone on the island stays indoors and nothing opens, sights included.
 
 ## Nearby & tips
 

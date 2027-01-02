@@ -32,9 +32,10 @@ faq:
   - q: Where is the best place to watch?
     a: Spectators usually gather at the exchange zones, where one runner hands over to the next. The 2026 route was planned past Paris landmarks. Roads on a race course are closed, so people move between viewing spots by Métro or RER.
   - q: What is the weather like in Paris in early November?
-    a: It's usually cool, typically around 10°C, often grey and sometimes drizzly. Sunrise is around 8am because French clocks go back in late October; in 2026 the change fell on 25 October.
+    a: It's usually cool, typically around 10°C, often grey and sometimes drizzly. Sunrise is around 7:40am because French clocks go back in late October; in 2026 the change fell on 25 October.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-03'
 ---
 ## A marathon split between teammates
 
@@ -51,7 +52,7 @@ Watching usually costs nothing. Spectators line the barriers on public streets, 
 The date mattered for a few reasons:
 
 - **Toussaint:** 1 November is All Saints' Day, a French public holiday. In 2026 it fell on a Sunday, when many shops are closed.
-- **Clocks:** France turned its clocks back on 25 October 2026, so sunrise in early November comes at roughly 8am.
+- **Clocks:** France turned its clocks back on 25 October 2026, so sunrise in early November comes at roughly 7:40am.
 - **Weather:** early-November days in Paris are usually cool, typically around 10°C, often grey and sometimes wet.
 
 ## Watching from the barriers

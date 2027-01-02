@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: istanbul-throwback-festival-2026
-srcHash: '9a8fe37aeed7'
+srcHash: '97e817a20d38'
 title: 'Throwback Festival 2026 en Estambul: fechas, entradas y recinto'
 description: El Throwback Festival 2026 tenía fecha en Estambul el viernes 13 de noviembre de 2026, y en su cartel figuraba Haddaway, la voz de «What Is Love».
 quickAnswer: El Throwback Festival 2026 tenía fecha en Estambul el viernes 13 de noviembre de 2026, y en su cartel figuraba Haddaway, la voz de «What Is Love». Se anunció como una fiesta nostálgica dedicada al dance-pop de los años noventa y dos mil. Los viernes por la noche el tráfico de Estambul es denso, y el tren suele ser la forma más rápida de cruzar la ciudad.
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cómo se llegaba al festival y cómo se volvía?
     a: El tren era la opción más fiable, porque los viernes por la tarde el tráfico en los puentes del Bósforo es muy denso. Con la Istanbulkart se puede viajar en metro, tranvía, Marmaray y ferri. Los últimos servicios varían según la línea, y a través de BiTaksi o Uber se pueden pedir taxis con licencia.
   - q: ¿Qué ropa convenía llevar en Estambul a mediados de noviembre?
-    a: A mediados de noviembre, las noches en Estambul son frescas y a menudo húmedas, y hacia las 5 de la tarde ya ha oscurecido. Para esa época iban bien varias capas y una chaqueta ligera que pudiera llevarse en la mano o dejarse en el guardarropa.
+    a: A mediados de noviembre, las noches en Estambul son frescas y a menudo húmedas, y poco después de las 6 de la tarde ya ha oscurecido. Para esa época iban bien varias capas y una chaqueta ligera que pudiera llevarse en la mano o dejarse en el guardarropa.
 ---
 
 ## Un viernes por la noche con sabor a 1993
@@ -68,6 +68,6 @@ Muchos estambulíes alargan la noche con un plato de köfte o un cuenco de sopa 
 
 ## Aprovechar el fin de semana
 
-A mediados de noviembre, Estambul es fresca y a menudo húmeda, y hacia las 5 de la tarde ya oscurece. Para esa época va bien una chaqueta que pueda atarse a la cintura en interiores o dejarse en el guardarropa.
+A mediados de noviembre, Estambul es fresca y a menudo húmeda, y hacia las 6 de la tarde ya oscurece. Para esa época va bien una chaqueta que pueda atarse a la cintura en interiores o dejarse en el guardarropa.
 
 Como el festival caía en viernes, el fin de semana quedaba libre. El sábado se prestaba a un paseo pausado en ferri por el Bósforo, con un simit (rosca de pan con sésamo) comprado a algún vendedor de cubierta. Santa Sofía y la Mezquita Azul están más tranquilas por la mañana, antes de que lleguen las multitudes. El domingo, las calles del mercado de Kadıköy, en la orilla asiática, rebosan de pescaderías, tiendas de encurtidos y meyhanes (tabernas).

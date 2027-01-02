@@ -36,7 +36,7 @@ Quienes lo descubren lo valoran muy bien, y sigue manteniéndose gratamente al m
 
 Conviene llegar con hambre, porque el centro de comida del piso de arriba es el gran atractivo para la mayoría de los visitantes.
 
-- Puestos de **nasi padang** con bandejas de rendang, huevo con sambal e hígado de res
+- Puestos de **nasi padang** con gran variedad de platos
 - **Mee rebus** y **soto ayam** para quienes buscan algo con caldo
 - Puestos de **kueh** que venden coloridos bocadillos de arroz glutinoso por unidad
 - **Durián** fresco de temporada, de vendedores justo en el exterior

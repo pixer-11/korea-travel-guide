@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: london-2027-tcs-london-marathon-elite-registration-period
-srcHash: '23221a8de72d'
-title: 'Maratón de Londres TCS 2027 (élite y periodo de inscripción): fechas, entradas y recorrido (Londres)'
-description: Las fechas del Maratón de Londres TCS 2027 (élite y periodo de inscripción) son el sábado 24 y el domingo 25 de abril de 2027, en Londres. Por primera vez, la carrera ocupa dos días.
-quickAnswer: Las fechas del Maratón de Londres TCS 2027 (TCS London Marathon), en su apartado de élite y periodo de inscripción, son el sábado 24 y el domingo 25 de abril de 2027, en Londres. Es la primera vez que la prueba ocupa dos días. La salida está en Greenwich/Blackheath y la meta, en The Mall, junto a Green Park. London Marathon Events publica en tcslondonmarathon.com el programa y las inscripciones, que para los corredores equivalen a una entrada. Ver la carrera desde la acera no cuesta nada.
+srcHash: 'ebb88e4eff88'
+title: 'Maratón de Londres TCS 2027: fechas, entradas y recorrido (Londres)'
+description: Las fechas del Maratón de Londres TCS 2027 son el sábado 24 y el domingo 25 de abril de 2027, en Londres. Por primera vez, la carrera ocupa dos días.
+quickAnswer: Las fechas del Maratón de Londres TCS 2027 (TCS London Marathon) son el sábado 24 y el domingo 25 de abril de 2027, en Londres. Es la primera vez que la prueba ocupa dos días. La salida está en Greenwich/Blackheath y la meta, en The Mall, junto a Green Park. London Marathon Events publica en tcslondonmarathon.com el programa y las inscripciones, que para los corredores equivalen a una entrada. Ver la carrera desde la acera no cuesta nada.
 faq:
   - q: ¿Cuáles son las fechas del Maratón de Londres TCS 2027?
     a: Las fechas son el sábado 24 y el domingo 25 de abril de 2027. Es la primera edición de la carrera que ocupa dos días. El programa de cada jornada figura en tcslondonmarathon.com.

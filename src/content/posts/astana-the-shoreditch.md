@@ -71,6 +71,7 @@ faq:
     a: "Check the bill first. Many Astana restaurants add a service charge as a separate line, which covers the tip. Cards and contactless payment are widely accepted."
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-03'
 ---
 
 ## A London name on a Left Bank avenue
@@ -90,7 +91,7 @@ The kitchen opens at noon every day. That makes it a lunch option as well as a d
 
 On weekends, the calmest stretches are 12pm–1pm and 9pm–11pm. The late window is the more interesting one. You get a full dinner in a settled room before the Friday and Saturday crowd arrives for the hours past midnight.
 
-Astana winters are long and hard. A restaurant that keeps its doors open until 3am on weekends is the kind of place locals use to stretch an evening indoors. In the summer months the sun sets late, so a 9pm table can still start in daylight.
+Astana winters are long and hard. A restaurant that keeps its doors open until 3am on weekends is the kind of place locals use to stretch an evening indoors. In midsummer the sun sets at about 8:30pm, so an 8pm table can still start in daylight.
 
 ## Paying, tipping and ordering
 

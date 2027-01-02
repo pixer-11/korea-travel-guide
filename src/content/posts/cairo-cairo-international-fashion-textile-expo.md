@@ -1,11 +1,11 @@
 ---
 title: 'Cairo International Fashion & Textile Expo: Dates, Tickets & Venue (Cairo)'
-description: The Cairo International Fashion & Textile Expo (Cairo Fashion & Tex) dates are March 24-27, 2027, and the venue is the Cairo International Convention Center on Al Nasr Road in Nasr City, Cairo.
+description: The Cairo International Fashion & Textile Expo (Cairo Fashion & Tex) dates are March 25-27, 2027, and the venue is the Cairo International Convention Center on Al Nasr Road in Nasr City, Cairo.
 country: Egypt
 region: Cairo
 category: event
 pubDate: '2026-12-16'
-eventStartDate: '2027-03-24'
+eventStartDate: '2027-03-25'
 eventEndDate: '2027-03-27'
 eventVerifiedOn: '2026-12-16'
 eventRecurring: true
@@ -23,10 +23,10 @@ gallery: []
 tags:
   - cairo
   - event
-quickAnswer: The Cairo International Fashion & Textile Expo (Cairo Fashion & Tex) dates are March 24-27, 2027, and the venue is the Cairo International Convention Center on Al Nasr Road in Nasr City, Cairo. This is the 83rd edition of a trade fair for fabric, yarn and garments. The organiser publishes visitor registration and admission terms on its official site.
+quickAnswer: The Cairo International Fashion & Textile Expo (Cairo Fashion & Tex) dates are March 25-27, 2027, and the venue is the Cairo International Convention Center on Al Nasr Road in Nasr City, Cairo. This is the 83rd edition of a trade fair for fabric, yarn and garments. The organiser publishes visitor registration and admission terms on its official site.
 faq:
   - q: When and where is the 2027 Cairo International Fashion & Textile Expo?
-    a: The 83rd edition's dates are March 24-27, 2027, Wednesday to Saturday. The venue is the Cairo International Convention Center on Al Nasr Road in Nasr City, opposite the Unknown Soldier Memorial.
+    a: The 83rd edition's dates are March 25-27, 2027, Thursday to Saturday. The venue is the Cairo International Convention Center on Al Nasr Road in Nasr City, opposite the Unknown Soldier Memorial.
   - q: How do people get to the Cairo International Convention Center?
     a: Most visitors take a taxi or use Uber or Careem. The airport is roughly half an hour's drive when roads are clear. Metro Line 3 serves this side of the city, but the nearest stops still leave a long walk or short taxi ride.
   - q: Is the expo open to the general public?
@@ -37,15 +37,16 @@ faq:
     a: The Street of the Tentmakers (Khayamiya), just south of Bab Zuweila, has workshops hand-stitching appliqué panels. Khan el-Khalili and Al-Muizz Street are a short walk north, with fabric and scarf sellers.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-03'
 ---
 
-## Four days of cloth in Nasr City
+## Three days of cloth in Nasr City
 
-Eighty-two editions came before this one. The 83rd Cairo International Fashion & Textile Expo, known in the trade as Cairo Fashion & Tex, covers four days, March 24-27, 2027. The venue for all four is the Cairo International Convention Center in Nasr City.
+Eighty-two editions came before this one. The 83rd Cairo International Fashion & Textile Expo, known in the trade as Cairo Fashion & Tex, covers three days, March 25-27, 2027. The venue for all three is the Cairo International Convention Center in Nasr City.
 
 This is a working trade fair, not a catwalk show. Expect exhibitor stands built around rolls of fabric, swatch books, yarn samples and racks of finished garments. The real business happens over a table, between a buyer with a notebook and a sales rep with a price sheet.
 
-The calendar is worth reading closely. March 24, 2027 is a Wednesday, so the fair spans Wednesday to Saturday. Friday, March 26, falls on Egypt's weekend.
+The calendar is worth reading closely. March 25, 2027 is a Thursday, so the fair spans Thursday to Saturday. Friday, March 26, falls on Egypt's weekend.
 
 ## The convention center on Al Nasr Road
 

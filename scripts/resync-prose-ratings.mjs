@@ -30,7 +30,7 @@ import { createHash } from 'node:crypto';
 import { join } from 'node:path';
 import matter from 'gray-matter';
 import { findRatings, syncProseRating, differsOnlyInRating } from './lib/prose-rating-sync.mjs';
-import { srcHashOfPostFile } from './lib/src-hash.mjs';
+import { carrySrcHash } from './lib/src-hash.mjs';
 
 const APPLY = process.argv.includes('--apply');
 const POSTS = 'src/content/posts';
@@ -111,11 +111,6 @@ for (const file of readdirSync(POSTS).filter((f) => f.endsWith('.md'))) {
 
   // The translations carry the same digits in their own words.
   const bodyOnly = differsOnlyInRating(parts.body, next.text, stale, live);
-  // Hash the FILE, not the pieces — see srcHashOfPostFile. Building the hash
-  // from gray-matter's untrimmed .content produces a value translate-posts
-  // never recognises, which re-queues the very translations this re-stamp is
-  // here to spare.
-  const newHash = srcHashOfPostFile(enNext);
 
   for (const lang of LANGS) {
     const tPath = join(I18N, lang, file);
@@ -129,14 +124,11 @@ for (const file of readdirSync(POSTS).filter((f) => f.endsWith('.md'))) {
 
     // Re-stamp so the freshness check does not read a number-only edit as
     // "the English changed, re-translate everything". Only when the English
-    // edit really was number-only — otherwise the translation is genuinely
-    // stale and keeps its old hash for the translator to pick up.
-    let front = tParts.front;
-    if (bodyOnly && newHash) {
-      front = front.replace(/^(srcHash:\s*)(['"]?)[0-9a-f]{12}\2(\s*)$/m, `$1$2${newHash}$2$3`);
-    } else {
-      trStale++;
-    }
+    // edit really was number-only AND the translation was current before it —
+    // otherwise it is genuinely stale and keeps its old hash for the translator
+    // to pick up (carrySrcHash).
+    const front = bodyOnly ? carrySrcHash(tParts.front, enRaw, enNext) : tParts.front;
+    if (front === tParts.front) trStale++;
 
     // A function: a string replacement reads "$$" (a price level) as "$" (fix-cjk-punctuation, 11-04).
     const out = tParts.head.replace(tParts.front, () => front) + tNext.text;
@@ -163,7 +155,7 @@ console.log(`\n⭐ Prose ratings — ${scanned} live post(s) carry a live rating
 examples.slice(0, 10).forEach((e) => console.log(`   ${e}`));
 console.log(
   `\n📦 ${fixed} English body/bodies, ${trFixed} translation(s) resynced`
-  + `${trStale ? `, ${trStale} left flagged stale (prose moved too)` : ''}`
+  + `${trStale ? `, ${trStale} left flagged stale (prose moved too, or stale already)` : ''}`
   + `${restamped ? `, ${restamped} quality score(s) carried forward` : ''}`
   + `${skipped ? `, ${skipped} skipped on the read-back guard` : ''}`
   + `${APPLY ? '' : ' (report only — add --apply to write)'}`,

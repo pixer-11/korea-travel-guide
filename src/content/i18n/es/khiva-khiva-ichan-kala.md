@@ -38,7 +38,7 @@ Vale la pena tomarse el tiempo con calma: la ciudad amurallada es lo bastante co
 
 - **Minarete Kalta Minor**: la torre achaparrada revestida de azulejos turquesa que iba a ser el minarete más alto de Asia Central hasta que las obras se detuvieron en 1855
 - **Kunya-Ark**: la antigua fortaleza y residencia del kan, con un reloj de sol en funcionamiento en su patio
-- **Mezquita Juma**: fresca y en penumbra por dentro, sostenida por 213 columnas de madera talladas, algunas de ellas del siglo X
+- **Mezquita Juma**: fresca y en penumbra por dentro, sostenida por hileras de columnas de madera tallada, algunas de ellas muy antiguas
 - **Minarete Islom-Xo'ja**: el más alto de Jiva, con una plataforma de observación a la que se llega por una estrecha escalera de caracol
 - **Palacio Tosh-Hovli**: un laberinto de patios revestidos de azulejos y salones de recepción construidos para las esposas e invitados del kan
 

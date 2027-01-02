@@ -72,6 +72,27 @@ export function storedHashIn(raw) {
   return m ? m[1] : null;
 }
 
+// Move a translation's stamp along with an edit to its English — but only if it
+// was CURRENT before that edit. Takes the text holding the `srcHash:` line (a
+// whole file or just its frontmatter) and the English file before and after.
+//
+// A translation already stale for another reason must stay stale: the stamp is
+// what tells the translator to come back. On 2026-09-20 reflow-paragraphs wrote
+// the fresh hash into every translation without looking, one day after the
+// weekly prose repair had changed the English — so the corrections never reached
+// the other languages, and 13 guides still told readers the old version on
+// 2027-01-03. Four tools had the same gap. Any tool that moves a stamp goes
+// through here (src-hash.test.mjs enforces it).
+export function carrySrcHash(text, enBefore, enAfter) {
+  const was = srcHashOfPostFile(enBefore);
+  const now = srcHashOfPostFile(enAfter);
+  if (!was || !now || was === now || storedHashIn(text) !== was) return text;
+  // Up to the line ending, not into it: swallowing the \r of a CRLF file leaves
+  // mixed endings. Quoted, always — see quoteSrcHashLine.
+  const out = text.replace(/^srcHash:[ \t]*['"]?[0-9a-f]{12}['"]?[ \t]*(?=\r?$)/m, `srcHash: '${now}'`);
+  return storedHashIn(out) === now ? out : text;
+}
+
 // js-yaml leaves a hash like 818631094e44 unquoted (not a float under its YAML
 // 1.1 rules), but Astro's YAML 1.2 parser reads it as scientific notation and
 // the number then fails the schema's z.string() — twelve translations broke the

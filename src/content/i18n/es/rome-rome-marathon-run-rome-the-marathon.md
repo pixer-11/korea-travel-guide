@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: rome-rome-marathon-run-rome-the-marathon
-srcHash: '0969e16e1788'
+srcHash: '35da2ad2ace5'
 title: 'Maratón de Roma (Run Rome The Marathon): fechas, entradas y recorrido (Roma)'
 description: La fecha de la edición de 2027 del Maratón de Roma (Run Rome The Marathon) es el domingo 14 de marzo de 2027.
 quickAnswer: La fecha de la edición de 2027 del Maratón de Roma (Run Rome The Marathon) es el domingo 14 de marzo de 2027. La salida está en la Via dei Fori Imperiali, junto al Coliseo, y la meta, en el Circo Massimo. Las inscripciones, que en un maratón hacen las veces de «entradas», se venden en la web oficial de Run Rome The Marathon. Ambos extremos del recorrido quedan cubiertos por las estaciones de Colosseo y Circo Massimo, separadas por una sola parada en la línea B del metro.
@@ -9,11 +9,11 @@ faq:
   - q: ¿Cuándo es el Maratón de Roma en 2027?
     a: La fecha de la edición de 2027 es el domingo 14 de marzo de 2027. La salida está en la Via dei Fori Imperiali, cerca del Coliseo, y la meta, en el Circo Massimo.
   - q: ¿Dónde puedo inscribirme o comprar un dorsal?
-    a: Las inscripciones se venden en la web oficial de Run Rome The Marathon, donde también se publican las cuotas, el reglamento de inscripción y la información sobre la recogida de dorsales. Para ver la carrera desde la acera no hace falta ninguna entrada.
+    a: Las inscripciones se venden en la web oficial de Run Rome The Marathon, donde también se publican las cuotas y el reglamento de inscripción. Los dorsales se recogen en persona en la Expo Village y no se envían por correo. Para ver la carrera desde la acera no hace falta ninguna entrada.
   - q: ¿Cómo se llega a la salida y a la meta?
     a: Lo más práctico es la línea B del metro. Desde la estación de Colosseo hay un corto paseo hasta la salida, en la Via dei Fori Imperiali. La estación de Circo Massimo, la siguiente parada en dirección sur, queda junto a la meta. Con los cortes de tráfico de la mañana de la carrera, el metro resulta la opción más cómoda.
   - q: ¿Necesitan un certificado médico los corredores extranjeros?
-    a: En Italia, para participar en pruebas de atletismo competitivas se exige un certificado médico deportivo. En la web oficial de Run Rome The Marathon, la organización explica el trámite del certificado y del formulario de salud para corredores extranjeros.
+    a: Quienes corren en la modalidad competitiva necesitan un certificado médico para atletismo que cumpla las normas italianas. El reglamento de 2027 también permite que los extranjeros residentes fuera de Italia, de 20 años o más y sin licencia en un club de la FIDAL o de World Athletics, corran en la modalidad no competitiva si aceptan un descargo de responsabilidad al inscribirse; obtienen un tiempo, pero no un puesto en la clasificación.
   - q: ¿Qué se puede ver cerca de la meta, en el Circo Massimo?
     a: Justo encima de la meta se alzan el Monte Palatino y el Foro Romano. A poca distancia, cuesta arriba, se encuentran el jardín de los naranjos del Aventino y la famosa cerradura de los Caballeros de Malta. En el extremo occidental del antiguo hipódromo están Santa Maria in Cosmedin y la Boca de la Verdad (Bocca della Verità).
 ---
@@ -33,7 +33,7 @@ La organización no vende entradas para el público, y ver la carrera desde la a
 Conviene tener en cuenta dos cuestiones sobre cuotas y documentación:
 
 - Las cuotas de inscripción se publican en la web oficial. Como suelen cambiar según el periodo de inscripción, la cifra válida es la que aparece allí.
-- En Italia, las pruebas de atletismo competitivas exigen un certificado médico deportivo. Los corredores extranjeros suelen seguir el trámite del certificado y del formulario de salud que la organización describe en su web.
+- En Italia, correr en la modalidad competitiva exige un certificado médico para atletismo. Según el reglamento de 2027, los extranjeros residentes fuera del país, de 20 años o más y sin licencia en un club de la FIDAL o de World Athletics, pueden correr en la modalidad no competitiva si aceptan un descargo de responsabilidad. Obtienen un tiempo, pero no un puesto en la clasificación.
 
 ## Basalto bajo los pies: el asunto de los sampietrini
 

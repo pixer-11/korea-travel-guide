@@ -1,19 +1,19 @@
 ---
 lang: zh
 slug: new-delhi-weverse-con-festival-india
-srcHash: 'd2764e436994'
+srcHash: '93e5c8cc3e25'
 title: Weverse Con Festival印度站：日期、门票与场地（新德里）
-description: Weverse Con Festival印度站在新德里举办，日程为2027年3月27日至28日。本届门票通过HYBE为该活动开设的官方渠道发售。
-quickAnswer: Weverse Con Festival印度站在新德里举办，日程为2027年3月27日至28日。本届门票通过HYBE为该活动开设的官方渠道发售。这是HYBE首次在印度举办的K-pop音乐节，为期两天，阵容包括TXT、ENHYPEN、LE SSERAFIM、华莎（Hwasa）等艺人。
+description: Weverse Con Festival印度站日程为2027年3月27日至28日，地点为新德里德瓦尔卡（Dwarka）的Yashobhoomi户外展场。门票仅通过BookMyShow发售。
+quickAnswer: Weverse Con Festival印度站日程为2027年3月27日至28日，地点为新德里德瓦尔卡（Dwarka）的Yashobhoomi户外展场。门票仅通过BookMyShow发售。这是HYBE首次在印度举办的K-pop音乐节，为期两天，阵容包括TXT、ENHYPEN、LE SSERAFIM、华莎（Hwasa）等艺人。
 faq:
   - q: Weverse Con Festival印度站是什么时候？
-    a: 活动在新德里举办，日程为2027年3月27日至28日，为期两天。
+    a: 日程为2027年3月27日至28日，为期两天，地点为新德里德瓦尔卡（Dwarka）的Yashobhoomi户外展场。
   - q: Weverse Con Festival印度站2027有哪些艺人演出？
-    a: 已公布的艺人有TXT、ENHYPEN、LE SSERAFIM和华莎（Hwasa），另有其他艺人同台。完整的每日阵容见HYBE的Weverse Con官方页面。
+    a: 已公布的艺人有TXT、ENHYPEN、LE SSERAFIM和华莎（Hwasa），另有其他艺人同台。
   - q: 门票在哪里发售？
-    a: 门票通过HYBE为该活动开设的官方渠道发售，Weverse Con页面和Weverse应用上都有链接。现行价格以官方票务页面所示为准。
+    a: 根据Weverse 2026年10月30日的公告，门票仅通过BookMyShow发售。现行价格以BookMyShow的活动页面为准。
   - q: 从德里机场怎么进城？
-    a: 德里地铁机场快线（橙线）从英迪拉·甘地国际机场开往新德里站。航空城（Aerocity）紧邻机场，同在这条线上，是游客常选的住宿地。
+    a: 德里地铁机场快线（橙线）从英迪拉·甘地国际机场开往新德里站，另一端的终点站Yashobhoomi Dwarka Sector 25就在活动场地旁。航空城（Aerocity）紧邻机场，同在这条线上，是游客常选的住宿地。
   - q: 3月下旬德里天气如何？
     a: 白天通常温暖干燥，傍晚较为凉快。这时尚未进入德里最炎热的月份，但在户外待上一整天，仍需穿轻薄衣物并备好饮用水。
 ---
@@ -30,17 +30,17 @@ faq:
 - **华莎（Hwasa）**
 - 以及其他同台艺人
 
-活动采用音乐节形式，而非单场演唱会。整个周末由多个组合轮番登台，只冲着一组艺人而来的粉丝，往往也会顺带看完其他人的演出。日期、场地和购票链接均由主办方发布在Weverse Con官方页面上。
+活动采用音乐节形式，而非单场演唱会。整个周末由多个组合轮番登台，只冲着一组艺人而来的粉丝，往往也会顺带看完其他人的演出。场地为Yashobhoomi的户外展场，这座会展中心位于城市西南部的德瓦尔卡。
 
 ## 门票、场地与粉丝平台
 
-这场活动的大本营就是Weverse。HYBE的粉丝会员、公告以及大部分票务都通过Weverse应用运作。TXT、ENHYPEN和LE SSERAFIM的粉丝通常早已在应用里关注了这些艺人的社区，音乐节的各类公告也会在那里发布。
+这场活动的大本营就是Weverse。HYBE的粉丝会员和公告都通过Weverse应用运作，不过本音乐节的门票在BookMyShow发售。TXT、ENHYPEN和LE SSERAFIM的粉丝通常早已在应用里关注了这些艺人的社区，音乐节的各类公告也会在那里发布。
 
 这类为期两天的活动，一般按天分别售票。每天的演出阵容可能不同，所以只钟情某一组合的粉丝，通常会选择该组合登台的那一天。现行票档与价格以官方票务页面为准。
 
 ## 前往新德里及市内交通
 
-大多数海外粉丝乘飞机抵达英迪拉·甘地国际机场（Indira Gandhi International Airport，DEL）。德里地铁机场快线（橙线）从机场直达德里市中心的新德里站，可以避开这一路段的地面拥堵。来自印度其他城市的粉丝则多半乘火车，到达新德里站或哈兹拉特·尼扎姆丁站（Hazrat Nizamuddin）。
+大多数海外粉丝乘飞机抵达英迪拉·甘地国际机场（Indira Gandhi International Airport，DEL）。德里地铁机场快线（橙线）从机场直达德里市中心的新德里站，可以避开这一路段的地面拥堵；另一方向的终点站Yashobhoomi Dwarka Sector 25就在场地旁。来自印度其他城市的粉丝则多半乘火车，到达新德里站或哈兹拉特·尼扎姆丁站（Hazrat Nizamuddin）。
 
 3月下旬的德里正处于凉爽冬季与炎热季节之间。白天通常温暖干燥，傍晚较为凉快。要在排队和站席区度过一整天，轻薄的棉质衣物加一瓶水最为合适。
 

@@ -30,18 +30,19 @@ faq:
   - q: How do I get into the city from the airport?
     a: From Istanbul Airport, the M11 metro runs to Gayrettepe and connects with the M2 toward Taksim. From Sabiha Gökçen, the M4 metro runs to Kadıköy on the Asian side.
   - q: What is the weather like in early December?
-    a: It is usually cool and damp, with highs in the high single digits to low teens Celsius, frequent rain and sunset before 5pm. Layers and waterproof shoes help on the hilly streets.
+    a: It is usually cool and damp, with highs in the high single digits to low teens Celsius, frequent rain and sunset at about 5:40pm. Layers and waterproof shoes help on the hilly streets.
   - q: Where do festival visitors usually stay?
     a: Beyoğlu, around İstiklal Avenue, and Kadıköy are common bases, with plenty of bars and live music. Most people stay on the same side of the Bosphorus as the venue to keep late-night trips short.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-03'
 ---
 
 ## Four December nights in Istanbul
 
 The festival runs Thursday to Sunday. BERGFESTival 2026 takes place in Istanbul from December 3 to 6, 2026, so it fills one full weekend with two weeknights in front of it.
 
-This is the city off-season. Daytime temperatures usually sit in the high single digits to low teens Celsius, rain is common, and the sun sets before 5pm. The upside: shorter queues at Hagia Sophia, the Basilica Cistern and Topkapı Palace for anyone who spends the days sightseeing.
+This is the city off-season. Daytime temperatures usually sit in the high single digits to low teens Celsius, rain is common, and the sun sets at about 5:40pm. The upside: shorter queues at Hagia Sophia, the Basilica Cistern and Topkapı Palace for anyone who spends the days sightseeing.
 
 ## Tickets, venue and programme
 

@@ -1,6 +1,6 @@
 ---
-title: '2027 TCS London Marathon (Elite/Registration Period): Dates, Tickets & Venue (London)'
-description: The 2027 TCS London Marathon (Elite/Registration Period) dates are Saturday 24 and Sunday 25 April 2027 in London, the first time the race spans two days.
+title: '2027 TCS London Marathon: Dates, Tickets & Venue (London)'
+description: The 2027 TCS London Marathon dates are Saturday 24 and Sunday 25 April 2027 in London, the first time the race spans two days.
 country: United Kingdom
 region: London
 category: event
@@ -28,7 +28,7 @@ gallery: []
 tags:
   - london
   - event
-quickAnswer: The 2027 TCS London Marathon (Elite/Registration Period) dates are Saturday 24 and Sunday 25 April 2027 in London, the first time the race spans two days. The start is at Greenwich/Blackheath and the finish is on The Mall by Green Park. Race entries, which work like tickets for runners, and the schedule are published by London Marathon Events on tcslondonmarathon.com, and watching from the roadside costs nothing.
+quickAnswer: The 2027 TCS London Marathon dates are Saturday 24 and Sunday 25 April 2027 in London, the first time the race spans two days. The start is at Greenwich/Blackheath and the finish is on The Mall by Green Park. Race entries, which work like tickets for runners, and the schedule are published by London Marathon Events on tcslondonmarathon.com, and watching from the roadside costs nothing.
 faq:
   - q: What are the dates of the 2027 TCS London Marathon?
     a: The dates are Saturday 24 and Sunday 25 April 2027. It is the first edition of the race to span two days. The schedule for each day is on tcslondonmarathon.com.
@@ -42,6 +42,7 @@ faq:
     a: Spectators often watch near Shadwell or on The Highway, where the course doubles back. They catch runners around halfway, then take the DLR or Tube to see them again later in the race.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-03'
 ---
 
 Blackheath is a wide, treeless plateau of grass above Greenwich, and the marathon starts there. From that open common the course drops downhill toward the river, and for the next 26.2 miles London's streets belong to the runners.

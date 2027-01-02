@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: monterrey-tecate-pa-l-norte-2027
-srcHash: '7de947228dfb'
+srcHash: 'ca4f6004f620'
 title: 2027年蒙特雷Tecate Pa'l Norte音乐节：日期、门票与场地
 description: 2027年Tecate Pa'l Norte音乐节在蒙特雷举办，为期三天，日程为2027年3月26日至28日。场地是市中心以东由旧钢铁厂改建而成的丰迪多拉公园（Parque Fundidora）。
 quickAnswer: 2027年Tecate Pa'l Norte音乐节在蒙特雷举办，为期三天，日程为2027年3月26日至28日。场地是市中心以东由旧钢铁厂改建而成的丰迪多拉公园（Parque Fundidora）。主办方OCESA在ticketmaster.com.mx发布门票和日程信息。韩国男团RIIZE列入首日演出阵容。
@@ -46,7 +46,7 @@ Pa'l Norte的阵容向来兼收并蓄。往届周末里，墨西哥摇滚、墨�
 
 ## 门票与日程信息
 
-OCESA通过墨西哥Ticketmaster售票。音乐节页面位于ticketmaster.com.mx，票种、票价和每日日程都在这里公布。Pa'l Norte一般同时出售单日票和周末通票，往年还推出过高级票档。
+OCESA通过墨西哥Ticketmaster售票。音乐节页面位于ticketmaster.com.mx，票种、票价和每日日程都在这里公布。Pa'l Norte一般同时出售单日票和周末通票，往年还推出过高级票档。音乐节的购票说明写明，门票一经扫描便不能再次入场。
 
 如此大型的活动，转售风险并不陌生。乐迷通常只认Ticketmaster页面，不在社交媒体上找卖家买票，因为墨西哥各大音乐节每年都会出现假手环和重复票。
 

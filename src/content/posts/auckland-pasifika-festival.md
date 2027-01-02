@@ -1,6 +1,6 @@
 ---
 title: 'Pasifika Festival: Dates, Tickets & Venue (Auckland)'
-description: Pasifika Festival takes place at Western Springs Park in Auckland on March 13-14, 2027, and is described as the world's largest Polynesian festival.
+description: Pasifika Festival takes place at Western Springs Park in Auckland on March 13-14, 2027, and is described as the world's largest Pacific cultural festival.
 country: New Zealand
 region: Auckland
 category: event
@@ -35,7 +35,7 @@ gallery:
 tags:
   - auckland
   - event
-quickAnswer: Pasifika Festival takes place at Western Springs Park in Auckland on March 13-14, 2027, and is described as the world's largest Polynesian festival. Expect two days of Pacific Island music, dance, art and food spread across the park's lakeside grounds. The organiser publishes the programme, venue map and any ticketing details on its official site.
+quickAnswer: Pasifika Festival takes place at Western Springs Park in Auckland on March 13-14, 2027, and is described as the world's largest Pacific cultural festival. Expect two days of Pacific Island music, dance, art and food spread across the park's lakeside grounds. Entry is free. The organiser publishes the programme and venue details on its official site.
 faq:
   - q: When and where is Pasifika Festival 2027?
     a: It takes place on March 13-14, 2027, at Western Springs Park on Great North Road in Auckland, next to Auckland Zoo and MOTAT.
@@ -50,12 +50,12 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-03'
 ---
 
 ## Two days, one park, a dozen islands
 
-Pasifika Festival runs from March 13 to 14, 2027. It is billed as the world's largest Polynesian festival, and it fills Western Springs Park, the green bowl of lawns and lake beside Great North Road in Auckland's inner west.
+Pasifika Festival runs from March 13 to 14, 2027. It is billed as the world's largest Pacific cultural festival, and it fills Western Springs Park, the green bowl of lawns and lake beside Great North Road in Auckland's inner west.
 
 The layout is the reason to come. The festival is traditionally divided into island villages, each with its own food stalls, craft tables and performance stage. In past editions these have included:
 
@@ -98,4 +98,4 @@ Habits regulars tend to share:
 
 Performances carry cultural weight. Audiences usually sit to watch, keep walkways clear in front of the stage, and ask before photographing performers up close. A "talofa", "mālō e lelei" or "kia orana" at the right stall earns a smile.
 
-On tickets: the festival has historically been free to enter. The organiser publishes the dates, venue map and any ticketing details on its official site.
+Entry is free. The organiser publishes the dates and venue details on its official site.

@@ -46,7 +46,7 @@ Ninguna de estas atracciones ocupa un día entero por sí sola, pero juntas hace
 
 El parque abre de 10:00 a 22:00 los lunes, martes, miércoles y domingos, y amplía el horario hasta las 23:00 de jueves a sábado. Se cobra una pequeña entrada. Dado el clima de Abu Dabi, las tardes-noches son el momento natural para visitarlo casi en cualquier época del año. La biblioteca cierra a las 20:00, así que conviene verla primero. Los jardines resultan mucho más agradables una vez que se pone el sol.
 
-Según la afluencia habitual, el tramo más tranquilo entre semana es de 22:00 a 23:00. Los jueves y viernes son los únicos días entre semana en que el parque sigue abierto a esas horas. Los fines de semana, las mañanas suelen ser más tranquilas, antes de que lleguen las multitudes de la noche. Si solo puedes ir en fin de semana, ese horario de media mañana es tu mejor opción para tener algo de espacio propio.
+Según la afluencia habitual, el tramo más tranquilo entre semana es de 22:00 a 23:00. Los jueves y viernes son los únicos días entre semana en que el parque sigue abierto a esas horas. Los fines de semana, las mañanas suelen ser más tranquilas, antes de que lleguen las multitudes de la noche. Si solo puedes ir en fin de semana, ese horario de la mañana es tu mejor opción para tener algo de espacio propio.
 
 ## Cómo visitarlo como un local
 

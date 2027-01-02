@@ -46,7 +46,7 @@ faq:
     a: Visitors usually stay in Barrio Antiguo or Centro, both close to Metro Line 1 and the riverwalk. San Pedro Garza García is quieter and more upscale, but it's a longer ride to the park.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-03'
 ---
 
 ## Fifteen Years Under a Blast Furnace
@@ -77,7 +77,7 @@ Late-March days in Monterrey are usually warm and the evenings cooler. That's wh
 
 ## Tickets and Where the Schedule Lives
 
-OCESA sells tickets through Ticketmaster Mexico. The festival's page sits at ticketmaster.com.mx, and the ticket types, prices and day schedule are published there. Pa'l Norte usually sells both single-day and full-weekend passes, and premium tiers have appeared in past years.
+OCESA sells tickets through Ticketmaster Mexico. The festival's page sits at ticketmaster.com.mx, and the ticket types, prices and day schedule are published there. Pa'l Norte usually sells both single-day and full-weekend passes, and premium tiers have appeared in past years. The festival's ticket FAQ allows no re-entry once a ticket has been scanned.
 
 Resale is a familiar risk with an event this size. Fans usually stick to the Ticketmaster page and avoid social-media sellers, because fake wristbands and duplicated tickets turn up every year at Mexico's big festivals.
 

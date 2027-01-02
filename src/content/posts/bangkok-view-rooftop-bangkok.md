@@ -28,7 +28,7 @@ place:
 tags:
   - bangkok
   - bar
-quickAnswer: View Rooftop sits on the 9th floor of the Novotel Bangkok Platinum Pratunam, a low-key perch (not one of the 60-plus-floor giants) that trades altitude for value — cold drinks, a pool-bar setting, and a wraparound skyline view over the Pratunam garment district. Go right around sunset (roughly 5:30–6:30pm depending on season) to catch the light change over the city before the crowd from the hotel and the Platinum Fashion Mall below it fills in. Budget for a mid-range drink or two. The bar opens at 5pm daily.
+quickAnswer: View Rooftop sits on the 9th floor of the Novotel Bangkok Platinum Pratunam, a low-key perch (not one of the 60-plus-floor giants) that trades altitude for value — cold drinks, a pool-bar setting, and a wraparound skyline view over the Pratunam garment district. Go right around sunset (roughly 5:45–6:50pm depending on season) to catch the light change over the city before the crowd from the hotel and the Platinum Fashion Mall below it fills in. Budget for a mid-range drink or two. The bar opens at 5pm daily.
 faq:
   - q: How do I get to View Rooftop?
     a: It's on the 9th floor of the Novotel Bangkok Platinum Pratunam on Thanon Phetchaburi. The nearest BTS station is Ratchathewi, about an 8-minute walk, and you can also walk from Chit Lom along the R Walk skywalk. A Grab or taxi to the hotel is another easy option.
@@ -42,7 +42,7 @@ faq:
     a: The hotel sits directly above Platinum Fashion Mall, making this a convenient rest stop during a shopping trip, and Pratunam Market and the Baiyoke Sky Tower area are both within easy reach.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-03'
 photoless: true
 heroImage:
   url: 'https://live.staticflickr.com/2630/32818284245_5b7b848c21_b.jpg'

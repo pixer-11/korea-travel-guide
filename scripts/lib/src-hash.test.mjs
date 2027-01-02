@@ -1,8 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readdirSync, readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import {
   srcHashOf, srcHashOfValues, srcHashOfPostFile, srcHashOfSourceFile,
-  parseSourceFile, storedHashIn, stampSrcHash, quoteSrcHashLine,
+  parseSourceFile, storedHashIn, stampSrcHash, quoteSrcHashLine, carrySrcHash,
 } from './src-hash.mjs';
 
 const post = `---\ntitle: T\ndescription: D\nquickAnswer: Q\nfaq:\n  - q: a\n    a: b\n---\n\nBody here.\n`;
@@ -62,4 +64,54 @@ test('quoteSrcHashLine quotes a bare hash and leaves a quoted one alone', () => 
     "lang: ko\nsrcHash: '818631094e44'\ntitle: t\n",
   );
   assert.equal(quoteSrcHashLine("srcHash: '818631094e44'\n"), "srcHash: '818631094e44'\n");
+});
+
+test('carrySrcHash moves the stamp of a translation that was current', () => {
+  const after = post.replace('Body here.', 'Body here.\n\nSplit in two.');
+  const was = srcHashOfPostFile(post), now = srcHashOfPostFile(after);
+  const tr = (h) => `---\nlang: ko\nslug: s\nsrcHash: '${h}'\ntitle: T\n---\n\n본문\n`;
+  assert.notEqual(was, now);
+  assert.equal(carrySrcHash(tr(was), post, after), tr(now));
+  // The frontmatter alone is enough, bare hashes come out quoted, CRLF survives.
+  assert.equal(carrySrcHash(`lang: ko\nsrcHash: ${was}\n`, post, after), `lang: ko\nsrcHash: '${now}'\n`);
+  assert.equal(carrySrcHash(tr(was).replace(/\n/g, '\r\n'), post, after), tr(now).replace(/\n/g, '\r\n'));
+});
+
+test('carrySrcHash never freshens a translation that was already stale', () => {
+  const after = post.replace('Body here.', 'Body here, corrected.');
+  const stale = `---\nlang: ko\nslug: s\nsrcHash: '000000000000'\n---\n\n옛 본문\n`;
+  assert.equal(carrySrcHash(stale, post, after), stale);
+  // The 2026-09-20 case: the English did not change in this run at all, and the
+  // translation is behind. It has to stay behind.
+  assert.equal(carrySrcHash(stale, post, post), stale);
+  // No stamp, or English that cannot be read: nothing is invented.
+  const none = `---\nlang: ko\nslug: s\n---\n\n본문\n`;
+  assert.equal(carrySrcHash(none, post, after), none);
+  const current = stale.replace('000000000000', srcHashOfPostFile(post));
+  assert.equal(carrySrcHash(current, post, 'no frontmatter'), current);
+});
+
+test('every script that rewrites a srcHash line checks freshness first', () => {
+  const dir = fileURLToPath(new URL('../', import.meta.url));
+  const writes = /\.replace\(\s*\/\^\(?srcHash|setFrontmatterField\([^;\n]*['"]srcHash['"]/;
+  // Each of these compares the stored hash with the English as it was, by hand.
+  const byHand = {
+    'clean-dashes.mjs': /storedHashIn\(old\) === was/,
+    'resync-rating-badges.mjs': /wasCurrent = storedHashIn\(tRaw\) === srcHashOfPostFile\(enRaw\)/,
+    'restamp-punctuation-only.mjs': /stored !== oldHash/,
+  };
+  // The library itself, and the translator, which writes a whole new translation.
+  const exempt = new Set(['lib/src-hash.mjs', 'translate-posts.mjs']);
+  const writers = [];
+  for (const f of readdirSync(dir, { recursive: true }).map((p) => String(p).replace(/\\/g, '/'))) {
+    if (!f.endsWith('.mjs') || f.endsWith('.test.mjs') || f.startsWith('.') || exempt.has(f)) continue;
+    const src = readFileSync(dir + f, 'utf8');
+    if (!writes.test(src)) continue;
+    writers.push(f);
+    assert.match(src, byHand[f] ?? /carrySrcHash\(/, `${f} moves a srcHash stamp without checking that the translation was current`);
+  }
+  // If the pattern stops finding the known writers, this test is blind.
+  assert.deepEqual(writers.filter((f) => byHand[f]).sort(), Object.keys(byHand).sort());
+  for (const f of ['reflow-paragraphs.mjs', 'strip-body-disclosure.mjs', 'resync-prose-ratings.mjs', 'retitle-post.mjs'])
+    assert.match(readFileSync(dir + f, 'utf8'), /carrySrcHash\(/, f);
 });

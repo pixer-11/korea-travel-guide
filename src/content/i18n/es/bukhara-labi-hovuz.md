@@ -56,7 +56,7 @@ La primavera (abril-mayo) y el otoño (septiembre-octubre) traen temperaturas su
 
 El borde del estanque está bordeado de restaurantes al aire libre y casas de té, varios con plataformas de madera elevadas (*tapchan*) donde uno se sienta con las piernas cruzadas alrededor de una mesa baja. Pida una tetera de té verde y un plato de *shashlik* o plov, y podrá observar la plaza sin necesidad de levantarse.
 
-Los precios aquí son de rango medio para los estándares uzbekos, un peldaño por encima de una chaijana de barrio, lo cual refleja la ubicación más que cualquier lujo en el plato. Nadie lo apresura para que se vaya: una parada de dos horas para tomar té es algo normal, no una excentricidad.
+Los precios reflejan la ubicación más que cualquier lujo en el plato. Nadie lo apresura para que se vaya: una parada de dos horas para tomar té es algo normal, no una excentricidad.
 
 ## Cómo visitarlo como un lugareño
 

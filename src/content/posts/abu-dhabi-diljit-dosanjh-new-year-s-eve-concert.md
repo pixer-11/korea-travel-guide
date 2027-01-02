@@ -36,13 +36,13 @@ faq:
   - q: How do I get to Yas Island from Dubai?
     a: It is roughly an hour or more by car via the E11 or E311. Taxis, Uber and Careem make the trip, and evening traffic onto the island adds time on a concert night.
   - q: What happens to tickets bought for December 31?
-    a: They stay valid. The promoter says they change to the new date automatically and are sent out shortly beforehand. For a refund, the promoter asked buyers to contact the platform that sold the ticket before December 23, 2026, and says later requests cannot be guaranteed.
+    a: They stay valid. The promoter says they change to the new date automatically and are sent out shortly beforehand. For a refund, the promoter gave buyers 10 days from the postponement announcement to contact the platform that sold the ticket.
   - q: What is the drinking age at the concert?
     a: The legal drinking age in Abu Dhabi is 21. Licensed bars inside venues ask for ID.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-23'
-updatedDate: '2026-12-23'
+updatedDate: '2027-01-03'
 eventOrganizer:
   name: Live Nation Middle East
   url: https://www.livenation.me/event/diljit-dosanjh-live-in-abu-dhabi-abu-dhabi-tickets-edp1709808
@@ -69,13 +69,13 @@ The same district also holds Ferrari World, Warner Bros. World and Yas Waterworl
 
 Etihad Live is a dedicated live-entertainment venue on Yas Island. It is separate from Etihad Arena on Yas Bay, which is a common mix-up when people book taxis. Tickets come from the official channels of the venue and the concert promoter. Ticket types, door times and prices are listed on those channels, not here.
 
-Tickets bought for the original date stay valid. The promoter says they change to November 27, 2027 automatically and are sent out to buyers shortly beforehand. Refund requests go to the platform that sold the ticket. The promoter asked for them before December 23, 2026, and says a refund cannot be guaranteed after that.
+Tickets bought for the original date stay valid. The promoter says they change to November 27, 2027 automatically and are sent out to buyers shortly beforehand. Refund requests go to the platform that sold the ticket. The promoter gave buyers 10 days from the announcement to ask.
 
 Resale listings outside the official chain carry the usual risk of duplicate or invalid barcodes. A ticket that still shows December 31 needs a second look, because only the ticketing platform can confirm it was moved. Attendees should keep their ticket confirmation ready in whatever form the official channel issues it, so entry at the gate goes smoothly.
 
 ## How the night works in Abu Dhabi
 
-Abu Dhabi is comfortable outdoors in late November, with warm days and mild evenings. Fans typically arrive an hour or more before doors so they clear security and reach their section before the opening act. Large bags, outside food and professional cameras are usually turned away at UAE concert gates.
+Abu Dhabi is comfortable outdoors in late November, with warm days and mild evenings. Fans typically arrive an hour or more before doors so they clear security and reach their section before the opening act. Large bags, outside food and professional cameras are usually turned away at UAE concert gates. The promoter sets a minimum age of 5 for the back general admission area and 12 for the front area and Golden Circle, and children aged 5 to 15 come with a guardian aged 21 or over.
 
 - **Dress:** smart casual is the norm. Many fans wear traditional Punjabi outfits, and the venue's air conditioning makes a light layer useful.
 - **Alcohol:** the legal drinking age in Abu Dhabi is 21. Licensed bars inside venues ask for ID, and public drunkenness is an offence.

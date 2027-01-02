@@ -1,6 +1,6 @@
 ---
 title: 'Weverse Con Festival India: Dates, Tickets & Venue (New Delhi)'
-description: Weverse Con Festival India takes place in New Delhi on March 27-28, 2027, and tickets for the 2027 edition are sold through HYBE's official channels for the event.
+description: Weverse Con Festival India is dated March 27-28, 2027, at the Outdoor Expo Site of Yashobhoomi in Dwarka, New Delhi, and BookMyShow is the only ticket seller.
 country: India
 region: New Delhi
 category: event
@@ -26,21 +26,23 @@ gallery: []
 tags:
   - new delhi
   - event
-quickAnswer: Weverse Con Festival India takes place in New Delhi on March 27-28, 2027, and tickets for the 2027 edition are sold through HYBE's official channels for the event. The two-day K-pop festival is HYBE's first in India, with TXT, ENHYPEN, LE SSERAFIM, Hwasa and other acts on the bill.
+quickAnswer: Weverse Con Festival India is dated March 27-28, 2027, at the Outdoor Expo Site of Yashobhoomi in Dwarka, New Delhi, and BookMyShow is the only ticket seller. The two-day K-pop festival is HYBE's first in India, with TXT, ENHYPEN, LE SSERAFIM, Hwasa and other acts on the bill.
 faq:
   - q: When is Weverse Con Festival India?
-    a: It takes place in New Delhi on March 27-28, 2027, over two days.
+    a: It is dated March 27-28, 2027, over two days, at the Outdoor Expo Site of Yashobhoomi in Dwarka, New Delhi.
   - q: Who is performing at Weverse Con Festival India 2027?
-    a: The named acts are TXT, ENHYPEN, LE SSERAFIM and Hwasa, with other artists also on the bill. HYBE's official Weverse Con pages carry the full day-by-day lineup.
+    a: The named acts are TXT, ENHYPEN, LE SSERAFIM and Hwasa, with other artists also on the bill.
   - q: Where are tickets sold?
-    a: Tickets are sold through HYBE's official channels for the event, linked from the Weverse Con pages and the Weverse app. Current prices appear on the official ticketing page.
+    a: BookMyShow is the only ticket seller, according to the Weverse notice of October 30, 2026. Current prices appear on its event page.
   - q: How do I get from Delhi airport into the city?
-    a: The Delhi Metro Airport Express (Orange Line) runs from Indira Gandhi International Airport to New Delhi station. Aerocity, next to the airport and on the same line, is a common hotel base.
+    a: The Delhi Metro Airport Express (Orange Line) runs from Indira Gandhi International Airport to New Delhi station. In the other direction the line ends at Yashobhoomi Dwarka Sector 25, the station at the venue. Aerocity, next to the airport and on the same line, is a common hotel base.
   - q: What is the weather like in Delhi in late March?
     a: Usually warm and dry during the day, with cooler evenings. It falls before Delhi's hottest months, but a long day outdoors still calls for light clothing and water.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+eventVenue: Outdoor Expo Site, Yashobhoomi
+updatedDate: '2027-01-03'
 ---
 
 ## Two days of K-pop in Delhi
@@ -55,17 +57,17 @@ The named acts are:
 - **Hwasa**
 - other artists alongside them
 
-The format is a festival rather than a single concert. Several groups share the stage across the weekend, so fans of one act end up watching sets from the others. The organiser publishes the dates, the venue and the ticket links on its official Weverse Con pages.
+The format is a festival rather than a single concert. Several groups share the stage across the weekend, so fans of one act end up watching sets from the others. The venue is the Outdoor Expo Site of Yashobhoomi, the convention and expo centre in Dwarka, in the south-west of the city.
 
 ## Tickets, venue and the fan platform
 
-Weverse is where this event lives. HYBE runs its fan memberships, notices and much of its ticketing through the Weverse app. Fans of TXT, ENHYPEN and LE SSERAFIM usually already follow those artist communities there, and that is where the festival's notices appear.
+Weverse is where this event lives. HYBE runs its fan memberships and notices through the Weverse app, while tickets for this festival are sold on BookMyShow. Fans of TXT, ENHYPEN and LE SSERAFIM usually already follow those artist communities there, and that is where the festival's notices appear.
 
 Two-day events of this type normally sell tickets for each day separately. Each day's bill can differ, so fans with one favourite group usually choose the day that group plays. The official ticketing page shows the current categories and costs.
 
 ## Getting to New Delhi and around it
 
-Most international fans fly into Indira Gandhi International Airport (DEL). The Delhi Metro's Airport Express (Orange Line) runs from the airport to New Delhi station in central Delhi, avoiding the road traffic on that stretch. Fans from elsewhere in India often arrive by train at New Delhi or Hazrat Nizamuddin stations.
+Most international fans fly into Indira Gandhi International Airport (DEL). The Delhi Metro's Airport Express (Orange Line) runs from the airport to New Delhi station in central Delhi, avoiding the road traffic on that stretch. In the other direction it ends at Yashobhoomi Dwarka Sector 25, the station next to the venue. Fans from elsewhere in India often arrive by train at New Delhi or Hazrat Nizamuddin stations.
 
 Late March in Delhi sits between the cool winter and the hot season. Days are usually warm and dry, and evenings are cooler. Light cotton clothing and a water bottle suit a full day spent in queues and on a standing floor.
 

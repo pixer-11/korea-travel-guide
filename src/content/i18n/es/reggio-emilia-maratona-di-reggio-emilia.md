@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: reggio-emilia-maratona-di-reggio-emilia
-srcHash: 'e0ca47279f8f'
+srcHash: 'b402458d7059'
 title: 'Maratona di Reggio Emilia: fechas, inscripciones y recorrido (Reggio Emilia)'
 description: La Maratona di Reggio Emilia es el domingo 12 de diciembre de 2027 en Reggio Emilia, ciudad de la región italiana de Emilia-Romaña.
 quickAnswer: La fecha de la edición de 2027 de la Maratona di Reggio Emilia es el domingo 12 de diciembre de 2027, en Reggio Emilia, en la región italiana de Emilia-Romaña. Los corredores se inscriben en la web oficial de la prueba, gestionada por la organización, y el público la sigue gratis desde las calles de la ciudad. Gracias a la estación Reggio Emilia AV Mediopadana, la ciudad está conectada con la línea de alta velocidad Milán–Bolonia.
@@ -79,6 +79,6 @@ El centro es lo bastante pequeño para recorrerlo con los pies cansados. Un pase
 - **Sala del Tricolore**: se encuentra en el ayuntamiento, en la Piazza Prampolini, y en ella se adoptó en 1797 la bandera verde, blanca y roja. Al lado, el Museo del Tricolore cuenta esa historia.
 - **Piazza Prampolini y Piazza San Prospero**: las dos plazas gemelas que forman el corazón de la ciudad, con la catedral (Duomo) entre ambas.
 - **Teatro Municipale Romolo Valli**: el teatro de la ópera del siglo XIX, frente a los jardines de la Piazza della Vittoria.
-- **Collezione Maramotti**: colección de arte contemporáneo instalada en una antigua fábrica de Max Mara, en el extremo norte de la ciudad.
+- **Collezione Maramotti**: colección de arte contemporáneo instalada en una antigua fábrica de Max Mara, a unos dos kilómetros al oeste del centro. La colección permanente se ve en visitas guiadas que se reservan en línea, de jueves a domingo.
 
 Tanto Parma como Módena quedan a un breve trayecto en tren regional, de modo que muchos visitantes convierten el fin de semana de la carrera en unos días por la Vía Emilia. Los horarios de los museos cambian a lo largo del año, y cada uno publica los vigentes en su propia web.

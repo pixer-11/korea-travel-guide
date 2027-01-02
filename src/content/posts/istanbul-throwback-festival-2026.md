@@ -26,7 +26,7 @@ faq:
   - q: How do I get to and from the festival?
     a: Rail is the most reliable option, because Friday-evening traffic on the Bosphorus bridges is heavy. An Istanbulkart covers metro, tram, Marmaray and ferries. Last services vary by line, and licensed taxis can be hailed through BiTaksi or Uber.
   - q: What should I wear in Istanbul in mid-November?
-    a: Mid-November evenings in Istanbul are cool and often damp, and it's dark by around 5pm. Layers and a light jacket that can be carried or checked indoors suit the season.
+    a: Mid-November evenings in Istanbul are cool and often damp, and it's dark soon after 6pm. Layers and a light jacket that can be carried or checked indoors suit the season.
 aiGenerated: true
 draft: false
 heroImage:
@@ -39,6 +39,7 @@ heroImage:
     'y': 25
     top: 17
     bottom: 33
+updatedDate: '2027-01-03'
 ---
 ## A Friday night set in 1993
 
@@ -90,6 +91,6 @@ Locals often stretch the night out with a late plate of köfte or a bowl of trip
 
 ## Making a weekend of it
 
-Mid-November in Istanbul is cool and often damp. Daylight fades around 5pm. A jacket that can be tied round the waist indoors, or checked at a cloakroom, suits the season.
+Mid-November in Istanbul is cool and often damp. Daylight fades around 6pm. A jacket that can be tied round the waist indoors, or checked at a cloakroom, suits the season.
 
 The festival was set for a Friday, leaving the weekend free. Saturday suits a slow ferry across the Bosphorus, with simit (sesame bread rings) from a deck-side vendor. Hagia Sophia and the Blue Mosque are quieter in the morning, before the crowds build. On Sunday, the Kadıköy market streets on the Asian side are full of fishmongers, pickle shops and meyhanes (taverns).

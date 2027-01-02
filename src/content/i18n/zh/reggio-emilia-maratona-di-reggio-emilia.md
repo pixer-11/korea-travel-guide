@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: reggio-emilia-maratona-di-reggio-emilia
-srcHash: 'e0ca47279f8f'
+srcHash: 'b402458d7059'
 title: 雷焦艾米利亚马拉松：日期、门票与场地（雷焦艾米利亚）
 description: 2027年雷焦艾米利亚马拉松的比赛日期为2027年12月12日（星期日），举办地是意大利艾米利亚-罗马涅大区的雷焦艾米利亚。
 quickAnswer: 2027年雷焦艾米利亚马拉松（Maratona di Reggio Emilia）的比赛日期为2027年12月12日（星期日），举办地是意大利艾米利亚-罗马涅大区的雷焦艾米利亚。跑者通过主办方的官方赛事网站报名；观众在城中街道旁观赛，无需付费。雷焦艾米利亚中波河高铁站（Reggio Emilia AV Mediopadana）位于米兰—博洛尼亚高铁线上，进出这座城市十分方便。
@@ -79,6 +79,6 @@ faq:
 - **三色旗厅（Sala del Tricolore）**：位于普兰波利尼广场（Piazza Prampolini）的市政厅内，1797年，绿白红三色旗正是在这里被采用。隔壁的三色旗博物馆（Museo del Tricolore）讲述了这段历史。
 - **普兰波利尼广场与圣普洛斯佩罗广场（Piazza San Prospero）**：这对姊妹广场位于城市核心，主教座堂就夹在两者之间。
 - **罗莫洛·瓦利市立剧院（Teatro Municipale Romolo Valli）**：建于19世纪的歌剧院，正对胜利广场（Piazza della Vittoria）上的花园。
-- **马拉莫蒂收藏馆（Collezione Maramotti）**：一处当代艺术收藏，设在城北边缘一座由Max Mara旧厂房改建的场馆里。
+- **马拉莫蒂收藏馆（Collezione Maramotti）**：一处当代艺术收藏，设在市中心以西约两公里、由Max Mara旧厂房改建的场馆里。常设展须参加网上预约的导览参观，周四至周日开放。
 
 帕尔马和摩德纳都只有一小段区域列车车程，因此不少游客会把比赛周末延长成几天的艾米利亚大道之旅。各博物馆的开放时间随季节变化，当前开放时间都公布在各自的官网上。

@@ -39,6 +39,7 @@ faq:
     a: Kobe Port Tower, the Kobe Maritime Museum and the Earthquake Memorial Park are all in Meriken Park. Nankinmachi (Chinatown) is a short walk north of Motomachi, and the umie and Mosaic malls line Harborland.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-03'
 ---
 ## Shells over the harbour
 
@@ -52,7 +53,7 @@ The announced dates were **October 19-23, 2026**. Free viewing from the waterfro
 
 No start time or nightly programme was announced alongside the dates. Fireworks schedules in Japan often shift with wind and weather.
 
-Late October in Kobe means sunset falls around 5:30pm, so shows here start in proper darkness. Evenings by the water turn cool, and a light jacket is usually needed even after a warm afternoon.
+Late October in Kobe means sunset falls around 5:20pm, so shows here start in proper darkness. Evenings by the water turn cool, and a light jacket is usually needed even after a warm afternoon.
 
 ## Getting to the waterfront
 

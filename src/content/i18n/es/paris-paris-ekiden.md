@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: paris-paris-ekiden
-srcHash: '919378188936'
+srcHash: 'db9df354be31'
 title: 'Ekiden de París: fechas, entradas y sede (París)'
 description: El Ekiden de París estaba previsto para el domingo 1 de noviembre de 2026 en París. Se trataba de un maratón por relevos al estilo japonés en el que cada equipo se repartía los 42.195 km.
 quickAnswer: 'El Ekiden de París estaba previsto para el domingo 1 de noviembre de 2026 en París. Era un maratón por relevos al estilo japonés: cada equipo se repartía los 42.195 km y los corredores se pasaban el testigo a lo largo de un recorrido que bordeaba los monumentos más emblemáticos de la capital. Las entradas correspondían a inscripciones por equipos. En las carreras en ruta de este tipo, el público suele seguir la prueba desde las aceras del circuito, que discurre por la vía pública.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Cuál era el mejor sitio para ver la carrera?
     a: El público suele concentrarse en las zonas de relevo, donde un corredor cede el testigo al siguiente. El recorrido de 2026 pasaba junto a monumentos de París. Las calles del circuito se cierran al tráfico, de modo que la gente se desplaza de un punto de observación a otro en Métro o RER.
   - q: ¿Qué tiempo hace en París a principios de noviembre?
-    a: Suele hacer fresco, normalmente alrededor de 10°C, con cielos a menudo grises y alguna llovizna. Amanece hacia las 8 de la mañana, porque en Francia se atrasan los relojes a finales de octubre; en 2026, el cambio fue el 25 de octubre.
+    a: Suele hacer fresco, normalmente alrededor de 10°C, con cielos a menudo grises y alguna llovizna. Amanece hacia las 7:40 de la mañana, porque en Francia se atrasan los relojes a finales de octubre; en 2026, el cambio fue el 25 de octubre.
 ---
 
 ## Un maratón repartido entre compañeros
@@ -33,7 +33,7 @@ Ver la carrera no suele costar nada. Como en otras carreras en ruta de París, e
 La fecha tenía importancia por varios motivos:
 
 - **Toussaint:** el 1 de noviembre es el día de Todos los Santos, festivo en Francia. En 2026 caía en domingo, jornada en la que muchos comercios permanecen cerrados.
-- **Cambio de hora:** Francia atrasó los relojes el 25 de octubre de 2026, por lo que a principios de noviembre amanece hacia las 8 de la mañana.
+- **Cambio de hora:** Francia atrasó los relojes el 25 de octubre de 2026, por lo que a principios de noviembre amanece hacia las 7:40 de la mañana.
 - **Clima:** en París, los días de principios de noviembre suelen ser frescos, normalmente en torno a 10°C, a menudo grises y a veces lluviosos.
 
 ## La carrera desde las vallas

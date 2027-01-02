@@ -1,6 +1,6 @@
 ---
 title: 'Shakira Las Mujeres Ya No Lloran Tour - Pyramids of Giza: Dates, Tickets & Venue (Giza)'
-description: Shakira Las Mujeres Ya No Lloran Tour - Pyramids of Giza takes place on April 2, 2027, on the Giza Pyramids Plateau in Giza, Egypt, and tickets are sold through ticketegypt.venflare.com.
+description: Shakira Las Mujeres Ya No Lloran Tour - Pyramids of Giza takes place on April 2, 2027, on the Giza Pyramids Plateau in Giza, Egypt, and tickets are sold through Ticket Egypt and Fever.
 country: Egypt
 region: Giza
 category: event
@@ -30,12 +30,12 @@ gallery: []
 tags:
   - giza
   - event
-quickAnswer: Shakira Las Mujeres Ya No Lloran Tour - Pyramids of Giza takes place on April 2, 2027, on the Giza Pyramids Plateau in Giza, Egypt, and tickets are sold through ticketegypt.venflare.com. The show was moved from its original date of 28 November 2026 because of regional security concerns. Venture Lifestyle is the organiser.
+quickAnswer: Shakira Las Mujeres Ya No Lloran Tour - Pyramids of Giza takes place on April 2, 2027, on the Giza Pyramids Plateau in Giza, Egypt, and tickets are sold through Ticket Egypt and Fever. The show was first dated 7 April 2026, then 28 November 2026, and moved because of regional security concerns. Venture Lifestyle is the organiser.
 faq:
   - q: When is Shakira's concert at the Pyramids of Giza?
-    a: The concert takes place on April 2, 2027, on the Giza Pyramids Plateau. It was originally scheduled for 28 November 2026 and was moved because of regional security concerns.
+    a: The concert takes place on April 2, 2027, on the Giza Pyramids Plateau. It was first dated 7 April 2026, then 28 November 2026, and moved because of regional security concerns.
   - q: Where are the official tickets sold?
-    a: Tickets are sold through Ticket Egypt at ticketegypt.venflare.com, the official ticket page for the show. Seating categories and current prices are posted there. The organiser is Venture Lifestyle.
+    a: The organiser names two ticket platforms, Ticket Egypt at ticketegypt.venflare.com and Fever. Seating categories and current prices are posted there. The organiser is Venture Lifestyle.
   - q: How do people get to the Giza plateau for the concert?
     a: Most concertgoers use Uber or Careem, a hotel transfer, or simply walk from hotels in Giza such as the Marriott Mena House. Cairo Metro Line 2 stops at Giza station, but that is still several kilometres from the plateau, so a taxi covers the last part.
   - q: Has Shakira performed at the pyramids before?
@@ -45,6 +45,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-30'
+updatedDate: '2027-01-03'
 ---
 ## A stage that has stood for 4,500 years
 
@@ -60,9 +61,9 @@ The move changes the night itself. Early April on the Giza plateau usually bring
 
 ## Tickets and the organiser
 
-The organiser is **Venture Lifestyle**. Tickets and event details are sold through Ticket Egypt on **ticketegypt.venflare.com**, the official ticket page for this show. Seating categories, entry rules and the show's timings are posted there.
+The organiser is **Venture Lifestyle**. Tickets are sold through Ticket Egypt on **ticketegypt.venflare.com** and through Fever. Seating categories, entry rules and the show's timings are posted on those platforms.
 
-Outside that platform, resale offers circulate on social media and among street touts near the plateau. Fans who stick to the official page avoid the usual problems with duplicated or fake tickets.
+Outside those platforms, resale offers circulate on social media and among street touts near the plateau. Fans who stick to those two platforms avoid the usual problems with duplicated or fake tickets.
 
 ## The venue: Giza Pyramids Plateau
 

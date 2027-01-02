@@ -12,6 +12,8 @@
 //  to the new English fingerprint — because a title change alone otherwise
 //  re-queues the WHOLE post (title, description, quickAnswer, faq, body) in
 //  four languages on the next translate-posts run (~$ per post, for two lines).
+//  A translation that was ALREADY stale gets its new title but keeps its old
+//  stamp: its body still has to be redone, and a fresh stamp would hide that.
 //
 //    node scripts/retitle-post.mjs --file=retitles.json [--dry]
 //      retitles.json: [{ "slug": "...", "title": "...", "description": "..." }]
@@ -24,7 +26,7 @@ import { fileURLToPath } from 'node:url';
 import Anthropic from '@anthropic-ai/sdk';
 import './lib/claude-meter.mjs'; // counts this file's Claude spend into the cost ledger
 import { setFrontmatterField } from './lib/frontmatter-field.mjs';
-import { srcHashOfPostFile, storedHashIn } from './lib/src-hash.mjs';
+import { carrySrcHash, srcHashOfPostFile, storedHashIn } from './lib/src-hash.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const arg = (k) => process.argv.find((a) => a.startsWith(`--${k}=`))?.split('=').slice(1).join('=');
@@ -87,8 +89,10 @@ for (const it of items) {
       let t = readFileSync(tp, 'utf8');
       t = setFrontmatterField(t, 'title', f.title);
       t = setFrontmatterField(t, 'description', f.description);
-      t = setFrontmatterField(t, 'srcHash', hash);
-      if (storedHashIn(t) !== hash) throw new Error('srcHash did not stamp');
+      const wasCurrent = storedHashIn(t) === srcHashOfPostFile(before);
+      t = carrySrcHash(t, before, en);
+      if (wasCurrent && storedHashIn(t) !== hash) throw new Error('srcHash did not stamp');
+      if (!wasCurrent) console.log(`  ${lang}  (stale before this edit; old stamp kept, the translator will redo it)`);
       writes.push([tp, t]);
       translated++;
       console.log(`  ${lang}  ${f.title}\n      ${f.description}`);

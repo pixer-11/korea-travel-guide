@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jakarta-txt-world-tour-2027-steal-the-wind-in-jakarta
-srcHash: 'd227ce4add79'
+srcHash: 'e6c7bb6c55dc'
 title: 'Gira mundial de TXT 2027 ''STEAL THE WIND'' en Yakarta: fecha, entradas y recinto (Yakarta)'
 description: La gira mundial de TXT 2027 'STEAL THE WIND' tiene una sola fecha en Yakarta, el sábado 20 de marzo de 2027, en el Beach City International Stadium (BCIS) de Ancol, en Yakarta Norte.
 quickAnswer: 'La gira mundial de TXT 2027 ''STEAL THE WIND'' tiene una sola fecha en Yakarta: el sábado 20 de marzo de 2027, en el Beach City International Stadium (BCIS), situado en Ancol, en Yakarta Norte. El promotor es iME Indonesia, cuyos canales oficiales publican los enlaces de venta de entradas y el plano de asientos de esta fecha. La mayoría de los seguidores llega a Ancol en Grab o Gojek, o bien en el Corredor 5 de TransJakarta, que termina allí.'
@@ -15,7 +15,7 @@ faq:
   - q: ¿Qué conviene llevar el día del concierto?
     a: La entrada, un documento de identidad con fotografía, como el pasaporte o el KTP (los promotores suelen cotejar el nombre), una barra luminosa y algo para protegerse de la lluvia durante la cola al aire libre, ya que es marzo. También resulta útil un monedero electrónico o una tarjeta de dinero electrónico, porque en Ancol se paga sobre todo sin efectivo.
   - q: ¿Qué se puede hacer cerca del recinto?
-    a: Dufan, SeaWorld Ancol, Ocean Dream Samudra, las playas de Ancol y Pasar Seni se encuentran dentro del mismo complejo que el BCIS. A poca distancia en coche hacia el suroeste queda Kota Tua, con la plaza Fatahillah y el Museo de Historia de Yakarta.
+    a: Dufan, SeaWorld Ancol, Samudra Ancol, las playas de Ancol y Pasar Seni se encuentran dentro del mismo complejo que el BCIS. A poca distancia en coche hacia el suroeste queda Kota Tua, con la plaza Fatahillah y el Museo de Historia de Yakarta.
 ---
 
 ## Cinco integrantes, un sábado y un estadio junto al mar
@@ -67,7 +67,7 @@ Al terminar el bis, todo el mundo abre a la vez la aplicación de transporte. Mu
 Son muchos los visitantes que aprovechan el concierto para alargar la estancia, y Ancol por sí solo da para un día entero.
 
 - **Dunia Fantasi (Dufan):** para llegar al parque temático del complejo, tome el autobús Wara-Wiri de Ancol.
-- **SeaWorld Ancol y Ocean Dream Samudra:** el acuario y los espectáculos marinos, dentro del mismo recinto.
+- **SeaWorld Ancol y Samudra Ancol:** el acuario y los espectáculos marinos, dentro del mismo recinto.
 - **Las playas de Ancol y Pasar Seni:** un paseo marítimo y el mercado de arte, con talleres y pequeñas galerías.
 - **Kota Tua:** la antigua Batavia, a poca distancia en coche hacia el suroeste, articulada en torno a la plaza Fatahillah y el Museo de Historia de Yakarta.
 

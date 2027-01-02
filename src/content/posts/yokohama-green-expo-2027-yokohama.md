@@ -42,7 +42,7 @@ draft: false
 eventOrganizer:
   name: Japan Association for the International Horticultural Expo 2027, Yokohama
   url: https://expo2027yokohama.or.jp/en/
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-03'
 ---
 
 Picture a stretch of flat, open ground on Yokohama's inland western edge, far from the harbour cranes and the Ferris wheel. For decades this was the Kamiseya Communication Facility, a US Navy listening and relay station closed to the public. For GREEN×EXPO 2027 it becomes a garden expo site, with plants where the fences and antennas used to be.
@@ -79,7 +79,7 @@ The long run is this expo's real quirk. A garden in late March is a different pl
 
 Tickets are sold online at ticket.expo2027yokohama.or.jp, the organiser's official ticket site, where buyers register an account. One-day tickets are cheaper until March 18, 2027. There are also season passes for the whole run, summer passes for July and August, and a night ticket for entry after 5pm that goes on sale on March 19.
 
-A ticket alone does not get you in. Every visitor also reserves a date and an entry time on the ticket site. You can change the reservation up to three times, and you can enter at any point that day after the reserved time. Some exhibitions take their own reservations, on the day itself and through the same site.
+A ticket alone does not get you in. Every visitor also reserves a date and an entry time on the ticket site. Except with season and summer passes, you can change the reservation up to three times. You can enter at any point that day after the reserved time. Some exhibitions take their own reservations, on the day itself and through the same site.
 
 The organiser's main site, expo2027yokohama.or.jp, carries the venue map, exhibitor information and access details. Authorised travel agencies sell tickets as well, but third-party resale sites are not part of the official system.
 

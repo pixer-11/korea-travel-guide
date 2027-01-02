@@ -38,7 +38,7 @@ faq:
 aiGenerated: true
 draft: false
 eventCheckedOn: '2026-12-01'
-updatedDate: '2026-12-23'
+updatedDate: '2027-01-03'
 eventVerifiedOn: '2026-12-23'
 eventOrganizer:
   name: Tricolore Sport Marathon ASD
@@ -106,6 +106,6 @@ The centre is small enough to see on tired feet. A slow afternoon loop covers mo
 - **Sala del Tricolore**, in the town hall on Piazza Prampolini, where the green, white and red flag was adopted in 1797. The Museo del Tricolore next door tells the story.
 - **Piazza Prampolini and Piazza San Prospero**, the twin squares at the core of the city, with the Duomo between them.
 - **Teatro Municipale Romolo Valli**, the 19th-century opera house facing the gardens on Piazza della Vittoria.
-- **Collezione Maramotti**, a contemporary art collection in a former Max Mara factory on the city's northern edge.
+- **Collezione Maramotti**, a contemporary art collection in a former Max Mara factory about two kilometres west of the centre. The permanent collection is seen on guided visits booked online, Thursday to Sunday.
 
 Parma and Modena are each a short regional train ride away, so many visitors turn race weekend into a few days on the Via Emilia. Opening times for the museums vary through the year, and each publishes its current hours on its own website.

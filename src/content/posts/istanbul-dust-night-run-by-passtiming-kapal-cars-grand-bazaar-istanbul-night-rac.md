@@ -34,12 +34,13 @@ faq:
   - q: Is the Grand Bazaar open on race day?
     a: The Grand Bazaar traditionally closes on Sundays, and December 20, 2026 is a Sunday. Expect the gates and shutters to be down, which makes the surrounding streets much quieter than on a weekday.
   - q: What is the weather like for a night run in Istanbul in December?
-    a: It is usually cool and damp, and rain is common. Darkness falls before 5pm. Runners typically wear layers, bring a dry top for afterwards and choose shoes with grip for wet cobbles and tram rails.
+    a: It is usually cool and damp, and rain is common. Darkness falls soon after 6pm. Runners typically wear layers, bring a dry top for afterwards and choose shoes with grip for wet cobbles and tram rails.
   - q: What is there to do nearby after the race?
     a: Divanyolu has kebab shops and lokantas for a post-race meal, and salep is the classic warm drink in winter. Hagia Sophia, the Blue Mosque, Çemberlitaş Hamamı and Süleymaniye Mosque are all within walking distance.
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2027-01-03'
 ---
 
 ## Running past a 1,700-year-old column
@@ -68,7 +69,7 @@ The bazaar itself dates from the 1450s and 1460s, under Mehmed II. It grew into 
 
 ## December after dark on the historic peninsula
 
-Istanbul in late December is cool and damp, and rain is common. The sun sets before 5pm, so a night race here runs entirely under streetlights and shop lamps. Wet stone takes on an orange sheen under the lights.
+Istanbul in late December is cool and damp, and rain is common. The sun sets at about 5:40pm, so a night race here runs entirely under streetlights and shop lamps. Wet stone takes on an orange sheen under the lights.
 
 Runners at winter night races usually dress in layers they can shed at the start. They bring a dry top for afterwards and wear shoes with some grip, because polished cobbles and tram rails get slippery when wet. Divanyolu is a slight ridge road, and the side streets drop steeply away from it. Expect short climbs rather than a flat course.
 

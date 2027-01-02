@@ -30,12 +30,12 @@ gallery: []
 tags:
   - goyang
   - event
-quickAnswer: Bruno Mars Live in Korea is a six-night run at Goyang Stadium in Goyang's Ilsan district, on May 21, 22, 25, 26, 29 and 30, 2027. These are his first Korea shows in about four years. Tickets and the tour schedule are published on brunomars.com/tour.
+quickAnswer: Bruno Mars Live in Korea is a six-night run at Goyang Stadium in Goyang's Ilsan district, on May 21, 22, 25, 26, 29 and 30, 2027. These are his first Korea shows in about four years. Tickets are sold through NOL Ticket only, shows start at 7:45pm and the minimum age is 7. The tour schedule is on brunomars.com/tour.
 faq:
   - q: What are the dates of Bruno Mars Live in Korea?
     a: The Goyang dates are May 21, 22, 25, 26, 29 and 30, 2027. All six nights are at Goyang Stadium in Gyeonggi Province.
   - q: Where are tickets for the Goyang concerts sold?
-    a: Ticket links and the tour schedule are published on brunomars.com/tour, the artist's official tour page. Prices and seating plans appear on the ticket pages linked from there.
+    a: NOL Ticket is the only seller for the Goyang nights, and entry is from age 7. Each show starts at 7:45pm. The tour schedule is on brunomars.com/tour, the artist's official tour page.
   - q: How do people get to Goyang Stadium from Seoul?
     a: Most concertgoers take Seoul Subway Line 3 to Daehwa Station, the end of the line in Ilsan. The stadium and the promoter publish the walking route and any extra transport for show nights.
   - q: Where do concertgoers usually stay?
@@ -44,6 +44,7 @@ faq:
     a: The stadium is open-air. Late-May evenings in Goyang are usually around 15–20°C (59–68°F), with a chance of spring showers, so fans typically bring a light layer and something for the rain.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-03'
 ---
 
 ## Six nights in Ilsan

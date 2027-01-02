@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: astana-the-shoreditch
-srcHash: '5103f1fe4d77'
+srcHash: 'be810fbbaee6'
 title: 'The Shoreditch: dónde comer en Astaná (4.6★)'
 description: En Qabanbay Batyr Ave 7, en la orilla izquierda de Astaná, The Shoreditch es un restaurante bien valorado y de precios algo elevados. Abre todos los días desde el mediodía hasta la 1am y, los viernes y sábados, hasta las 3am.
 quickAnswer: En Qabanbay Batyr Ave 7, en la orilla izquierda de Astaná, The Shoreditch es un restaurante bien valorado y de precios algo elevados. Abre todos los días desde el mediodía y cierra a la 1am, salvo los viernes y sábados, cuando sigue abierto hasta las 3am. Los fines de semana hay más calma entre las 12pm y la 1pm y, de nuevo, entre las 9pm y las 11pm. Si busca una mesa tranquila, reserve en alguna de esas franjas.
@@ -35,7 +35,7 @@ La cocina abre todos los días a mediodía, de modo que el restaurante sirve tan
 
 Los fines de semana, las franjas más tranquilas son de 12pm a 1pm y de 9pm a 11pm. La de la noche es la más atractiva: permite cenar con calma en un comedor sosegado antes de que, viernes y sábados, llegue el público que se queda pasada la medianoche.
 
-Los inviernos en Astaná son largos y duros. Un restaurante que no cierra sus puertas hasta las 3am los fines de semana es justo el tipo de lugar donde los vecinos alargan la noche a cubierto. En verano, en cambio, el sol se pone tarde, y una mesa reservada a las 9pm puede empezar todavía con luz de día.
+Los inviernos en Astaná son largos y duros. Un restaurante que no cierra sus puertas hasta las 3am los fines de semana es justo el tipo de lugar donde los vecinos alargan la noche a cubierto. En pleno verano, en cambio, el sol se pone hacia las 8:30pm, y una mesa reservada a las 8pm puede empezar todavía con luz de día.
 
 ## Pago, propinas y pedidos
 

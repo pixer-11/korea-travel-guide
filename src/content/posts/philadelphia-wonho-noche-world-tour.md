@@ -31,12 +31,12 @@ gallery:
 tags:
   - philadelphia
   - event
-quickAnswer: The Wonho NOCHE World Tour plays Philadelphia on January 27, 2027, a Wednesday night, as one stop on the singer's multi-city North American run through January 2027. The venue, door time and seat map sit on the ticket listing for the Philadelphia date, and fans heading in usually plan around a cold January evening and SEPTA's subway lines.
+quickAnswer: The Wonho NOCHE World Tour plays Philadelphia on January 27, 2027, a Wednesday night, as one stop on the singer's multi-city North American run through January 2027. The venue is Brooklyn Bowl Philadelphia in Fishtown, and fans heading in usually plan around a cold January evening and SEPTA's subway lines.
 faq:
   - q: When is the Wonho NOCHE World Tour in Philadelphia?
     a: It takes place on Wednesday, January 27, 2027. Philadelphia is one stop on a multi-city North American run that continues through January 2027.
-  - q: Where do I find the venue and door times?
-    a: They are on the ticket listing for the Philadelphia date, together with the seating map.
+  - q: Where is the show, and what time is it?
+    a: The venue is Brooklyn Bowl Philadelphia, 1009 Canal Street in Fishtown, and Live Nation lists the show for 8pm.
   - q: How do people get to concerts in Philadelphia?
     a: Most fans take SEPTA. The Broad Street Line (signed as the B) runs to the South Philadelphia Sports Complex (NRG Station) and along North Broad Street, and the Market-Frankford Line (the L) crosses Center City to Fishtown. Out-of-town fans arriving by train come into 30th Street Station.
   - q: What should I expect from the weather?
@@ -49,7 +49,7 @@ eventVerifiedOn: '2026-12-30'
 eventOrganizer:
   name: Live Nation
   url: https://www.livenation.com/event/vv17FZ_4GkHLdzBq/wonho-2027-world-tour-noche
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-03'
 eventOffers:
   url: https://www.livenation.com/artist/K8vZ917Qnif/wonho-events
 ---
@@ -62,7 +62,7 @@ Wonho is the South Korean singer who first became famous as a member of MONSTA X
 
 ## Seats, tickets and where the details live
 
-The Philadelphia stop's venue, door time and seating chart all appear on its ticket listing.
+The Philadelphia show is at Brooklyn Bowl Philadelphia in Fishtown, and Live Nation lists it for 8pm.
 
 K-pop solo tours in the US usually sell a few tiers:
 
@@ -74,7 +74,7 @@ Prices are shown on the official ticket listing. Resale prices for weeknight K-p
 
 ## Lightsticks, chants and the merch line
 
-A K-pop crowd follows its own routine. Wonho's fandom is called **Wenee**. At his shows, most of the floor holds his official lightstick, and the arena turns into one wash of colour when the lights go down.
+A K-pop crowd follows its own routine. Wonho's fandom is called **Wenee**. At his shows, most of the floor holds his official lightstick, and the room turns into one wash of colour when the lights go down.
 
 - **Fan chants:** fans learn the call-and-response chants for the main songs in advance, and the crowd shouts the member's name in rhythm between lines.
 - **Merch:** the official merch stand usually opens hours before doors. The queue for it often grows longer than the entry line.

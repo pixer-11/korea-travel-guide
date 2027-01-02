@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: abu-dhabi-diljit-dosanjh-new-year-s-eve-concert
-srcHash: 'ea2a785b2ceb'
+srcHash: 'bf2fff638212'
 title: 'Diljit Dosanjh en directo: fechas, entradas y recinto (Abu Dabi)'
 description: El concierto de Nochevieja de Diljit Dosanjh en Abu Dabi se ha aplazado. La nueva fecha es el sábado 27 de noviembre de 2027, en Etihad Live, en la isla de Yas.
 quickAnswer: El concierto de Diljit Dosanjh en Abu Dabi es el sábado 27 de noviembre de 2027, en Etihad Live, en la isla de Yas (Yas Island). Estaba previsto para el 31 de diciembre de 2026, pero el promotor, Live Nation Middle East, lo aplazó a mediados de diciembre. Las entradas ya compradas siguen siendo válidas para la nueva fecha.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cómo se llega a la isla de Yas desde Dubái?
     a: En coche, por la E11 o la E311, se tarda aproximadamente una hora o algo más. Los taxis, Uber y Careem cubren el trayecto, aunque la noche del concierto el tráfico vespertino hacia la isla alarga el viaje.
   - q: ¿Qué ocurre con las entradas compradas para el 31 de diciembre?
-    a: Siguen siendo válidas. Según el promotor, pasan automáticamente a la nueva fecha y los compradores las recibirán cuando se acerque el concierto. Para obtener un reembolso, el promotor pidió a los compradores que se dirigieran a la plataforma donde adquirieron la entrada antes del 23 de diciembre de 2026, y advierte que no puede garantizar las solicitudes posteriores.
+    a: Siguen siendo válidas. Según el promotor, pasan automáticamente a la nueva fecha y los compradores las recibirán cuando se acerque el concierto. Para obtener un reembolso, el promotor dio a los compradores 10 días desde el anuncio del aplazamiento para dirigirse a la plataforma donde adquirieron la entrada.
   - q: ¿Cuál es la edad mínima para consumir alcohol en el concierto?
     a: En Abu Dabi, la edad legal para consumir alcohol es de 21 años. En los bares con licencia de los recintos se pide la identificación.
 ---
@@ -40,13 +40,13 @@ En esta misma zona se encuentran Ferrari World, Warner Bros. World y Yas Waterwo
 
 Etihad Live es un recinto de la isla de Yas destinado exclusivamente a espectáculos en directo. No debe confundirse con el Etihad Arena, situado en Yas Bay, una confusión frecuente al pedir un taxi. Las entradas se venden a través de los canales oficiales del recinto y del promotor del concierto. Allí, y no en esta guía, figuran los tipos de entrada, el horario de apertura de puertas y los precios.
 
-Las entradas adquiridas para la fecha original siguen siendo válidas. Según el promotor, pasan automáticamente al 27 de noviembre de 2027 y los compradores las recibirán cuando se acerque el concierto. Las solicitudes de reembolso se dirigen a la plataforma donde se compró la entrada. El promotor pidió que se presentaran antes del 23 de diciembre de 2026 y advierte que, pasada esa fecha, no puede garantizarse el reembolso.
+Las entradas adquiridas para la fecha original siguen siendo válidas. Según el promotor, pasan automáticamente al 27 de noviembre de 2027 y los compradores las recibirán cuando se acerque el concierto. Las solicitudes de reembolso se dirigen a la plataforma donde se compró la entrada. El promotor dio 10 días desde el anuncio para presentarlas.
 
 Las entradas de reventa ofrecidas fuera de los canales oficiales conllevan el riesgo habitual de códigos de barras duplicados o no válidos. Si una entrada todavía indica el 31 de diciembre, conviene mirarla con detenimiento, ya que solo la plataforma de venta puede confirmar que se ha trasladado a la nueva fecha. Para que el acceso sea fluido, los asistentes deben tener a mano la confirmación de su entrada en el formato que emita el canal oficial.
 
 ## Cómo es la noche en Abu Dabi
 
-A finales de noviembre se está a gusto al aire libre en Abu Dabi: los días son cálidos y las noches, templadas. Lo habitual es que el público llegue con una hora o más de antelación a la apertura de puertas, para pasar el control de seguridad y ocupar su sector antes de que salga el telonero. En los conciertos de los Emiratos suelen prohibirse los bolsos grandes, la comida del exterior y las cámaras profesionales.
+A finales de noviembre se está a gusto al aire libre en Abu Dabi: los días son cálidos y las noches, templadas. Lo habitual es que el público llegue con una hora o más de antelación a la apertura de puertas, para pasar el control de seguridad y ocupar su sector antes de que salga el telonero. En los conciertos de los Emiratos suelen prohibirse los bolsos grandes, la comida del exterior y las cámaras profesionales. El promotor fija una edad mínima de 5 años para la zona general trasera y de 12 para la zona delantera y el Golden Circle, y los menores de 5 a 15 años van con un tutor de 21 años o más.
 
 - **Vestimenta:** lo normal es un estilo informal pero arreglado. Muchos seguidores visten trajes tradicionales punyabíes, y una prenda ligera de abrigo resulta útil por el aire acondicionado del recinto.
 - **Alcohol:** en Abu Dabi, la edad legal para consumir alcohol es de 21 años. En los bares con licencia del recinto se pide la identificación, y la embriaguez en público constituye un delito.

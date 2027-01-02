@@ -51,7 +51,7 @@ En la mayoría de las salas la señalización es bilingüe, en indonesio e ingl�
 
 El museo permanece cerrado todos los lunes, así que conviene no incluir ese día en el itinerario por Yakarta. De martes a jueves abre de 8h a 18h; los viernes, sábados y domingos amplía el horario hasta las 20h.
 
-La afluencia de visitantes aumenta a lo largo del día. Los fines de semana, el tramo de mayor concurrencia va de 11h a 19h, cuando el patio se llena de grupos turísticos y familias.
+La afluencia de visitantes aumenta a lo largo del día. Los fines de semana suele haber más gente que entre semana, y el patio se llena de grupos turísticos y familias.
 
 Si la visita es en fin de semana, conviene llegar justo a la apertura: la franja de 8h a 9h es notablemente más tranquila. Entre semana, conviene ir también por la mañana, antes de que la afluencia aumente hacia la tarde.
 

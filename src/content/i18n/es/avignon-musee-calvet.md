@@ -40,7 +40,7 @@ Conviene reservar entre 90 minutos y dos horas si se quiere recorrer todo el edi
 
 El ayuntamiento ha dispuesto el cierre del museo desde el lunes 4 de enero de 2027 para reparar filtraciones de agua, y no se ha anunciado fecha de reapertura, así que conviene informarse antes de contar con él. Cuando está abierto, el lunes es su día de cierre, así que conviene no incluirlo ese día en el itinerario junto con otros museos de Aviñón, muchos de los cuales comparten ese cierre semanal. El resto de la semana cierra a las 18:00 y abre a las 10:00, o a las 11:00 de lunes a viernes entre noviembre y marzo.
 
-Los fines de semana, entre las 11:00 y las 17:00, es cuando más gente hay, sobre todo excursionistas de un día que lo combinan con el Palais des Papes o el Pont d'Avignon. Si es posible, conviene ir un martes o miércoles por la mañana, justo a la apertura.
+Las tardes de fin de semana suelen ser el momento con más gente, sobre todo excursionistas de un día que lo combinan con el Palais des Papes o el Pont d'Avignon. Si es posible, conviene ir un martes o miércoles por la mañana, justo a la apertura.
 
 Como este museo pasa bastante desapercibido para la mayoría de los visitantes en comparación con los grandes atractivos de Aviñón, incluso un sábado por la tarde rara vez se siente concurrido, a diferencia de lo que ocurre en el Palais des Papes. Aquí no hace falta pelear por hueco frente a los cuadros.
 

@@ -42,6 +42,7 @@ faq:
     a: The Yas Bay waterfront next to the arena has restaurants and cafés. Yas Marina Circuit, Yas Mall, Ferrari World Abu Dhabi and Warner Bros. World Abu Dhabi are all a short drive away on Yas Island.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-03'
 ---
 
 ## A vampire story on the Yas Bay waterfront
@@ -74,14 +75,14 @@ After the encore, ride-hail demand jumps. Many fans walk to the restaurants alon
 
 ## Inside the arena with ENGENE
 
-A K-pop arena show has its own rules. They aren't written on the ticket. Etihad Arena is fully enclosed and air-conditioned, so the April heat outside never reaches the seats. Fans who arrive in light clothing often carry a layer for the cooler hall.
+Etihad Arena's event page sets the entry rules: doors open two hours before the show, there is no readmission, and bags over 30 x 30 x 15 cm are not permitted, with no cloakroom. Under-16s need an adult aged 21 or over, and floor standing is for ages 12 and up. Etihad Arena is fully enclosed and air-conditioned, so the April heat outside never reaches the seats. Fans who arrive in light clothing often carry a layer for the cooler hall.
 
 This is how the night usually goes:
 
 - **Lightsticks:** the official ENHYPEN lightstick is the standard accessory. A sea of them glowing in unison is part of the show.
 - **Fanchants:** ENGENE shout members' names and set lines at fixed points in many songs. Fans learn them from the chant guides the fandom shares online before tour dates.
 - **Merch lines:** official merchandise booths draw queues hours before doors at most ENHYPEN stops, and popular items can run out.
-- **Payment:** cards and phone payments are accepted almost everywhere in the UAE, including at venue counters.
+- **Payment:** Etihad Arena accepts contactless payments only.
 
 Respect for local norms carries over to the arena. The UAE expects reasonably modest dress in public spaces. Most fans arrive in tour shirts and casual clothes, which fit easily within that. Filming rules vary by show, and the arena's site carries its entry guidelines.
 

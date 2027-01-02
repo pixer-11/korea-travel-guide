@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: labuan-bajo-pondok-pohon-tanjung-bunga
-srcHash: '1b16550ce3ce'
+srcHash: '75a96af492bf'
 title: 'Pondok Pohon Tanjung Bunga: Guía de viaje de Labuan Bajo'
 description: Pondok Pohon Tanjung Bunga es un mirador en la ladera y un sencillo punto de descanso en el cabo de Tanjung Bunga, a las afueras de Labuan Bajo, ideal para visitar a última hora de la tarde y ver la puesta de sol sobre el puerto y las islas cercanas.
 quickAnswer: En la ladera del cabo de Tanjung Bunga, justo a las afueras de la ciudad de Labuan Bajo, se encuentra Pondok Pohon Tanjung Bunga, un mirador sencillo que funciona también como punto de descanso. Conviene visitarlo al final de la tarde, cuando el sol se pone sobre el puerto y las islas cercanas. Se llega en un corto trayecto en moto o coche desde la ciudad (unos 10-15 minutos), y aunque cuenta con una sólida calificación de 4.8 sobre 185 reseñas, sigue siendo un lugar poco conocido si se compara con las grandes atracciones de Labuan Bajo. Conviene reservar entre 45 y 90 minutos, llevar efectivo por si hay algún warung con snacks, y combinar la visita con un recorrido más amplio por la carretera costera de Tanjung Bunga.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Hay que pagar entrada?
     a: No existe un precio de entrada oficial ampliamente publicado; funciona más como un mirador informal que como una atracción gestionada, así que conviene llevar algo de efectivo por si hay una pequeña recolección de donaciones o algún puesto de snacks cercano.
   - q: ¿Cuál es el mejor momento del día para visitarlo?
-    a: Conviene llegar unos 90 minutos antes de la puesta de sol (que suele darse entre las 5:30 y las 6:15 p. m. durante todo el año, debido a la ubicación ecuatorial de Flores) para disfrutar de la mejor luz sobre la bahía y las islas. Es mejor evitar el mediodía, cuando hay poca sombra y la neblina puede difuminar la vista.
+    a: Conviene llegar unos 90 minutos antes de la puesta de sol (que suele darse entre las 5:45 y las 6:30 p. m. durante todo el año, debido a la ubicación ecuatorial de Flores) para disfrutar de la mejor luz sobre la bahía y las islas. Es mejor evitar el mediodía, cuando hay poca sombra y la neblina puede difuminar la vista.
   - q: ¿Cuánto tiempo conviene planear para la visita?
     a: La mayoría de los visitantes pasa entre 45 y 90 minutos allí, tiempo suficiente para disfrutar de la puesta de sol y tomar fotos antes de regresar antes de que caiga la noche por completo.
   - q: ¿Vale la pena combinarlo con otras paradas cercanas?
@@ -44,7 +44,7 @@ Conviene reservar entre 45 y 90 minutos: tiempo suficiente para subir caminando,
 
 ## Cuándo ir
 
-El mejor momento es al final de la tarde, unos 90 minutos antes de la puesta de sol, lo que da tiempo suficiente para instalarse antes de que el cielo empiece a cambiar de color. Como Flores está cerca del ecuador, la hora de la puesta de sol se mantiene bastante constante durante todo el año (por lo general entre las 5:30 y las 6:15 p. m.), aunque conviene confirmar la hora local antes de salir.
+El mejor momento es al final de la tarde, unos 90 minutos antes de la puesta de sol, lo que da tiempo suficiente para instalarse antes de que el cielo empiece a cambiar de color. Como Flores está cerca del ecuador, la hora de la puesta de sol se mantiene bastante constante durante todo el año (por lo general entre las 5:45 y las 6:30 p. m.), aunque conviene confirmar la hora local antes de salir.
 
 La temporada seca (de abril a octubre) ofrece cielos más despejados y menor probabilidad de que la lluvia arruine la vista; la temporada de lluvias (de noviembre a marzo) puede traer formaciones de nubes espectaculares, pero también aguaceros repentinos.
 

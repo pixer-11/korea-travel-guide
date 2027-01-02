@@ -45,6 +45,7 @@ draft: false
 eventOrganizer:
   name: Park Live World
   url: https://parklive.world/show/mars-tbilisi
+updatedDate: '2027-01-03'
 ---
 
 ## Two albums, one night
@@ -59,7 +60,7 @@ The Tbilisi date is May 27, 2027. The venue is Rustavi International Motorpark. 
 
 Rustavi International Motorpark is Georgia's main motorsport circuit. It sits on flat, dry ground at the edge of Rustavi, an industrial city southeast of the capital. The circuit was first built in the Soviet era and now hosts touring-car and drift events.
 
-For a concert, the open paddock and main straight give space for a large standing crowd. There is little natural shade. Late May in eastern Georgia is usually warm by day and cooler after dark, and the sun sets after 8:30pm. Fans typically carry a light layer for the walk out.
+For a concert, the open paddock and main straight give space for a large standing crowd. There is little natural shade. Late May in eastern Georgia is usually warm by day and cooler after dark, and the sun sets at about 8:20pm. Fans typically carry a light layer for the walk out.
 
 ## Getting out to Rustavi and back
 
