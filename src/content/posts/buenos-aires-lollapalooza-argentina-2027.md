@@ -44,7 +44,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## Grass, grandstands and a racing oval
 
 Horses usually run on this ground. The Hipódromo de San Isidro is a thoroughbred racecourse, and for three days in March its long grass oval and open infield become festival ground. Stages sit far apart across flat turf, so you can watch the sun drop behind one stage while bass carries over from another.
@@ -55,7 +54,7 @@ The racecourse's grandstands are still standing around the edge of the site. Exp
 
 The dates are March 12–14, 2027, and the venue for all three days is the Hipódromo de San Isidro. That puts the festival at the end of the southern-hemisphere summer, when Buenos Aires is still warm and humid and an afternoon thunderstorm is always possible.
 
-The previous edition shows the scale. The 2026 lineup had Tyler, the Creator, Lorde, Chappell Roan and Sabrina Carpenter among its headliners. That mix of global pop, rap and alternative acts is typical of Lollapalooza's South American editions, and Argentine and Latin American artists usually fill much of the bill below the top line.
+The previous edition shows the scale. The 2026 lineup drew a mix of major international headliners alongside a wide supporting bill. That mix of global pop, rap and alternative acts is typical of Lollapalooza's South American editions, and Argentine and Latin American artists usually fill much of the bill below the top line.
 
 ## Tickets, the lineup and stage times
 

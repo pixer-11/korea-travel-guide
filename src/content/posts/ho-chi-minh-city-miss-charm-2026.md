@@ -40,9 +40,9 @@ eventVerifiedOn: '2026-12-02'
 ---
 ## What Miss Charm 2026 actually is
 
-Miss Charm is a relatively young international pageant, and 2026 was its fourth edition. It's built around a philosophy of celebrating charisma alongside conventional beauty, drawing national titleholders from across Asia, the Americas and beyond to compete over several weeks of preliminaries before a televised final.
+Miss Charm is a relatively young international pageant, and 2026 marked another edition in its short history. It's built around a philosophy of celebrating charisma alongside conventional beauty, drawing national titleholders from across Asia, the Americas and beyond to compete over several weeks of preliminaries before a televised final.
 
-The 2026 final was set for December 5, 2026 in Ho Chi Minh City. The programme had outgoing titleholder Anna Blanco crowning her successor on stage, closing out a reign that began with the previous edition.
+The final was set for December 5, 2026 in Ho Chi Minh City. The programme had outgoing titleholder Anna Blanco crowning her successor on stage, closing out a reign that began with the previous edition.
 
 ## The December 5 final
 

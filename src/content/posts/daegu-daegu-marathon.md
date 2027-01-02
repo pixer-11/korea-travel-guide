@@ -41,7 +41,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-12-31'
 ---
-
 ## February 28, 2027, at 8:00 a.m.
 
 The start is on a Sunday morning in late winter. The date for the 2027 Daegu Marathon is February 28, 2027, and the gun time is 8:00 a.m. Start and finish are in the same place: Gukchae-bosang Memorial Park, in the middle of the old city.
@@ -77,7 +76,7 @@ Late February in Daegu means cold mornings, often near freezing at the 8:00 a.m.
 - **Breakfast at the convenience store:** samgak gimbap (triangle rice balls) and bananas from a GS25 or CU near the hotel.
 - **Arrival time:** most runners reach the park well before 8:00 a.m. to leave time for bag drop and the toilet queues.
 
-Korean race crowds are orderly. Corrals are organised by category and expected finish time, and people stay in their assigned block. Spectators gather along the downtown sections and shout "**Hwaiting!**" (화이팅), the all-purpose Korean cheer. Answering with a wave goes down well.
+Korean race crowds are orderly. Corrals are organised by category and expected finish time, and people stay in their assigned block. Spectators gather along the downtown sections and shout "**Fighting!**", the all-purpose Korean cheer. Answering with a wave goes down well.
 
 Card and mobile payment work almost everywhere in central Daegu, including cafés and convenience stores. Supporters who carry a transit card such as T-money can tap straight through the Metro gates.
 

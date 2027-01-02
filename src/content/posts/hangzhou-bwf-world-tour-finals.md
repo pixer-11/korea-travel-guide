@@ -39,7 +39,6 @@ aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-02'
 ---
-
 ## Five days, five draws, no easy rounds
 
 This is the tournament where nobody plays to warm up. Only the top eight in each discipline qualify, based on the season's World Tour standings. Every match, from the first session, is between players who spent the year at the top.
@@ -56,7 +55,7 @@ The format differs from a normal knockout. Each discipline splits into two group
 
 ## The arena on the Qiantang's south bank
 
-Hangzhou staged the 2023, 2024 and 2025 editions at the Hangzhou Olympic Sports Center Gymnasium. It sits in Binjiang district, beside the petal-shaped main stadium locals call the "Big Lotus", which was built for the 2022 Asian Games (held in 2023). The BWF names the 2026 venue on its official event page.
+Hangzhou staged the 2023, 2024 and 2025 editions at the Hangzhou Olympic Sports Center Gymnasium. It sits in Binjiang district, beside the petal-shaped main stadium locals call the "Big Lotus", which was built for the 2022 Asian Games. The venue for future editions is announced closer to each tournament.
 
 Olympic Sports Center Station, where Metro Lines 6 and 7 meet, is a short walk from the complex. Many visitors stay across the river around Qianjiang New Town or near West Lake. From West Lake, the ride takes roughly 40 minutes by metro or taxi.
 

@@ -43,7 +43,7 @@ draft: false
 
 Cricket gets cut down to its fastest form here. Hong Kong Sixes puts six players on each side and gives each innings only a few overs, so a full match takes about as long as a lunch break. Hitting big is the whole point, and teams pick their squads with that in mind.
 
-The 2026 tournament was the 22nd edition, set for **October 30 to November 1, 2026**. The format put twelve national teams into a round-robin stage first, followed by knockout rounds.
+The 2026 tournament is set for **October 30 to November 1, 2026**. The format put twelve national teams into a round-robin stage first, followed by knockout rounds.
 
 The event began in 1992 and became one of the best-known short-format fixtures on the international calendar. It stopped after 2017 and returned in 2024, with a new home in Kowloon.
 

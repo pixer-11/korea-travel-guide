@@ -44,7 +44,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2027-01-03'
 ---
-
 ## A vampire story on the Yas Bay waterfront
 
 ENHYPEN's storyline has always had fangs. Since their debut through the survival show I-LAND, the group's albums have built a gothic, vampire-tinged mythology. Fans trace it from song to song, and the 'Blood Saga' tour borrows its name from that story.
@@ -59,7 +58,7 @@ The facts are short and fixed:
 - **Venue:** Etihad Arena, Yas Bay, Yas Island, Abu Dhabi
 - **Tickets and schedule:** published on etihadarena.ae, the arena's official site
 
-Seat maps, categories and door times all sit on etihadarena.ae. The arena's ticket page is the only reliable source for ticket prices. Resale listings outside the official channel are a known risk at K-pop shows, so most fans stick to the arena's own sales.
+Seat maps, categories and door times all sit on etihadarena.ae. For ticket prices, the arena's own page is the one to check. Resale listings outside the official channel are a known risk at K-pop shows, so most fans stick to the arena's own sales.
 
 ## Getting to Etihad Arena
 

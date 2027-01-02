@@ -43,12 +43,11 @@ updatedDate: '2026-12-24'
 eventOffers:
   url: https://thumpn.com/event/NDYGDK/arijit-singh-india-tour-ahmedabad
 ---
-
 ## Opening night in Motera
 
 Ahmedabad comes first on the Arijit Singh India Tour 2027. The show is on Sunday, January 24, 2027, from 6 pm at Narendra Modi Stadium. Jaipur is next on February 7, and the last listed date is Hyderabad on May 15.
 
-The concert was first announced for January 9. The organisers moved it because that date clashed with the Vibrant Gujarat summit. Older posts and posters still show the first date.
+The concert was first announced for January 9. The organisers moved it because that date clashed with the Gujarat summit. Older posts and posters still show the first date.
 
 An opening night has its own feel. The crowd is hearing the show for the first time, so nobody in the stands knows what comes next. Arijit Singh made his name on film songs like "Tum Hi Ho", "Channa Mereya", "Agar Tum Saath Ho" and "Kesariya". People come to sing them, and they sing loudly.
 

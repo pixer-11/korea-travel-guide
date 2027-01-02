@@ -114,4 +114,4 @@ Wear comfortable shoes for the tactile garden path, and don't rush the Braille g
 
 ## Nearby
 
-Beyond the planetarium next door, you're a short ride from Bhubaneswar's temple cluster around Bindusagar Lake, Lingaraj Temple and Mukteshwar Temple both make sense as a same-day pairing, giving you an ancient-and-scientific contrast within a single Bhubaneswar day out.
+Beyond the planetarium next door, you're a short ride from Bhubaneswar's temple cluster around Bindusagar Lake, where Lingaraj Temple and Mukteshwar Temple make an easy same-day pairing, giving you an ancient-and-scientific contrast within a single Bhubaneswar day out.

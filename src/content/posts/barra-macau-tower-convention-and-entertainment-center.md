@@ -109,6 +109,6 @@ A few practical habits help:
 - **Booking the bungy:** AJ Hackett sells slots ahead online, and weekend afternoons fill up. Book rather than turning up hoping for a space. For the bungy, Skywalk or Tower Climb, bring your booking confirmation and valid ID to the counter and sign a waiver. Under-18s need permission from a parent or legal guardian.
 - **Paying:** the counters take cards. Macau patacas and Hong Kong dollars are both accepted across the city, but change usually comes back in patacas.
 - **Restaurant tickets:** a meal at 360 Café normally includes access to the observation level, so if you plan to eat, you don't need a separate deck ticket. Confirm this when you reserve.
-- **Asking directions:** the Cantonese name is 澳門旅遊塔 (Ou Mun Lui Yau Tap). Show it to a driver if your pronunciation fails.
+- **Asking directions:** the Cantonese name is 澳門旅遊塔. Show it to a driver if your pronunciation fails.
 
 Afterwards, walk north along the lake to the Nam Van waterfront. From there it's a short taxi ride to Senado Square and the Ruins of St. Paul's.

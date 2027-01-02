@@ -45,9 +45,9 @@ The town is the setting here. Hoi An Ancient Town has been a UNESCO World Herita
 
 ## The 14th night: how the date works
 
-The festival follows the moon, not the Gregorian calendar. It falls on the 14th day of each lunar month, the night before the full moon. It comes round roughly every four weeks, so another one is never far off.
+The festival follows the moon, not the Gregorian calendar. It falls on the 14th day of each lunar month, the night before the full moon. It comes round roughly every four weeks, so the wait between festivals is short.
 
-This edition was set for **October 23, 2026**. Lunar dates can be misread when converted to the Gregorian calendar, and that is a common source of confusion with this festival.
+Each edition falls on a different Gregorian date, since it follows the lunar calendar rather than a fixed day. Lunar dates can be misread when converted to the Gregorian calendar, and that is a common source of confusion with this festival.
 
 A few things to know about the timing:
 

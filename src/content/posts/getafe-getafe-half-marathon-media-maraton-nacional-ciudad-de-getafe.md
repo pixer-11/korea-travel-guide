@@ -39,7 +39,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2027-01-01'
 ---
-
 ## A winter half on Madrid's southern edge
 
 This race belongs to Getafe, not Madrid. The city sits about 13 km south of Puerta del Sol and is its own municipality. It has a university campus, an Airbus plant, a cathedral and a football club in La Liga.
@@ -51,7 +50,7 @@ The half marathon is very much a local institution. The 27th edition carries two
 The basics fit in a few lines:
 
 - **Date:** Sunday, January 31, 2027
-- **Start time:** 10:30am
+- **Start time:** 10:30 am
 - **Distance:** 21.097 km, the official half-marathon distance
 - **Edition:** the 27th
 - **Start:** Avenida Juan de Borbón

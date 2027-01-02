@@ -44,13 +44,13 @@ draft: false
 ---
 ## Seven voices, one arena floor
 
-XG was set to play TD Coliseum on November 12, 2026. This is the group that broke out in 2022 with "Tippy Toes" and built a global fanbase on hard choreography and English-language hip-hop and R&B. Its seven members are Jurin, Chisa, Hinata, Harvey, Juria, Maya and Cocona.
+XG was set to play TD Coliseum on November 12, 2026. This is the group that built a global fanbase on hard choreography and English-language hip-hop and R&B. Its seven members are Jurin, Chisa, Hinata, Harvey, Juria, Maya and Cocona.
 
 They are Japanese, trained in a K-pop style system, and they rap as much as they sing. Fans call themselves ALPHAZ. An XG crowd typically knows every formation change in "Left Right" and "Shooting Star" and treats the dance breaks as the main event.
 
 ## The building on York Boulevard
 
-TD Coliseum is the new name for the arena long known as Copps Coliseum, later FirstOntario Centre. It sits at the corner of York Boulevard and Bay Street North in downtown Hamilton. Oak View Group led a major renovation that rebuilt the bowl, concourses and hospitality spaces, and the arena reopened under the TD name in late 2025.
+TD Coliseum is the new name for the arena long known as Copps Coliseum, later FirstOntario Centre. It sits at the corner of York Boulevard and Bay Street North in downtown Hamilton. Oak View Group led a major renovation that rebuilt the bowl, concourses and hospitality spaces, and the arena now carries the TD name.
 
 The arena connects to the Jackson Square shopping complex next door. FirstOntario Concert Hall stands a short walk away on Main Street West. That cluster makes the block the city's main entertainment district on show nights.
 

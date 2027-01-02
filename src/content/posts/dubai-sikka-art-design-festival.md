@@ -45,7 +45,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-12-24'
 ---
-
 ## Lanes first, galleries second
 
 *Sikka* is the Emirati word for a narrow lane. The festival takes its name from those lanes. In Al Fahidi they run between low houses of coral stone and gypsum, topped by square wind towers that once pulled the breeze down into the rooms below.
@@ -96,6 +95,6 @@ A few habits make the lanes easier for everyone:
 
 ## Around the festival grounds
 
-The festival sits beside some of the oldest sights in the city. In Al Fahidi, the Arabian Tea House serves Emirati breakfast and karak in a shaded courtyard. The Coffee Museum is a few lanes away, and the Sheikh Mohammed Centre for Cultural Understanding runs cultural meals and talks about Emirati customs.
+The festival sits beside some of the oldest sights in the city. In Al Fahidi, the Arabian Tea House offers a shaded courtyard for a break from walking. The Coffee Museum is a few lanes away, and the Sheikh Mohammed Centre for Cultural Understanding runs cultural meals and talks about Emirati customs.
 
 At the Shindagha end, the Al Shindagha Museum tells the story of the Creek and the families who built Dubai along it. An abra ride across the water brings you to the Spice Souk and Gold Souk in Deira. The crossing takes only minutes, and the low boats give you a clear view of the old waterfront.

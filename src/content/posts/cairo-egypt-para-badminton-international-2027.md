@@ -40,7 +40,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## Seven days of para badminton in Cairo
 
 The dates are January 18–24, 2027. That covers a full Monday-to-Sunday week, so it includes Egypt's Friday–Saturday weekend.
@@ -52,7 +51,7 @@ The event is a Para Badminton Level 2 tournament on the international para circu
 Para badminton has six sport classes, and most sessions mix them:
 
 - **WH1 and WH2**: wheelchair players. The front of the service court is out of play, so rallies run long and deep.
-- **SL3 and SL4**: standing players with lower-limb impairments. SL3 is played on a half-width court.
+- **SL3 and SL4**: standing players with lower-limb impairments. SL3 singles are played on a narrower court than doubles.
 - **SU5**: standing players with upper-limb impairments.
 - **SH6**: players of short stature.
 

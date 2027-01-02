@@ -65,7 +65,7 @@ Weekend afternoons and evenings usually draw the heaviest crowds at the festival
 
 ## Wine & Dine Month: the festival's long tail
 
-The harbourfront programme was set to end on November 1. Wine & Dine Month extended through November, with participating restaurants across Hong Kong offering set menus, wine pairings and promotional deals tied to the festival branding.
+The harbourfront programme ran through November 1. Wine & Dine Month extended through November, with participating restaurants across Hong Kong offering set menus, wine pairings and promotional deals tied to the festival branding.
 
 The month was meant to give visitors arriving later in November a way into the festival after the harbourfront weekend, through restaurants tagged as part of Wine & Dine Month by the Hong Kong Tourism Board.
 

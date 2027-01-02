@@ -40,10 +40,9 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## An ice rink under a stadium wall
 
-The backdrop is a football stadium. Astana Arena's curved shell and retractable roof rise over the square, and for eight winter weeks the open ground in front of it becomes Wonderland Astana. You get skaters circling a rink, children dragging sledges back up snow slides, and carousels turning at minus-something degrees.
+The backdrop is a football stadium. Astana Arena's curved shell and retractable roof rise over the square, and for eight winter weeks the open ground in front of it becomes Wonderland Astana. You get skaters circling a rink, children dragging sledges back up snow slides, and carousels turning despite the cold.
 
 This is a city-run winter festival. It isn't a commercial theme park, and you can feel that in its scale and its crowd. Families from the surrounding Left Bank districts make up much of it, along with students and visitors in town for the holidays. For a traveller it's an easy way to see how Astana handles a winter that would shut most cities indoors.
 

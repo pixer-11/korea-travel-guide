@@ -66,7 +66,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-12-28'
 ---
-
 ## Why go
 
 You come up out of a side street (via Rizzoli or via Indipendenza, it doesn't matter which), and the space just opens up. No warning, no long approach: one moment you're under a low stone portico, the next you're standing in a rectangle of open sky bigger than a football pitch, with a wall of pink-and-grey brick rising in front of you.
@@ -87,7 +86,7 @@ The piazza sits dead-center in Bologna's historic core, a 15–20 minute walk fr
 
 ## When to go
 
-With over 88,000 reviews and a 4.7 rating, this is Bologna's single most visited spot, so don't expect solitude at midday. Early morning, before the shops and cafés fully open, the square belongs to joggers, pigeons, and delivery bikes, the light rakes low across the brick and the marble on San Petronio's façade glows pink. Weekday evenings after dinner are calm-ish and atmospheric too, with the basilica floodlit and students draped over the church's low steps. On weekends the square stays busy all evening.
+This is Bologna's single most visited spot, so don't expect solitude at midday. Early morning, before the shops and cafés fully open, the square belongs to joggers, pigeons, and delivery bikes, the light rakes low across the brick and the marble on San Petronio's façade glows pink. Weekday evenings after dinner are calm-ish and atmospheric too, with the basilica floodlit and students draped over the church's low steps. On weekends the square stays busy all evening.
 
 Midday through early evening is when tour groups, street performers, and lunch crowds peak, if you're here then, treat it as a pass-through rather than a lingering stop, and come back later.
 
@@ -100,4 +99,3 @@ Cash and card are both fine everywhere. Skip the pushy street vendors selling se
 ## Nearby to pair with your visit
 
 The Archiginnasio (former university, home to the extraordinary Anatomical Theatre) is a two-minute walk south. The Due Torri, Bologna's leaning medieval towers, are a 10-minute walk east down via Rizzoli. Quadrilatero market district, tangled lanes of food stalls and delis, sits just behind Palazzo dei Banchi on the east side of the square. Go hungry.
-

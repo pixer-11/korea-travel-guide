@@ -44,7 +44,6 @@ eventOffers:
   url: https://www.so36.com/produkte/100495-tickets-1verse-2nd-world-tour-so36-berlin-am-26-01-2027
 updatedDate: '2026-12-31'
 ---
-
 ## A Tuesday in January, mid-tour
 
 The Berlin date is January 26, 2027. It falls on a Tuesday, partway through the European leg of 1VERSE's second world tour. That leg also includes Frankfurt and Munich dates in the same window, so fans in Germany have three cities on the ICE network to choose from.
@@ -55,7 +54,7 @@ Late January in Berlin is cold and short on light. The sky is dark by late after
 
 The venue is SO36, Oranienstraße 190, 10999 Berlin, in Kreuzberg, and tickets are sold through its official shop. Doors are at 6pm and the concert is at 7pm.
 
-Berlin has several kinds of venue for international pop acts. There are mid-sized concert halls in Friedrichshain and Kreuzberg, and there is the large arena on the Spree beside the East Side Gallery. Each one has its own entry rules, and its website sets out bag sizes and what can come inside.
+Berlin has several kinds of venue for international pop acts. There are mid-sized concert halls in Friedrichshain and Kreuzberg, and there are larger arenas elsewhere in the city for bigger productions. Each one has its own entry rules, and its website sets out bag sizes and what can come inside.
 
 Fans usually buy through the official ticket partner named by the organiser. Unofficial resale sites are where most concert-ticket problems in Germany start: duplicate barcodes, inflated listings and tickets that never arrive.
 
@@ -77,7 +76,7 @@ Berlin Hauptbahnhof is where to catch fast trains to the other cities on the leg
 
 ## Coats, cups and merch: concert night in a Berlin hall
 
-German venues have a few habits that catch first-time visitors out. Here is what to expect:
+German venues have a few habits that catch first-time visitors out:
 
 - **Garderobe (cloakroom).** In January, most people check their coats rather than carry them through a crowded floor. Fees are paid at the counter, often in cash, and the queue after the show can be long.
 - **Pfand (deposit).** Drinks usually come in reusable cups that carry a deposit. You get it back when you return the cup to the bar, and plenty of fans just leave their cups for collectors.

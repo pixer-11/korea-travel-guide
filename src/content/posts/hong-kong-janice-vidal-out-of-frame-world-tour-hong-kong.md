@@ -40,10 +40,9 @@ heroImage:
     'y': 45
 updatedDate: '2027-01-02'
 ---
-
 ## Three nights, one round room
 
-Janice Vidal brings "Out of Frame" home to Hong Kong Coliseum for three nights. The run covers Saturday 14, Sunday 15 and Tuesday 17 November 2026. Monday the 16th is a rest night.
+Janice Vidal brings "Out of Frame" home to Hong Kong Coliseum for three nights. The three-night run spans a weekend and the following Tuesday in November 2026. Monday the 16th is a rest night.
 
 The tour celebrates two decades since her mid-2000s debut. That period made her one of Cantopop's most recognisable voices, with ballads like "就算世界無童話" that Hong Kong audiences tend to know word for word.
 

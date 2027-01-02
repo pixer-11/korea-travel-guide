@@ -62,7 +62,7 @@ Thursday night is the start of Egypt's Friday–Saturday weekend. The Ring Road 
 
 ## Tickets, tiers and what's known
 
-The promoter sells the tickets and sets the seating tiers. Egyptian arena shows usually split into standing areas near the stage and seated sections further back, with the top category priced well above the rest. The ticket listing showed the prices.
+The promoter sells the tickets and sets the seating tiers. Egyptian arena shows usually split into standing areas near the stage and seated sections further back, with the top category priced well above the rest. Exact prices vary by tier and from one show to the next.
 
 Amr Diab tickets in Egypt sell fast and draw heavy resale activity. Fans who stick to the official seller avoid duplicate or fake e-tickets.
 
@@ -70,7 +70,7 @@ Amr Diab tickets in Egypt sell fast and draw heavy resale activity. Fans who sti
 
 Concerts in Cairo run on a late clock. Headliners rarely come on near the printed start time, so locals tend to have dinner first and drift in during the support acts. Crowds dress smart-casual or better. For many it's a night out with family or friends as much as a gig.
 
-Here's how attendees usually spend the night:
+A few things shape how the night unfolds:
 
 - **ID and phone:** fans carry a national ID or passport along with a fully charged phone holding the e-ticket. Gate security often involves bag checks and separate queues for women and men.
 - **Layers:** December nights in Cairo turn cool, even after a warm afternoon.

@@ -77,7 +77,6 @@ faq:
 aiGenerated: true
 updatedDate: '2026-12-28'
 ---
-
 ## Why go
 
 Jl. Sudirman in Bandung's Astanaanyar district has long been one of the city's densest strips of Chinese-Indonesian street food, and the Sudirman Street Day and Night Market is its most concentrated expression — dozens of stalls under one roof (or awning-covered strip), rated 4.5 from over 17,000 reviews. The draw isn't a single dish but the range: Chinese-Bandung classics like siomay, bakpia, kwetiau goreng, and bakmi sit alongside Sundanese and broader Indonesian street snacks, with halal stalls clearly available among the non-halal ones.
@@ -86,9 +85,7 @@ It's a food court in the loosest sense (closer to a covered night bazaar than a 
 
 ## Getting there
 
-The market sits on Jl. Sudirman No.107 in Karanganyar, Kecamatan Astanaanyar, in the older southwestern part of central Bandung, not far from the Chinatown-adjacent Jl. Pecinan Lama and Pasar Baru trading district. It's roughly a 10–15 minute taxi or ride-hailing (Gojek/Grab) trip from Bandung's main train station, Stasiun Bandung, and a similar distance from the Alun-Alun Bandung square. There's no direct rail or metro link (Bandung doesn't have a subway system), so ride-hailing apps or a metered taxi are the practical options; traffic on Jl.
-
-Sudirman itself can be heavy in early evening, so factor in extra time getting to the door even if the market itself is close.
+The market sits on Jl. Sudirman No.107 in Karanganyar, Kecamatan Astanaanyar, in the older southwestern part of central Bandung, not far from the Chinatown-adjacent Jl. Pecinan Lama and Pasar Baru trading district. It's roughly a 10–15 minute taxi or ride-hailing (Gojek/Grab) trip from Bandung's main train station, Stasiun Bandung, and a similar distance from the Alun-Alun Bandung square. There's no direct rail or metro link (Bandung doesn't have a subway system), so ride-hailing apps or a metered taxi are the practical options; traffic on Jl. Sudirman itself can be heavy in early evening, so factor in extra time getting to the door even if the market itself is close.
 
 ## What to eat
 

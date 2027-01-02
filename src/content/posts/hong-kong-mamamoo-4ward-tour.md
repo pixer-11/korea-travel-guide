@@ -46,7 +46,7 @@ draft: false
 
 MAMAMOO is a group built on vocals. Solar, Moonbyul, Wheein and Hwasa debuted in 2014 under RBW, and they made their name on live harmonies rather than flawless lip-sync. That reputation is why fans travel for their concerts and don't just stream them.
 
-The 4WARD tour was set to bring them to Kai Tak Arena in Hong Kong as part of their 2026 world schedule. The title is a play on four members moving forward together. For many longtime MooMoos, as the fandom calls itself, that idea carries real weight.
+The 4WARD tour brings them to Kai Tak Arena in Hong Kong as part of their 2026 world schedule. The title is a play on four members moving forward together. For many longtime MooMoos, as the fandom calls itself, that idea carries real weight.
 
 ## Kai Tak Arena, explained
 

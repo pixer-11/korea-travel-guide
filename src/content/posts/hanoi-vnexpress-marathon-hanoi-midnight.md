@@ -43,7 +43,7 @@ draft: false
 
 Most marathons start at dawn. This one is a night race.
 
-The VNExpress Marathon Hanoi Midnight is the night edition of the running series organised by VnExpress, one of Vietnam's largest online newspapers. The 2026 race was set for November 29. The format has runners lining up under streetlights in a city better known for its daytime motorbike traffic, on roads closed off for the race.
+The VNExpress Marathon Hanoi Midnight is the night edition of the running series organised by VnExpress, one of Vietnam's largest online newspapers. The 2026 race was set to start on the night of November 29. The format has runners lining up under streetlights in a city better known for its daytime motorbike traffic, on roads closed off for the race.
 
 It draws runners from all over Vietnam and from abroad. For many international entrants it is a reason to see Hanoi at an hour when its streets are unusually empty.
 
@@ -106,4 +106,4 @@ A late-November race leaves good days around it.
 
 Most international runners add two or three days in Hanoi. The Temple of Literature, the Old Quarter's trade streets and West Lake fill the city days easily. Ha Long Bay and Ninh Binh are the classic overnight or day trips for anyone with longer, ideally after the legs have recovered rather than before.
 
-The race is the anchor of such a trip. For 2026 that anchor was the night of November 29, with the following mornings left for eating.
+The race is the anchor of such a trip. For 2026 that anchor was the night of November 29, with the following morning left for eating.

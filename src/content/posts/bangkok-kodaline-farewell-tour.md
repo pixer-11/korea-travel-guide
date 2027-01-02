@@ -61,7 +61,7 @@ EmSphere sits directly beside **Phrom Phong BTS Station** (Sukhumvit Line), conn
 
 ## What to expect inside
 
-UOB Live hosts touring pop, rock, and K-pop-scale acts, with a professional sound and lighting rig sized for a proper arena set rather than a club gig. Bag checks and security screening are standard at Bangkok's larger venues, and concertgoers commonly turn up 45 minutes to an hour before doors.
+UOB Live hosts touring pop, rock, and K-pop-scale acts, with a professional sound and lighting rig sized for a proper arena set rather than a club gig. Bag checks and security screening are standard at Bangkok's larger venues, and concertgoers commonly turn up 45 minutes to an hour before showtime.
 
 Merchandise stands and simple food/drink kiosks are typical for this size of venue, though not a full meal, EmQuartier and EmSphere have plenty of restaurants and food courts beforehand.
 

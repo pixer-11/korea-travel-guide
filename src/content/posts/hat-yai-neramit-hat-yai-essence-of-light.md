@@ -41,7 +41,6 @@ eventOrganizer:
   name: Tourism Authority of Thailand (TAT)
   url: https://www.tat.or.th
 ---
-
 ## Downtown Hat Yai, lit for ten nights
 
 Hat Yai is a trading town first. Its downtown is a grid of shophouse streets, gold shops, money changers and street-food carts. It is the largest city in Songkhla province and the commercial hub of Thailand's deep south.
@@ -58,7 +57,7 @@ December also comes at the tail end of the wet season on this side of the penins
 
 ## Tickets and entry
 
-Here is the general pattern. Light festivals laid out across public streets in Thai city centres are usually walk-in. Any ticketed zone, show or special experience inside them is set and priced by the organiser. If you are coming specifically for one installation or performance, the organiser's own channels are where the entry terms for that part live.
+Light festivals laid out across public streets in Thai city centres are usually walk-in. Any ticketed zone, show or special experience inside them is set and priced by the organiser. If you are coming specifically for one installation or performance, the organiser's own channels are where the entry terms for that part live.
 
 ## Getting to the Clock Tower district
 

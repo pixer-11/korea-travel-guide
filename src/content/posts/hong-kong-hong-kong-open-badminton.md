@@ -79,6 +79,6 @@ Badminton crowds go quiet during rallies. The shuttle is light and drift matters
 - **Noise:** clapping and chanting between points is normal. Shouting during serve is not.
 - **Photos:** flash is generally barred at BWF events because it distracts players at the service line.
 - **Moving between courts:** in the early rounds fans often follow a favourite from court to court, and they move only between games.
-- **Getting home:** after an evening session, people usually walk to Kai Tak Station together. Many skip that rush by eating in Kowloon City first: Thai restaurants line South Wall Road, a short walk away.
+- **Getting home:** after an evening session, people usually walk to Kai Tak Station together. Many skip that rush by eating in Kowloon City first, where a range of local restaurants sit within easy walking distance.
 
 Tickets for the 2026 edition were sold through the organiser and its ticketing partner. Full-day passes in the early rounds usually suit fans who want volume. The weekend semi-finals and finals are the sessions most people come for.

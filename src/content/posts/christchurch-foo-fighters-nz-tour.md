@@ -51,12 +51,11 @@ eventOrganizer:
   url: https://www.frontiertouring.com
 updatedDate: '2026-12-31'
 ---
-
 ## A Tuesday in January, under a roof
 
 It starts with the date. The Christchurch show is on Tuesday, January 19, 2027, and the venue is One New Zealand Stadium. That's midsummer in the South Island, with long evenings, school holidays and a city full of people in shorts.
 
-It's also the opening night of the band's New Zealand run. Christchurch gets the tour before Auckland does, which doesn't happen often for a stadium act.
+It's also the opening night of the band's New Zealand run. Christchurch gets the tour before Auckland does, opening the New Zealand run.
 
 ## One New Zealand Stadium, a whole city block
 

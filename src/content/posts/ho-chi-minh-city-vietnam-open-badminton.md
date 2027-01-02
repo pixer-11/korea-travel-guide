@@ -57,7 +57,7 @@ Super 100 events follow a set pattern. Five disciplines are played:
 
 The early days are packed. Qualifying and first-round matches often run on several courts at once, so you can watch one rally and hear another court behind it. The draw narrows each day, and the semi-finals and finals are played on a single court over the final weekend.
 
-Many regulars rate the early rounds as the best value. They offer more matches, more nations and more upsets before the draw shrinks. The 2026 dates were set on the BWF World Tour calendar, which lists every sanctioned event. Earlier editions have mostly been played in September.
+Many regulars rate the early rounds as the best value. They offer more matches, more nations and more upsets before the draw shrinks. The 2026 dates were set on the BWF World Tour calendar, which lists every sanctioned event. Earlier editions have been played at different times of year.
 
 ## Getting to Nguyen Du Club
 
@@ -65,7 +65,7 @@ The club is in District 1, so getting there is easy. It sits near the corner of 
 
 Metro Line 1 stops at Ben Thanh station, roughly a 15-minute walk from the club. Most visitors simply use Grab, which offers cars and motorbike taxis (GrabBike). The app shows the fare up front, so there is no haggling. Hotels across District 1 and the Ben Thanh area are within walking distance.
 
-September falls in the city's rainy season. Heavy downpours often arrive in the afternoon and usually pass within an hour. Fans moving between sessions tend to wait out the rain under shopfront awnings, then flag a ride.
+The city has a rainy season with brief, heavy downpours. Heavy downpours often arrive in the afternoon and usually pass within an hour. Fans moving between sessions tend to wait out the rain under shopfront awnings, then flag a ride.
 
 ## Courtside manners at a badminton hall
 

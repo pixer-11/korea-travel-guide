@@ -40,7 +40,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## Soft guitars in an airport hall
 
 A wave to earth show is a quiet thing in a very large room. The South Korean trio plays hushed, jazz-tinted indie rock: clean chorused guitar, a soft and close vocal, a rhythm section that holds back. On November 18, 2026, that sound fills AsiaWorld-Expo Hall 10 in Hong Kong as part of The Pieces Tour.
@@ -53,7 +52,7 @@ AsiaWorld-Expo sits on reclaimed land at Chek Lap Kok, right beside Hong Kong In
 
 Expect a flat floor and a high ceiling. The industrial lighting rig hangs overhead. It feels nothing like a cosy club, so the band's gentle dynamics depend on the PA and on the crowd keeping quiet between songs. Fans who know the catalogue usually do.
 
-Here is what the location means in practice:
+A few practical points follow from the setting:
 
 - You are about 30 kilometres from Central, not downtown.
 - Planes on approach are part of the view outside.

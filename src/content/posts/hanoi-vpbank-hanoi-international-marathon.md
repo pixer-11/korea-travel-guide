@@ -38,7 +38,7 @@ draft: false
 ---
 ## A Sunday in October, on foot
 
-Hanoi in mid-October belongs to the motorbikes on six mornings a week. The 2026 race was set for Sunday, October 18, when some of its streets were given over to runners. The VPBank Hanoi International Marathon is one of the newer fixtures on Vietnam's fast-growing calendar of city road races, and it draws an international field to the capital.
+Hanoi in mid-October belongs to the motorbikes on six mornings a week. The 2026 race falls on Sunday, October 18, when some of its streets are given over to runners. The VPBank Hanoi International Marathon is one of the newer fixtures on Vietnam's fast-growing calendar of city road races, and it draws an international field to the capital.
 
 The city is the draw as much as the distance. Tree-lined boulevards in Ba Dinh, French-era facades, lakes at every turn. Even without a bib, a race weekend is a reason to see Hanoi at the hour it is quietest.
 

@@ -40,7 +40,6 @@ aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
 ---
-
 ## A championship race over 21.1 km
 
 This is Hong Kong's sanctioned half-marathon championship. The race is held over the standard half distance of 21.1 km on public roads on Sunday, December 13, 2026. ASICS is the title sponsor and the HKAAA sanctions the race, so it sits on the official athletics calendar rather than being a casual fun run.
@@ -56,7 +55,7 @@ Mid-December is the city's best running weather. Typhoon season is over, the hum
 The cooler air does not mean an easy course. Hong Kong roads rarely stay flat for long. Flyovers, harbourfront stretches and hillside approaches all change the effort, so seasoned local runners pace by feel rather than by a fixed split.
 
 Runners typically:
-- collect race kits on the days before the race, as Hong Kong events usually require
+- collect race kits in the days before the race
 - warm up in layers and drop them at the bag deposit
 - carry an Octopus card for the trip home on the MTR
 

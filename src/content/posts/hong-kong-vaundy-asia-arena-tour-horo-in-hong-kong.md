@@ -67,7 +67,7 @@ October 3 also falls two days after China's National Day on October 1. That week
 
 ## Getting through the doors and home again
 
-The crowd at AsiaWorld-Expo moves in patterns. Here is how a show night there usually goes:
+The crowd at AsiaWorld-Expo moves in patterns that repeat from show to show:
 
 - **Paying for the train:** most riders tap an Octopus card or a contactless bank card at the Airport Express gates. Some buy a return ticket in the morning so they skip the machines after the show.
 - **Merchandise:** official tour merch tables at Hong Kong arena shows draw their longest lines in the hours before doors. Fans who care about sizes typically queue well before the show starts.

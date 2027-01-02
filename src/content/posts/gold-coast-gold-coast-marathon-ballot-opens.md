@@ -45,8 +45,7 @@ heroImage:
     'y': 50
 updatedDate: '2026-12-31'
 ---
-
-Southport's waterfront is a long lawn beside a calm tidal lagoon. Ferries and jet skis cross the Broadwater, and the towers of Surfers Paradise stand a few kilometres to the south. For one weekend each July, that lawn becomes the start and finish of the ASICS Gold Coast Marathon. Getting a place starts with a free ballot months earlier.
+Southport's waterfront is a long lawn beside a calm tidal lagoon. Ferries and jet skis cross the Broadwater, and the towers of Surfers Paradise stand a few kilometres to the south. For one weekend each July, that lawn becomes the start and finish of the Gold Coast Marathon. Getting a place starts with a free ballot months earlier.
 
 ## The ballot window and the race dates
 

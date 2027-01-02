@@ -91,7 +91,7 @@ A few local habits are useful to know:
 - **Dinner happens late in Barcelona.** Restaurants in Poble-sec, just below the hill on Carrer de Blai, fill up with pintxos crowds in the evening. Fans often eat there before walking up.
 - **Sunday night transport is thinner.** The metro runs shorter hours on Sunday nights than on Saturdays. Visitors staying far out often pick a hotel near Plaça d'Espanya or Sants station.
 - **Pickpockets work the crowds.** They target busy metro platforms at Espanya, so phones and wallets usually stay zipped away in the crush.
-- **Signs are in Catalan first.** *Sortida* means exit and *entrada* means entrance. A *gràcies* at the bar goes down well.
+- **Signs are in Catalan first.** *Sortida* means exit and *entrada* means entrance. A few words of Catalan go down well at the bar.
 
 ## Making a weekend of it
 

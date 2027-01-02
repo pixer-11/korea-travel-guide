@@ -41,7 +41,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-12-31'
 ---
-
 ## Nine nights on Plaza Próspero Molina
 
 Argentina's folk music has had its national stage here since the 1960s. The 2027 dates are January 23-31: nine consecutive nights in Cosquín, a small town in the Punilla Valley about an hour north-west of Córdoba city.
@@ -65,7 +64,7 @@ National television broadcasts the festival, so the stage is lit and staged for 
 
 The plaza is only half of the festival. Around it, peñas fill bars, clubs and backyards. These are informal folk-music houses where guitars get passed around the tables and couples dance zamba with handkerchiefs. Many festival-goers drift between the plaza and the peñas until morning.
 
-Here is how the week usually works for attendees:
+A few things make festival week easier:
 
 - Dinner is late, at 10pm or after, and empanadas, locro and humita turn up everywhere.
 - A light jacket or poncho is standard, because nights in the sierras cool off even in January.

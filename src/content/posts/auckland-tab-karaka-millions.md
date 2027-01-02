@@ -44,7 +44,6 @@ updatedDate: '2026-12-31'
 eventOffers:
   url: https://aucklandthoroughbredracing.flicket.co.nz/events/6535bc3c-9255-493a-8e41-5690c2bd059c/reservation
 ---
-
 ## A race day built on a sale ring
 
 The Karaka Millions starts at an auction. The horses running in the Karaka Millions features are graduates of New Zealand Bloodstock's yearling sales, held at the Karaka sales complex in south Auckland. That is why the meeting carries the name of a rural township rather than the racecourse it runs at.
@@ -71,7 +70,7 @@ The train is the straightforward option. Here are the stations to know on Auckla
 
 - **Greenlane station**: the racecourse's recommended stop, a short walk from the Green Lane East side of the course.
 - **Ellerslie station**: in Ellerslie village, a little further on foot, with cafés and bars along Main Highway for after the last race.
-- **Waitematā (Britomart)**: a city-centre station on the South City line's loop.
+- **Waitematā (Britomart)**: the city-centre terminus serving Auckland's rail network.
 
 Driving is possible, but traffic and parking around Green Lane East slow down on a major race day. Taxi and rideshare queues build after the final race. Many racegoers stay on for a drink in Ellerslie village and leave once the rush has eased.
 

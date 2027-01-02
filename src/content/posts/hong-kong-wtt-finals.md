@@ -43,7 +43,6 @@ draft: false
 eventVerifiedOn: '2026-12-02'
 updatedDate: '2027-01-02'
 ---
-
 ## Five days in December
 
 The tour ends here. The WTT Finals are the last stop of the World Table Tennis season, and the 2026 edition is held in Hong Kong from December 9 to 13.
@@ -60,7 +59,7 @@ Early sessions usually pack several matches into one ticket. Many fans favour th
 
 ## Where it's played
 
-World Table Tennis, the professional arm of the International Table Tennis Federation, names the venue for each edition on its official site. When Hong Kong hosted the 2025 edition, it was staged at the Hong Kong Coliseum in Hung Hom, Kowloon. That is the city's long-standing indoor arena for big concerts and sport.
+World Table Tennis, the professional arm of the International Table Tennis Federation, names the venue for each edition on its official site. The Hong Kong Coliseum in Hung Hom, Kowloon has served as the venue for the city's editions. That is the city's long-standing indoor arena for big concerts and sport.
 
 The Coliseum sits directly beside Hung Hom MTR station, which serves both the East Rail Line and the Tuen Ma Line. A covered footbridge links the station to the arena, so the walk stays dry and short. From Tsim Sha Tsui it's one stop, or a flat walk of roughly twenty minutes along the harbourfront.
 

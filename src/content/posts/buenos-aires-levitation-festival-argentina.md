@@ -40,7 +40,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-12-31'
 ---
-
 ## Austin's psych festival lands in Abasto
 
 Levitation is the festival for fuzz pedals and long, droning jams. It began in Austin, Texas, as Austin Psych Fest, started by members of The Black Angels. It later took the Levitation name and grew spin-offs in other cities.
@@ -51,7 +50,7 @@ Levitation Festival Argentina is its first edition in the country. That matters 
 
 The festival starts at 6pm on Wednesday, January 20, 2027. The venue is Ciudad Cultural Konex, in Buenos Aires.
 
-Tickets are sold through Venti, the Argentine ticketing platform. The event page on venti.live carries the ticket tiers and the schedule. Prices appear there and nowhere else worth trusting. Resale sites outside the platform are where fans usually get burned on fake QR codes.
+Tickets are sold through Venti, the Argentine ticketing platform. The event page on venti.live carries the ticket tiers and the schedule. Prices are listed there. Resale sites outside the platform are where fans usually get burned on fake QR codes.
 
 A weekday date in high summer shapes the night. Many porteños come straight from work, and January is also the city's holiday month, so plenty of residents are away at the coast while visitors fill the hotels.
 

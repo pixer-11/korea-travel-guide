@@ -44,7 +44,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'
 ---
-
 A rapper from Pavlodar, a steppe city on the Irtysh, became one of the most recognisable voices in Russian-language hip-hop. Now there is a February night in Almaty with his name on an arena. For fans across Kazakhstan, that is the whole story in one sentence.
 
 ## A homecoming after the silence
@@ -77,7 +76,7 @@ The arena is a long way from the green, leafy centre around Panfilov Park and Ab
 
 Most concertgoers come by taxi, and in Almaty that usually means a ride-hailing app. Yandex Go is the one most locals have on their phones. Fares rise sharply when thousands of people leave a building at once.
 
-Some fans walk a few blocks away from the main entrance before they request a car. Others wait out the first surge with friends inside the lobby. For the city bus, use the Alatau Theatre stop (Театр Алатау).
+Some fans walk a few blocks away from the main entrance before they request a car. Others wait out the first surge with friends inside the lobby. City buses also run through Alatau district, though most concertgoers find a taxi or ride-hailing car simpler for the trip out to the arena.
 
 ## The February factor
 

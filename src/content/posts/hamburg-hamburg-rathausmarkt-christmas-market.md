@@ -43,7 +43,6 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 Hamburg's Rathaus fills the whole back wall of the square. It is a sandstone neo-Renaissance front with a green copper clock tower, finished in 1897. For one month a year a village of wooden huts stands in front of it, and the city hall becomes the backdrop to Hamburg's best-known Christmas market.
 
 ## A month of Roncalli on the Rathausmarkt
@@ -78,7 +77,7 @@ The market is also known for its Santa act. A Weihnachtsmann in a sleigh crosses
 
 Hot drinks come in ceramic mugs, and every mug carries a deposit, called *Pfand*. Hand the mug back at any hut from the same operator and you get the deposit returned. Or keep it: plenty of visitors take a mug home on purpose, because the designs change from year to year.
 
-Drinks queues work as a loose crowd at the counter rather than a line. People usually say clearly what they want and how many, as in "zwei Glühwein, bitte". Cash moves fastest, though many stalls also take cards.
+Drinks queues work as a loose crowd at the counter rather than a line. People usually say clearly what they want and how many, such as two mulled wines at once. Cash moves fastest, though many stalls also take cards.
 
 Nobody tips at food huts. Rounding up a little at a drinks counter is common but not expected.
 

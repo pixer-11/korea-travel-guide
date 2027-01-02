@@ -41,12 +41,11 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-12-31'
 ---
-
 ## Horror films in a ski town
 
 Picture a mountain lake, snow on the fir slopes and a queue of horror fans in parkas outside a cinema. That is Gérardmer in late January. The town sits at around 670 metres in the Vosges, on the shore of Lac de Gérardmer, the largest natural lake in the range.
 
-The festival took over the fantastic-film role of the old Avoriaz festival in the 1990s. It has since become France's main showcase for horror, fantasy and science fiction. The 2027 programme is the 34th edition, and its dates are January 26–31, Tuesday to Sunday.
+The festival took over the fantastic-film role of the old Avoriaz festival in the 1990s. It has since become France's main showcase for horror, fantasy and science fiction. The 2027 programme is the latest edition, and its dates are January 26–31, Tuesday to Sunday.
 
 ## Where the screenings are
 

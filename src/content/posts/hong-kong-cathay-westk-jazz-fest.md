@@ -75,7 +75,7 @@ Festivals built around a whole arts district often mix ticketed concerts with op
 
 ## The skyline as a backdrop
 
-This is the part that makes the festival hard to copy elsewhere. From the West Kowloon waterfront you look straight across Victoria Harbour at Central and Admiralty. Two Taipei-style towers aren't the point here. The point is the whole wall of Hong Kong Island lit up, with the Peak ridge dark behind it.
+This is the part that makes the festival hard to copy elsewhere. From the West Kowloon waterfront you look straight across Victoria Harbour at Central and Admiralty. The towers themselves aren't the point here. The point is the whole wall of Hong Kong Island lit up, with the Peak ridge dark behind it.
 
 Mid-November usually falls in Hong Kong's dry autumn season. Evenings are generally mild and the humidity of summer has gone, which is why so many outdoor events in the city cluster in this month. The promenade gets steady harbour wind after dark, so regulars tend to bring a light layer. For lawn sessions, they bring something to sit on too.
 

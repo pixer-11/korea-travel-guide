@@ -84,7 +84,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2027-01-01'
 ---
-
 ## Down Through the Copper Dome
 
 You enter through a squat stone building on the waterfront at St. Pauli-Landungsbrücken. A green copper dome sits on top. Inside, a big lift cage takes you down roughly 24 metres below ground, or you can take the stairs that spiral around the shaft.
@@ -114,7 +113,7 @@ From left to right you can pick out the Landungsbrücken pier halls, the spire o
 
 The tunnel is open at all hours, every day. The one exception is New Year's Eve, when it closes from 9pm to 4am. That flexibility helps, because weekends are when it gets crowded.
 
-On weekdays it's quiet across a long stretch, from 7am to 11pm. On Saturdays and Sundays the quiet window shrinks to 7am–8am. Try not to arrive between 10am and 11pm on a weekend. That's when tour groups and day-trippers fill the lifts and the tubes turn into a slow-moving procession.
+On weekdays it's quiet during the middle of the day, once the morning commute has passed. On Saturdays and Sundays the quiet window shrinks to 7am–8am. Try not to arrive between 10am and 11pm on a weekend. That's when tour groups and day-trippers fill the lifts and the tubes turn into a slow-moving procession.
 
 Early morning has a second advantage. Low eastern light falls on the harbour front, so the skyline from Steinwerder is properly lit for photos. Late evening on a weekday gives you the city lights with far fewer people around.
 

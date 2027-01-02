@@ -45,10 +45,9 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-12-31'
 ---
-
 ## Eleven days in March
 
-The 2027 edition is nearly twice its usual length. The dates are 4–14 March 2027. The YONEX All England Open covers eleven days of competition this time, where it has traditionally filled six.
+The 2027 edition is longer than usual. The dates are 4–14 March 2027. The YONEX All England Open covers eleven days of competition this time.
 
 The opening day is a Thursday and the closing day is Sunday 14 March, so the programme spans two full weekends. Doors open at 9am and play starts at 10am each day. Tickets and the day-by-day session schedule are published on the arena's site, utilitaarenabham.co.uk. 
 
@@ -107,7 +106,7 @@ Airflow matters indoors too. Arena air-conditioning is kept steady because draft
 
 ## Around Brindleyplace after the last match
 
-The arena's doors open onto one of the city's main eating and drinking districts. Brindleyplace, just across the canal, has restaurants and bars around its squares. The Mailbox and Gas Street Basin are along the towpath to the east, where narrowboats tie up beside converted canal-side warehouses.
+The arena's doors open onto one of the city's main eating and drinking districts. Brindleyplace, just across the canal, has restaurants and bars around its squares. The Mailbox and Gas Street Basin sit along the towpath, where narrowboats tie up beside converted canal-side warehouses.
 
 Broad Street, a few minutes' walk away, is the city's late-night strip. For a quieter hour between sessions, the National SEA LIFE Centre sits beside the canal next to the arena, and the Ikon Gallery is in Brindleyplace's Oozells Square. Further back towards the station, the roof terraces of the Library of Birmingham look out over Centenary Square.
 

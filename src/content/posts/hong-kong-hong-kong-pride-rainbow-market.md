@@ -42,7 +42,7 @@ draft: false
 ---
 ## A Saturday of stalls under a 1930s roof
 
-The Rainbow Market is Hong Kong Pride's annual community day. The 2026 edition was set for Saturday, November 14, at Central Market from noon to 7pm, with a market, live performances and free entry.
+The Rainbow Market is Hong Kong Pride's annual community day. The 2026 edition was set for Saturday, November 14, at Central Market, with a market, live performances and free entry.
 
 The venue suits the format. Central Market is a long, pale, four-storey block from 1939, built in the streamlined modernist style. It sits between Des Voeux Road Central and Queen Victoria Street. Inside, galleries ring a tall central atrium, so the whole building looks down on itself. Anything staged in the middle can be seen and heard from the upper floors.
 

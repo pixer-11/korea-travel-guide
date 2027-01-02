@@ -78,7 +78,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-12-26'
 ---
-
 ## Seven hundred steps above the rooftops
 
 The stairway starts at the edge of Coron Town Proper and keeps climbing. It is concrete, with railings and with benches on the landings, where people catch their breath and look back. Count on 20 to 40 minutes up, depending on your knees and the heat.
@@ -96,7 +95,7 @@ It is the one place on land where Coron's whole layout makes sense at a glance.
 
 The deck is open around the clock. There is no gate and no entrance fee, just the hillside and the stairs.
 
-On weekends, try not to start between 7am and 1pm or between 4pm and 8pm. Those are the busiest blocks, and the narrow upper stairs back up when groups stop for photos. Weekdays spare you that weekend crush entirely.
+On weekends, try not to start between 7am and 1pm or between 4pm and 8pm. Those are the busiest blocks, and the narrow upper stairs back up when groups stop for photos. Weekdays tend to be noticeably quieter.
 
 Sunset is the main draw. The light drops behind the islands to the west of the bay and turns the water copper. If you want it, arrive well before the sun goes and claim a spot along the railing. Early morning has softer light and cooler air for the climb. Midday is the hardest option: the steps have little shade and the concrete holds the heat.
 

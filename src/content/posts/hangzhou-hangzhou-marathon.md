@@ -58,8 +58,6 @@ What international runners usually need:
 - Collection of the race pack in person at the expo, with the same passport
 - A Chinese visa or visa-free entry eligibility, which is handled separately through Chinese embassies
 
-Each distance carried its own entry price.
-
 ## Huanglong at first light
 
 The start area is a sports precinct, not a park. Zhejiang Huanglong Sports Centre is a large stadium with a curved, cable-supported roof. Around it are broad avenues that can hold thousands of runners, plus baggage trucks and long rows of portable toilets.

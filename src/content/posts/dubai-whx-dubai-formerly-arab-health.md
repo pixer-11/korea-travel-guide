@@ -41,7 +41,6 @@ eventOffers:
   url: https://www.worldhealthexpo.com/events/healthcare/dubai/choose-your-ticket-medica/
 updatedDate: '2026-12-31'
 ---
-
 ## A trade show spread across two venues
 
 This is a trade fair for the healthcare industry. Under its old name, Arab Health, it was one of the biggest dates in the region's medical business calendar. World Health Expo (WHX) Dubai carries that on under a new name.
@@ -67,7 +66,7 @@ Your digital admission badge is available only in the WHX Events App. Hall entra
 
 ## Getting between Expo City and Sheikh Zayed Road
 
-The Dubai Metro Red Line connects both venues. Most attendees use it rather than sitting in Sheikh Zayed Road traffic at rush hour.
+The Dubai Metro Red Line's Expo branch connects both venues. Most attendees use it rather than sitting in Sheikh Zayed Road traffic at rush hour.
 
 - **For Dubai World Trade Centre:** World Trade Centre station on the Red Line has a covered link toward the exhibition halls.
 - **For Expo City:** Expo 2020 station is the end of the Red Line's Expo branch and sits right at the site.

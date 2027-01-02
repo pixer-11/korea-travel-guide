@@ -47,10 +47,9 @@ aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-06'
 ---
-
 ## A Friday in December, under open sky
 
-DJ Snake is coming back to India. On Friday, December 18, 2026, he plays Nice Grounds in Bengaluru as part of his India tour, and Bengaluru is one of the stops.
+DJ Snake is coming back to India. On Friday, December 18, 2026, he plays Nice Grounds in Bengaluru as part of his India tour.
 
 He's a Parisian producer, born William Grigahcine, who built a career on festival-sized drops. His sets usually bring in trap, hip-hop, moombahton and Latin rhythms. A big outdoor field in the city that sees itself as India's club capital suits that kind of set very well.
 

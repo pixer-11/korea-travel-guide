@@ -66,7 +66,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'
 ---
-
 ## Painted timber among the park trees
 
 Most cathedrals are stone. This one is wood, top to bottom.
@@ -107,7 +106,7 @@ Allow about an hour for the cathedral and the park loop together.
 
 There are services here every day, so the cathedral doesn't run to a museum timetable. According to the cathedral itself, the doors are open to visitors all day and close half an hour after the evening service ends. You may see exact closing times elsewhere, even 4pm on weekdays. Don't build your day around them.
 
-You have the most room to look round between services, usually from mid-morning to late afternoon. Feast days change the timetable and fill the church. If you need the times for a particular day, the duty desk answers in Russian on +7 727 351 40 33.
+You have the most room to look round between services, usually from mid-morning to late afternoon. Feast days change the timetable and fill the church. If you need the times for a particular day, ask at the candle counter near the entrance.
 
 For crowds, the forecast looks like this:
 

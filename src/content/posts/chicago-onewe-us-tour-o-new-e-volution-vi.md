@@ -47,7 +47,6 @@ eventOrganizer:
   url: https://www.leopresents.com/
 updatedDate: '2026-12-31'
 ---
-
 ## A band, not a backing track
 
 ONEWE plays its own instruments. That fact shapes the whole night. The South Korean group writes its own material and performs it with live drums, bass, guitar and keys, so the show sounds more like a rock gig than a dance-track K-pop concert.
@@ -97,7 +96,7 @@ If your flight lands the same day, keep in mind that January snow sometimes dela
 
 ## Doing the Studebaker night properly
 
-K-pop concerts have their own customs, and a historic theater adds a few more. Here is what usually happens on a night like this:
+K-pop concerts have their own customs, and a historic theater adds a few more. A few customs define a night like this:
 
 - **Merch first.** Tour merchandise lines usually form well before doors open, and popular sizes go fast. Fans often send one person to hold a place while the rest of the group waits somewhere warm.
 - **Lightsticks and slogans.** Fans bring lightsticks and printed slogan banners, and many learn the fan chants for the singles beforehand. ONEWE fans also cheer for the solos and the instrumental breaks, which isn't part of every K-pop show.

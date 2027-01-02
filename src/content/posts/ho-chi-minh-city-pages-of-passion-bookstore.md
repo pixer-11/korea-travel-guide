@@ -69,14 +69,13 @@ faq:
 aiGenerated: true
 draft: false
 ---
-
 ## Six floors above Nguyễn Văn Tráng
 
 You won't find this bookshop on the pavement. Pages of PASSION is listed at Lầu 6, the sixth floor, of a *chung cư* (apartment block) at 35 Nguyễn Văn Tráng. Down at street level it's the usual District 1 scene: parked motorbikes, shopfronts and traffic heading toward Ben Thanh Market.
 
 That address is a big part of why people like it. Saigon has a habit of tucking small businesses into the upper floors of older residential buildings. To get to them you pass mailboxes, stairwells and neighbours' doors. A bookshop up there feels like something you had to work a little to find.
 
-It doesn't get much foot traffic, but the people who make the climb rate it consistently highly. Reviews are few in number and very warm.
+It doesn't get much foot traffic, but the people who make the climb rate it consistently highly. What feedback there is tends to be positive.
 
 ## Finding the right door
 

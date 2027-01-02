@@ -43,7 +43,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-12-31'
 ---
-
 ## Nine days given over to short films
 
 Here the whole programme is short films. The Clermont-Ferrand International Short Film Festival is the largest event in the world devoted to the format. For nine winter days, the capital of the Auvergne plans its evenings around screenings.
@@ -84,7 +83,7 @@ Cards are accepted almost everywhere in French towns, including at cafés betwee
 
 ## Getting to Clermont and staying in winter
 
-Most visitors come by train. Direct services from Paris-Bercy take roughly three and a half hours, and Clermont-Ferrand's station sits just east of the centre, a short ride from Jaude on bus B. Clermont-Ferrand Auvergne Airport, at Aulnat, has a smaller list of flights.
+Most visitors come by train. Direct services from Paris take roughly three and a half hours, and Clermont-Ferrand's station sits just east of the centre, a short ride from Jaude on bus B. Clermont-Ferrand Auvergne Airport, at Aulnat, has a smaller list of flights.
 
 Late January in the Massif Central is properly cold. The Puy de Dôme, the volcano on the city's western skyline, is often white. Festivalgoers usually stay around Place de Jaude or near the station, so the walk back after a late screening stays short.
 

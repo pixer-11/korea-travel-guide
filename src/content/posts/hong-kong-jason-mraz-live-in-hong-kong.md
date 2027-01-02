@@ -46,7 +46,7 @@ draft: false
 
 The show was set for Wednesday, November 4, 2026, at AsiaWorld-Expo. It was the only Hong Kong date on Jason Mraz's Asia 2026 Tour, with no second night.
 
-He won Grammys for "Make It Mine" and for "Lucky", his duet with Colbie Caillat. He is also widely known for "I'm Yours" and "I Won't Give Up". The announcement named no support act, set length or door time.
+He won a Grammy for "Lucky", his duet with Colbie Caillat. He is also widely known for "I'm Yours" and "I Won't Give Up". The announcement named no support act, set length or door time.
 
 ## Out by the runways at Chek Lap Kok
 

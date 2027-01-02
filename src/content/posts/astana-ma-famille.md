@@ -78,7 +78,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-12-25'
 ---
-
 ## A French name on Kenesary Street
 
 Ma Famille means "my family" in French. You'll find it at Kenesary St 30, on the right bank of the Ishim, Astana's older side of town.
@@ -105,7 +104,7 @@ Astana's cafés run mostly in Russian, with Kazakh alongside. A few phrases help
 
 - **"Kofe s soboy"**: coffee to take away.
 - **"Zdes"**: here, to drink in.
-- **"Spasibo"** (Russian) or **"Rakhmet"** (Kazakh): thank you. Locals hear "rakhmet" from visitors with a smile.
+- **"Spasibo"** (Russian) or **"Rakhmet"** (Kazakh): thank you. Locals smile when they hear "rakhmet" from visitors.
 
 Payment is overwhelmingly cashless in Kazakhstan. Cards are standard, and locals pay with the Kaspi app's QR code, which you'll see taped by most tills. Carry a few tenge notes anyway for the odd failed terminal.
 

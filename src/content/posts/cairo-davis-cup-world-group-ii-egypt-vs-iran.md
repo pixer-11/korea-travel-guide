@@ -41,7 +41,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2026-12-31'
 ---
-
 ## Two nations, one court
 
 This is national-team tennis, so it plays differently from a tour event. Egypt hosts Iran in Round 1 of Davis Cup World Group II, the competition its organiser bills as the World Cup of Tennis. Players wear national colours, a captain sits courtside, and each match counts toward one team result.
@@ -73,7 +72,7 @@ The Cairo Metro's three lines cover downtown, including Sadat station under Tahr
 
 The crowd behaves differently here than at a regular tournament. Fans cheer, chant and wave flags between points and at changeovers. While the ball is in play, the stands go quiet and the chair umpire enforces that.
 
-Here is how home crowds at Egyptian ties usually behave:
+Home crowds at Egyptian ties tend to follow a few patterns:
 
 - Supporters wear red, white and black and carry Egyptian flags.
 - Clapping for a visiting player's good shot is normal courtesy, even in a partisan stand.

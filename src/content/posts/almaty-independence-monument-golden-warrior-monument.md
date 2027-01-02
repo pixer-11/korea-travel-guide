@@ -83,7 +83,6 @@ aiGenerated: true
 draft: false
 updatedDate: '2027-01-03'
 ---
-
 ## A gold rider above Republic Square
 
 A tall, dark stone column rises from the middle of Republic Square. On top stands the Golden Warrior, a figure in gold armour riding a winged snow leopard. It was raised in 1996 for the fifth anniversary of Kazakhstan's independence, and it is still the image most people link with the square.
@@ -96,7 +95,7 @@ Don't just photograph the column from the road. The details are at the base.
 
 - **The bronze reliefs** around the pedestal, telling Kazakhstan's history from the steppe to independence.
 - **The figures at the foot** of the column, set around it so you walk a full circle.
-- **The square itself**, rebuilt in 2026 with new paving, more than 200 large trees, benches, eight ornamental pools and restored fountains.
+- **The square itself**, rebuilt in recent years with new paving, more than 200 large trees, benches, eight ornamental pools and restored fountains.
 - **The mountain backdrop**: on clear days the snowy ridge sits behind the gold figure, which gives you the classic shot.
 
 Allow 20–40 minutes. The square is a short walk from the Central State Museum of Kazakhstan, which covers the Saka finds and makes the gold warrior easier to read.
