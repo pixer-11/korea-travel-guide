@@ -32,9 +32,10 @@ export function datesIn(text) {
 // 움직임말. 낱말 목록이 모자라면 마디를 넓히다 엉뚱한 때매김을 읽으므로, 글에 자주 나오는 것은 다 적어 둔다.
 const NOW = "is|are|isn't|aren't|will|won't|has|have|can|can't|may|must|do|does|don't|doesn't|closes?|opens?|reopens?|runs?|stays?|remains?|starts?|begins?|ends|shuts|costs?|needs?|takes?|leaves?|goes|comes|holds?|sells?|plans to|expects?|sits|stands|lies|shows?|hangs?|requires?|includes?|lets?|offers?|connects?|works|hosts?|gets?|uses?|serves?|displays?|keeps?|falls?|turns?|(?:it|that|there|here|he|she)['’]s|(?:they|you|we)['’]re";
 const THEN = "shut|was|were|wasn't|weren't|had|did|didn't|could|couldn't|would|wouldn't|might|said|told|saw|found|got|ran|began|took|went|came|held|sold|grew|won|built|became|gave|made|wrote|sat|stood|fell|rose|drew|led|met|paid|sent|spent|kept|left|lost|brought|bought|cut|knew|broke|chose|drove|(?!(?:red|need|guided|limited|timed|covered|authori[sz]ed|dedicated|heated|hundred|reduced|detailed|indeed|speed|seed|feed|shed|bed)\\b)\\w{3,}ed";
-const VERB = new RegExp(`\\b(?:${NOW}|${THEN})\\b`, 'i');
+// "ranger-led", "self-guided": 이음줄 뒤의 말은 움직임말이 아니다.
+const VERB = new RegExp(`\\b(?:${NOW})\\b|(?<!-)\\b(?:${THEN})\\b`, 'i');
 // 앞으로의 일을 말하는 말
-const AHEAD = /\b(?:will|won't|planned|plans? to|due|scheduled|expected|expects?|set to|reopens?|reopening|closes?|shuts|opens|(?:is|are|stays?|remains?|['’]s|['’]re) (?:also |still )?(?:closed|shut|open))\b/i;
+const AHEAD = /\b(?:will|won't|planned|plans? to|due|scheduled|expected|expects?|set to|reopens?|reopening|closes?|shuts|opens|(?:is|are|stays?|remains?|['’]s|['’]re) (?:also |still |both |all )?(?:closed|shut|open)|returns? on|falls on)\b/i;
 // 해만 적힌 말에는 "연다·닫혀 있다"만으로는 모자라고, 앞일을 말하는 낱말이 있어야 한다.
 const PLAN = /\b(?:will|won't|planned|plans? to|due|scheduled|expected|expects?|set to|reopens?|reopening)\b/i;
 // "with reopening planned for …", "(closed until …)": 도움말 없이 지금 상태를 말하는 꼴
@@ -64,13 +65,15 @@ export function expiredOn(sentence, today) {
     const { text: whole, from } = scopeOf(sentence, d); const upto = sentence.slice(from, d.at);
     // 날짜(달 이름 May)와 "to take"·"would not reopen"·"was shut" 같은 꼴은 때매김을 말해 주지 않으므로 뺀다.
     const text = whole.replace(sentence.slice(d.at, d.end), ' ');
-    const tense = text.replace(/\bto(?: not)?(?: be)? \w+/gi, ' ').replace(/\b(could|couldn't|did|didn't|would|wouldn't|might|was|were|been)(?: not)?(?: be)? \w+/gi, '$1');
+    // "The park announced a closure … through 19 January 2027": 알린 때가 아니라 닫힌 기간이 중요하다.
+    const tense = text.replace(/\bannounced (?=an?\b)/gi, ' ').replace(/\bto(?: not)?(?: be)? \w+/gi, ' ').replace(/\b(could|couldn't|did|didn't|would|wouldn't|might|was|were|been)(?: not)?(?: be)? \w+/gi, '$1');
     const near = '(?:(?:at least|about|around|the|early|late|mid)[- ]?|(?:end|start|middle) of )*$';
     // "since May 2026", "as of December 2026": 언제부터·언제 본 것인지 적은 날은 끝나지 않는다.
-    if (new RegExp(`\\b(?:since|as of|after)\\s+${near}`, 'i').test(upto)) continue;
+    // 다만 "closes after 31 March 2027"는 그날 뒤로 닫혀 있다는 뜻이라, 그날이 지나면 사람이 글을 다시 봐야 한다.
+    if (new RegExp(`\\b(?:since|as of|after)\\s+${near}`, 'i').test(upto) && !new RegExp(`\\b(?:closes?|shuts)\\b[^.;]*\\bafter\\s+${near}`, 'i').test(upto)) continue;
     const span = /\b(?:to|through|and)\b|[–-]/i.test(sentence.slice(d.at, d.end));
     const bounded = new RegExp(`\\b(?:until|till|through|up to|before|by)\\s+${near}|\\bfrom\\b[^.;]*\\b(?:to|until|through|till)\\s+${near}|\\bbetween\\b[^.;]*\\band\\s+${near}`, 'i').test(upto)
-      || /\d\s*[–-]\s*$/.test(upto) || (span && /\b(?:from|between)\s+$/i.test(upto)) || /\bfrom\b[^.;]*\band on\s+$/i.test(upto);
+      || /\d(?:st|nd|rd|th)?\s*(?:[–-]|to|through|until)\s*$/.test(upto) || (span && /\b(?:from|between)\s+$/i.test(upto)) || /\bfrom\b[^.;]*\band on\s+$/i.test(upto);
     // "From 1 January 2027 a guided tour includes entry": 시작만 적힌 날도 끝나지 않는다.
     if (!bounded && new RegExp(`\\bfrom\\s+${near}`, 'i').test(upto)) continue;
     // "(12 June to 30 August in 2026)": 그해의 보기를 들었을 뿐이다. "have swung through 2026": 지나온 일이다.
@@ -80,7 +83,7 @@ export function expiredOn(sentence, today) {
     // 그 마디에서 처음 나오는 움직임말이 지금을 말하는가. 없으면("on loan until …") 지금 상태로 본다.
     const verb = VERB.exec(tense)?.[0];
     // "closed in 2019 for a renovation expected to …": 날짜가 지난 일에 바로 붙어 있다.
-    if (new RegExp(`\\b(?:${THEN})\\s+(?:in|on|at|by)\\s+(?:(?:the|early|late|mid|end of|start of)[- ]?)*$`, 'i').test(upto) && !/\b(?:is|are|be) \w+ (?:in|on|at|by)\s+\S*\s*$/i.test(upto)) continue;
+    if (new RegExp(`\\b(?:${THEN})\\s+(?:in|on|at|by)\\s+(?:(?:the|early|late|mid|end of|start of)[- ]?)*$`, 'i').test(upto) && !/\b(?:is|are|be) (?:both |all |also |still )?\w+ (?:in|on|at|by)\s+\S*\s*$/i.test(upto)) continue;
     const present = !verb || new RegExp(`^(?:${NOW})$`, 'i').test(verb) || (STATE.test(text) && !/\b(?:was|were|had)\b/i.test(text));
     // 해만 적힌 말("in 2026", "by 2025")은 "until 2026"이거나 예정을 말할 때만 약속으로 본다.
     const firm = d.vague ? /\b(?:until|till|through)\s+(?:(?:early|late|mid)[- ])?$/i.test(upto) : bounded;

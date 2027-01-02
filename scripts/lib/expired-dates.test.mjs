@@ -25,6 +25,15 @@ test('지난 약속: 그날이 지나면 잡고, 그날까지는 두고 본다',
     ['2026-12-31', 'Demand is likely to be elevated through 2026 before it normalizes.'],
     ['2027-12-31', 'Because entry policy and the rollout schedule are all changing through 2026 and 2027, always confirm current requirements.'],
     ['2027-12-31', 'The new terminal will open in 2027.'],
+    // 2027-01-03: 지난 뒤에 다시 읽어 보고서야 드러난, 그때까지 이 검사가 못 보던 모양들
+    ['2027-02-19', "- **Kurashiki Ivy Square** is the ivy-covered former cotton mill on the quarter's eastern side (closed 15 to 19 February 2027)."],
+    ['2027-01-10', 'In the week of 4 to 10 January 2027 the closing day is Thursday 7 January, and the palace opens on Wednesday 6 January.'],
+    ['2027-01-12', 'Titanic Belfast and SS Nomadic are both closed on January 12, 2027.'],
+    ['2027-03-22', 'Ordinary tickets return on March 22, 2027.'],
+    ['2027-02-06', 'Book early for New Year and for the week of Lunar New Year, which falls on February 6, 2027.'],
+    ['2027-03-31', 'The garden closes for renovation after 31 March 2027.'],
+    ['2027-01-19', 'The park announced a repair closure of the trail from Xiaoyoukeng to Qixing Mountain, its highest peak, from October 27, 2026, through January 19, 2027.'],
+    ['2027-02-28', '- **Independence Hall**, self-guided visits to the first floor in order of arrival until February 28, 2027, and a free timed ticket with a ranger-led tour after that'],
   ]) {
     assert.equal(expiredOn(s, LATER), day, s);
     assert.equal(expiredOn(s, day), null, `그날은 아직 맞다: ${s}`);
@@ -55,6 +64,9 @@ test('지난 일의 기록은 때가 지나도 맞다', () => {
     'At the end of the year the tower can close for several days while the countdown is set up (26 December to 1 January in 2026), so check its site.',
     'On 20 September 2026, the European Union confirmed that the system will not launch in 2026, and that the working date has moved to 2027.',
     'Exchange rates have swung sharply through 2026.',
+    'It shut after 31 December 2025 for a large-scale repair of the building.',
+    'In December 2026 the city announced a new combined ticket for the two museums.',
+    'The daily visitor limit has applied since 1 January 2026, and ranger-led walks began on 3 March 2026.',
     'The ESTA fee has risen in stages through 2026: the official fee is higher than it was.',
     "The National Museum of Modern Art Tainan is the white building near Confucius Temple that was Tainan Art Museum's Building 2 until the end of 2025.",
   ]) assert.equal(expiredOn(s, LATER), null, s);

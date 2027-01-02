@@ -26,6 +26,12 @@ const kst = (plus = 0) => new Date(Date.now() + 9 * 36e5 + plus * 864e5).toISOSt
 // 지난 일을 말하는데 기계가 못 가리는 문장. 글 이름과 그 문장의 한 토막.
 const KNOWN = { 'incheon-eurwangni-beach': 'part of Jung-gu until July 2026' };
 
+// 날이 지나면 밤 작업(apply-dated-edits.mjs)이 저절로 빼는 문장은 사람이 볼 것이 아니라 수만 적는다. 사흘이
+// 지나도 그대로면 그 작업이 못 넣은 것이므로 다시 지난 문장으로 센다.
+const waiting = existsSync('data/dated-edits.json') ? JSON.parse(readFileSync('data/dated-edits.json', 'utf8')) : [];
+const byNight = (slug, x) => x.day > kst(-3) && waiting.some((w) => w.slug === slug && w.edits.en.some(([from]) => from.includes(x.text) || x.text.includes(from)));
+
+let auto = 0;
 let looked = 0;
 const past = [];
 const soon = [];
@@ -41,6 +47,7 @@ for (const dir of ['src/content/posts', 'src/content/itineraries', 'src/content/
     const seen = new Set();
     for (const x of expiredSentences(readerText(d, body), kst(ahead))) {
       if (KNOWN[slug] && x.text.includes(KNOWN[slug])) continue;
+      if (byNight(slug, x)) { auto++; continue; }
       const line = `${slug} (${x.day}) ${x.text.slice(0, 200)}`;
       if (seen.has(line)) continue;
       seen.add(line);
@@ -53,5 +60,5 @@ requireExamined(looked, '장소 글과 일정표와 나라 안내');
 if (soon.length) console.log(`앞으로 ${ahead}일 안에 때가 지나는 문장:\n${soon.map((l) => `  · ${l}`).join('\n')}`);
 if (country.length) console.log(`나라 안내에서 때가 지났거나 곧 지나는 문장(매달 다시 쓴다):\n${country.map((l) => `  · ${l}`).join('\n')}`);
 for (const l of past) console.log(`  ✗ ${l}`);
-console.log(`때 지난 문장 ${past.length}곳 · 앞으로 ${ahead}일 안에 지나는 문장 ${soon.length}곳 (살펴본 글 ${looked}편)`);
+console.log(`때 지난 문장 ${past.length}곳 · 앞으로 ${ahead}일 안에 지나는 문장 ${soon.length}곳 · 그날 밤 저절로 빠지는 문장 ${auto}곳 (살펴본 글 ${looked}편)`);
 process.exit(past.length ? 1 : 0);

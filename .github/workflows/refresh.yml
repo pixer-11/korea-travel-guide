@@ -152,6 +152,13 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: node scripts/refresh-travel-alerts.mjs
 
+      # "Closed for maintenance from 12 to 18 January 2027" is right until the 18th. Its
+      # successor waits in data/dated-edits.json and goes in the night after, in all five
+      # languages at once (lib/dated-edits.mjs, 2027-01-03). Free.
+      - name: Take out sentences whose day has passed
+        continue-on-error: true
+        run: node scripts/apply-dated-edits.mjs
+
       # Which words are ordinary English, measured from our own guides rather
       # than listed by hand — the event hero search asks it of every anchor it
       # picks. The corpus grows daily, so the answer drifts; rebuilding it here
@@ -179,7 +186,7 @@ jobs:
           git add src/content/posts src/content/i18n data/translation-quality.json \
                   data/refresh-cursor.json data/visual-audit.json data/places-budget.json \
                   data/common-words.json data/prose-patches.json data/hours-fix-failed.json \
-                  data/travel-alerts.json
+                  data/travel-alerts.json data/dated-edits.json data/full-audit-seen.json
           # A staged DELETION here is never this job's intent: it only rewrites
           # figures in files that already exist. Windows disk cleanup emptied a
           # worktree on 2026-08-13 and a directory-wide `git add` is exactly how
