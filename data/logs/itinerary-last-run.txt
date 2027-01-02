@@ -8,9 +8,7 @@ Tokyo, Japan — 25 qualifying post(s), variants: 3, 5
   = Tokyo 5d — unchanged, skipping
 
 Bangkok, Thailand — 28 qualifying post(s), variants: 3, 5
-  ↻ Bangkok 3d — the way between two stops changed, regenerating
-  ~ Bangkok 3d — same plan, keeping its text
-  ✅ Bangkok 3d — updated
+  = Bangkok 3d — unchanged, skipping
   = Bangkok 5d — unchanged, skipping
 
 Bali, Indonesia — 16 qualifying post(s), variants: 3
@@ -131,7 +129,7 @@ SKIP new city "Victoria" — weekly new-city cap (2/7d) reached
 SKIP new city "Washington DC" — weekly new-city cap (2/7d) reached
 SKIP new city "York" — weekly new-city cap (2/7d) reached
 
-Done.
+Done. Nothing changed.
 
 🗺️  Un-park: 0 republished · 0 still held
 UNPARK_SUMMARY freed=0 held=0
