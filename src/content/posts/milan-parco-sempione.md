@@ -88,7 +88,7 @@ Along the way sit the park's landmarks:
 - **Palazzo dell'Arte**, home to the Triennale design museum
 - **Civic Aquarium**, one of Europe's oldest aquariums, built for the 1906 World Fair
 - **Arena Civica**, a neoclassical amphitheater used for public events
-- An artificial lake with rowboats near the castle end
+- An artificial lake near the castle end
 
 Paved paths loop the whole park, so a full circuit on foot takes about an hour; add 30 minutes to detour into the Triennale or aquarium.
 

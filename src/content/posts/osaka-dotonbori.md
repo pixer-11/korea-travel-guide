@@ -1,9 +1,6 @@
 ---
 title: 'Dotonbori: Where to Eat in Osaka'
-description: >-
-  Dotonbori, along the canal in Chuo Ward, is Osaka's best one-stop strip for
-  the city's signature street food — takoyaki, okonomiyaki, kushikatsu, and
-  ramen — eaten standing up under neon billboards like the Glico Running Man.
+description: Dotonbori, along the canal in Chuo Ward, is Osaka's best one-stop strip for the city's signature street food — takoyaki, okonomiyaki, kushikatsu, and ramen — eaten standing up under a wall of neon billboards.
 country: Japan
 region: Osaka
 category: restaurant
@@ -40,14 +37,14 @@ place:
 tags:
   - osaka
   - Dotonbori
-quickAnswer: Dotonbori, along the canal in Chuo Ward, is Osaka's best one-stop strip for the city's signature street food — takoyaki, okonomiyaki, kushikatsu, and ramen — eaten standing up under neon billboards like the Glico Running Man. Come hungry between 5pm and 8pm for the full atmosphere, spend 2–3 hours grazing rather than sitting for one meal, and expect crowds year-round.
+quickAnswer: Dotonbori, along the canal in Chuo Ward, is Osaka's best one-stop strip for the city's signature street food — takoyaki, okonomiyaki, kushikatsu, and ramen — eaten standing up under a wall of neon billboards. Come hungry between 5pm and 8pm for the full atmosphere, spend 2–3 hours grazing rather than sitting for one meal, and expect crowds year-round.
 faq:
   - q: What's the nearest station to Dotonbori?
     a: Namba Station (Midosuji, Yotsubashi, Sennichimae subway lines, plus Nankai/Kintetsu) is closest. Use exit 14 or 25 and walk about 5 minutes north to the canal.
   - q: How much time should I budget?
     a: Plan on 2–3 hours to walk the strip and graze at multiple stalls; it's designed for sampling several dishes rather than one long sit-down meal.
   - q: What food is Dotonbori known for?
-    a: Takoyaki, okonomiyaki/modanyaki, kushikatsu, and Osaka-style ramen are the signature dishes; the giant mechanical crab and Glico Running Man signs mark well-known spots.
+    a: Takoyaki, okonomiyaki/modanyaki, kushikatsu, and Osaka-style ramen are the signature dishes; the giant mechanical crab marks one of the best-known restaurants.
   - q: Is Dotonbori expensive?
     a: Street food like takoyaki and skewers is inexpensive (a few hundred yen per item), making it easy to eat well on a modest budget; sit-down restaurants cost more but rarely reach high-end pricing.
   - q: When is the best time to visit for photos without heavy crowds?
@@ -57,7 +54,7 @@ updatedDate: '2027-01-02'
 ---
 ## Why Dotonbori is Osaka's food capital
 
-Dotonbori runs along the south bank of the Dotonbori canal in Chuo Ward, and it's less a single restaurant strip than the physical embodiment of Osaka's food culture, "kuidaore", eat until you go broke. The district is famous for its wall of illuminated signage, above all the Glico Running Man billboard, plus giant mechanical crabs, dragons, and puffer fish marking restaurant entrances.
+Dotonbori runs along the south bank of the Dotonbori canal in Chuo Ward, and it's less a single restaurant strip than the physical embodiment of Osaka's food culture, "kuidaore", eat until you go broke. The district is famous for its wall of illuminated signage, above all the Glico Running Man billboard, plus giant mechanical crabs and a dragon marking restaurant entrances. The Glico sign is being rebuilt: the sixth version was switched off at the end of November 2026, and the seventh is due to be unveiled in spring 2027. While the work lasts, a specially designed cover hangs in its place.
 
 It's firmly established as one of Japan's most-visited food destinations, and the crowds on any given evening prove it.
 

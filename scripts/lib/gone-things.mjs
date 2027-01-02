@@ -33,12 +33,13 @@ export const GONE = [
   { where: 'Siem Reap', name: /elephant rides?/i, what: '프놈바켕 코끼리 타기', since: '2020-01-01', from: 'siem-reap-phnom-bakheng-temple' },
   { where: 'Beijing', name: /Foreign Languages? Bookstore/, what: '왕푸징 외문서점', since: '2023-12-01', from: 'beijing-wangfujing-bookstore' },
   { where: 'Hong Kong', name: /Symphony of Lights/, what: '심포니 오브 라이트 빛 공연', since: '2026-11-18', from: 'tsim-sha-tsui-tsim-sha-tsui-promenade' },
+  { where: 'Osaka', name: /Glico/, what: '도톤보리 글리코 간판(새 간판 공사)', since: '2026-12-01', until: '2027-05-31', from: 'osaka-dotonbori' },
   { where: 'Perth', name: /Arthur Fairall/, what: '아서 페어럴 놀이터', since: '2025-01-01', from: 'perth-kings-park-and-botanic-garden' },
   { where: 'Luxor', name: /tomb of Nefertari|Nefertari['’]s tomb|QV ?66/i, what: '네페르타리 무덤(QV66)', since: '2024-03-05', from: 'luxor-valley-of-the-queens' },
 ];
 
 // "없어졌다"고 말하는 낱말. 같은 문장이나 바로 앞뒤 문장에 하나라도 있으면 글은 이미 사실을 말하고 있다.
-const SAYS_SO = /\b(?:clos(?:ed|es|ing|ure)|shut|ended|stopped|no longer|demolish(?:ed)?|discontinued|gone|banned|removed|replaced|former(?:ly)?|used to|older guide\w*|torn down|ceased|defunct|cleared|retired|renovation|restoration|reopen\w*|older photos|final (?:performance|show))\b/i;
+const SAYS_SO = /\b(?:clos(?:ed|es|ing|ure)|shut|ended|stopped|no longer|demolish(?:ed)?|discontinued|gone|banned|removed|replaced|former(?:ly)?|used to|older guide\w*|torn down|ceased|defunct|cleared|retired|renovation|restoration|reopen\w*|being rebuilt|switched off|older photos|final (?:performance|show))\b/i;
 
 const sentences = (text) => String(text).split(/(?<=[.!?])\s+|\n+/).map((s) => s.trim()).filter(Boolean);
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mount-bromo-king-kong-hill
-srcHash: 'fcb4e5554f46'
+srcHash: 'cf01aedaca83'
 title: 'King Kong Hill: guía de viaje del monte Bromo (4.7★)'
 description: 'King Kong Hill es un mirador para ver el amanecer situado justo por debajo de Penanjakan, en el borde de la caldera de Tengger, en el monte Bromo, al que se llega a pie desde la aldea de Cemoro Lawang, aún de noche, o en jeep. 4.7★ (3,989 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: King Kong Hill es un mirador para ver el amanecer situado justo por debajo de Penanjakan, en el borde de la caldera de Tengger, en el monte Bromo, al que se llega a pie desde la aldea de Cemoro Lawang, aún de noche, o en jeep. Los fines de semana, la mayor afluencia se concentra entre las 7am y las 8am, justo después de que salga el sol. Si prefiere contemplar el mar de arena con más calma, vaya entre semana de 1pm a 3pm, o bien los fines de semana a cualquier hora a partir de las 12pm.
@@ -78,7 +78,7 @@ Para toda la mañana, mirador y Mar de Arena incluidos, calcule entre cuatro y s
 
 ## Qué llevar a la altura de la caldera
 
-Cemoro Lawang está a unos 2,000 metros de altitud. Antes del amanecer hace un frío capaz de sorprender a quien acaba de llegar del bochorno de Surabaya.
+Cemoro Lawang está a unos 2,200 metros de altitud. Antes del amanecer hace un frío capaz de sorprender a quien acaba de llegar del bochorno de Surabaya.
 
 - Una prenda de abrigo, gorro y guantes, ya que la mayor parte de la espera se pasa sin moverse.
 - Una linterna frontal, para llevar las manos libres por el irregular sendero del borde.

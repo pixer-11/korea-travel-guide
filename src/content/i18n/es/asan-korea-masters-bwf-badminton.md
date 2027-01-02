@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: asan-korea-masters-bwf-badminton
-srcHash: 'a1ce69f4d813'
+srcHash: '07b53f7a9e43'
 title: 'Korea Masters (bádminton BWF): fechas, entradas y sede en Asan'
 description: El Korea Masters 2026 de bádminton BWF estaba previsto para noviembre de 2026 en el Gimnasio Yi Sun-sin de Asan, en la provincia de Chungcheong del Sur.
-quickAnswer: El Korea Masters de bádminton BWF estaba previsto para noviembre de 2026 en el Gimnasio Yi Sun-sin (Yi Sun-sin Gymnasium) de Asan, en la provincia de Chungcheong del Sur. En las últimas temporadas había formado parte de la categoría Super 300 del BWF World Tour. La mayoría de los visitantes llegaba a Asan en KTX o SRT hasta la estación de Cheonan-Asan, o bien en la línea 1 del metro de Seúl hasta Onyangoncheon.
+quickAnswer: El Korea Masters de bádminton BWF estaba previsto para noviembre de 2026 en el Gimnasio Yi Sun-sin (Yi Sun-sin Gymnasium) de Asan, en la provincia de Chungcheong del Sur. En las últimas temporadas había formado parte de la categoría Super 300 del BWF World Tour. La mayoría de los visitantes llegaba a Asan en KTX hasta la estación de Cheonan-Asan, o bien en la línea 1 del metro de Seúl hasta Onyangoncheon.
 faq:
   - q: ¿Cuándo y dónde era el Korea Masters 2026?
     a: El Korea Masters estaba previsto para noviembre de 2026 en el Gimnasio Yi Sun-sin de Asan, en la provincia de Chungcheong del Sur. En este torneo, las finales solían disputarse en domingo.
   - q: ¿Cómo se llegaba a Asan desde Seúl?
-    a: La opción más rápida era el KTX o el SRT hasta la estación de Cheonan-Asan, a bastante menos de una hora desde la estación de Seúl o desde Suseo. La línea 1 del metro de Seúl también llegaba a Asan y a la estación de Onyangoncheon en unas dos horas. Desde cualquiera de las dos estaciones, el trayecto en taxi hasta el gimnasio era corto y no costaba encontrar uno.
+    a: La opción más rápida era el KTX hasta la estación de Cheonan-Asan, a bastante menos de una hora desde la estación de Seúl o desde Suseo. La línea 1 del metro de Seúl también llegaba a Asan y a la estación de Onyangoncheon en unas dos horas. Desde cualquiera de las dos estaciones, el trayecto en taxi hasta el gimnasio era corto y no costaba encontrar uno.
   - q: ¿De qué categoría era el torneo?
     a: En las últimas temporadas, el Korea Masters había sido un torneo Super 300 del BWF World Tour. Incluía individual y dobles, tanto masculinos como femeninos, además de dobles mixtos. Era habitual que jóvenes promesas compartieran cuadro con figuras consagradas, y las finales solían jugarse en domingo.
   - q: ¿Dónde solían alojarse los visitantes?
@@ -40,7 +40,7 @@ Las primeras rondas solían repartirse entre varias pistas contiguas, y el públ
 
 ## Cómo llegar a Asan desde Seúl
 
-El trayecto era sencillo. La estación de Cheonan-Asan, con parada de KTX y SRT, daba servicio a la zona, y los trenes de alta velocidad desde la estación de Seúl o desde Suseo tardaban bastante menos de una hora.
+El trayecto era sencillo. La estación de Cheonan-Asan, con parada de KTX, daba servicio a la zona, y los trenes de alta velocidad desde la estación de Seúl o desde Suseo tardaban bastante menos de una hora.
 
 Más barata y más lenta era la línea 1 del metro de Seúl, que seguía hacia el sur pasando por Cheonan hasta Asan y la estación de Onyangoncheon; desde el centro de Seúl, el viaje completo duraba unas dos horas. Con la tarjeta T-money se pagaban el metro, los autobuses locales y la mayoría de los taxis. A la salida de ambas estaciones esperaban filas de taxis, y los conductores de la zona conocían el gimnasio por su nombre.
 

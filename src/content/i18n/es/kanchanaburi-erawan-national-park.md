@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kanchanaburi-erawan-national-park
-srcHash: 'cc3995e47355'
+srcHash: '88697d120611'
 title: 'Parque Nacional de Erawan: Guía de viaje de Kanchanaburi (4.6★)'
 description: 'A unas dos horas de la ciudad de Kanchanaburi, el Parque Nacional de Erawan es famoso por su cascada turquesa de siete niveles y sus piscinas naturales excavadas en la piedra caliza. 4.6★ (17.037 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'A unas dos horas de la ciudad de Kanchanaburi, el Parque Nacional de Erawan es famoso por su cascada turquesa de siete niveles y sus piscinas naturales excavadas en la piedra caliza. Conviene llegar justo a las 8:00, cuando abre, ya que es el momento más tranquilo, entre las 8:00 y las 10:00; a media mañana los fines de semana (11:00–16:00) los niveles inferiores se llenan de gente. Hay que reservar el día completo: un mínimo de 3 a 4 horas si se quiere recorrer los siete niveles a pie y nadar.'
@@ -28,11 +28,11 @@ El agua aquí atraviesa piedra caliza, razón por la cual tiene ese tono turques
 
 Erawan se encuentra en pleno distrito de Si Sawat, a unos 65 km de la ciudad de Kanchanaburi, por lo que conviene calcular entre 1,5 y 2 horas en coche o minibús. La mayoría de las mañanas salen songthaews desde la terminal de autobuses de Kanchanaburi, aunque alquilar un coche o una scooter permite controlar mejor los horarios.
 
-Desde la entrada del parque, un sendero señalizado sigue el curso del arroyo y pasa por los siete niveles. No hay servicio de transporte interno: hay que caminar, y el camino se vuelve más pedregoso y empinado a medida que se asciende.
+Desde la entrada del parque, un sendero señalizado sigue el curso del arroyo y pasa por los siete niveles. Un carrito de golf cubre, por un pequeño importe, los cerca de 700 metros entre el centro de visitantes y los primeros niveles. Desde ahí hay que caminar, y el camino se vuelve más pedregoso y empinado a medida que se asciende.
 
-- Niveles 1 y 2: llano, pavimentado, apto para sillas de ruedas y cochecitos
-- Niveles 3 a 5: sendero de tierra, con algunos tramos donde hay que trepar con ayuda de cuerdas
-- Niveles 6 y 7: rocas empinadas y resbaladizas, es imprescindible calzado resistente
+- Niveles 1 y 2: la parte fácil, al alcance de casi todo el mundo
+- Niveles 3 a 6: senderos y pasarelas, con parte del camino de hormigón
+- Nivel 7: al final hay que trepar por las rocas, es imprescindible calzado resistente
 
 ## Qué ver y qué hacer
 

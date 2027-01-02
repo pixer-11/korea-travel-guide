@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: osaka-dotonbori
-srcHash: 'c4f688b3198e'
+srcHash: '8ea843fe7838'
 title: 'Dotonbori: dónde comer en Osaka'
-description: Dotonbori, a orillas del canal en el barrio de Chuo, es la mejor zona de Osaka para probar de una sola vez la comida callejera emblemática de la ciudad —takoyaki, okonomiyaki, kushikatsu y ramen—, comida de pie bajo carteles de neón como el del Hombre Corredor de Glico.
-quickAnswer: Dotonbori, a orillas del canal en el barrio de Chuo, es la mejor zona de Osaka para probar de una sola vez la comida callejera emblemática de la ciudad —takoyaki, okonomiyaki, kushikatsu y ramen—, comida de pie bajo carteles de neón como el del Hombre Corredor de Glico. Ve con hambre entre las 5 y las 8 de la tarde para vivir el ambiente al máximo, dedica entre 2 y 3 horas a ir probando bocados en lugar de sentarte a una sola comida, y espera encontrar mucha gente durante todo el año.
+description: Dotonbori, a orillas del canal en el barrio de Chuo, es la mejor zona de Osaka para probar de una sola vez la comida callejera emblemática de la ciudad —takoyaki, okonomiyaki, kushikatsu y ramen—, comida de pie bajo un muro de carteles de neón.
+quickAnswer: Dotonbori, a orillas del canal en el barrio de Chuo, es la mejor zona de Osaka para probar de una sola vez la comida callejera emblemática de la ciudad —takoyaki, okonomiyaki, kushikatsu y ramen—, comida de pie bajo un muro de carteles de neón. Ve con hambre entre las 5 y las 8 de la tarde para vivir el ambiente al máximo, dedica entre 2 y 3 horas a ir probando bocados en lugar de sentarte a una sola comida, y espera encontrar mucha gente durante todo el año.
 faq:
   - q: ¿Cuál es la estación más cercana a Dotonbori?
     a: La estación de Namba (líneas de metro Midosuji, Yotsubashi y Sennichimae, además de Nankai/Kintetsu) es la más cercana; toma la salida 14 o 25 y camina unos 5 minutos hacia el norte hasta llegar al canal.
   - q: ¿Cuánto tiempo debería reservar para la visita?
     a: Calcula entre 2 y 3 horas para recorrer la zona y picar en varios puestos; está pensada para probar distintos platillos en lugar de hacer una sola comida larga y sentada.
   - q: ¿Por qué comida es conocido Dotonbori?
-    a: El takoyaki, el okonomiyaki/modanyaki, el kushikatsu y el ramen al estilo Osaka son los platos emblemáticos; el cangrejo mecánico gigante y el cartel del Hombre Corredor de Glico marcan los lugares más conocidos.
+    a: El takoyaki, el okonomiyaki/modanyaki, el kushikatsu y el ramen al estilo Osaka son los platos emblemáticos; el cangrejo mecánico gigante señala uno de los restaurantes más conocidos.
   - q: ¿Es caro comer en Dotonbori?
     a: La comida callejera, como el takoyaki y los espetos, es económica (unos pocos cientos de yenes por porción), lo que hace fácil comer bien con un presupuesto modesto; los restaurantes con servicio de mesa cuestan más, pero rara vez llegan a precios elevados.
   - q: ¿Cuál es el mejor momento para tomar fotos sin demasiada gente?
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué Dotonbori es la capital gastronómica de Osaka
 
-Dotonbori se extiende por la orilla sur del canal Dotonbori, en el barrio de Chuo (Chuo Ward), y es menos una simple hilera de restaurantes que la encarnación física de la cultura gastronómica de Osaka, el "kuidaore" —comer hasta arruinarse—. El distrito es famoso por su muro de carteles iluminados, sobre todo el del Hombre Corredor de Glico (Glico Running Man), además de cangrejos mecánicos gigantes, dragones y peces globo que marcan las entradas de los restaurantes.
+Dotonbori se extiende por la orilla sur del canal Dotonbori, en el barrio de Chuo (Chuo Ward), y es menos una simple hilera de restaurantes que la encarnación física de la cultura gastronómica de Osaka, el "kuidaore" —comer hasta arruinarse—. El distrito es famoso por su muro de carteles iluminados, sobre todo el del Hombre Corredor de Glico (Glico Running Man), además de cangrejos mecánicos gigantes y un dragón que marcan las entradas de los restaurantes. El cartel de Glico está en obras: la sexta versión se apagó a finales de noviembre de 2026 y la séptima se presentará en la primavera de 2027. Mientras duran las obras, lo cubre una lona de diseño especial.
 
 Dotonbori se ha consolidado firmemente como uno de los destinos gastronómicos más visitados de Japón, y la multitud que se reúne cualquier noche lo confirma.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cordoba-torre-de-la-calahorra
-srcHash: '59a3da6d6290'
+srcHash: 'ac051fc3a762'
 title: 'Torre de la Calahorra: Guía de viaje de Córdoba (4,5★)'
 description: 'La Torre de la Calahorra es la torre-puerta fortificada de origen musulmán que vigila el extremo sur del Puente Romano de Córdoba, y hoy alberga un pequeño museo sobre Al-Ándalus y una azotea con las mejores vistas de la Mezquita de la ciudad. 4,5★ (4.703 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Torre de la Calahorra es la torre-puerta fortificada de origen musulmán que vigila el extremo sur del Puente Romano de Córdoba, y hoy alberga un pequeño museo sobre Al-Ándalus y una azotea con las mejores vistas de la Mezquita de la ciudad. Calcule entre 45 y 60 minutos para la visita. El horario cambia según la temporada y solo hay cierre al mediodía de junio a septiembre, así que consúltelo y procure ir a última hora del día; en verano, el momento con menos gente es entre las 19:00 y las 20:00.
@@ -26,7 +26,7 @@ Por dentro no es un monumento vacío. Alberga un pequeño museo sobre Al-Ándalu
 
 ## Qué se puede ver realmente
 
-La planta baja sitúa el contexto histórico, pero lo mejor está arriba. Una estrecha escalera de caracol conduce, a través de cámaras de piedra de techo bajo, a una serie de escenas con figuras de cera de filósofos como Averroes y Maimónides, narradas por la audioguía.
+La planta baja sitúa el contexto histórico, pero lo mejor está arriba. La escalera conduce, a través de cámaras de piedra de techo bajo, a una serie de escenas con figuras de cera de filósofos como Averroes y Maimónides, narradas por la audioguía.
 
 Una de las salas contiene una gran maqueta a escala de la Alhambra de Granada, que merece la pena aunque ya se haya visitado el monumento real. Si se sigue subiendo, se llega a la terraza abierta de la azotea, el verdadero motivo por el que la mayoría compra la entrada.
 
@@ -60,7 +60,7 @@ Se trata de una parada muy conocida en cualquier itinerario por Córdoba, no de 
 
 - De junio a septiembre, acuda en el tramo de 19:00 a 20:00, cuando baja la afluencia tanto entre semana como en fin de semana
 - Utilice la audioguía incluida: las salas con figuras de cera tienen muy poco texto expuesto y se entienden mucho mejor con la narración
-- Lleve calzado plano, ya que la escalera de caracol es estrecha, irregular y no cuenta con ascensor
+- Lleve calzado plano para subir y bajar las escaleras
 - Cruce el Puente Romano con calma de camino a la torre: forma parte de la experiencia, no es solo el trayecto de acceso
 - No confunda este lugar con el Alcázar de los Reyes Cristianos, en la otra orilla; son dos sitios distintos con entradas independientes
 

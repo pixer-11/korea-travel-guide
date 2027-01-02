@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: milan-parco-sempione
-srcHash: '2dfb3be6cf96'
+srcHash: 'fde064649379'
 title: 'Parco Sempione: guía de viaje de Milán (4,6★)'
 description: 'El Parco Sempione se extiende detrás del Castillo Sforzesco, en pleno centro de Milán, y abre todos los días a partir de las 6:00, con entrada gratuita. 4,6★ (86.880 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Parco Sempione se extiende detrás del Castillo Sforzesco, en pleno centro de Milán, y abre todos los días a partir de las 6:00, con entrada gratuita. De abril a septiembre cierra a medianoche y de octubre a marzo, a las 22:00. Es el parque más grande del centro de Milán y uno de los más concurridos, por lo que los fines de semana entre las 11:00 y las 21:00 se llena rápidamente; conviene ir antes de las 11:00 o después de las 21:00 para encontrar espacio libre en el césped. Calcule entre 1 y 2 horas para un recorrido que pase por el Arco della Pace y la Torre Branca.
@@ -30,7 +30,7 @@ A lo largo del recorrido se encuentran los puntos más destacados del parque:
 - El **Palazzo dell'Arte**, sede del museo de diseño Triennale
 - El **Acuario Cívico** (Acquario Civico), uno de los acuarios más antiguos de Europa, construido para la Exposición Universal de 1906
 - La **Arena Civica**, un anfiteatro neoclásico que se usa para eventos públicos
-- Un lago artificial con botes de remo cerca del extremo del castillo
+- Un lago artificial cerca del extremo del castillo
 
 Caminos pavimentados recorren todo el parque en bucle, así que dar la vuelta completa a pie lleva alrededor de una hora; hay que sumar 30 minutos más si se quiere hacer una parada en la Triennale o en el acuario.
 

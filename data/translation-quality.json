@@ -11025,7 +11025,7 @@
   "at": "2026-12-27T17:00:47.783Z"
  },
  "ja/kumamoto-kumamoto-castle": {
-  "hash": "dd5d358d0152",
+  "hash": "ee07b71a0cd2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -38297,7 +38297,7 @@
   "at": "2026-12-14T07:49:33.904Z"
  },
  "ko/asan-korea-masters-bwf-badminton": {
-  "hash": "47e62644f383",
+  "hash": "3665837b574e",
   "score": 1,
   "registerBreak": false,
   "worst": "장군은 자신의 이름이 붙은 배드민턴 경기장을 상상조차 못 했겠지만, 그 경기장은 이 고장과 꽤 잘 어울린다",
@@ -39095,7 +39095,7 @@
   "at": "2026-11-15T07:50:24.620Z"
  },
  "es/asan-korea-masters-bwf-badminton": {
-  "hash": "5482fdfeed84",
+  "hash": "d55df86e4bc5",
   "score": 1,
   "registerBreak": false,
   "worst": "Un volante lanzado en un remate a plena potencia viaja más rápido de lo que el ojo",
@@ -39109,7 +39109,7 @@
   "at": "2026-11-15T07:50:27.440Z"
  },
  "ja/asan-korea-masters-bwf-badminton": {
-  "hash": "b4e72c40bcda",
+  "hash": "680fc6c6688c",
   "score": 1,
   "registerBreak": false,
   "worst": "伸び盛りの若手と実績ある選手が同じ組み合わせに並ぶことが多く、序盤のラウンドから質の高い試合がいくつも同時に見られるのです。",
@@ -39123,7 +39123,7 @@
   "at": "2026-11-15T07:50:51.499Z"
  },
  "zh/asan-korea-masters-bwf-badminton": {
-  "hash": "1f0919155e86",
+  "hash": "97a9bba2db29",
   "score": 1,
   "registerBreak": false,
   "worst": "城市不大，上午逛显忠祠，下午看半决赛，晚上泡温泉，一天就能轻松安排下来。",
@@ -47124,21 +47124,21 @@
   "at": "2026-12-27T05:01:38.088Z"
  },
  "ko/kumamoto-kumamoto-castle": {
-  "hash": "f00ef0dfa469",
+  "hash": "095eeb842fb2",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T05:01:38.088Z"
  },
  "es/kumamoto-kumamoto-castle": {
-  "hash": "63bc70f90b3c",
+  "hash": "112dec75fc82",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T05:01:38.088Z"
  },
  "zh/kumamoto-kumamoto-castle": {
-  "hash": "5fec4714755a",
+  "hash": "fa6f694c882b",
   "score": 1,
   "registerBreak": false,
   "worst": "",
@@ -54565,28 +54565,28 @@
   "at": "2026-12-27T20:22:30.269Z"
  },
  "ko/milan-parco-sempione": {
-  "hash": "5b6041620b53",
+  "hash": "ec906d035ba5",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T20:22:30.269Z"
  },
  "ja/milan-parco-sempione": {
-  "hash": "99590c848731",
+  "hash": "eef0b53a4b08",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T20:22:30.269Z"
  },
  "es/milan-parco-sempione": {
-  "hash": "9bf9f549f7da",
+  "hash": "a3f5fd1474b7",
   "score": 1,
   "registerBreak": false,
   "worst": "",
   "at": "2026-12-27T20:22:30.269Z"
  },
  "zh/milan-parco-sempione": {
-  "hash": "f574229fa28c",
+  "hash": "ad6d4830fa96",
   "score": 1,
   "registerBreak": false,
   "worst": "",

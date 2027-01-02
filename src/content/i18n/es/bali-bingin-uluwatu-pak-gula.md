@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bali-bingin-uluwatu-pak-gula
-srcHash: '6f610b7dfb1c'
+srcHash: '927924aa2cbe'
 title: 'Pak Gula, Uluwatu (Bingin): Platos Destacados, Horarios y Reservas'
 description: 'Pak Gula en Bingin, Uluwatu: qué pedir del menú asian-fusion (bao de cerdo char siu, platos para compartir), cuándo va menos gente, cómo reservar y qué esperar. Valoración de 4.9.'
 quickAnswer: Pak Gula es un restaurante de fusión asiática de dos plantas en Bingin, Uluwatu, del equipo detrás de The Cashew Tree, conocido por sus platos para compartir como el bao de cerdo char siu y su sólida carta de cócteles. Reserva con antelación, idealmente para el atardecer o la noche.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Bingin ha sido durante mucho tiempo el enclave surfero de acantilados de Uluwatu, más conocido por su surf y sus sencillos warungs que por una oferta gastronómica refinada (los warungs y las casas de huéspedes del propio acantilado fueron demolidos en julio de 2025). Pak Gula cambia esa ecuación. Viene del equipo detrás de The Cashew Tree, uno de los nombres más fiables de la escena gastronómica informal y "cool" de Canggu y Uluwatu, y trae ese mismo enfoque social, pensado para compartir y con cuidado diseño a Bingin.
+Bingin ha sido durante mucho tiempo el enclave surfero de acantilados de Uluwatu, más conocido por su surf y sus sencillos warungs que por una oferta gastronómica refinada (los warungs y las casas de huéspedes del propio acantilado fueron demolidos en julio de 2025). Pak Gula cambia esa ecuación. Viene del equipo detrás de The Cashew Tree, uno de los nombres más fiables de la escena gastronómica informal y "cool" de Uluwatu, y mantiene ese mismo enfoque social, pensado para compartir y con cuidado diseño. The Cashew Tree también está en Bingin.
 
 El restaurante se distribuye en dos plantas, lo que en la práctica se traduce en ambientes distintos según el nivel: espera una planta baja más tranquila para quienes llegan sin reserva y una planta superior más animada, apta para grupos y copas nocturnas. Para quienes ya han recorrido los beach clubs de Uluwatu y Padang Padang, Pak Gula es el tipo de parada que le da a la zona una auténtica identidad nocturna, más allá de ser solo una escala escénica de un día de excursión.
 

@@ -55,7 +55,7 @@ faq:
     a: The lighthouse interior is generally not open to the public. You can see the 1865 tower up close from the fortress grounds next to the chapel.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## A whitewashed room at the top of Macau
@@ -78,7 +78,7 @@ These walls show early Macau's mix of cultures as it really looked, not as a mus
 
 ## Lighthouse, fortress walls and tunnels
 
-The **Guia Lighthouse** stands right beside the chapel. It's a white tower, first lit in 1865, and it was the first modern lighthouse on the China coast. Its interior is generally not open to the public. Near the lighthouse is the mast that once flew Macau's typhoon warning signals.
+The **Guia Lighthouse** stands right beside the chapel. It's a white tower, first lit in 1865, and it was the first modern lighthouse on the China coast. Its interior is generally not open to the public. Near the lighthouse is the mast where Macau's typhoon warning signals are still hoisted.
 
 Follow the fortress ramparts around the summit. You get views across the peninsula towards the Outer Harbour and over to Taipa. Below the fort, a network of military tunnels and air-raid shelters cuts into the hillside, and one section, Complex A, is open Tuesday to Sunday, 10am to 5pm. Allow 45 minutes to an hour for the whole hilltop. Add more if you plan to walk down.
 

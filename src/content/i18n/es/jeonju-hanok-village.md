@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jeonju-hanok-village
-srcHash: 'fde07809dc08'
+srcHash: 'd23da0118833'
 title: Aldea Hanok de Jeonju
 description: La Aldea Hanok de Jeonju (Jeonju Hanok Village), en la zona de Pungnam-dong/Gyo-dong cerca del casco antiguo de Jeonju, es la mayor concentración de casas tradicionales hanok de Corea del Sur (unas 800 construcciones), ideal para explorar a pie en 3-5 horas.
 quickAnswer: La Aldea Hanok de Jeonju (Jeonju Hanok Village), en la zona de Pungnam-dong/Gyo-dong cerca del casco antiguo de Jeonju, es la mayor concentración de casas tradicionales hanok de Corea del Sur (unas 800 construcciones), ideal para explorar a pie en 3-5 horas. Ven a probar el bibimbap de Jeonju, a pasear vestido con hanbok de alquiler para hacerte fotos, y a visitar el Santuario Gyeonggijeon; ve temprano por la mañana o entre semana para evitar las multitudes. Se llega en KTX hasta la Estación de Jeonju y luego un breve trayecto en taxi o autobús, ya que la ciudad no tiene metro.
@@ -26,7 +26,7 @@ Jeonju misma se ha considerado durante mucho tiempo la cuna espiritual de la gas
 
 ## Cómo llegar
 
-Jeonju no tiene metro, así que la ruta habitual es tomar el tren de alta velocidad KTX o SRT hasta la Estación de Jeonju, y luego un taxi (unos 15-20 minutos) o un autobús urbano hasta la aldea hanok. Desde Seúl, los trenes KTX salen de la Estación de Yongsan y tardan entre 1 hora 40 minutos y 2 horas según la ruta.
+Jeonju no tiene metro, así que la ruta habitual es tomar el tren de alta velocidad KTX hasta la Estación de Jeonju, y luego un taxi (unos 15-20 minutos) o un autobús urbano hasta la aldea hanok. Desde Seúl, los trenes KTX salen de la Estación de Yongsan y tardan entre 1 hora 40 minutos y 2 horas según la ruta.
 
 Otra opción es tomar un autobús exprés desde la terminal Central City, en Gangnam (Seúl), hasta la terminal de autobuses exprés de Jeonju, desde donde la aldea queda a otros 10-15 minutos en taxi. Si llegas en autobús o tren, pregunta por "Hanok Maeul". Es el nombre que los lugareños y conductores reconocen al instante.
 

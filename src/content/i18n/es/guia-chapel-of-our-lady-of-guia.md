@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guia-chapel-of-our-lady-of-guia
-srcHash: '1a77d942ed1a'
+srcHash: '4d01032fd979'
 title: 'Capilla de Nuestra Señora de la Guía: guía de viaje'
 description: En lo alto de la Colina de la Guía, el punto más elevado de la península de Macao, la Capilla de Nuestra Señora de la Guía se alza dentro de la Fortaleza de la Guía, junto al faro de 1865.
 quickAnswer: Dentro de la Fortaleza de la Guía, en la colina del mismo nombre, se encuentra la Capilla de Nuestra Señora de la Guía. La colina es el punto más elevado de la península de Macao, y la capilla comparte recinto con el Faro de la Guía, de 1865. Abre todos los días de 10am a 5pm. Lo más cómodo es subir en el breve trayecto del Teleférico de la Guía, que sale del Jardín de Flora. Entre 45 y 60 minutos bastan para ver la capilla, sus frescos y las murallas de la fortaleza.
@@ -38,7 +38,7 @@ Lejos de ser una reconstrucción de museo, estos muros muestran el auténtico me
 
 ## El faro, las murallas y los túneles
 
-Justo al lado de la capilla se alza el **Faro de la Guía**, una torre blanca que se encendió por primera vez en 1865 y que fue el primer faro moderno de la costa china. Por lo general, su interior no está abierto al público. Cerca se encuentra el mástil en el que antaño se izaban las señales de alerta de tifón de Macao.
+Justo al lado de la capilla se alza el **Faro de la Guía**, una torre blanca que se encendió por primera vez en 1865 y que fue el primer faro moderno de la costa china. Por lo general, su interior no está abierto al público. Cerca se encuentra el mástil en el que todavía se izan las señales de alerta de tifón de Macao.
 
 Rodear la cumbre siguiendo las murallas de la fortaleza permite contemplar la península en dirección al Puerto Exterior y, más allá, hasta Taipa. Bajo el fuerte, la ladera está horadada por una red de túneles militares y refugios antiaéreos, y una de sus secciones, el Complejo A (Complex A), abre de martes a domingo, de 10:00 a 17:00. Reserve entre 45 minutos y una hora para recorrer toda la cima, y algo más si piensa bajar a pie.
 

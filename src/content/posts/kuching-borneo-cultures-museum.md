@@ -76,7 +76,7 @@ updatedDate: '2027-01-02'
 
 You walk in expecting a standard regional museum and leave having spent half a day. The Borneo Cultures Museum opened in 2022 as the anchor of Kuching's revamped museum campus, and it's built at a scale that surprises first-time visitors: five floors, four of them given over to exhibitions, in what is reportedly one of the largest museums in Malaysia.
 
-The building itself sets the tone. Sweeping ramps and glass atriums connect the floors, with sightlines down into gallery spaces stacked with longhouse carvings, hornbill effigies and glass cases of prehistoric tools.
+The building itself sets the tone. It has five floors, with the main galleries on levels 2 to 5, stacked with longhouse carvings, hornbill effigies and glass cases of prehistoric tools.
 
 ## What's inside
 
@@ -111,7 +111,7 @@ This museum is well-known and draws steady crowds, so the smart move isn't findi
 - **Arrive right at opening**, ideally on a weekday between 9am and 10am, when the galleries are close to empty and you can actually read the labels without jostling for space.
 - **Avoid weekend afternoons** (12pm–4pm) entirely if you have flexibility. That's when the museum is at its most crowded.
 - **Buy tickets on arrival** rather than assuming online booking is necessary; queues are manageable outside peak hours.
-- **Wear comfortable shoes for ramps, not stairs**, the building uses long sloped walkways between floors rather than elevators as the primary route, which adds distance but no real difficulty.
+- **Ask for a wheelchair if you need one.** The inquiry counter lends them to older visitors and people in need.
 - **Bring a light jacket**: the air conditioning is strong, especially noticeable after Kuching's humidity outside.
 - **Don't rush the top floor**. Many visitors run out of energy by floor four and skip the final galleries, which hold some of the strongest textile and beadwork displays.
 

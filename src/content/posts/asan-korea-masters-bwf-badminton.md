@@ -26,12 +26,12 @@ gallery: []
 tags:
   - asan
   - event
-quickAnswer: The Korea Masters (BWF Badminton) was set for November 2026 at Yi Sun-sin Gymnasium in Asan, South Chungcheong Province. In recent seasons it has been a Super 300 event on the BWF World Tour. Most visitors reach Asan by KTX or SRT to Cheonan-Asan Station, or on Seoul Subway Line 1 to Onyangoncheon.
+quickAnswer: The Korea Masters (BWF Badminton) was set for November 2026 at Yi Sun-sin Gymnasium in Asan, South Chungcheong Province. In recent seasons it has been a Super 300 event on the BWF World Tour. Most visitors reach Asan by KTX to Cheonan-Asan Station, or on Seoul Subway Line 1 to Onyangoncheon.
 faq:
   - q: When and where is the Korea Masters 2026?
     a: The Korea Masters was set for November 2026 at Yi Sun-sin Gymnasium in Asan, South Chungcheong Province. At this tournament the finals are usually played on the Sunday.
   - q: How do I get to Asan from Seoul?
-    a: The fastest route is the KTX or SRT to Cheonan-Asan Station, which takes well under an hour from Seoul Station or Suseo. Seoul Subway Line 1 also reaches Asan and Onyangoncheon Station in around two hours. From either station, taxis to the gymnasium are short and easy to find.
+    a: The fastest route is the KTX to Cheonan-Asan Station, which takes well under an hour from Seoul Station or Suseo. Seoul Subway Line 1 also reaches Asan and Onyangoncheon Station in around two hours. From either station, taxis to the gymnasium are short and easy to find.
   - q: What level of tournament is it?
     a: In recent seasons the Korea Masters has been a Super 300 event on the BWF World Tour. It covers men's and women's singles and doubles plus mixed doubles. Rising players often share the draw with established names, and the finals are usually played on the Sunday.
   - q: Where do visitors usually stay?
@@ -40,6 +40,7 @@ faq:
     a: Hyeonchungsa, the shrine to Admiral Yi Sun-sin, is the main sight, and it is especially attractive in November when the leaves turn. The Onyang Hot Springs bathhouses, Oeam Folk Village and Gongseri Catholic Church are also easy to reach between sessions.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 ## A tournament in Admiral Yi's hometown
 
@@ -63,7 +64,7 @@ The early rounds are usually spread across several courts side by side, and spec
 
 ## Reaching Asan from Seoul
 
-Getting there is simple. Cheonan-Asan Station is the KTX and SRT stop that serves the area. High-speed trains from Seoul Station or Suseo reach it in well under an hour.
+Getting there is simple. Cheonan-Asan Station is the KTX stop that serves the area. High-speed trains from Seoul Station or Suseo reach it in well under an hour.
 
 The cheaper, slower option is Seoul Subway Line 1. It continues south through Cheonan to Asan and Onyangoncheon Station, and the full trip from central Seoul takes around two hours. A T-money card covers the subway, local buses and most taxis. Taxis queue outside both stations, and local drivers know the gymnasium by name.
 

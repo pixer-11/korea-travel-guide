@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kumamoto-kumamoto-castle
-srcHash: '45cda06d4e17'
+srcHash: '0c1553ff0f59'
 title: 'Castillo de Kumamoto: Guía de viaje (4,5★)'
 description: 'El Castillo de Kumamoto, en el distrito de Chuo, en la ciudad de Kumamoto, es una fortaleza reconstruida de 1607 situada en lo alto de una colina, con un museo de historia dentro de su torre principal, y es uno de los tres grandes castillos de Japón. 4,5★ (26.107 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Castillo de Kumamoto, en el distrito de Chuo, en la ciudad de Kumamoto, es una fortaleza reconstruida de 1607 situada en lo alto de una colina, con un museo de historia dentro de su torre principal, y es uno de los tres grandes castillos de Japón. Abre de 9:00 a 17:00, con último acceso a las 16:00. Los días entre semana son los más tranquilos. Los fines de semana hay mucha gente entre las 10:00 y las 16:00. Conviene reservar unas dos horas, o más si se dedica tiempo a recorrer Sakuranobaba Josaien, la calle comercial situada a sus pies.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene reservar para la visita al castillo?
     a: Conviene calcular entre 90 minutos y 2 horas para la torre principal y el museo, y más tiempo si se explora Sakuranobaba Josaien, a los pies del castillo.
   - q: ¿Sigue el Castillo de Kumamoto en reparación por el terremoto?
-    a: Algunas zonas continúan en restauración tras los terremotos de 2016, y una pasarela elevada permite a los visitantes acercarse a las obras de reparación. Conviene confirmar el acceso actual antes de la visita.
+    a: Sí, en parte. Los muros y las torretas dañados en los terremotos de 2016 siguen en reconstrucción, y otro fuerte terremoto, el 28 de julio de 2026, derribó más tramos de muralla. El castillo reabrió el 13 de agosto de 2026, con la torre principal y la pasarela elevada abiertas. Conviene confirmar el acceso actual antes de la visita.
   - q: ¿Qué hay cerca para comer o ir de compras?
     a: Sakuranobaba Josaien, la calle de tiendas y restaurantes situada justo a los pies del castillo, ofrece especialidades locales de Kumamoto y tiendas de artesanía.
 ---
@@ -40,7 +40,7 @@ La torre principal no es una cáscara vacía: es un museo de historia en funcion
 
 En algunas plantas, unos paneles de vidrio permiten mirar directamente hacia abajo, hacia el ensamblaje de madera, una oportunidad poco común de ver cómo los ingenieros de la reconstrucción recrearon técnicas centenarias ocultando refuerzos modernos en su interior. Desde la planta superior, la vista se abre sobre la ciudad y, en días despejados, hacia las montañas que rodean la cuenca de Kumamoto.
 
-En el exterior, vale la pena seguir la pasarela elevada construida como parte de la recuperación tras el terremoto: permite a los visitantes acercarse a los muros que aún están en reparación sin interferir con los equipos que trabajan en la piedra. Resulta, curiosamente, una de las partes más memorables de la visita: andamios, grúas y piedra de 400 años conviviendo en la misma imagen.
+En el exterior, vale la pena seguir la pasarela elevada construida como parte de la recuperación tras el terremoto: permite a los visitantes acercarse a los muros que aún están en reparación sin interferir con los equipos que trabajan en la piedra. Resulta, curiosamente, una de las partes más memorables de la visita: andamios, grúas y piedra de 400 años conviviendo en la misma imagen. El terremoto del 28 de julio de 2026 cerró el castillo unas dos semanas y derribó más tramos de muralla, así que parte de esas obras es nueva.
 
 ## Cuándo ir
 

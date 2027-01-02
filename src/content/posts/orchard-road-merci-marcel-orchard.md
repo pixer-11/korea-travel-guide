@@ -97,7 +97,7 @@ faq:
       Palais Renaissance itself has boutique shopping, and ION Orchard, Ngee Ann
       City, and Wisma Atria are all within a 5–10 minute walk.
 aiGenerated: true
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -109,7 +109,7 @@ The Orchard outlet carries that same format into a mall setting, which is part o
 
 The address is 390 Orchard Road, #01-03/04 Palais Renaissance, Singapore 238871. The nearest station is Orchard MRT (North-South and Thomson-East Coast lines), roughly a 5–8 minute walk: take Exit 11, beside Landmark Orchard, and head west. Somerset MRT is a slightly longer walk in the other direction.
 
-Palais Renaissance itself is a smaller, boutique-heavy mall (Miu Miu, Balenciaga, and similar labels occupy the ground floor), so it's easy to miss if you're expecting a large mall entrance. The restaurant is right next to the mall entrance, with a leafy terrace.
+Palais Renaissance itself is a smaller, boutique-heavy mall, so it's easy to miss if you're expecting a large mall entrance. The restaurant is right next to the mall entrance, with a leafy terrace.
 
 ## What to eat
 

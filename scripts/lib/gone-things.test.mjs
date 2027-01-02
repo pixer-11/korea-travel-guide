@@ -15,6 +15,9 @@ test('없어졌다고 말하는 문장, 다른 도시, 아직 있는 것은 잡�
   assert.deepEqual(ask('Fremantle', 'Australia', 'The free CAT bus stopped running in 2023.'), []);
   assert.deepEqual(ask('Fremantle', 'Australia', 'Older maps show the CAT bus. It no longer runs.'), []);
   assert.deepEqual(ask('Perth', 'Australia', 'The free CAT bus runs every few minutes.'), []);
+  // 바로 다음 문장이 "새로 만드는 중"이라고 말하면 사실을 말한 것이다(2026-12 오사카 글리코 간판)
+  assert.deepEqual(ask('Osaka', 'Japan', 'Famous above all for the Glico billboard. The Glico sign is being rebuilt: the sixth was switched off in 2026.'), []);
+  assert.equal(ask('Osaka', 'Japan', 'Eat under the glowing Glico sign.').length, 1);
   assert.deepEqual(ask('Kyoto', 'Japan', 'A subway and bus one-day pass covers it.'), []);
 });
 

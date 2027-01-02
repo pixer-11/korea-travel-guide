@@ -1,6 +1,6 @@
 ---
 title: 'Dubai Water Canal: Jumeirah Travel Guide (4.6★)'
-description: The Dubai Water Canal is a 3.2km artificial waterway running through Al Safa and Jumeirah, lined with promenades, bridges, and the Dubai Water Canal Mall — free to walk anytime, since it's open 24 hours. 4.6★ (2,119 reviews). What visitors say, hours, and tips.
+description: The Dubai Water Canal is a 3.2km artificial waterway running through Al Safa and Jumeirah, lined with promenades and crossed by bridges. It's free to walk anytime, since it's open 24 hours. 4.6★ (2,119 reviews). What visitors say, hours, and tips.
 country: United Arab Emirates
 region: Jumeirah
 category: attraction
@@ -75,10 +75,10 @@ place:
 tags:
   - jumeirah
   - top attraction
-quickAnswer: The Dubai Water Canal is a 3.2km artificial waterway running through Al Safa and Jumeirah, lined with promenades, bridges, and the Dubai Water Canal Mall — free to walk anytime, since it's open 24 hours. Go early morning for the coolest air and softest light; on weekends it's calmest 7am–9am and busiest 9am–11pm. Budget 1-2 hours for a stroll, longer if you're cycling the full length.
+quickAnswer: The Dubai Water Canal is a 3.2km artificial waterway running through Al Safa and Jumeirah, lined with promenades and crossed by bridges. It's free to walk anytime, since it's open 24 hours. Go early morning for the coolest air and softest light; on weekends it's calmest 7am–9am and busiest 9am–11pm. Budget 1-2 hours for a stroll, longer if you're cycling the full length.
 faq:
   - q: How do I get to the Dubai Water Canal?
-    a: Taxi or ride-hailing app is easiest, especially for the Al Safa/Jumeira Second stretch near the mall. There's no metro stop directly on this section, and the ride from Downtown Dubai takes about 15–20 minutes.
+    a: Taxi or ride-hailing app is easiest, especially for the Al Safa/Jumeira Second stretch. There's no metro stop directly on this section, and the ride from Downtown Dubai takes about 15–20 minutes.
   - q: Is there an entry fee?
     a: No. The canal, its promenades, and bridges are public and free to access 24 hours a day, every day.
   - q: When is the quietest time to visit?
@@ -86,10 +86,10 @@ faq:
   - q: How long should I spend here?
     a: Plan for at least an hour to walk a meaningful stretch; if you rent a bike or e-scooter to cover more of the 3.2km canal, budget closer to two hours.
   - q: What's nearby?
-    a: Safa Park sits right alongside the canal, and the Dubai Water Canal Mall offers cafés and shops on the water's edge — both make easy add-ons to a canal walk.
+    a: Safa Park sits right alongside the canal and makes an easy add-on to a walk.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -101,7 +101,7 @@ It's less about one landmark and more about the walk itself. Joggers pass paddle
 
 The Al Safa stretch, near the address on Jumeira Second, is the easiest entry point for most visitors. Taxis and ride-hailing apps are the simplest way in. There's no metro station directly on this section of the canal.
 
-If you're coming from Downtown Dubai, a taxi takes roughly 15–20 minutes depending on traffic. Parking is available near Safa Park and the Dubai Water Canal Mall if you're driving yourself.
+If you're coming from Downtown Dubai, a taxi takes roughly 15–20 minutes depending on traffic. Parking is available near Safa Park if you're driving yourself.
 
 ## What to see and do
 
@@ -109,7 +109,6 @@ Walk or cycle the waterside promenade, paved paths run along both banks with ded
 
 Highlights along the route:
 
-- **Dubai Water Canal Mall**, shops, cafés, and shaded seating right on the water
 - **Safa Park**, green space backing onto the canal, good for a break
 - **Bridges**, several pedestrian crossings offer skyline views back toward Downtown
 - **Water taxis (abras)**, a cheap way to see the canal from the water itself
@@ -128,7 +127,7 @@ Evenings have their own appeal despite the crowds. The bridges and towers light 
 
 Locals treat the canal as a fitness loop, not a sightseeing checklist stop, so timing your visit like a runner rather than a tourist pays off. Early morning or after sunset is when the path feels most natural to use.
 
-Cash isn't really needed here, cafés and mall shops along the route take cards, and bike-rental stands typically run through an app or contactless payment. There's no ticket booth or entry gate anywhere on the canal itself; it's a public walkway, free at any hour.
+Cash isn't really needed here, cafés along the route take cards, and bike-rental stands typically run through an app or contactless payment. There's no ticket booth or entry gate anywhere on the canal itself; it's a public walkway, free at any hour.
 
 A few practical notes:
 

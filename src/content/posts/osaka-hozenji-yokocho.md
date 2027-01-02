@@ -131,7 +131,7 @@ The alley makes a calm break in a very loud neighbourhood, so it pairs easily wi
 
 Close by:
 
-- **Dotonbori**: the canal, the Glico running-man sign and the Tombori River Walk, one block north
+- **Dotonbori**: the canal, the Tombori River Walk and the wall of neon signs, one block north
 - **Namba Grand Kagetsu**: Yoshimoto's home comedy theatre, a short walk south
 - **Sennichimae Doguyasuji**: the kitchenware street, for knives and plastic food models
 - **Kuromon Market**: Osaka's covered food market, about 10 minutes east on foot

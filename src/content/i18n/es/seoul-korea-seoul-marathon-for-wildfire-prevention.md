@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-korea-seoul-marathon-for-wildfire-prevention
-srcHash: 'a79319cf9628'
+srcHash: 'f4f357f349d0'
 title: 'Maratón de Seúl para la Prevención de Incendios Forestales: fechas, inscripciones y sede (Seúl)'
 description: La edición de 2027 del Maratón de Seúl para la Prevención de Incendios Forestales tiene como fecha el domingo 28 de febrero de 2027. La sede es el campo deportivo de Gwangpyeonggyo, a orillas del arroyo Tancheon y cerca de la estación de Suseo, en Seúl.
 quickAnswer: 'La edición de 2027 del Maratón de Seúl para la Prevención de Incendios Forestales tiene como fecha el domingo 28 de febrero de 2027. La salida está en el campo deportivo de Gwangpyeonggyo, junto al arroyo Tancheon y cerca de la estación de Suseo, en Seúl. En esta 11.ª edición hay cuatro distancias: maratón, media maratón, 10K y 6K. Las inscripciones, que en una carrera equivalen a las «entradas», se tramitan a través del registro oficial del organizador. La conexión ferroviaria de la zona de salida es la estación de Suseo, servida por la Línea 3 y la línea Suin-Bundang.'
@@ -11,7 +11,7 @@ faq:
   - q: ¿Qué distancias hay?
     a: 'Son cuatro: maratón, media maratón, 10K y 6K. En su web oficial, el organizador publica los planos del recorrido, los tiempos de corte y el orden de salida de cada distancia.'
   - q: ¿Cómo se llega a la salida en transporte público?
-    a: Con la Línea 3 o la línea Suin-Bundang hasta la estación de Suseo, o bien en un tren de alta velocidad SRT hasta la terminal de Suseo. Desde allí se baja a pie hasta la ribera del Tancheon, junto al puente de Gwangpyeonggyo. En coche resulta más complicado, porque el aparcamiento junto al río es escaso.
+    a: Con la Línea 3 o la línea Suin-Bundang hasta la estación de Suseo, o bien en un tren de alta velocidad KTX hasta la terminal de Suseo. Desde allí se baja a pie hasta la ribera del Tancheon, junto al puente de Gwangpyeonggyo. En coche resulta más complicado, porque el aparcamiento junto al río es escaso.
   - q: ¿Qué tiempo hace en Seúl a finales de febrero?
     a: Lo normal es que haga frío. A primera hora de la mañana las temperaturas suelen rondar los cero grados, y en la orilla despejada del arroyo el viento acentúa la sensación de frío. Los corredores locales acostumbran a abrigarse con prendas que pueden desechar o dejar en el guardarropa (물품보관소) antes de la salida.
   - q: ¿Dónde se puede comer después de la carrera?
@@ -50,7 +50,7 @@ Suseo es una de las zonas de salida de Seúl más fáciles de alcanzar en tren. 
 - **Línea 3 (naranja)**: atraviesa Gangnam en dirección al centro de Seúl y Jongno
 - **Línea Suin-Bundang (amarilla)**: va hacia Seolleung y Wangsimni en un sentido y hacia Seongnam y Bundang en el otro
 
-Suseo es además la terminal en Seúl de los trenes de alta velocidad SRT. Quienes llegan desde Busan, Daegu o Gwangju pueden bajarse del tren e ir andando hasta la salida.
+Suseo es además una terminal en Seúl de los trenes de alta velocidad KTX, que hasta agosto de 2026 circulaban allí con el nombre de SRT. Quienes llegan desde Busan, Daegu o Gwangju pueden bajarse del tren e ir andando hasta la salida.
 
 Gwangpyeonggyo es el puente por el que la carretera cruza el Tancheon cerca de la estación, y el campo deportivo se extiende en la orilla, a su lado. Al salir de la estación, los corredores se dirigen hacia el arroyo y siguen a los grupos con chaquetas de club iguales hasta bajar al nivel de la ribera. Los domingos por la mañana el metro pasa con menos frecuencia que entre semana, así que quien viene desde el otro extremo de la ciudad suele calcular tiempo de sobra.
 
@@ -82,6 +82,6 @@ El público no necesita nada. La ribera es un espacio abierto, y los aficionados
 
 La mayoría de quienes terminan van directos a por comida caliente. La estación de Garak Market queda a una parada de Suseo en la Línea 3 en dirección a Ogeum. Allí se encuentra el Mercado Agrícola y Pesquero de Garak (Garak Agricultural and Fisheries Market), uno de los mayores mercados mayoristas de alimentación de Seúl, con restaurantes de marisco fresco y guisos calientes.
 
-Quienes se alojan a lo largo de la Línea 3 pueden estar de vuelta en Gangnam en pocos minutos, y la misma línea llega al centro de Seúl sin transbordos. Quien regresa a casa en un tren SRT puede volver andando a Suseo con la medalla todavía al cuello.
+Quienes se alojan a lo largo de la Línea 3 pueden estar de vuelta en Gangnam en pocos minutos, y la misma línea llega al centro de Seúl sin transbordos. Quien regresa a casa en tren de alta velocidad puede volver andando a Suseo con la medalla todavía al cuello.
 
 Para la media maratón o las distancias más cortas, cuente con toda la mañana, incluidos el desplazamiento y el cambio de ropa. Los maratonianos y sus acompañantes suelen dedicarle la mayor parte del día.

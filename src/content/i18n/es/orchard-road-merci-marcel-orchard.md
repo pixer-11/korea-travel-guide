@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: orchard-road-merci-marcel-orchard
-srcHash: 'b9c70393267b'
+srcHash: '6b9fc36b7f1a'
 title: 'MERCI MARCEL ORCHARD: dónde comer en Orchard Road'
 description: MERCI MARCEL ORCHARD es un café-restaurante francés de horario continuo instalado en Palais Renaissance, en el número 390 de Orchard Road, a poca distancia a pie de la estación de Orchard MRT (salida 11).
 quickAnswer: MERCI MARCEL ORCHARD es un café-restaurante francés de horario continuo instalado en Palais Renaissance, en el número 390 de Orchard Road, a poca distancia a pie de la estación de Orchard MRT (salida 11). Conviene ir a desayunar entre semana o a cenar tarde en día laborable para evitar la espera; los precios son medios para la zona y conviene reservar entre 1 y 1,5 horas para una comida completa. No se trata de un lugar poco conocido, sino de un local popular y muy bien valorado (4,7 estrellas, más de 4.000 reseñas), así que lo mejor es reservar con antelación o llegar justo a la hora de apertura.
@@ -28,7 +28,7 @@ El local de Orchard traslada ese mismo formato a un entorno de centro comercial,
 
 La dirección es 390 Orchard Road, #01-03/04 Palais Renaissance, Singapur 238871. La estación más cercana es Orchard MRT (línea North-South), a unos 5-8 minutos a pie: hay que salir por la salida 11, junto a Landmark Orchard, y caminar hacia el oeste. La estación Somerset MRT queda un poco más lejos a pie, en dirección contraria.
 
-Palais Renaissance es un centro comercial más pequeño y con predominio de tiendas de boutique (Miu Miu, Balenciaga y marcas similares ocupan la planta baja), por lo que resulta fácil pasarlo por alto si se espera una entrada de centro comercial grande. El restaurante está justo al lado de la entrada del centro comercial y tiene una terraza rodeada de vegetación.
+Palais Renaissance es un centro comercial más pequeño y con predominio de boutiques, por lo que resulta fácil pasarlo por alto si se espera una entrada de centro comercial grande. El restaurante está justo al lado de la entrada del centro comercial y tiene una terraza rodeada de vegetación.
 
 ## Qué comer
 

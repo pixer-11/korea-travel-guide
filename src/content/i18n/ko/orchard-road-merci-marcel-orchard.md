@@ -1,7 +1,7 @@
 ---
 lang: ko
 slug: orchard-road-merci-marcel-orchard
-srcHash: 'b9c70393267b'
+srcHash: '6b9fc36b7f1a'
 title: 'MERCI MARCEL ORCHARD: 오차드 로드 맛집 탐방'
 description: MERCI MARCEL ORCHARD는 390 오차드 로드(Orchard Road)에 위치한 팔레 르네상스(Palais Renaissance) 안에 자리한 프랑스식 올데이 카페 겸 레스토랑으로, 오차드 MRT역(11번 출구)에서 도보로 가까운 거리에 있습니다.
 quickAnswer: MERCI MARCEL ORCHARD는 390 오차드 로드(Orchard Road)에 위치한 팔레 르네상스(Palais Renaissance) 안에 자리한 프랑스식 올데이 카페 겸 레스토랑으로, 오차드 MRT역(11번 출구)에서 도보로 가까운 거리에 있습니다. 대기 시간을 피하려면 평일 아침 식사 시간이나 평일 늦은 저녁 시간대에 방문하는 것이 좋고, 가격대는 이 도시 기준으로 중간 정도이며, 제대로 식사를 즐기려면 1~1.5시간 정도 여유를 두는 것이 좋습니다. 평점 4.7점에 리뷰 4,000개 이상을 기록한, 이미 잘 알려지고 평가도 좋은 곳이라 숨은 맛집이라기보다는 미리 예약하거나 오픈 시간에 맞춰 가는 편이 낫습니다.
@@ -28,7 +28,7 @@ MERCI MARCEL은 프랑스식 카페 겸 레스토랑을 운영하는 싱가포�
 
 주소는 390 Orchard Road, #01-03/04 Palais Renaissance, Singapore 238871입니다. 가장 가까운 역은 오차드 MRT역(North-South Line)으로, 도보로 약 5\~8분 걸립니다. 랜드마크 오차드(Landmark Orchard) 옆 11번 출구로 나온 뒤, 서쪽으로 걸어가면 됩니다. 서머셋(Somerset) MRT역에서도 갈 수 있지만 반대 방향이라 조금 더 걸어야 합니다.
 
-팔레 르네상스(Palais Renaissance) 자체는 미우미우(Miu Miu), 발렌시아가(Balenciaga) 같은 브랜드들이 1층에 자리한, 규모가 작고 부티크 위주인 몰이라서 큰 몰 입구를 기대하고 찾으면 지나치기 쉽습니다. 레스토랑은 몰 입구 바로 옆에 있으며, 녹음이 우거진 테라스를 갖추고 있습니다.
+팔레 르네상스(Palais Renaissance) 자체는 규모가 작고 부티크 위주인 몰이라서 큰 몰 입구를 기대하고 찾으면 지나치기 쉽습니다. 레스토랑은 몰 입구 바로 옆에 있으며, 녹음이 우거진 테라스를 갖추고 있습니다.
 
 ## 무엇을 먹을까
 

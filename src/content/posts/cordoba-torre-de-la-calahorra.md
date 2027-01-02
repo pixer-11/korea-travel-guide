@@ -65,7 +65,7 @@ faq:
     a: Yes, the tower itself, the river views, and the walk across the Roman Bridge are the main draws, separate from the scale model inside.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -75,7 +75,7 @@ Inside, it's not a bare monument. It houses a small museum on Al-Andalus, with h
 
 ## What you'll actually see
 
-The ground floor sets the historical scene, but the real payoff is upstairs. A cramped spiral staircase leads through low stone chambers to a series of waxwork tableaux of philosophers like Averroes and Maimonides, with an audio guide narrating their ideas.
+The ground floor sets the historical scene, but the real payoff is upstairs. The stairs lead through low stone chambers to a series of waxwork tableaux of philosophers like Averroes and Maimonides, with an audio guide narrating their ideas.
 
 One room holds a large scale model of the Alhambra in Granada, worth pausing at even if you've already seen the real one. Keep climbing and you reach the open rooftop terrace, the actual reason most people buy a ticket.
 
@@ -109,7 +109,7 @@ This is a well-known stop on every Córdoba itinerary, not a hidden find, so pla
 
 - From June to September, go in the 7–8pm slot, when both weekday and weekend traffic drops off
 - Use the included audio guide. The waxwork rooms have minimal posted text and make far more sense narrated
-- Wear flat shoes; the spiral stairwell is narrow, uneven, and has no elevator
+- Wear flat shoes for the stairs
 - Cross the Roman Bridge slowly on your way there. It's part of the experience, not just the approach
 - Don't confuse this with the Alcázar de los Reyes Cristianos on the other bank; they're separate sites with separate tickets
 

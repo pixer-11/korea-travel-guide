@@ -42,6 +42,7 @@ faq:
 aiGenerated: true
 draft: false
 eventVerifiedOn: '2026-12-01'
+updatedDate: '2027-01-02'
 ---
 
 ## One Sunday under the silver roof
@@ -93,7 +94,7 @@ A Sunday show has one practical catch: Monday morning. Fans flying out or taking
 
 ## Where FEARNOT stay and eat
 
-Most out-of-town fans base themselves in **Namba** or **Shinsaibashi**. The Hanshin Namba Line runs from Osaka Namba straight to Dome-mae. The Dotonbori canal, the Glico running-man sign and the takoyaki stands are all a short walk away, so the evening carries on after the train back.
+Most out-of-town fans base themselves in **Namba** or **Shinsaibashi**. The Hanshin Namba Line runs from Osaka Namba straight to Dome-mae. The Dotonbori canal and the takoyaki stands are both a short walk away, so the evening carries on after the train back.
 
 **Bentencho** and **Kujo** are closer to the dome and quieter. The Kujo shotengai, a covered shopping arcade, is lined with small eateries and is a local way to eat before or after the show. Fans also use **Umeda** for its hotel stock. It connects to Taisho on the JR Loop Line in a few stops.
 

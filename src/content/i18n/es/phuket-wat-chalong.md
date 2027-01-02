@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phuket-wat-chalong
-srcHash: '6fdc67a4fd36'
+srcHash: '3204b0aab7ab'
 title: 'Wat Chalong: guía de viaje de Phuket (4,6★)'
 description: 'Wat Chalong, el templo budista más grande y visitado de Phuket, se encuentra en Chalong, sobre la calle Chao Fah Tawan Tok, a poca distancia en coche de Chalong Circle y Rawai. 4,6★ (17.465 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Wat Chalong, el templo budista más grande y visitado de Phuket, se encuentra en Chalong, sobre la calle Chao Fah Tawan Tok, a poca distancia en coche de Chalong Circle y Rawai. Abre todos los días de 7:00 a 17:00 y a mediodía suele llenarse de grupos de turistas que llegan en autobús, así que conviene llegar cerca de las 7:00 para disfrutar con más calma de la chedi dorada y los murales.
@@ -22,7 +22,7 @@ faq:
 
 Wat Chalong es el complejo de templos más grande y venerado de Phuket. Se fundó a principios del siglo XIX y desde entonces se ha reconstruido en varias ocasiones. Su elemento central es una imponente chedi que alberga un fragmento de hueso de una reliquia de Buda; el exterior, cubierto de mosaico dorado, resplandece bajo el sol a media mañana.
 
-En el interior, unas escaleras en espiral ascienden junto a tres niveles de murales que representan la vida de Buda, pintados en intensos tonos rojos y dorados. En las salas de la planta baja hay estatuas doradas de Buda, algunas de tamaño natural, cubiertas con telas azafranadas que dejan los fieles. En la sala principal de oración se alzan juntas las estatuas de Luang Pho Chaem y Luang Pho Chuang, los monjes a quienes se atribuye haber salvado la zona durante la rebelión de los mineros de estaño de 1876.
+En el interior, unas escaleras ascienden junto a tres niveles de murales que representan la vida de Buda, pintados en intensos tonos rojos y dorados. En las salas de la planta baja hay estatuas doradas de Buda, algunas de tamaño natural, cubiertas con telas azafranadas que dejan los fieles. En la sala principal de oración se alzan juntas las estatuas de Luang Pho Chaem y Luang Pho Chuang, los monjes a quienes se atribuye haber salvado la zona durante la rebelión de los mineros de estaño de 1876.
 
 ## Cómo llegar y acceder
 

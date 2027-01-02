@@ -82,11 +82,11 @@ The water here runs through limestone, which is why it carries that milky turquo
 
 Erawan sits deep in Si Sawat District, roughly 65km from Kanchanaburi town. Plan on 1.5 to 2 hours by car or minibus. Songthaews run from Kanchanaburi's bus terminal most mornings, but a rented car or scooter gives you more control over timing.
 
-From the park entrance, a marked trail follows the stream past all seven tiers. There's no shuttle, you walk, and the path gets rockier and steeper as you climb.
+From the park entrance, a marked trail follows the stream past all seven tiers. A golf cart covers the 700 metres or so from the visitor centre to the first tiers for a small fee. After that you walk, and the path gets rockier and steeper as you climb.
 
-- Tier 1–2: flat, paved, wheelchair/stroller-friendly
-- Tier 3–5: dirt trail, some rope-assisted scrambles
-- Tier 6–7: steep, slippery rocks, sturdy shoes essential
+- Tier 1–2: the easy part, manageable for most people
+- Tier 3–6: trails and footbridges, partly on a concrete path
+- Tier 7: a scramble up the rocks at the end, sturdy shoes essential
 
 ## What to see and do
 

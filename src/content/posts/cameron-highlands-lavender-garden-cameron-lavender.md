@@ -80,13 +80,13 @@ faq:
     a: Yes, it sits close to the main tea estate and strawberry farm strip, so it fits naturally into a half-day sightseeing loop rather than a standalone trip.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-29'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
 You come here for one thing: rows of purple against the Cameron Highlands mist. It's not a sprawling French lavender field. It's a tidy, terraced hillside garden, but the effect still works, especially early or late in the day when the light rakes low across the rows.
 
-Beyond the lavender itself, the garden mixes in hydrangeas, roses and other cool-climate blooms that don't survive in lowland Malaysia. That's the real appeal of Cameron Highlands gardens like this one: flowers you'd otherwise need a flight to Europe to see, growing at 1,500 metres above sea level.
+Beyond the lavender itself, the garden mixes in hydrangeas, roses and other cool-climate blooms that don't survive in lowland Malaysia. That's the real appeal of Cameron Highlands gardens like this one: flowers you'd otherwise need a flight to Europe to see, growing at roughly 1,350 metres above sea level.
 
 ## What you'll actually see
 

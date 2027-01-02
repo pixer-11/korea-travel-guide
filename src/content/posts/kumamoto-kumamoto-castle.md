@@ -66,12 +66,12 @@ faq:
   - q: How long should I plan to spend at the castle?
     a: Budget 90 minutes to 2 hours for the keep and museum, more if you explore Sakuranobaba Josaien at the base.
   - q: Is Kumamoto Castle still under earthquake repair?
-    a: Some sections remain under restoration following the 2016 earthquakes, and an elevated walkway lets visitors pass close to the repair work. Confirm current access before visiting.
+    a: Yes, in part. Walls and turrets damaged in the 2016 earthquakes are still being rebuilt, and another strong earthquake on July 28, 2026 brought down more of the stonework. The castle reopened on August 13, 2026, with the main keep and the elevated walkway open. Confirm current access before visiting.
   - q: What's nearby for food or shopping?
     a: Sakuranobaba Josaien, a shopping and dining street right at the castle's base, has local Kumamoto specialties and craft shops.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why Kumamoto Castle still stops people in their tracks
 
@@ -95,7 +95,7 @@ The main keep isn't a hollow shell. It's a working history museum stacked over s
 
 Glass panels on some floors let you look straight down into the wooden joinery, a rare chance to see how reconstruction engineers rebuilt centuries-old techniques with modern reinforcement hidden inside. From the top floor, the view opens over the city and, on clear days, toward the mountains ringing the Kumamoto basin.
 
-Outside, follow the elevated walkway that was built as part of the earthquake recovery, it lets visitors pass close to walls still under repair without disturbing the stonework crews. It's oddly one of the most memorable parts of the visit: scaffolding, cranes, and 400-year-old stone in the same frame.
+Outside, follow the elevated walkway that was built as part of the earthquake recovery, it lets visitors pass close to walls still under repair without disturbing the stonework crews. It's oddly one of the most memorable parts of the visit: scaffolding, cranes, and 400-year-old stone in the same frame. The earthquake of July 28, 2026 closed the castle for about two weeks and brought down more of the walls, so part of that work is new.
 
 ## When to go
 

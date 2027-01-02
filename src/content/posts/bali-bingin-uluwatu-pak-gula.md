@@ -40,7 +40,7 @@ updatedDate: '2027-01-02'
 
 ## Why go
 
-Bingin has long been Uluwatu's cliffside surf enclave, better known for its surf and simple warungs than for polished dining (the warungs and guesthouses on the cliff itself were demolished in July 2025). Pak Gula changes that equation. It comes from the team behind The Cashew Tree, one of Canggu and Uluwatu's more reliable names in the casual-cool dining scene, and it brings that same shareable, social, design-forward approach to Bingin.
+Bingin has long been Uluwatu's cliffside surf enclave, better known for its surf and simple warungs than for polished dining (the warungs and guesthouses on the cliff itself were demolished in July 2025). Pak Gula changes that equation. It comes from the team behind The Cashew Tree, one of the more reliable names in Uluwatu's casual-cool dining scene, and it follows the same shareable, social, design-forward approach. The Cashew Tree is in Bingin too.
 
 The restaurant is spread across two storeys, which in practice means different moods on different levels. Expect a more low-key ground floor for walk-ins and a livelier upper level suited to groups and evening drinks. For visitors who've already done the beach clubs of Uluwatu and Padang Padang, Pak Gula is the kind of stop that gives the area a genuine after-dark identity rather than just a scenic day-trip stopover.
 

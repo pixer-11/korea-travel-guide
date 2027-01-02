@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: osaka-hozenji-yokocho
-srcHash: '6dce17adf0b2'
+srcHash: '34575ca28d59'
 title: 'Hozenji Yokocho: guía de viaje de Osaka (4.4★)'
 description: A una breve manzana al sur del canal de Dotonbori y a unos diez minutos a pie de la estación de Namba se esconde Hozenji Yokocho, un estrecho callejón empedrado de Namba, en Osaka. Con 4.4★ (550 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: En Namba, Osaka, a una breve manzana al sur del canal de Dotonbori y a unos diez minutos a pie de la estación de Namba, se esconde Hozenji Yokocho, un estrecho callejón empedrado. El gran atractivo es la estatua de Mizukake Fudo del templo Hozenji, cubierta de musgo. Después de visitarla, puede comer en alguno de los pequeños restaurantes, cafeterías y tabernas de la calle. El mejor momento para recorrerlo es al anochecer, cuando se encienden los farolillos.
@@ -80,7 +80,7 @@ En un barrio tan bullicioso, el callejón ofrece un respiro de calma y se combin
 
 En los alrededores:
 
-- **Dotonbori**: a una manzana al norte, con el canal, el cartel del corredor de Glico y el paseo fluvial Tombori River Walk
+- **Dotonbori**: a una manzana al norte, con el canal, el paseo fluvial Tombori River Walk y el muro de carteles de neón
 - **Namba Grand Kagetsu**: el teatro de comedia de Yoshimoto, a poca distancia a pie hacia el sur
 - **Sennichimae Doguyasuji**: la calle de los utensilios de cocina, ideal para comprar cuchillos y réplicas de comida de plástico
 - **Mercado de Kuromon**: el mercado cubierto de alimentos de Osaka, a unos 10 minutos a pie hacia el este

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: cameron-highlands-lavender-garden-cameron-lavender
-srcHash: '79e0e057c302'
+srcHash: 'bb942664af90'
 title: 'Lavender Garden (Cameron Lavender): Guía de viaje de las Cameron Highlands'
 description: 'Cameron Lavender (también llamado Lavender Garden), en Brinchang, es un jardín compacto en ladera con hileras de lavanda, túneles florales y rincones fotogénicos, abierto todos los días de 9:00 a 18:00. 4.1★ (12,118 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Cameron Lavender (también llamado Lavender Garden), en Brinchang, es un jardín compacto en ladera con hileras de lavanda, túneles florales y rincones fotogénicos, abierto todos los días de 9:00 a 18:00. La afluencia de público es real: los fines de semana se llena de gente entre las 10:00 y las 17:00, así que conviene ir un día laborable o aprovechar la última hora antes del cierre (17:00–18:00) los fines de semana. Calcule entre 1 y 1.5 horas, incluyendo la cafetería y la tienda de regalos.'
@@ -22,7 +22,7 @@ faq:
 
 Se viene aquí por una sola razón: las hileras de color púrpura que contrastan con la niebla de las Cameron Highlands. No se trata de un extenso campo de lavanda al estilo francés, sino de un cuidado jardín en terrazas sobre la ladera, pero el efecto sigue siendo hermoso, sobre todo a primera o última hora del día, cuando la luz incide de forma rasante sobre las hileras.
 
-Además de la lavanda, el jardín combina hortensias, rosas y otras flores propias de climas fríos que no sobrevivirían en las tierras bajas de Malasia. Ese es el verdadero atractivo de jardines como este en las Cameron Highlands: flores que normalmente requerirían un vuelo hasta Europa para admirarse, creciendo aquí a 1,500 metros sobre el nivel del mar.
+Además de la lavanda, el jardín combina hortensias, rosas y otras flores propias de climas fríos que no sobrevivirían en las tierras bajas de Malasia. Ese es el verdadero atractivo de jardines como este en las Cameron Highlands: flores que normalmente requerirían un vuelo hasta Europa para admirarse, creciendo aquí a unos 1,350 metros sobre el nivel del mar.
 
 ## Qué encontrará realmente
 

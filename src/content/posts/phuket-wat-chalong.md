@@ -58,14 +58,14 @@ faq:
     a: Chalong Circle, a major road junction and landmark, is a few minutes' drive away, as are Rawai and Chalong Pier for boat trips.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## What you're looking at
 
 Wat Chalong is Phuket's biggest and most revered temple complex, founded in the early 1800s and rebuilt many times since. The centrepiece is a soaring chedi housing a fragment of Buddha relic bone, its exterior covered in gold mosaic tile that catches full sun by mid-morning.
 
-Inside, spiral stairs climb past three levels of murals depicting the Buddha's life, painted in vivid reds and golds. Ground-floor halls hold gilded Buddha statues, some life-size, draped in saffron cloth left by worshippers. Statues of Luang Pho Chaem and Luang Pho Chuang, the monks credited with saving the area during an 1876 tin-miner rebellion, stand together in the main prayer hall.
+Inside, stairs climb past three levels of murals depicting the Buddha's life, painted in vivid reds and golds. Ground-floor halls hold gilded Buddha statues, some life-size, draped in saffron cloth left by worshippers. Statues of Luang Pho Chaem and Luang Pho Chuang, the monks credited with saving the area during an 1876 tin-miner rebellion, stand together in the main prayer hall.
 
 ## Getting there and getting in
 

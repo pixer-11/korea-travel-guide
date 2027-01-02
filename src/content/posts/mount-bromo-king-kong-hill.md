@@ -65,7 +65,7 @@ faq:
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-28'
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## A ledge above the sand sea
@@ -128,7 +128,7 @@ Give the whole morning, viewpoint plus sand sea, about four to six hours. Sunris
 
 ## What to carry at caldera height
 
-Cemoro Lawang sits at roughly 2,000 metres. Before dawn it is cold enough to surprise anyone who has just come from steamy Surabaya.
+Cemoro Lawang sits at roughly 2,200 metres. Before dawn it is cold enough to surprise anyone who has just come from steamy Surabaya.
 
 - A warm layer, a hat and gloves. Most of the waiting happens while you stand still.
 - A headtorch, so your hands are free on the uneven rim path.

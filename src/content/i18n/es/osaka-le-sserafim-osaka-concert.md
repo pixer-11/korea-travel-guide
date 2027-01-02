@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: osaka-le-sserafim-osaka-concert
-srcHash: 'b996d8863be4'
+srcHash: 'e83e688d39eb'
 title: 'Concierto de LE SSERAFIM en Osaka: fechas, entradas y recinto (Osaka)'
 description: El concierto de LE SSERAFIM en Osaka es el domingo 20 de diciembre de 2026, en el Kyocera Dome Osaka del distrito de Nishi-ku.
 quickAnswer: El concierto de LE SSERAFIM en Osaka es el domingo 20 de diciembre de 2026, en el Kyocera Dome Osaka del distrito de Nishi-ku. Las entradas para las fechas del grupo en los estadios cubiertos de Japón suelen repartirse mediante sorteos del club de fans y de las plataformas japonesas de venta. Para llegar al estadio, lo más cómodo es la estación Dome-mae Chiyozaki, en la línea Nagahori Tsurumi-ryokuchi del metro de Osaka.
@@ -67,7 +67,7 @@ Un concierto en domingo tiene un inconveniente práctico: el lunes por la mañan
 
 ## Dónde se alojan y comen los FEARNOT
 
-La mayoría de los seguidores que vienen de fuera se instala en **Namba** o **Shinsaibashi**. Desde Osaka Namba, la línea Hanshin Namba llega directamente a Dome-mae. El canal de Dotonbori, el famoso cartel del corredor de Glico y los puestos de takoyaki quedan a un paso, de modo que la noche continúa después del regreso en tren.
+La mayoría de los seguidores que vienen de fuera se instala en **Namba** o **Shinsaibashi**. Desde Osaka Namba, la línea Hanshin Namba llega directamente a Dome-mae. El canal de Dotonbori y los puestos de takoyaki quedan a un paso, de modo que la noche continúa después del regreso en tren.
 
 **Bentencho** y **Kujo** están más cerca del estadio y son más tranquilos. En la galería comercial cubierta de Kujo (Kujo shotengai) se suceden pequeños locales de comida, una forma muy local de comer antes o después del concierto. **Umeda** también es una opción frecuente por su amplia oferta hotelera, y está a pocas paradas de Taisho por la línea circular JR.
 

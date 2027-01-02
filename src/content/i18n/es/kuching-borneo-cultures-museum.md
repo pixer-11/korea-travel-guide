@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kuching-borneo-cultures-museum
-srcHash: 'b0f6d9c04fc7'
+srcHash: '5896683d6c88'
 title: 'Museo de las Culturas de Borneo: guía de viaje de Kuching (4.7★)'
 description: 'El Museo de las Culturas de Borneo, en Jalan Tun Abang Haji Openg, en el centro de Kuching, es uno de los museos mejor logrados de Malasia: cuatro plantas de exposiciones dedicadas a las culturas indígenas, la fauna y la arqueología de Sarawak. 4.7★ (4.853 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'El Museo de las Culturas de Borneo, en Jalan Tun Abang Haji Openg, en el centro de Kuching, es uno de los museos mejor logrados de Malasia: cuatro plantas de exposiciones dedicadas a las culturas indígenas, la fauna y la arqueología de Sarawak. Conviene ir entre semana, entre las 9:00 y las 10:00, para evitar las aglomeraciones, y reservar al menos dos o tres horas para la visita. Abre todos los días, aunque cierra un poco antes los fines de semana (16:30 frente a las 16:45 entre semana).'
@@ -22,7 +22,7 @@ faq:
 
 Se entra pensando que es un museo regional más y se sale habiendo pasado media jornada dentro. El Museo de las Culturas de Borneo abrió en 2022 como buque insignia del renovado complejo museístico de Kuching, y su escala sorprende a quien lo visita por primera vez: cinco plantas, cuatro de ellas dedicadas a exposiciones, en uno de los museos que pasan por ser los más grandes de Malasia.
 
-El propio edificio marca el tono de la visita. Rampas amplias y atrios acristalados conectan las plantas, y desde ellos se puede ver hacia abajo, hacia las salas repletas de tallas de casas comunales (longhouses), efigies de cálao y vitrinas con herramientas prehistóricas.
+El propio edificio marca el tono de la visita. Tiene cinco plantas, con las salas principales en los niveles 2 a 5, repletas de tallas de casas comunales (longhouses), efigies de cálao y vitrinas con herramientas prehistóricas.
 
 ## Qué se puede ver dentro
 
@@ -57,7 +57,7 @@ Este museo es muy conocido y recibe un flujo constante de visitantes, así que l
 - **Llegar justo a la apertura**, idealmente entre semana y entre las 9:00 y las 10:00, cuando las salas están casi vacías y realmente se pueden leer los rótulos sin tener que hacer sitio entre la gente.
 - **Evitar por completo las tardes de fin de semana** (de 12:00 a 16:00) si hay margen de flexibilidad, ya que es cuando el museo está más lleno.
 - **Comprar las entradas al llegar** en lugar de dar por hecho que hace falta reservarlas por internet; fuera de las horas punta las colas son manejables.
-- **Llevar calzado cómodo, pensado para rampas y no para escaleras**: el edificio utiliza largas rampas inclinadas entre plantas como recorrido principal en lugar de ascensores, lo que añade distancia pero ninguna dificultad real.
+- **Pedir una silla de ruedas si hace falta**: el mostrador de información las presta a personas mayores y a quien las necesite.
 - **Llevar una chaqueta ligera**: el aire acondicionado es potente, y se nota especialmente después de la humedad del exterior en Kuching.
 - **No apresurarse en la última planta**: muchos visitantes llegan sin energía a la cuarta planta y se saltan las salas finales, que albergan algunas de las mejores muestras de textiles y abalorios.
 

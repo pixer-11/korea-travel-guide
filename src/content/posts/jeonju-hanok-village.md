@@ -64,7 +64,7 @@ faq:
     a: Try traditional Jeonju bibimbap, often served in a brass bowl with local soybean sprouts. Also look for kongnamul gukbap (bean sprout soup) and makgeolli served with side dishes at local taverns.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -75,7 +75,7 @@ This is the birthplace of the Jeonju Yi clan, ancestors of the Joseon dynasty's 
 
 ## Getting there
 
-Jeonju has no subway system, so the standard route is by KTX or SRT high-speed rail into Jeonju Station, followed by a taxi (roughly 15–20 minutes) or city bus into the hanok village. From Seoul, KTX trains run out of Yongsan Station and take about 1 hour 40 minutes to 2 hours depending on the route. Express buses from Seoul's Central City Terminal in Gangnam are another option, arriving at Jeonju Express Bus Terminal, from which the village is a further 10–15 minute taxi ride. If arriving by bus or train, ask for "Hanok Maeul". It's the name locals and drivers recognize instantly.
+Jeonju has no subway system, so the standard route is by KTX high-speed rail into Jeonju Station, followed by a taxi (roughly 15–20 minutes) or city bus into the hanok village. From Seoul, KTX trains run out of Yongsan Station and take about 1 hour 40 minutes to 2 hours depending on the route. Express buses from Seoul's Central City Terminal in Gangnam are another option, arriving at Jeonju Express Bus Terminal, from which the village is a further 10–15 minute taxi ride. If arriving by bus or train, ask for "Hanok Maeul". It's the name locals and drivers recognize instantly.
 
 ## What to see and eat
 
