@@ -65,30 +65,18 @@ quickAnswer: >-
   galleries and a slow lap of the gardens.
 faq:
   - q: What are the opening hours?
-    a: >-
-      The galleries open Tuesday to Sunday from 10am to 6pm and close on
-      Mondays. Ticket counters close at 5:30pm. The gardens open daily from 6am
-      to 6pm.
+    a: The galleries open Tuesday to Sunday from 10am to 6pm and close on Mondays. Ticket counters close at 5:30pm. The gardens open daily from 6am to 6pm.
   - q: When is the quietest time to visit?
-    a: >-
-      Mornings from Tuesday to Friday shortly after the 10am opening tend to be
-      calmest. Avoid weekends between 11am and 6pm, when crowds peak.
+    a: Mornings from Tuesday to Friday shortly after the 10am opening tend to be calmest. Avoid weekends between 11am and 6pm, when crowds peak.
   - q: How do I get there by metro?
-    a: >-
-      Take the Kolkata Metro Blue Line (Line 1) to Maidan station, then walk
-      about 5–10 minutes. Rabindra Sadan station is a similar distance from the
-      southern entrance.
+    a: Take the Kolkata Metro Blue Line (Line 1) to Rabindra Sadan or Maidan station, then walk about 10–15 minutes. Rabindra Sadan is the closer of the two.
   - q: How long should I plan to spend there?
-    a: >-
-      Around 1.5–2 hours for the main galleries, or 2–3 hours if you also walk
-      the gardens.
+    a: Around 1.5–2 hours for the main galleries, or 2–3 hours if you also walk the gardens.
   - q: Is it worth combining with other sights?
-    a: >-
-      Yes, St. Paul's Cathedral and the Indian Museum are both within easy
-      walking or short-cab distance and pair well with a Maidan morning.
+    a: Yes, St. Paul's Cathedral and the Indian Museum are both within easy walking or short-cab distance and pair well with a Maidan morning.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -107,7 +95,7 @@ Outside, the gardens sprawl over 64 acres, dotted with statues, reflecting pools
 
 ## Getting there
 
-The nearest metro stop is Maidan on the Kolkata Metro's Blue Line (Line 1), a five-to-ten-minute walk away.
+The nearest metro stops are Rabindra Sadan and Maidan on the Kolkata Metro's Blue Line (Line 1), each about a 10-to-15-minute walk away.
 
 Rabindra Sadan station on the same line is a similar distance and drops you closer to the southern entrance.
 

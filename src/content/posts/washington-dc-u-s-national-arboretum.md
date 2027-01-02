@@ -50,12 +50,12 @@ place:
 tags:
   - washington dc
   - hidden gem
-quickAnswer: The U.S. National Arboretum, at 3501 New York Ave NE in Northeast DC, is a free 446-acre research garden best known for its 22 salvaged Corinthian columns and its world-class National Bonsai & Penjing Museum. Set aside at least two to three hours, ideally on a weekday morning, and bring a car or bike, since the nearest Metro stations are a 20-25 minute walk away. Rated 4.7 from over 6,000 reviews, it's genuinely one of the best free things to do in Washington DC — just don't expect to have it to yourself.
+quickAnswer: The U.S. National Arboretum, at 3501 New York Ave NE in Northeast DC, is a free 446-acre research garden best known for its 22 salvaged Corinthian columns and its world-class National Bonsai & Penjing Museum. Set aside at least two to three hours, ideally on a weekday morning, and bring a car or bike, since no Metro station is within a comfortable walk. Rated 4.7 from over 6,000 reviews, it's genuinely one of the best free things to do in Washington DC — just don't expect to have it to yourself.
 faq:
   - q: Is the U.S. National Arboretum free?
     a: Yes, admission is completely free, though the Arboretum accepts donations. The grounds normally open daily from 8am to 5pm except on Christmas Day, with extended hours until 8pm on selected summer dates.
   - q: How do I get there without a car?
-    a: The nearest Metro stations, Stadium-Armory (Blue/Orange/Silver) and Minnesota Ave (Orange/Silver), are each about a 20-25 minute walk away, so most visitors drive, bike, or take a rideshare. There is free on-site parking near the R Street NE entrance.
+    a: The nearest Metro stations, Stadium-Armory (Blue/Orange/Silver) and Minnesota Ave (Orange/Silver), are each well over a mile away, so most visitors drive, bike, or take a rideshare. There is free on-site parking near the R Street NE entrance.
   - q: How long should I plan to spend there?
     a: Budget at least two to three hours to see the Capitol Columns, the National Bonsai & Penjing Museum, and one or two other collections; a full loop of the 446-acre grounds can easily fill half a day.
   - q: When is the best time to visit, and when is it least crowded?
@@ -64,7 +64,7 @@ faq:
     a: The 22 Corinthian columns from the original U.S. Capitol, standing alone in a meadow off Ellipse Road, are the Arboretum's signature sight, best photographed in late-afternoon golden light.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -77,7 +77,7 @@ The Arboretum is a federal research facility run by the USDA, which is why it fe
 
 ## Getting there
 
-The honest downside first: there's no direct Metro access. The nearest stations are Stadium-Armory (Blue/Orange/Silver) and Minnesota Ave (Orange/Silver), both roughly a 20-25 minute walk or short bus/rideshare away, so most visitors arrive by car, bike, or taxi. There's free parking on-site near the R Street NE entrance and at the Administration Building, and honestly, having a car (or at least a bike) lets you actually cover ground.
+The honest downside first: there's no direct Metro access. The nearest stations are Stadium-Armory (Blue/Orange/Silver) and Minnesota Ave (Orange/Silver), both well over a mile away, so most visitors arrive by car, bike, or taxi. There's free parking on-site near the R Street NE entrance and at the Administration Building, and honestly, having a car (or at least a bike) lets you actually cover ground.
 
 The property is big enough that the Azalea Collections, the National Grove of State Trees, and the bonsai museum can each feel like separate destinations.
 

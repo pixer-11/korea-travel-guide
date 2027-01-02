@@ -33,7 +33,7 @@ tags:
 quickAnswer: Kolkata Rajbari is a large, easygoing Bengali restaurant on Jatin Das Road in Kalighat, south Kolkata, serving curries, rice dishes and other traditional food at mid-range prices. It opens 12pm–11pm every day. It's very popular, so turn up close to noon or book ahead if they take reservations.
 faq:
   - q: Where exactly is Kolkata Rajbari?
-    a: At 56 Jatin Das Road, Lake Terrace, Kalighat, Kolkata 700029, in south Kolkata near Rabindra Sarobar. The nearest metro is Jatin Das Park on Line 1 (Blue Line), and Kalighat station is also close.
+    a: At 56 Jatin Das Road, Lake Terrace, Kalighat, Kolkata 700029, in south Kolkata near Rabindra Sarobar. The nearest metro is Kalighat on Line 1 (Blue Line), about a kilometre to the west.
   - q: What are the opening hours?
     a: It opens 12pm–11pm every day of the week. Hours can change, so call before a special trip.
   - q: What kind of food does it serve?
@@ -44,7 +44,7 @@ faq:
     a: Kalighat Kali Temple is about a kilometre away and best visited in the morning. Rabindra Sarobar lake and Lake Market are close by for a walk after the meal.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 photoless: true
 ---
 
@@ -87,7 +87,7 @@ Give yourself a good hour to an hour and a half. A Bengali meal eaten in order i
 
 ## Getting to Jatin Das Road
 
-The nearest metro is **Jatin Das Park** on Line 1, the Blue Line. From there it's a short walk west into the Lake Terrace lanes. **Kalighat** station on the same line is also close.
+The nearest metro is **Kalighat** on Line 1, the Blue Line. From there it's a 15–20 minute walk east along Rash Behari Avenue to the Lake Terrace lanes. Don't get off at Jatin Das Park because of the name. That station is one stop north and farther from the restaurant.
 
 Cabs and app taxis know Jatin Das Road. For the driver, give the full address: 56, Jatin Das Rd, Lake Terrace, Kalighat. The lanes around here are narrow, so let the cab drop you at the door instead of hunting for parking.
 

@@ -1,13 +1,13 @@
 ---
 lang: zh
 slug: kolkata-kolkata-rajbari
-srcHash: 'a961b3f5db31'
+srcHash: 'fbe9ee8b7dbc'
 title: Kolkata Rajbari：加尔各答南城孟加拉菜馆就餐指南（4.6★）
 description: Kolkata Rajbari位于加尔各答南部卡利加特（Kalighat）的Jatin Das Road，店面宽敞，氛围轻松，主打咖喱、米饭和其他孟加拉传统菜，价位中等。这家店评分4.6★（17,459条评价），本文汇总了食客评价、营业时间和实用建议。
 quickAnswer: Kolkata Rajbari位于加尔各答南部卡利加特（Kalighat）的Jatin Das Road，店面宽敞，氛围轻松，主打咖喱、米饭和其他孟加拉传统菜，价位中等。每天12:00–23:00营业。这家店人气很旺，建议中午一开门就到；如果店家接受预订，最好提前订位。
 faq:
   - q: Kolkata Rajbari具体在哪里？
-    a: 地址是56 Jatin Das Road, Lake Terrace, Kalighat, Kolkata 700029，位于加尔各答南部，靠近拉宾德拉湖（Rabindra Sarobar）。最近的地铁站是1号线（蓝线）的Jatin Das Park站，Kalighat站离得也不远。
+    a: 地址是56 Jatin Das Road, Lake Terrace, Kalighat, Kolkata 700029，位于加尔各答南部，靠近拉宾德拉湖（Rabindra Sarobar）。最近的地铁站是1号线（蓝线）的Kalighat站，在餐厅以西约1公里。
   - q: 营业时间是几点？
     a: 每周七天都是12:00–23:00营业。营业时间可能调整，如果专程前往，请先打电话确认。
   - q: 这家店主要做什么菜？
@@ -57,7 +57,7 @@ faq:
 
 ## 怎么去Jatin Das Road
 
-最近的地铁站是1号线（蓝线）的**Jatin Das Park**站。出站后往西走一小段，就到了Lake Terrace一带的小巷。同一条线上的**Kalighat**站离得也不远。
+最近的地铁站是1号线（蓝线）的**Kalighat**站。出站后沿Rash Behari Avenue往东走15到20分钟，就到了Lake Terrace一带的小巷。别因为名字相似就在Jatin Das Park站下车，那一站在北边，还要多坐一站，离餐厅更远。
 
 出租车和网约车司机都知道Jatin Das Road。上车时把完整地址告诉司机：56, Jatin Das Rd, Lake Terrace, Kalighat。这一带巷子很窄，与其自己找车位，不如直接让车把你送到店门口。
 

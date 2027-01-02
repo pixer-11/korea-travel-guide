@@ -1,15 +1,15 @@
 ---
 lang: ja
 slug: washington-dc-u-s-national-arboretum
-srcHash: '5502e3a6f577'
+srcHash: '9eb2be55762d'
 title: 米国国立樹木園:ワシントンDC旅行ガイド
 description: ワシントンDC北東部、3501 New York Ave NEにある米国国立樹木園(U.S. National Arboretum)は、22本の移設されたコリント式列柱で知られる無料の180ヘクタールの研究庭園です。
-quickAnswer: ワシントンDC北東部、3501 New York Ave NEにある米国国立樹木園(U.S. National Arboretum)は、22本の移設されたコリント式列柱と世界的に有名な国立盆栽盤景博物館(National Bonsai & Penjing Museum)で知られる無料の180ヘクタールの研究庭園です。できれば平日の午前中に、少なくとも2〜3時間は確保しておきましょう。最寄りのMetro駅からは徒歩20〜25分かかるので、車か自転車を用意しましょう。6,000件以上のレビューで4.7の評価を獲得しており、ワシントンDCで無料で楽しめる最高のスポットの一つと言えますが、貸切気分は期待しない方がいいでしょう。
+quickAnswer: ワシントンDC北東部、3501 New York Ave NEにある米国国立樹木園(U.S. National Arboretum)は、22本の移設されたコリント式列柱と世界的に有名な国立盆栽盤景博物館(National Bonsai & Penjing Museum)で知られる無料の180ヘクタールの研究庭園です。できれば平日の午前中に、少なくとも2〜3時間は確保しておきましょう。楽に歩ける範囲にMetro駅はないので、車か自転車を用意しましょう。6,000件以上のレビューで4.7の評価を獲得しており、ワシントンDCで無料で楽しめる最高のスポットの一つと言えますが、貸切気分は期待しない方がいいでしょう。
 faq:
   - q: 米国国立樹木園は無料ですか?
     a: はい、入園は完全に無料ですが、樹木園では寄付も受け付けています。クリスマス当日を除き、通常は毎日午前8時から午後5時まで開園しており、夏季には午後8時まで開園時間を延長する日もあります。
   - q: 車なしでどうやって行けますか?
-    a: 最寄りのMetro駅であるStadium-Armory駅(Blue/Orange/Silverライン)とMinnesota Ave駅(Orange/Silverライン)からは、どちらも徒歩20〜25分ほどかかるため、ほとんどの訪問者は車や自転車、またはライドシェアを利用します。園内のR Street NE入口付近に無料駐車場があります。
+    a: 最寄りのMetro駅であるStadium-Armory駅(Blue/Orange/Silverライン)とMinnesota Ave駅(Orange/Silverライン)からは、どちらも2km以上離れているため、ほとんどの訪問者は車や自転車、またはライドシェアを利用します。園内のR Street NE入口付近に無料駐車場があります。
   - q: どのくらいの時間を予定すべきですか?
     a: Capitol Columns(議会議事堂の列柱)、国立盆栽盤景博物館、そしてほかの1〜2つのコレクションを見るには、少なくとも2〜3時間を予定してください。180ヘクタールの敷地を一周するとなると、半日はかかります。
   - q: 訪れるのに最適な時期はいつですか?また、いつが最も混雑が少ないですか?
@@ -28,7 +28,7 @@ Ellipse Roadを曲がると、突然その光景が現れます。22本のコリ
 
 ## 行き方
 
-まず正直な難点から言うと、直接アクセスできるMetro駅はありません。最寄りの駅はStadium-Armory駅(Blue/Orange/Silverライン)とMinnesota Ave駅(Orange/Silverライン)で、いずれも徒歩20〜25分ほど、あるいは短時間のバスやライドシェアが必要です。そのため、ほとんどの訪問者は車、自転車、またはタクシーで訪れます。R Street NE入口付近とAdministration Building(管理棟)には無料駐車場があります。
+まず正直な難点から言うと、直接アクセスできるMetro駅はありません。最寄りの駅はStadium-Armory駅(Blue/Orange/Silverライン)とMinnesota Ave駅(Orange/Silverライン)で、いずれも2km以上離れているので、バスやライドシェアが必要です。そのため、ほとんどの訪問者は車、自転車、またはタクシーで訪れます。R Street NE入口付近とAdministration Building(管理棟)には無料駐車場があります。
 
 正直なところ、車(または少なくとも自転車)があれば実際に園内を効率よく回れます。敷地はかなり広く、Azalea Collections(ツツジ園)、National Grove of State Trees(各州の木の森)、盆栽博物館はそれぞれ別の目的地のように感じられるほどです。
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kolkata-victoria-memorial
-srcHash: '40baa5c92d15'
+srcHash: '49709210fec1'
 title: 'Victoria Memorial: guía de viaje de Calcuta (4,6★)'
 description: 'El Victoria Memorial es el gran monumento de mármol blanco de Calcuta, situado en el Maidan y convertido en museo, cuyas salas abren de martes a domingo de 10:00 a 18:00. 4,6★ (93.862 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Victoria Memorial es el gran monumento de mármol blanco de Calcuta (Kolkata), situado en el Maidan y convertido en museo, cuyas salas abren de martes a domingo de 10:00 a 18:00. Es realmente popular, así que lo mejor es ir temprano de martes a viernes y evitar las tardes de fin de semana, cuando la afluencia es máxima entre las 11:00 y las 18:00. Calcula entre 2 y 3 horas para recorrer las salas del museo y dar una vuelta tranquila por los jardines.
@@ -11,7 +11,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Las mañanas de martes a viernes, poco después de la apertura a las 10:00, suelen ser las más tranquilas. Evita los fines de semana entre las 11:00 y las 18:00, cuando la afluencia es máxima.
   - q: ¿Cómo llego en metro?
-    a: Toma la Línea Azul del metro de Calcuta (Línea 1) hasta la estación Maidan y camina unos 5–10 minutos. La estación Rabindra Sadan queda a una distancia similar desde la entrada sur.
+    a: Toma la Línea Azul del metro de Calcuta (Línea 1) hasta la estación Rabindra Sadan o Maidan y camina unos 10–15 minutos. De las dos, Rabindra Sadan es la más cercana.
   - q: ¿Cuánto tiempo debería planear pasar allí?
     a: Entre 1,5 y 2 horas para las salas principales, o 2–3 horas si también recorres los jardines.
   - q: ¿Vale la pena combinarlo con otros lugares?
@@ -34,7 +34,7 @@ Afuera, los jardines se extienden a lo largo de 26 hectáreas, salpicadas de est
 
 ## Cómo llegar
 
-La parada de metro más cercana es Maidan, en la Línea Azul del metro de Calcuta (Línea 1), a cinco o diez minutos a pie.
+Las paradas de metro más cercanas son Rabindra Sadan y Maidan, en la Línea Azul del metro de Calcuta (Línea 1), cada una a unos 10 o 15 minutos a pie.
 
 La estación Rabindra Sadan, en la misma línea, queda a una distancia similar y te deja más cerca de la entrada sur.
 

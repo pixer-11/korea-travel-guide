@@ -22,7 +22,7 @@ tags:
 quickAnswer: The Corrs were booked for a one-night-only show at Etihad Arena on Yas Island, Abu Dhabi, on September 27, 2026.
 faq:
   - q: Where exactly is the concert held?
-    a: Etihad Arena on Yas Island, Abu Dhabi — the same indoor arena used for most major touring acts in the city since 2023.
+    a: Etihad Arena on Yas Island, Abu Dhabi — the indoor arena that most major touring acts in the city have used since it opened.
   - q: What time do doors open?
     a: No door time was attached to the show. The announcement covered the date, September 27, 2026, and the venue.
   - q: How much are tickets?
@@ -43,6 +43,7 @@ eventPerformer:
   name: The Corrs
   kind: group
 eventFactsAsked: true
+updatedDate: '2027-01-02'
 ---
 ## Why this show matters
 

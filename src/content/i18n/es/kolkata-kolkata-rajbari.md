@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: kolkata-kolkata-rajbari
-srcHash: 'a961b3f5db31'
+srcHash: 'fbe9ee8b7dbc'
 title: 'Kolkata Rajbari: dónde comer (4,6★)'
 description: En Jatin Das Road, en el barrio de Kalighat, al sur de Calcuta, Kolkata Rajbari es un restaurante bengalí amplio y de ambiente relajado donde se sirven currys, platos de arroz y otras recetas tradicionales a precios moderados. Tiene una valoración de 4.6★ (17,459 reseñas). Aquí encontrará la opinión de los visitantes, el horario y algunos consejos.
 quickAnswer: Kolkata Rajbari es un restaurante bengalí amplio y de ambiente relajado situado en Jatin Das Road, en el barrio de Kalighat, al sur de Calcuta. Sirve currys, platos de arroz y otras recetas tradicionales a precios moderados. Abre todos los días de 12pm a 11pm. Como tiene muchísimo éxito, conviene llegar hacia el mediodía o reservar con antelación si admiten reservas.
 faq:
   - q: ¿Dónde se encuentra exactamente Kolkata Rajbari?
-    a: En 56 Jatin Das Road, Lake Terrace, Kalighat, Kolkata 700029, al sur de Calcuta, cerca de Rabindra Sarobar. La estación de metro más próxima es Jatin Das Park, en la Línea 1 (Línea Azul), aunque la de Kalighat también queda cerca.
+    a: En 56 Jatin Das Road, Lake Terrace, Kalighat, Kolkata 700029, al sur de Calcuta, cerca de Rabindra Sarobar. La estación de metro más próxima es Kalighat, en la Línea 1 (Línea Azul), a cerca de un kilómetro al oeste.
   - q: ¿Cuál es su horario?
     a: Abre todos los días de la semana de 12pm a 11pm. El horario puede variar, así que llame antes de desplazarse expresamente.
   - q: ¿Qué tipo de cocina ofrece?
@@ -57,7 +57,7 @@ Reserve entre una hora y hora y media. Una comida bengalí servida en su orden n
 
 ## Cómo llegar a Jatin Das Road
 
-La estación de metro más cercana es **Jatin Das Park**, en la Línea 1 (Línea Azul). Desde allí basta un breve paseo hacia el oeste para llegar a las callejuelas de Lake Terrace. La estación de **Kalighat**, en la misma línea, también queda cerca.
+La estación de metro más cercana es **Kalighat**, en la Línea 1 (Línea Azul). Desde allí hay entre 15 y 20 minutos a pie hacia el este por Rash Behari Avenue hasta las callejuelas de Lake Terrace. No se baje en Jatin Das Park por el parecido del nombre: esa estación queda una parada más al norte y más lejos del restaurante.
 
 Los taxis, tanto los convencionales como los de aplicación, conocen Jatin Das Road. Indique al conductor la dirección completa: 56, Jatin Das Rd, Lake Terrace, Kalighat. Las calles de la zona son estrechas, de modo que es preferible que el taxi le deje en la puerta en lugar de buscar aparcamiento.
 

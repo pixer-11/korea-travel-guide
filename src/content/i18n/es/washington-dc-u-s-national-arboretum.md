@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: washington-dc-u-s-national-arboretum
-srcHash: '5502e3a6f577'
+srcHash: '9eb2be55762d'
 title: 'Arboreto Nacional de EE. UU.: Guía de viaje de Washington DC'
 description: El Arboreto Nacional de EE. UU. (U.S. National Arboretum), en 3501 New York Ave NE, en el noreste de Washington DC, es un jardín de investigación gratuito de 180 hectáreas, conocido por sus 22 columnas corintias rescatadas y por su Museo Nacional de Bonsái y Penjing.
-quickAnswer: El Arboreto Nacional de EE. UU. (U.S. National Arboretum), en 3501 New York Ave NE, en el noreste de DC, es un jardín de investigación gratuito de 180 hectáreas conocido sobre todo por sus 22 columnas corintias rescatadas y por su Museo Nacional de Bonsái y Penjing (National Bonsai & Penjing Museum), de primer nivel mundial. Reserva al menos dos o tres horas, idealmente una mañana entre semana, y ve en coche o en bicicleta, ya que las estaciones de Metro más cercanas quedan a 20-25 minutos a pie. Con una calificación de 4.7 sobre más de 6,000 reseñas, es realmente uno de los mejores planes gratuitos en Washington DC; eso sí, no esperes tenerlo para ti solo.
+quickAnswer: El Arboreto Nacional de EE. UU. (U.S. National Arboretum), en 3501 New York Ave NE, en el noreste de DC, es un jardín de investigación gratuito de 180 hectáreas conocido sobre todo por sus 22 columnas corintias rescatadas y por su Museo Nacional de Bonsái y Penjing (National Bonsai & Penjing Museum), de primer nivel mundial. Reserva al menos dos o tres horas, idealmente una mañana entre semana, y ve en coche o en bicicleta, ya que ninguna estación de Metro queda a una distancia cómoda a pie. Con una calificación de 4.7 sobre más de 6,000 reseñas, es realmente uno de los mejores planes gratuitos en Washington DC; eso sí, no esperes tenerlo para ti solo.
 faq:
   - q: ¿Es gratuito el Arboreto Nacional de EE. UU.?
     a: Sí, la entrada es completamente gratuita, aunque el Arboreto acepta donativos. El recinto abre normalmente todos los días de 8:00 a 17:00, excepto el día de Navidad, y en determinadas fechas de verano amplía su horario hasta las 20:00.
   - q: ¿Cómo llego sin coche?
-    a: Las estaciones de Metro más cercanas, Stadium-Armory (líneas Blue/Orange/Silver) y Minnesota Ave (líneas Orange/Silver), quedan cada una a unos 20-25 minutos a pie, así que la mayoría de los visitantes va en coche, en bicicleta o en un servicio de transporte privado. Hay estacionamiento gratuito dentro del recinto, cerca de la entrada de R Street NE.
+    a: Las estaciones de Metro más cercanas, Stadium-Armory (líneas Blue/Orange/Silver) y Minnesota Ave (líneas Orange/Silver), quedan cada una a más de 2 km, así que la mayoría de los visitantes va en coche, en bicicleta o en un servicio de transporte privado. Hay estacionamiento gratuito dentro del recinto, cerca de la entrada de R Street NE.
   - q: ¿Cuánto tiempo debería planear pasar allí?
     a: Calcula al menos dos o tres horas para ver las Columnas del Capitolio (Capitol Columns), el Museo Nacional de Bonsái y Penjing (National Bonsai & Penjing Museum) y una o dos colecciones más; un recorrido completo de las 180 hectáreas del terreno puede ocupar fácilmente medio día.
   - q: ¿Cuál es la mejor época para visitarlo, y cuándo hay menos gente?
@@ -28,7 +28,7 @@ El Arboreto es una instalación federal de investigación gestionada por el USDA
 
 ## Cómo llegar
 
-Primero, la parte menos buena y la más honesta: no hay acceso directo en Metro. Las estaciones más cercanas son Stadium-Armory (Blue/Orange/Silver) y Minnesota Ave (Orange/Silver), ambas a unos 20-25 minutos a pie, o a un breve trayecto en autobús o servicio de transporte privado, así que la mayoría de los visitantes llega en coche, bicicleta o taxi. Hay estacionamiento gratuito en el sitio cerca de la entrada de R Street NE y junto al Administration Building, y la verdad es que tener coche (o al menos una bicicleta) permite recorrer bien el terreno: la propiedad es tan grande que las Azalea Collections, el National Grove of State Trees y el museo de bonsái pueden sentirse cada uno como un destino aparte.
+Primero, la parte menos buena y la más honesta: no hay acceso directo en Metro. Las estaciones más cercanas son Stadium-Armory (Blue/Orange/Silver) y Minnesota Ave (Orange/Silver), ambas a más de 2 km, así que la mayoría de los visitantes llega en coche, bicicleta o taxi. Hay estacionamiento gratuito en el sitio cerca de la entrada de R Street NE y junto al Administration Building, y la verdad es que tener coche (o al menos una bicicleta) permite recorrer bien el terreno: la propiedad es tan grande que las Azalea Collections, el National Grove of State Trees y el museo de bonsái pueden sentirse cada uno como un destino aparte.
 
 ## Qué ver
 
