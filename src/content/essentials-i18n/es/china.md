@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: china
-srcHash: 4197f41c37c7
+srcHash: bd4afbfb4da8
 title: 'Información esencial para viajar a China: visado, transporte y más'
 description: 'Lo que hay que saber antes de viajar a China: visado y entrada actualizados, cómo moverse, dinero, mejor época para viajar y números de emergencia, con fuentes oficiales.'
 ---
@@ -64,7 +64,7 @@ China no utiliza un único número de emergencia unificado como el 911 o el 112;
 
 Estos números de emergencia principales son gratuitos desde cualquier teléfono con cobertura, y el 110 es el número a utilizar si no se está seguro de qué servicio se necesita.
 
-El soporte en inglés es irregular fuera de las grandes ciudades. Para asistencia turística general (no urgente), la línea de ayuda turística de China, el 12301, funciona las 24 horas y cuenta con operadores que hablan inglés. Para asistencia consular, contacte directamente con su propia embajada; las líneas de ayuda nacionales de China están pensadas para residentes, no para visitantes extranjeros. Consejos prácticos: pida al personal del hotel que llame en su nombre si es necesario, use una aplicación de traducción y guarde sin conexión el contacto de emergencia de su embajada. En caso de pérdida o robo de pasaporte, acuda primero a la policía local (110) para obtener un parte de pérdida, y luego contacte con su embajada.
+El soporte en inglés es irregular fuera de las grandes ciudades. Para ayuda no urgente, incluidas las quejas sobre excursiones, hoteles o lugares turísticos, marque el 12345, la línea de atención de los gobiernos locales. La de Pekín atiende las 24 horas en ocho idiomas extranjeros, entre ellos el inglés; en otros lugares no cuente con que hablen inglés. El antiguo número turístico nacional, el 12301, se suprimió a finales de 2021. Para asistencia consular, contacte directamente con su propia embajada. Consejos prácticos: pida al personal del hotel que llame en su nombre si es necesario, use una aplicación de traducción y guarde sin conexión el contacto de emergencia de su embajada. En caso de pérdida o robo de pasaporte, acuda primero a la policía local (110) para obtener un parte de pérdida, y luego contacte con su embajada.
 
 La seguridad general en China es buena según estándares internacionales en materia de delitos violentos, aunque sí se producen pequeñas estafas en torno a lugares turísticos y sobrecargos en taxis o servicios de transporte con chófer, por lo que conviene aplicar las precauciones habituales de viaje.
 

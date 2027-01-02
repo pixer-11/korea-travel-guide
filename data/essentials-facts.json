@@ -3688,7 +3688,7 @@
       }
     },
     "China": {
-      "srcHash": "9a9d55a3d0c3",
+      "srcHash": "9088f52cb4be",
       "en": {
         "summary": [
           {
@@ -3834,7 +3834,7 @@
           ],
           "chips": [
             "No single 911 equivalent",
-            "12301 tourist helpline, English 24/7",
+            "12345 for non-emergency help",
             "Watch for petty scams",
             "Taxi/ride-hailing overcharging occurs",
             "Report lost passport to 110 first"
@@ -3986,7 +3986,7 @@
           ],
           "chips": [
             "단일 911 같은 번호 없음",
-            "12301 여행자 헬프라인, 영어 24시간 운영",
+            "긴급하지 않은 도움은 12345",
             "소소한 사기에 주의",
             "택시/차량호출 바가지요금 발생 가능",
             "여권 분실 시 먼저 110에 신고"
@@ -4138,7 +4138,7 @@
           ],
           "chips": [
             "911に相当する単一番号はなし",
-            "12301観光ホットライン、英語24時間対応",
+            "緊急でない相談は12345",
             "軽微な詐欺に注意",
             "タクシー・配車アプリでの不正請求あり",
             "パスポート紛失時はまず110へ通報"
@@ -4290,7 +4290,7 @@
           ],
           "chips": [
             "No hay un equivalente único al 911",
-            "Línea de ayuda turística 12301, en inglés 24/7",
+            "12345 para ayuda no urgente",
             "Cuidado con las estafas menores",
             "Ocurren sobrecargos en taxis/apps de transporte",
             "Reporta el pasaporte perdido al 110 primero"
@@ -4442,7 +4442,7 @@
           ],
           "chips": [
             "没有单一的911对应号码",
-            "12301旅游热线，英语24小时服务",
+            "非紧急求助拨打12345",
             "留意小型诈骗",
             "出租车/网约车存在超收情况",
             "护照遗失请先报警110"
@@ -22487,7 +22487,7 @@
       }
     },
     "Turkey": {
-      "srcHash": "6b34886caf9a",
+      "srcHash": "e7040e6858e8",
       "en": {
         "summary": [
           {
@@ -22655,7 +22655,7 @@
             },
             {
               "number": "176",
-              "label": "Tourist Police",
+              "label": "Tourism questions & complaints",
               "note": ""
             },
             {
@@ -22844,7 +22844,7 @@
             },
             {
               "number": "176",
-              "label": "관광 경찰",
+              "label": "관광 문의·불만 접수",
               "note": ""
             },
             {
@@ -23033,7 +23033,7 @@
             },
             {
               "number": "176",
-              "label": "観光警察",
+              "label": "観光の問い合わせ・苦情",
               "note": ""
             },
             {
@@ -23222,7 +23222,7 @@
             },
             {
               "number": "176",
-              "label": "Policía turística",
+              "label": "Consultas y quejas de turismo",
               "note": ""
             },
             {
@@ -23411,7 +23411,7 @@
             },
             {
               "number": "176",
-              "label": "旅游警察",
+              "label": "旅游咨询与投诉",
               "note": ""
             },
             {

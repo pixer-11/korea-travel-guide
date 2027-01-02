@@ -64,7 +64,7 @@ China does not use a single unified emergency number like 911 or 112; instead, d
 
 These core emergency numbers are free to call from any phone with signal, and 110 is the number to use if you are unsure which service you need.
 
-English-language support is inconsistent outside major cities. For general (non-emergency) tourist help, the China Tourist Helpline on 12301 operates 24/7 and has English-speaking operators. For consular help, contact your own embassy directly; China's domestic hotlines are built for residents, not foreign visitors. Practical tips: have hotel staff call on your behalf if needed, use a translation app, and keep your embassy's emergency contact saved offline. For a lost or stolen passport, report to local police (110) first to get a loss report, then contact your embassy.
+English-language support is inconsistent outside major cities. For non-emergency help, including complaints about tours, hotels or sights, dial 12345, the local government hotline. Beijing's answers in eight foreign languages, English among them, around the clock; elsewhere, don't count on English. The old national tourist number, 12301, was withdrawn at the end of 2021. For consular help, contact your own embassy directly. Practical tips: have hotel staff call on your behalf if needed, use a translation app, and keep your embassy's emergency contact saved offline. For a lost or stolen passport, report to local police (110) first to get a loss report, then contact your embassy.
 
 General safety in China is good by international standards for violent crime, though petty scams around tourist sites and taxi or ride-hailing overcharging do occur, so standard travel precautions apply.
 
