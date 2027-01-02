@@ -53,7 +53,7 @@ draft: false
 updatedDate: '2027-01-02'
 ---
 
-Most people driving the SR2 between Siena and Montalcino stop in San Quirico d'Orcia for a coffee and never notice the garden sits right behind the main piazza. Horti Leonini is easy to miss because it hides in plain sight: a low arched gate off Piazza della Libertà opens straight onto clipped box hedges laid out like a green carpet.
+Most people driving the SR2 between Siena and Montalcino stop in San Quirico d'Orcia for a coffee and never notice the garden sits right behind the main piazza. Horti Leonini is easy to miss because it hides in plain sight: a low arched gate off Piazza della Libertà leads through a small brick courtyard to clipped box hedges laid out like a green carpet.
 
 The design dates to 1580, commissioned by Diomede Leoni, a local noble with connections to Michelangelo. The lower section is pure Italian Renaissance geometry: symmetrical boxwood parterres split by gravel paths, centred on a statue of Cosimo III de' Medici. Climb the steps at the back and the garden turns informal, with holm oaks, a wooded upper terrace, and a walk along the old town walls.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lyon-temple-du-change
-srcHash: '048daca2cff1'
+srcHash: '1716d674689d'
 title: 'Temple du Change: Guía de viaje de Lyon (4,7★)'
 description: 'Temple du Change es una antigua bolsa de comercio del siglo XVIII convertida en iglesia protestante, en pleno corazón del Vieux Lyon, que solo abre a las visitas los sábados por la tarde (15:00–18:00). 4,7★ (436 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Temple du Change es una antigua bolsa de comercio del siglo XVIII convertida en iglesia protestante, en pleno corazón del Vieux Lyon, que solo abre a las visitas los sábados por la tarde (15:00–18:00). Su fachada neoclásica y su interior luminoso con galerías merecen el pequeño desvío, y como pocos visitantes aciertan con el horario, a menudo tendrás el lugar casi para ti solo. Calcula entre 15 y 20 minutos, y combínalo con un paseo por la Place du Change y las callejuelas renacentistas de los alrededores.
@@ -22,7 +22,7 @@ faq:
 
 Escondido en una pequeña plaza del Vieux Lyon, Temple du Change no parece una iglesia en absoluto. Y es que no se construyó como tal.
 
-Construido en la década de 1740 como la bolsa de la seda de Lyon, el edificio tiene una fachada severa y con columnas, más propia del comercio que de la comunión. Al entrar, te encuentras con una sala sorprendentemente luminosa y con galerías, reconvertida en templo protestante en el siglo XIX. El contraste entre el exterior austero y el interior pálido y sobrio es lo que hace que merezca la parada.
+Construido entre 1631 y 1653 como la bolsa de Lyon y reconstruido entre 1748 y 1750, el edificio tiene una fachada severa y con columnas, más propia del comercio que de la comunión. Al entrar, te encuentras con una sala sorprendentemente luminosa y con galerías, reconvertida en templo protestante en el siglo XIX. El contraste entre el exterior austero y el interior pálido y sobrio es lo que hace que merezca la parada.
 
 ## Cómo llegar
 

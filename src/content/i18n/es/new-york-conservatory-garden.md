@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-york-conservatory-garden
-srcHash: 'dc4dc6fdd38f'
+srcHash: 'a9e55919fdc6'
 title: 'Conservatory Garden: Guía de viaje de Nueva York (4.8★)'
 description: 'Se entra a Central Park por la 5th Avenue con la calle 105, cruzando la verja de hierro forjado Vanderbilt Gate, y ahí mismo aparece el Conservatory Garden, un jardín formal de 6 acres (unas 2,4 hectáreas) dividido en secciones italiana, francesa e inglesa, abierto desde las 8am. 4.8★ (2,999 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Se entra a Central Park por la 5th Avenue con la calle 105, cruzando la verja de hierro forjado Vanderbilt Gate, y ahí mismo aparece el Conservatory Garden, un jardín formal de 6 acres (unas 2,4 hectáreas) dividido en secciones italiana, francesa e inglesa, abierto desde las 8am. Cierra a las 5pm de noviembre a febrero, a las 6pm en marzo y octubre, a las 7pm en abril y septiembre, a las 8pm del 1 de mayo al 14 de agosto y a las 7:30pm del 15 al 31 de agosto. Es uno de los rincones más tranquilos del parque. Según las previsiones de afluencia, las horas más tranquilas son de 2pm a 4pm entre semana y de 1pm a 3pm los fines de semana, así que conviene visitarlo a primera hora de la tarde en lugar de una mañana de fin de semana en verano. Basta con 45 minutos a una hora, más si uno se queda un rato junto a las fuentes.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Quienes se adentran en Central Park desde el Upper East Side casi nunca llegan tan al norte, y por eso mismo el Conservatory Garden parece un parque completamente distinto. Aquí no se cuela el ruido del tráfico entre los árboles ni se agolpan los grupos de turistas alrededor de una estatua. En su lugar hay setos de tejo perfectamente recortados, una larga alameda de manzanos silvestres y un silencio tal que uno baja la voz sin darse cuenta.
+Quienes se adentran en Central Park desde el Upper East Side casi nunca llegan tan al norte, y por eso mismo el Conservatory Garden parece un parque completamente distinto. Aquí no se cuela el ruido del tráfico entre los árboles ni se agolpan los grupos de turistas alrededor de una estatua. En su lugar hay setos de tejo perfectamente recortados, largas alamedas de manzanos silvestres y un silencio tal que uno baja la voz sin darse cuenta.
 
 Es el único jardín formal dentro de Central Park, construido en 1937 sobre el emplazamiento de un invernadero real (una estructura de vidrio que le da nombre), y está organizado en tres estilos nacionales bien diferenciados —italiano, francés e inglés—, cada uno con su propio ambiente y su propia fuente.
 
@@ -32,9 +32,9 @@ En metro, se puede tomar la línea 6 hasta la calle 103 y caminar hacia el norte
 
 ## Qué ver
 
-Conviene empezar por el **Jardín Italiano**, en el centro, el núcleo formal al que se accede por la Vanderbilt Gate: un amplio césped enmarcado por pérgolas cubiertas de glicinas y una fuente escalonada, con la alameda de manzanos extendiéndose hacia el norte. Hacia el sur se despliega el **Jardín Francés**, un parterre hundido con parcelas geométricas de plantas anuales de temporada dispuestas alrededor de la Untermyer Fountain, cuyas figuras de bronce de tres doncellas danzantes, obra de Walter Schott, son la pieza más conocida del jardín.
+Conviene empezar por el **Jardín Italiano**, en el centro, el núcleo formal al que se accede por la Vanderbilt Gate: un amplio césped con un único surtidor al fondo, flanqueado por dos alamedas gemelas de manzanos silvestres y cerrado por una pérgola curva cubierta de glicinas. Hacia el norte se despliega el **Jardín Francés**, un parterre hundido con parcelas geométricas de plantas anuales de temporada dispuestas alrededor de la Untermyer Fountain, cuyas figuras de bronce de tres doncellas danzantes, obra de Walter Schott, son la pieza más conocida del jardín.
 
-Hacia el norte, el **Jardín Inglés** es más suelto y romántico: senderos sinuosos, un estanque de nenúfares y la Burnett Fountain, dedicada a Frances Hodgson Burnett, autora de *El jardín secreto*, un homenaje muy apropiado, porque todo este espacio tiene ese aire de puerta escondida. La primavera trae los tulipanes y la floración de los manzanos a finales de abril y principios de mayo, seguida poco después por la glicina de la pérgola.
+Hacia el sur, el **Jardín Inglés** es más suelto y romántico: senderos sinuosos, un estanque de nenúfares y la Burnett Fountain, dedicada a Frances Hodgson Burnett, autora de *El jardín secreto*, un homenaje muy apropiado, porque todo este espacio tiene ese aire de puerta escondida. La primavera trae los tulipanes y la floración de los manzanos a finales de abril y principios de mayo, seguida poco después por la glicina de la pérgola.
 
 Hacia el otoño, los crisantemos toman el Jardín Francés, y hasta en invierno el boj mantiene su forma. Conviene reservar unos 45 minutos para recorrerlo, o una hora o más si se lleva un libro o algo para comer.
 

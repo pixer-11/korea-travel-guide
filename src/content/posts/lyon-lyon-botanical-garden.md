@@ -53,12 +53,12 @@ faq:
     a: Take Tram T1 to a stop near the park's main gates, or one of the bus lines running along Boulevard des Belges on the park's western edge. It's about 15–20 minutes from central Lyon.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-You come to this garden for the greenhouses, not just the lawns. Since 1857, this corner of Parc de la Tête d'Or has been quietly assembling one of France's great living plant collections, some 15,000 species packed into a network of Victorian-style glasshouses and outdoor beds.
+You come to this garden for the greenhouses, not just the lawns. Since 1857, this corner of Parc de la Tête d'Or has been quietly assembling one of France's great living plant collections, some 15,000 plants packed into a network of Victorian-style glasshouses and outdoor beds.
 
 It's free, it's shaded, and it rewards slow walking rather than a quick photo stop.
 

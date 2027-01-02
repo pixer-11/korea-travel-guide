@@ -50,7 +50,7 @@ faq:
     a: Weekday mornings right at 9am opening, especially Tuesday to Thursday. Weekend afternoons draw the biggest crowds.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -73,7 +73,7 @@ Look for:
 
 - The distinctive red-brick arcaded walkway (fine on rainy days)
 - Preserved wooden shutters and beam construction in the Japanese-period shops
-- Rotating exhibitions inside the education center, often tied to Taipei's neighborhood history
+- Exhibitions inside the education center on the east side, most of them permanent and often tied to Taipei's neighborhood history
 - Old street-level details (door hinges, tile work, painted signage) that reward slow walking rather than a quick pass-through
 
 Budget 45 minutes for a walk-through, closer to 90 if an exhibition catches you.

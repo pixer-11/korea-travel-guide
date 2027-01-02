@@ -61,7 +61,7 @@ faq:
     a: Yes, there's a dedicated children's activity area and educational programs on metamorphosis alongside the main butterfly dome and insect museum.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -95,7 +95,7 @@ The garden is closed on Mondays, so don't build a Monday visit into your itinera
 
 Weekends get genuinely busy, with the heaviest crowds landing between 10am and 5pm, essentially the entire open window on a Saturday or Sunday. If your schedule allows any flexibility, a weekday visit is far more comfortable, especially right after opening.
 
-Butterflies are most active, flying rather than resting, when the dome is warmest, typically midday. If you want both fewer people and lively butterflies, aim for a weekday around midday rather than first thing in the morning.
+The butterfly house is kept at a constant 26°C and 80% humidity all year, so there's no warmer part of the day to wait for. If you want fewer people, aim for a weekday.
 
 ## How to visit like a local
 

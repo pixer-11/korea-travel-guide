@@ -87,11 +87,11 @@ faq:
   - q: How long should I spend there, and is anything else nearby?
     a: Plan on 1-2 hours for eating and browsing. Cheonggyecheon Stream is a few minutes' walk south, and Dongdaemun Design Plaza is about 15-20 minutes away on foot.
 aiGenerated: true
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
 ## Why Gwangjang Market Matters
 
-Opened in 1905, Gwangjang is widely considered Seoul's first permanent standing market, built to trade textiles and household goods along the Cheonggyecheon stream. It still functions as a working fabric and hanbok wholesale market by day, but since the 2010s its food alley has become the city's most famous street-food destination, drawing both elderly regulars who've eaten there for decades and a steady stream of international visitors chasing viral videos of sizzling pancakes and hand-rolled gimbap.
+Opened in 1905, Gwangjang is widely considered Seoul's first permanent standing market, and in its early years it sold only farm produce and seafood. Today it's a working fabric and hanbok wholesale market by day, but since the 2010s its food alley has become the city's most famous street-food destination, drawing both elderly regulars who've eaten there for decades and a steady stream of international visitors chasing viral videos of sizzling pancakes and hand-rolled gimbap.
 
 With a 4.2 rating across roughly 44,000 reviews, it's one of the most reviewed food markets in the country, but the crowds haven't hollowed it out the way they have some other tourist-trodden spots, because locals still shop and eat here daily.
 

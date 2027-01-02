@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gold-coast-ernest-junction-railway-tunnel
-srcHash: '02ea1e358081'
+srcHash: 'd077b171cd7c'
 title: 'Túnel ferroviario de Ernest Junction: guía de viaje de la Gold Coast'
 description: El túnel ferroviario de Ernest Junction se encuentra junto a Ashmore Road, en Molendinar (Gold Coast), a pocos minutos en coche de Southport hacia el interior.
 quickAnswer: El túnel ferroviario de Ernest Junction se encuentra junto a Ashmore Road, en Molendinar (Gold Coast), a pocos minutos en coche de Southport hacia el interior. Es un tramo protegido como patrimonio de la antigua línea ferroviaria de la Costa Sur, clausurada en 1964. El lugar está abierto las 24 horas, pero conviene ir de día, reservar entre 30 y 45 minutos para la visita y llevar un calzado al que no le afecte el barro.
@@ -20,7 +20,7 @@ faq:
 
 ## Un ferrocarril sin trenes
 
-Junto a una carretera de las afueras, entre la maleza, asoma una boca de ladrillo y tierra. Es el túnel ferroviario de Ernest Junction (Ernest Junction Railway Tunnel), situado en 797 Ashmore Rd, Molendinar. Por delante pasan decenas de coches cada minuto y casi ninguno reduce la velocidad.
+Junto a una carretera de las afueras, entre la maleza, asoma una boca revestida de hormigón. Es el túnel ferroviario de Ernest Junction (Ernest Junction Railway Tunnel), situado en 797 Ashmore Rd, Molendinar. Por delante pasan decenas de coches cada minuto y casi ninguno reduce la velocidad.
 
 El túnel es un vestigio del ferrocarril de la Costa Sur. Por esa línea circulaban antaño trenes de Brisbane a Southport y, por un ramal aparte, hacia el Tweed, hasta que el gobierno de Queensland la clausuró en 1964. Se levantaron los raíles y casi todo el trazado acabó sepultado bajo carreteras y viviendas. Este tramo de trinchera y túnel, en cambio, se salvó.
 
@@ -64,7 +64,7 @@ Los meses más frescos, aproximadamente de mayo a septiembre, son los más agrad
 Trate este lugar como un espacio protegido, porque lo es. Aquí ciertas pautas importan más que en una atracción con personal:
 
 - **Respete cualquier barrera.** Si la boca del túnel está vallada, cerrada o señalizada, no pase de ahí. Los túneles antiguos suelen dar cobijo a fauna como los microquirópteros, y los cierres suelen protegerlos a ellos o a usted.
-- **No trepe por los ladrillos.** La argamasa antigua se desmorona, y el valor patrimonial reside precisamente en la obra original.
+- **No trepe por la estructura.** El hormigón data de la década de 1880, y el valor patrimonial reside precisamente en la obra original.
 - **Reduzca el ruido y la luz** cerca de la entrada si ve animales descansando.
 - **Llévese todo lo que traiga.** No hay papeleras, ni personal, ni servicio de limpieza.
 

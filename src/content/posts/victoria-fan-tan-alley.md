@@ -47,7 +47,7 @@ faq:
     a: The Gate of Harmonious Interest on Fisgard Street, the shops and bakeries of Chinatown, Market Square just off the Pandora end, and Lower Johnson Street's boutiques are all within a few minutes' walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Brick close enough to touch
@@ -58,7 +58,7 @@ It runs between Fisgard Street and Pandora Avenue in Victoria's Chinatown, the o
 
 ## From fan-tan tables to shopfronts
 
-The name comes from fan-tan, a Chinese gambling game. In the late 1800s and early 1900s the passage and the courtyards off it held gambling rooms, along with opium dens that were legal in Canada until 1908. The narrow, twisting layout made it easy to disappear into.
+The name comes from fan-tan, a Chinese gambling game. The alley was first known for its opium factories, legal until 1908, and later for its gambling clubs, which closed in the 1950s and 1960s. The narrow, twisting layout made it easy to disappear into.
 
 Those days are long gone. Today the doorways hold small independent businesses, and the alley sits inside Victoria's Chinatown, which was designated a National Historic Site of Canada. Most of the fabric you see is the original brick, and that's the real draw: you're walking a street plan that has barely changed in over a century.
 

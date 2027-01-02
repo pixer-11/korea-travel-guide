@@ -59,13 +59,13 @@ faq:
     a: Byres Road and Ashton Lane, the University of Glasgow, and Kelvingrove Art Gallery and Museum. You can reach Kelvingrove on foot along the Kelvin Walkway.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## A palace that travelled by water
 
 Kibble Palace was never meant for Glasgow. Engineer John Kibble built it as a conservatory at his home in Coulport, on Loch Long. In 1873 he had it taken apart and shipped up the Clyde to the Botanic Gardens, where it was rebuilt and enlarged.
 
-The structure is wrought iron and curved glass. A large circular dome connects through a short passage to a smaller entrance dome. Between 2003 and 2006 the whole thing was dismantled, its ironwork restored and reglazed, then rebuilt on site.
+The structure is wrought iron and curved glass. A large circular dome connects through a short passage to a smaller entrance dome. In a project finished in 2006 the whole thing was dismantled, its ironwork restored and reglazed, then rebuilt on site.
 
 It also has a civic past. Benjamin Disraeli and William Gladstone both gave University of Glasgow rectorial addresses under this roof, back when the dome doubled as a meeting hall.
 

@@ -79,11 +79,11 @@ faq:
     a: About 20–30 minutes to see the temple and terrace, plus another 20 minutes if you go into the small on-site museum.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
-You come up out of the trees at the western edge of Parque del Oeste and there it is: sandstone gateways, a stumpy pylon, a squat temple building sitting on a reflecting pool, all of it looking faintly out of place among the plane trees and joggers of central Madrid. That's the point. The Temple of Debod was carved and built over 2,200 years ago on the banks of the Nile, near Aswan, dedicated to the goddess Isis.
+You come up out of the trees at the western edge of Parque del Oeste and there it is: sandstone gateways, a stumpy pylon, a squat temple building sitting on a reflecting pool, all of it looking faintly out of place among the plane trees and joggers of central Madrid. That's the point. The Temple of Debod was begun over 2,200 years ago on the banks of the Nile, near Aswan, as a small chapel to the god Amun, and was later enlarged and dedicated to the goddess Isis.
 
 When the Aswan High Dam threatened to flood the whole area in the 1960s, Egypt dismantled several threatened monuments and gave them away as thanks to the countries that helped rescue them. Spain got this one, block by numbered block, and reassembled it here in 1972. It is the only complete Egyptian temple you'll find in Spain, and one of very few outside Egypt at all.
 

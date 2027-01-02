@@ -1,10 +1,6 @@
 ---
 title: 'Oak Alley Plantation: New Orleans Travel Guide (4.6★)'
-description: >-
-  Oak Alley Plantation sits about an hour west of New Orleans on LA-18 in
-  Vacherie, best known for its quarter-mile tunnel of 300-year-old live oaks
-  leading to a Greek Revival mansion. 4.6★ (10,960 reviews). What visitors say,
-  hours, and tips.
+description: Oak Alley Plantation sits about an hour west of New Orleans on LA-18 in Vacherie, best known for its tunnel of 300-year-old live oaks leading to a Greek Revival mansion. 4.6★ (10,960 reviews). What visitors say, hours, and tips.
 country: United States
 region: New Orleans
 category: hidden-gem
@@ -62,7 +58,7 @@ place:
 tags:
   - new orleans
   - old quarter
-quickAnswer: Oak Alley Plantation sits about an hour west of New Orleans on LA-18 in Vacherie, best known for its quarter-mile tunnel of 300-year-old live oaks leading to a Greek Revival mansion. It's open 8:30am–4:45pm with no weekly closing day; arrive right at opening (8:30am–10am is quietest) to beat the tour buses that flood in by noon. Budget half a day including the drive, and pair it with the Whitney Plantation nearby for a fuller picture of the region's history.
+quickAnswer: Oak Alley Plantation sits about an hour west of New Orleans on LA-18 in Vacherie, best known for its tunnel of 300-year-old live oaks leading to a Greek Revival mansion. It's open 8:30am–4:45pm with no weekly closing day; arrive right at opening (8:30am–10am is quietest) to beat the tour buses that flood in by noon. Budget half a day including the drive, and pair it with the Whitney Plantation nearby for a fuller picture of the region's history.
 faq:
   - q: How long does a visit take?
     a: 'Plan on two to three hours: 30 minutes for the guided mansion tour plus time to walk the oak alley and self-guided exhibits.'
@@ -76,7 +72,7 @@ faq:
     a: Yes, there's a restaurant on the property serving Louisiana comfort food, handy if you're spending a full day along River Road.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 

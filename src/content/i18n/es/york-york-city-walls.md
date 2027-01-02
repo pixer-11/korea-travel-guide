@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: york-york-city-walls
-srcHash: '0825bd315882'
+srcHash: '76292d7137b3'
 title: 'Murallas de York: guía de viaje (4.7★)'
 description: Las murallas de York rodean el centro de la ciudad y pueden recorrerse desde las 8am hasta el anochecer sin necesidad de entrada. Con una valoración de 4.7★ (2,715 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: Las murallas de York (York City Walls) rodean el centro de la ciudad y pueden recorrerse desde las 8am hasta el anochecer, sin necesidad de entrada. Entre semana están tranquilas a cualquier hora. Los fines de semana conviene evitar la franja de 11am a 6pm, cuando el estrecho paseo registra más afluencia. Si tiene que elegir un tramo, quédese con el que une Bootham Bar y Monk Bar, desde el que se contempla la catedral de York (York Minster).
@@ -22,7 +22,7 @@ faq:
 
 El camino discurre a la misma altura que las chimeneas de York. A sus pies, el tráfico se abre paso por las puertas de piedra por las que antaño pasaban apretados los carros. A un lado se extienden patios traseros y tejados de casas adosadas; al otro, desciende un talud de hierba que en primavera se cubre de narcisos.
 
-La piedra, una caliza magnesiana de tono claro, es en su mayor parte medieval. Se levantó sobre el trazado que los romanos marcaron al fundar aquí su fortaleza, en el año 71 d. C. El parapeto resulta más bajo de lo que uno imagina, y en muchos tramos el lado interior no tiene protección alguna: la ciudad se abre a su lado a cada paso.
+La piedra, una caliza magnesiana de tono claro, es en su mayor parte medieval. Solo cerca de la mitad del recorrido sigue el trazado de la fortaleza que los romanos fundaron aquí en el año 71 d. C. El parapeto resulta más bajo de lo que uno imagina, y en muchos tramos el lado interior no tiene protección alguna: la ciudad se abre a su lado a cada paso.
 
 ## Las murallas, de puerta en puerta
 

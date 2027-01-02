@@ -1,6 +1,6 @@
 ---
 title: 'Magellan''s Cross: Cebu Travel Guide (4.4★)'
-description: Magellan's Cross sits in its small octagonal kiosk on Magallanes Street in downtown Cebu City, open daily 8am–6pm, and it's free to step in and look. 4.4★ (12,382 reviews). What visitors say, hours, and tips.
+description: Magellan's Cross sits in its small octagonal kiosk on Magallanes Street in downtown Cebu City, open daily 8am–6pm and free to see. 4.4★ (12,382 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Cebu
 category: attraction
@@ -64,7 +64,7 @@ place:
 tags:
   - cebu
   - historic site
-quickAnswer: Magellan's Cross sits in its small octagonal kiosk on Magallanes Street in downtown Cebu City, open daily 8am–6pm, and it's free to step in and look. Go right at opening (weekdays 8–9am are quietest) and pair it with the adjacent Basilica del Santo Niño and Cebu City Hall, all walkable in under 20 minutes. Weekend afternoons after 2pm draw the thickest crowds, so avoid that window if you want breathing room.
+quickAnswer: Magellan's Cross sits in its small octagonal kiosk on Magallanes Street in downtown Cebu City, open daily 8am–6pm and free to see. Cracks from the 2025 earthquake closed the kiosk to the general public, so you may have to look in from outside. Go right at opening (weekdays 8–9am are quietest) and pair it with the adjacent Basilica del Santo Niño and Cebu City Hall, all walkable in under 20 minutes. Weekend afternoons after 2pm draw the thickest crowds, so avoid that window if you want breathing room.
 faq:
   - q: Is there an entrance fee for Magellan's Cross?
     a: No, viewing the cross in its kiosk is free. You may pay a small, negotiable amount only if you choose to buy a votive candle from nearby vendors.
@@ -78,7 +78,7 @@ faq:
     a: The visible cross is a wooden replica said to encase a fragment of the original, but historians disagree over whether the original survived.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -89,7 +89,7 @@ The cross you see today isn't the original. It's a tindalo-wood replica said to 
 
 ## What you'll actually see
 
-You step into an open-sided octagonal kiosk, its ceiling painted with a mural depicting the baptism of Rajah Humabon and his household and the planting of the cross. The large wooden cross stands on a pedestal, ringed by a low fence and usually a cluster of candles burning nearby.
+The kiosk is octagonal and open-sided, its ceiling painted with a mural depicting the baptism of Rajah Humabon and his household and the planting of the cross. The large wooden cross stands on a pedestal, ringed by a low fence and usually a cluster of candles burning nearby.
 
 Vendors nearby sell tapered candles in different colors, each color said to represent a different prayer or intention, such as love, health or luck. You'll see locals lighting them and murmuring quietly even amid the tourist bustle.
 
@@ -107,7 +107,7 @@ Parking is scarce right at the site, so arriving on foot or by rideshare is easi
 
 ## When to go
 
-The kiosk is open every day from 8am to 6pm, with no midday closure. Weekdays between 8 and 9am are the calmest stretch. You'll get the mural and cross mostly to yourself.
+The hours are 8am to 6pm every day, with no midday closure. After the 2025 Cebu earthquake cracked the kiosk, it was closed to the general public. If it's still shut when you come, you can look in and pray from outside. Weekdays between 8 and 9am are the calmest stretch. You'll get the mural and cross mostly to yourself.
 
 Weekends are busy throughout the day, but the crush really builds from 2pm to 6pm as tour groups and family visitors pile in after lunch. If you're set on a weekend trip, aim for the morning instead.
 

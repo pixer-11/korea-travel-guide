@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kampong-glam-telok-blangah-hill-park
-srcHash: '29a11b9b3c66'
+srcHash: 'c62beba8d573'
 title: 'Telok Blangah Hill Park: Guía de viaje de Singapur (4,6★)'
 description: 'Telok Blangah Hill Park se ubica en la cresta sur de Singapur, cerca de Mount Faber y HarbourFront, y merece un desvío si buscas vistas de la ciudad y del puerto sin las multitudes de Sentosa. 4,6★ (2.590 reseñas): qué opinan los visitantes, horarios y consejos.'
 quickAnswer: Telok Blangah Hill Park se ubica en la cresta sur de Singapur, cerca de Mount Faber y HarbourFront, y merece un desvío si buscas vistas de la ciudad y del puerto sin las multitudes de Sentosa. Está abierto las 24 horas, y los fines de semana la franja más tranquila va de las 7 a las 9 de la mañana, antes de que lleguen los grupos de caminantes y los picnics a media mañana. Reserva entre 1,5 y 2 horas para recorrer la cresta, cruzar Henderson Waves hasta Mount Faber Park y contemplar el perfil urbano por el camino.
@@ -26,7 +26,7 @@ Conviene planteárselo como una excursión de medio día y no como un paseo desp
 
 ## Lo que realmente ofrecen las 34 hectáreas
 
-Este es uno de los tres parques enlazados que forman los Southern Ridges, una columna verde que baja desde Mount Faber hasta Telok Blangah y continúa hacia Kent Ridge. El terreno ondula en lugar de ser plano, así que hay que esperar subidas suaves entre selva tropical secundaria.
+Este es uno de los parques enlazados que forman los Southern Ridges, una columna verde que baja desde Mount Faber hasta Telok Blangah y continúa hacia Kent Ridge. El terreno ondula en lugar de ser plano, así que hay que esperar subidas suaves entre selva tropical secundaria.
 
 Por el camino se atraviesan tramos de árboles de lluvia altísimos, algún vestigio de la era colonial y claros donde el dosel se abre hacia el puerto. El rincón emblemático es el Terrace Garden, una serie de terrazas semicirculares en lo alto de la colina con una vista de 360 grados de Singapur.
 

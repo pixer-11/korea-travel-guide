@@ -57,7 +57,7 @@ updatedDate: '2027-01-02'
 
 You don't come to this museum for scale. You come for concentration. Every case holds something worth stopping for: a bronze Herakles statuette, chunky Roman-era gold rings, glass unguentaria still faintly iridescent after two thousand years underground.
 
-The collection draws from digs across the Alanya region, so you're seeing objects that never left the area they were made in. That local specificity is what makes the visit feel grounded rather than generic.
+The collection draws from digs across the Alanya region, along with some early pieces that came from the Museum of Anatolian Civilizations in Ankara when the museum opened. That local core is what makes the visit feel grounded rather than generic.
 
 ## What you'll see inside
 

@@ -69,12 +69,12 @@ faq:
     a: No, boating, cycling, and access to the Seven Wonders section usually carry separate charges on top of the base entry fee, so carry extra cash or a payment card.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why Eco Park is worth the trip
 
-You come to Eco Park for space, something Kolkata proper rarely offers. Spread across roughly 480 acres in New Town, it's one of the largest planned urban parks in India, built around a massive central lake called Prakriti Tirtha.
+You come to Eco Park for space, something Kolkata proper rarely offers. Spread across roughly 480 acres in New Town, it's one of the largest planned urban parks in India, built around a massive central lake.
 
 The moment you pass the ticket gate, the city noise drops away. Wide paved paths curve past manicured lawns, water bodies, and clusters of trees planted specifically to buffer sound and dust from the highway outside.
 

@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: toronto-pocket-planet-canada
-srcHash: '2201d06c7968'
+srcHash: '18409c981439'
 title: Pocket Planet Canada：多伦多旅行指南（4.9★）
 description: Pocket Planet Canada（原名Little Canada）是一座室内微缩世界，把整个加拿大做成了会动的模型，就在多伦多市中心央街与登打士街路口的地下二层。评分4.9★（4,024条评价）。本文汇总游客评价、开放时间与实用贴士。
 quickAnswer: Pocket Planet Canada（原名Little Canada）是多伦多市中心的一座室内微缩世界，地址为10 Dundas St E，展区在地下。八个展区从尼亚加拉瀑布一直到北部地区，火车在跑，灯光由白天转入黑夜。每天上午10点开门，周日至周三下午6点关门，周四至周六晚上9点关门。参观约需两小时。周末中午12点至下午6点通常人最多。
@@ -26,7 +26,7 @@ faq:
 
 八个展区，带你把加拿大从一头走到另一头：
 
-- **Little Toronto（小多伦多）**：CN塔模型高3.7米（12英尺）。
+- **Little Toronto（小多伦多）**：这里有自己的CN塔比例模型。
 - **Little Niagara（小尼亚加拉）和Little Golden Horseshoe（小金马蹄）**：瀑布，以及环绕安大略湖西端的城市。
 - **Little Ottawa（小渥太华）和Petit Québec（小魁北克）**：首都，和它的法语区邻居。
 - **Little East Coast、Little West Coast和Little North**：东海岸、西海岸和北部，地图的边缘都走到了。

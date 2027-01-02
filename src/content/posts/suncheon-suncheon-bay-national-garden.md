@@ -72,7 +72,7 @@ faq:
   - q: Is the wetland reserve part of the same ticket or visit?
     a: The National Garden and Suncheon Bay Wetland Reserve are adjacent but distinct areas connected by a path, shuttle cart, and cable car. Check current combined-ticket options at the entrance before deciding how much time to allot.
 aiGenerated: true
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 You feel the scale of this place before you understand it. From the main gate, the path fans out into a patchwork of national pavilions (a Dutch garden with wooden clogs and tulip beds, a French formal parterre, a US-style prairie planting, a Japanese garden with raked gravel), each one a small, self-contained world planted right next to its neighbour.
 
@@ -82,7 +82,7 @@ It sounds like it could be kitsch. Walking through it, at ground level, with the
 
 The draw here isn't one iconic photo spot. It's the sheer variety packed into a single afternoon. You get a Korean traditional garden with a stone-walled courtyard, a scented garden meant to be experienced with your eyes closed, a children's play garden, and, the centerpiece for a lot of visitors, the Lake Garden's Skywalk, a curved observation bridge that puts you above a wetland pond thick with waterfowl.
 
-In spring the tulip and rapeseed fields dominate; by summer it's roses and dense green foliage; autumn brings chrysanthemums and the famous reed-and-sunset views if you continue on to the bay. Photographers come for the topiary dinosaurs and the domed Dream Bridge, families come for the space to actually run around, and everyone eventually drifts toward the cable car or the shuttle that links the garden to the wetland.
+In spring the tulip and rapeseed fields dominate; by summer it's roses and dense green foliage; autumn brings chrysanthemums and the famous reed-and-sunset views if you continue on to the bay. Photographers come for the topiary dinosaurs and the Dream Bridge, families come for the space to actually run around, and everyone eventually drifts toward the cable car or the shuttle that links the garden to the wetland.
 
 ## Getting there
 
@@ -92,7 +92,7 @@ Once you're at the entrance plaza, the complex is walkable, though it's genuinel
 
 ## What to see and do
 
-Start at the Lake Garden and Skywalk, then work outward through the international pavilions rather than trying to hit everything at once. The layout rewards picking a direction and following it. The Dream Bridge, a striking white dome structure over the lake, is one of the few genuinely photogenic architectural set-pieces here, distinct from the flower-bed scenery elsewhere. If you have the stamina, cross over to the adjoining Suncheon Bay Wetland Reserve (accessible by a connecting path, cable car, or shuttle cart) to see the reed fields and climb Yongsan Observatory for the S-shaped waterway view the region is known for. Plan on two to three hours for the garden alone, half a day if you're adding the wetland.
+Start at the Lake Garden and Skywalk, then work outward through the international pavilions rather than trying to hit everything at once. The layout rewards picking a direction and following it. The Dream Bridge, made with old shipping containers and lined with 145,000 drawings by children from around the world, is one of the few genuinely photogenic architectural set-pieces here, distinct from the flower-bed scenery elsewhere. If you have the stamina, cross over to the adjoining Suncheon Bay Wetland Reserve (accessible by a connecting path, cable car, or shuttle cart) to see the reed fields and climb Yongsan Observatory for the S-shaped waterway view the region is known for. Plan on two to three hours for the garden alone, half a day if you're adding the wetland.
 
 ## When to go
 

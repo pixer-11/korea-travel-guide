@@ -74,12 +74,12 @@ faq:
     a: About two hours covers the main halls, Seokjojeon, and a walk along the Stone Wall Road. Reserve a guided tour in advance to see Seokjojeon's restored imperial rooms.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Why this palace stands out
 
-Deoksugung is the only one of Seoul's five grand palaces with a stone Western-style building inside its walls, Seokjojeon, built in 1910 under Japanese colonial-era influence. That mix of hanok and neoclassical stone sets it apart from Gyeongbokgung or Changdeokgung. It became the residence of Emperor Gojong after 1897 and stayed the seat of the short-lived Korean Empire.
+Deoksugung is the only one of Seoul's five grand palaces with a stone Western-style building inside its walls, Seokjojeon, begun under Emperor Gojong in 1900 and finished in 1910. That mix of hanok and neoclassical stone sets it apart from Gyeongbokgung or Changdeokgung. It became the residence of Emperor Gojong after 1897 and stayed the seat of the short-lived Korean Empire.
 
 Entry sits directly opposite Seoul City Hall on Sejong-daero, one of the most recognizable intersections in the city. Seoul City Hall Station (Line 1 or 2, Exit 2) drops you almost at the gate.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: ras-al-khaimah-national-museum-of-ras-al-khaimah
-srcHash: '17eb326fb16f'
+srcHash: '6fb50ce6e81d'
 title: 'Museo Nacional de Ras Al Khaimah: Guía de viaje (4,3★)'
 description: 'El Museo Nacional de Ras Al Khaimah ocupa el antiguo fuerte de los Qawasim en el casco antiguo de RAK (Old Town), abierto de martes a domingo de 8:00 a 18:00 (cerrado los lunes). 4,3★ (1.636 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo Nacional de Ras Al Khaimah ocupa el antiguo fuerte de los Qawasim en el casco antiguo de RAK (Old Town), abierto de martes a domingo de 8:00 a 18:00 (cerrado los lunes). Conviene reservar entre 45 y 60 minutos para recorrer sus salas de bloques de coral, dedicadas a las herramientas de perlería, las armas y la arqueología. Lo mejor es ir temprano en una mañana de entre semana, cuando el patio todavía está tranquilo y la luz aún no ha convertido los muros de piedra en un horno.
@@ -20,7 +20,7 @@ faq:
 
 Antes de ver el cartel, ya se ha visto el fuerte. Una torre achaparrada de color arena, con almenas recortadas contra el cielo, se alza sobre los tejados bajos del casco antiguo. No parece un museo: parece lo que realmente fue, un palacio fortificado que albergó a la familia gobernante Al Qawasim hasta la década de 1960.
 
-Esa historia es, en el fondo, la razón para visitarlo. Tras el ataque de las fuerzas navales británicas en 1820, la estructura tuvo que reconstruirse, y las huellas de esa reparación siguen ahí para quien sabe mirarlas: muros de piedra coralina remendados y una torre de vigilancia orientada para dominar la cala y, más allá, el mar.
+Esa historia es, en el fondo, la razón para visitarlo. Tras el ataque de las fuerzas británicas en la campaña de 1819-1820, la estructura tuvo que reconstruirse, y las huellas de esa reparación siguen ahí para quien sabe mirarlas: muros de piedra coralina remendados y una torre de vigilancia orientada para dominar la cala y, más allá, el mar.
 
 ## Por qué merece la pena el desvío
 

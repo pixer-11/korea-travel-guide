@@ -53,7 +53,7 @@ faq:
     a: Strasbourg Cathedral is about a 10-minute walk east. Place Broglie and Place Gutenberg, both Christmas market squares, are close by, and the canals of Petite France lie to the southwest.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## A square built for crossing
@@ -82,7 +82,7 @@ Opening times for the Aubette 1928 rooms are set by the Strasbourg museums, and 
 
 ## The Great Christmas Tree
 
-For most of the year, Place Kléber is a crossroads. In Advent, it becomes a destination. The Great Christmas Tree, a tall fir decorated with lights and ornaments, stands at the centre of the square through the season.
+For most of the year, Place Kléber is a crossroads. In Advent, it becomes a destination. The Great Christmas Tree, a tall fir decorated with lights and ornaments, stands in the square through the season, traditionally in its southwestern corner.
 
 The tree anchors the Strasbourg Christmas market, the Christkindelsmärik, which traces its roots to 1570 and calls the city the "Capital of Christmas". Market chalets spread across several squares in the centre. The tree here is the one that ends up in almost every photo.
 

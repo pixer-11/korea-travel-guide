@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: jumeirah-madinat-jumeirah
-srcHash: 'af787d94afe8'
+srcHash: '39736bf6c398'
 title: 'Madinat Jumeirah: Guía de viaje (4.7★)'
 description: 'Madinat Jumeirah es el resort de estilo árabe surcado de canales de Dubái, en Jumeirah, con un zoco moderno, restaurantes junto al agua y vistas del Burj Al Arab al otro lado del canal. 4.7★ (12.940 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Madinat Jumeirah es el resort de estilo árabe surcado de canales de Dubái, en Jumeirah, con un zoco moderno, restaurantes junto al agua y vistas del Burj Al Arab al otro lado del canal. Ve al final de la tarde para recorrer los callejones sombreados del zoco antes del atardecer, y luego toma un abra hasta un bar frente al agua para ver el perfil de la ciudad iluminarse. Es un lugar muy visitado, así que procura ir un día laborable por la mañana o justo en esa hora dorada previa al atardecer para evitar las horas de más afluencia.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Madinat Jumeirah es Dubái disfrazado de antigua ciudad comercial árabe, y lo logra con creces. Torres de viento, fachadas de piedra arenisca y una red de canales artificiales conectan cuatro hoteles —Mina Al Salam, Al Qasr, Al Naseem y las villas Dar Al Masyaf— con restaurantes, bares y un zoco cubierto.
+Madinat Jumeirah es Dubái disfrazado de antigua ciudad comercial árabe, y lo logra con creces. Torres de viento y fachadas de piedra arenisca recorren sus hoteles, Mina Al Salam, Al Qasr, Al Naseem y las villas Dar Al Masyaf, y los canales artificiales los conectan a todos salvo Al Naseem. Hay restaurantes, bares y un zoco cubierto.
 
 Al cruzar una pasarela peatonal, el Burj Al Arab aparece enmarcado entre dos torres, tan cerca que sientes que te pertenece durante toda la tarde. Este no es un rincón tranquilo de Dubái: es uno de los lugares más fotografiados de la ciudad, y atrae multitudes en consecuencia.
 
@@ -34,7 +34,7 @@ Si te alojas en otra zona de Dubái, calcula entre 20 y 30 minutos desde Downtow
 
 El zoco es el corazón del lugar: un laberinto cubierto de tiendas que venden perfumes, textiles y recuerdos, con vigas de madera en el techo y faroles que proyectan una luz cálida incluso al mediodía. Está climatizado, algo que importa más de lo que parece dado el calor de Dubái.
 
-Fuera, los abras (barcas tradicionales de madera) transportan a los huéspedes por los 3 km de canales que conectan los hoteles. El trayecto cuesta poco y ofrece las mejores vistas del Burj Al Arab.
+Fuera, los abras (barcas tradicionales de madera) transportan a los huéspedes por los canales que conectan los hoteles. El trayecto cuesta poco y ofrece las mejores vistas del Burj Al Arab.
 
 - Recorre los callejones cubiertos del zoco para ir de compras y observar a la gente
 - Da un paseo en abra por los canales al anochecer

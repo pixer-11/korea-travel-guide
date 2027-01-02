@@ -35,7 +35,7 @@ faq:
     a: Dotonbori's canal-side restaurants and neon signage and Namba Station's shopping are both an easy walk from the market.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 heroImage:
   url: >-
     https://fastly.4sqi.net/img/general/original/421909715_QGSf-6adGaBNBaqRsIGbvci9Hyu2DVK8V4qc2eIao6U.jpg
@@ -48,7 +48,7 @@ heroImage:
 ---
 ## What Kuromon actually is
 
-Kuromon Market runs through Nipponbashi in Chuo Ward, a single covered arcade about 580 meters long. It's lined with fishmongers, produce stalls, knife shops and stand-up grills, with a few places among them where you can sit down to eat. The nickname is "Osaka's Kitchen," and vendors here have long supplied the city's restaurants as much as its shoppers.
+Kuromon Market runs through Nipponbashi in Chuo Ward, a set of connected covered arcades about 580 meters long in total. It's lined with fishmongers, produce stalls, knife shops and stand-up grills, with a few places among them where you can sit down to eat. The nickname is "Osaka's Kitchen," and vendors here have long supplied the city's restaurants as much as its shoppers.
 
 The stalls specialize in raw and grilled seafood: skewered scallops, whole grilled king crab legs, uni served in the shell, tamagoyaki cut into single bites. Produce sellers stack Japanese melons and strawberries in gift boxes alongside the seafood. Most vendors sell single portions you can eat standing at the counter.
 

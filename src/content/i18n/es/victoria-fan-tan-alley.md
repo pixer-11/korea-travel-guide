@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: victoria-fan-tan-alley
-srcHash: '059d412d05a6'
+srcHash: '324b2a26fd70'
 title: 'Fan Tan Alley: guía de viaje de Victoria (4.5★)'
 description: En pleno barrio chino de Victoria, el callejón de ladrillo Fan Tan Alley une Fisgard Street con Pandora Avenue y tiene fama de ser la calle más estrecha de Canadá. Con una valoración de 4.5★ (218 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: Entre muros de ladrillo, en pleno barrio chino de Victoria, Fan Tan Alley une Fisgard Street con Pandora Avenue y suele considerarse la calle más estrecha de Canadá. Recorrerlo lleva apenas dos minutos, aunque conviene reservar entre 20 y 30 para curiosear en las pequeñas tiendas encajadas en sus paredes. Vaya de día, cuando las tiendas están abiertas.
@@ -26,7 +26,7 @@ El callejón une Fisgard Street y Pandora Avenue dentro del barrio chino de Vict
 
 ## De las mesas de fan-tan a los escaparates
 
-Su nombre procede del fan-tan, un juego de apuestas chino. A finales del siglo XIX y principios del XX, tanto el pasaje como los patios que se abren a él albergaban salas de juego y fumaderos de opio, legales en Canadá hasta 1908. Con un trazado tan estrecho y sinuoso, resultaba fácil esfumarse.
+Su nombre procede del fan-tan, un juego de apuestas chino. El callejón se conoció primero por sus fábricas de opio, legales hasta 1908, y más tarde por sus clubes de juego, que cerraron en las décadas de 1950 y 1960. Con un trazado tan estrecho y sinuoso, resultaba fácil esfumarse.
 
 Aquella época quedó muy atrás. Hoy los portales acogen pequeños negocios independientes, y el callejón forma parte del barrio chino de Victoria, declarado Sitio Histórico Nacional de Canadá. Casi todo lo que se ve es el ladrillo original, y en eso reside su verdadero encanto: se camina por un trazado urbano que apenas ha cambiado en más de un siglo.
 

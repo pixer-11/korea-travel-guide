@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kolkata-eco-park
-srcHash: '42eaa591be4c'
+srcHash: '418c30c72433'
 title: 'Eco Park: Guía de Viaje de Calcuta (4.5★)'
 description: 'Eco Park (oficialmente Prakriti Tirtha), en New Town, es el parque urbano más grande de Calcuta: 190 hectáreas de lagos, jardines, senderos para paseos en bote y ciclismo, además de réplicas en miniatura de monumentos del mundo. 4.5★ (183,580 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'Eco Park (oficialmente Prakriti Tirtha), en New Town, es el parque urbano más grande de Calcuta: 190 hectáreas de lagos, jardines, senderos para paseos en bote y ciclismo, además de réplicas en miniatura de monumentos del mundo. El horario de acceso para el público general es de martes a domingo de 11:00 AM a 7:30 PM, con un horario aparte para el paseo matutino de los socios todos los días. Conviene llegar justo a la apertura para evitar las mayores aglomeraciones del fin de semana.'
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué vale la pena visitar Eco Park
 
-A Eco Park se viene en busca de espacio, algo que la Calcuta propiamente dicha rara vez ofrece. Con una extensión de aproximadamente 190 hectáreas en New Town, es uno de los parques urbanos planificados más grandes de la India, construido alrededor de un enorme lago central llamado Prakriti Tirtha.
+A Eco Park se viene en busca de espacio, algo que la Calcuta propiamente dicha rara vez ofrece. Con una extensión de aproximadamente 190 hectáreas en New Town, es uno de los parques urbanos planificados más grandes de la India, construido alrededor de un enorme lago central.
 
 En cuanto se atraviesa la entrada, el ruido de la ciudad desaparece. Amplios senderos pavimentados serpentean entre céspedes cuidados, cuerpos de agua y grupos de árboles plantados específicamente para amortiguar el ruido y el polvo de la autopista exterior.
 

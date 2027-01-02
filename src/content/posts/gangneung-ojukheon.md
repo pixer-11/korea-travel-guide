@@ -54,13 +54,13 @@ faq:
     a: Gyeongpo Beach and Gyeongpodae Pavilion are a short ride away and pair naturally with Ojukheon for a half-day Gangneung itinerary.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
 Ojukheon isn't just an old house. It's the closest thing Korea has to a shrine for its most famous mother-son pair. Shin Saimdang, celebrated painter and calligrapher, raised her son Yi Yulgok here, and he went on to become one of the Joseon Dynasty's most influential Confucian scholars. Both now appear on Korean banknotes, which tells you how deeply this site sits in the national memory.
 
-Walk through the gate and you're stepping into a 500-year-old residential compound, not a reconstruction dressed up for tourists. The black bamboo growing along the property gives the site its name. "Ojuk" means black bamboo, and you'll spot the stalks rustling near the original wooden buildings.
+Walk through the gate and you're stepping into a compound built around a house from the late 15th century. A shrine was added in 1975, and the old buildings have been restored since. The black bamboo growing along the property gives the site its name. "Ojuk" means black bamboo, and you'll spot the stalks rustling near the old house.
 
 ## What you'll see
 

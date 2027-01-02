@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: madrid-temple-of-debod
-srcHash: '87eb2ddf72ef'
+srcHash: '0d6a820e53c7'
 title: 'Templo de Debod: Guía de viaje de Madrid (4,4★)'
 description: 'El Templo de Debod es un auténtico templo egipcio de 2.200 años de antigüedad, regalado a España en 1968 y reconstruido en una colina del Parque del Oeste, cerca de Príncipe Pío y Plaza de España. 4,4★ (71.849 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Templo de Debod es un auténtico templo egipcio de 2.200 años de antigüedad, regalado a España en 1968 y reconstruido en una colina del Parque del Oeste, cerca de Príncipe Pío y Plaza de España. El interior es gratuito y abre de martes a domingo, de 10:00 a 20:00, o hasta las 19:00 del 15 de junio al 15 de septiembre (cerrado los lunes). El exterior se puede recorrer gratis a cualquier hora. Lo mejor es visitarlo una hora antes de la puesta de sol, procurando llegar antes de que empiece la avalancha de gente de los fines de semana, entre las 15:00 y las 20:00.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Al salir de entre los árboles del extremo occidental del Parque del Oeste, ahí está: pórticos de piedra arenisca, un pilono achaparrado y un templo de proporciones bajas asentado sobre un estanque que lo refleja, todo ello con un aire ligeramente fuera de lugar entre los plátanos de sombra y los corredores del centro de Madrid. Y esa es precisamente la gracia. El Templo de Debod fue tallado y construido hace más de 2.200 años a orillas del Nilo, cerca de Asuán, y estaba dedicado a la diosa Isis.
+Al salir de entre los árboles del extremo occidental del Parque del Oeste, ahí está: pórticos de piedra arenisca, un pilono achaparrado y un templo de proporciones bajas asentado sobre un estanque que lo refleja, todo ello con un aire ligeramente fuera de lugar entre los plátanos de sombra y los corredores del centro de Madrid. Y esa es precisamente la gracia. El Templo de Debod se empezó a construir hace más de 2.200 años a orillas del Nilo, cerca de Asuán, como una pequeña capilla dedicada al dios Amón, y más tarde se amplió y se consagró a la diosa Isis.
 
 En la década de 1960, cuando la presa de Asuán amenazaba con inundar toda la zona, Egipto desmontó varios monumentos en peligro y los regaló como agradecimiento a los países que habían ayudado en su rescate. A España le correspondió este, bloque a bloque, cada uno numerado, y aquí se volvió a montar en 1972. Se trata del único templo egipcio completo que hay en España, y uno de los pocos que existen fuera de Egipto.
 

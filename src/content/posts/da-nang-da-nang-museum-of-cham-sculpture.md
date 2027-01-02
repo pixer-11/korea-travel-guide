@@ -69,7 +69,7 @@ faq:
     a: 'The Tra Kieu Altar and the Thap Mam guardian figures are the standout pieces. The famous Dong Duong bronze Buddha isn''t here: it''s in the Museum of History in Ho Chi Minh City.'
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -88,7 +88,7 @@ If you're coming from My Khe Beach, expect a 15–20 minute drive across one of 
 The collection is organized by region (My Son, Tra Kieu, Dong Duong, Thap Mam) each with a distinct sculptural style worth slowing down for.
 
 - The Tra Kieu Altar, carved with dancing apsaras, is one of the museum's signature pieces.
-- Look for the Dong Duong Buddha, one of the museum's notable pieces.
+- Look for the pieces from Dong Duong, once a great Buddhist monastery of the Cham kingdom. The famous bronze Buddha found there is in the Museum of History in Ho Chi Minh City.
 - The Thap Mam room holds sculptures in a distinct, more stylized and dramatic style compared to the other regions.
 - Don't skip the small side displays of Cham textiles, instruments, and everyday tools, they round out the religious carvings with a sense of daily life.
 

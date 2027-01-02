@@ -93,7 +93,7 @@ updatedDate: '2027-01-02'
 
 You'll spot it before you reach it: a squat, white-painted wooden tower barely taller than the shophouses around it. This is Kota Kinabalu's oldest standing structure, built in 1905, and it looks almost modest next to the mirrored high-rises of modern KK.
 
-That contrast is the point. Named after Francis George Atkinson, the city's first district officer, who died of malaria at 28, the tower was funded by his mother as a memorial. It's survived earthquakes, Japanese occupation, and Allied bombing raids in WWII that flattened most of the old town around it.
+That contrast is the point. Named after Francis George Atkinson, the city's first district officer, who died of malaria at 28, the tower is his memorial: his mother gave the clock, and his friends paid for the tower. It's survived earthquakes, Japanese occupation, and Allied bombing raids in WWII that flattened most of the old town around it.
 
 ## What you'll actually see
 

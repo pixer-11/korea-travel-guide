@@ -53,12 +53,12 @@ faq:
     a: Only where it's clearly open and safe. If the portal is fenced, gated or signed, stay outside, since closures at old tunnels often protect wildlife or visitors.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A railway with no trains
 
-A brick-and-earth mouth opens in the bush beside a suburban road. That's Ernest Junction Railway Tunnel, at 797 Ashmore Rd, Molendinar. Dozens of cars pass it every minute, and almost nobody slows down.
+A concrete-lined mouth opens in the bush beside a suburban road. That's Ernest Junction Railway Tunnel, at 797 Ashmore Rd, Molendinar. Dozens of cars pass it every minute, and almost nobody slows down.
 
 The tunnel is a leftover from the South Coast railway. That line once carried trains from Brisbane to Southport and, on a separate branch, towards the Tweed, until the Queensland government closed it in 1964. The rails came up and most of the route went under roads and houses. This stretch of cutting and tunnel didn't.
 
@@ -102,7 +102,7 @@ The cooler months, roughly May to September, are the most comfortable. They're d
 Treat it as a protected place, because it is one. Some things matter more here than at a staffed attraction:
 
 - **Respect any barriers.** If a portal is fenced, gated or signed, stop there. Old tunnels often shelter wildlife such as microbats, and closures usually protect them or you.
-- **Don't climb the brickwork.** Old mortar crumbles, and the heritage value is the original fabric.
+- **Don't climb the structure.** The concrete dates from the 1880s, and the heritage value is the original fabric.
 - **Keep noise and light low** near the entrance if you can see roosting animals.
 - **Take everything out.** No bins, no staff, no cleaning crew.
 

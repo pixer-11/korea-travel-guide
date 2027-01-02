@@ -54,14 +54,14 @@ faq:
     a: Combine it with the Sze Yup Temple in Glebe, Sydney's other old Chinese joss house, or walk back through Waterloo and Redfern for lunch. The Chinese Garden of Friendship in Darling Harbour is a more polished contrast.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 Retreat Street is a short, plain residential street in Alexandria, which makes the temple easy to miss. Most streets around here are brick terraces and converted warehouses. Then you reach a building with the curved roofline, red and gold, and characters over the door of a southern Chinese temple. It has stood in this part of inner Sydney for more than a century.
 
-## A temple built by one district's emigrants
+## A temple built by emigrants from two districts
 
-The name is a place. Yiu Ming refers to a district in Guangdong province in southern China, and the temple was built in the early twentieth century by the society representing migrants from that area. It was part community hall, part spiritual home for men who had come to New South Wales to work.
+The name comes from two places. Yiu Ming joins the names of two districts in Guangdong province in southern China, Gaoyao and Gaoming, and the temple was built in 1908–1909 by the society representing migrants from there. It was part community hall, part spiritual home for men who had come to New South Wales to work.
 
 That origin explains its scale. This is not a grand civic temple. It was built by and for one group of families, and it is still run by their descendants as a living place of worship. Its heritage value is recognised in New South Wales, and it is one of the oldest surviving Chinese temples in Sydney.
 

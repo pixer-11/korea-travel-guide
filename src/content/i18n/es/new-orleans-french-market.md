@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-orleans-french-market
-srcHash: '7007f86d9771'
+srcHash: '95356c785e70'
 title: 'French Market: Guía de viaje de Nueva Orleans (4.5★)'
 description: 'El French Market es un bazar al aire libre de seis manzanas a lo largo de N Peters St en el Barrio Francés (French Quarter), abierto todos los días de 10:00 a 18:00, que combina un mercadillo cubierto de joyería, arte y souvenirs con puestos de comida que venden pralinés, salsa picante y muffulettas. 4.5★ (17,636 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El French Market es un bazar al aire libre de seis manzanas a lo largo de N Peters St en el Barrio Francés (French Quarter), abierto todos los días de 10am a 6pm, que combina un mercadillo cubierto de joyería, arte y souvenirs con puestos de comida que venden pralinés, salsa picante y muffulettas. Es un lugar muy visitado, no es ningún secreto, así que conviene ir justo a la apertura, a las 10am, o un día de semana por la mañana para evitar las multitudes de los autobuses turísticos. Calcula entre 45 y 90 minutos, más tiempo si te detienes a comer.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué el French Market sigue siendo importante
 
-Al caminar por N Peters St con el dique del Misisipi a tus espaldas, recorres uno de los lugares de Estados Unidos donde más tiempo lleva funcionando un mercado público de forma ininterrumpida. Los vendedores han comerciado en este tramo desde finales del siglo XVIII, cuando comenzó como un puesto de intercambio de los pueblos indígenas de América antes de convertirse en un mercado de frutas, verduras y carne para la ciudad colonial francesa y española.
+Al caminar por N Peters St con el dique del Misisipi a tus espaldas, recorres uno de los lugares de Estados Unidos donde más tiempo lleva funcionando un mercado público de forma ininterrumpida. Empezó como un puesto de intercambio de los pueblos indígenas de América antes de la llegada de los europeos, y parte del espacio ha sido mercado desde 1791, en la época colonial.
 
 Sin embargo, lo que encuentras hoy no es una pieza de museo. Es un mercado en pleno funcionamiento: pabellones de techo ondulado que se extienden a lo largo de seis manzanas, con un aire húmedo cargado del olor a salsa picante, pecanas tostadas y brisa del río, y el eco de vendedores anunciando precios de cabezas de caimán pintadas a mano e imanes con flor de lis.
 

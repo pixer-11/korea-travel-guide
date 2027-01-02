@@ -48,7 +48,7 @@ faq:
     a: Yes, this is one of Indonesia's most-visited natural sites, especially at Penanjakan viewpoint. Try King Kong Hill or Seruni Point for a similar sunrise view with fewer jeeps jostling for space.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Sunrise over Bromo's vast caldera
@@ -69,7 +69,7 @@ The park admits day visitors from midnight to 5pm. Online tickets are checked on
 
 ## What you'll actually see
 
-The park protects two active volcanoes and the sand sea between them, a landscape unlike anywhere else in Java.
+The park protects Bromo, Semeru and the sand sea around the volcanoes of the Tengger caldera, a landscape unlike anywhere else in Java.
 
 - **Mount Bromo's crater**: admire it from a distance. Bromo erupted on 5 November 2026, and while the 1 km exclusion zone is in force you must stop at the warning signs.
 - **The Sea of Sand (Segara Wedi)**: a flat volcanic plain the jeeps cross, oddly lunar and grey.

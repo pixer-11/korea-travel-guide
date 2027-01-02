@@ -78,7 +78,7 @@ faq:
     a: The town's fishing harbor and riverside restaurants are a couple of minutes' walk away. The night market on Bach Dang Street lost its lease in early 2026 and its stalls have been moving, so ask at your hotel before you plan an evening around it.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -88,7 +88,7 @@ You climb a short set of stone steps carved into the rock, past incense smoke cu
 
 ## What you'll actually see
 
-The shrine itself is modest, a single small temple building dedicated to Thuy Long Thanh Mau, a sea goddess local fishermen credit with calming storms and guiding boats home safely. Painted dragons coil along the roofline; the smell of burning incense sticks hangs in the salt air.
+The shrine itself is modest, a small temple whose main hall honours the goddess Chua Ngoc Nuong Nuong and the two Cau, Cau Tai and Cau Quy, guardian spirits of the island's fishermen. Painted dragons coil along the roofline; the smell of burning incense sticks hangs in the salt air.
 
 Behind it, the lighthouse gives the whole site its postcard look, its spiral stripes visible from boats out on the water. There's no ticket booth or gate. You just walk up, look around and take in the view.
 

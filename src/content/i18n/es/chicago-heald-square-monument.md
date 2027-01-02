@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: chicago-heald-square-monument
-srcHash: '8354f9062673'
+srcHash: 'a5e808d4800b'
 title: 'Monumento Heald Square: Guía de viaje de Chicago (4.6★)'
 description: 'El monumento Heald Square se alza en la esquina de East Wacker Drive y North Wabash Avenue, en el Loop de Chicago, en la orilla sur del río Chicago, justo encima del Riverwalk. 4.6★ (153 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El monumento Heald Square se alza en la esquina de East Wacker Drive y North Wabash Avenue, en el Loop de Chicago, en la orilla sur del río Chicago, justo encima del Riverwalk. Es un grupo de bronce que representa a George Washington junto a los dos financistas de la Revolución, Robert Morris y Haym Salomon. Basta con dedicarle entre 15 y 20 minutos, e conviene incluirlo dentro de un paseo junto al río en lugar de hacer una visita aparte.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
     a: Entre 15 y 20 minutos alcanzan para ver el frente, la carta de Washington en la parte trasera del pedestal y tomar algunas fotos. Se puede combinar con el Riverwalk o el Chicago Architecture Center para una salida más larga.
   - q: ¿A quién representa la estatua?
-    a: A George Washington junto a Robert Morris y Haym Salomon, dos de los principales financistas de la Revolución estadounidense. Lorado Taft la diseñó, Leonard Crunelle la terminó, y se inauguró en 1941.
+    a: A George Washington junto a Robert Morris y Haym Salomon, dos de los principales financistas de la Revolución estadounidense. Lorado Taft la diseñó, sus colaboradores Leonard Crunelle, Nellie Walker y Fred Torrey la terminaron, y se inauguró en 1941.
   - q: ¿Qué más hay cerca?
     a: El Chicago Riverwalk queda justo debajo. El Chicago Architecture Center, el Wrigley Building, el puente de Michigan Avenue y el edificio 35 East Wacker están todos a pocas cuadras de distancia.
 ---
@@ -28,7 +28,7 @@ La mayoría de quienes cruzan el puente rumbo a Michigan Avenue pasan de largo s
 
 Junto a Washington están Robert Morris y Haym Salomon. Morris era un comerciante de Filadelfia que firmó la Declaración de Independencia y llegó a ser superintendente de Finanzas. Salomon, por su parte, era un corredor judío nacido en Polonia que reunió fondos para la causa continental y murió pobre poco después de la guerra.
 
-Lorado Taft, el escultor más reconocido de Chicago en su época, fue quien diseñó el grupo, aunque murió en 1936 sin haberlo terminado. Su colaborador Leonard Crunelle completó la obra, que se inauguró en diciembre de 1941, coincidiendo con el 150.º aniversario de la Carta de Derechos.
+Lorado Taft, el escultor más reconocido de Chicago en su época, fue quien diseñó el grupo, aunque murió en 1936 sin haberlo terminado. Sus colaboradores Leonard Crunelle, Nellie Walker y Fred Torrey completaron la obra, que se inauguró en diciembre de 1941, coincidiendo con el 150.º aniversario de la Carta de Derechos.
 
 La plaza tiene su propio nombre por una razón concreta: rinde homenaje al capitán Nathan Heald, quien comandó el Fuerte Dearborn en 1812. El fuerte se encontraba a una cuadra al este, cerca de Michigan Avenue y Wacker, por lo que este es uno de los rincones más antiguos de la ciudad.
 

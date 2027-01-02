@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kolkata-biswa-bangla-gate
-srcHash: 'a0795d6e8d5b'
+srcHash: 'fffef73c4808'
 title: 'Biswa Bangla Gate: guía de viaje de Calcuta (4,5★)'
-description: 'Biswa Bangla Gate es el gigantesco arco-torre iluminado de Newtown, en Action Area 1D, célebre como escenario fotográfico gracias a su mirador elevado y a un restaurante en la azotea con cocina bengalí, china e italiana. 4,5★ (40.386 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: Biswa Bangla Gate es el gigantesco arco-torre iluminado de Newtown, en Action Area 1D, célebre como escenario fotográfico gracias a su mirador elevado y a un restaurante en la azotea con cocina bengalí, china e italiana. Permanece cerrado los lunes. El resto de los días hay turnos de acceso al mirador cada hora de 12:00 a 17:00 y la cena se sirve de 19:00 a 22:00. Conviene ir justo a las 19:00, cuando reabre para la cena y la estructura se ilumina contra el cielo del atardecer.
+description: 'Biswa Bangla Gate es el gigantesco arco-torre iluminado de Newtown, en Action Area 1D, célebre como escenario fotográfico gracias a su mirador elevado y a un restaurante con cocina bengalí, china e italiana. 4,5★ (40.386 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: Biswa Bangla Gate es el gigantesco arco-torre iluminado de Newtown, en Action Area 1D, célebre como escenario fotográfico gracias a su mirador elevado y a un restaurante con cocina bengalí, china e italiana. Permanece cerrado los lunes. El resto de los días hay turnos de acceso al mirador cada hora de 12:00 a 17:00 y la cena se sirve de 19:00 a 22:00. Conviene ir justo a las 19:00, cuando reabre para la cena y la estructura se ilumina contra el cielo del atardecer.
 faq:
   - q: ¿Cuál es el horario de Biswa Bangla Gate?
     a: De martes a domingo, los turnos de acceso al mirador empiezan cada hora de 12:00 a 17:00 y la cena se sirve de 19:00 a 22:00. Permanece cerrado los lunes. Es obligatorio reservar un turno de acceso al mirador por internet a través de HIDCO o de su plataforma de reservas asociada.
@@ -24,7 +24,7 @@ Se distingue desde lejos, mucho antes de llegar: un colosal portal circular que 
 
 ## Qué es exactamente
 
-La "puerta" es una enorme estructura en forma de anillo que se alza sobre el bulevar principal de Newtown, coronada por un edificio circular que alberga un restaurante y una galería mirador. De día impresiona como pieza de ingeniería recortada contra un cielo abierto y llano. De noche, la iluminación LED convierte todo el anillo en una rueda de colores que cambia lentamente y que se ve desde varias manzanas de distancia.
+La "puerta" se alza a caballo sobre el bulevar principal de Newtown: dos arcos parabólicos sostienen un anillo acristalado a unos 25 metros sobre la calzada, con una galería mirador y un restaurante en su interior. De día impresiona como pieza de ingeniería recortada contra un cielo abierto y llano. De noche, la iluminación LED convierte todo el anillo en una rueda de colores que cambia lentamente y que se ve desde varias manzanas de distancia.
 
 En el interior, el restaurante ofrece una carta multicocina bastante genérica; el verdadero atractivo no es ningún plato en particular, sino el entorno. Aquí se paga por las vistas y por la novedad de comer dentro de un monumento, no por una experiencia gastronómica memorable.
 

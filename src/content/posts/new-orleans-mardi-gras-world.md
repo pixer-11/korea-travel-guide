@@ -58,13 +58,13 @@ faq:
     a: No, it's a year-round working studio, so floats are being built and stored regardless of season, and you'll see genuine works-in-progress any time you visit.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
 You don't need to be in New Orleans during Carnival season to understand what Mardi Gras actually looks like, you just need to walk into this cavernous warehouse on the river's edge. Mardi Gras World is Blaine Kern Studios' working production facility, where the floats for Krewe of Bacchus, Endymion, and dozens of other parades get sculpted, painted, and stored between years.
 
-Step through the doors and the scale hits you first: 400,000 square feet of workshop space crowded with papier-mâché giants, a two-story genie, a grinning jester head taller than a bus, gold-leafed dragons mid-roar. Some are half-finished, foam ribs showing before the fiberglass skin goes on. It's part art studio, part storage yard, part theater set, and it smells faintly of fresh paint and river air.
+Step through the doors and the scale hits you first: a vast workshop crowded with papier-mâché giants, a two-story genie, a grinning jester head taller than a bus, gold-leafed dragons mid-roar. Some are half-finished, foam ribs showing before the fiberglass skin goes on. It's part art studio, part storage yard, part theater set, and it smells faintly of fresh paint and river air.
 
 ## Getting there
 

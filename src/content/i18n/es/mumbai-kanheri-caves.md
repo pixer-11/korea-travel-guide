@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mumbai-kanheri-caves
-srcHash: '00dc16d56e29'
+srcHash: 'c39207bd39f6'
 title: 'Cuevas de Kanheri: Guía de viaje de Bombay'
 description: Las Cuevas de Kanheri (Kanheri Caves), escondidas en pleno Parque Nacional Sanjay Gandhi, en la zona de Borivali/Kanheri, al norte de Bombay, forman un extenso complejo de más de 100 cuevas budistas excavadas en la roca con unos 2.000 años de antigüedad.
 quickAnswer: Las Cuevas de Kanheri (Kanheri Caves), escondidas en pleno Parque Nacional Sanjay Gandhi, en la zona de Borivali/Kanheri, al norte de Bombay, forman un extenso complejo de más de 100 cuevas budistas excavadas en la roca con unos 2.000 años de antigüedad. Abren de martes a domingo, de 8am a 5:30pm (cerrado los lunes), y el momento más tranquilo es la primera hora tras la apertura, de 8am a 9am entre semana, antes de que lleguen los grupos turísticos y las multitudes del fin de semana. Reserva de 2 a 3 horas, usa calzado cerrado para las subidas y combina la visita con un paseo o un safari por el bosque que la rodea.
@@ -20,9 +20,7 @@ faq:
 
 ## Por qué ir
 
-Doblas una curva en la carretera del parque y el ruido del tráfico de Bombay simplemente desaparece. En su lugar: árboles de teca y mango, el aullido de los langures en algún punto del dosel forestal y, después, emergiendo de una ladera de basalto, decenas de oscuras entradas talladas directamente en la roca. Kanheri no es una sola cueva: es una pequeña ciudad monástica, más de cien cámaras excavadas aproximadamente entre el siglo I a.
-
-C. y el siglo X d. C., cuando los monjes budistas usaban esta colina como retiro y centro de enseñanza en la antigua ruta comercial entre la costa y la meseta del Decán.
+Doblas una curva en la carretera del parque y el ruido del tráfico de Bombay simplemente desaparece. En su lugar: árboles de teca y mango, el aullido de los langures en algún punto del dosel forestal y, después, emergiendo de una ladera de basalto, decenas de oscuras entradas talladas directamente en la roca. Kanheri no es una sola cueva: es una pequeña ciudad monástica, más de cien cámaras excavadas aproximadamente entre los siglos I y X d. C., cuando los monjes budistas usaban esta colina como retiro y centro de enseñanza en la antigua ruta comercial entre la costa y la meseta del Decán.
 
 Todavía se pueden ver bancos de piedra, cisternas de agua y celdas para dormir, junto con relieves desgastados de Buda y bodhisattvas y trazas tenues de yeso pintado en algunos techos. Lo que se te queda grabado es la magnitud del lugar. Sigues subiendo y aparece otro patio, otra capilla, otra hilera de celdas talladas en el acantilado.
 

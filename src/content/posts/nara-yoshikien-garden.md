@@ -51,21 +51,21 @@ place:
 tags:
   - nara
   - park
-quickAnswer: Yoshikien Garden is a quiet three-in-one strolling garden right next to Nara Park, open 9am to 5pm, and it's genuinely underrated compared to its famous neighbors Todai-ji and Isuien. Foreign visitors currently get in free. Weekends are calmest from 4pm and busiest from noon to 3pm, so aim to arrive at 4pm, before last admission at 4:30pm.
+quickAnswer: Yoshikien Garden is a quiet three-in-one strolling garden right next to Nara Park, open 9am to 5pm, and it's genuinely underrated compared to its famous neighbors Todai-ji and Isuien. Admission is free. Weekends are calmest from 4pm and busiest from noon to 3pm, so aim to arrive at 4pm, before last admission at 4:30pm.
 faq:
   - q: Is Yoshikien Garden free to visit?
-    a: Yes, for international visitors. Overseas tourists currently get free admission with ID, while Japanese domestic visitors pay a small entry fee at the gate. Policies can change, so confirm on arrival.
+    a: Yes. Admission has been free for everyone since April 2020.
   - q: How do I get to Yoshikien Garden from Nara Station?
     a: It's about a 20–25 minute walk from JR Nara or Kintetsu Nara Station, heading through Nara Park past the deer meadows toward Todai-ji, with the garden just beyond Isuien Garden.
   - q: When is the quietest time to visit?
     a: On weekends, aim to arrive at 4pm for the calmest part of the day. Last admission is at 4:30pm and the garden closes at 5pm. Avoid weekend midday, especially 12pm–3pm, when it's busiest with day-trippers.
   - q: How long should I spend at Yoshikien?
-    a: Plan for 30–45 minutes to walk all three gardens and sit at the teahouse veranda; add more if you're pairing it with Isuien next door.
+    a: Plan for 30–45 minutes to walk all three gardens; add more if you're pairing it with Isuien next door.
   - q: What's the best season to see Yoshikien?
     a: Late November for peak autumn maple color is the standout season, though spring's fresh greenery and occasional blossoms are also worth seeing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 You almost walk past the entrance without noticing it. Yoshikien sits tucked beside its more famous neighbor, Isuien Garden, on a quiet lane near Nara Park's northern edge, and there's rarely a crowd at the gate to tip you off.
 
@@ -73,11 +73,11 @@ That's the appeal. While tour buses empty out at Todai-ji a few minutes' walk aw
 
 ## Why this garden, and not the famous one next door
 
-Yoshikien isn't one garden but three, laid out side by side on the same grounds. There's a pond garden with stepping stones and a red-painted bridge, a moss garden shaded by maples, and a tea ceremony garden centered on a rustic wooden teahouse.
+Yoshikien isn't one garden but three, laid out side by side on the same grounds. There's a pond garden that follows the natural dips and curves of the ground, a moss garden with a thatched teahouse, and a garden of seasonal flowers used in the tea ceremony.
 
 Each style shifts the mood completely as you move between them. The moss garden in particular has that deep, almost velvet-green carpet that Kyoto gardens get famous for, minus the crowds.
 
-Isuien next door is older and more manicured, borrowing the hills of Mount Wakakusa into its view. Yoshikien is scrappier, quieter, and, as of recent years, free for overseas visitors, which makes pairing both an easy, low-cost afternoon.
+Isuien next door is older and more manicured, borrowing the hills of Mount Wakakusa into its view. Yoshikien is scrappier, quieter and free, which makes pairing both an easy, low-cost afternoon.
 
 ## Getting there
 
@@ -94,7 +94,7 @@ There's no train station directly at the garden, so budget the walk into your da
 
 ## What you'll actually see
 
-The teahouse is the visual anchor of the whole property, its dark timber and paper screens framed by clipped shrubs and a still pond. You can sit on the veranda and look out at koi drifting under lily pads.
+The thatched teahouse in the moss garden is the visual anchor of the whole property. It's hired out for tea gatherings, so enjoy it from the path unless you've booked it.
 
 Paths loop between the three gardens without much signage, which is part of the charm. You're meant to wander, not follow arrows. Benches appear at just the right moments, usually facing a pond or a particularly good stand of maples.
 
@@ -112,10 +112,10 @@ If you're visiting on a weekend, aim to arrive at 4pm, when the light goes gold 
 
 Locals treat Yoshikien as a decompression stop after the intensity of Todai-ji and the deer crowds, not a headline destination. Visit it in that spirit. Go at 4pm for the emptiest paths and softest light.
 
-Bring your passport or ID. As an international visitor, you typically get free admission, unlike domestic guests who pay a small entry fee. The staff at the gate will ask.
+There's nothing to pay at the gate. Admission is free for everyone, wherever you come from.
 
-Pace yourself: this isn't a garden to rush through in ten minutes. Thirty to forty-five minutes lets you sit at the teahouse veranda rather than just photograph it.
+Pace yourself: this isn't a garden to rush through in ten minutes. Thirty to forty-five minutes lets you take in all three gardens rather than just photograph them.
 
-Wear shoes you can slip off easily if you enter the tea house structure, and keep voices low. It's a contemplative space, not a photo-op backdrop. Cash isn't really needed once inside; the ticket process at the entrance is simple and quick.
+Keep voices low. It's a contemplative space, not a photo-op backdrop.
 
 Skip the gift-shop instinct. There isn't much of one here, and that's rather the point.

@@ -1,6 +1,6 @@
 ---
 title: 'Bell Church: Baguio Travel Guide (4.4★)'
-description: Bell Church is a small Buddhist and Taoist temple complex in La Trinidad, just north of Baguio, known for its tiered pagoda gates, dragon-carved balustrades, and a lily pond ringed by hillside views. 4.4★ (2,278 reviews). What visitors say, hours, and tips.
+description: Bell Church is a Chinese temple complex in La Trinidad, just north of Baguio, whose five patron saints stand for Taoism, Confucianism, Buddhism, Christianity and Islam. It's known for its tiered pagoda gates, dragon-carved balustrades, and lotus ponds with hillside views. 4.4★ (2,278 reviews). What visitors say, hours, and tips.
 country: Philippines
 region: Baguio
 category: attraction
@@ -35,13 +35,7 @@ place:
 tags:
   - baguio
   - historic site
-quickAnswer: >-
-  Bell Church is a small Buddhist and Taoist temple complex in La Trinidad, just
-  north of Baguio, known for its tiered pagoda gates, dragon-carved balustrades,
-  and a lily pond ringed by hillside views. It's free to enter (donations
-  welcome), takes about 30-45 minutes to see properly, and pairs well with a
-  stop at La Trinidad's strawberry fields since both sit along the same road out
-  of the city. Go on a weekday morning if you want the courtyards to yourself.
+quickAnswer: Bell Church is a Chinese temple complex in La Trinidad, just north of Baguio, whose five patron saints stand for Taoism, Confucianism, Buddhism, Christianity and Islam. It's known for its tiered pagoda gates, dragon-carved balustrades, and lotus ponds with hillside views. It's free to enter (donations welcome), takes about 30-45 minutes to see properly, and pairs well with a stop at La Trinidad's strawberry fields since both sit along the same road out of the city. Go on a weekday morning if you want the courtyards to yourself.
 faq:
   - q: Is there an entrance fee for Bell Church?
     a: No official ticket. Entry is free, though small donation boxes are placed around the shrines and locals typically leave a few coins.
@@ -55,7 +49,7 @@ faq:
     a: La Trinidad's strawberry farms and vegetable terraces are minutes away, making Bell Church an easy add-on to a half-day valley trip.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-26'
+updatedDate: '2027-01-02'
 ---
 ## Why Bell Church stands out
 
@@ -77,7 +71,7 @@ The entrance archway sets the tone: red pillars, gold lettering, ceramic dragons
 
 Inside, narrow stairways wind up through multiple shrine levels dedicated to different deities, with incense coils burning in stone urns at each landing. Look for:
 
-- The small lily pond near the lower courtyard, often dotted with koi
+- The two octagonal lotus ponds in front of the main temple
 - Carved stone lions flanking the main stairway
 - Prayer wheels and bell pulls visitors are welcome to use
 - Hillside viewpoints near the top tier looking over La Trinidad's valley
@@ -90,7 +84,7 @@ Mornings work best, before tour groups from Baguio's city tours start arriving m
 
 Weather matters more here than at indoor sights. La Trinidad sits in a valley that catches mist and light rain often, so an overcast morning still gives decent photos without the midday glare bouncing off the gold trim.
 
-Plan for 30 to 45 minutes unless you want to sit by the pond and take it slow.
+Plan for 30 to 45 minutes unless you want to sit by the ponds and take it slow.
 
 ## How to visit like a local
 

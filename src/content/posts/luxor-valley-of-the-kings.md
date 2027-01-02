@@ -1,6 +1,6 @@
 ---
 title: 'Valley of the Kings: Luxor Travel Guide (4.8★)'
-description: The Valley of the Kings sits on Luxor's West Bank, a limestone wadi below the pyramid-shaped peak of al-Qurn where 63 tombs have been found, including Tutankhamun's. It opens at 6am, with last entry at 5pm in summer and at 4pm in winter. 4.8★ (23,784 reviews). What visitors say, hours, and tips.
+description: The Valley of the Kings sits on Luxor's West Bank, a limestone wadi below the pyramid-shaped peak of al-Qurn where more than 60 tombs have been found, including Tutankhamun's. It opens at 6am, with last entry at 5pm in summer and at 4pm in winter. 4.8★ (23,784 reviews). What visitors say, hours, and tips.
 country: Egypt
 region: Luxor
 category: attraction
@@ -49,7 +49,7 @@ place:
 tags:
   - luxor
   - Valley of the Kings
-quickAnswer: The Valley of the Kings sits on Luxor's West Bank, a limestone wadi below the pyramid-shaped peak of al-Qurn where 63 tombs have been found, including Tutankhamun's. It opens at 6am, with last entry at 5pm in summer and at 4pm in winter. The quietest time is usually from 3pm on weekdays and from 2pm at weekends, while weekend mornings from 7am to 12pm are the busiest.
+quickAnswer: The Valley of the Kings sits on Luxor's West Bank, a limestone wadi below the pyramid-shaped peak of al-Qurn where more than 60 tombs have been found, including Tutankhamun's. It opens at 6am, with last entry at 5pm in summer and at 4pm in winter. The quietest time is usually from 3pm on weekdays and from 2pm at weekends, while weekend mornings from 7am to 12pm are the busiest.
 faq:
   - q: When is the quietest time to visit the Valley of the Kings?
     a: It's usually calmest from 3pm on weekdays and from 2pm at weekends. Avoid weekend mornings from 7am to 12pm, which are the busiest. In winter and during Ramadan the last visitors are let in at 4pm, so leave yourself enough time for the tombs.
@@ -63,14 +63,14 @@ faq:
     a: It opens at 6am every day. Last entry is at 5pm in summer and at 4pm in winter and during Ramadan.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A valley cut for the dead
 
 There is no green here at all. The West Bank fields stop at the edge of the desert, and the road climbs into a dry wadi of pale, crumbling limestone. Above it rises al-Qurn, a natural pyramid of rock. It is one likely reason the pharaohs of the New Kingdom chose this place for their tombs.
 
-The valley splits into two branches, East and West, and holds 63 known tombs and burial chambers. Most visitors only see the East Valley. Doorways are cut straight into the cliff faces, each marked with a KV number, and the paths between them are packed gravel with almost no shade.
+The valley splits into two branches, East and West, and holds more than 60 known tombs and burial chambers. Most visitors only see the East Valley. Doorways are cut straight into the cliff faces, each marked with a KV number, and the paths between them are packed gravel with almost no shade.
 
 ## Down into the tombs
 

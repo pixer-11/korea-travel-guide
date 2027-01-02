@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phu-quoc-dinh-cau
-srcHash: 'ba19676aac49'
+srcHash: 'dd17ddf544fe'
 title: 'Dinh Cậu: Guía de Viaje de Phu Quoc (4,5★)'
 description: 'Dinh Cậu es el pequeño santuario asentado sobre una roca y el faro de rayas azules y blancas que se encuentran en la desembocadura del río Duong Dong. Reserva entre 15 y 20 minutos para la visita y ve entre las 7:00 y las 15:00, antes de que lleguen las multitudes del atardecer. 4,5★ (3.814 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Dinh Cậu es el pequeño santuario asentado sobre una roca y el faro de rayas azules y blancas que se encuentran en la desembocadura del río Duong Dong. Reserva entre 15 y 20 minutos para la visita y ve entre las 7:00 y las 15:00, antes de que lleguen las multitudes del atardecer. La entrada es gratuita, abre todos los días de 7:00 a 20:30 y la visita se combina muy bien con un paseo por el puerto pesquero, justo al lado. Si quieres tener las escaleras para ti solo, evita el horario de 17:00 a 20:00 los fines de semana.
@@ -26,7 +26,7 @@ Se sube por un breve tramo de escalones tallados en la roca, entre el humo de va
 
 ## Qué se ve en realidad
 
-El santuario en sí es modesto: un único y pequeño templo dedicado a Thuy Long Thanh Mau, una diosa del mar a la que los pescadores locales atribuyen el poder de calmar tormentas y guiar a las embarcaciones de vuelta a puerto sanas y salvas. Dragones pintados serpentean por el borde del tejado, y el olor a incienso quemado impregna el aire salino.
+El santuario en sí es modesto: un pequeño templo cuya sala principal honra a la diosa Chua Ngoc Nuong Nuong y a los dos Cau, Cau Tai y Cau Quy, espíritus guardianes de los pescadores de la isla. Dragones pintados serpentean por el borde del tejado, y el olor a incienso quemado impregna el aire salino.
 
 Detrás, el faro es lo que le da a todo el conjunto su aspecto de postal, con sus rayas en espiral visibles incluso desde las barcas que navegan mar adentro. No hay taquilla ni verja: simplemente se sube, se observa y se disfruta de la vista.
 

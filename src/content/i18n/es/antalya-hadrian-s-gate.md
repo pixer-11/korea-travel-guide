@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: antalya-hadrian-s-gate
-srcHash: '589b8158dd5f'
+srcHash: 'c52200c46ac8'
 title: 'Puerta de Adriano: guía de viaje de Antalya'
 description: 'La Puerta de Adriano (Üçkapılar) se encuentra en Atatürk Caddesi, en el casco antiguo de Antalya, Kaleiçi, justo donde el bulevar moderno se une con las murallas antiguas: una puerta romana de tres arcos construida hacia el año 130 d. C. con motivo de la visita del emperador Adriano.'
 quickAnswer: 'La Puerta de Adriano (Üçkapılar) se encuentra en Atatürk Caddesi, en el casco antiguo de Antalya, Kaleiçi, justo donde el bulevar moderno se une con las murallas antiguas: una puerta romana de tres arcos construida hacia el año 130 d. C. con motivo de la visita del emperador Adriano. Es gratuita, al aire libre, y basta con 15-20 minutos para verla con calma, aunque merece la pena combinarla con un paseo por las callejuelas de Kaleiçi. Ve antes de las 11:00 para evitar las multitudes y el calor del mediodía.'
@@ -20,9 +20,9 @@ faq:
 
 ## Por qué ir
 
-Sales de la parada del tranvía, doblas la esquina y, de repente, el ruido del tráfico de Atatürk Caddesi queda atrás, tras tres profundos arcos de mármol. La Puerta de Adriano —Üçkapılar, "las tres puertas" para los locales— se levantó hacia el año 130 d. C. para conmemorar la visita del emperador Adriano a Attaleia, y es uno de los pocos monumentos romanos del mundo que sigue en pie a su nivel de calle original, en lugar de haber quedado excavado por debajo.
+Sales de la parada del tranvía, doblas la esquina y, de repente, el ruido del tráfico de Atatürk Caddesi queda atrás, tras tres profundos arcos de mármol. La Puerta de Adriano —Üçkapılar, "las tres puertas" para los locales— se levantó hacia el año 130 d. C. para conmemorar la visita del emperador Adriano a Attaleia. La calzada peatonal romana original sigue bajo el arco principal, y se puede ver a través de un suelo de metacrilato transparente.
 
-Mira hacia abajo y notarás los surcos que siglos de ruedas de carro y sandalias han dejado en las losas. Mira hacia arriba y verás que las columnas acanaladas y los nichos tallados, donde antaño se alzaban estatuas de la familia imperial, siguen siendo perfectamente reconocibles pese a casi dos mil años de intemperie y terremotos.
+Mira hacia abajo y notarás los surcos que siglos de ruedas de carro y sandalias han dejado en las losas. Mira hacia arriba y verás que las columnas y los rosetones tallados siguen siendo perfectamente reconocibles pese a casi dos mil años de intemperie y terremotos. El piso superior, donde se cree que había estatuas del emperador y su familia, ha desaparecido.
 
 Es un sitio pequeño —no vas a pasear entre ruinas durante una hora—, pero es, literalmente, el umbral de entrada a Kaleiçi, el casco antiguo amurallado de Antalya, y ese contexto es lo que hace que merezca la pena detenerse en lugar de verla de reojo desde la ventanilla de un taxi.
 
@@ -34,7 +34,7 @@ Los taxis y las aplicaciones de transporte también dejan justo en el cruce. No 
 
 ## Qué ver
 
-Los tres arcos son el elemento principal: el central estaba destinado al tráfico rodado, y los dos laterales, a los peatones. Flanqueando la puerta hay dos torres circulares —una helenística y otra de época otomana posterior—, una estratificación visible de la historia de la ciudad en un solo golpe de vista. Una vez que cruzas, ya estás dentro de Kaleiçi propiamente dicho: callejuelas estrechas y empedradas bordeadas de casas otomanas restauradas, hoy convertidas en hoteles boutique, tiendas de alfombras y salones de té.
+Los tres arcos son el elemento principal: el central estaba destinado al tráfico rodado, y los dos laterales, a los peatones. Flanqueando la puerta hay dos torres. La del sur es romana; la del norte es romana en su parte baja, con un cuerpo superior reconstruido por los selyúcidas en el siglo XIII. Juntas muestran las capas de la historia de la ciudad en un solo golpe de vista. Una vez que cruzas, ya estás dentro de Kaleiçi propiamente dicho: callejuelas estrechas y empedradas bordeadas de casas otomanas restauradas, hoy convertidas en hoteles boutique, tiendas de alfombras y salones de té.
 
 Un breve paseo cuesta abajo te lleva hasta el antiguo puerto, y tanto la Torre de Hıdırlık como la torre del reloj (Saat Kulesi) están a poca distancia a pie si quieres alargar la visita en un recorrido más largo por el casco antiguo.
 

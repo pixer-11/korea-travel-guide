@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: lijiang-old-town-of-lijiang
-srcHash: '1666e4f8ea8b'
+srcHash: '43a526333370'
 title: 'Casco Antiguo de Lijiang: Guía de Viaje (4.6★)'
 description: El Casco Antiguo de Lijiang es un laberinto declarado Patrimonio de la Humanidad por la UNESCO de callejuelas empedradas, canales y casas de madera naxi a los pies de las colinas de Yunnan — abierto las 24 horas, sin puerta que se cierre tras de ti. 4.6★ (1,517 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: El Casco Antiguo de Lijiang es un laberinto declarado Patrimonio de la Humanidad por la UNESCO de callejuelas empedradas, canales y casas de madera naxi a los pies de las colinas de Yunnan — abierto las 24 horas, sin puerta que se cierre tras de ti. Ven temprano por la mañana (antes de las 9am) o después de las 9pm para cruzar los puentes sin las multitudes de las excursiones de un día. Reserva medio día para pasear, más si quieres sentarte junto al agua por la noche.
@@ -22,7 +22,7 @@ Notas el cambio de superficie antes de ver ningún otro detalle. El asfalto da p
 
 ## Por qué el Casco Antiguo sigue siendo importante
 
-Esto no es una reconstrucción. El trazado data de hace unos 800 años, construido sin murallas porque, según la tradición local, la familia gobernante Mu temía que un carácter "Mu" amurallado pareciera un prisionero atrapado. Lo que se conserva es una red funcional de canales diseñada para que cada vivienda tuviera agua limpia fluyendo frente a su puerta, una rara muestra de planificación urbana premoderna que sigue totalmente intacta.
+Muchas de las casas antiguas tuvieron que reconstruirse tras un terremoto en febrero de 1996, el año anterior a que la UNESCO inscribiera la ciudad. El trazado data de hace unos 800 años, construido sin murallas porque, según la tradición local, la familia gobernante Mu temía que un carácter "Mu" amurallado pareciera un prisionero atrapado. Lo que se conserva es una red funcional de canales diseñada para que cada vivienda tuviera agua limpia fluyendo frente a su puerta, una rara muestra de planificación urbana premoderna que sigue totalmente intacta.
 
 ## Cómo llegar y orientarse
 

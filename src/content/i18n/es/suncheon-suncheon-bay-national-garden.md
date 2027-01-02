@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: suncheon-suncheon-bay-national-garden
-srcHash: '1e1c0d51dab7'
+srcHash: '053b2579e8ed'
 title: 'Jardín Nacional de la Bahía de Suncheon: Guía de viaje'
 description: El Jardín Nacional de la Bahía de Suncheon es un extenso complejo de jardines temáticos en Suncheon, en el suroeste de Corea del Sur, ideal para combinar con una caminata o un paseo en carrito lanzadera hasta la vecina Reserva de Humedales de la Bahía de Suncheon.
 quickAnswer: El Jardín Nacional de la Bahía de Suncheon es un extenso complejo de jardines temáticos en Suncheon, en el suroeste de Corea del Sur, ideal para combinar con una caminata o un paseo en carrito lanzadera hasta la vecina Reserva de Humedales de la Bahía de Suncheon. Abre de 9am a 8pm, excepto el último lunes de cada mes, y la última entrada es a las 7pm. Los fines de semana se llena entre las 11am y las 6pm, pero si ya estás dentro, la última hora, de 7pm a 8pm, es notablemente más tranquila. Reserva entre dos y tres horas para visitar solo el jardín, o medio día o más si lo combinas con los juncales del humedal y el cerro del observatorio.
@@ -26,7 +26,7 @@ Suena a que podría resultar kitsch. Caminando por él, a ras de suelo, con los 
 
 El atractivo aquí no es un único punto fotográfico icónico, sino la enorme variedad que cabe en una sola tarde. Encontrarás un jardín tradicional coreano con un patio de muros de piedra, un jardín de aromas pensado para experimentarse con los ojos cerrados, un jardín infantil de juegos y —la pieza central para muchos visitantes— el Skywalk del Jardín del Lago (Lake Garden), un puente de observación curvo que te eleva por encima de un estanque de humedal repleto de aves acuáticas.
 
-En primavera dominan los campos de tulipanes y colza; en verano son las rosas y el follaje verde denso; el otoño trae crisantemos y las famosas vistas de juncos y atardecer si continúas hasta la bahía. Los fotógrafos vienen por los dinosaurios de topiaria y el domo del Puente de los Sueños (Dream Bridge), las familias vienen por el espacio para que los niños corran de verdad, y todos terminan encaminándose tarde o temprano hacia el teleférico o la lanzadera que conecta el jardín con el humedal.
+En primavera dominan los campos de tulipanes y colza; en verano son las rosas y el follaje verde denso; el otoño trae crisantemos y las famosas vistas de juncos y atardecer si continúas hasta la bahía. Los fotógrafos vienen por los dinosaurios de topiaria y el Puente de los Sueños (Dream Bridge), las familias vienen por el espacio para que los niños corran de verdad, y todos terminan encaminándose tarde o temprano hacia el teleférico o la lanzadera que conecta el jardín con el humedal.
 
 ## Cómo llegar
 
@@ -36,7 +36,7 @@ Una vez en la plaza de entrada, el complejo se recorre a pie, aunque es realment
 
 ## Qué ver y hacer
 
-Empieza por el Jardín del Lago y el Skywalk, y luego avanza hacia afuera por los pabellones internacionales en lugar de intentar verlo todo a la vez; el diseño premia elegir una dirección y seguirla. El Puente de los Sueños (Dream Bridge), una llamativa estructura blanca en forma de domo sobre el lago, es una de las pocas piezas arquitectónicas realmente fotogénicas del lugar, distinta del paisaje de parterres del resto del jardín.
+Empieza por el Jardín del Lago y el Skywalk, y luego avanza hacia afuera por los pabellones internacionales en lugar de intentar verlo todo a la vez; el diseño premia elegir una dirección y seguirla. El Puente de los Sueños (Dream Bridge), construido con viejos contenedores marítimos y revestido con 145,000 dibujos de niños de todo el mundo, es una de las pocas piezas arquitectónicas realmente fotogénicas del lugar, distinta del paisaje de parterres del resto del jardín.
 
 Si te queda energía, cruza hasta la vecina Reserva de Humedales de la Bahía de Suncheon (accesible por un sendero de conexión, teleférico o carrito lanzadera) para ver los juncales y subir al Observatorio de Yongsan (Yongsan Observatory), famoso por la vista del canal en forma de S que caracteriza a la región. Calcula dos a tres horas solo para el jardín, medio día si sumas el humedal.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: strasbourg-place-kleber
-srcHash: '628e91865ffe'
+srcHash: '1ef4d901887e'
 title: 'Plaza Kléber: guía de viaje de Estrasburgo (4.5★)'
 description: 'La plaza Kléber (Place Kléber) es la plaza principal del centro de Estrasburgo: un amplio espacio peatonal de la Grande Île, a pocos minutos a pie de la catedral. 4.5★ (20,151 reseñas). Opiniones de los visitantes, horarios y consejos.'
 quickAnswer: La plaza Kléber (Place Kléber) es la plaza principal del centro de Estrasburgo. Este amplio espacio peatonal de la Grande Île queda a pocos minutos a pie de la catedral. Al ser una plaza pública, permanece abierta las 24 horas, y en su extremo norte se encuentra la parada de tranvía Homme de Fer. Cada Adviento acoge el Gran Árbol de Navidad, pieza central del mercado navideño de la ciudad, en la que es su temporada de mayor afluencia.
@@ -44,7 +44,7 @@ Los horarios de las salas del Aubette 1928 los establecen los museos de Estrasbu
 
 ## El Gran Árbol de Navidad
 
-Durante buena parte del año, la plaza Kléber es un lugar de paso. En Adviento, en cambio, se convierte en destino. Durante toda la temporada, el centro de la plaza lo ocupa el Gran Árbol de Navidad, un abeto altísimo adornado con luces y ornamentos.
+Durante buena parte del año, la plaza Kléber es un lugar de paso. En Adviento, en cambio, se convierte en destino. Durante toda la temporada, en la plaza se alza el Gran Árbol de Navidad, un abeto altísimo adornado con luces y ornamentos, tradicionalmente en la esquina suroeste.
 
 El árbol es el eje del mercado navideño de Estrasburgo, el Christkindelsmärik, cuyos orígenes se remontan a 1570 y que ha valido a la ciudad el título de «Capital de la Navidad». Las casetas del mercado se reparten por varias plazas del centro, pero es este árbol el que aparece en casi todas las fotos.
 

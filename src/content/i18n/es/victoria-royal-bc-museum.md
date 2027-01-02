@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: victoria-royal-bc-museum
-srcHash: '3a99f5f36cff'
+srcHash: '026a9f4fd314'
 title: 'Royal BC Museum: guía de viaje de Victoria (4.5★)'
 description: En la calle Belleville (Belleville Street), junto al Inner Harbour de Victoria, se alza el Royal BC Museum, vecino de los edificios del Parlamento de la Columbia Británica y a pocos pasos del Fairmont Empress. Con una valoración de 4.5★ en 11,483 reseñas, aquí encontrará la opinión de los visitantes, el horario y consejos prácticos.
 quickAnswer: El Royal BC Museum se encuentra en la calle Belleville (Belleville Street), a orillas del Inner Harbour de Victoria. Tiene al lado los edificios del Parlamento de la Columbia Británica (BC Parliament Buildings) y queda a un corto paseo del Fairmont Empress. Tanto entre semana como en fin de semana, la franja más tranquila es de 10am a 11am. Los fines de semana conviene no llegar entre las 12pm y las 4pm, porque es cuando más gente hay en las salas y en el vestíbulo del IMAX.
@@ -26,7 +26,7 @@ Figura entre los lugares más visitados de la Columbia Británica, así que no e
 
 ## Qué encontrará en las salas
 
-El núcleo del museo lo forman sus colecciones de historia natural. Desde hace años, el mamut lanudo a tamaño real es lo primero que buscan las familias. A su alrededor, unos dioramas que se recorren a pie recrean los paisajes de la Columbia Británica, desde la selva templada de la costa hasta el litoral.
+El museo tiene tres salas permanentes: Natural History (historia natural), Becoming BC, sobre el pasado de la provincia, y First Peoples (pueblos originarios). Desde hace años, el mamut lanudo a tamaño real es lo primero que buscan las familias. A su alrededor, unos dioramas que se recorren a pie recrean los paisajes de la Columbia Británica, desde la selva templada de la costa hasta el litoral.
 
 Por el museo pasan también exposiciones itinerantes, y entre ellas ha habido alguna dedicada a los dinosaurios. En los últimos años se han cerrado varias salas veteranas para renovarlas. Antes de ir, consulte la web oficial para saber qué plantas están abiertas y qué se expone en ese momento.
 

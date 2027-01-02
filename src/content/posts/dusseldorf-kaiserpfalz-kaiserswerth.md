@@ -49,7 +49,7 @@ faq:
     a: The Basilica of St. Suitbertus with the shrine of Saint Suitbert, the historic Kaiserswerther Markt, the Kaiserswerther Diakonie where Florence Nightingale trained, and the small Rhine ferry across to Langst in Meerbusch.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## Black stone at the water's edge
 
@@ -59,7 +59,7 @@ There is no roof and no reconstructed hall. What you get is a broken shell: thic
 
 ## Nine centuries in one ruin
 
-The name holds the story. A "Werth" was a river island, and Kaiserswerth began as one. Saint Suitbert founded a monastery here around 700, before the Rhine shifted course and joined the island to the east bank.
+The name holds the story. A "Werth" was a river island, and Kaiserswerth began as one. Saint Suitbert founded a monastery here around 700, and the place stayed an island until a siege in 1215, when the side arm of the Rhine was drained.
 
 In 1062 the island became the scene of a famous kidnapping. Archbishop Anno II of Cologne lured the boy king Henry IV onto a boat and carried him off, taking control of the empire. Historians call it the Coup of Kaiserswerth.
 

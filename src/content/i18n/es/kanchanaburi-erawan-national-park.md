@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kanchanaburi-erawan-national-park
-srcHash: '284146c1885c'
+srcHash: 'cc3995e47355'
 title: 'Parque Nacional de Erawan: Guía de viaje de Kanchanaburi (4.6★)'
 description: 'A unas dos horas de la ciudad de Kanchanaburi, el Parque Nacional de Erawan es famoso por su cascada turquesa de siete niveles y sus piscinas naturales excavadas en la piedra caliza. 4.6★ (17.037 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'A unas dos horas de la ciudad de Kanchanaburi, el Parque Nacional de Erawan es famoso por su cascada turquesa de siete niveles y sus piscinas naturales excavadas en la piedra caliza. Conviene llegar justo a las 8:00, cuando abre, ya que es el momento más tranquilo, entre las 8:00 y las 10:00; a media mañana los fines de semana (11:00–16:00) los niveles inferiores se llenan de gente. Hay que reservar el día completo: un mínimo de 3 a 4 horas si se quiere recorrer los siete niveles a pie y nadar.'
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué vale la pena el viaje hasta Erawan
 
-El nombre proviene de Erawan, el elefante de tres cabezas de la mitología hindú: se dice que el nivel superior tiene la forma de su cabeza. En realidad, lo que uno encuentra es una escalinata de siete cascadas que asciende casi 2 km a través de un bosque mixto de árboles caducifolios y bambú, y cada nivel desemboca en una poza de un color jade pálido.
+El nombre proviene de Erawan, el elefante de tres cabezas de la mitología hindú: se dice que el nivel superior tiene la forma de su cabeza. En realidad, lo que uno encuentra es una escalinata de siete cascadas que asciende unos 1,5 km a través de un bosque mixto de árboles caducifolios y bambú, y cada nivel desemboca en una poza de un color jade pálido.
 
 El agua aquí atraviesa piedra caliza, razón por la cual tiene ese tono turquesa lechoso en lugar del marrón turbio típico de la mayoría de los ríos tropicales. En las pozas más tranquilas, los peces mordisquean los tobillos de los bañistas, mientras que en lo alto del dosel se escucha el crujido de los macacos entre las ramas.
 

@@ -71,13 +71,13 @@ faq:
     a: Gijang Market and the Oryukdo Skywalk are both a short drive away, making for an easy half-day combined itinerary in this part of Busan.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
 Most Korean temples sit deep in mountain forests. Haedong Yonggungsa breaks the mold entirely.
 
-Founded in 1376 during the Goryeo dynasty, it clings to rocky cliffs on Busan's northeastern shoreline. Waves smash against the boulders below the main hall. Salt spray drifts up through pine branches. It's one of only a handful of Korean temples built directly on the coast, and that alone makes it worth the trip.
+By the temple's own account it was founded in 1376, during the Goryeo dynasty, though that date is disputed. It clings to rocky cliffs on Busan's northeastern shoreline. Waves smash against the boulders below the main hall. Salt spray drifts up through pine branches. It's one of only a handful of Korean temples built directly on the coast, and that alone makes it worth the trip.
 
 ## Getting there
 

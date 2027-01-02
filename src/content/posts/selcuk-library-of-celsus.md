@@ -61,7 +61,7 @@ faq:
     a: Much of what you see today is a 1970s anastylosis — original marble fragments reassembled after an earlier earthquake collapse — rather than an untouched ancient structure.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## Why the Library of Celsus stops people mid-step
 
@@ -79,7 +79,7 @@ The site opens at 8am every day, and there's no midday closure. In winter the ti
 
 ## What you'll actually see up close
 
-The facade itself is what everyone comes for, two stories of Corinthian columns, curved and triangular pediments, and detailed relief carving that's survived reconstruction after an earthquake toppled much of it centuries ago. What stands today is largely a 1970s anastylosis (reassembly of original fragments), not a full ruin left untouched.
+The facade itself is what everyone comes for, two stories of columns (Composite below, Corinthian above), curved and triangular pediments, and detailed relief carving that's survived reconstruction after an earthquake toppled much of it centuries ago. What stands today is largely a 1970s anastylosis (reassembly of original fragments), not a full ruin left untouched.
 
 Just behind the library's grand entrance sits the Gate of Mazeus and Mithridates, a smaller triple archway leading into the agora. A few practical notes:
 

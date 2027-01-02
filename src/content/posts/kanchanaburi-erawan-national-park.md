@@ -70,11 +70,11 @@ faq:
     a: Bring cash for the entrance fee and lockers, water shoes, a dry bag, and non-oil-based sunscreen. Card payment is not reliably available this far from town.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2027-01-02'
 ---
 ## Why Erawan is worth the drive
 
-The name comes from Erawan, the three-headed elephant of Hindu myth. The topmost tier is said to resemble its head. What you actually get is a staircase of seven waterfalls climbing nearly 2km through mixed deciduous and bamboo forest, each tier pooling into a pond the color of pale jade.
+The name comes from Erawan, the three-headed elephant of Hindu myth. The topmost tier is said to resemble its head. What you actually get is a staircase of seven waterfalls climbing about 1.5km through mixed deciduous and bamboo forest, each tier pooling into a pond the color of pale jade.
 
 The water here runs through limestone, which is why it carries that milky turquoise tint instead of the murky brown of most tropical rivers. Fish nibble at your ankles in the calmer pools. Macaques rustle in the canopy overhead.
 

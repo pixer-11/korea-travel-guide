@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: siem-reap-srah-srang
-srcHash: 'c8921397ab54'
+srcHash: '2582145b53e4'
 title: 'Srah Srang: Guía de viaje de Siem Reap (4,4★)'
 description: 'Srah Srang es un embalse real del siglo X situado en el Parque Arqueológico de Angkor, justo al este de Banteay Kdei, conocido sobre todo por sus vistas del amanecer sobre las aguas quietas y su terraza embarcadero de piedra. 4,4★ (878 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Srah Srang es un embalse real del siglo X situado en el Parque Arqueológico de Angkor, justo al este de Banteay Kdei, conocido sobre todo por sus vistas del amanecer sobre las aguas quietas y su terraza embarcadero de piedra. Abre todos los días a las 5:00 de la mañana, que es justo la hora a la que conviene llegar, mucho antes de que los autobuses turísticos alcancen Angkor Wat. Lleve su pase de Angkor y una linterna para el camino de entrada, y prepárese para tener casi toda la terraza flanqueada por nagas solo para usted.
@@ -20,7 +20,7 @@ faq:
 
 La mayoría de la gente que va con prisa entre Angkor Wat y Ta Prohm nunca se desvía hacia Srah Srang, y es precisamente por eso que vale la pena el desvío. Se trata de un embalse artificial de unos 700 metros de longitud, excavado para abastecer de agua y marcar las ceremonias reales.
 
-Se llega a él por una terraza embarcadero de piedra arenisca en la orilla occidental, custodiada por leones de piedra y un par de serpientes naga cuyos cuerpos forman la balaustrada. Los escalones bajan directamente hasta el borde del agua, orientados de modo que el sol naciente cae justo enfrente, al otro lado del embalse. Detrás, palmeras de azúcar bajas y bosque seco de dipterocarpáceas rodean el agua por tres lados.
+Se llega a él por una terraza embarcadero en la orilla occidental, custodiada por leones de piedra y un par de serpientes naga cuyos cuerpos forman la balaustrada. Los escalones bajan directamente hasta el borde del agua, orientados de modo que el sol naciente cae justo enfrente, al otro lado del embalse. Detrás, palmeras de azúcar bajas y bosque seco de dipterocarpáceas rodean el agua por tres lados.
 
 ## El amanecer que no es el de Angkor Wat
 
@@ -51,6 +51,6 @@ El sol del mediodía aplana el reflejo y trae calor con poca sombra alrededor de
 La estrategia práctica que usan los lugareños y los conductores es combinar ambos sitios en una sola parada. Banteay Kdei, el templo-monasterio budista situado justo al otro lado de la carretera, se explora en 30 a 45 minutos y se combina de forma natural con una visita al amanecer o al final de la tarde a Srah Srang.
 
 - Pida a su conductor de tuk-tuk "Srah Srang y Banteay Kdei juntos"; es una combinación habitual dentro del pequeño circuito.
-- Use sandalias o calzado que no le importe ensuciar, ya que los escalones de la terraza y la orilla son de arenisca irregular.
+- Use sandalias o calzado que no le importe ensuciar, ya que los escalones de la terraza y la orilla son irregulares.
 - No cuente con vendedores de bebidas embotelladas esperando a las multitudes, pues rara vez hay alguno instalado aquí, así que lleve su propia agua.
 - Respete la terraza: la balaustrada de nagas es piedra original, no una réplica moderna para subirse encima.

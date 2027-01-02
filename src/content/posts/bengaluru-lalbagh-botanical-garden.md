@@ -71,7 +71,7 @@ faq:
     a: There's typically a small entrance fee, with a separate charge for the Glass House during the January and August flower shows. Carry cash and confirm current rates at the gate, as fees can change.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -81,7 +81,7 @@ You come here for the scale of old trees you won't find elsewhere in the city: r
 
 ## What to see
 
-The centerpiece is the Glass House, a domed iron-and-glass pavilion built in 1889 and modeled on London's Crystal Palace. It hosts flower shows that fill the beds around it with color.
+The centerpiece is the Glass House, a domed iron-and-glass pavilion built around 1890 and modeled on London's Crystal Palace. It hosts flower shows that fill the beds around it with color.
 
 Walk the paths toward the center of the park and you hit the Peninsular Gneiss, a bare grey boulder, one of the oldest rock formations on Earth. It's an odd, humbling thing to stumble on mid-stroll.
 

@@ -66,7 +66,7 @@ faq:
     a: Thunderbird Park's totem poles, Helmcken House and the Netherlands Centennial Carillon are on the museum grounds. The BC Parliament Buildings are next door, the Fairmont Empress is across the street and Beacon Hill Park is about ten minutes south.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## A corner of the Inner Harbour
@@ -77,7 +77,7 @@ It is one of the most visited attractions in British Columbia. Expect company. G
 
 ## What fills the galleries
 
-The museum's natural history collections are its core. The life-size woolly mammoth has long been the figure families head for first. Around it, walk-through dioramas recreate BC's landscapes, from coastal rainforest to shoreline.
+The museum has three permanent galleries: Natural History, Becoming BC on the province's past, and First Peoples. The life-size woolly mammoth has long been the figure families head for first. Around it, walk-through dioramas recreate BC's landscapes, from coastal rainforest to shoreline.
 
 Touring exhibitions rotate through, and dinosaurs have featured among them. Some long-running galleries have closed in recent years for redevelopment. Check the official site before you go so you know which floors are open and what's showing.
 

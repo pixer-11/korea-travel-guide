@@ -80,11 +80,11 @@ faq:
       you intend to buy.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Fabric and tailoring at Mayestik
 
-Mayestik is a mixed market with fabric sellers and tailors on the second floor. Its modern, 10-story block on Jl. Tebah III in Kebayoran Baru holds thousands of stalls. Textiles are why most people come: bolts stacked to the ceiling, lengths of batik folded over rails, rolls of lace and brocade standing upright in narrow shopfronts.
+Mayestik is a mixed market, with textiles on the ground and mezzanine floors and tailors on the second floor. Its modern, 10-story block on Jl. Tebah III in Kebayoran Baru holds thousands of stalls. Textiles are why most people come: bolts stacked to the ceiling, lengths of batik folded over rails, rolls of lace and brocade standing upright in narrow shopfronts.
 
  Don't expect a quiet corner. This is where the city buys cloth for weddings, office uniforms, school events and Eid outfits, and on a normal day the aisles are busy with people doing exactly that.
 

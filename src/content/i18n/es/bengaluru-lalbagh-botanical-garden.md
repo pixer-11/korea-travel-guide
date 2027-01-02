@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bengaluru-lalbagh-botanical-garden
-srcHash: 'fdd6ac0279da'
+srcHash: 'db30d75913e3'
 title: 'Jardín Botánico de Lalbagh: guía de viaje de Bengaluru (4.4★)'
 description: Situado en el sur de Bengaluru, el Jardín Botánico de Lalbagh ocupa 97 hectáreas y abre normalmente a diario de 6am a 7pm, con acceso para el público general a partir de las 9am. Para recorrerlo con más tranquilidad, procure ir entre las 9am y las 11am de un día laborable. Con una valoración de 4.4★ (180,401 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: 'El Jardín Botánico de Lalbagh ocupa 97 hectáreas en el sur de Bengaluru y abre normalmente todos los días de 6am a 7pm, con acceso para el público general a partir de las 9am. Para recorrerlo con más tranquilidad, procure ir entre semana, de 9am a 11am. Hay tres paradas imprescindibles: la Casa de Cristal, inspirada en el Crystal Palace de Londres; la roca de gneis peninsular, de 3,000 millones de años, y el jardín de topiaria. Como los fines de semana se llena a partir de la 1pm, es preferible ir a primera hora de la mañana.'
@@ -26,7 +26,7 @@ Lo que atrae a los visitantes es el porte de unos árboles centenarios como no l
 
 ## Qué ver
 
-La gran protagonista es la Casa de Cristal (Glass House). Este pabellón abovedado de hierro y vidrio se levantó en 1889 a imagen del Crystal Palace de Londres, y en él se celebran exposiciones florales que llenan de color los parterres de alrededor.
+La gran protagonista es la Casa de Cristal (Glass House). Este pabellón abovedado de hierro y vidrio se levantó hacia 1890 a imagen del Crystal Palace de Londres, y en él se celebran exposiciones florales que llenan de color los parterres de alrededor.
 
 Si sigue los senderos hacia el centro del parque, se topará con el gneis peninsular, una roca gris y desnuda que figura entre las formaciones rocosas más antiguas de la Tierra. Encontrársela en mitad del paseo resulta curioso y, a la vez, sobrecogedor.
 

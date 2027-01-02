@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: goyang-ilsan-lake-park
-srcHash: 'f8ea24a893a7'
+srcHash: 'fab29fc670a2'
 title: 'Parque del Lago de Ilsan: guía de viaje por Goyang'
 description: 'El Parque del Lago de Ilsan (일산호수공원), en el distrito de Ilsandong-gu de Goyang, es uno de los mayores parques con lago artificial de Corea: cuenta con 9,1 km de senderos, jardines, esculturas, un pequeño zoológico y una fuente musical junto al agua.'
 quickAnswer: 'El Parque del Lago de Ilsan (일산호수공원), en el distrito de Ilsandong-gu de Goyang, es uno de los mayores parques con lago artificial de Corea: cuenta con 9,1 km de senderos, jardines, esculturas, un pequeño zoológico y una fuente musical junto al agua. Conviene ir temprano por la mañana entre semana para evitar a los corredores y las multitudes de los festivales, y reservar medio día para recorrer el lago, disfrutar de las exhibiciones florales y, después, acercarse a las calles comerciales cercanas de Lafesta o Western Dom.'
@@ -22,7 +22,7 @@ Al salir del metro y cruzar una amplia avenida flanqueada por torres de apartame
 
 ## Por qué ir
 
-Con unas 103 hectáreas de extensión, este es uno de los mayores parques con lago artificial de Corea del Sur, construido entre 1992 y 1995 como el pulmón verde del entonces nuevo distrito de Ilsan. Más que una atracción puntual, se trata de todo un paisaje: un circuito para bicicletas de 4,7 kilómetros y 9,1 kilómetros de senderos, un jardín de rosas y un paseo de madera entre juncos, extensos céspedes salpicados de esculturas modernas, un pequeño zoológico y una gran fuente musical que ofrece espectáculos nocturnos de abril a octubre.
+Con unas 103 hectáreas de extensión, este es uno de los mayores parques con lago artificial de Corea del Sur, construido entre 1993 y 1995 como el pulmón verde del entonces nuevo distrito de Ilsan. Más que una atracción puntual, se trata de todo un paisaje: un circuito para bicicletas de 4,7 kilómetros y 9,1 kilómetros de senderos, un jardín de rosas y un paseo de madera entre juncos, extensos céspedes salpicados de esculturas modernas, un pequeño zoológico y una gran fuente musical que ofrece espectáculos nocturnos de abril a octubre.
 
 Las familias acuden por los parques infantiles, los fotógrafos por los sauces que se inclinan sobre el agua, y en primavera y otoño todo el parque se convierte en escenario de festivales florales que atraen visitantes de toda la provincia de Gyeonggi-do.
 

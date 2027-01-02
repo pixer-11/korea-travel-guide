@@ -90,11 +90,11 @@ faq:
       than a half-day outing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-15'
+updatedDate: '2027-01-02'
 ---
 ## What's actually here
 
-This is a residential-district park, not a monument. Rue de Rueil sits south of Colmar's canal-laced centre, past the ring of boulevards that mark the old town's edge.
+This is a residential-district park, not a monument. It lies on the grounds of a former religious centre of the Jesuits, who settled in Colmar in 1926. Rue de Rueil sits south of Colmar's canal-laced centre, past the ring of boulevards that mark the old town's edge.
 
 Expect lawns, mature trees, gravel paths and benches rather than fountains or statuary. It reads as a place built for dog walks, prams and lunch breaks, not for sightseeing itineraries.
 
@@ -108,9 +108,9 @@ The park opens at 7:30am and closes at 7:30pm every day of the week, so evening 
 
 There is a weekend crowd forecast for this park: the calmest hours tend to fall in the morning on Saturdays and Sundays. Afternoons from 2pm to 7pm draw more local visitors, mostly families, so aim for the morning window if you want the lawns to yourself.
 
-## Why it's rated so well
+## Trees, upkeep and calm
 
-A 4.5-star average across 215 reviews is high for a park with no headline feature. That score comes from upkeep and calm, not spectacle: reviewers consistently note tidy grass, shade in summer, and an absence of the tour-group noise that fills Colmar's centre by mid-morning.
+The trees are the thing to look for: a weeping beech, a bald cypress, a ginkgo and a giant sequoia. The park's good name comes from upkeep and calm, not spectacle: reviewers consistently note tidy grass, shade in summer, and an absence of the tour-group noise that fills Colmar's centre by mid-morning.
 
 It's still under-the-radar by Colmar standards. No souvenir stalls, no ticket booth, no queue. Visitors who do find it tend to be staying nearby rather than following a guidebook detour.
 

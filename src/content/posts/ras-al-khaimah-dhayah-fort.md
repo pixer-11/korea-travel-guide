@@ -1,6 +1,6 @@
 ---
 title: 'Dhayah Fort: Ras Al Khaimah Travel Guide'
-description: Dhayah Fort sits on a rocky hill near Ar Rams, about 25 minutes north of Ras Al Khaimah city, and is the only surviving hill fort in the UAE.
+description: Dhayah Fort sits on a rocky hill near Ar Rams, about 25 minutes north of Ras Al Khaimah city, and is the highest hilltop fort in the UAE.
 country: United Arab Emirates
 region: Ras Al Khaimah
 category: attraction
@@ -41,7 +41,7 @@ place:
 tags:
   - ras al khaimah
   - top attraction
-quickAnswer: Dhayah Fort sits on a rocky hill near Ar Rams, about 25 minutes north of Ras Al Khaimah city, and is the only surviving hill fort in the UAE. Go in the late afternoon, wear proper shoes for the steep stone staircase, and budget 30-45 minutes for the climb plus views over the Ras Al Khaimah lagoons and Hajar Mountains.
+quickAnswer: Dhayah Fort sits on a rocky hill near Ar Rams, about 25 minutes north of Ras Al Khaimah city, and is the highest hilltop fort in the UAE. Go in the late afternoon, wear proper shoes for the steep stone staircase, and budget 30-45 minutes for the climb plus views over the Ras Al Khaimah lagoons and Hajar Mountains.
 faq:
   - q: How do I get to Dhayah Fort without a car?
     a: There's no public transit directly to the fort, so a rental car, taxi, or organized RAK day tour is the practical way to reach it. It's about 25 minutes' drive north of Ras Al Khaimah city near Ar Rams.
@@ -55,12 +55,12 @@ faq:
     a: Closed, grippy shoes are essential for the uneven stone steps, and bring your own water since there's no shade or vendors along the path or at the top.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-Dhayah Fort is the last hill fort standing in the UAE. Most of the country's historic forts sit at ground level, but this one crowns a natural rocky outcrop above the palm groves of Ar Rams. Its mud-brick and stone towers date to the 19th century, and the fort holds a genuinely dramatic place in Emirati history: it's where the ruling Qawasim family made their final stand against a British East India Company assault in 1819, an event that led directly to the treaties that shaped the modern "Trucial States."
+Dhayah Fort is the highest hilltop fort in the UAE. Most of the country's historic forts sit at ground level, but this one crowns a natural rocky outcrop above the palm groves of Ar Rams. Its mud-brick and stone towers date to the 19th century, and the fort holds a genuinely dramatic place in Emirati history: it's where the ruling Qawasim family made their final stand against a British East India Company assault in 1819, an event that led directly to the treaties that shaped the modern "Trucial States."
 
 Although it was restored in the late 1990s, Dhayah still feels raw and exposed on its hilltop, which is exactly what makes the view from the top worth the climb.
 

@@ -1,8 +1,6 @@
 ---
 title: 'Yingze Park: Taiyuan Travel Guide'
-description: >-
-  Yingze Park sits on Yingze Da Jie in Yingze District, Taiyuan, a short taxi or
-  bus ride west of the city center.
+description: Yingze Park sits on Yingze Da Jie in Yingze District, in downtown Taiyuan.
 country: China
 region: Taiyuan
 category: attraction
@@ -49,7 +47,7 @@ place:
 tags:
   - taiyuan
   - park
-quickAnswer: Yingze Park sits on Yingze Da Jie in Yingze District, Taiyuan, a short taxi or bus ride west of the city center. It's a large public park built around a lake, popular with locals for morning walks rather than a stop on the tourist circuit. On weekends, come between 9am and 11am, because the crowds peak from 2pm to 8pm.
+quickAnswer: Yingze Park sits on Yingze Da Jie in Yingze District, in downtown Taiyuan. It's a large public park built around a lake, popular with locals for morning walks rather than a stop on the tourist circuit. On weekends, come between 9am and 11am, because the crowds peak from 2pm to 8pm.
 faq:
   - q: How do I get to Yingze Park in Taiyuan?
     a: It's at 218 Ying Ze Da Jie in Yingze District, reachable by taxi, ride-hailing app, or city buses running along Yingze Da Jie.

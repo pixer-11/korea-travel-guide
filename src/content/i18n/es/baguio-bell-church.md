@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: baguio-bell-church
-srcHash: '3c73e3001a5e'
+srcHash: 'f7a84d7372b1'
 title: 'Bell Church: Guía de Viaje de Baguio (4.4★)'
-description: 'Bell Church es un pequeño complejo de templos budistas y taoístas en La Trinidad, justo al norte de Baguio, célebre por sus portales escalonados en forma de pagoda, sus balaustradas talladas con dragones y un estanque de lirios rodeado de vistas a las colinas. 4.4★ (2,278 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: Bell Church es un pequeño complejo de templos budistas y taoístas en La Trinidad, justo al norte de Baguio, célebre por sus portales escalonados en forma de pagoda, sus balaustradas talladas con dragones y un estanque de lirios rodeado de vistas a las colinas. La entrada es gratuita (se agradecen los donativos) y la visita completa toma entre 30 y 45 minutos. Combina bien con una parada en los campos de fresas de La Trinidad, ya que ambos se encuentran sobre la misma carretera de salida de la ciudad. Conviene ir un día de semana por la mañana si se quiere disfrutar de los patios sin gente.
+description: 'Bell Church es un complejo de templos chinos en La Trinidad, justo al norte de Baguio, cuyos cinco santos patronos representan el taoísmo, el confucianismo, el budismo, el cristianismo y el islam. Es célebre por sus portales escalonados en forma de pagoda, sus balaustradas talladas con dragones y sus estanques de lotos con vistas a las colinas. 4.4★ (2,278 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: Bell Church es un complejo de templos chinos en La Trinidad, justo al norte de Baguio, cuyos cinco santos patronos representan el taoísmo, el confucianismo, el budismo, el cristianismo y el islam. Es célebre por sus portales escalonados en forma de pagoda, sus balaustradas talladas con dragones y sus estanques de lotos con vistas a las colinas. La entrada es gratuita (se agradecen los donativos) y la visita completa toma entre 30 y 45 minutos. Combina bien con una parada en los campos de fresas de La Trinidad, ya que ambos se encuentran sobre la misma carretera de salida de la ciudad. Conviene ir un día de semana por la mañana si se quiere disfrutar de los patios sin gente.
 faq:
   - q: ¿Se paga entrada en Bell Church?
     a: 'No hay boleto oficial: la entrada es gratuita, aunque hay pequeñas cajas de donativos repartidas por los santuarios y los lugareños suelen dejar algunas monedas.'
@@ -38,7 +38,7 @@ El arco de entrada marca el tono del lugar: columnas rojas, letras doradas y dra
 
 En el interior, estrechas escalinatas serpentean entre varios niveles de santuarios dedicados a distintas deidades, con espirales de incienso ardiendo en urnas de piedra en cada rellano. No hay que perderse:
 
-- El pequeño estanque de lirios cerca del patio inferior, a menudo salpicado de peces koi
+- Los dos estanques octogonales de lotos frente al templo principal
 - Los leones de piedra tallados que flanquean la escalinata principal
 - Las ruedas de oración y las campanas que los visitantes pueden hacer sonar
 - Los miradores de la parte alta, con vistas sobre el valle de La Trinidad
@@ -51,7 +51,7 @@ Las mañanas son el mejor momento, antes de que lleguen los grupos de los tours 
 
 Aquí el clima importa más que en los sitios cerrados. La Trinidad se asienta en un valle donde la neblina y la llovizna son frecuentes, así que una mañana nublada igual permite buenas fotos, sin el resplandor del mediodía reflejándose en los adornos dorados.
 
-Conviene calcular entre 30 y 45 minutos, salvo que se quiera sentar junto al estanque y tomarse las cosas con calma.
+Conviene calcular entre 30 y 45 minutos, salvo que se quiera sentar junto a los estanques y tomarse las cosas con calma.
 
 ## Cómo visitarlo como un local
 

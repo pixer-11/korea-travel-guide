@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: da-nang-ba-na-hills
-srcHash: '38bacbf0373b'
+srcHash: '3125ea6f4fb7'
 title: 'Ba Na Hills: guía de viaje de Da Nang (4,4★)'
 description: 'Ba Na Hills es una estación de montaña de estilo colonial francés y parque temático situado sobre Da Nang, a la que se llega en uno de los teleféricos monocable más largos del mundo, famosa por el Puente Dorado sostenido por gigantescas manos de piedra. 4,4★ (100.080 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Ba Na Hills es una estación de montaña de estilo colonial francés y parque temático situado sobre Da Nang, a la que se llega en uno de los teleféricos monocable más largos del mundo, famosa por el Puente Dorado sostenido por gigantescas manos de piedra. Conviene ir un día entre semana, llegar a la estación del teleférico justo a la apertura y reservar un día completo (de 8 a 10 horas) contando el transporte. Es un lugar muy concurrido, así que llegar temprano es, sin duda, la mejor decisión que se puede tomar.
@@ -22,7 +22,7 @@ faq:
 
 El atractivo es sencillo: aire fresco de montaña, una aldea francesa de cuento y un puente que parece sostenido por dos enormes manos de piedra que envuelven una cinta dorada. Ba Na Hills se encuentra a unos 1.500 metros sobre el nivel del mar, aproximadamente 25 km al suroeste del centro de Da Nang, y solo el descenso de temperatura ya da la sensación de entrar en otro país.
 
-Lo que en la década de 1920 comenzó como una estación de montaña francesa es hoy un complejo turístico completo, con teleféricos, la recreación de una aldea francesa llamada French Village, los jardines de flores de Le Jardin d'Amour, un museo de cera y el Puente Dorado que protagoniza todas las postales de Da Nang. Es, sin duda, un lugar muy turístico. Pero también resulta genuinamente espectacular en un día despejado.
+Lo que en 1919 comenzó como una estación de montaña francesa es hoy un complejo turístico completo, con teleféricos, la recreación de una aldea francesa llamada French Village, los jardines de flores de Le Jardin d'Amour, un museo de cera y el Puente Dorado que protagoniza todas las postales de Da Nang. Es, sin duda, un lugar muy turístico. Pero también resulta genuinamente espectacular en un día despejado.
 
 ## Cómo llegar
 

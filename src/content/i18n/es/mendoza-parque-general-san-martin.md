@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mendoza-parque-general-san-martin
-srcHash: '6fdfe3ccb262'
+srcHash: '1ca85be29141'
 title: 'Parque General San Martín: guía de viaje de Mendoza (4.8★)'
 description: 'El Parque General San Martín es el enorme parque de Mendoza diseñado por Charles Thays, al que se accede por unos portones de hierro forjado en la avenida Emilio Civit. 4.8★ (62,813 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: 'El Parque General San Martín, enorme espacio verde diseñado por Charles Thays, se encuentra a unos 2 km al oeste del centro de Mendoza y se entra por los portones de hierro forjado de la Av. Emilio Civit. Conviene dedicarle medio día: primero el lago y el rosedal, y después la subida al Cerro de la Gloria, donde esperan el monumento al Ejército de los Andes y una buena vista de la ciudad. Es mejor ir de día. La primavera y el otoño son las estaciones más agradables.'
@@ -22,7 +22,7 @@ faq:
 
 La entrada al parque la marcan unos portones de hierro forjado muy ornamentados. Son los Portones del Parque, traídos de Inglaterra a comienzos del siglo XX, y se alzan al final de la Av. Emilio Civit. Nada más cruzarlos aparece la Fuente de los Continentes. Más allá, entre plátanos y estatuas, unos paseos largos y rectos se extienden hacia el oeste, en dirección a la precordillera.
 
-El trazado se debe al paisajista franco-argentino Charles Thays, que comenzó a diseñarlo en 1896. Sus dimensiones son enormes: ocupa unas 300 hectáreas en el borde oeste de la ciudad. Al igual que las calles de Mendoza, se mantiene verde en pleno clima desértico gracias a los canales de riego. No pretenda recorrerlo entero a pie de una sola vez.
+El trazado se debe al paisajista franco-argentino Charles Thays, que comenzó a diseñarlo en 1896. Sus dimensiones son enormes: ocupa casi 400 hectáreas en el borde oeste de la ciudad, de las cuales unas 300 están arboladas y ajardinadas. Al igual que las calles de Mendoza, se mantiene verde en pleno clima desértico gracias a los canales de riego. No pretenda recorrerlo entero a pie de una sola vez.
 
 ## El lago, las rosas y el cerro
 

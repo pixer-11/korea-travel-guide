@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: osaka-kuromon-market
-srcHash: 'b3a152171c03'
+srcHash: '50b2c9410b99'
 title: 'Mercado Kuromon: guía de viaje de Osaka (4,1★)'
 description: 'El mercado Kuromon, en Nipponbashi, en pleno centro de Osaka, es un mercado gastronómico cubierto en el que cada vendedor fija su horario. Conviene visitarlo temprano entre semana, antes de que los grupos turísticos ocupen el pasillo. 4,1★ (21.322 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El mercado Kuromon, en Nipponbashi, en pleno centro de Osaka, es un mercado gastronómico cubierto en el que cada vendedor fija su horario. Lo ideal es visitarlo temprano entre semana, antes de que los grupos turísticos llenen el pasillo. El mercado atrae a mucha gente, así que es importante elegir bien el momento de la visita. Calcule entre 45 y 90 minutos para ir comiendo a lo largo de la calle principal.
@@ -20,7 +20,7 @@ faq:
 
 ## Qué es realmente Kuromon
 
-El mercado Kuromon recorre el barrio de Nipponbashi, en el distrito de Chuo, a lo largo de una única galería cubierta de unos 580 metros. Está flanqueado por pescaderías, puestos de producto fresco, tiendas de cuchillos y parrillas para comer de pie, entre los que también hay algunos locales donde puede sentarse a comer. Se lo conoce como "la cocina de Osaka", y desde hace tiempo sus vendedores abastecen tanto a los restaurantes de la ciudad como a los compradores particulares.
+El mercado Kuromon recorre el barrio de Nipponbashi, en el distrito de Chuo, a lo largo de una serie de galerías cubiertas conectadas que suman unos 580 metros. Está flanqueado por pescaderías, puestos de producto fresco, tiendas de cuchillos y parrillas para comer de pie, entre los que también hay algunos locales donde puede sentarse a comer. Se lo conoce como "la cocina de Osaka", y desde hace tiempo sus vendedores abastecen tanto a los restaurantes de la ciudad como a los compradores particulares.
 
 Los puestos se especializan en marisco crudo y a la parrilla: brochetas de vieiras, patas enteras de centollo a la brasa, erizo de mar servido en su propia concha, tamagoyaki cortado en bocados individuales. Junto al pescado, los vendedores de fruta apilan melones japoneses y fresas en cajas de regalo. La mayoría de los puestos vende raciones individuales que se pueden comer de pie en el mostrador.
 

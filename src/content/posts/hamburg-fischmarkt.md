@@ -48,12 +48,12 @@ faq:
     a: Walk east to the Landungsbrücken piers and the Old Elbe Tunnel, or west along the river to Övelgönne's beach. The Reeperbahn is a few minutes uphill.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2027-01-02'
 ---
 
 ## Sunday, before the city wakes
 
-On a summer Sunday the cobbles below the Elbe slope are already crowded at 5am. Two crowds share the quay: people starting their Sunday, and people still finishing Saturday night out on the Reeperbahn a few streets uphill. Hamburg has held a Sunday market here since 1703. The early start comes from that history, when it had to finish before church.
+On a summer Sunday the cobbles below the Elbe slope are already crowded at 5am. Two crowds share the quay: people starting their Sunday, and people still finishing Saturday night out on the Reeperbahn a few streets uphill. Sunday trading here goes back to 1703, when this was Altona, a town of its own that competed with Hamburg. The early start comes from that history, when it had to finish before church.
 
 Stalls run along the riverfront at Fischmarkt 2, on the line between Altona and St. Pauli. Fish is only part of what's on sale. You'll find potted plants, fruit, cheese, sausages and household odds and ends. Container ships slide past on the Elbe behind it all.
 

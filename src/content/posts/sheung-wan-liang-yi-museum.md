@@ -58,11 +58,11 @@ faq:
     a: No, it's an under-the-radar stop even in a well-visited neighbourhood, since tours are kept to small groups by appointment rather than open ticketing.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-24'
+updatedDate: '2027-01-02'
 ---
 Most visitors walking Hollywood Road are chasing antique shops and the smell of dried seafood drifting up from Des Voeux Road. Liang Yi Museum sits behind an unmarked, almost fortress-like facade at 181-199 Hollywood Rd, and unless you already know it's there, you'll walk straight past it.
 
-That anonymity is deliberate. This is a private museum, opened in 2014 by the collector Peter Fung and run by his daughter Lynn, and it doesn't chase footfall the way its neighbours do. Inside, four floors hold one of the world's more significant private collections of classical Chinese furniture, alongside a separate collection of European and American vanity cases from the early 20th century.
+That anonymity is deliberate. This is a private museum, opened in 2014 by the collector Peter Fung and run by his daughter Lynn, and it doesn't chase footfall the way its neighbours do. Inside, four floors hold one of the world's more significant private collections of classical Chinese furniture, alongside a separate collection of European and American vanity cases from the late 1880s through to the 1960s.
 
 ## Why this museum runs differently
 
@@ -87,7 +87,7 @@ Cabinets, daybeds, and scholar's chairs are arranged so you can walk around them
 
 ## Where East meets vanity case
 
-The second collection, upstairs, is a hard swerve from Ming dynasty hardwood: European vanity cases, mostly gold and enamel, mostly early 1900s. It sounds like an odd pairing on paper, but it reflects the founder's own two collecting passions rather than an attempt at a unified theme.
+The second collection, upstairs, is a hard swerve from Ming dynasty hardwood: European vanity cases, mostly gold and enamel, made from the late 1880s through to the 1960s. It sounds like an odd pairing on paper, but it reflects the founder's own two collecting passions rather than an attempt at a unified theme.
 
 These cases were made by houses like Cartier and Van Cleef & Arpels for a clientele that treated a compact, jewelled case as both tool and status object. Fitted interiors held powder, lipstick, a comb, sometimes a tiny clock, all behind an enamelled or gem-set lid. It's a smaller, glinting counterpoint to the dark hardwood downstairs.
 

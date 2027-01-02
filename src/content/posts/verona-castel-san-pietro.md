@@ -54,7 +54,7 @@ faq:
   - q: How long should I plan to spend there?
     a: Most visitors spend 30–45 minutes at the terrace. Allow 10–15 minutes each way on foot or under two minutes for the funicular ride itself.
 aiGenerated: true
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -62,7 +62,7 @@ You come here for one thing: the view. From the terrace in front of Castel San P
 
 It's the kind of vista postcards can't quite capture, because postcards don't have wind, or the smell of cut grass drifting up from the park, or the low hum of the city traffic far below.
 
-The castle itself, a Romanesque-Austrian fortress rebuilt in the 19th century on a much older site, is closed to visitors. Nobody minds. The draw is standing on that ledge with the whole historic centre spread out like a map.
+The castle itself, an Austrian barracks built between 1852 and 1858 on the site of a much older castle, is closed to visitors. Nobody minds. The draw is standing on that ledge with the whole historic centre spread out like a map.
 
 ## Getting there
 

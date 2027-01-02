@@ -49,35 +49,18 @@ quickAnswer: >-
   market's opening hours before you go.
 faq:
   - q: How do I get to Hongqiao Market by subway?
-    a: >-
-      Take Line 5 to Tiantandongmen Station (Temple of Heaven East Gate). The
-      market is a short walk away on Tiantan Donglu, opposite the temple's east
-      entrance. From Wangfujing, transfer to Line 5 at Dongdan (Line 1) or
-      Chongwenmen (Line 2).
+    a: Take Line 5 to Tiantandongmen Station (Temple of Heaven East Gate). The market is a short walk away on Tiantan Donglu, opposite the temple's east entrance. From Wangfujing, transfer to Line 5 at Dongdan (Line 1) or Chongwenmen (Line 2).
   - q: Which floor has the pearls?
-    a: >-
-      Pearls and jewellery are on the upper floors. The lower and middle floors
-      mostly sell bags, clothing, electronics, watches and souvenirs, so head
-      upstairs first if pearls are why you came.
+    a: Pearls and jewellery are on the upper floors. From 2015 the market cleared out many of its bag, clothing and small-goods stalls to concentrate on jewellery, so go straight upstairs.
   - q: How long should I spend at Hongqiao Market?
-    a: >-
-      About 1.5 to 2 hours covers the pearl floors and a quick look around the
-      rest. Allow longer if you plan to compare several stalls or have a
-      necklace strung while you wait.
-  - q: 'Do I need to bargain, and how do I pay?'
-    a: >-
-      Yes. The first price is an opening offer, and haggling is expected at
-      almost every stall, often using a calculator. Alipay and WeChat Pay are
-      the usual ways to pay, and both accept many foreign cards. Carry some cash
-      as a backup.
+    a: About 1.5 to 2 hours covers the pearl floors and a quick look around the rest. Allow longer if you plan to compare several stalls or have a necklace strung while you wait.
+  - q: Do I need to bargain, and how do I pay?
+    a: Yes. The first price is an opening offer, and haggling is expected at almost every stall, often using a calculator. Alipay and WeChat Pay are the usual ways to pay, and both accept many foreign cards. Carry some cash as a backup.
   - q: What else is nearby?
-    a: >-
-      The Temple of Heaven's east gate is directly across the road, so the two
-      fit easily into one day. Qianmen Street and the Dashilar hutongs are a
-      short ride west for food and an evening stroll.
+    a: The Temple of Heaven's east gate is directly across the road, so the two fit easily into one day. Qianmen Street and the Dashilar hutongs are a short ride west for food and an evening stroll.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Across the road from the Temple of Heaven
@@ -92,8 +75,7 @@ Don't confuse it with Shanghai's Hongqiao airport or rail hub. Taxi apps and dri
 
 Each floor sells its own kind of goods. The layout is simple once you know it, and knowing it saves you from spending an hour at the bottom and running out of patience before the good part.
 
-- **Lower floors:** bags, shoes, clothing, luggage, small electronics and phone accessories. Much of it is unbranded or branded in ways you should take with a pinch of salt.
-- **Middle floors:** more clothing, watches, silk items and souvenirs such as chopstick sets and cloisonné trinkets.
+- **Lower and middle floors:** these used to be packed with bags, clothing, small electronics and souvenirs. From 2015 the market cleared out many of those stalls to concentrate on pearls and jewellery, so expect fewer of them than older guides describe. Take any brand names on what's left with a pinch of salt.
 - **Upper floors:** pearls and jewellery. Freshwater strands, loose pearls, settings, jade and coral share the space.
 
 The aisles are narrow and each stall is a small glass-fronted booth. Vendors call out to anyone who slows down. If you want to browse in peace, keep walking at an even pace until something catches your eye.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mount-bromo-bromo-tengger-semeru-national-park
-srcHash: '0901f4bb4350'
+srcHash: 'baecde3c9ed8'
 title: 'Parque Nacional Bromo Tengger Semeru: Guía de viaje al Monte Bromo'
 description: 'El Parque Nacional Bromo Tengger Semeru es un paisaje volcánico de altura en Java Oriental donde se contempla el amanecer sobre el cráter humeante del Monte Bromo desde un mirador sobre un vasto "Mar de Arena" gris. 4.8★ (47,374 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque Nacional Bromo Tengger Semeru es un paisaje volcánico de altura en Java Oriental donde se contempla el amanecer sobre el cráter humeante del Monte Bromo desde un mirador sobre un vasto "Mar de Arena" gris. La mayoría de los visitantes se une a un tour en jeep desde Cemoro Lawang o Malang antes del amanecer; la entrada se reserva por internet y las visitas al amanecer están sujetas a los cierres del parque. Ve en la temporada seca, de abril a octubre, para las vistas más despejadas.
@@ -36,7 +36,7 @@ El parque admite visitantes de un día desde medianoche hasta las 5pm, y hay que
 
 ## Lo que realmente verás
 
-El parque protege dos volcanes activos y el mar de arena entre ellos, un paisaje sin parangón en el resto de Java.
+El parque protege el Bromo, el Semeru y el mar de arena que rodea los volcanes de la caldera de Tengger, un paisaje sin parangón en el resto de Java.
 
 - **El cráter del Monte Bromo**: contémplalo desde lejos. El Bromo entró en erupción el 5 de noviembre de 2026 y, mientras siga vigente la zona de exclusión de 1 km alrededor del cráter, no pases de las señales de advertencia.
 - **El Mar de Arena (Segara Wedi)**: una llanura volcánica plana que los jeeps atraviesan, curiosamente lunar y gris.

@@ -89,14 +89,14 @@ faq:
       often sell out in advance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## What you're actually walking into
 
 OMSI is a five-floor science museum built into a converted industrial site on the Willamette's east bank, and it reads more like a working laboratory than a static exhibit hall. Expect hands-on stations over glass cases: a full-size chemistry lab where staff run live demos, a planetarium dome for sky shows, and rotating touring exhibits that change every few months.
 
-Parked in the river right outside is the USS Blueback, a real Cold War-era diesel submarine you can tour separately (extra ticket, timed entry). Between the labs, the planetarium, an OMNIMAX-style large-format theater, and the sub, this is easily a half-day stop, and families with kids under ten can lose an entire afternoon in the Turtle Cove and Science Playground areas alone.
+Parked in the river right outside is the USS Blueback, a real Cold War-era diesel submarine you can tour separately (extra ticket, timed entry). Between the labs, the planetarium, a large flat-screen theater, and the sub, this is easily a half-day stop, and families with kids under ten can lose an entire afternoon in the Turtle Cove and Science Playground areas alone.
 
 ## The layout, floor by floor
 

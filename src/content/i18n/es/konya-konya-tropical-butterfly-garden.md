@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: konya-konya-tropical-butterfly-garden
-srcHash: 'c26124f1b45c'
+srcHash: '29ec3d89a6a1'
 title: 'Jardín Tropical de Mariposas de Konya: Guía de Viaje (4,6★)'
 description: 'El Jardín Tropical de Mariposas de Konya (Konya Tropical Butterfly Garden, en Selçuklu, en el extremo norte de Konya) es un parque tropical de cúpula de cristal donde miles de mariposas vuelan libremente entre aire húmedo y una vegetación densa, junto a un museo de insectos. 4,6★ (30.634 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: El Jardín Tropical de Mariposas de Konya (en Selçuklu, en el extremo norte de Konya) es un parque tropical de cúpula de cristal donde miles de mariposas vuelan libremente entre aire húmedo y una vegetación densa, junto a un museo de insectos. Abre de martes a domingo de 9:00 a 17:00 y cierra los lunes. Prepárate para grandes aglomeraciones los fines de semana entre las 10:00 y las 17:00. Calcula entre 1,5 y 2 horas, y ve justo a la apertura en día de semana para la visita más tranquila.
@@ -49,7 +49,7 @@ El jardín cierra los lunes, así que no incluyas una visita en lunes en tu itin
 
 Los fines de semana hay mucha afluencia, con las mayores aglomeraciones entre las 10:00 y las 17:00, es decir, prácticamente toda la franja de apertura de un sábado o domingo. Si tu horario permite algo de flexibilidad, una visita en día de semana es mucho más cómoda, especialmente justo después de la apertura.
 
-Las mariposas están más activas —volando en lugar de descansar— cuando la cúpula está más caliente, normalmente al mediodía. Si quieres menos gente y mariposas activas a la vez, procura ir un día de semana alrededor del mediodía en lugar de a primera hora de la mañana.
+El mariposario se mantiene a 26°C constantes y con un 80% de humedad todo el año, así que no hay un momento del día más cálido que esperar. Si quieres menos gente, procura ir un día de semana.
 
 ## Cómo visitarlo como un local
 

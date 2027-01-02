@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: luxor-valley-of-the-kings
-srcHash: 'b59fe25acc32'
+srcHash: '3b6e1dd0948c'
 title: 'Valle de los Reyes: guía de viaje de Luxor (4.8★)'
-description: En la orilla occidental de Luxor, bajo la cumbre piramidal de al-Qurn, se abre el Valle de los Reyes, un uadi de piedra caliza donde se han hallado 63 tumbas, entre ellas la de Tutankamón. Abre a las 6am y la última entrada es a las 5pm en verano y a las 4pm en invierno. Con una valoración de 4.8★ (23,784 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: En la orilla occidental de Luxor, bajo la cumbre piramidal de al-Qurn, se abre el Valle de los Reyes, un uadi de piedra caliza donde se han hallado 63 tumbas, entre ellas la de Tutankamón. Abre a las 6am y la última entrada es a las 5pm en verano y a las 4pm en invierno. Suele haber más calma a partir de las 3pm entre semana y de las 2pm los fines de semana, mientras que las mañanas del fin de semana, de 7am a 12pm, son las de mayor afluencia.
+description: En la orilla occidental de Luxor, bajo la cumbre piramidal de al-Qurn, se abre el Valle de los Reyes, un uadi de piedra caliza donde se han hallado más de 60 tumbas, entre ellas la de Tutankamón. Abre a las 6am y la última entrada es a las 5pm en verano y a las 4pm en invierno. Con una valoración de 4.8★ (23,784 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
+quickAnswer: En la orilla occidental de Luxor, bajo la cumbre piramidal de al-Qurn, se abre el Valle de los Reyes, un uadi de piedra caliza donde se han hallado más de 60 tumbas, entre ellas la de Tutankamón. Abre a las 6am y la última entrada es a las 5pm en verano y a las 4pm en invierno. Suele haber más calma a partir de las 3pm entre semana y de las 2pm los fines de semana, mientras que las mañanas del fin de semana, de 7am a 12pm, son las de mayor afluencia.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Valle de los Reyes?
     a: Suele haber más calma a partir de las 3pm entre semana y de las 2pm los fines de semana. Evite las mañanas del fin de semana, de 7am a 12pm, que son las de mayor afluencia. En invierno y durante el Ramadán, la última entrada es a las 4pm, así que reserve tiempo suficiente para visitar las tumbas.
@@ -22,7 +22,7 @@ faq:
 
 Aquí no hay ni rastro de verde. Los campos de la orilla occidental terminan donde empieza el desierto, y la carretera asciende hacia un uadi árido de caliza pálida y quebradiza. Sobre él se alza al-Qurn, una pirámide natural de roca que probablemente fue uno de los motivos por los que los faraones del Imperio Nuevo eligieron este lugar para sus tumbas.
 
-El valle se divide en dos ramales, el oriental y el occidental, y alberga 63 tumbas y cámaras funerarias conocidas. La mayoría de los visitantes solo recorre el Valle Oriental. Las entradas, cada una identificada con un número KV, están talladas directamente en las paredes del acantilado, y entre ellas discurren senderos de grava compactada casi sin sombra.
+El valle se divide en dos ramales, el oriental y el occidental, y alberga más de 60 tumbas y cámaras funerarias conocidas. La mayoría de los visitantes solo recorre el Valle Oriental. Las entradas, cada una identificada con un número KV, están talladas directamente en las paredes del acantilado, y entre ellas discurren senderos de grava compactada casi sin sombra.
 
 ## El descenso a las tumbas
 

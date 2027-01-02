@@ -56,7 +56,7 @@ faq:
 aiGenerated: true
 draft: false
 galleryAddedOn: '2026-11-01'
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 A horse and rider in dark bronze stand at the centre of the cobbles. Behind them rises a town hall with stepped gables and a slim tower. That pairing of Jan Wellem and the Rathaus is the Marktplatz, and it has been Düsseldorf's civic front room for more than four centuries.
@@ -65,7 +65,7 @@ The square sits at the western edge of the Altstadt. The Rhine is a short block 
 
 ## The Rathaus and the Man on the Horse
 
-Start with the town hall. The oldest wing of the Rathaus went up in the early 1570s, a Renaissance building with an octagonal stair tower that still sets the tone for the whole square. Later wings were added over the centuries. Together they close off one side of the Marktplatz like a stage set.
+Start with the town hall. The oldest wing of the Rathaus went up in the early 1570s, a Renaissance building with an octagonal stair tower that still sets the tone for the whole square. Later wings were added over the centuries. Together they close off the west and north sides of the Marktplatz like a stage set.
 
 The statue in front is the real draw. It shows Johann Wilhelm II, Elector Palatine, known to everyone here as Jan Wellem. Gabriel de Grupello cast it in the early 18th century, and it is counted among the finest Baroque equestrian statues north of the Alps.
 

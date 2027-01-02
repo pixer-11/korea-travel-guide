@@ -53,14 +53,14 @@ faq:
     a: Guangxiao Temple is a 10-15 minute walk away, and the Chen Clan Ancestral Hall is a short taxi ride further west.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
 Most visitors to Guangzhou never make it here, which is exactly the point. Founded in 537 (with roots going back to 510), this is one of the city's oldest working temples, and it still functions as one, incense smoke curling past worshippers bowing at the main hall, not a museum piece behind glass.
 
-The centerpiece is the Flower Pagoda, a nine-story octagonal tower that actually has 17 internal levels once you count the mezzanines. Its tiered, flared eaves give it a blossoming, layered silhouette that's rare among Chinese pagodas, hence the name. You can't always climb it, so check at the entrance ticket booth when you arrive.
+The centerpiece is the Flower Pagoda, a nine-story octagonal tower that actually has 17 internal levels once you count the mezzanines. Its tiered, flared eaves give it a blossoming, layered silhouette that's rare among Chinese pagodas, and the name is put down to its colorful exterior. You can't always climb it, so check at the entrance ticket booth when you arrive.
 
 ## Getting there
 

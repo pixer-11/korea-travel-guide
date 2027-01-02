@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: wanaka-puzzling-world
-srcHash: '0da60d8d5325'
+srcHash: '35a6c40abada'
 title: 'Puzzling World: guía de viaje de Wanaka (4.5★)'
 description: A unos 2 km al este del centro de Wanaka, junto a la Wanaka-Luggate Highway, Puzzling World reúne rompecabezas e ilusiones ópticas. Con 4.5★ (6,135 reseñas), le contamos qué opinan los visitantes, cuál es el horario y algunos consejos prácticos.
 quickAnswer: A unos 2 km al este del centro de Wanaka, junto a la Wanaka-Luggate Highway, se encuentra Puzzling World, una atracción dedicada a los rompecabezas y las ilusiones ópticas. Cuenta con un laberinto exterior de dos niveles, una serie de salas de ilusiones ópticas y una cafetería con rompecabezas en todas las mesas. Abre a las 9am todos los días excepto el de Navidad, con última entrada a las 4:30pm. Conviene reservarle entre 2–3 horas, y es el plan más socorrido de Wanaka cuando el tiempo se estropea.
@@ -28,7 +28,7 @@ Esa torre anticipa el espíritu de todo lo que hay detrás. Puzzling World naci�
 
 El laberinto es el origen de todo el lugar. Se trata de un entramado de madera con cerca de 1.5 km de pasillos, cuyos muros superan la altura de una persona. Varios puentes elevados unen las distintas secciones, de modo que nunca se sabe con certeza si se avanza o si se está volviendo sobre los propios pasos.
 
-Salir no es el único objetivo. En cada esquina se alza una torre de un color distinto, y el desafío completo consiste en alcanzar las cuatro antes de dar con la salida. Existe una versión más sencilla en la que basta con llegar a las torres en cualquier orden. La mayoría de los visitantes pasa dentro entre 30 minutos y una hora.
+Llegar al final no es el único objetivo. En cada esquina se alza una torre de un color distinto, y el desafío completo consiste en alcanzar las cuatro antes de dar con el patio central, donde termina el laberinto. Existe una versión más sencilla en la que basta con llegar a las torres en cualquier orden. La mayoría de los visitantes pasa dentro entre 30 minutos y una hora.
 
 Si no consigue avanzar, busque las puertas de emergencia repartidas por el recorrido. Gracias a ellas, los niños cansados (y también los adultos) pueden abandonar el laberinto sin desandar todo el camino. Usarlas no tiene nada de vergonzoso. Muchos grupos acaban separándose mientras el más obstinado se queda dentro hasta terminar.
 

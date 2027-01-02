@@ -1,6 +1,6 @@
 ---
 title: 'Public Garden: Boston Travel Guide (4.8★)'
-description: The Public Garden in Boston's Back Bay/Beacon Hill area is the country's oldest public botanical garden, laid out in 1837 next to Boston Common, and it's busiest on weekends from 11am to 8pm. 4.8★ (19,193 reviews). What visitors say, hours, and tips.
+description: The Public Garden in Boston's Back Bay/Beacon Hill area is the country's oldest public botanical garden, established in 1837 next to Boston Common, and it's busiest on weekends from 11am to 8pm. 4.8★ (19,193 reviews). What visitors say, hours, and tips.
 country: United States
 region: Boston
 category: attraction
@@ -62,14 +62,7 @@ place:
 tags:
   - boston
   - park
-quickAnswer: >-
-  The Public Garden in Boston's Back Bay/Beacon Hill area is the country's
-  oldest public botanical garden, laid out in 1837 next to Boston Common, and
-  it's busiest on weekends from 11am to 8pm. Go on a weekday if you can, or aim
-  for early morning; the swan boats on the lagoon run seasonally and the George
-  Washington statue and Make Way for Ducklings bronzes are the two spots
-  everyone photographs. Budget 30 to 45 minutes for a walk-through, longer if
-  you queue for a swan boat ride.
+quickAnswer: The Public Garden in Boston's Back Bay/Beacon Hill area is the country's oldest public botanical garden, established in 1837 next to Boston Common, and it's busiest on weekends from 11am to 8pm. Go on a weekday if you can, or aim for early morning; the swan boats on the lagoon run seasonally and the George Washington statue and Make Way for Ducklings bronzes are the two spots everyone photographs. Budget 30 to 45 minutes for a walk-through, longer if you queue for a swan boat ride.
 faq:
   - q: How much time should I budget for the Public Garden?
     a: 30 to 45 minutes for a full walking loop, longer if you queue for a swan boat ride, which adds another 15 to 20 minutes including the wait.
@@ -83,9 +76,9 @@ faq:
     a: Yes, they sit directly adjacent across Charles Street and are typically visited together as one continuous walk.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
-Cross Charles Street from Boston Common and the ground changes under your feet. Boston Common is trampled grass and open lawn; the Public Garden, laid out in 1837 as the first public botanical garden in the United States, is curving gravel paths, cast-iron fencing and beds that are actually planted on a schedule, tulips in spring, cannas and salvia by midsummer.
+Cross Charles Street from Boston Common and the ground changes under your feet. Boston Common is trampled grass and open lawn; the Public Garden, established in 1837 as the first public botanical garden in the United States, is curving gravel paths, cast-iron fencing and beds that are actually planted on a schedule, tulips in spring, cannas and salvia by midsummer.
 
 The whole park is compact, about 24 acres, so you can walk every path in under an hour. Most people don't. They stall out at the lagoon, or the ducklings, or the shade near the Ether Monument, and that's really the point of the place.
 

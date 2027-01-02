@@ -1,6 +1,6 @@
 ---
 title: 'Xi''an Museum: Travel Guide (4.6★)'
-description: Xi'an Museum, on Youyi Xi Lu in the Beilin District near the South Gate of the old city wall, is a free, well-run museum covering 3,000+ years of Xi'an's history, anchored by the Tang-dynasty Jianfu Temple and its Little Wild Goose Pagoda in the same park. 4.6★ (210 reviews). What visitors say, hours, and tips.
+description: Xi'an Museum, on Youyi Xi Lu in the Beilin District near the South Gate of the old city wall, is a free, well-run museum covering 3,000+ years of Xi'an's history, sharing its park with the Little Wild Goose Pagoda, which survives from the Tang-dynasty Jianfu Temple. 4.6★ (210 reviews). What visitors say, hours, and tips.
 country: China
 region: Xi'an
 category: attraction
@@ -26,7 +26,7 @@ place:
 tags:
   - xi'an
   - museum
-quickAnswer: 'Xi''an Museum, on Youyi Xi Lu in the Beilin District near the South Gate of the old city wall, is a free, well-run museum covering 3,000+ years of Xi''an''s history, anchored by the Tang-dynasty Jianfu Temple and its Little Wild Goose Pagoda in the same park. Budget 2-2.5 hours: an hour or so in the galleries, then a slow walk through the surrounding gardens and pagoda grounds. Go on a weekday morning other than Tuesday, when the museum closes, to have the courtyards mostly to yourself before tour groups arrive.'
+quickAnswer: 'Xi''an Museum, on Youyi Xi Lu in the Beilin District near the South Gate of the old city wall, is a free, well-run museum covering 3,000+ years of Xi''an''s history, sharing its park with the Little Wild Goose Pagoda, which survives from the Tang-dynasty Jianfu Temple. Budget 2-2.5 hours: an hour or so in the galleries, then a slow walk through the surrounding gardens and pagoda grounds. Go on a weekday morning other than Tuesday, when the museum closes, to have the courtyards mostly to yourself before tour groups arrive.'
 faq:
   - q: How much does it cost to enter Xi'an Museum?
     a: Entry is typically free, as with most Chinese state museums, but you'll usually need to book a timed slot in advance online and bring your passport for registration at the entrance. Confirm the current booking process before you go, as it can change.

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hamburg-fischmarkt
-srcHash: '58dfa8bc49c7'
+srcHash: 'bbbaa7e0f034'
 title: 'Fischmarkt de Hamburgo: guía de viaje (4.5★)'
 description: 'El Fischmarkt, a orillas del río en Altona-St. Pauli (Hamburgo), solo abre los domingos por la mañana: de 5:00 a 9:30 entre abril y octubre y de 7:00 a 9:30 entre noviembre y marzo. Con 4.5★ (2,542 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.'
 quickAnswer: El Fischmarkt de Hamburgo, a orillas del río en Altona-St. Pauli, solo abre los domingos por la mañana. De abril a octubre empieza a las 5:00 y de noviembre a marzo, a las 7:00; siempre termina a las 9:30. En verano conviene llegar antes de las 7:00 y en invierno, a la hora de apertura. Así le dará tiempo a comerse un bocadillo de pescado, recorrer los puestos y ver por dentro la nave de subastas de ladrillo, y luego podrá pasear junto al Elba antes de que los vendedores recojan.
@@ -20,7 +20,7 @@ faq:
 
 ## Domingo, antes de que despierte la ciudad
 
-Un domingo de verano, a las 5 de la madrugada los adoquines al pie de la ladera del Elba ya están llenos de gente. En el muelle conviven dos públicos: quienes empiezan el domingo y quienes aún apuran la noche del sábado, que pasaron en la Reeperbahn, unas calles más arriba. Hamburgo celebra aquí un mercado dominical desde 1703. Ese pasado explica el madrugón, pues antiguamente el mercado tenía que terminar antes de la misa.
+Un domingo de verano, a las 5 de la madrugada los adoquines al pie de la ladera del Elba ya están llenos de gente. En el muelle conviven dos públicos: quienes empiezan el domingo y quienes aún apuran la noche del sábado, que pasaron en la Reeperbahn, unas calles más arriba. El comercio dominical aquí se remonta a 1703, cuando esto era Altona, una ciudad independiente que competía con Hamburgo. Ese pasado explica el madrugón, pues antiguamente el mercado tenía que terminar antes de la misa.
 
 Los puestos se alinean junto al río en Fischmarkt 2, justo en el límite entre Altona y St. Pauli. El pescado es solo una parte de la oferta, ya que también se venden plantas en maceta, fruta, queso, embutidos y todo tipo de cachivaches para el hogar. Al fondo, los portacontenedores se deslizan por el Elba.
 

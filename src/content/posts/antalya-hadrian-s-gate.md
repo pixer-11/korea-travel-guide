@@ -65,13 +65,13 @@ faq:
     a: Kaleiçi's old harbor, Hıdırlık Tower and the clock tower (Saat Kulesi) are all within easy walking distance. The Antalya Archaeological Museum is closed until its new building opens, which is planned for 2027.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
-You come around the corner from the tram stop and suddenly the traffic noise of Atatürk Caddesi falls away behind three deep marble arches. Hadrian's Gate (Üçkapılar, "the three doors," to locals) was raised around 130 AD to mark Emperor Hadrian's visit to Attaleia, and it's one of the few Roman monuments anywhere still standing at its original street level rather than excavated below it.
+You come around the corner from the tram stop and suddenly the traffic noise of Atatürk Caddesi falls away behind three deep marble arches. Hadrian's Gate (Üçkapılar, "the three doors," to locals) was raised around 130 AD to mark Emperor Hadrian's visit to Attaleia. The original Roman walkway still lies under the main arch, and you can see it through clear perspex flooring.
 
-Look down and you'll notice the grooves worn into the paving stones by centuries of cart wheels and sandals. Look up and the fluted columns and carved niches, where statues of the imperial family once stood, are still legible despite nearly two thousand years of weather and earthquakes.
+Look down and you'll notice the grooves worn into the paving stones by centuries of cart wheels and sandals. Look up and the columns and carved rosettes are still legible despite nearly two thousand years of weather and earthquakes. The upper story, believed to have held statues of the emperor and his family, is gone.
 
 It's a small site. You're not walking through ruins for an hour, but it's the literal threshold into Kaleiçi, Antalya's old walled quarter, and that context is what makes it worth the stop rather than a glance from a taxi window.
 
@@ -83,7 +83,7 @@ Taxis and ride-hailing apps also drop right at the junction. There's no admissio
 
 ## What to see
 
-The three arches are the headline: the central one was for wheeled traffic, the two flanking arches for pedestrians. Flanking the gate are two round towers (one Hellenistic, one later Ottoman-era) a visible layering of the city's history in a single sightline. Once you pass through, you're inside Kaleiçi proper: narrow cobbled lanes lined with restored Ottoman houses, now boutique hotels, carpet shops, and tea gardens.
+The three arches are the headline: the central one was for wheeled traffic, the two flanking arches for pedestrians. Flanking the gate are two towers. The southern one is Roman; the northern one is Roman below, with an upper part rebuilt under the Seljuks in the 13th century. Together they layer the city's history in a single sightline. Once you pass through, you're inside Kaleiçi proper: narrow cobbled lanes lined with restored Ottoman houses, now boutique hotels, carpet shops, and tea gardens.
 
 A short walk downhill takes you to the old harbor, and Hıdırlık Tower and the clock tower (Saat Kulesi) are both within easy walking distance if you want to extend the visit into a longer old-town loop.
 

@@ -85,11 +85,11 @@ faq:
     a: The Autry Museum of the American West, the Griffith Park merry-go-round, and trailheads toward Griffith Observatory and Mount Hollywood are all within a short walk or drive.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
-You come around a bend on the park road and suddenly there's a row of concrete caves cut into the hillside, bars still bolted into some of the openings, moss furring the shadows inside. This is what's left of the original Los Angeles Zoo, which operated here from 1912 until 1966, when the animals were relocated to the current LA Zoo a couple of miles north.
+You come around a bend on the park road and suddenly there's a row of concrete caves cut into the hillside, bars still bolted into some of the openings, moss furring the shadows inside. This is what's left of the Griffith Park Zoo, the city's zoo from 1912 until 1966, when the animals were relocated to the current LA Zoo a couple of miles north.
 
 Instead of bulldozing the old grottoes, the city left them standing, and Griffith Park quietly absorbed them into its trail network. What you get now is a genuinely strange, semi-wild ruin (part abandoned zoo, part community park), where kids scramble over bear dens and picnic tables sit twenty feet from what was once a lion enclosure.
 

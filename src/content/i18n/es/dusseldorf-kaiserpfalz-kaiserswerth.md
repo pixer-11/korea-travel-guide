@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dusseldorf-kaiserpfalz-kaiserswerth
-srcHash: '669439e8cc36'
+srcHash: '6b1223f1da52'
 title: 'Kaiserpfalz Kaiserswerth: guía de viaje de Düsseldorf (4.6★)'
 description: En el barrio de Kaiserswerth, al norte de Düsseldorf, se alzan a orillas del Rin las ruinas de la Kaiserpfalz, un palacio imperial del siglo XII situado a una media hora del centro en el Stadtbahn U79. Con una valoración de 4.6★ (3,493 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
 quickAnswer: A orillas del Rin, en el barrio de Kaiserswerth, al norte de Düsseldorf, se conservan las ruinas de la Kaiserpfalz, un palacio imperial del siglo XII. Desde el centro se llega en una media hora con el Stadtbahn U79. Abre todos los días de 10am a 6pm desde el Viernes Santo hasta el 31 de octubre y cierra en invierno. Para recorrer solo las ruinas basta con una hora; si además quiere ver el casco antiguo de Kaiserswerth y pasear por la ribera, cuente con media jornada.
@@ -26,7 +26,7 @@ No queda tejado, ni tampoco se ha reconstruido ninguna sala. Lo que se conserva 
 
 ## Nueve siglos en una sola ruina
 
-La historia del lugar está en su propio nombre. En alemán antiguo, un «Werth» era una isla fluvial, y así empezó Kaiserswerth. San Suitberto fundó aquí un monasterio hacia el año 700, antes de que el Rin cambiara de curso y la isla quedara unida a la orilla oriental.
+La historia del lugar está en su propio nombre. En alemán antiguo, un «Werth» era una isla fluvial, y así empezó Kaiserswerth. San Suitberto fundó aquí un monasterio hacia el año 700, y el lugar siguió siendo una isla hasta un asedio en 1215, cuando se desecó el brazo lateral del Rin.
 
 En 1062 la isla fue escenario de un célebre secuestro. Con engaños, el arzobispo Annón II de Colonia hizo subir a una barca al joven rey Enrique IV y se lo llevó, con lo que se hizo con el control del imperio. Los historiadores conocen el episodio como el golpe de Kaiserswerth.
 

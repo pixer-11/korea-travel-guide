@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dalanzadgad-ongi-monastery
-srcHash: '702f19dc76c2'
+srcHash: '9707a8b25120'
 title: 'Monasterio de Ongi: guía de viaje desde Dalanzadgad (4.2★)'
 description: 'A orillas del río Ongi, en el distrito de Saikhan-Ovoo (provincia de Dundgovi), el monasterio de Ongi es una parada habitual para pernoctar en las rutas por el Gobi con origen o destino en Dalanzadgad. 4.2★ (113 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A orillas del río Ongi, en el distrito de Saikhan-Ovoo (provincia de Dundgovi), el monasterio de Ongi es una parada habitual para pasar la noche en las rutas por el Gobi que van a Dalanzadgad o vuelven de allí. Lo que atrae a los viajeros son las ruinas de un complejo monástico del siglo XVII, arrasado en 1939, y el pequeño templo que se reconstruyó a su lado. El templo abre todos los días de 9am–5pm. Conviene dedicarle entre una y dos horas, o algo más si duerme en alguno de los campamentos de gers cercanos para disfrutar de la luz del atardecer.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuánto tiempo hay que dedicar al monasterio de Ongi?
     a: Calcule entre una y dos horas para recorrer las ruinas de ambas orillas, el templo reconstruido y el pequeño museo. Muchos viajeros pasan la noche en algún campamento de gers cercano para contemplar las ruinas con la luz de la mañana o del atardecer.
   - q: ¿Qué le ocurrió al monasterio de Ongi?
-    a: Se fundó en el siglo XVII como dos monasterios enfrentados a ambos lados del río Ongi y llegó a ser uno de los mayores centros budistas de Mongolia. Fue destruido en 1939, en plena época de las purgas comunistas. Después de 1990 regresaron algunos monjes, que levantaron un pequeño templo entre las ruinas.
+    a: Se fundó en el siglo XVII y creció hasta formar dos monasterios enfrentados a ambos lados del río Ongi; el del norte se añadió en el siglo XVIII. Llegó a ser uno de los mayores centros budistas de Mongolia. Fue destruido en 1939, en plena época de las purgas comunistas. Después de 1990 regresaron algunos monjes, que levantaron un pequeño templo entre las ruinas.
   - q: ¿Hay que respetar alguna norma de comportamiento?
     a: Sí. Rodee el templo, las estupas y los montículos de piedras ovoo siempre en el sentido de las agujas del reloj. Descúbrase la cabeza en el interior, no dirija los pies hacia el altar ni hacia los monjes y pida permiso antes de hacer fotos dentro del templo.
 ---

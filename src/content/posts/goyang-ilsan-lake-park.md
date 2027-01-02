@@ -61,7 +61,7 @@ You come out of the subway, cross a wide boulevard lined with apartment towers, 
 
 ## Why go
 
-At about 255 acres, this is one of the largest artificial lake parks in South Korea, built between 1992 and 1995 as the green anchor of the new Ilsan district. It's less a single attraction than a whole landscape: a 4.7-kilometer cycle loop and 9.1 kilometers of walking paths, a rose garden and a reed marsh boardwalk, open lawns dotted with modern sculptures, a small zoo, and a large musical fountain that runs evening shows from April to October.
+At about 255 acres, this is one of the largest artificial lake parks in South Korea, built between 1993 and 1995 as the green anchor of the new Ilsan district. It's less a single attraction than a whole landscape: a 4.7-kilometer cycle loop and 9.1 kilometers of walking paths, a rose garden and a reed marsh boardwalk, open lawns dotted with modern sculptures, a small zoo, and a large musical fountain that runs evening shows from April to October.
 
 Families come for the playgrounds, photographers come for the willow trees trailing into the water, and in spring and autumn the whole park becomes a stage for flower festivals that draw crowds from across Gyeonggi-do.
 

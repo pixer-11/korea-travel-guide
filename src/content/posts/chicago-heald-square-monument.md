@@ -46,7 +46,7 @@ faq:
   - q: How long should I spend there?
     a: 15 to 20 minutes covers the front, the Washington letter on the rear of the pedestal and a few photos. Pair it with the Riverwalk or the Chicago Architecture Center for a longer outing.
   - q: Who does the statue show?
-    a: George Washington with Robert Morris and Haym Salomon, two of the main financiers of the American Revolution. Lorado Taft designed it, Leonard Crunelle finished it, and it was dedicated in 1941.
+    a: George Washington with Robert Morris and Haym Salomon, two of the main financiers of the American Revolution. Lorado Taft designed it, his associates Leonard Crunelle, Nellie Walker and Fred Torrey finished it, and it was dedicated in 1941.
   - q: What else is nearby?
     a: The Chicago Riverwalk is directly below. The Chicago Architecture Center, the Wrigley Building, the Michigan Avenue Bridge and 35 East Wacker are all within a few blocks.
 aiGenerated: true
@@ -64,7 +64,7 @@ Most people crossing the bridge on their way to Michigan Avenue walk straight pa
 
 Washington's companions are Robert Morris and Haym Salomon. Morris was a Philadelphia merchant, signed the Declaration of Independence and became Superintendent of Finance. Salomon was a Polish-born Jewish broker who raised money for the Continental cause and died poor soon after the war.
 
-Lorado Taft, Chicago's best-known sculptor of his day, designed the group. He died in 1936 with the work unfinished. His associate Leonard Crunelle completed it, and it was dedicated in December 1941, the 150th anniversary of the Bill of Rights.
+Lorado Taft, Chicago's best-known sculptor of his day, designed the group. He died in 1936 with the work unfinished. His associates Leonard Crunelle, Nellie Walker and Fred Torrey completed it, and it was dedicated in December 1941, the 150th anniversary of the Bill of Rights.
 
 The square has its own name for a reason. It honours Captain Nathan Heald, who commanded Fort Dearborn in 1812. The fort stood about a block east, near Michigan Avenue and Wacker, so this is one of the oldest patches of the city.
 

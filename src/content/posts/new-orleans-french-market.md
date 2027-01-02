@@ -61,11 +61,11 @@ faq:
     a: 45–90 minutes covers a solid walk-through of both the craft/flea stalls and the food vendors; add extra time if you plan to sit down for beignets at Café du Monde.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 ## Why the French Market still matters
 
-Walk down N Peters St with the Mississippi levee at your back and you're tracing one of the oldest continuously operating public market sites in the United States. Vendors have sold goods on this stretch since the late 1700s, when it started as a Native American trading post before becoming a produce and meat market for the French and Spanish colonial city.
+Walk down N Peters St with the Mississippi levee at your back and you're tracing one of the oldest continuously operating public market sites in the United States. It started as a Native American trading post before the Europeans arrived, and part of the space has been a market since 1791, in the colonial period.
 
 What you find today isn't a museum piece, though. It's a working market: corrugated-roof pavilions strung along six blocks, humid with the smell of hot pepper sauce, roasting pecans, and river air, echoing with vendors calling out prices on hand-painted alligator heads and fleur-de-lis magnets.
 

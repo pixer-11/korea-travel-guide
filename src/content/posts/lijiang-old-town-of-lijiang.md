@@ -75,14 +75,14 @@ faq:
       popular full-day trip further out.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-13'
+updatedDate: '2027-01-02'
 ---
 
 You feel the change in surface before you see anything else. Asphalt gives way to smooth, uneven cobblestones, and suddenly the traffic noise is gone, replaced by running water. Lijiang's Old Town does that to you immediately, a UNESCO World Heritage core of Naxi timber houses, arched stone bridges and canals fed by meltwater from the Jade Dragon Snow Mountain.
 
 ## Why the Old Town still matters
 
-This isn't a reconstruction. The layout dates back roughly 800 years, built without city walls because the ruling Mu family, according to local lore, feared a walled-in "Mu" character would look like a trapped prisoner. What survives is a working grid of canals engineered so every household had clean water flowing past its door, a rare piece of pre-modern urban planning still fully intact.
+Many of the old houses had to be rebuilt after an earthquake in February 1996, the year before UNESCO listed the town. The layout dates back roughly 800 years, built without city walls because the ruling Mu family, according to local lore, feared a walled-in "Mu" character would look like a trapped prisoner. What survives is a working grid of canals engineered so every household had clean water flowing past its door, a rare piece of pre-modern urban planning still fully intact.
 
 ## Getting there and getting oriented
 

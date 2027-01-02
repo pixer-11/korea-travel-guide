@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: portland-omsi
-srcHash: '350fb67376f1'
+srcHash: '4245e418ae93'
 title: 'OMSI: Guía de viaje de Portland (4.5★)'
 description: 'El OMSI (Oregon Museum of Science and Industry) se encuentra en la orilla este del río Willamette, en el 1945 SE Water Ave, en el Central Eastside de Portland, cerca de la estación OMSI/SE Water MAX. 4.5★ (10.754 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El OMSI (Oregon Museum of Science and Industry) se encuentra en la orilla este del río Willamette, en el 1945 SE Water Ave, en el Central Eastside de Portland, cerca de la estación OMSI/SE Water MAX. Abre todos los días y ofrece un submarino amarrado, un planetario, laboratorios de ciencia y exposiciones temporales; los sábados el horario se extiende de 9:30 a 19:00. Si quiere evitar las aglomeraciones, lo mejor es visitar el museo un sábado en la última hora antes del cierre, de 18:00 a 19:00, ya que los fines de semana la franja de mayor afluencia va de 11:00 a 18:00.
@@ -24,7 +24,7 @@ faq:
 
 El OMSI es un museo de ciencias de cinco plantas instalado en un antiguo complejo industrial junto a la orilla este del Willamette, y su ambiente recuerda más a un laboratorio en funcionamiento que a una sala de exposiciones estática. En lugar de vitrinas, predominan las estaciones interactivas: un laboratorio de química a tamaño real donde el personal realiza demostraciones en vivo, una cúpula de planetario para espectáculos del cielo nocturno y exposiciones itinerantes que cambian cada pocos meses.
 
-Justo en el río, frente al museo, está amarrado el USS Blueback, un auténtico submarino diésel de la era de la Guerra Fría que se puede recorrer por separado (con entrada adicional y horario asignado). Entre los laboratorios, el planetario, una sala de proyección de gran formato tipo OMNIMAX y el submarino, la visita fácilmente ocupa medio día; las familias con niños menores de diez años pueden pasarse una tarde entera solo en las zonas de Turtle Cove y el Science Playground.
+Justo en el río, frente al museo, está amarrado el USS Blueback, un auténtico submarino diésel de la era de la Guerra Fría que se puede recorrer por separado (con entrada adicional y horario asignado). Entre los laboratorios, el planetario, una sala de cine con una gran pantalla plana y el submarino, la visita fácilmente ocupa medio día; las familias con niños menores de diez años pueden pasarse una tarde entera solo en las zonas de Turtle Cove y el Science Playground.
 
 ## La distribución, planta por planta
 

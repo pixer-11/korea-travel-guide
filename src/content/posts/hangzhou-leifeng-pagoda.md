@@ -50,36 +50,21 @@ place:
 tags:
   - hangzhou
   - top attraction
-quickAnswer: 'Leifeng Pagoda sits on Sunset Hill at the southern edge of West Lake, at 15 Nan Shan Lu — the golden five-story tower you see gleaming across the water in every classic Hangzhou postcard. Budget 1.5–2 hours: ride the escalator up through the excavated ruins of the original 975 AD foundation, then climb the modern tower for a panorama over West Lake. Go between 8am and 10am to avoid tour groups; from 3pm to about 6pm the pagoda is at its busiest.'
+quickAnswer: 'Leifeng Pagoda sits on Sunset Hill at the southern edge of West Lake, at 15 Nan Shan Lu — the golden five-story tower you see gleaming across the water in every classic Hangzhou postcard. Budget 1.5–2 hours: ride the escalator up to the base, look at the excavated ruins of the original 975 AD pagoda, then take the elevator up the modern tower for a panorama over West Lake. Go between 8am and 10am to avoid tour groups; from 3pm to about 6pm the pagoda is at its busiest.'
 faq:
   - q: How do I get to Leifeng Pagoda without a car?
-    a: >-
-      Walk along the West Lake southern shore path from Su Causeway or Jingci
-      Temple (about 20–25 minutes), or take bus routes like Y2 or K4 to the
-      nearby stop. There's no direct metro station at the entrance.
+    a: Walk along the West Lake southern shore path from Su Causeway or Jingci Temple (about 20–25 minutes), or take bus routes like Y2 or K4 to the nearby stop. There's no direct metro station at the entrance.
   - q: How long should I spend there?
-    a: >-
-      Plan on 1.5 to 2 hours to see the excavated ruins chamber at the base,
-      ride up through the relief-carved floors, and take in the top-floor view
-      over West Lake.
+    a: Plan on 1.5 to 2 hours to see the excavated ruins chamber at the base, ride up through the relief-carved floors, and take in the top-floor view over West Lake.
   - q: When is the best time to visit to avoid crowds?
-    a: >-
-      Go early morning right after opening or on a weekday afternoon. It's
-      already less crowded than West Lake's other major sights, so these windows
-      make it feel almost quiet.
+    a: Go early morning right after opening. It's already less crowded than West Lake's other major sights, so that window makes it feel almost quiet.
   - q: What's the story behind the pagoda?
-    a: >-
-      Built in 975 AD, it collapsed in 1924 after locals chipped away its base
-      bricks for good luck, and was rebuilt in 2002 over the original
-      foundation. It's central to the White Snake legend, in which a snake
-      spirit is trapped beneath the tower.
+    a: Built in 975 AD, it collapsed in 1924 after locals chipped away its base bricks for good luck, and was rebuilt in 2002 over the original foundation. It's central to the White Snake legend, in which a snake spirit is trapped beneath the tower.
   - q: What else is nearby?
-    a: >-
-      Jingci Temple and Hupao Spring are both within easy walking distance, and
-      the Su Causeway across West Lake makes a natural next stop.
+    a: Jingci Temple and Hupao Spring are both within easy walking distance, and the Su Causeway across West Lake makes a natural next stop.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -90,7 +75,7 @@ That collapse became folded into the legend of the White Snake, one of China's g
 
 ## What to see
 
-You enter at ground level into a dim, climate-controlled chamber built around the crumbled brick core of the 10th-century tower: worn, uneven, roped off but lit well enough to make out individual bricks laid a millennium ago. Glass panels let you look straight down into the foundation pit. From there, escalators carry you up through the new structure's eight modern floors (the copper exterior mimics the original five-story silhouette but the interior is subdivided further), each level lined with carved reliefs and painted panels retelling the White Snake legend in sequence, worth slowing down for even if you can't read the captions.
+You enter at ground level into a dim, climate-controlled chamber built around the crumbled brick core of the 10th-century tower: worn, uneven, roped off but lit well enough to make out individual bricks laid a millennium ago. Glass panels let you look straight down into the foundation pit. From there, elevators carry you up through the new structure's eight modern floors (the copper exterior mimics the original five-story silhouette but the interior is subdivided further), each level lined with carved reliefs and painted panels retelling the White Snake legend in sequence, worth slowing down for even if you can't read the captions.
 
 The payoff is the top-floor viewing deck, where the railings frame a wide, uninterrupted view over West Lake, the humped shape of Su Causeway cutting across the water, and on clear days, the hills of Hangzhou rolling out behind you.
 
@@ -108,4 +93,4 @@ Set aside about 1.5 to 2 hours, more if you want to linger over the relief carvi
 
 Buy your ticket at the gate or through a Chinese ticketing app (Meituan or Ctrip both list it), cash and mobile payment via Alipay or WeChat Pay are both accepted, and card machines are less reliable, so don't count on a foreign card working smoothly. There's no need to book far ahead; queues are short enough that walking up on the day works fine outside major holidays.
 
-Wear shoes with grip. The escalators inside are steep and the ruins chamber floor is uneven stone. The mistake most first-time visitors make is treating this as a quick photo-op from outside and skipping the interior entirely; the excavated foundation and the legend murals are the actual substance of the visit, not the exterior shell. If you want the view without the crowds, climb to the top deck in the morning; the light over the lake is softest in the late afternoon, but that is also when most people are up there.
+Wear shoes with grip. The escalators up to the base are steep and the ruins chamber floor is uneven stone. The mistake most first-time visitors make is treating this as a quick photo-op from outside and skipping the interior entirely; the excavated foundation and the legend murals are the actual substance of the visit, not the exterior shell. If you want the view without the crowds, climb to the top deck in the morning; the light over the lake is softest in the late afternoon, but that is also when most people are up there.

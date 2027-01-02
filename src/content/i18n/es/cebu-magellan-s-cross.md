@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: cebu-magellan-s-cross
-srcHash: 'f226a5a7bbe5'
+srcHash: 'cf62bcf9eae4'
 title: 'La Cruz de Magallanes: guía de viaje de Cebú (4.4★)'
-description: 'La Cruz de Magallanes se encuentra en su pequeño kiosco octagonal en la calle Magallanes, en el centro de Cebú, abierto todos los días de 8am a 6pm, con entrada libre. 4.4★ (12,382 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La Cruz de Magallanes se encuentra en su pequeño kiosco octagonal en la calle Magallanes, en el centro de Cebú, abierto todos los días de 8am a 6pm, con entrada libre para pasar y verla. Conviene ir justo a la apertura —entre semana, de 8 a 9am, es cuando hay menos gente— y aprovechar para combinar la visita con la cercana Basílica del Santo Niño y el Ayuntamiento de Cebú, todo a menos de 20 minutos caminando. Las tardes de fin de semana después de las 2pm son las más concurridas, así que conviene evitar ese horario si se busca tranquilidad.
+description: 'La Cruz de Magallanes se encuentra en su pequeño kiosco octagonal en la calle Magallanes, en el centro de Cebú, abierto todos los días de 8am a 6pm, y se puede ver gratis. 4.4★ (12,382 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: La Cruz de Magallanes se encuentra en su pequeño kiosco octagonal en la calle Magallanes, en el centro de Cebú, abierto todos los días de 8am a 6pm, y se puede ver gratis. Las grietas del terremoto de 2025 cerraron el kiosco al público general, así que quizá tenga que mirar desde fuera. Conviene ir justo a la apertura —entre semana, de 8 a 9am, es cuando hay menos gente— y aprovechar para combinar la visita con la cercana Basílica del Santo Niño y el Ayuntamiento de Cebú, todo a menos de 20 minutos caminando. Las tardes de fin de semana después de las 2pm son las más concurridas, así que conviene evitar ese horario si se busca tranquilidad.
 faq:
   - q: ¿Hay que pagar entrada para ver la Cruz de Magallanes?
     a: No, ver la cruz dentro del kiosco es gratis. Solo se paga una pequeña cantidad, negociable, si se decide comprar una vela votiva a los vendedores cercanos.
@@ -26,7 +26,7 @@ La cruz que puede verse hoy no es la original. Se trata de una réplica de mader
 
 ## Qué se puede ver
 
-Se entra en un kiosco octagonal de lados abiertos, con un mural en el techo que representa el bautismo del rajá Humabon y su familia y el momento en que se plantó la cruz. La gran cruz de madera se alza sobre un pedestal rodeado por una verja baja, junto al cual suele arder un grupo de velas.
+El kiosco es octagonal y de lados abiertos, con un mural en el techo que representa el bautismo del rajá Humabon y su familia y el momento en que se plantó la cruz. La gran cruz de madera se alza sobre un pedestal rodeado por una verja baja, junto al cual suele arder un grupo de velas.
 
 En las inmediaciones, varios vendedores ofrecen velas de distintos colores que se estrechan hacia la punta. Se dice que cada color representa una intención o plegaria diferente, como el amor, la salud o la suerte. Es común ver a los lugareños encenderlas y musitar oraciones en voz baja, incluso en medio del bullicio turístico.
 
@@ -44,7 +44,7 @@ El estacionamiento escasea justo en el sitio, por lo que resulta más práctico 
 
 ## Cuándo ir
 
-El kiosco abre todos los días de 8am a 6pm, sin cierre al mediodía. Entre semana, de 8 a 9am, es el tramo más tranquilo: el mural y la cruz pueden disfrutarse casi en soledad.
+El horario es de 8am a 6pm todos los días, sin cierre al mediodía. Después de que el terremoto de Cebú de 2025 agrietara el kiosco, quedó cerrado al público general. Si sigue cerrado cuando llegue, puede mirar y rezar desde fuera. Entre semana, de 8 a 9am, es el tramo más tranquilo: el mural y la cruz pueden disfrutarse casi en soledad.
 
 Los fines de semana hay bastante gente durante todo el día, pero la afluencia realmente se dispara entre las 2pm y las 6pm, cuando llegan los grupos turísticos y las familias después del almuerzo. Si la visita solo puede hacerse en fin de semana, conviene ir por la mañana.
 

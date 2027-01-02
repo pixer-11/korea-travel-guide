@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: toronto-pocket-planet-canada
-srcHash: '2201d06c7968'
+srcHash: '18409c981439'
 title: 'Pocket Planet Canada: guía de viaje de Toronto (4.9★)'
 description: Pocket Planet Canada, antes Little Canada, muestra todo el país en miniatura y en movimiento, dos plantas por debajo del cruce de Yonge con Dundas, en el centro de Toronto. Con 4.9★ (4,024 reseñas), aquí encontrará las opiniones de los visitantes, los horarios y algunos consejos prácticos.
 quickAnswer: Pocket Planet Canada, antes Little Canada, es un mundo en miniatura bajo techo en 10 Dundas St E, en el centro de Toronto. Sus ocho zonas van de las cataratas del Niágara al Norte, con trenes en marcha y una luz que pasa del día a la noche. Abre todos los días a las 10am y cierra a las 6pm de domingo a miércoles y a las 9pm de jueves a sábado. Calcule unas dos horas. Los fines de semana, la franja de 12pm a 6pm suele ser la más concurrida.
@@ -26,7 +26,7 @@ Ahí abajo nada se está quieto. Los trenes circulan, los coches se mueven solos
 
 Son ocho zonas y con ellas se recorre el país de costa a costa:
 
-- **Little Toronto**: su Torre CN mide 3.7 m (12 pies) de alto.
+- **Little Toronto**: tiene su propia maqueta a escala de la Torre CN.
 - **Little Niagara** y **Little Golden Horseshoe**: las cataratas y las ciudades que rodean el extremo oeste del lago Ontario.
 - **Little Ottawa** y **Petit Québec**: la capital y su vecina francófona.
 - **Little East Coast, Little West Coast y Little North**: los bordes del mapa.

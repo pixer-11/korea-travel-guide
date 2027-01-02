@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taichung-taichung-second-market
-srcHash: '90ec6b706db8'
+srcHash: '2c7f94e799d6'
 title: 'Mercado Segundo de Taichung: Guía de viaje (4.2★)'
 description: 'El Mercado Segundo de Taichung es un mercado cubierto centenario en el Distrito Central, repleto de puestos de fideos, vendedores de albóndigas y tiendas de productos secos. 4.2★ (22.187 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Mercado Segundo de Taichung es un mercado cubierto centenario en el Distrito Central, repleto de puestos de fideos, vendedores de albóndigas y tiendas de productos secos. Abre todos los días excepto los lunes, de 7:30 a 15:30 h. Conviene ir justo a la apertura entre semana para evitar las aglomeraciones, ya que los fines de semana, de 9:00 a 15:00 h, el lugar se llena de verdad. Calcule una hora de visita, vaya con hambre y lleve algo de efectivo en billetes pequeños.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué visitarlo
 
-El Mercado Segundo no es un espectáculo pulido de mercado nocturno: es donde Taichung realmente desayuna y almuerza. Construido durante la época colonial japonesa, el mercado sigue funcionando en el mismo pabellón cubierto de planta octogonal, con estrechos pasillos que se extienden desde un núcleo central bordeado de carniceros, verduleros y puestos de productos secos.
+El Mercado Segundo no es un espectáculo pulido de mercado nocturno: es donde Taichung realmente desayuna y almuerza. Construido durante la época colonial japonesa, el mercado sigue ocupando su antiguo edificio de ladrillo: de una torre hexagonal de dos plantas situada en el centro parten tres alas bordeadas de carniceros, verduleros y puestos de productos secos.
 
 Aquí se viene por los puestos de comida escondidos entre los vendedores de verduras, no para hacer fotos. Es un lugar concurrido y bien valorado por una razón: transmite la energía densa y auténtica de un mercado de trabajo, no la de una parada turística cuidadosamente diseñada.
 

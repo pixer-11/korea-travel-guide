@@ -61,7 +61,7 @@ faq:
     a: The National Transport and Toy Museum is further along the same highway, next to Wanaka Airport. Back in town you have the Lake Wānaka lakefront, That Wanaka Tree and the Roys Peak track (closed for lambing in spring, 1 October to 10 November).
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## A tower that looks like it's falling
@@ -74,7 +74,7 @@ That tower sets the tone for everything behind it. Puzzling World started in 197
 
 The maze is the original reason the place exists. It's a timber labyrinth with roughly 1.5 km of passages and wooden walls taller than your head. Overhead bridges connect the sections, so you're never sure if you're going forward or doubling back over your own route.
 
-The goal isn't just to get out. A coloured tower stands in each corner, and the full challenge is to reach all four before finding the exit. There's an easier version that only asks for the towers in any order. Most people spend somewhere between 30 minutes and an hour inside.
+The goal isn't just to reach the end. A coloured tower stands in each corner, and the full challenge is to reach all four before finding the middle courtyard, where the maze ends. There's an easier version that only asks for the towers in any order. Most people spend somewhere between 30 minutes and an hour inside.
 
 If you're getting nowhere, look for the emergency exit doors along the route. They let tired children (and adults) slip out without walking all the way back. There's no shame in using them. Plenty of groups split up, with one stubborn person staying in to finish.
 

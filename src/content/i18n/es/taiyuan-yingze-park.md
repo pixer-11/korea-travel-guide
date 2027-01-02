@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: taiyuan-yingze-park
-srcHash: 'e27ee9c92fb1'
+srcHash: 'abe3c09f6787'
 title: 'Parque Yingze: Guía de viaje de Taiyuan'
-description: El parque Yingze se encuentra en Yingze Da Jie, en el distrito de Yingze, Taiyuan, a poca distancia en taxi o autobús al oeste del centro de la ciudad.
-quickAnswer: El parque Yingze se encuentra en Yingze Da Jie, en el distrito de Yingze, Taiyuan, a poca distancia en taxi o autobús al oeste del centro de la ciudad. Se trata de un gran parque público construido alrededor de un lago, más popular entre los habitantes locales para sus paseos matutinos que como parada en los circuitos turísticos. Los fines de semana, venga entre las 9:00 y las 11:00, ya que la mayor afluencia se concentra de 14:00 a 20:00.
+description: El parque Yingze se encuentra en Yingze Da Jie, en el distrito de Yingze, en pleno centro de Taiyuan.
+quickAnswer: El parque Yingze se encuentra en Yingze Da Jie, en el distrito de Yingze, en pleno centro de Taiyuan. Se trata de un gran parque público construido alrededor de un lago, más popular entre los habitantes locales para sus paseos matutinos que como parada en los circuitos turísticos. Los fines de semana, venga entre las 9:00 y las 11:00, ya que la mayor afluencia se concentra de 14:00 a 20:00.
 faq:
   - q: ¿Cómo se llega al parque Yingze en Taiyuan?
     a: Se ubica en el número 218 de Ying Ze Da Jie, en el distrito de Yingze, y se puede llegar en taxi, con una aplicación de transporte privado o en los autobuses urbanos que circulan por Yingze Da Jie.

@@ -77,11 +77,11 @@ faq:
     a: Start with gawan (meatball soup), the market's signature dish, then try braised pork rice or danzai noodles from a nearby stall.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
-Second Market isn't a polished night-market spectacle. It's where Taichung actually eats breakfast and lunch. Built during the Japanese colonial era, the market still runs through the same octagonal covered hall, with narrow lanes radiating out from a central hub lined with butchers, produce sellers and dry-goods stalls.
+Second Market isn't a polished night-market spectacle. It's where Taichung actually eats breakfast and lunch. Built during the Japanese colonial era, the market still fills its old brick building, three wings running out from a two-story hexagonal tower in the middle, lined with butchers, produce sellers and dry-goods stalls.
 
 You come here for the food stalls tucked among the produce sellers, not for photo backdrops. It's well-visited and well-reviewed for a reason: this is dense, working-market energy, not a curated tourist stop.
 

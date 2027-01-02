@@ -64,14 +64,14 @@ faq:
     a: Inside the park you'll find the lake and rowing club, the Rosedal rose garden, the Teatro Griego Frank Romero Day amphitheatre, the Ecoparque wildlife centre and Cerro de la Gloria with the Monumento al Ejército de los Andes.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Through the English gates
 
 The park starts at a set of ornate wrought-iron gates. These are the Portones del Parque at the end of Av. Emilio Civit, imported from England in the early 1900s, and the Fuente de los Continentes fountain sits just inside them. Beyond, plane trees and long, straight promenades lined with statues run west towards the foothills.
 
-French-Argentine landscape architect Charles Thays laid the park out from 1896. It is enormous, roughly 300 hectares on the city's western edge. Like Mendoza's streets, it is kept green by irrigation channels in a desert climate. Don't plan to see it all on foot in one go.
+French-Argentine landscape architect Charles Thays laid the park out from 1896. It is enormous, nearly 400 hectares on the city's western edge, about 300 of them planted. Like Mendoza's streets, it is kept green by irrigation channels in a desert climate. Don't plan to see it all on foot in one go.
 
 ## Lake, roses and the hill
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: barra-macau-tower-convention-and-entertainment-center
-srcHash: 'fa470b894977'
+srcHash: 'e2603b7909b0'
 title: 'Torre de Macao (Macau Tower Convention and Entertainment Center): guía de viaje de Barra'
 description: 'Frente al lago Sai Van, en Barra, en el extremo sur de la península de Macao, se alza el Macau Tower Convention and Entertainment Center, cuya torre de 338 metros ofrece el mirador más alto de la ciudad. 4.4★ (8,492 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el paseo del lago Sai Van, en Barra, en el extremo sur de la península de Macao, se encuentra el Macau Tower Convention and Entertainment Center. Su torre de 338 metros es el mirador más alto de la ciudad. La franja más tranquila suele ir de 10am a 12pm, cualquier día de la semana; conviene evitar los fines de semana de 3pm a 8pm. Para recorrer los miradores bastan 1–2 horas, aunque necesitará más tiempo si reserva el salto de puenting o una comida en el restaurante giratorio.
@@ -29,7 +29,7 @@ En el pódium se aloja el centro de convenciones y ocio, con tiendas, un cine y 
 Aunque la mayoría acude por las vistas, también hay quien se cuelga del exterior de la torre.
 
 - **Mirador interior:** está rodeado de ventanales por completo. Hacia la península se ven las torres del Lisboa y el Macao antiguo; del otro lado, los puentes Sai Van y de la Amistad, que cruzan hasta Taipa.
-- **Mirador exterior:** es una planta al aire libre situada justo encima de la principal. Los días de viento se oyen silbar los cables.
+- **Mirador exterior:** es una planta al aire libre en el piso 61, por encima de la principal. Los días de viento se oyen silbar los cables.
 - **Aventuras de AJ Hackett:** el salto de puenting desde 233 metros ostenta el récord Guinness del salto de puenting comercial más alto del mundo desde un edificio. Con el Skywalk se rodea con arnés el borde exterior, y con el Tower Climb se asciende por el mástil.
 - **Restaurante giratorio:** mientras usted come, el 360 Café gira lentamente sobre la ciudad.
 

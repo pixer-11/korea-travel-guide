@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: taiyuan-jinci
-srcHash: 'becb2bf9c872'
+srcHash: '46a0ab04f6f4'
 title: 'Jinci: guía de viaje de Taiyuan'
 description: Jinci (晋祠) es un extenso complejo de templos con una sala principal de la era Song del Norte, situado en el extremo suroccidental de Taiyuan, construido alrededor de un manantial sagrado y un ciprés de 3.000 años de antigüedad.
 quickAnswer: Jinci (晋祠) es un extenso complejo de templos con una sala principal de la era Song del Norte, situado en el extremo suroccidental de Taiyuan, construido alrededor de un manantial sagrado y un ciprés de 3.000 años de antigüedad. Conviene reservar entre dos y tres horas para recorrer con calma sus salones, jardines y patios. El lugar sigue estando gratamente libre de aglomeraciones en comparación con los grandes templos emblemáticos de China, así que basta con visitarlo una mañana entre semana para tener muchos rincones casi para uno solo.
@@ -18,7 +18,7 @@ faq:
     a: No, Jinci no es un recinto de acceso por horario, así que la entrada se compra directamente en la puerta. Basta con confirmar antes de ir el horario de apertura y el precio vigentes, ya que pueden variar según la temporada.
 ---
 
-Uno viene a Jinci por un árbol y un manantial, y termina atravesando tres mil años de historia de la arquitectura china casi sin darse cuenta de la transición. Ese es el extraño truco de este lugar: no anuncia su antigüedad con cordones de terciopelo ni carteles cada diez pasos. Se descubre, más bien, en la inclinación del tronco de un ciprés, en la piedra desgastada de un puente, en la forma en que la luz atraviesa las celosías talladas y cae sobre vigas pintadas que no han sido retocadas en décadas.
+Uno viene a Jinci por un árbol y un manantial, y termina atravesando muchos siglos de historia de la arquitectura china casi sin darse cuenta de la transición. Ese es el extraño truco de este lugar: no anuncia su antigüedad con cordones de terciopelo ni carteles cada diez pasos. Se descubre, más bien, en la inclinación del tronco de un ciprés, en la piedra desgastada de un puente, en la forma en que la luz atraviesa las celosías talladas y cae sobre vigas pintadas que no han sido retocadas en décadas.
 
 El complejo se asienta a los pies del monte Xuanweng, en el distrito de Jinyuan, bastante al suroeste del centro de Taiyuan, y se construyó originalmente en honor a Tang Shuyu, un príncipe de la dinastía Zhou al que se atribuye la fundación del estado que más tarde se convertiría en Shanxi. Lo que hoy se conserva corresponde en su mayor parte a construcciones de las dinastías Song y Ming, superpuestas a orígenes mucho más antiguos, razón por la cual Jinci se percibe menos como un monumento único y más como un paseo a través de siglos acumulados.
 

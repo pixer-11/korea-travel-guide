@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-taipei-bopiliao-historical-block
-srcHash: '3dc5bf657e52'
+srcHash: '31d87cd23ad7'
 title: 'Barrio histórico de Bopiliao: guía de viaje de Taipéi (4.2★)'
 description: El barrio histórico de Bopiliao está en el distrito de Wanhua, a pocos pasos de Ximending y del templo Longshan. De martes a domingo, el callejón al aire libre abre de 9am a 9pm y las salas interiores hasta las 6pm. Ambos espacios cierran los lunes. Tiene una valoración de 4.2★ con 14,047 reseñas. Aquí encontrará horarios, consejos y la opinión de los visitantes.
 quickAnswer: El barrio histórico de Bopiliao está en el distrito de Wanhua, en la ciudad de Taipéi, a pocos pasos de Ximending y del templo Longshan. De martes a domingo, el callejón al aire libre abre de 9am a 9pm y las salas interiores hasta las 6pm. Ambos espacios cierran los lunes. La visita lleva entre 45–60 minutos, y conviene combinarla con el cercano templo Longshan. Para adelantarse a los grupos organizados y a las excursiones escolares, lo mejor es llegar a primera hora de la mañana de un día laborable, justo cuando abre.
@@ -38,7 +38,7 @@ No se pierda:
 
 - El característico pasaje porticado de ladrillo rojo, perfecto para los días de lluvia
 - Las contraventanas de madera y las estructuras de vigas que se conservan en las tiendas del periodo japonés
-- Las exposiciones temporales del centro educativo, que a menudo giran en torno a la historia de los barrios de Taipéi
+- Las exposiciones del centro educativo, en el lado este, en su mayoría permanentes y a menudo en torno a la historia de los barrios de Taipéi
 - Los pequeños detalles a pie de calle, como bisagras, azulejos o rótulos pintados, que se disfrutan mucho más paseando sin prisa que pasando de largo
 
 Calcule unos 45 minutos para recorrerlo, y hasta 90 si alguna exposición le atrapa.

@@ -1,6 +1,6 @@
 ---
 title: 'Biswa Bangla Gate: Kolkata Travel Guide (4.5★)'
-description: Biswa Bangla Gate is Newtown's giant illuminated arch-tower in Action Area 1D, best known as a photo landmark with an elevated viewing deck and a rooftop restaurant serving Bengali, Chinese and Italian food. 4.5★ (40,386 reviews). What visitors say, hours, and tips.
+description: Biswa Bangla Gate is Newtown's giant illuminated arch-tower in Action Area 1D, best known as a photo landmark with an elevated viewing deck and a restaurant serving Bengali, Chinese and Italian food. 4.5★ (40,386 reviews). What visitors say, hours, and tips.
 country: India
 region: Kolkata
 category: attraction
@@ -37,7 +37,7 @@ place:
 tags:
   - kolkata
   - viewpoint
-quickAnswer: Biswa Bangla Gate is Newtown's giant illuminated arch-tower in Action Area 1D, best known as a photo landmark with an elevated viewing deck and a rooftop restaurant serving Bengali, Chinese and Italian food. It's closed on Mondays. On other days, viewing gallery slots run hourly from noon to 5pm and dinner runs from 7pm to 10pm. Go right at 7pm when it reopens for dinner and the structure lights up against the dusk sky.
+quickAnswer: Biswa Bangla Gate is Newtown's giant illuminated arch-tower in Action Area 1D, best known as a photo landmark with an elevated viewing deck and a restaurant serving Bengali, Chinese and Italian food. It's closed on Mondays. On other days, viewing gallery slots run hourly from noon to 5pm and dinner runs from 7pm to 10pm. Go right at 7pm when it reopens for dinner and the structure lights up against the dusk sky.
 faq:
   - q: What are the opening hours of Biswa Bangla Gate?
     a: From Tuesday to Sunday, viewing gallery slots start hourly from noon to 5pm and dinner runs from 7pm to 10pm. It's closed on Mondays. You must book a gallery slot online through HIDCO or its booking partner.
@@ -51,7 +51,7 @@ faq:
     a: Eco Park (Prakriti Tirtha) is nearby and pairs well as an afternoon stop before heading to the gate for its evening light display.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
@@ -59,7 +59,7 @@ You spot it long before you arrive: a colossal circular gate straddling the road
 
 ## What it actually is
 
-The "gate" is a huge ring-shaped structure straddling Newtown's main boulevard, with a circular building perched on top housing a restaurant and viewing gallery. By day it's a striking piece of engineering against flat, open sky. By night, LED lighting turns the whole ring into a slowly shifting color wheel, visible from blocks away.
+The "gate" straddles Newtown's main boulevard: two parabolic arches hold up a glass-walled ring about 25 meters above the road, with a viewing gallery and a restaurant inside. By day it's a striking piece of engineering against flat, open sky. By night, LED lighting turns the whole ring into a slowly shifting color wheel, visible from blocks away.
 
 Inside, the restaurant serves a general multi-cuisine menu, with the main draw being the setting rather than any single dish. You're paying for the view and the novelty of eating inside a landmark, not a culinary pilgrimage.
 

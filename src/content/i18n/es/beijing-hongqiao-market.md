@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: beijing-hongqiao-market
-srcHash: '8b449e8b37ec'
+srcHash: 'ad6e26852edb'
 title: 'Mercado Hongqiao: Guía de viaje de Pekín (4.1★)'
 description: 'El mercado Hongqiao es un edificio comercial de varias plantas en Dongcheng, Pekín, situado justo enfrente de la puerta este del Templo del Cielo, al otro lado de la avenida Tiantan Donglu, y es célebre sobre todo por sus perlas. 4.1★ (781 reseñas): lo que opinan los visitantes, horarios y consejos prácticos.'
 quickAnswer: El mercado Hongqiao es un edificio comercial de varias plantas en Dongcheng, Pekín, situado justo enfrente de la puerta este del Templo del Cielo, al otro lado de la avenida Tiantan Donglu, y es célebre sobre todo por sus perlas. Tome la Línea 5 hasta la estación de Tiantandongmen, calcule entre 1,5 y 2 horas para la visita y prepárese para regatear en cada compra. Conviene comprobar el horario del mercado antes de ir.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo se llega al mercado Hongqiao en metro?
     a: Tome la Línea 5 hasta la estación de Tiantandongmen (Puerta Este del Templo del Cielo). El mercado queda a poca distancia a pie por la avenida Tiantan Donglu, frente a la entrada este del templo. Desde Wangfujing, hay que hacer transbordo a la Línea 5 en Dongdan (Línea 1) o en Chongwenmen (Línea 2).
   - q: ¿En qué piso están las perlas?
-    a: Las perlas y la joyería se encuentran en los pisos superiores. Los pisos inferiores e intermedios venden sobre todo bolsos, ropa, electrónica, relojes y recuerdos, así que conviene subir directamente si las perlas son el motivo de la visita.
+    a: Las perlas y la joyería se encuentran en los pisos superiores. Desde 2015 el mercado ha eliminado muchos de sus puestos de bolsos, ropa y artículos menudos para centrarse en la joyería, así que conviene subir directamente.
   - q: ¿Cuánto tiempo conviene dedicar al mercado Hongqiao?
     a: Entre 1,5 y 2 horas bastan para recorrer los pisos de las perlas y echar un vistazo rápido al resto. Conviene reservar más tiempo si se piensa comparar varios puestos o si se va a esperar mientras enhebran un collar.
   - q: ¿Es necesario regatear y cómo se paga?
@@ -30,8 +30,7 @@ Conviene no confundirlo con el aeropuerto o la terminal ferroviaria de Hongqiao 
 
 Cada planta vende un tipo distinto de mercancía. La distribución es sencilla una vez que se conoce, y conocerla de antemano evita perder una hora en la planta baja y quedarse sin paciencia antes de llegar a lo bueno.
 
-- **Pisos inferiores:** bolsos, zapatos, ropa, maletas, pequeños aparatos electrónicos y accesorios para teléfonos móviles. Buena parte de la mercancía carece de marca o exhibe marcas que conviene tomar con cautela.
-- **Pisos intermedios:** más ropa, relojes, artículos de seda y recuerdos como juegos de palillos y baratijas de cloisonné.
+- **Pisos inferiores e intermedios:** antes estaban repletos de bolsos, ropa, pequeños aparatos electrónicos y recuerdos. Desde 2015 el mercado ha eliminado muchos de esos puestos para centrarse en las perlas y la joyería, así que cabe esperar menos de los que describen las guías antiguas. Conviene tomar con cautela cualquier marca que figure en lo que queda.
 - **Pisos superiores:** perlas y joyería. Collares de perlas de agua dulce, perlas sueltas, engastes, jade y coral comparten el espacio.
 
 Los pasillos son estrechos y cada puesto es un pequeño cubículo con frente de cristal. Los vendedores llaman a quien camina más despacio. Si se prefiere curiosear con tranquilidad, conviene mantener un paso constante hasta que algo llame realmente la atención.

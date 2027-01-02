@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: busan-haedong-yonggungsa-temple
-srcHash: '530154bd68ed'
+srcHash: '99c2ae4caa7a'
 title: 'Templo Haedong Yonggungsa: Guía de viaje de Busan (4.5★)'
 description: 'A diferencia de la mayoría de los templos coreanos, escondidos entre montañas, Haedong Yonggungsa es un templo budista construido sobre roca volcánica en plena costa noreste de Busan, justo encima del oleaje. Calificación 4.5★ (28,354 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: A diferencia de la mayoría de los templos coreanos, escondidos entre montañas, Haedong Yonggungsa es un templo budista construido sobre roca volcánica en plena costa noreste de Busan, justo encima del oleaje. La entrada es gratuita y el templo abre todos los días de 4:30am a 7:20pm. El último ingreso es a las 6:50pm. Los días de semana, cuando menos gente hay es de 7am a 9am. Los fines de semana se llena entre las 9am y las 6pm, así que conviene llegar temprano.
@@ -22,7 +22,7 @@ faq:
 
 La mayoría de los templos coreanos se esconden en lo profundo de bosques montañosos. Haedong Yonggungsa rompe por completo ese molde.
 
-Fundado en 1376 durante la dinastía Goryeo, se aferra a los acantilados rocosos de la costa noreste de Busan. Las olas rompen con fuerza contra las rocas debajo del salón principal, y la brisa salada sube entre las ramas de los pinos. Es uno de los pocos templos coreanos construidos directamente sobre la costa, y solo por eso ya vale la pena la visita.
+Según el propio templo, fue fundado en 1376, durante la dinastía Goryeo, aunque esa fecha está en discusión. Se aferra a los acantilados rocosos de la costa noreste de Busan. Las olas rompen con fuerza contra las rocas debajo del salón principal, y la brisa salada sube entre las ramas de los pinos. Es uno de los pocos templos coreanos construidos directamente sobre la costa, y solo por eso ya vale la pena la visita.
 
 ## Cómo llegar
 

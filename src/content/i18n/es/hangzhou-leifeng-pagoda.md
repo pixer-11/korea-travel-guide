@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: hangzhou-leifeng-pagoda
-srcHash: '25b315a45814'
+srcHash: '55ed9840e2c2'
 title: 'Pagoda de Leifeng: guía de viaje de Hangzhou'
 description: 'La Pagoda de Leifeng se alza en Sunset Hill, en el extremo sur del Lago del Oeste (West Lake), en el número 15 de Nan Shan Lu: la torre dorada de cinco pisos que brilla al otro lado del agua en todas las postales clásicas de Hangzhou.'
-quickAnswer: 'La Pagoda de Leifeng se alza en Sunset Hill, en el extremo sur del Lago del Oeste (West Lake), en el número 15 de Nan Shan Lu: la torre dorada de cinco pisos que brilla al otro lado del agua en todas las postales clásicas de Hangzhou. Calcula entre 1,5 y 2 horas: sube en la escalera mecánica a través de las ruinas excavadas de los cimientos originales del año 975 d. C., y luego asciende por la torre moderna para disfrutar de una vista panorámica del Lago del Oeste. Ve entre las 8:00 y las 10:00 para evitar los grupos turísticos; la mayor afluencia se concentra de 15:00 a 18:00, más o menos.'
+quickAnswer: 'La Pagoda de Leifeng se alza en Sunset Hill, en el extremo sur del Lago del Oeste (West Lake), en el número 15 de Nan Shan Lu: la torre dorada de cinco pisos que brilla al otro lado del agua en todas las postales clásicas de Hangzhou. Calcula entre 1,5 y 2 horas: sube en la escalera mecánica hasta la base, contempla las ruinas excavadas de la pagoda original del año 975 d. C. y luego toma el ascensor de la torre moderna para disfrutar de una vista panorámica del Lago del Oeste. Ve entre las 8:00 y las 10:00 para evitar los grupos turísticos; la mayor afluencia se concentra de 15:00 a 18:00, más o menos.'
 faq:
   - q: ¿Cómo llego a la Pagoda de Leifeng sin coche?
     a: Camina por el sendero de la orilla sur del Lago del Oeste desde la Calzada de Su (Su Causeway) o el Templo Jingci (unos 20-25 minutos), o toma autobuses como el Y2 o el K4 hasta la parada cercana. No hay una estación de metro directa en la entrada.
   - q: ¿Cuánto tiempo debería dedicarle?
     a: Calcula entre 1,5 y 2 horas para ver la cámara de ruinas excavadas en la base, subir por los pisos con relieves tallados y contemplar la vista del Lago del Oeste desde el último piso.
   - q: ¿Cuál es el mejor momento para visitarla y evitar las multitudes?
-    a: Ve a primera hora de la mañana, justo después de la apertura, o en la tarde de un día laborable. Ya de por sí es menos concurrida que otros grandes atractivos del Lago del Oeste, así que en esas franjas horarias se siente casi tranquila.
+    a: Ve a primera hora de la mañana, justo después de la apertura. Ya de por sí es menos concurrida que otros grandes atractivos del Lago del Oeste, así que en esa franja horaria se siente casi tranquila.
   - q: ¿Cuál es la historia detrás de la pagoda?
     a: Construida en el año 975 d. C., se derrumbó en 1924 después de que los lugareños fueran desprendiendo ladrillos de su base en busca de buena suerte, y fue reconstruida en 2002 sobre los cimientos originales. Es central en la leyenda de la Serpiente Blanca, en la que un espíritu con forma de serpiente queda atrapado bajo la torre.
   - q: ¿Qué más hay cerca?
@@ -28,7 +28,7 @@ La estructura actual, revestida de cobre y cristal, se construyó directamente s
 
 ## Qué ver
 
-Se entra a nivel del suelo en una cámara en penumbra y con climatización, construida alrededor del núcleo de ladrillo derrumbado de la torre del siglo X: desgastado, irregular, acordonado, pero iluminado lo suficiente como para distinguir ladrillos colocados hace un milenio. Unos paneles de cristal permiten mirar directamente hacia el pozo de los cimientos. A partir de ahí, unas escaleras mecánicas te llevan a través de los ocho pisos modernos de la nueva estructura (el exterior de cobre imita la silueta original de cinco plantas, pero el interior está subdividido en más niveles), cada uno decorado con relieves tallados y paneles pintados que narran, en secuencia, la leyenda de la Serpiente Blanca; merece la pena detenerse aunque no puedas leer los textos.
+Se entra a nivel del suelo en una cámara en penumbra y con climatización, construida alrededor del núcleo de ladrillo derrumbado de la torre del siglo X: desgastado, irregular, acordonado, pero iluminado lo suficiente como para distinguir ladrillos colocados hace un milenio. Unos paneles de cristal permiten mirar directamente hacia el pozo de los cimientos. A partir de ahí, los ascensores te llevan a través de los ocho pisos modernos de la nueva estructura (el exterior de cobre imita la silueta original de cinco plantas, pero el interior está subdividido en más niveles), cada uno decorado con relieves tallados y paneles pintados que narran, en secuencia, la leyenda de la Serpiente Blanca; merece la pena detenerse aunque no puedas leer los textos.
 
 La recompensa está en la terraza mirador del último piso, donde las barandillas enmarcan una vista amplia e ininterrumpida del Lago del Oeste, con la silueta ondulada de la Calzada de Su (Su Causeway) cruzando el agua y, en los días despejados, las colinas de Hangzhou extendiéndose al fondo.
 
@@ -48,6 +48,6 @@ A pesar de su fama de postal, la Pagoda de Leifeng atrae a menos gente que otros
 
 Compra la entrada en la puerta o a través de una aplicación china de venta de entradas (tanto Meituan como Ctrip la incluyen); se aceptan tanto efectivo como pagos móviles mediante Alipay o WeChat Pay, y los datáfonos son menos fiables, así que no cuentes con que una tarjeta extranjera funcione sin problemas. No hace falta reservar con mucha antelación: las colas son lo bastante cortas como para presentarse el mismo día sin problema, salvo en las grandes festividades.
 
-Usa calzado con buen agarre: las escaleras mecánicas del interior son empinadas y el suelo de piedra de la cámara de ruinas es irregular. El error más habitual entre quienes visitan el lugar por primera vez es tratarlo como una simple foto rápida desde fuera y saltarse el interior por completo; los cimientos excavados y los murales de la leyenda son el verdadero contenido de la visita, no la fachada exterior.
+Usa calzado con buen agarre: las escaleras mecánicas que suben hasta la base son empinadas y el suelo de piedra de la cámara de ruinas es irregular. El error más habitual entre quienes visitan el lugar por primera vez es tratarlo como una simple foto rápida desde fuera y saltarse el interior por completo; los cimientos excavados y los murales de la leyenda son el verdadero contenido de la visita, no la fachada exterior.
 
 Si quieres disfrutar de la vista sin las multitudes, sube a la terraza superior por la mañana; la luz más suave sobre el lago llega a última hora de la tarde, pero también es cuando hay más gente arriba.

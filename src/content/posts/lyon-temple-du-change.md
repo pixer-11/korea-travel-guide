@@ -49,14 +49,14 @@ faq:
     a: No, it stays under the radar even with its narrow opening hours, so you'll usually have a peaceful visit compared to nearby Vieux Lyon landmarks.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
 Tucked into a small square in Vieux Lyon, Temple du Change doesn't look like a church at all. That's because it wasn't built as one.
 
-Constructed in the 1740s as Lyon's silk-trading exchange, the building has a severe, columned facade more suited to commerce than communion. Step inside and you find a surprisingly airy, galleried hall, repurposed as a Protestant temple in the 19th century. The contrast between the stern exterior and the pale, sober interior is what makes it worth the stop.
+Built between 1631 and 1653 as Lyon's exchange and rebuilt between 1748 and 1750, the building has a severe, columned facade more suited to commerce than communion. Step inside and you find a surprisingly airy, galleried hall, repurposed as a Protestant temple in the 19th century. The contrast between the stern exterior and the pale, sober interior is what makes it worth the stop.
 
 ## Getting there
 

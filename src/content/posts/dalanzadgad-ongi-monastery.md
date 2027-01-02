@@ -48,12 +48,12 @@ faq:
   - q: How long should I spend at Ongi Monastery?
     a: Allow one to two hours for the ruins on both banks, the rebuilt temple and the small museum. A lot of travellers stay overnight at a nearby ger camp to see the ruins in morning or evening light.
   - q: What happened to Ongi Monastery?
-    a: It was founded in the 17th century as two monasteries facing each other across the Ongi River, and it grew into one of Mongolia's largest Buddhist centres. It was destroyed in 1939 during the communist purges. Monks returned after 1990 and built a small temple among the ruins.
+    a: It was founded in the 17th century and grew into two monasteries facing each other across the Ongi River, the northern one added in the 18th century. It became one of Mongolia's largest Buddhist centres. It was destroyed in 1939 during the communist purges. Monks returned after 1990 and built a small temple among the ruins.
   - q: Is there etiquette I should follow?
     a: Yes. Walk clockwise around the temple, stupas and ovoo cairns. Take off your hat indoors, don't point your feet at the altar or at monks, and ask before taking photos inside the temple.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## Ruins on Both Banks of the Ongi

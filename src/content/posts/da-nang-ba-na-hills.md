@@ -45,7 +45,7 @@ faq:
   - q: Do I need to book tickets in advance?
     a: Buying combo tickets online ahead of time lets you skip one of the two main queues (ticketing and cable car boarding), which saves meaningful time on busy days.
 aiGenerated: true
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 heroImage:
   url: >-
     https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Golden_Bridge_above_the_clouds_Ba_Na_Hills_Da_Nang_Vietnam.jpg/3840px-Golden_Bridge_above_the_clouds_Ba_Na_Hills_Da_Nang_Vietnam.jpg
@@ -62,7 +62,7 @@ heroImage:
 
 The draw is simple: cool mountain air, a fantasy French village, and a bridge that looks like two enormous stone hands cradling a ribbon of gold. Ba Na Hills sits around 1,500 meters above sea level, about 25km southwest of central Da Nang, and the temperature drop alone feels like stepping into another country.
 
-What began as a French hill station in the 1920s is now a full resort complex with cable cars, the recreated French Village, the flower gardens of Le Jardin d'Amour, a wax museum, and the Golden Bridge that dominates every Da Nang postcard. It's undeniably touristy. It's also genuinely spectacular on a clear day.
+What began as a French hill station in 1919 is now a full resort complex with cable cars, the recreated French Village, the flower gardens of Le Jardin d'Amour, a wax museum, and the Golden Bridge that dominates every Da Nang postcard. It's undeniably touristy. It's also genuinely spectacular on a clear day.
 
 ## Getting there
 

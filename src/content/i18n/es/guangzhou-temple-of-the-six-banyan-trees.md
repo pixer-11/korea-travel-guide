@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guangzhou-temple-of-the-six-banyan-trees
-srcHash: 'ee402929572d'
+srcHash: '89cfd3933a63'
 title: 'Templo de los Seis Árboles de Banyán: Guía de viaje de Guangzhou'
 description: 'El Templo de los Seis Árboles de Banyán es un templo budista en activo en el centro de Guangzhou, célebre por su Pagoda de las Flores (Hua Ta), una torre de nueve pisos con forma floral. 4.6★ (875 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Templo de los Seis Árboles de Banyán es un templo budista en activo en el centro de Guangzhou, célebre por su Pagoda de las Flores (Hua Ta), una torre de nueve pisos con forma floral. Abre todos los días de 8:00 a 16:30 y, como recibe muchos menos visitantes extranjeros que el Salón Ancestral del Clan Chen o el Templo Guangxiao, normalmente se pueden recorrer sus patios sin aglomeraciones. Para una visita tranquila y contemplativa, lo mejor es llegar un día laborable por la mañana.
@@ -22,7 +22,7 @@ faq:
 
 La mayoría de quienes viajan a Guangzhou nunca llegan hasta aquí, y precisamente en eso radica su encanto. Fundado en el año 537 (aunque sus orígenes se remontan a 510), es uno de los templos en funcionamiento más antiguos de la ciudad, y no se trata de una pieza de museo tras un cristal: el humo del incienso sigue envolviendo a los fieles que se inclinan ante el salón principal.
 
-Su elemento central es la Pagoda de las Flores, una torre octogonal de nueve pisos que, contando los entrepisos, alcanza en realidad 17 niveles internos. Sus aleros escalonados y curvados le dan una silueta floreciente y superpuesta, poco habitual entre las pagodas chinas, de ahí su nombre. No siempre es posible subir a ella, así que conviene preguntar en la taquilla de entrada al llegar.
+Su elemento central es la Pagoda de las Flores, una torre octogonal de nueve pisos que, contando los entrepisos, alcanza en realidad 17 niveles internos. Sus aleros escalonados y curvados le dan una silueta floreciente y superpuesta, poco habitual entre las pagodas chinas, y su nombre se atribuye a su colorido exterior. No siempre es posible subir a ella, así que conviene preguntar en la taquilla de entrada al llegar.
 
 ## Cómo llegar
 

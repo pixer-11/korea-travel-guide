@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: boston-public-garden
-srcHash: '7c023b5d7a9e'
+srcHash: '00a6665de62c'
 title: 'Public Garden: Guía de viaje de Boston (4,8★)'
-description: 'El Public Garden, en la zona de Back Bay/Beacon Hill de Boston, es el jardín botánico público más antiguo del país, trazado en 1837 junto a Boston Common, y vive su momento de mayor afluencia los fines de semana de 11:00 a 20:00. 4,8★ (19.193 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'El Public Garden, en la zona de Back Bay/Beacon Hill de Boston, es el jardín botánico público más antiguo del país, trazado en 1837 junto a Boston Common, y vive su momento de mayor afluencia los fines de semana de 11:00 a 20:00. Si puede, visítelo entre semana o vaya a primera hora de la mañana: los botes-cisne del estanque funcionan solo por temporada, y la estatua de George Washington junto con los bronces de Make Way for Ducklings son los dos rincones que todo el mundo fotografía. Calcule entre 30 y 45 minutos para recorrerlo, más tiempo si hace fila para subir a un bote-cisne.'
+description: 'El Public Garden, en la zona de Back Bay/Beacon Hill de Boston, es el jardín botánico público más antiguo del país, fundado en 1837 junto a Boston Common, y vive su momento de mayor afluencia los fines de semana de 11:00 a 20:00. 4,8★ (19.193 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: 'El Public Garden, en la zona de Back Bay/Beacon Hill de Boston, es el jardín botánico público más antiguo del país, fundado en 1837 junto a Boston Common, y vive su momento de mayor afluencia los fines de semana de 11:00 a 20:00. Si puede, visítelo entre semana o vaya a primera hora de la mañana: los botes-cisne del estanque funcionan solo por temporada, y la estatua de George Washington junto con los bronces de Make Way for Ducklings son los dos rincones que todo el mundo fotografía. Calcule entre 30 y 45 minutos para recorrerlo, más tiempo si hace fila para subir a un bote-cisne.'
 faq:
   - q: ¿Cuánto tiempo debo reservar para visitar el Public Garden?
     a: Entre 30 y 45 minutos para dar una vuelta completa a pie, más tiempo si hace fila para subir a un bote-cisne, lo que añade otros 15 a 20 minutos contando la espera.
@@ -18,7 +18,7 @@ faq:
     a: Sí, ambos parques son colindantes, separados solo por Charles Street, y normalmente se visitan juntos como un único paseo continuo.
 ---
 
-Basta con cruzar Charles Street desde Boston Common para notar cómo cambia el terreno bajo los pies. Boston Common es césped pisoteado y explanadas abiertas; el Public Garden, trazado en 1837 como el primer jardín botánico público de Estados Unidos, es otra cosa: senderos de grava curvos, verjas de hierro fundido y parterres que de verdad se plantan siguiendo un calendario, con tulipanes en primavera y cannas y salvias hacia mediados de verano.
+Basta con cruzar Charles Street desde Boston Common para notar cómo cambia el terreno bajo los pies. Boston Common es césped pisoteado y explanadas abiertas; el Public Garden, fundado en 1837 como el primer jardín botánico público de Estados Unidos, es otra cosa: senderos de grava curvos, verjas de hierro fundido y parterres que de verdad se plantan siguiendo un calendario, con tulipanes en primavera y cannas y salvias hacia mediados de verano.
 
 Todo el parque es compacto, apenas unas 10 hectáreas, así que se puede recorrer cada sendero en menos de una hora. La mayoría de la gente, sin embargo, no lo hace de un tirón: se detiene en el estanque, junto a los patitos o bajo la sombra cercana al Ether Monument, y en realidad esa es precisamente la gracia del lugar.
 

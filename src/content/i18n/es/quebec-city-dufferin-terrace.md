@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: quebec-city-dufferin-terrace
-srcHash: '5de06bd17546'
+srcHash: 'e87ad8b8a278'
 title: 'Terraza Dufferin: guía de viaje de la ciudad de Quebec (4.8★)'
 description: 'En el Viejo Quebec, la Terraza Dufferin es un largo paseo de madera que bordea el acantilado, pasa junto al Château Frontenac y se asoma al río San Lorenzo. 4.8★ (2,565 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En el Viejo Quebec (Vieux-Québec), la Terraza Dufferin es un largo paseo de madera que bordea el acantilado, pasa junto al Château Frontenac y se asoma al río San Lorenzo. Es un paseo público sin puertas de acceso y recorrerlo es gratis. Calcule entre 30 y 60 minutos. Si quiere evitar las aglomeraciones, no vaya los fines de semana entre las 12pm y las 10pm, que es cuando suele haber más gente.
@@ -22,7 +22,7 @@ faq:
 
 Lo que pisa aquí no es piedra, sino madera. La Terraza Dufferin (Terrasse Dufferin) es un amplio paseo entablado al borde del Cap Diamant. Solo una barandilla lo separa del vertiginoso desnivel que cae a pico sobre los tejados de la Ciudad Baja. A su espalda se alza la imponente mole del Château Frontenac con sus tejados de cobre; delante, el San Lorenzo se estrecha en este punto antes de seguir su curso hacia el Atlántico.
 
-La terraza se construyó a mediados del siglo XIX y debe su nombre a lord Dufferin, que fue gobernador general de Canadá. Sus quioscos verdes y blancos, de tejado puntiagudo, son herencia de aquella época victoriana en que se paseaba por el placer de contemplar el paisaje. Hoy la gente sigue acudiendo por el mismo motivo.
+La terraza se inauguró en 1879 y debe su nombre a lord Dufferin, que fue gobernador general de Canadá. Sus quioscos verdes y blancos, de tejado puntiagudo, son herencia de aquella época victoriana en que se paseaba por el placer de contemplar el paisaje. Hoy la gente sigue acudiendo por el mismo motivo.
 
 ## Qué se ve desde aquí
 

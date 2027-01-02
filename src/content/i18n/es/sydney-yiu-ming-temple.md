@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sydney-yiu-ming-temple
-srcHash: 'cf4ae8472ee9'
+srcHash: '5120d78506e4'
 title: 'Templo Yiu Ming: guía de viaje de Sídney'
 description: En el 22 Retreat St de Alexandria, en Sídney, se encuentra el templo Yiu Ming, un pequeño templo chino de principios del siglo XX. Abre todos los días de 9:30am a 4pm.
 quickAnswer: En el 22 Retreat St de Alexandria, en Sídney, se encuentra el templo Yiu Ming (Yiu Ming Temple), un pequeño templo chino de principios del siglo XX que abre todos los días de 9:30am a 4pm. Para la visita bastan entre 30 y 45 minutos. Lo más sencillo es llegar a pie o en autobús desde Redfern. Conviene recordar que no es un museo, sino un lugar de culto en pleno uso.
@@ -20,9 +20,9 @@ faq:
 
 Es fácil pasar de largo ante el templo, porque Retreat Street es una calle residencial de Alexandria, corta y sin nada de particular. Casi todo lo que la rodea son casas adosadas de ladrillo y antiguos almacenes reconvertidos. De pronto aparece un edificio de tejado curvo, en rojo y dorado, con caracteres chinos sobre la puerta: un templo del sur de China. Lleva más de un siglo en este rincón del centro de Sídney.
 
-## Un templo levantado por los emigrantes de un distrito
+## Un templo levantado por los emigrantes de dos distritos
 
-El nombre corresponde a un lugar. Yiu Ming es un distrito de la provincia de Guangdong, en el sur de China. La sociedad que agrupaba a los emigrantes de aquella zona construyó el templo a principios del siglo XX. Para aquellos hombres, llegados a Nueva Gales del Sur en busca de trabajo, era a la vez centro comunitario y hogar espiritual.
+El nombre viene de dos lugares. Yiu Ming une los nombres de dos distritos de la provincia de Guangdong, en el sur de China: Gaoyao y Gaoming. La sociedad que agrupaba a los emigrantes de allí construyó el templo en 1908–1909. Para aquellos hombres, llegados a Nueva Gales del Sur en busca de trabajo, era a la vez centro comunitario y hogar espiritual.
 
 Ese origen explica sus dimensiones. Nada tiene que ver con un gran templo público: lo construyó un grupo concreto de familias para su propio uso, y hoy son sus descendientes quienes lo mantienen vivo como lugar de culto. Nueva Gales del Sur le reconoce valor patrimonial, y figura entre los templos chinos más antiguos que se conservan en Sídney.
 

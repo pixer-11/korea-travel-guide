@@ -31,28 +31,28 @@ place:
 tags:
   - "brighton"
   - "old quarter"
-quickAnswer: "The Lanes in central Brighton is a knot of narrow alleys, called twittens, between North Street and the seafront. The streets follow the plan of the old fishing town of Brighthelmstone, and small Brighton Square sits at their centre. Give it one to two hours on foot. It is a 10 to 15 minute walk downhill from Brighton station, and the Royal Pavilion and the beach are both a few minutes away."
+quickAnswer: The Lanes in central Brighton is a knot of narrow alleys, called twittens, between North Street and the seafront. The area was part of the old fishing town of Brighthelmstone, and small Brighton Square sits at its centre. Give it one to two hours on foot. It is a 10 to 15 minute walk downhill from Brighton station, and the Royal Pavilion and the beach are both a few minutes away.
 faq:
-  - q: "How do I get to The Lanes from Brighton station?"
-    a: "Walk downhill along Queen's Road and West Street towards the sea, then turn left into North Street, Ship Street or Duke Street. It takes about 10 to 15 minutes. The alleys are mostly pedestrian, so walking is the practical way in."
-  - q: "How long should I spend in The Lanes?"
-    a: "One to two hours is enough to walk the main twittens, find Brighton Square and browse the jewellers and antique shops. Allow longer if you combine it with the Royal Pavilion or the seafront, both a few minutes away."
-  - q: "What is the difference between The Lanes and the North Laine?"
-    a: "The Lanes is the old, medieval-plan district of narrow alleys south of North Street, known for jewellers and antiques. The North Laine is a separate shopping area north of North Street, closer to the station, with a more independent, bohemian character."
-  - q: "When is the best time to walk The Lanes?"
-    a: "Before the shops open is the calmest time to see the street layout. After opening, the side alleys and Brighton Square tend to be quieter than the main through-routes. Opening hours vary from shop to shop, so check individual businesses before you go."
-  - q: "What else is near The Lanes?"
-    a: "The Royal Pavilion and Brighton Museum and Art Gallery are just off East Street. Brighton Town Hall is on the southern edge, the seafront is a short walk downhill and Brighton Palace Pier is a few minutes further east."
+  - q: How do I get to The Lanes from Brighton station?
+    a: Walk downhill along Queen's Road and West Street towards the sea, then turn left into North Street, Ship Street or Duke Street. It takes about 10 to 15 minutes. The alleys are mostly pedestrian, so walking is the practical way in.
+  - q: How long should I spend in The Lanes?
+    a: One to two hours is enough to walk the main twittens, find Brighton Square and browse the jewellers and antique shops. Allow longer if you combine it with the Royal Pavilion or the seafront, both a few minutes away.
+  - q: What is the difference between The Lanes and the North Laine?
+    a: The Lanes is the old district of narrow alleys south of North Street, known for jewellers and antiques. The North Laine is a separate shopping area north of North Street, closer to the station, with a more independent, bohemian character.
+  - q: When is the best time to walk The Lanes?
+    a: Before the shops open is the calmest time to see the street layout. After opening, the side alleys and Brighton Square tend to be quieter than the main through-routes. Opening hours vary from shop to shop, so check individual businesses before you go.
+  - q: What else is near The Lanes?
+    a: The Royal Pavilion and Brighton Museum and Art Gallery are just off East Street. Brighton Town Hall is on the southern edge, the seafront is a short walk downhill and Brighton Palace Pier is a few minutes further east.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## A street plan older than the seaside
 
 Step off North Street and the city closes in. The alleys narrow until two people walking abreast take up the whole width. Shopfronts sit close enough that their window displays seem to meet across the gap. Brighton's big set pieces, the Pavilion domes and the pier, are only a few minutes away, but here you can't see them at all.
 
-This is the oldest part of the city. The street pattern goes back to Brighthelmstone, the fishing town that existed long before the Prince Regent made Brighton fashionable. Most of the buildings you pass are later, from the eighteenth and nineteenth centuries. The tight, crooked layout between them is the medieval part, and it explains why you will keep losing your sense of direction.
+This is the oldest part of the city. It was part of Brighthelmstone, the fishing town that existed long before the Prince Regent made Brighton fashionable. Most of the buildings you pass are later, from the eighteenth and nineteenth centuries. The tight, crooked layout between them was complete by 1792, and it explains why you will keep losing your sense of direction.
 
 ## Finding Brighton Square
 
@@ -74,7 +74,7 @@ The Lanes are best known for their jewellers and antique dealers. Window after w
 
 Brighton station is the natural starting point. Walk straight downhill along Queen's Road and West Street towards the sea. Turn left into North Street, Ship Street or Duke Street, and the lanes begin almost at once.
 
-Roughly speaking, the district is bounded by North Street to the north, West Street to the west, East Street to the east and the seafront roads to the south. Most of the alleys are pedestrian. Driving in makes no sense, so park elsewhere or come by train.
+Roughly speaking, the district is bounded by North Street to the north, Ship Street to the west, East Street to the east, and Prince Albert Street and Bartholomew Square to the south. Most of the alleys are pedestrian. Driving in makes no sense, so park elsewhere or come by train.
 
 ## Walking the twittens without getting lost
 

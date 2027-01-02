@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: alanya-alanya-archaeological-museum
-srcHash: '05e75529fc7a'
+srcHash: '96f4206abcf3'
 title: 'Museo Arqueológico de Alanya: guía de viaje (4,6★)'
 description: 'Junto a la cueva de Damlataş, en İsmet Hilmi Balcı Caddesi, el Museo Arqueológico de Alanya es una parada pequeña pero gratificante para ver estatuas romanas, mosaicos y joyas procedentes de yacimientos de toda la región. 4,6★ (2.269 opiniones): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Junto a la cueva de Damlataş, en İsmet Hilmi Balcı Caddesi, el Museo Arqueológico de Alanya es una parada pequeña pero gratificante para ver estatuas romanas, mosaicos y joyas procedentes de yacimientos de toda la región. Abre todos los días a las 8:30. De junio a septiembre permanece abierto hasta más tarde, así que el atardecer, cuando ya se ha dispersado el gentío de la playa, es un buen momento para ir. En invierno la hora de cierre publicada varía entre las 17:30 y las 19:30, así que conviene ir antes de las 17:00. Calcule entre 45 y 60 minutos, y combínelo con un paseo hasta el puerto o una subida al Castillo de Alanya.
@@ -22,7 +22,7 @@ faq:
 
 A este museo no se viene por su tamaño, sino por su concentración. En cada vitrina hay algo que merece una pausa: una estatuilla de bronce de Heracles, gruesos anillos de oro de época romana, unguentarios de vidrio que aún conservan un leve tono irisado tras dos mil años bajo tierra.
 
-La colección procede de excavaciones realizadas en toda la región de Alanya, de modo que lo que se ve son piezas que nunca salieron del lugar donde fueron creadas. Esa vinculación con el territorio es lo que hace que la visita se sienta auténtica y no genérica.
+La colección procede de excavaciones realizadas en toda la región de Alanya, junto con algunas piezas de épocas tempranas que llegaron del Museo de las Civilizaciones de Anatolia, en Ankara, cuando se inauguró el museo. Ese núcleo local es lo que hace que la visita se sienta auténtica y no genérica.
 
 ## Qué se puede ver dentro
 

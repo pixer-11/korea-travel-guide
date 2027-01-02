@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: verona-castel-san-pietro
-srcHash: '5fe9bdf0b0fa'
+srcHash: '6550707ce36d'
 title: 'Castel San Pietro: guía de viaje de Verona (4,7★)'
 description: 'Castel San Pietro se alza en la colina que domina el Teatro Romano de Verona, y se visita por el panorama, no por el interior: la fortaleza permanece cerrada al público, pero la terraza que la precede regala la mejor vista de los tejados de terracota de la ciudad y del meandro del río Adigio. 4,7★ (9.975 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: 'Castel San Pietro se alza en la colina que domina el Teatro Romano de Verona, y se visita por el panorama, no por el interior: la fortaleza permanece cerrada al público, pero la terraza que la precede regala la mejor vista de los tejados de terracota de la ciudad y del meandro del río Adigio. Las vistas son especialmente bonitas al atardecer y el funicular que sale de la ribera funciona de 10:00 a 21:00 desde abril hasta el 25 de octubre y hasta las 17:00 el resto del año. Si puedes, ve temprano en un día de semana, porque los fines de semana se llena entre las 11:00 y las 16:00.'
@@ -24,7 +24,7 @@ Aquí se viene por una sola razón: la vista. Desde la terraza situada frente a 
 
 Es el tipo de panorama que ninguna postal logra capturar del todo, porque las postales no tienen viento, ni el aroma de la hierba recién cortada que sube desde el parque, ni el murmullo lejano del tráfico de la ciudad.
 
-El castillo en sí, una fortaleza románico-austríaca reconstruida en el siglo XIX sobre un emplazamiento mucho más antiguo, permanece cerrado a los visitantes. A nadie parece importarle: el atractivo está en quedarse de pie sobre ese saliente, con todo el centro histórico extendido como un mapa.
+El castillo en sí, un cuartel austríaco construido entre 1852 y 1858 en el lugar de un castillo mucho más antiguo, permanece cerrado a los visitantes. A nadie parece importarle: el atractivo está en quedarse de pie sobre ese saliente, con todo el centro histórico extendido como un mapa.
 
 ## Cómo llegar
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kampot-bokor-hill-station
-srcHash: '0c926a898155'
+srcHash: '3f616a53fd64'
 title: 'Bokor Hill Station: guía de viaje de Kampot (4,3★)'
 description: 'Bokor Hill Station se alza en lo alto de la montaña Bokor, a una hora en coche desde la ciudad de Kampot, dentro del Parque Nacional Preah Monivong (Bokor). 4,3★ (3.004 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: Bokor Hill Station se alza en lo alto de la montaña Bokor, a una hora en coche desde la ciudad de Kampot, dentro del Parque Nacional Preah Monivong (Bokor). Merece la pena ir por las ruinas envueltas en niebla de la antigua estación colonial francesa, por el restaurado Bokor Palace Hotel y por las amplias vistas sobre el golfo de Tailandia. Conviene reservar medio día o un día completo, y llegar temprano antes de que las nubes cubran el paisaje.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Bokor Hill Station es un vestigio, en lo alto de una montaña, de una Camboya muy distinta a la actual. Los colonos franceses la construyeron en la década de 1920 como refugio del calor costero, con casino, iglesia y un gran hotel incluidos. Durante décadas, la guerra, el abandono y la jungla se adueñaron del lugar. Hoy las ruinas se mantienen a medio restaurar junto a un moderno complejo con casino, y ese contraste entre la piedra en ruinas y la construcción reluciente es, por sí solo, el motivo para visitarlo.
+Bokor Hill Station es un vestigio, en lo alto de una montaña, de una Camboya muy distinta a la actual. Los colonos franceses la construyeron en la década de 1920 como refugio del calor costero, con iglesia y un gran hotel incluidos. En 1962 llegó un casino. Durante décadas, la guerra, el abandono y la jungla se adueñaron del lugar. Hoy las ruinas se mantienen a medio restaurar junto a un moderno complejo con casino, y ese contraste entre la piedra en ruinas y la construcción reluciente es, por sí solo, el motivo para visitarlo.
 
 ## Cómo llegar
 

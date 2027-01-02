@@ -60,12 +60,12 @@ faq:
       costs locally before you go rather than assuming it's free.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-Bokor Hill Station is a mountaintop leftover from a very different Cambodia. French colonists built it in the 1920s as a cool-air escape from the coastal heat, complete with a casino, church, and grand hotel. War, abandonment, and jungle took over for decades. Today the ruins stand half-restored alongside a modern casino resort, and the contrast between crumbling stone and shiny new construction is the whole reason to make the trip.
+Bokor Hill Station is a mountaintop leftover from a very different Cambodia. French colonists built it in the 1920s as a cool-air escape from the coastal heat, complete with a church and grand hotel. A casino followed in 1962. War, abandonment, and jungle took over for decades. Today the ruins stand half-restored alongside a modern casino resort, and the contrast between crumbling stone and shiny new construction is the whole reason to make the trip.
 
 ## Getting there
 

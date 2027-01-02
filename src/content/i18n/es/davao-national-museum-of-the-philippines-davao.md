@@ -1,32 +1,32 @@
 ---
 lang: es
 slug: davao-national-museum-of-the-philippines-davao
-srcHash: '55d4e3d827f3'
+srcHash: 'f3a9b3aa3212'
 title: 'Museo Nacional de Filipinas en Davao: guía de viaje'
-description: En la calle Palma Gil, dentro del distrito de Poblacion de la ciudad de Davao, se encuentra el Museo Nacional de Filipinas en Davao, a pocos pasos de People's Park y de la Catedral de San Pedro. Con 4.8★ (238 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: El Museo Nacional de Filipinas en Davao (National Museum of the Philippines Davao) se encuentra en la calle Palma Gil, en el distrito de Poblacion de la ciudad de Davao, a pocos pasos de People's Park y de la Catedral de San Pedro. Abre todos los días de 9am–5pm. Entre semana, la franja más tranquila es la de 9am–10am. Los fines de semana conviene evitar el intervalo de 10am–3pm y aprovechar la calma de 4pm–5pm.
+description: En la calle Palma Gil, dentro del distrito de Poblacion de la ciudad de Davao, se encuentra el Museo Nacional de Filipinas en Davao, dentro del recinto de People's Park y a pocos pasos de la Catedral de San Pedro. Con 4.8★ (238 reseñas), aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
+quickAnswer: El Museo Nacional de Filipinas en Davao (National Museum of the Philippines Davao) se encuentra en la calle Palma Gil, en el distrito de Poblacion de la ciudad de Davao, dentro del recinto de People's Park y a pocos pasos de la Catedral de San Pedro. Abre todos los días de 9am–5pm. Entre semana, la franja más tranquila es la de 9am–10am. Los fines de semana conviene evitar el intervalo de 10am–3pm y aprovechar la calma de 4pm–5pm.
 faq:
   - q: ¿Cuál es el momento más tranquilo para visitar el Museo Nacional en Davao?
     a: Entre semana suele haber menos gente de 9am–10am, justo al abrir. Los fines de semana, la franja más sosegada suele ser la de 4pm–5pm. Los sábados y domingos procure no llegar entre las 10am y las 3pm, porque es cuando más afluencia suele haber.
   - q: ¿Cuál es el horario de apertura?
     a: Abre todos los días de 9am a 5pm, incluidos los lunes. Como el horario puede variar en días festivos, consulte el sitio oficial del Museo Nacional o sus redes sociales antes de ir.
   - q: ¿Cómo se llega?
-    a: El museo está en la calle Palma Gil, en el distrito de Poblacion, cerca de People's Park. Lo más cómodo es pedir un Grab o tomar un taxi con taxímetro. Desde el Aeropuerto Internacional Francisco Bangoy, el trayecto dura entre 30–45 minutos aproximadamente, según el tráfico. Si se aloja en el centro, muchas veces podrá ir a pie.
+    a: El museo está en la calle Palma Gil, en el distrito de Poblacion, dentro del recinto de People's Park. Lo más cómodo es pedir un Grab o tomar un taxi con taxímetro. Desde el Aeropuerto Internacional Francisco Bangoy, el trayecto dura entre 30–45 minutos aproximadamente, según el tráfico. Si se aloja en el centro, muchas veces podrá ir a pie.
   - q: ¿Cuánto tiempo conviene dedicarle?
-    a: Con una o dos horas se recorren las salas sin prisas. Si después quiere seguir caminando hasta People's Park, la Catedral de San Pedro y el Ayuntamiento de Davao, calcule una o dos horas más.
+    a: Con una o dos horas se recorren las salas sin prisas. Si además quiere ver People's Park, la Catedral de San Pedro y el Ayuntamiento de Davao, calcule una o dos horas más.
   - q: ¿Se pueden hacer fotos y entrar con bolsos?
     a: Por lo general se permite hacer fotos sin pretensiones profesionales, aunque normalmente no con flash; respete las indicaciones de cada sala. Es posible que deba dejar los bolsos grandes y las mochilas en la consigna, así que es mejor ir con poco equipaje.
 ---
 
-La calle Palma Gil es una vía de diario, de trabajo. Por ella circulan jeepneys y triciclos, transitan oficinistas, y a unos minutos a pie quedan las esculturas y los árboles frondosos de People's Park. En medio de este ajetreo se levanta el Museo Nacional de Filipinas en Davao (National Museum of the Philippines Davao), la sede que el museo estatal tiene en este rincón de Mindanao. La mayoría de quienes visitan Davao nunca llegan a cruzar su puerta.
+La calle Palma Gil es una vía de diario, de trabajo. Por ella circulan jeepneys y triciclos, transitan oficinistas, y justo al lado quedan las esculturas y los árboles frondosos de People's Park. En medio de este ajetreo se levanta el Museo Nacional de Filipinas en Davao (National Museum of the Philippines Davao), dentro del recinto de People's Park. Es la sede que el museo estatal tiene en este rincón de Mindanao. La mayoría de quienes visitan Davao nunca llegan a cruzar su puerta.
 
 Precisamente ahí reside su encanto. Quienes lo descubren lo valoran muchísimo, y aun así sigue siendo lo bastante desconocido como para que, un día laborable por la mañana, pueda tener una sala entera para usted solo.
 
 ## Qué le espera
 
-Al tratarse de una sede regional del Museo Nacional, no espere un recinto inmenso, sino un museo de dimensiones contenidas. Las sedes regionales suelen centrarse en la historia de su propio territorio. En Davao, eso significa Mindanao: su tierra, su mar y los numerosos pueblos indígenas cuyas tierras ancestrales rodean la ciudad.
+Es una sede regional del Museo Nacional y ocupa un edificio de seis plantas inspirado en el durián, la fruta por la que se conoce a Davao. El Museo Nacional tiene las cuatro primeras plantas, y el museo de la ciudad, el Museo Dabawenyo, la quinta. Las sedes regionales suelen centrarse en la historia de su propio territorio. En Davao, eso significa Mindanao: su tierra, su mar y los numerosos pueblos indígenas cuyas tierras ancestrales rodean la ciudad.
 
-Las exposiciones van cambiando, de modo que conviene ver el museo como una puerta de entrada a la región y no como una lista cerrada de piezas imprescindibles. Lea con calma los textos de las paredes: en un museo de este tamaño, lo que uno viene a buscar está sobre todo en las cartelas.
+Empiece en la primera planta con *Davao Industries*, un lienzo de 40 pies del pintor Victorio Edades. La segunda planta está dedicada al paisaje y la fauna de la región, con un águila filipina entre las piezas expuestas. La tercera muestra objetos de la vida cotidiana y los rituales de los pueblos indígenas de Mindanao, y la cuarta, sus textiles. Las exposiciones van cambiando, así que tome este recorrido como una guía y no como una lista cerrada, y lea con calma los textos de las paredes.
 
 Reserve una o dos horas. Es tiempo suficiente para verlo todo sin prisas y dejar libre la tarde para seguir recorriendo Poblacion.
 

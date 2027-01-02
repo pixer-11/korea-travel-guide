@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: ras-al-khaimah-dhayah-fort
-srcHash: 'aa9b9a512910'
+srcHash: '862f62f2ff91'
 title: 'Fuerte de Dhayah: Guía de viaje de Ras Al Khaimah'
-description: El fuerte de Dhayah se alza sobre una colina rocosa cerca de Ar Rams, a unos 25 minutos al norte de la ciudad de Ras Al Khaimah, y es el único fuerte de montaña que sobrevive en los EAU.
-quickAnswer: El fuerte de Dhayah se alza sobre una colina rocosa cerca de Ar Rams, a unos 25 minutos al norte de la ciudad de Ras Al Khaimah, y es el único fuerte de montaña que sobrevive en los EAU. Ve a última hora de la tarde, usa calzado adecuado para la empinada escalera de piedra y reserva entre 30 y 45 minutos para la subida, además de las vistas sobre las lagunas de Ras Al Khaimah y las montañas Hajar.
+description: El fuerte de Dhayah se alza sobre una colina rocosa cerca de Ar Rams, a unos 25 minutos al norte de la ciudad de Ras Al Khaimah, y es el fuerte en lo alto de una colina más elevado de los EAU.
+quickAnswer: El fuerte de Dhayah se alza sobre una colina rocosa cerca de Ar Rams, a unos 25 minutos al norte de la ciudad de Ras Al Khaimah, y es el fuerte en lo alto de una colina más elevado de los EAU. Ve a última hora de la tarde, usa calzado adecuado para la empinada escalera de piedra y reserva entre 30 y 45 minutos para la subida, además de las vistas sobre las lagunas de Ras Al Khaimah y las montañas Hajar.
 faq:
   - q: ¿Cómo llego al fuerte de Dhayah sin coche?
     a: 'No hay transporte público directo al fuerte, así que la manera práctica de llegar es con un coche de alquiler, un taxi o un tour organizado por RAK: está a unos 25 minutos en coche al norte de la ciudad de Ras Al Khaimah, cerca de Ar Rams.'
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-El fuerte de Dhayah es el último fuerte de montaña que queda en pie en los EAU: la mayoría de los fuertes históricos del país están a nivel del suelo, pero este corona un afloramiento rocoso natural sobre los palmerales de Ar Rams. Sus torres de adobe y piedra datan del siglo XIX, y el fuerte ocupa un lugar realmente dramático en la historia emiratí: aquí es donde la familia gobernante Qawasim hizo su última resistencia frente a un ataque de la Compañía Británica de las Indias Orientales en 1819, un episodio que llevó directamente a los tratados que dieron forma a los actuales "Estados de la Tregua" (Trucial States).
+El fuerte de Dhayah es el fuerte en lo alto de una colina más elevado de los EAU: la mayoría de los fuertes históricos del país están a nivel del suelo, pero este corona un afloramiento rocoso natural sobre los palmerales de Ar Rams. Sus torres de adobe y piedra datan del siglo XIX, y el fuerte ocupa un lugar realmente dramático en la historia emiratí: aquí es donde la familia gobernante Qawasim hizo su última resistencia frente a un ataque de la Compañía Británica de las Indias Orientales en 1819, un episodio que llevó directamente a los tratados que dieron forma a los actuales "Estados de la Tregua" (Trucial States).
 
 Aunque se restauró a finales de la década de 1990, Dhayah todavía se siente crudo y expuesto en su colina, que es precisamente lo que hace que la vista desde arriba merezca la subida.
 

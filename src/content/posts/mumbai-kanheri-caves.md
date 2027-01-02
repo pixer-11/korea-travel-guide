@@ -74,11 +74,11 @@ faq:
     a: Since the caves are inside Sanjay Gandhi National Park, you can combine the visit with the park's lion and tiger safari sections, boating at the park's lake, or simply extra time walking the forest trails around the caves.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
-You come around a bend in the park road and the traffic noise of Mumbai simply stops. In its place: teak and mango trees, the whoop of langurs somewhere up in the canopy, and then, rising out of a basalt hillside, dozens of dark doorways cut straight into the rock. Kanheri isn't one cave. It's a small monastic city, more than a hundred chambers carved between roughly the 1st century BCE and the 10th century CE, when Buddhist monks used this hill as a retreat and teaching centre on the old trade route between the coast and the Deccan plateau.
+You come around a bend in the park road and the traffic noise of Mumbai simply stops. In its place: teak and mango trees, the whoop of langurs somewhere up in the canopy, and then, rising out of a basalt hillside, dozens of dark doorways cut straight into the rock. Kanheri isn't one cave. It's a small monastic city, more than a hundred chambers carved between roughly the 1st and the 10th century CE, when Buddhist monks used this hill as a retreat and teaching centre on the old trade route between the coast and the Deccan plateau.
 
 Stone benches, water cisterns, and sleeping cells are still visible, along with worn reliefs of the Buddha and bodhisattvas and faint traces of painted plaster on a few ceilings. The scale is what stays with you. You keep climbing and there's another courtyard, another chapel, another row of cells cut into the cliff.
 

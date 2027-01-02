@@ -1,17 +1,17 @@
 ---
 lang: es
 slug: brighton-the-lanes
-srcHash: '8f56db136d4e'
+srcHash: 'a39a0ba57ee7'
 title: 'The Lanes: guía de viaje de Brighton (4.6★)'
 description: 'En pleno centro de Brighton, entre North Street y el paseo marítimo, The Lanes forma una maraña de callejones estrechos conocidos como twittens. 4.6★ (119 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: En pleno centro de Brighton, entre North Street y el paseo marítimo, The Lanes forma una maraña de callejones estrechos que aquí llaman twittens. Su trazado reproduce el de Brighthelmstone, la antigua villa de pescadores, y en el corazón del barrio se abre la pequeña Brighton Square. Para recorrerlo a pie bastan entre una y dos horas. Desde la estación de Brighton se llega en 10 a 15 minutos cuesta abajo, y tanto el Pabellón Real (Royal Pavilion) como la playa quedan a pocos minutos.
+quickAnswer: En pleno centro de Brighton, entre North Street y el paseo marítimo, The Lanes forma una maraña de callejones estrechos que aquí llaman twittens. La zona formaba parte de Brighthelmstone, la antigua villa de pescadores, y en el corazón del barrio se abre la pequeña Brighton Square. Para recorrerlo a pie bastan entre una y dos horas. Desde la estación de Brighton se llega en 10 a 15 minutos cuesta abajo, y tanto el Pabellón Real (Royal Pavilion) como la playa quedan a pocos minutos.
 faq:
   - q: ¿Cómo se llega a The Lanes desde la estación de Brighton?
     a: Baje por Queen's Road y West Street en dirección al mar y gire a la izquierda por North Street, Ship Street o Duke Street. El trayecto dura unos 10 a 15 minutos. Como los callejones son en su mayoría peatonales, lo más práctico es entrar a pie.
   - q: ¿Cuánto tiempo conviene dedicar a The Lanes?
     a: Con una o dos horas basta para recorrer los principales twittens, encontrar Brighton Square y curiosear en joyerías y anticuarios. Si lo combina con el Pabellón Real o el paseo marítimo, ambos a pocos minutos, reserve más tiempo.
   - q: ¿En qué se diferencian The Lanes y North Laine?
-    a: The Lanes es el barrio antiguo de callejones estrechos y trazado medieval situado al sur de North Street, conocido por sus joyerías y anticuarios. North Laine es una zona comercial distinta, al norte de North Street y más cerca de la estación, con un carácter más independiente y bohemio.
+    a: The Lanes es el barrio antiguo de callejones estrechos situado al sur de North Street, conocido por sus joyerías y anticuarios. North Laine es una zona comercial distinta, al norte de North Street y más cerca de la estación, con un carácter más independiente y bohemio.
   - q: ¿Cuál es el mejor momento para pasear por The Lanes?
     a: Antes de que abran las tiendas es cuando hay más calma para apreciar el trazado de las calles. Una vez abiertas, los callejones laterales y Brighton Square suelen estar más tranquilos que las vías de paso principales. Los horarios varían de una tienda a otra, así que conviene consultarlos con cada comercio antes de ir.
   - q: ¿Qué más hay cerca de The Lanes?
@@ -22,7 +22,7 @@ faq:
 
 Basta con dejar atrás North Street para que la ciudad se estreche a su alrededor. Los callejones se van cerrando hasta que dos personas que caminan una junto a otra ocupan todo el ancho. Los escaparates quedan tan próximos que parecen tocarse de un lado a otro del pasaje. Las grandes postales de Brighton, con las cúpulas del Pabellón y el muelle, están a solo unos minutos, aunque desde aquí no se ve ninguna de ellas.
 
-Se trata de la zona más antigua de la ciudad. Su red de calles se remonta a Brighthelmstone, la villa de pescadores que ya existía mucho antes de que el Príncipe Regente pusiera Brighton de moda. Casi todos los edificios son posteriores y datan de los siglos XVIII y XIX. Lo medieval es el trazado apretado y sinuoso que los separa, y por eso es tan fácil perder la orientación una y otra vez.
+Se trata de la zona más antigua de la ciudad. Formaba parte de Brighthelmstone, la villa de pescadores que ya existía mucho antes de que el Príncipe Regente pusiera Brighton de moda. Casi todos los edificios son posteriores y datan de los siglos XVIII y XIX. El trazado apretado y sinuoso que los separa ya estaba completo en 1792, y por eso es tan fácil perder la orientación una y otra vez.
 
 ## Cómo encontrar Brighton Square
 
@@ -44,7 +44,7 @@ The Lanes es famoso sobre todo por sus joyerías y anticuarios, con escaparates 
 
 Lo más natural es salir de la estación de Brighton. Baje en línea recta por Queen's Road y West Street en dirección al mar. Al girar a la izquierda por North Street, Ship Street o Duke Street, los callejones comienzan casi de inmediato.
 
-A grandes rasgos, el barrio queda delimitado por North Street al norte, West Street al oeste, East Street al este y las calles del paseo marítimo al sur. La mayoría de los callejones son peatonales. No tiene sentido entrar en coche, así que conviene aparcar en otra parte o llegar en tren.
+A grandes rasgos, el barrio queda delimitado por North Street al norte, Ship Street al oeste, East Street al este, y Prince Albert Street y Bartholomew Square al sur. La mayoría de los callejones son peatonales. No tiene sentido entrar en coche, así que conviene aparcar en otra parte o llegar en tren.
 
 ## Recorrer los twittens sin perderse
 

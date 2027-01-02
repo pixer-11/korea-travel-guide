@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-deoksugung-palace
-srcHash: '50852c674929'
+srcHash: '64f910611b8d'
 title: 'Palacio Deoksugung: Guía de viaje de Seúl (4.6★)'
 description: 'El Palacio Deoksugung se encuentra en Sejong-daero, en el distrito de Jung de Seúl, justo enfrente del Ayuntamiento. Abre de 9:00 a 21:00 y suele cerrar los lunes. 4.6★ (20.656 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Palacio Deoksugung se encuentra en Sejong-daero, en el distrito de Jung de Seúl, justo enfrente del Ayuntamiento. Abre de 9:00 a 21:00 y suele cerrar los lunes. Conviene acudir a la ceremonia del Cambio de la Guardia Real en la puerta Daehanmun y luego pasear por el camino junto al muro de piedra en Deoksugung-gil. Los fines de semana, entre las 11:00 y las 20:00, se concentra la mayor afluencia, así que una visita temprana entre semana o a última hora de la tarde resulta más tranquila.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué este palacio destaca
 
-Deoksugung es el único de los cinco grandes palacios de Seúl que alberga dentro de sus muros un edificio de piedra de estilo occidental: el Seokjojeon, construido en 1910 bajo la influencia de la época colonial japonesa. Esa mezcla de hanok y piedra neoclásica lo distingue de Gyeongbokgung o Changdeokgung. Se convirtió en residencia del emperador Gojong a partir de 1897 y siguió siendo la sede del efímero Imperio Coreano.
+Deoksugung es el único de los cinco grandes palacios de Seúl que alberga dentro de sus muros un edificio de piedra de estilo occidental: el Seokjojeon, iniciado bajo el emperador Gojong en 1900 y terminado en 1910. Esa mezcla de hanok y piedra neoclásica lo distingue de Gyeongbokgung o Changdeokgung. Se convirtió en residencia del emperador Gojong a partir de 1897 y siguió siendo la sede del efímero Imperio Coreano.
 
 La entrada queda justo enfrente del Ayuntamiento de Seúl, en Sejong-daero, uno de los cruces más reconocibles de la ciudad. La estación de Seoul City Hall (líneas 1 o 2, salida 2) deja a los visitantes casi en la puerta.
 

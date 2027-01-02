@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: glasgow-kibble-palace
-srcHash: 'bad32cf55560'
+srcHash: 'bfba092db5d1'
 title: 'Kibble Palace: guía de viaje de Glasgow (4.8★)'
 description: 'El Kibble Palace es el invernadero victoriano con cúpula del Jardín Botánico de Glasgow, en el West End, a pocos minutos a pie de la estación de metro de Hillhead. Con 4.8★ (873 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: En pleno West End, dentro del Jardín Botánico de Glasgow (Glasgow Botanic Gardens), se alza el Kibble Palace, un invernadero victoriano coronado por una cúpula y situado a pocos minutos a pie de la estación de metro de Hillhead. Abre todos los días a las 10am. El momento más tranquilo es de 10am a 11am los días laborables. En verano cierra a las 6pm y en invierno conviene organizar la visita para terminar a más tardar a las 4pm. Conviene evitar los fines de semana entre las 11am y las 4pm, la franja de mayor afluencia.
@@ -22,7 +22,7 @@ faq:
 
 El Kibble Palace no se concibió para Glasgow. Su creador, el ingeniero John Kibble, lo levantó como invernadero de su propia casa en Coulport, a orillas del Loch Long. En 1873 mandó desmontarlo y transportarlo en barco Clyde arriba hasta el Jardín Botánico, donde volvió a montarse con unas dimensiones mayores.
 
-Está construido en hierro forjado y vidrio curvado. Una gran cúpula circular se une, mediante un breve pasillo, a otra cúpula más pequeña que hace de entrada. Entre 2003 y 2006 se desmontó por completo para restaurar la estructura de hierro y sustituir los cristales, y después se reconstruyó en el mismo lugar.
+Está construido en hierro forjado y vidrio curvado. Una gran cúpula circular se une, mediante un breve pasillo, a otra cúpula más pequeña que hace de entrada. En un proyecto concluido en 2006 se desmontó por completo para restaurar la estructura de hierro y sustituir los cristales, y después se reconstruyó en el mismo lugar.
 
 El edificio guarda además un pasado cívico. En la época en que la cúpula servía también como sala de actos, tanto Benjamin Disraeli como William Gladstone pronunciaron bajo este techo sus discursos como rectores de la Universidad de Glasgow.
 

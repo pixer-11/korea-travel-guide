@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: los-angeles-old-los-angeles-zoo
-srcHash: 'a9ef3512bd5a'
+srcHash: '11eee8449aa9'
 title: 'Antiguo Zoológico de Los Ángeles: Guía de viaje (4.6★)'
 description: 'El Antiguo Zoológico de Los Ángeles es un sitio en ruinas, gratuito y al aire libre, dentro de Griffith Park, donde se puede caminar entre grutas de concreto agrietadas y cubiertas de grafiti que albergaron animales desde 1912 hasta el cierre del zoológico en 1966. 4.6★ (1,524 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El Antiguo Zoológico de Los Ángeles es un sitio en ruinas, gratuito y al aire libre, dentro de Griffith Park, donde se puede caminar entre grutas de concreto agrietadas y cubiertas de grafiti que albergaron animales desde 1912 hasta el cierre del zoológico en 1966. Abre todos los días de 5:30 a. m. a 10:30 p. m., y el momento más tranquilo es los fines de semana por la mañana, entre las 7 y las 9, antes de que los grupos con picnics y los niños que trepan por las jaulas tomen el lugar a media mañana. Calcula entre 45 y 90 minutos para la visita, usa calzado que no te importe ensuciar y lleva una linterna frontal si quieres asomarte a las jaulas más oscuras.
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué ir
 
-Al doblar una curva del camino del parque, aparece de pronto una hilera de cuevas de concreto talladas en la ladera, con barrotes todavía atornillados en algunas de las aberturas y musgo cubriendo las sombras del interior. Esto es lo que queda del zoológico original de Los Ángeles, que funcionó aquí desde 1912 hasta 1966, año en que los animales fueron trasladados al actual LA Zoo, un par de kilómetros al norte.
+Al doblar una curva del camino del parque, aparece de pronto una hilera de cuevas de concreto talladas en la ladera, con barrotes todavía atornillados en algunas de las aberturas y musgo cubriendo las sombras del interior. Esto es lo que queda del Griffith Park Zoo, el zoológico de la ciudad desde 1912 hasta 1966, año en que los animales fueron trasladados al actual LA Zoo, unos tres kilómetros al norte.
 
 En lugar de demoler las viejas grutas, la ciudad las dejó en pie, y Griffith Park terminó incorporándolas sin mayor aviso a su red de senderos. El resultado es una ruina genuinamente extraña y semisalvaje —mitad zoológico abandonado, mitad parque comunitario— donde los niños trepan por antiguas jaulas de osos mientras las mesas de picnic descansan a apenas seis metros de lo que alguna vez fue un recinto de leones.
 

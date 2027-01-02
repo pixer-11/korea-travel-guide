@@ -84,12 +84,12 @@ faq:
       El Museo del Barrio sit just across 5th Avenue.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-Most people who wander into Central Park from the Upper East Side never make it this far north, which is exactly why the Conservatory Garden feels like a different park altogether. There's no traffic noise bleeding through the trees, no tour groups clustered around a statue. Instead you get clipped yew hedges, a long allée of crabapple trees, and the kind of quiet that makes you drop your voice without meaning to.
+Most people who wander into Central Park from the Upper East Side never make it this far north, which is exactly why the Conservatory Garden feels like a different park altogether. There's no traffic noise bleeding through the trees, no tour groups clustered around a statue. Instead you get clipped yew hedges, long allées of crabapple trees, and the kind of quiet that makes you drop your voice without meaning to.
 
 It's the only formal garden inside Central Park, built in 1937 on the site of an actual conservatory (a glass greenhouse structure), and it's laid out in three distinct national styles (Italian, French, and English) each with its own mood and its own fountain.
 
@@ -99,9 +99,9 @@ The garden sits at 1233 5th Ave, on the park's eastern edge at 105th Street, in 
 
 ## What to see
 
-Start in the **Italian Garden** at the center, the formal core you enter through the Vanderbilt Gate: a wide lawn framed by wisteria-covered pergolas and a tiered fountain, with the crabapple allée running north. To the south, the **French Garden** unfolds as a sunken parterre, geometric beds of seasonal annuals arranged around the Untermyer Fountain, its bronze figures of three dancing maidens by Walter Schott the garden's best-known piece.
+Start in the **Italian Garden** at the center, the formal core you enter through the Vanderbilt Gate: a wide lawn with a single fountain jet at the back, flanked by twin crabapple allées and closed off by a curved wisteria pergola. To the north, the **French Garden** unfolds as a sunken parterre, geometric beds of seasonal annuals arranged around the Untermyer Fountain, its bronze figures of three dancing maidens by Walter Schott the garden's best-known piece.
 
-To the north, the **English Garden** is looser and more romantic: curving paths, a lily pond, and the Burnett Fountain, dedicated to Frances Hodgson Burnett, author of *The Secret Garden*, fitting, since this whole space has that hidden-door feeling. Spring brings tulips and the crabapple bloom in late April/early May; the pergola's wisteria follows shortly after. Chrysanthemums take over the French Garden by fall, and even in winter the boxwood structure holds its shape. Budget 45 minutes for a walk-through, an hour or more if you brought a book or a sandwich.
+To the south, the **English Garden** is looser and more romantic: curving paths, a lily pond, and the Burnett Fountain, dedicated to Frances Hodgson Burnett, author of *The Secret Garden*, fitting, since this whole space has that hidden-door feeling. Spring brings tulips and the crabapple bloom in late April/early May; the pergola's wisteria follows shortly after. Chrysanthemums take over the French Garden by fall, and even in winter the boxwood structure holds its shape. Budget 45 minutes for a walk-through, an hour or more if you brought a book or a sandwich.
 
 ## When to go
 

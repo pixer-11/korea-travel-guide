@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: gangneung-ojukheon
-srcHash: '6c499dd918dd'
+srcHash: '16daa5e837da'
 title: 'Ojukheon: Guía de viaje de Gangneung (4,4★)'
 description: 'Ojukheon es la casa-museo histórica más importante de Gangneung, lugar de nacimiento del erudito Yi Yulgok y de su madre, la artista Shin Saimdang. 4,4★ (10.801 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Ojukheon es la casa-museo histórica más importante de Gangneung, lugar de nacimiento del erudito Yi Yulgok y de su madre, la artista Shin Saimdang. Abre todos los días de 9:00 a 18:00, con la última entrada a las 17:00, así que reserva entre 60 y 90 minutos. Es un lugar muy visitado más que un secreto tranquilo, así que procura ir un día laborable por la mañana, poco después de la apertura, para evitar los grupos turísticos.
@@ -22,7 +22,7 @@ faq:
 
 Ojukheon no es solo una casa antigua: es lo más parecido que tiene Corea a un santuario dedicado a su pareja de madre e hijo más famosa. Shin Saimdang, célebre pintora y calígrafa, crió aquí a su hijo Yi Yulgok, quien llegaría a convertirse en uno de los eruditos confucianos más influyentes de la dinastía Joseon. Ambos aparecen hoy en los billetes coreanos, lo que da una idea de cuán arraigado está este lugar en la memoria nacional.
 
-Al cruzar la puerta, entras en un recinto residencial de 500 años de antigüedad, no en una reconstrucción pensada para turistas. El bambú negro que crece en la propiedad da nombre al lugar. "Ojuk" significa bambú negro, y podrás ver cómo sus tallos se mecen con un suave susurro junto a los edificios de madera originales.
+Al cruzar la puerta, entras en un recinto levantado en torno a una casa de finales del siglo XV. En 1975 se añadió un santuario, y los edificios antiguos se han restaurado desde entonces. El bambú negro que crece en la propiedad da nombre al lugar. "Ojuk" significa bambú negro, y podrás ver cómo sus tallos se mecen con un suave susurro junto a la casa antigua.
 
 ## Qué verás
 

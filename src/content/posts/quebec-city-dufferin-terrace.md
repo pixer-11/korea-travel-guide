@@ -68,14 +68,14 @@ faq:
     a: A toboggan slide is set up near the Château Frontenac end, with wooden toboggans running down an icy track. The dates depend on conditions, so check before you go, and wear boots with good grip for the icy boards.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-27'
+updatedDate: '2027-01-02'
 ---
 
 ## Planks above a cliff
 
 Under your feet are boards, not stone. Dufferin Terrace is a broad wooden promenade on the edge of Cap Diamant, with a railing between you and a sheer drop to the rooftops of Lower Town. Behind you rises the copper-roofed bulk of the Château Frontenac. In front of you is the St. Lawrence, narrowing here on its way to the Atlantic.
 
-The terrace dates to the mid-1800s and is named for Lord Dufferin, a Governor General of Canada. Its green-and-white kiosks with their pointed roofs come from that Victorian era of strolling for the view. Everyone still comes for the same thing.
+The terrace was inaugurated in 1879 and is named for Lord Dufferin, a Governor General of Canada. Its green-and-white kiosks with their pointed roofs come from that Victorian era of strolling for the view. Everyone still comes for the same thing.
 
 ## What you're looking at
 

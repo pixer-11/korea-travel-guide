@@ -54,14 +54,14 @@ faq:
   - q: Are the walls suitable for young children or people with limited mobility?
     a: You get up at each bar by steep, uneven steps, and there is no step-free access to most of the circuit. Parts of the inner side have no railing, so keep small children close and on the wall side. Pushchairs and prams aren't allowed on the walls.
 aiGenerated: true
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 
 ## A walkway at rooftop height
 
 The walkway runs level with York's chimney pots. Below you, traffic threads through stone gateways that carts once squeezed through. On one side you look over back gardens and terraced roofs. On the other, the grass bank drops away, and in spring it is covered in daffodils.
 
-The stone is pale magnesian limestone, most of it medieval, laid over lines first set down when the Romans founded their fortress here in 71 CE. The parapet is lower than you expect. On many stretches the inner side has no barrier at all, so you walk with the city falling open beside you.
+The stone is pale magnesian limestone, most of it medieval. Only about half of the circuit follows the line of the fortress the Romans founded here in 71 CE. The parapet is lower than you expect. On many stretches the inner side has no barrier at all, so you walk with the city falling open beside you.
 
 ## Reading the walls from gate to gate
 

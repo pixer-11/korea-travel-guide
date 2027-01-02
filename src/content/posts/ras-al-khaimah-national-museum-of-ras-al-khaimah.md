@@ -58,12 +58,12 @@ faq:
     a: Yes, it's compact enough for a focused 45-minute visit and pairs well with a walk through the nearby Old Town souq or creek area.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 You spot the fort before you spot the sign. A squat, sand-coloured tower with crenellated edges rises over Old Town's low rooftops, looking less like a museum and more like what it actually is, a fortified palace that housed the ruling Al Qawasim family until the 1960s.
 
-That history is the whole point of a visit here. The structure was rebuilt after British naval forces attacked it in 1820, and the repairs are visible if you know where to look: patched coral-stone walls, a watchtower angled for sightlines over the creek and the sea beyond.
+That history is the whole point of a visit here. The structure was rebuilt after British forces attacked it in the campaign of 1819–20, and the repairs are visible if you know where to look: patched coral-stone walls, a watchtower angled for sightlines over the creek and the sea beyond.
 
 ## Why it's worth the detour
 

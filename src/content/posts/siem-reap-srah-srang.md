@@ -57,11 +57,11 @@ faq:
     a: Yes, it offers a quieter, less crowded alternative sunrise spot with open water views rather than temple silhouettes, and it's still under-the-radar compared to the park's headline sites.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 Most people rushing between Angkor Wat and Ta Prohm never turn off for Srah Srang, and that's exactly why it's worth the detour. This is a man-made reservoir, about 700 metres long, dug to supply water and mark royal ceremony.
 
-You reach it via a sandstone landing terrace on the western bank, guarded by stone lions and a pair of naga serpents whose bodies form the balustrade. The steps lead straight down to the water's edge, angled so that sunrise lands directly across the reservoir in front of you. Behind you, low sugar palms and dry dipterocarp forest ring the water on three sides.
+You reach it via a landing terrace on the western bank, guarded by stone lions and a pair of naga serpents whose bodies form the balustrade. The steps lead straight down to the water's edge, angled so that sunrise lands directly across the reservoir in front of you. Behind you, low sugar palms and dry dipterocarp forest ring the water on three sides.
 
 ## The sunrise that isn't Angkor Wat's
 
@@ -92,6 +92,6 @@ Midday sun flattens the reflection and brings heat with little shade around the 
 The practical move locals and drivers use is to combine the two sites in one stop. Banteay Kdei, the Buddhist monastery temple directly across the road, takes 30 to 45 minutes to explore and pairs naturally with a sunrise or late-afternoon look at Srah Srang.
 
 - Ask your tuk-tuk driver for "Srah Srang and Banteay Kdei together": it's a standard combination on the small circuit
-- Wear sandals or shoes you don't mind getting dusty; the terrace steps and shoreline are uneven sandstone
+- Wear sandals or shoes you don't mind getting dusty; the terrace steps and shoreline are uneven
 - Don't count on a drinks vendor; there's rarely one set up here, so carry your own water
 - Respect the terrace itself; the naga balustrade is original stonework, not a modern replica for climbing on

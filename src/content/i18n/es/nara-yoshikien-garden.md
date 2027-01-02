@@ -1,19 +1,19 @@
 ---
 lang: es
 slug: nara-yoshikien-garden
-srcHash: '3ec8d1a26d51'
+srcHash: '3b04c0469b82'
 title: 'Jardín Yoshikien: Guía de viaje de Nara (4.6★)'
 description: 'El jardín Yoshikien es un tranquilo jardín de paseo "tres en uno" justo al lado de Nara Park, abierto de 9:00 a 17:00, y está realmente infravalorado en comparación con sus famosos vecinos Todai-ji e Isuien. 4.6★ (1.330 reseñas): qué dicen los visitantes, horarios y consejos.'
-quickAnswer: El jardín Yoshikien es un tranquilo jardín de paseo "tres en uno" justo al lado de Nara Park, abierto de 9:00 a 17:00, y está realmente infravalorado en comparación con sus famosos vecinos Todai-ji e Isuien. Los visitantes extranjeros actualmente entran gratis. Los fines de semana, la mayor tranquilidad se disfruta a partir de las 16:00 y la mayor afluencia se da de mediodía a las 15:00, así que procura llegar a las 16:00, antes de la última entrada a las 16:30.
+quickAnswer: El jardín Yoshikien es un tranquilo jardín de paseo "tres en uno" justo al lado de Nara Park, abierto de 9:00 a 17:00, y está realmente infravalorado en comparación con sus famosos vecinos Todai-ji e Isuien. La entrada es gratuita. Los fines de semana, la mayor tranquilidad se disfruta a partir de las 16:00 y la mayor afluencia se da de mediodía a las 15:00, así que procura llegar a las 16:00, antes de la última entrada a las 16:30.
 faq:
   - q: ¿La entrada al jardín Yoshikien es gratuita?
-    a: 'Sí, para los visitantes internacionales: los turistas extranjeros actualmente obtienen entrada gratuita presentando identificación, mientras que los visitantes nacionales japoneses pagan una pequeña tarifa de entrada en la puerta. Las políticas pueden cambiar, así que conviene confirmarlo al llegar.'
+    a: Sí. La entrada es gratuita para todo el mundo desde abril de 2020.
   - q: ¿Cómo se llega al jardín Yoshikien desde la estación de Nara?
     a: Es una caminata de unos 20-25 minutos desde la estación JR Nara o la estación Kintetsu Nara, atravesando Nara Park y pasando por los prados de los ciervos en dirección a Todai-ji, con el jardín situado justo después del jardín Isuien.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Los fines de semana, procura llegar a las 16:00 para disfrutar del momento más tranquilo del día. La última entrada es a las 16:30 y el jardín cierra a las 17:00. Conviene evitar el mediodía de los fines de semana, especialmente de 12:00 a 15:00, cuando está más concurrido con excursionistas de un día.
   - q: ¿Cuánto tiempo debería dedicar a Yoshikien?
-    a: Calcula entre 30 y 45 minutos para recorrer los tres jardines y sentarse en la terraza de la casa de té; añada más tiempo si lo combina con el vecino Isuien.
+    a: Calcula entre 30 y 45 minutos para recorrer los tres jardines; añade más tiempo si lo combinas con el vecino Isuien.
   - q: ¿Cuál es la mejor temporada para ver Yoshikien?
     a: Finales de noviembre, con el color otoñal de los arces en su punto máximo, es la temporada estrella, aunque el verdor fresco de la primavera y las ocasionales flores también valen la pena.
 ---
@@ -24,11 +24,11 @@ Ahí está su encanto. Mientras los autobuses turísticos se vacían en Todai-ji
 
 ## Por qué este jardín, y no el famoso de al lado
 
-Yoshikien no es un solo jardín, sino tres, dispuestos uno junto a otro en el mismo terreno. Hay un jardín de estanque con piedras de paso y un puente pintado de rojo, un jardín de musgo sombreado por arces, y un jardín de ceremonia del té centrado en una rústica casa de té de madera.
+Yoshikien no es un solo jardín, sino tres, dispuestos uno junto a otro en el mismo terreno. Hay un jardín de estanque que sigue las ondulaciones y curvas naturales del terreno, un jardín de musgo con una casa de té con techo de paja y un jardín de flores de temporada que se usan en la ceremonia del té.
 
 Cada estilo cambia por completo el ambiente a medida que te desplazas entre ellos. El jardín de musgo, en particular, tiene esa alfombra profunda, casi de terciopelo verde, por la que se hacen famosos los jardines de Kioto, pero sin las multitudes.
 
-El vecino Isuien es más antiguo y está más cuidado, e incorpora a su vista las colinas del monte Wakakusa. Yoshikien es más rústico, más tranquilo y, desde hace algunos años, gratuito para los visitantes extranjeros, lo que hace que combinar ambos sea una tarde fácil y económica.
+El vecino Isuien es más antiguo y está más cuidado, e incorpora a su vista las colinas del monte Wakakusa. Yoshikien es más rústico, más tranquilo y gratuito, lo que hace que combinar ambos sea una tarde fácil y económica.
 
 ## Cómo llegar
 
@@ -45,7 +45,7 @@ No hay ninguna estación de tren directamente en el jardín, así que conviene i
 
 ## Qué verás realmente
 
-La casa de té es el punto focal visual de todo el recinto, con su madera oscura y sus mamparas de papel enmarcadas por arbustos recortados y un estanque quieto. Puedes sentarte en la terraza y contemplar las carpas koi deslizándose bajo los nenúfares.
+La casa de té con techo de paja del jardín de musgo es el punto focal visual de todo el recinto. Se alquila para reuniones de té, así que disfrútala desde el sendero a menos que la hayas reservado.
 
 Los senderos serpentean entre los tres jardines sin apenas señalización, lo cual es parte de su encanto: la idea es vagar sin rumbo fijo, no seguir flechas. Los bancos aparecen justo en los momentos oportunos, normalmente orientados hacia un estanque o un grupo especialmente bonito de arces.
 
@@ -63,10 +63,10 @@ Si lo visitas en fin de semana, procura llegar a las 16:00, cuando la luz se vue
 
 Los locales tratan Yoshikien como una parada de descompresión después de la intensidad de Todai-ji y las multitudes de ciervos, no como un destino estrella; visítalo con ese mismo espíritu. Ve a las 16:00 para disfrutar de los senderos más despejados y la luz más suave.
 
-Lleva tu pasaporte o identificación. Como visitante internacional, normalmente obtienes entrada gratuita, a diferencia de los visitantes nacionales, que pagan una pequeña tarifa de entrada; el personal de la puerta te lo preguntará.
+No hay nada que pagar en la puerta. La entrada es gratuita para todo el mundo, vengas de donde vengas.
 
-Tómatelo con calma: no es un jardín para recorrer en diez minutos. Entre treinta y cuarenta y cinco minutos te permiten sentarte en la terraza de la casa de té en lugar de solo fotografiarla.
+Tómatelo con calma: no es un jardín para recorrer en diez minutos. Entre treinta y cuarenta y cinco minutos te permiten disfrutar de los tres jardines en lugar de solo fotografiarlos.
 
-Lleva calzado que puedas quitarte con facilidad si entras en la casa de té, y mantén la voz baja: es un espacio contemplativo, no un decorado para fotos. No hace falta llevar efectivo una vez dentro; el proceso de compra de entradas en la puerta es sencillo y rápido.
+Mantén la voz baja: es un espacio contemplativo, no un decorado para fotos.
 
 Olvídate del impulso de buscar una tienda de recuerdos: aquí apenas hay una, y precisamente ese es el punto.

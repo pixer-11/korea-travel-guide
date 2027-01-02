@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: sheung-wan-liang-yi-museum
-srcHash: 'beca7ffd0611'
+srcHash: '57a6f91cc88b'
 title: 'Museo Liang Yi: guía de viaje por Sheung Wan'
 description: El Museo Liang Yi, en Hollywood Road, en Sheung Wan, reúne una colección privada de mobiliario chino antiguo y estuches de tocador europeos poco comunes. Se visita con cita previa, de lunes a viernes de 10:00 a 18:00.
 quickAnswer: El Museo Liang Yi, en Hollywood Road, en Sheung Wan, alberga una colección privada de mobiliario chino antiguo y estuches de tocador europeos poco comunes; abre solo de lunes a viernes, de 10:00 a 18:00, y permanece cerrado todo el fin de semana. Como el acceso es solo con cita previa y los grupos se mantienen reducidos, es una de las pocas visitas a museos genuinamente tranquilas que quedan en la isla de Hong Kong. Conviene reservar con antelación por correo electrónico o a través del sitio web del museo, ya que no existe taquilla para compra directa.
@@ -20,7 +20,7 @@ faq:
 
 La mayoría de quienes recorren Hollywood Road van en busca de tiendas de antigüedades y del aroma a mariscos secos que sube desde Des Voeux Road. El Museo Liang Yi, sin embargo, se esconde tras una fachada sin distintivos, casi como una fortaleza, en el número 181-199 de Hollywood Rd, y quien no sepa de su existencia pasará de largo sin notarlo.
 
-Ese anonimato es deliberado. Se trata de un museo privado que el coleccionista Peter Fung abrió en 2014 y que dirige su hija Lynn, y no busca atraer multitudes como sus vecinos. En su interior, cuatro plantas albergan una de las colecciones privadas de mobiliario clásico chino más importantes del mundo, junto con una colección aparte de estuches de tocador europeos y estadounidenses de comienzos del siglo XX.
+Ese anonimato es deliberado. Se trata de un museo privado que el coleccionista Peter Fung abrió en 2014 y que dirige su hija Lynn, y no busca atraer multitudes como sus vecinos. En su interior, cuatro plantas albergan una de las colecciones privadas de mobiliario clásico chino más importantes del mundo, junto con una colección aparte de estuches de tocador europeos y estadounidenses que van de finales de la década de 1880 a la de 1960.
 
 ## Por qué este museo funciona de otra manera
 
@@ -45,7 +45,7 @@ Armarios, camas de día y sillas de erudito están dispuestos de manera que se p
 
 ## Donde Oriente se encuentra con los estuches de tocador
 
-La segunda colección, en el piso de arriba, supone un giro radical respecto a la madera dura de la dinastía Ming: estuches de tocador europeos, en su mayoría de oro y esmalte, de comienzos del siglo XX. Sobre el papel puede parecer una combinación extraña, pero en realidad refleja las dos grandes pasiones del fundador como coleccionista, más que un intento de unificar un tema.
+La segunda colección, en el piso de arriba, supone un giro radical respecto a la madera dura de la dinastía Ming: estuches de tocador europeos, en su mayoría de oro y esmalte, fabricados desde finales de la década de 1880 hasta la de 1960. Sobre el papel puede parecer una combinación extraña, pero en realidad refleja las dos grandes pasiones del fundador como coleccionista, más que un intento de unificar un tema.
 
 Estos estuches fueron creados por casas como Cartier y Van Cleef & Arpels para una clientela que consideraba una pieza compacta y enjoyada tanto un utensilio como un símbolo de estatus. En su interior, compartimentos a medida guardaban polvo facial, lápiz labial, un peine y, en ocasiones, un pequeño reloj, todo bajo una tapa esmaltada o cubierta de piedras preciosas. Es un contrapunto más pequeño y reluciente frente a la madera oscura de la planta baja.
 

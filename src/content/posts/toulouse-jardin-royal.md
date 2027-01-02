@@ -69,23 +69,23 @@ faq:
     a: No café on site; pick up a picnic beforehand from a bakery or market stall along Rue Ozenne or Allées Jules Guesde and eat by the pond.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
-Jardin Royal sits at the point where Rue Ozenne meets Allées Jules Guesde, on the southeastern edge of central Toulouse, and it's the oldest of the three connected gardens that spread out from here toward the Grand Rond. Laid out in the 1750s, it predates the more famous roundabout garden next door by over a century, and it still carries the formal bones of that era: symmetrical paths, mature trees planted for their rarity rather than their shade, and a central pond that anchors the whole layout.
+Jardin Royal sits at the point where Rue Ozenne meets Allées Jules Guesde, on the southeastern edge of central Toulouse, and it's the oldest of the three connected gardens that spread out from here toward the Grand Rond. Laid out in 1754 as the first public garden in Toulouse, it was remade as an English-style garden between 1861 and 1863, like the Grand Rond next door. Mature trees and a central pond anchor the layout.
 
-You come here for the trees as much as anything. The garden was planted with exotic and imported species long before "botanical garden" was a marketing term, and many of those original specimens are still standing, now enormous, their canopies doing most of the work of shaping the light on the paths below. Benches line the main walks, positioned so you're facing the pond or a stand of trees rather than the road.
+You come here for the trees as much as anything. Ginkgo, cedar of Lebanon, tulip tree, Osage orange and magnolia all grow here, and their canopies do most of the work of shaping the light on the paths below. Benches line the main walks, positioned so you're facing the pond or a stand of trees rather than the road.
 
 ## The Saint-Exupéry corner
 
-Toward one side of the garden stands a statue of Antoine de Saint-Exupéry, the aviator and author of The Little Prince, who was born in Toulouse and trained here as a pilot with the Aéropostale mail service. It's a modest monument rather than a grand one, easy to miss if you're not looking for it, tucked among the trees rather than placed on a plinth in the open.
+Toward one side of the garden stands a statue of Antoine de Saint-Exupéry, the aviator and author of The Little Prince, who was born in Lyon and flew the mail between Toulouse and Dakar for the airline later called Aéropostale. It's a modest monument rather than a grand one, easy to miss if you're not looking for it, tucked among the trees rather than placed on a plinth in the open.
 
 It's worth the short detour off the main path. This is the kind of civic memorial that rewards knowing the backstory: Toulouse's aviation history runs deep, tied to the same Aéropostale routes that later became Air France, and the city still builds Airbus aircraft a few kilometers away. The statue is a quiet nod to that connection, not a tourist set piece.
 
 ## Reading the layout: three gardens, one walk
 
-Jardin Royal doesn't stand alone. It connects directly into the Grand Rond, the circular garden built around a roundabout of paths, which in turn connects to the Jardin des Plantes further along. Locals often walk all three as one continuous loop rather than treating Jardin Royal as a separate destination.
+Jardin Royal doesn't stand alone. A footbridge over the boulevard links it to the Grand Rond, the circular garden built around a roundabout of paths, which in turn connects to the Jardin des Plantes further along. Locals often walk all three as one continuous loop rather than treating Jardin Royal as a separate destination.
 
-If you only have time for one, Jardin Royal is the quietest and most formally laid out of the three; the Grand Rond has more open lawn and playground space, and the Jardin des Plantes leans more botanical with labeled plantings. Together the walk from one end to the other takes about 30-40 minutes at an unhurried pace.
+If you only have time for one, Jardin Royal is the quietest of the three; the Grand Rond has more open lawn and playground space, and the Jardin des Plantes leans more botanical with labeled plantings. Together the walk from one end to the other takes about 30-40 minutes at an unhurried pace.
 
 ## When to go
 
@@ -103,7 +103,7 @@ The pond is the natural gathering point. It's small by park standards, more orna
 
 The garden sits close to the Toulouse city center, an easy walk from Place Saint-Georges or the Capitole, and reachable on foot from the Palais de Justice or Carmes metro stops on Line B. Allées Jules Guesde also carries bus routes that stop within a couple of minutes' walk of the entrance.
 
-Because Jardin Royal opens directly onto the Grand Rond, there isn't a single obvious "main gate": you can enter from several points along Rue Ozenne, Allées Jules Guesde, or from the connecting paths inside the Grand Rond itself. Don't worry about finding a specific entrance; wherever you cross into the tree line, you're in the garden.
+There isn't a single obvious "main gate": you can enter from several points along Rue Ozenne and Allées Jules Guesde, or over the footbridge from the Grand Rond. Don't worry about finding a specific entrance; wherever you cross into the tree line, you're in the garden.
 
 ## Etiquette on the paths
 

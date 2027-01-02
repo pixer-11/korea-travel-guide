@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: da-nang-da-nang-museum-of-cham-sculpture
-srcHash: '8c0ca0223d96'
+srcHash: '5afca5ce4a24'
 title: 'Museo de Esculturas Cham de Da Nang: Guía de viaje (4,2★)'
 description: 'El Museo de Esculturas Cham de Da Nang se encuentra en 02 Đ. 2 Tháng 9, en Hải Châu, junto al río Han, y abre todos los días de 7:00 a 17:00. 4,2★ (8.402 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Museo de Esculturas Cham de Da Nang se encuentra en 02 Đ. 2 Tháng 9, en Hải Châu, junto al río Han, y abre todos los días de 7:00 a 17:00. Es de tamaño reducido, así que basta con reservar entre 45 minutos y hora y media. Conviene llegar entre las 7:00 y las 9:00 para recorrer las galerías de piedra arenisca antes de que lleguen los autobuses turísticos.
@@ -35,7 +35,7 @@ Desde la playa My Khe, el trayecto en coche cruzando uno de los puentes sobre el
 La colección está organizada por regiones —My Son, Tra Kieu, Dong Duong, Thap Mam—, cada una con un estilo escultórico propio que merece que uno se detenga a observarlo con calma.
 
 - El Altar de Tra Kieu, tallado con apsaras danzantes, es una de las piezas emblemáticas del museo.
-- Conviene buscar el Buda de Dong Duong, una de las piezas destacadas del museo.
+- Conviene buscar las piezas de Dong Duong, que fue un gran monasterio budista del reino cham. El famoso Buda de bronce hallado allí está en el Museo de Historia de Ciudad Ho Chi Minh.
 - La sala de Thap Mam reúne esculturas de un estilo propio, más estilizado y dramático que el de las demás regiones.
 - No hay que pasar por alto las pequeñas vitrinas laterales con textiles, instrumentos y utensilios cotidianos cham: completan las tallas religiosas con una visión de la vida diaria de la época.
 

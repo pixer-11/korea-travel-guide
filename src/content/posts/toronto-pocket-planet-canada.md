@@ -71,7 +71,7 @@ faq:
     a: Neither. No food is sold, and all you may bring is a reusable water bottle. A ticket is good for one entry, so eat first. CF Toronto Eaton Centre, across the street, has food courts.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-26'
+updatedDate: '2027-01-02'
 ---
 
 If you're looking for Little Canada, this is it. The British company Pocket Planet bought the attraction in 2026 and changed the sign. What people come for is still there: Canada in miniature, spread over 45,000 square feet (about 4,200 square metres) under one of Toronto's busiest crossings.
@@ -82,7 +82,7 @@ Nothing down there stands still. Trains run, cars drive themselves, water moves,
 
 Eight zones take you across the country, coast to coast:
 
-- **Little Toronto** has a CN Tower that stands 12 feet (3.7 m) tall.
+- **Little Toronto** has its own scale model of the CN Tower.
 - **Little Niagara** and **Little Golden Horseshoe** show the falls and the cities around the western end of Lake Ontario.
 - **Little Ottawa** and **Petit Québec** show the capital and its French-speaking neighbour.
 - **Little East Coast**, **Little West Coast** and **Little North** take you to the edges of the map.

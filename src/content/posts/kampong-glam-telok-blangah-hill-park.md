@@ -72,7 +72,7 @@ faq:
     a: There's a restaurant near the park's edge, but options are sparse mid-trail, so carry water and snacks if you're doing the full ridge walk.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 heroImage:
   url: >-
     https://fastly.4sqi.net/img/general/original/85142592_RrpcGh3seqV9lMY3kV9qGvLAk8xCL-aJW8hj_y3C0Uc.jpg
@@ -91,7 +91,7 @@ Treat this as a half-day excursion rather than a stroll after lunch. The nearest
 
 ## What the 34 hectares actually give you
 
-This is one of three linked parks forming the Southern Ridges, a green spine that runs from Mount Faber down to Telok Blangah and on to Kent Ridge. The terrain rolls rather than flattens, so expect gentle climbs through secondary rainforest.
+This is one of the linked parks forming the Southern Ridges, a green spine that runs from Mount Faber down to Telok Blangah and on to Kent Ridge. The terrain rolls rather than flattens, so expect gentle climbs through secondary rainforest.
 
 You'll pass patches of tall rain trees, the odd colonial-era relic, and clearings where the canopy opens onto the harbour. The signature spot here is the Terrace Garden, a series of semi-circular terraces on top of the hill with a 360-degree view of Singapore.
 

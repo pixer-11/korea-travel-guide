@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: seoul-gwangjang-market
-srcHash: '1b3eb991a30c'
+srcHash: '438c923265bc'
 title: 'Mercado de Gwangjang: guía de viaje de Seúl'
 description: 'El mercado de Gwangjang, en Jongno-gu, es uno de los mercados tradicionales más antiguos de Seúl (abierto en 1905) y todo un referente de la comida callejera: hay que ir directo al callejón gastronómico a probar el bindaetteok (panqueque de judía mungo), el mayak gimbap (el "gimbap adictivo") y el yukhoe (tartar de ternera al estilo coreano).'
 quickAnswer: 'El mercado de Gwangjang, en Jongno-gu, es uno de los mercados tradicionales más antiguos de Seúl (abierto en 1905) y todo un referente de la comida callejera: hay que ir directo al callejón gastronómico a probar el bindaetteok (panqueque de judía mungo), el mayak gimbap (el "gimbap adictivo") y el yukhoe (tartar de ternera al estilo coreano). Para llegar, la mejor opción es la estación de Jongno 5(o)-ga (Línea 1, salida 8); conviene ir a media mañana para esquivar tanto la avalancha del almuerzo como los grupos turísticos de la noche. Conviene reservar entre 1 y 2 horas para completar un recorrido de degustación, cuyo coste resulta medio para la ciudad; mejor llevar efectivo, ya que algunos puestos no aceptan tarjeta.'
@@ -20,7 +20,7 @@ faq:
 
 ## Por qué importa el mercado de Gwangjang
 
-Inaugurado en 1905, Gwangjang está considerado, en términos generales, el primer mercado permanente de Seúl, construido junto al arroyo Cheonggyecheon para comerciar con textiles y artículos del hogar. De día sigue funcionando como mercado mayorista de telas y hanbok, pero desde la década de 2010 su callejón gastronómico se ha convertido en el destino de comida callejera más famoso de la ciudad.
+Inaugurado en 1905, Gwangjang está considerado, en términos generales, el primer mercado permanente de Seúl, y en sus primeros años solo vendía productos agrícolas y del mar. Hoy funciona de día como mercado mayorista de telas y hanbok, pero desde la década de 2010 su callejón gastronómico se ha convertido en el destino de comida callejera más famoso de la ciudad.
 
 Allí conviven clientes habituales de toda la vida, ancianos que llevan décadas comiendo en el mismo puesto, con un flujo constante de visitantes internacionales que llegan persiguiendo los vídeos virales de panqueques chisporroteando y gimbap enrollado a mano.
 

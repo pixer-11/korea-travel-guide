@@ -71,7 +71,7 @@ faq:
     a: Booking ahead online with AJ Hackett is the safer choice, especially for weekend afternoons, which fill first.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 ## A concrete needle over Sai Van Lake
 
@@ -84,7 +84,7 @@ The podium is the convention and entertainment centre. Inside are shops, a cinem
 Most visitors come for the views, but people hang off the outside of the tower too.
 
 - **Indoor observation deck:** a full ring of windows. On the peninsula side you see the Lisboa towers and old Macau. On the other side are the Sai Van and Friendship bridges running to Taipa.
-- **Outdoor deck:** an open-air level just above the main one. On windy days you hear the cables.
+- **Outdoor deck:** an open-air level on the 61st floor, above the main one. On windy days you hear the cables.
 - **AJ Hackett adventures:** the Bungy Jump from 233 metres holds the Guinness record for the world's highest commercial bungy jump from a building. The Skywalk loops around the outer rim with a harness, and the Tower Climb goes up the mast.
 - **Revolving restaurant:** 360 Café turns slowly over the city while you eat.
 

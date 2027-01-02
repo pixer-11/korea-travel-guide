@@ -52,12 +52,12 @@ faq:
     a: Burj Al Arab and Jumeirah Beach are essentially next door, and Wild Wadi Waterpark sits right beside the resort complex.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-Madinat Jumeirah is Dubai playing dress-up as an old Arabian trading town, and it's convincing. Wind towers, sandstone facades, and a network of manmade waterways link four hotels, Mina Al Salam, Al Qasr, Al Naseem and the Dar Al Masyaf villas, with restaurants, bars, and a covered souk.
+Madinat Jumeirah is Dubai playing dress-up as an old Arabian trading town, and it's convincing. Wind towers and sandstone facades run through its hotels, Mina Al Salam, Al Qasr, Al Naseem and the Dar Al Masyaf villas, and manmade waterways link all of them except Al Naseem. There are restaurants, bars, and a covered souk.
 
 Cross a footbridge and Burj Al Arab appears framed between two towers, close enough to feel like it belongs to you for the afternoon. This isn't a quiet corner of Dubai. It's one of the city's most photographed spots, and it draws crowds accordingly.
 
@@ -71,7 +71,7 @@ If you're staying elsewhere in Dubai, budget 20-30 minutes from Downtown in norm
 
 The souk is the heart of the place, a covered maze of shops selling perfumes, textiles, and souvenirs, with wooden beams overhead and lanterns casting warm light even at midday. It's air-conditioned, which matters more than it sounds like it should in Dubai's heat.
 
-Outside, abras (traditional wooden boats) ferry guests along the 3km of waterways connecting the hotels. A ride costs little and gives you the best sightlines to Burj Al Arab.
+Outside, abras (traditional wooden boats) ferry guests along the waterways connecting the hotels. A ride costs little and gives you the best sightlines to Burj Al Arab.
 
 - Walk the souk's covered alleys for shopping and people-watching
 - Take an abra ride along the canals at dusk

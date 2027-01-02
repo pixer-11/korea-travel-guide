@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: dusseldorf-marktplatz
-srcHash: 'ace46892f4d4'
+srcHash: '78297120736f'
 title: 'Marktplatz de Düsseldorf: guía de viaje (4.6★)'
 description: En pleno casco antiguo (Altstadt) de Düsseldorf, la vieja plaza del mercado reúne el ayuntamiento renacentista y la estatua ecuestre de bronce del príncipe elector Jan Wellem. Con una valoración de 4.6★ (1,690 reseñas), aquí encontrará opiniones de visitantes, horarios y consejos.
 quickAnswer: La Marktplatz es la antigua plaza del mercado del casco antiguo (Altstadt) de Düsseldorf. La presiden el ayuntamiento renacentista y la estatua ecuestre de bronce del príncipe elector Jan Wellem. Al tratarse de una plaza pública, se puede entrar a cualquier hora, y queda a pocos minutos a pie tanto de la estación de U-Bahn Heinrich-Heine-Allee como del paseo junto al Rin. Para recorrer la plaza bastan 20–30 minutos, aunque conviene reservar más tiempo si coincide con el mercado navideño o con el carnaval.
@@ -24,7 +24,7 @@ La plaza ocupa el extremo occidental del casco antiguo (Altstadt). El Rin queda 
 
 ## El ayuntamiento y el hombre a caballo
 
-Conviene empezar por el ayuntamiento (Rathaus). Su ala más antigua, de estilo renacentista, se levantó a comienzos de la década de 1570, y su torre octogonal de escalera sigue marcando el carácter de toda la plaza. Con el paso de los siglos se le fueron sumando otras alas. El conjunto cierra uno de los lados de la Marktplatz a modo de decorado teatral.
+Conviene empezar por el ayuntamiento (Rathaus). Su ala más antigua, de estilo renacentista, se levantó a comienzos de la década de 1570, y su torre octogonal de escalera sigue marcando el carácter de toda la plaza. Con el paso de los siglos se le fueron sumando otras alas. El conjunto cierra los lados oeste y norte de la Marktplatz a modo de decorado teatral.
 
 Aun así, el auténtico protagonista es la estatua que tiene delante. Representa a Juan Guillermo II, príncipe elector del Palatinado, a quien todo el mundo en la ciudad llama Jan Wellem. La fundió Gabriel de Grupello a principios del siglo XVIII y figura entre las estatuas ecuestres barrocas más logradas al norte de los Alpes.
 
