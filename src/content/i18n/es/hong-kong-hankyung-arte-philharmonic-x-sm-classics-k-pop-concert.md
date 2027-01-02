@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: hong-kong-hankyung-arte-philharmonic-x-sm-classics-k-pop-concert
-srcHash: 'bab8f5c2ce2b'
+srcHash: '61661d9b1c60'
 title: 'Concierto de K-pop de la Hankyung arte Philharmonic x SM Classics en Hong Kong: fechas, entradas y sede'
 description: El concierto de K-pop de la Hankyung arte Philharmonic x SM Classics en Hong Kong forma parte de la 55.ª edición del Festival de Artes de Hong Kong.
 quickAnswer: El concierto de K-pop de la Hankyung arte Philharmonic x SM Classics en Hong Kong forma parte de la 55.ª edición del Festival de Artes de Hong Kong (Hong Kong Arts Festival). Sus fechas son el 12, el 13 y el 14 de marzo de 2027, y las tres funciones tienen como sede la Sala de Conciertos (Concert Hall) del Centro Cultural de Hong Kong (Hong Kong Cultural Centre), junto al paseo marítimo de Tsim Sha Tsui. El propio festival vende las entradas y publica los detalles del programa en hk.artsfestival.org.
@@ -55,7 +55,7 @@ A pocos pasos del edificio hay varios lugares emblemáticos:
 - **Avenida de las Estrellas (Avenue of Stars)**, el paseo que se extiende hacia el este junto al agua
 - **Muelle del Star Ferry**, la terminal de Tsim Sha Tsui de los transbordadores verdes y blancos que van a Central y Wan Chai
 
-Desde el paseo se contemplan de frente, al otro lado del puerto Victoria, los rascacielos de Central y Admiralty. Casi todas las noches, el veterano espectáculo Sinfonía de Luces (Symphony of Lights) ilumina el perfil de la ciudad.
+Desde el paseo se contemplan de frente, al otro lado del puerto Victoria, los rascacielos de Central y Admiralty. Al anochecer las torres se iluminan. El veterano espectáculo nocturno Sinfonía de Luces (Symphony of Lights) terminó el 18 de noviembre de 2026.
 
 ## Cómo llegar a la Sala de Conciertos
 

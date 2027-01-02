@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: osaka-cafe-82-osaka
-srcHash: '8b3c41807ded'
+srcHash: 'd750206f40dc'
 title: 'Cafe+82: Guía de viaje de Osaka (4.6★)'
 description: 'Cafe+82 es una cafetería de inspiración coreana escondida en las callejuelas de Shinmachi, en el Distrito de Nishi, Osaka, abierta todos los días de 9am a 7pm. 4.6★ (364 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: Cafe+82 es una cafetería de inspiración coreana escondida en las callejuelas de Shinmachi, en el Distrito de Nishi, Osaka, abierta todos los días de 9am a 7pm. Está más tranquila justo a la apertura los días de semana, o entre las 9am y las 10am los fines de semana; conviene evitar la avalancha de 11am a 5pm los fines de semana. Calcula una hora para disfrutar de un café y un plato de sus platos al estilo coreano, ideales para Instagram.
@@ -24,7 +24,7 @@ Shinmachi no es el Osaka que aparece en las postales. Es más tranquilo, casi re
 
 El nombre es un guiño al código de país de Corea, y todo el espacio abraza esa estética de cafetería seulita: tonos neutros suaves, grandes ventanales y un menú que deja de lado los hábitos del kissaten japonés para ofrecer tostadas al estilo coreano, dulces con aire de bingsu y bebidas de café pensadas para ser fotografiadas antes de bebérselas.
 
-Con 4.6 estrellas de un total modesto de 335 reseñas, todavía no ha sido devorada por el turismo de autobús. Eso es poco común para una cafetería tan fotogénica en el centro de Osaka.
+Con 4.6 estrellas de un total modesto de unos cientos de reseñas, todavía no ha sido devorada por el turismo de autobús. Eso es poco común para una cafetería tan fotogénica en el centro de Osaka.
 
 ## Cómo llegar
 

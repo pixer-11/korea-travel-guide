@@ -1,24 +1,24 @@
 ---
 lang: es
 slug: nashville-johnny-cash-museum
-srcHash: '228460477625'
+srcHash: 'b9b24bb621df'
 title: 'Museo de Johnny Cash: Guía de viaje de Nashville (4.6★)'
-description: 'El Museo de Johnny Cash se encuentra en la 3rd Avenue South, en el centro de Nashville, en el nivel inferior de un edificio de ladrillo rojo a pocos pasos de los honky-tonks de Broadway. 4.6★ (11,586 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El Museo de Johnny Cash se encuentra en la 3rd Avenue South, en el centro de Nashville, en el nivel inferior de un edificio de ladrillo rojo a pocos pasos de los honky-tonks de Broadway. Abre de 9am a 7pm todos los días excepto Acción de Gracias y Navidad, y es realmente popular, así que si visitas el fin de semana conviene apuntar a la franja de 9am a 10am para recorrer las salas sin hacer cola. Calcula entre 60 y 90 minutos, y confirma los precios de las entradas en línea antes de ir, ya que cambian con más frecuencia que las exhibiciones.
+description: 'El Museo de Johnny Cash se encuentra en la 3rd Avenue South, en el centro de Nashville, en un edificio de ladrillo rojo a pocos pasos de los honky-tonks de Broadway. 4.6★ (11,586 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El Museo de Johnny Cash se encuentra en la 3rd Avenue South, en el centro de Nashville, en un edificio de ladrillo rojo a pocos pasos de los honky-tonks de Broadway. Abre de 9am a 7pm todos los días excepto Acción de Gracias y Navidad, y es realmente popular, así que si visitas el fin de semana conviene apuntar a la franja de 9am a 10am para recorrer las salas sin hacer cola. Calcula entre 60 y 90 minutos, y confirma los precios de las entradas en línea antes de ir, ya que cambian con más frecuencia que las exhibiciones.
 faq:
   - q: ¿Dónde está exactamente el Museo de Johnny Cash?
-    a: Está en el nivel inferior de un edificio ubicado en 119 3rd Ave S, en el centro de Nashville, a una cuadra del extremo sur de la franja de honky-tonks de Broadway.
+    a: Está en 119 3rd Ave S, en el centro de Nashville, a una cuadra del extremo sur de la franja de honky-tonks de Broadway.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: 'Entre semana el flujo se mantiene constante durante todo el horario de 9am a 7pm, sin picos importantes. Los fines de semana, conviene llegar justo a la apertura: de 9am a 10am es la franja tranquila antes de que las multitudes aumenten y se mantengan altas de 11am hasta el cierre.'
   - q: ¿Cuánto tiempo debería planear pasar allí?
-    a: La mayoría de los visitantes necesita entre 60 y 90 minutos para recorrer las salas a un ritmo cómodo, más si usan la audioguía o se detienen en las estaciones de escucha.
+    a: La mayoría de los visitantes necesita entre 60 y 90 minutos para recorrer las salas a un ritmo cómodo, más si se detienen en las estaciones de escucha.
   - q: ¿Conviene comprar las entradas con anticipación?
     a: Sí. Comprarlas en línea con antelación permite saltarse la fila de venta en taquilla, que puede alargarse bastante cuando llegan las multitudes del fin de semana y los grupos turísticos.
   - q: ¿Vale la pena combinarlo con otras atracciones cercanas?
     a: Está a pocos pasos del Salón de la Fama de la Música Country y del Bridgestone Arena. El vecino Museo de Patsy Cline cerró en mayo de 2025.
 ---
 
-Desde la acera de la 3rd Avenue South, tras pasar una hilera de tiendas turísticas y bares que derraman versiones de guitarra de acero hacia la calle, se baja una breve escalera hasta un nivel de sótano que resulta deliberadamente tenue después del sol de Nashville. Ese es todo el truco del lugar: el museo está por debajo del nivel de la calle, así que el ruido del centro desaparece rápido y las salas se abren una a una, como capítulos.
+Desde la acera de la 3rd Avenue South, tras pasar una hilera de tiendas turísticas y bares que derraman versiones de guitarra de acero hacia la calle, se entra en el museo. El ruido del centro desaparece rápido y las salas se abren una a una, como capítulos.
 
 ## Lo que realmente hay en las vitrinas
 
@@ -45,8 +45,6 @@ El museo abre de 9am a 7pm todos los días excepto Acción de Gracias y Navidad,
 Al tratarse de uno de los museos más visitados del centro, las filas para comprar en taquilla pueden alargarse rápidamente en cuanto llegan los grupos turísticos y los autobuses a media mañana. Comprar las entradas en línea con antelación es la recomendación estándar que los locales dan a quienes visitan por primera vez, y permite pasar de largo junto a la fila de taquilla.
 
 Puede que todavía leas sobre entradas combinadas con el vecino Museo de Patsy Cline, pero ese museo cerró en mayo de 2025.
-
-Hay audioguías disponibles y resultan realmente útiles aquí, ya que muchos objetos tienen historias específicas que los textos de pared no cubren por completo.
 
 ## Cómo encontrarlo entre el bullicio de Broadway
 

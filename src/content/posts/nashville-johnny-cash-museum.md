@@ -1,6 +1,6 @@
 ---
 title: 'Johnny Cash Museum: Nashville Travel Guide (4.6★)'
-description: The Johnny Cash Museum sits on 3rd Avenue South in downtown Nashville, on the lower level of a red-brick building a short walk from Broadway's honky-tonks. 4.6★ (11,586 reviews). What visitors say, hours, and tips.
+description: The Johnny Cash Museum sits on 3rd Avenue South in downtown Nashville, in a red-brick building a short walk from Broadway's honky-tonks. 4.6★ (11,586 reviews). What visitors say, hours, and tips.
 country: United States
 region: Nashville
 category: attraction
@@ -55,24 +55,24 @@ place:
 tags:
   - nashville
   - museum
-quickAnswer: The Johnny Cash Museum sits on 3rd Avenue South in downtown Nashville, on the lower level of a red-brick building a short walk from Broadway's honky-tonks. It's open from 9am to 7pm every day except Thanksgiving and Christmas, and it's genuinely popular, so aim for the 9am to 10am window on weekends if you want to move through the galleries without a shuffling line. Budget 60 to 90 minutes, and confirm current ticket prices online before you go since they change more often than the exhibits.
+quickAnswer: The Johnny Cash Museum sits on 3rd Avenue South in downtown Nashville, in a red-brick building a short walk from Broadway's honky-tonks. It's open from 9am to 7pm every day except Thanksgiving and Christmas, and it's genuinely popular, so aim for the 9am to 10am window on weekends if you want to move through the galleries without a shuffling line. Budget 60 to 90 minutes, and confirm current ticket prices online before you go since they change more often than the exhibits.
 faq:
   - q: Where exactly is the Johnny Cash Museum?
-    a: It's on the lower level of a building at 119 3rd Ave S in downtown Nashville, about a block off the southern end of the Broadway honky-tonk strip.
+    a: It's at 119 3rd Ave S in downtown Nashville, about a block off the southern end of the Broadway honky-tonk strip.
   - q: What is the quietest time to visit?
     a: Weekdays are steady throughout the 9am–7pm hours with no real spike. On weekends, arrive right at opening; 9am–10am is the calm window before crowds build and stay heavy from 11am to closing.
   - q: How long should I plan to spend there?
-    a: Most visitors need 60 to 90 minutes to see the galleries at a comfortable pace, longer if you use the audio guide or linger at the listening stations.
+    a: Most visitors need 60 to 90 minutes to see the galleries at a comfortable pace, longer if you linger at the listening stations.
   - q: Should I buy tickets in advance?
     a: Yes. Buying online ahead of time lets you skip the walk-up ticket line, which can get long once weekend crowds and tour groups arrive.
   - q: Is it worth combining with other nearby attractions?
     a: It's a short walk from the Country Music Hall of Fame and Bridgestone Arena. The neighboring Patsy Cline Museum closed in May 2025.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 
-You come off the sidewalk on 3rd Avenue South, past a run of tourist shops and bars spilling steel guitar covers onto the pavement, and drop down a short staircase into a basement level that feels deliberately dim after the Nashville sun. That's the whole trick of the place: the museum is below street grade, so the noise of downtown falls away fast, and the galleries open up room by room like chapters.
+You come off the sidewalk on 3rd Avenue South, past a run of tourist shops and bars spilling steel guitar covers onto the pavement, and step inside. The noise of downtown falls away fast, and the galleries open up room by room like chapters.
 
 ## What's actually in the cases
 
@@ -97,8 +97,6 @@ The museum runs 9am to 7pm every day except Thanksgiving and Christmas, so there
 ## Beating the line at the box office
 
 Because this is one of downtown's most visited museums, walk-up ticket lines can back up fast once tour groups and bus crowds arrive mid-morning. Buying tickets online ahead of time is the standard move locals recommend to first-timers, and it lets you walk past the ticket line entirely. You may still read about combo tickets with the neighboring Patsy Cline Museum, but that museum closed in May 2025.
-
-Audio guides are available and genuinely useful here since so many objects have specific backstories that aren't fully covered on the wall text.
 
 ## Finding it among the Broadway noise
 

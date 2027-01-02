@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: canberra-cockington-green-gardens
-srcHash: '1cae823ebc2b'
+srcHash: '707bba5a0184'
 title: 堪培拉科金顿绿园（Cockington Green Gardens）旅行指南（4.4★）
 description: 科金顿绿园位于堪培拉北部金溪片区的尼科尔斯（11 Gold Creek Rd），是一座集微缩村庄与园林景观于一体的老牌公园，评分4.4★（4,222条评价）。本文汇总游客评价、开放时间和游览建议。
 quickAnswer: 科金顿绿园（Cockington Green Gardens）坐落在堪培拉北部金溪片区的尼科尔斯（11 Gold Creek Rd），是一座开园多年的微缩村庄兼园林公园。看完微缩建筑、逛完花园、再去咖啡馆坐坐，大约需要一个半到两个小时。想清清静静地游览，最好选工作日上午前往，从上午9:30起就可以入园。周末上午10:00至下午4:00游客最多，尽量避开。
@@ -9,7 +9,7 @@ faq:
   - q: 什么时候去科金顿绿园人最少？
     a: 工作日全天都很安静，不过如果你想在下午5:00闭园前逛足两个小时，最迟要在下午3:00到达。周末建议在上午9:30至10:00之间到达，避开上午10:00至下午4:00的客流高峰。
   - q: 怎么去科金顿绿园？
-    a: 公园地址为11 Gold Creek Rd, Nicholls，位于堪培拉金溪片区。从市中心（Civic）出发，经巴顿公路（Barton Highway）或冈加林大道（Gungahlin Drive）向北开车约20分钟即到。冈加林一带有公交车通达，但具体线路请以堪培拉交通局（Transport Canberra）的行程规划工具为准。
+    a: 公园地址为11 Gold Creek Rd, Nicholls，位于堪培拉金溪片区。从市中心（Civic）出发，经巴顿公路（Barton Highway）或冈加林大道（Gungahlin Drive）向北开车约15分钟即到。冈加林一带有公交车通达，但具体线路请以堪培拉交通局（Transport Canberra）的行程规划工具为准。
   - q: 游览需要多长时间？
     a: 逛完微缩村庄和国际展区、赶上小火车运行时坐一圈、再去咖啡馆歇歇脚，大约要一个半到两个小时。如果还想顺道游览金溪片区的其他景点，就得多留些时间。
   - q: 附近还有什么可玩的？
@@ -30,7 +30,7 @@ faq:
 
 公园地址为11 Gold Creek Rd, Nicholls ACT 2913，地处冈加林（Gungahlin）与巴顿公路（Barton Highway）之间的金溪（Gold Creek）片区。
 
-大多数游客选择自驾。从市中心（Civic）出发，经巴顿公路或冈加林大道（Gungahlin Drive）一路向北，车程约20分钟。堪培拉交通局（Transport Canberra）的公交车可以到达冈加林一带，不过线路时有调整，出发前请用其行程规划工具查询。
+大多数游客选择自驾。从市中心（Civic）出发，经巴顿公路或冈加林大道（Gungahlin Drive）一路向北，车程约15分钟。堪培拉交通局（Transport Canberra）的公交车可以到达冈加林一带，不过线路时有调整，出发前请用其行程规划工具查询。
 
 同一片区还有好几处景点，在金溪安排半天行程十分方便：
 

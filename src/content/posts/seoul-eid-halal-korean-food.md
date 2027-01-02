@@ -60,7 +60,7 @@ place:
 tags:
   - seoul
   - halal food Itaewon
-quickAnswer: EID Halal Korean Food is a small, no-frills eatery in Itaewon's Usadan-ro area (near the Seoul Central Mosque) serving halal-certified Korean dishes like halal bulgogi, dak-galbi, and Korean fried chicken. Go for lunch or early dinner, expect a short wait given its 4.5-star reputation from nearly 1,200 reviews, and pair the meal with a walk up to the mosque and the Islam Central Masjid market street. It's a mid-range spot for the city.
+quickAnswer: EID Halal Korean Food is a small, no-frills eatery in Itaewon's Usadan-ro area (near the Seoul Central Mosque) serving halal-certified Korean dishes like halal bulgogi, dak-galbi, and Korean fried chicken. Go for lunch or early dinner, expect a short wait given its 4.4-star reputation from more than 1,200 reviews, and pair the meal with a walk up to the mosque and the Islam Central Masjid market street. It's a mid-range spot for the city.
 faq:
   - q: How do I get to EID Halal Korean Food?
     a: Take Line 6 to Itaewon Station, use Exit 3, then walk uphill about 10–12 minutes along Usadan-ro toward the Seoul Central Mosque; the restaurant is on Usadan-ro 10-gil just below the mosque.
@@ -73,11 +73,11 @@ faq:
   - q: What else is nearby worth seeing?
     a: The Seoul Central Mosque is a two-minute walk uphill and open to visitors outside prayer times; the broader Itaewon district with its bars, boutiques, and the Leeum Museum of Art is a short walk or taxi ride away.
 aiGenerated: true
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
-Halal Korean food sounds like a contradiction to many first-time visitors (soy sauce, gochujang, and pork are the backbone of most Korean menus), but Itaewon's Usadan-ro neighborhood has quietly built a small halal food district around the Seoul Central Mosque, and EID Halal Korean Food is one of the standout kitchens there. It takes staples like bulgogi, dak-galbi, and fried chicken and reworks them with halal-certified meat and modified sauces, so Muslim travelers (and anyone curious) can eat Korean comfort food without compromise. With a 4.4-star rating across nearly 1,200 reviews, it's become a reliable stop rather than a novelty act.
+Halal Korean food sounds like a contradiction to many first-time visitors (soy sauce, gochujang, and pork are the backbone of most Korean menus), but Itaewon's Usadan-ro neighborhood has quietly built a small halal food district around the Seoul Central Mosque, and EID Halal Korean Food is one of the standout kitchens there. It takes staples like bulgogi, dak-galbi, and fried chicken and reworks them with halal-certified meat and modified sauces, so Muslim travelers (and anyone curious) can eat Korean comfort food without compromise. With a 4.4-star rating across more than 1,200 reviews, it's become a reliable stop rather than a novelty act.
 
 ## Getting there
 

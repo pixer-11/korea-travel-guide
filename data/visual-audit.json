@@ -30116,9 +30116,15 @@
  },
  "mumbai-bandra-sea-view\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Bandra_sea_link.jpg/3840px-Bandra_sea_link.jpg": {
   "slug": "mumbai-bandra-sea-view",
+  "verdict": "MISMATCH",
+  "reason": "hand-reviewed: taken from Bandra Fort, two kilometres south of this seafront",
+  "at": "2027-01-02T05:26:47.208Z"
+ },
+ "mumbai-bandra-sea-view\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Mumbai_skyline_Carter_Road_Bandra.jpg/3840px-Mumbai_skyline_Carter_Road_Bandra.jpg": {
+  "slug": "mumbai-bandra-sea-view",
   "verdict": "MATCH",
-  "reason": "publish gate: Sea link bridge and skyline view, representative of Bandra Sea View",
-  "at": "2026-12-28T07:26:57.255Z"
+  "reason": "hand-reviewed: the rocks, the Mumbai skyline and the distant Sea Link towers as seen from Carter Road",
+  "at": "2027-01-02T05:26:47.245Z"
  },
  "mumbai-chhatrapati-shivaji-maharaj-vastu-sangrahalaya\u0001https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Mumbai_-_Chhatrapati_Shivaji_Maharaj_Vastu_Sangrahalaya.jpg/1920px-Mumbai_-_Chhatrapati_Shivaji_Maharaj_Vastu_Sangrahalaya.jpg": {
   "slug": "mumbai-chhatrapati-shivaji-maharaj-vastu-sangrahalaya",

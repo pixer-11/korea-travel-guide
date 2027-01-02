@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: annecy-basilique-de-la-visitation
-srcHash: '2e4dbb3453ef'
+srcHash: '066c66feea17'
 title: 'Basílica de la Visitación: guía de viaje de Annecy (4,5★)'
 description: 'La Basílica de la Visitación corona una colina arbolada sobre el casco antiguo de Annecy, a 15-20 minutos de caminata en subida desde la orilla del lago, y la vista sobre la ciudad y el lago es el gran motivo para visitarla. El campanario está cerrado a los visitantes. 4,5★ (1.986 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: La Basílica de la Visitación corona una colina arbolada sobre el casco antiguo de Annecy, a 15-20 minutos de caminata en subida desde la orilla del lago, y la vista sobre la ciudad y el lago es el gran motivo para visitarla. El campanario está cerrado a los visitantes. Abre todos los días (de 7:15 a 18:30 la mayoría de días, de 9:00 a 17:30 los domingos), y el momento más tranquilo es entre las 8:00 y las 11:00 de lunes a viernes. Conviene evitar las tardes de fin de semana entre el mediodía y las 18:00, cuando coinciden los grupos en autocar y los paseantes.
+quickAnswer: La Basílica de la Visitación corona una colina arbolada sobre el casco antiguo de Annecy, a 15-20 minutos de caminata en subida desde la orilla del lago, y la vista sobre la ciudad y el lago es el gran motivo para visitarla. El campanario está cerrado a los visitantes. Abre todos los días (de 7:15 a 18:30 la mayoría de días, de 8:30 a 18:00 los domingos), y el momento más tranquilo es entre las 8:00 y las 11:00 de lunes a viernes. Conviene evitar las tardes de fin de semana entre el mediodía y las 18:00, cuando coinciden los grupos en autocar y los paseantes.
 faq:
   - q: ¿Cómo se llega a la Basílica de la Visitación desde el centro de Annecy?
     a: Es una subida de 15 a 20 minutos desde el casco antiguo, ya sea por una carretera asfaltada o por un camino escalonado más empinado que atraviesa calles residenciales. Para quienes viajan en coche, también hay un pequeño aparcamiento cerca de la cima.
@@ -13,7 +13,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitarla?
     a: De lunes a viernes, entre las 8:00 y las 11:00, es cuando hay más calma. Los fines de semana esa ventana tranquila es más corta, aproximadamente de 8:00 a 10:00, antes de que lleguen los grupos.
   - q: ¿A qué hora cierra los domingos?
-    a: Los domingos el horario va de 9:00 a 17:30, más corto que el resto de la semana (7:15 a 18:30), así que conviene planear una visita más temprana si se va en domingo.
+    a: Los domingos el horario va de 8:30 a 18:00, más corto que el resto de la semana (7:15 a 18:30), así que conviene planear una visita más temprana si se va en domingo.
   - q: ¿Cuánto tiempo hay que reservar para la visita?
     a: Conviene calcular unas dos horas en total si se sube caminando desde el casco antiguo, se visita la nave y se baja de nuevo.
 ---
@@ -45,7 +45,7 @@ De lunes a viernes, entre las 8:00 y las 11:00, es el tramo más tranquilo, ante
 
 Conviene evitar llegar un sábado o un domingo por la tarde entre el mediodía y las 18:00. Es cuando el lugar se llena de grupos en autocar y de familias que, paseando junto al lago, deciden desviarse hacia la colina; la nave puede notarse congestionada en esos momentos.
 
-Los domingos el horario es más corto que el resto de la semana, de 9:00 a 17:30 en lugar de las 7:15 a 18:30 habituales, así que conviene planear una visita dominical más temprano en el día en lugar de contar con que aún habrá luz por la tarde.
+Los domingos el horario es más corto que el resto de la semana, de 8:30 a 18:00 en lugar de las 7:15 a 18:30 habituales, así que conviene planear una visita dominical más temprano en el día en lugar de contar con que aún habrá luz por la tarde.
 
 ## Cómo comportarse dentro de una iglesia en activo
 

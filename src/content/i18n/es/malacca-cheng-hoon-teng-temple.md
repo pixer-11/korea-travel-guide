@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: malacca-cheng-hoon-teng-temple
-srcHash: '46079f7eef87'
+srcHash: '45413b0b03c7'
 title: 'Templo Cheng Hoon Teng: Guía de Viaje de Malaca (4,5★)'
-description: 'El templo Cheng Hoon Teng, en Jalan Tokong, en el casco antiguo de Malaca, es el templo chino en funcionamiento más antiguo de Malasia y abre a diario de 7:00 a 18:30. 4,5★ (2.892 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El templo Cheng Hoon Teng, en Jalan Tokong, en el casco antiguo de Malaca, es el templo chino en funcionamiento más antiguo de Malasia y abre a diario de 7:00 a 18:30. Conviene ir en día laborable, o antes de las 8:00 los fines de semana, para contemplar sus vigas talladas y la neblina de incienso sin aglomeraciones. Calcule entre 30 y 45 minutos; la entrada es gratuita, aunque hay una pequeña caja de donativos junto a la puerta.
+description: 'El templo Cheng Hoon Teng, en Jalan Tokong, en el casco antiguo de Malaca, es el templo chino en funcionamiento más antiguo de Malasia y abre a diario de 7:00 a 19:00. 4,5★ (2.892 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El templo Cheng Hoon Teng, en Jalan Tokong, en el casco antiguo de Malaca, es el templo chino en funcionamiento más antiguo de Malasia y abre a diario de 7:00 a 19:00. Conviene ir en día laborable, o antes de las 8:00 los fines de semana, para contemplar sus vigas talladas y la neblina de incienso sin aglomeraciones. Calcule entre 30 y 45 minutos; la entrada es gratuita, aunque hay una pequeña caja de donativos junto a la puerta.
 faq:
   - q: ¿Cuánto cuesta entrar al templo Cheng Hoon Teng?
     a: La entrada es gratuita. Hay una pequeña caja de donativos cerca de la entrada por si se desea dejar algo.
@@ -43,7 +43,7 @@ No hay aparcamiento propio, así que la mayoría de los visitantes llegan camina
 
 ## Cuándo ir
 
-El templo abre a diario de 7:00 a 18:30, por lo que hay un margen amplio para organizar la visita. Entre semana la tranquilidad reina prácticamente todo el día, e incluso al mediodía se puede visitar sin agobios.
+El templo abre a diario de 7:00 a 19:00, por lo que hay un margen amplio para organizar la visita. En la víspera del Año Nuevo chino permanece abierto toda la noche. Entre semana la tranquilidad reina prácticamente todo el día, e incluso al mediodía se puede visitar sin agobios.
 
 Los fines de semana cambian por completo el panorama. El flujo de visitantes aumenta rápidamente después de las 8:00 y se mantiene alto entre las 9:00 y las 17:00, a medida que grupos turísticos y excursionistas de un día recorren el casco antiguo. Si el fin de semana es la única opción, conviene llegar justo a las 7:00 para disfrutar de una hora de casi total tranquilidad antes de que lleguen las multitudes.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: philadelphia-reading-terminal-market
-srcHash: 'f0435a5ec541'
+srcHash: '33040d7bd884'
 title: 'Reading Terminal Market: guía de viaje de Filadelfia (4.7★)'
 description: 'Reading Terminal Market es un enorme mercado gastronómico cubierto ubicado en el 1136 de Arch Street, en el centro de Filadelfia, a unas tres cuadras del Ayuntamiento y junto a Chinatown, abierto de 8:00 a 18:00. 4.7★ (46,757 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: Reading Terminal Market es un enorme mercado gastronómico cubierto ubicado en el 1136 de Arch Street, en el centro de Filadelfia, a unas tres cuadras del Ayuntamiento y junto a Chinatown, abierto de 8:00 a 18:00. Para una visita tranquila, conviene ir entre las 8:00 y las 10:00 los días de semana, o entre las 8:00 y las 11:00 los fines de semana. Es mejor evitar los fines de semana desde las 11:00 hasta el cierre, cuando los pasillos se llenan por completo.
@@ -56,7 +56,7 @@ Cada mostrador tiene su propia fila, y se espera que cada quien se sume al final
 
 Las mesas del centro son compartidas y funcionan por orden de llegada. Es normal que una persona guarde la mesa mientras el resto hace fila en distintos puestos. Al terminar, hay que retirar la propia basura, porque siempre hay alguien esperando turno. La mayoría de los mostradores aceptan tarjeta y pago móvil, aunque algunos vendedores más pequeños prefieren efectivo.
 
-Cerca del centro del mercado hay una estatua de bronce de un cerdo. Los visitantes le frotan el hocico para la buena suerte y dejan monedas para una organización benéfica de granjas locales. Es el punto de encuentro más obvio si el grupo se separa.
+Cerca del centro del mercado hay una estatua de bronce de un cerdo. Los visitantes le frotan el hocico para la buena suerte y dejan monedas con fines benéficos. Es el punto de encuentro más obvio si el grupo se separa.
 
 ## Antes y después del mercado
 

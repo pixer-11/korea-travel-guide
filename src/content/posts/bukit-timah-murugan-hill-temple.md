@@ -65,7 +65,7 @@ faq:
     a: Yes, you can do both on the same day. Check the route between them before you set out, and finish your hike well before the 11:45am morning cutoff if you want to visit the temple afterward.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 Many visitors end up staying at Murugan Hill Temple longer than planned. The temple sits low against a slope on Upper Bukit Timah Road, its gopuram (the tiered gateway tower crowded with painted deity figures) visible from the road well before the entrance itself.
 
@@ -96,7 +96,7 @@ Confirm hours before you go, especially around Hindu festival dates, when timing
 
 ## Beating the weekend rush
 
-Weekends between 9am and 8pm are the busiest stretch, so if you want the place closer to yourself, aim for a weekday morning session instead. A Tuesday or Wednesday visit right after the 7am opening tends to be the calmest option, before the day's devotees arrive.
+Weekends between 9am and 8pm are the busiest stretch, so if you want the place closer to yourself, aim for a weekday morning session instead. A Wednesday visit right after the 7am opening tends to be the calmest option, before the day's devotees arrive.
 
 If you can only manage a weekend, the very start of the morning window or the tail end of the evening one will still beat the midday and early-evening peak.
 

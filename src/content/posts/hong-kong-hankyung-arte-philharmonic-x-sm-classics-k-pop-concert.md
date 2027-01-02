@@ -39,6 +39,7 @@ faq:
     a: The Clock Tower, the Hong Kong Museum of Art, the Hong Kong Space Museum and the Avenue of Stars are all on the same stretch of Tsim Sha Tsui waterfront. Harbour City mall and the restaurants around Canton Road and Nathan Road are a short walk away.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 K-pop hooks usually reach you through earbuds and arena speakers. This programme plays them on strings, brass and timpani. A full symphony orchestra from Seoul takes SM Entertainment's catalogue into a 2,000-seat classical hall on Victoria Harbour, and the ticket comes from one of Asia's oldest arts festivals rather than a K-pop promoter.
@@ -78,7 +79,7 @@ Around the building, a few landmarks are within a short stroll:
 - **Avenue of Stars**, the promenade running east along the water
 - **Star Ferry pier**, the Tsim Sha Tsui terminal for the green-and-white ferries to Central and Wan Chai
 
-The promenade looks straight across Victoria Harbour at the towers of Central and Admiralty. On most evenings the long-running Symphony of Lights show plays across the skyline.
+The promenade looks straight across Victoria Harbour at the towers of Central and Admiralty. After dark the towers light up. The long-running nightly Symphony of Lights show ended on 18 November 2026.
 
 ## Getting to the Concert Hall
 

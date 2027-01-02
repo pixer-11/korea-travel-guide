@@ -1,6 +1,6 @@
 ---
 title: 'Kinabalu Park Headquarters: Kota Kinabalu Travel Guide'
-description: Kinabalu Park Headquarters sits at 1,563m elevation, about a 2-hour drive from Kota Kinabalu, and is open daily 7am–5pm. 4.4★ (3,548 reviews). What visitors say, hours, and tips.
+description: Kinabalu Park Headquarters sits at 1,563m elevation, about a 2-hour drive from Kota Kinabalu, and is open daily 8am–5pm. 4.4★ (3,548 reviews). What visitors say, hours, and tips.
 country: Malaysia
 region: Kota Kinabalu
 category: attraction
@@ -19,27 +19,27 @@ gallery: []
 place:
   id: ChIJU1xk7-GYOzIRL-kZzHTAFwY
   name: Kinabalu Park Headquarters
-  address: 'Kinabalu Mt, Kinabalu Park, 89300 Ranau, Sabah, Malaysia'
+  address: Kinabalu Mt, Kinabalu Park, 89300 Ranau, Sabah, Malaysia
   rating: 4.4
   userRatingsTotal: 3548
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=439031096564902191&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=439031096564902191&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 6.0055351
   lng: 116.5422225
   phone: +60 88-889 095
   openingHours:
-    - 'Monday: 7:00 AM – 5:00 PM'
-    - 'Tuesday: 7:00 AM – 5:00 PM'
-    - 'Wednesday: 7:00 AM – 5:00 PM'
-    - 'Thursday: 7:00 AM – 5:00 PM'
-    - 'Friday: 7:00 AM – 5:00 PM'
-    - 'Saturday: 7:00 AM – 5:00 PM'
-    - 'Sunday: 7:00 AM – 5:00 PM'
+    - 'Monday: 8:00 AM – 5:00 PM'
+    - 'Tuesday: 8:00 AM – 5:00 PM'
+    - 'Wednesday: 8:00 AM – 5:00 PM'
+    - 'Thursday: 8:00 AM – 5:00 PM'
+    - 'Friday: 8:00 AM – 5:00 PM'
+    - 'Saturday: 8:00 AM – 5:00 PM'
+    - 'Sunday: 8:00 AM – 5:00 PM'
+  hoursSource: https://www.sabahparks.org.my/kinabalu-park/
 tags:
   - kota kinabalu
   - park
-quickAnswer: Kinabalu Park Headquarters sits at 1,563m elevation, about a 2-hour drive from Kota Kinabalu, and is open daily 7am–5pm. Most visitors come for the cool air, the botanical trails, and the registration point for Mount Kinabalu summit climbs. Plan on 2-4 hours if you're just doing the nature trails, or multiple days if you're climbing. Arrive early, since the mountain often clouds over by mid-morning.
+quickAnswer: Kinabalu Park Headquarters sits at 1,563m elevation, about a 2-hour drive from Kota Kinabalu, and is open daily 8am–5pm. Most visitors come for the cool air, the botanical trails, and the registration point for Mount Kinabalu summit climbs. Plan on 2-4 hours if you're just doing the nature trails, or multiple days if you're climbing. Arrive early, since the mountain often clouds over by mid-morning.
 faq:
   - q: How do I get to Kinabalu Park Headquarters from Kota Kinabalu?
     a: It's about a 2-hour drive, roughly 90km along the Ranau road. Private car, shared minivan, or a day-tour operator are the main options; there's no direct rail or public bus stop right at the gate.
@@ -48,12 +48,12 @@ faq:
   - q: Do I need a guide just to visit headquarters?
     a: No, the lower nature trails around headquarters are open to walk independently. A licensed guide is only compulsory if you're climbing toward the summit.
   - q: What's the best time of day to visit?
-    a: Arrive at 7am for the trails and mountain views. The Botanical Garden opens daily from 9am to 4pm, with last entry at 3pm. Cloud typically rolls in by mid-to-late morning and can hide the summit and mist over the trails by afternoon.
+    a: Arrive at 8am, when the park opens, for the trails and mountain views. The Botanical Garden opens daily from 9am to 4pm, with last entry at 3pm. Cloud typically rolls in by mid-to-late morning and can hide the summit and mist over the trails by afternoon.
   - q: Is Kinabalu Park Headquarters open every day?
-    a: Yes, it's open daily from 7am to 5pm, with no listed weekly closure, but confirm current hours before a long trip out, since schedules can shift seasonally.
+    a: Yes, it's open daily from 8am to 5pm, with no listed weekly closure, but confirm current hours before a long trip out, since schedules can shift seasonally.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -84,7 +84,7 @@ If you're attempting the summit, you need a climbing permit, a registered guide 
 
 ## When to go
 
-The park opens at 7am and closes at 5pm every day of the week. The Botanical Garden opens daily from 9am to 4pm, with last entry at 3pm. Mornings are consistently the best window: cloud tends to roll in by mid-to-late morning, hiding the summit and turning the trails misty rather than scenic.
+The park opens at 8am and closes at 5pm every day of the week. The Botanical Garden opens daily from 9am to 4pm, with last entry at 3pm. Mornings are consistently the best window: cloud tends to roll in by mid-to-late morning, hiding the summit and turning the trails misty rather than scenic.
 
 Aim to arrive as close to opening as your transport allows. The dry season, roughly March to August, gives better odds of clear mountain views, though this is rainforest. Expect showers any time of year.
 

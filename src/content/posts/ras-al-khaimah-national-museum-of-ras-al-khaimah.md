@@ -22,20 +22,12 @@ place:
   address: Al Hisn Rd - Old Town - Ras Al Khaimah - United Arab Emirates
   rating: 4.3
   userRatingsTotal: 1636
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=9914186202654589180&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=9914186202654589180&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 25.794551799999997
   lng: 55.945079500000006
   phone: +971 7 233 9900
-  openingHours:
-    - 'Monday: Closed'
-    - 'Tuesday: 8:00 AM – 6:00 PM'
-    - 'Wednesday: 8:00 AM – 6:00 PM'
-    - 'Thursday: 8:00 AM – 6:00 PM'
-    - 'Friday: 8:00 AM – 6:00 PM'
-    - 'Saturday: 8:00 AM – 6:00 PM'
-    - 'Sunday: 8:00 AM – 6:00 PM'
+  hoursOmitted: Published Friday hours differ, see the guide
 tags:
   - ras al khaimah
   - museum
@@ -47,7 +39,7 @@ quickAnswer: >-
   yet turned the stone walls into an oven.
 faq:
   - q: What are the opening hours?
-    a: Tuesday to Sunday, 8:00 AM to 6:00 PM, with last entry at 5:30 PM. It's closed all day Monday and on the first day of Eid.
+    a: Tuesday to Sunday, 8:00 AM to 6:00 PM, with last entry at 5:30 PM. For Fridays the emirate's Department of Antiquities and Museums lists 2:00 PM to 8:00 PM instead, so call before a Friday visit. It's closed all day Monday and on the first day of Eid.
   - q: How long should I plan to spend there?
     a: Most visitors need 45–60 minutes to walk the courtyard and galleries at a comfortable pace.
   - q: How do I get to the museum?
@@ -77,7 +69,7 @@ The museum sits on Al Hisn Road in Old Town Ras Al Khaimah, a short taxi ride fr
 
 Parking is easy and free near the fort. Once inside, you're moving through a single loop of rooms around the courtyard. There's no elevator maze or ticketing crowd to navigate.
 
-- Open Tuesday to Sunday, 8:00 AM–6:00 PM
+- Open Tuesday to Sunday, 8:00 AM–6:00 PM (Fridays 2:00 PM–8:00 PM according to the Department of Antiquities and Museums)
 - Closed all day Monday
 - Allow 45–60 minutes for a full walk-through
 - Photography is generally allowed in courtyard and gallery spaces

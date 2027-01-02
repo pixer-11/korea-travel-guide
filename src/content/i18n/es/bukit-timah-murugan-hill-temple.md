@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: bukit-timah-murugan-hill-temple
-srcHash: 'd56641e46eb4'
+srcHash: '37e1922ad85a'
 title: 'Templo Murugan Hill: guía de viaje de Bukit Timah (4,7★)'
 description: 'El Templo Murugan Hill se encuentra en Upper Bukit Timah Road. 4,7★ (1.342 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Templo Murugan Hill se encuentra en Upper Bukit Timah Road. Abre todos los días solo en dos franjas horarias, de 7:00 a 11:45 y de 18:00 a 20:45, así que conviene organizar la visita en torno a esos dos tramos. Los fines de semana, entre las 9:00 y las 20:00, se registra la mayor afluencia, sobre todo en fechas de festivales, por lo que una mañana entre semana es la opción más tranquila.
@@ -47,7 +47,7 @@ Conviene confirmar los horarios antes de ir, especialmente en fechas de festival
 
 ## Cómo evitar la afluencia del fin de semana
 
-Los fines de semana, entre las 9:00 y las 20:00, son el momento de mayor afluencia, así que quien busque disfrutar del lugar con más tranquilidad debería optar por una mañana entre semana. Una visita el martes o el miércoles, justo después de la apertura a las 7:00, suele ser la opción más calmada, antes de que lleguen los fieles del día.
+Los fines de semana, entre las 9:00 y las 20:00, son el momento de mayor afluencia, así que quien busque disfrutar del lugar con más tranquilidad debería optar por una mañana entre semana. Una visita el miércoles, justo después de la apertura a las 7:00, suele ser la opción más calmada, antes de que lleguen los fieles del día.
 
 Si solo se dispone de fin de semana, tanto el comienzo de la franja matutina como el final de la vespertina siguen siendo mejores opciones que el mediodía o el principio de la tarde-noche.
 

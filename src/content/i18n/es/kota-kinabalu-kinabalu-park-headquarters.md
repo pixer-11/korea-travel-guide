@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: kota-kinabalu-kinabalu-park-headquarters
-srcHash: 'a51aaf9d24ea'
+srcHash: '0120b19290d0'
 title: 'Sede del Parque Kinabalu: Guía de viaje de Kota Kinabalu'
-description: 'La sede del Parque Kinabalu se encuentra a 1.563 m de altitud, a unas 2 horas en coche de Kota Kinabalu, y abre todos los días de 7:00 a 17:00. 4,4★ (3.548 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: La sede del Parque Kinabalu se encuentra a 1.563 m de altitud, a unas 2 horas en coche de Kota Kinabalu, y abre todos los días de 7:00 a 17:00. La mayoría de los visitantes llegan atraídos por el aire fresco, los senderos botánicos y el punto de registro para las ascensiones a la cima del monte Kinabalu. Si solo va a recorrer los senderos naturales, calcule entre 2 y 4 horas; si va a subir a la cima, necesitará varios días. Conviene llegar temprano, ya que la montaña suele nublarse a media mañana.
+description: 'La sede del Parque Kinabalu se encuentra a 1.563 m de altitud, a unas 2 horas en coche de Kota Kinabalu, y abre todos los días de 8:00 a 17:00. 4,4★ (3.548 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: La sede del Parque Kinabalu se encuentra a 1.563 m de altitud, a unas 2 horas en coche de Kota Kinabalu, y abre todos los días de 8:00 a 17:00. La mayoría de los visitantes llegan atraídos por el aire fresco, los senderos botánicos y el punto de registro para las ascensiones a la cima del monte Kinabalu. Si solo va a recorrer los senderos naturales, calcule entre 2 y 4 horas; si va a subir a la cima, necesitará varios días. Conviene llegar temprano, ya que la montaña suele nublarse a media mañana.
 faq:
   - q: ¿Cómo se llega a la sede del Parque Kinabalu desde Kota Kinabalu?
     a: El trayecto dura unas 2 horas, unos 90 km por la carretera de Ranau. Las principales opciones son coche privado, furgoneta compartida o una excursión organizada de un día; no hay tren directo ni parada de autobús público justo en la entrada.
@@ -13,9 +13,9 @@ faq:
   - q: ¿Hace falta un guía solo para visitar la sede?
     a: No. Los senderos naturales más bajos, alrededor de la sede, se pueden recorrer de forma independiente. El guía con licencia solo es obligatorio si se va a ascender hacia la cima.
   - q: ¿Cuál es el mejor momento del día para visitarlo?
-    a: Para recorrer los senderos y disfrutar de las vistas de la montaña, conviene llegar a las 7:00. El Jardín Botánico abre todos los días de 9:00 a 16:00, con última entrada a las 15:00. Las nubes suelen llegar a media o última hora de la mañana y pueden ocultar la cima y cubrir de niebla los senderos por la tarde.
+    a: Para recorrer los senderos y disfrutar de las vistas de la montaña, conviene llegar a las 8:00, cuando abre el parque. El Jardín Botánico abre todos los días de 9:00 a 16:00, con última entrada a las 15:00. Las nubes suelen llegar a media o última hora de la mañana y pueden ocultar la cima y cubrir de niebla los senderos por la tarde.
   - q: ¿La sede del Parque Kinabalu abre todos los días?
-    a: Sí, abre a diario de 7:00 a 17:00, sin cierre semanal indicado; de todos modos, conviene confirmar el horario vigente antes de emprender un viaje largo hasta allí, ya que puede variar según la temporada.
+    a: Sí, abre a diario de 8:00 a 17:00, sin cierre semanal indicado; de todos modos, conviene confirmar el horario vigente antes de emprender un viaje largo hasta allí, ya que puede variar según la temporada.
 ---
 
 ## Por qué ir
@@ -48,7 +48,7 @@ Para intentar llegar a la cima se necesita un permiso de ascensión, un guía re
 
 ## Cuándo ir
 
-El parque abre a las 7:00 y cierra a las 17:00 todos los días de la semana. El Jardín Botánico abre todos los días de 9:00 a 16:00, con última entrada a las 15:00. Las mañanas son sistemáticamente el mejor momento: las nubes suelen llegar a media o última hora de la mañana, ocultando la cima y convirtiendo los senderos en algo brumoso en lugar de panorámico.
+El parque abre a las 8:00 y cierra a las 17:00 todos los días de la semana. El Jardín Botánico abre todos los días de 9:00 a 16:00, con última entrada a las 15:00. Las mañanas son sistemáticamente el mejor momento: las nubes suelen llegar a media o última hora de la mañana, ocultando la cima y convirtiendo los senderos en algo brumoso en lugar de panorámico.
 
 Conviene llegar lo más cerca posible de la hora de apertura, según lo permita el medio de transporte. La temporada seca, aproximadamente de marzo a agosto, ofrece mejores probabilidades de ver la montaña despejada, aunque, al tratarse de selva tropical, hay que estar preparado para lluvias en cualquier época del año.
 

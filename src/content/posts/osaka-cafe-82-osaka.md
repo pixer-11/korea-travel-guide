@@ -58,7 +58,7 @@ faq:
   - q: Is Cafe+82 touristy?
     a: Not yet. It's still relatively under-the-radar despite its strong rating, so you're more likely to share the room with locals and design-district workers than tour groups.
 aiGenerated: true
-updatedDate: '2026-10-16'
+updatedDate: '2027-01-02'
 photoless: true
 ---
 
@@ -68,7 +68,7 @@ Shinmachi isn't the Osaka you see on postcards. It's quieter, residential-adjace
 
 The name is a wink at Korea's country code, and the whole space leans into that Seoul-café aesthetic: soft neutral tones, big windows, a menu that swaps Japanese kissaten habits for Korean-style toast, bingsu-adjacent sweets, and coffee drinks built to be photographed before they're drunk.
 
-At 4.6 stars from a modest 335 reviews, it hasn't been swallowed by the tour-bus crowd yet. That's rare for a café this photogenic in central Osaka.
+At 4.6 stars from a few hundred reviews, it hasn't been swallowed by the tour-bus crowd yet. That's rare for a café this photogenic in central Osaka.
 
 ## Getting there
 

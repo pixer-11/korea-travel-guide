@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: lyon-jardin-des-curiosites
-srcHash: 'e00e5e9dd001'
+srcHash: '10d6f9bbcabd'
 title: 'Jardin des Curiosités: guía de viaje de Lyon (4,7★)'
 description: 'El Jardin des Curiosités es un pequeño jardín en lo alto del barrio de Fourvière, en Lyon (8 Pl. de l''Abbé Larue, 69005), con vistas amplias sobre el Saona y los tejados de la ciudad. 4,7★ (2.166 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: El Jardin des Curiosités es un pequeño jardín en lo alto del barrio de Fourvière, en Lyon (8 Pl. de l'Abbé Larue, 69005), con vistas amplias sobre el Saona y los tejados de la ciudad. Abre todos los días a las 8:00 y cierra a las 22:00 de mayo a septiembre y a las 19:00 el resto del año. El momento más tranquilo para visitarlo es de 8:00 a 12:00, cualquier día de la semana. Los fines de semana se llena bastante a partir de las 13:00. Lleva un picnic, siéntate en el césped escalonado y aprovecha para bajar después a pasear por Vieux Lyon.
 faq:
   - q: ¿Cómo se llega al Jardin des Curiosités?
-    a: Puedes subir andando desde la estación de metro Vieux Lyon (línea D) atravesando el casco antiguo, un trayecto cuesta arriba de unos 15-20 minutos, o tomar el funicular de Fourvière desde la estación Vieux Lyon y bajar luego a pie por las traboules.
+    a: Puedes subir andando desde la estación de metro Vieux Lyon (línea D) atravesando el casco antiguo, un trayecto cuesta arriba de unos 15-20 minutos, o tomar en Vieux Lyon el funicular de Saint-Just (F1) hasta Minimes–Théâtres Romains, a unos ocho minutos a pie del jardín.
   - q: ¿Cuál es el mejor momento para evitar las aglomeraciones?
     a: El tramo de 8:00 a 12:00 es el más tranquilo, tanto entre semana como el fin de semana. Las tardes de fin de semana, a partir de las 13:00, son las más concurridas, así que conviene evitarlas si quieres tener más espacio.
   - q: ¿Hay que pagar entrada?
@@ -28,7 +28,7 @@ No se trata de un gran parque formal, sino de un jardín modesto y escalonado, e
 
 El jardín está en el 8 Place de l'Abbé Larue, en la ladera que separa Vieux Lyon de la basílica de Fourvière. La mayoría de los visitantes sube andando desde la estación de metro Vieux Lyon (línea D), atravesando las calles estrechas del casco antiguo.
 
-Otra opción es tomar el funicular de Fourvière desde la estación Vieux Lyon hasta la basílica y luego bajar poco a poco por las traboules y las calles escalonadas. El funicular está cerrado por obras del 12 de abril al 14 de junio de 2027. La subida a pie desde Vieux Lyon lleva entre 15 y 20 minutos y es bastante empinada, así que lleva zapatos cómodos para caminar.
+Otra opción es tomar un funicular en la estación Vieux Lyon. La línea de Saint-Just (F1) para en Minimes–Théâtres Romains, a unos ocho minutos a pie del jardín; está cerrada por obras del 4 de enero al 21 de marzo de 2027. La línea de Fourvière (F2) sube hasta la basílica, desde donde se baja por las calles escalonadas; está cerrada del 12 de abril al 14 de junio de 2027. La subida a pie desde Vieux Lyon lleva entre 15 y 20 minutos y es bastante empinada, así que lleva zapatos cómodos para caminar.
 
 ## Qué encontrarás
 

@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: cairo-mosque-of-ibn-tulun
-srcHash: '3131e564e201'
+srcHash: '53b4d4ee0aa1'
 title: 'Mezquita de Ibn Tulun: guía de viaje de El Cairo (4.7★)'
 description: En el barrio cairota de Sayyida Zeinab, a pocos minutos en taxi de la Ciudadela, se alza la Mezquita de Ibn Tulun. Tiene una valoración de 4.7★ (5,375 reseñas). Aquí encontrará las opiniones de los visitantes, el horario y consejos prácticos.
-quickAnswer: En el barrio cairota de Sayyida Zeinab, a pocos minutos en taxi de la Ciudadela, se encuentra la Mezquita de Ibn Tulun. Del siglo IX conserva un inmenso patio de ladrillo y un alminar en espiral al que se sube por una escalera exterior. Abre todos los días de 9am a 4pm. Conviene evitar la oración del mediodía del viernes y reservar entre 1 y 2 horas para la visita, que puede completarse con el contiguo Museo Gayer-Anderson.
+quickAnswer: En el barrio cairota de Sayyida Zeinab, a pocos minutos en taxi de la Ciudadela, se encuentra la Mezquita de Ibn Tulun. Del siglo IX conserva un inmenso patio de ladrillo y un alminar en espiral al que se sube por una escalera exterior. Abre todos los días de 9am a 5pm. Conviene evitar la oración del mediodía del viernes y reservar entre 1 y 2 horas para la visita, que puede completarse con el contiguo Museo Gayer-Anderson.
 faq:
   - q: ¿Cómo se llega a la Mezquita de Ibn Tulun?
     a: Se encuentra en la plaza Ahmed Ibn Tolon, en Sayyida Zeinab. La estación de metro más cercana es Sayeda Zeinab, en la Línea 1, y desde allí quedan unos 20 minutos a pie. Resulta más cómodo ir en taxi o con un coche de VTC. Desde Sultán Hasán o la Ciudadela se tarda aproximadamente 15 minutos caminando hacia el oeste por la calle Sharia al-Saliba.
   - q: ¿Cuál es el horario de apertura?
-    a: Abre todos los días de 9am a 4pm. El horario puede cambiar en función de las horas de oración, del Ramadán y de los días festivos. Además, durante la oración del mediodía del viernes se pide a los visitantes que se retiren, así que conviene comprobarlo antes de ir.
+    a: Abre todos los días de 9am a 5pm. El horario puede cambiar en función de las horas de oración, del Ramadán y de los días festivos. Además, durante la oración del mediodía del viernes se pide a los visitantes que se retiren, así que conviene comprobarlo antes de ir.
   - q: ¿Se puede subir al alminar?
     a: Sí. Al alminar en espiral se sube por una escalera exterior a la que se accede desde el recinto exterior (ziyada). Los peldaños están gastados y en algunos tramos no hay barandilla, por lo que se recomienda llevar calzado con buen agarre.
   - q: ¿Qué ropa conviene llevar?
@@ -39,7 +39,7 @@ De vuelta abajo, recorra las arcadas sin prisa, porque la belleza de este lugar 
 - **Friso de madera:** bajo el techo discurre una larga banda de madera de sicómoro con versículos coránicos tallados en escritura cúfica.
 - **El pabellón de la fuente:** la fuente de abluciones con cúpula que ocupa el centro fue añadida por el sultán Lajin durante la restauración de 1296.
 
-A última hora de la tarde, la luz rasante incide sobre el estuco y realza la talla. Aun así, la mezquita cierra a las 4pm, así que procure llegar con margen suficiente.
+A última hora de la tarde, la luz rasante incide sobre el estuco y realza la talla. Aun así, la mezquita cierra a las 5pm, así que procure llegar con margen suficiente.
 
 ## Calzado, pañuelos y horas de oración
 
@@ -50,7 +50,7 @@ Se trata de una mezquita en uso, y el protocolo de entrada resulta sencillo una 
 - **Oración:** durante las cinco oraciones diarias se pide a los visitantes que se retiren. La más larga es la del mediodía del viernes.
 - **Fotografía:** en el patio suele estar permitida, pero nunca enfoque la cámara hacia alguien que esté rezando.
 
-El horario es de 9am a 4pm todos los días. Como el horario de visita de las mezquitas varía según las horas de oración, el Ramadán y los días festivos, conviene comprobarlo antes de ir. Los grupos organizados suelen encajar Ibn Tulun en torno a la visita a la Ciudadela, de modo que llegando hacia las 9am normalmente compartirá el alminar con menos gente.
+El horario es de 9am a 5pm todos los días. Como el horario de visita de las mezquitas varía según las horas de oración, el Ramadán y los días festivos, conviene comprobarlo antes de ir. Los grupos organizados suelen encajar Ibn Tulun en torno a la visita a la Ciudadela, de modo que llegando hacia las 9am normalmente compartirá el alminar con menos gente.
 
 ## Cómo llegar a Ibn Tulun
 

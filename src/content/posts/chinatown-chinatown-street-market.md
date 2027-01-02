@@ -1,9 +1,6 @@
 ---
 title: 'Chinatown Street Market: Travel Guide (4.4★)'
-description: >-
-  Chinatown Street Market runs along Smith Street and the surrounding shophouse
-  lanes in Singapore's Chinatown, open daily 9am–10pm. 4.4★ (2,697 reviews).
-  What visitors say, hours, and tips.
+description: Chinatown Street Market runs along Smith Street and the surrounding shophouse lanes in Singapore's Chinatown, open daily 9:30am–10pm. 4.4★ (2,697 reviews). What visitors say, hours, and tips.
 country: Singapore
 region: Chinatown
 category: hidden-gem
@@ -26,29 +23,15 @@ place:
   address: 'Smith St, #29A B, Singapore 058943'
   rating: 4.4
   userRatingsTotal: 2697
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=10279740845948673038&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=10279740845948673038&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 1.2821932
   lng: 103.8442544
   phone: +65 6221 5115
-  openingHours:
-    - 'Monday: 9:00 AM – 10:00 PM'
-    - 'Tuesday: 9:00 AM – 10:00 PM'
-    - 'Wednesday: 9:00 AM – 10:00 PM'
-    - 'Thursday: 9:00 AM – 10:00 PM'
-    - 'Friday: 9:00 AM – 10:00 PM'
-    - 'Saturday: 9:00 AM – 10:00 PM'
-    - 'Sunday: 9:00 AM – 10:00 PM'
   busyness:
     updated: 2026-09-22T00:00:00.000Z
-    weekdayQuiet:
-      - 9
-      - 10
-      - 11
-    weekendQuiet:
-      - 9
-      - 10
+    weekdayQuiet: [10, 11]
+    weekendQuiet: [10]
     weekendBusy:
       - 12
       - 13
@@ -61,15 +44,24 @@ place:
       - 20
       - 21
     venueId: ven_34497135586477597a684452456a325a4d6e4f6e5034344a496843
+  openingHours:
+    - 'Monday: 9:30 AM – 10:00 PM'
+    - 'Tuesday: 9:30 AM – 10:00 PM'
+    - 'Wednesday: 9:30 AM – 10:00 PM'
+    - 'Thursday: 9:30 AM – 10:00 PM'
+    - 'Friday: 9:30 AM – 10:00 PM'
+    - 'Saturday: 9:30 AM – 10:00 PM'
+    - 'Sunday: 9:30 AM – 10:00 PM'
+  hoursSource: https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/chinatown/chinatown-street-market/
 tags:
   - chinatown
   - local market
-quickAnswer: 'Chinatown Street Market runs along Smith Street and the surrounding shophouse lanes in Singapore''s Chinatown, open daily 9am–10pm. It''s calmest on weekday mornings between 9am and noon; weekends get packed from noon until close. Come hungry: this stretch mixes eateries and restaurants with souvenir shopping.'
+quickAnswer: 'Chinatown Street Market runs along Smith Street and the surrounding shophouse lanes in Singapore''s Chinatown, open daily 9:30am–10pm. It''s calmest on weekday mornings between 9:30am and noon; weekends get packed from noon until close. Come hungry: this stretch mixes eateries and restaurants with souvenir shopping.'
 faq:
   - q: Where exactly is Chinatown Street Market?
     a: It's centered on Smith Street at 29 Smith St, Singapore 058943, inside Singapore's Chinatown district, a short walk from Chinatown MRT station (Exit A, North East Line).
   - q: When is the quietest time to visit?
-    a: Weekday mornings between 9am and noon are quietest. On weekends, the calm window is shorter, roughly 9am to 11am, before crowds build.
+    a: Weekday mornings between 9:30am and noon are quietest. On weekends, the calm window is shorter, roughly 9:30am to 11am, before crowds build.
   - q: When should I avoid going?
     a: Skip weekend afternoons and evenings if you dislike crowds. Busiest hours run from noon to closing (10pm) on Saturdays and Sundays.
   - q: How long should I spend here?
@@ -78,7 +70,7 @@ faq:
     a: Maxwell Food Centre is a block south for more hawker food, and the Buddha Tooth Relic Temple and Sri Mariamman Temple are both within a short walk.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## What you're walking into
 
@@ -88,7 +80,7 @@ It's a short walk from Chinatown MRT (Exit A, North East Line) or Maxwell Food C
 
 ## Reading the crowd
 
-Weekday mornings, 9am to noon, are the quiet window: stalls are setting up, lanes are walkable, and you can actually see the shophouse facades without a shoulder in front of you.
+Weekday mornings, 9:30am to noon, are the quiet window: stalls are setting up, lanes are walkable, and you can actually see the shophouse facades without a shoulder in front of you.
 
 Weekend mornings hold that calm only until about 11am. After that, and especially from noon through closing at 10pm on Saturday and Sunday, the lane fills wall to wall with tour groups and shoppers.
 

@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: guia-guia-fortress-and-lighthouse
-srcHash: 'b06b0c6541f3'
+srcHash: '2de6c7206488'
 title: 'Fortaleza y Faro de Guia: guía de viaje (4.5★)'
 description: En lo alto de la colina de Guia, el punto más elevado de la península de Macao, se alzan la fortaleza y el faro. La fortaleza abre todos los días de 9 a. m. a 6 p. m., y la capilla, de 10 a. m. a 5 p. m. Con una valoración de 4.5★ (1003 reseñas), reunimos aquí opiniones de visitantes, horarios y consejos.
 quickAnswer: En lo alto de la colina de Guia, el punto más elevado de la península de Macao, se encuentran la fortaleza y el faro. La fortaleza abre todos los días de 9 a. m. a 6 p. m., y la capilla, de 10 a. m. a 5 p. m. Para subir puede tomar el breve Teleférico de Guia desde el Jardín de Flora o recorrer a pie la carretera de la colina. Una vez arriba, calcule alrededor de una hora para ver los frescos de la capilla, el faro de 1865 y las vistas del puerto.
@@ -24,7 +24,7 @@ La colina de Guia es el punto más alto de la península. Vistas desde la cima, 
 
 Dentro del recinto amurallado hay tres lugares que merecen la visita:
 
-- **El faro**: esta torre de piedra de 15 metros se encendió por primera vez en 1865 y suele considerarse el primer faro moderno de la costa china.
+- **El faro**: esta torre de piedra de 18,3 metros se encendió por primera vez en 1865 y suele considerarse el primer faro moderno de la costa china.
 - **La Capilla de Nuestra Señora de Guia**: una pequeña iglesia encalada que data de la fundación del fuerte.
 - **El mástil de señales de tifón**: todavía se utiliza para alertar a la ciudad cuando se izan las señales de tormenta.
 

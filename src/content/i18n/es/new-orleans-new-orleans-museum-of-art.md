@@ -1,10 +1,10 @@
 ---
 lang: es
 slug: new-orleans-new-orleans-museum-of-art
-srcHash: 'ddef0f898691'
+srcHash: 'cf552ea2bad1'
 title: 'Museo de Arte de Nueva Orleans (NOMA): Guía de viaje (4.7★)'
-description: 'El NOMA se encuentra al borde de City Park, en Mid-City, un edificio de estilo Beaux-Arts que alberga más de 40,000 obras, desde huevos Fabergé hasta biombos japoneses de la era Edo. 4.7★ (5,480 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: El NOMA se encuentra al borde de City Park, en Mid-City, un edificio de estilo Beaux-Arts que alberga más de 40,000 obras, desde huevos Fabergé hasta biombos japoneses de la era Edo. Dedícale entre dos y tres horas, y luego camina directo hacia el contiguo Sydney and Walda Besthoff Sculpture Garden. Cierra los lunes; ve un martes o jueves por la mañana para evitar las multitudes del fin de semana.
+description: 'El NOMA se encuentra al borde de City Park, en Mid-City, un edificio de estilo Beaux-Arts que alberga más de 40,000 obras, desde pinturas francesas y estadounidenses hasta biombos japoneses de la era Edo. 4.7★ (5,480 reseñas): lo que dicen los visitantes, horarios y consejos.'
+quickAnswer: El NOMA se encuentra al borde de City Park, en Mid-City, un edificio de estilo Beaux-Arts que alberga más de 40,000 obras, desde pinturas francesas y estadounidenses hasta biombos japoneses de la era Edo. Dedícale entre dos y tres horas, y luego camina directo hacia el contiguo Sydney and Walda Besthoff Sculpture Garden. Cierra los lunes; ve un martes o jueves por la mañana para evitar las multitudes del fin de semana.
 faq:
   - q: ¿Cuánto tiempo debería reservar para el NOMA?
     a: Planea entre dos y tres horas para las galerías del museo, más entre 45 minutos y una hora si recorres el contiguo Sydney and Walda Besthoff Sculpture Garden.
@@ -22,7 +22,7 @@ faq:
 
 El NOMA es la colección de arte más grandiosa de Nueva Orleans, y no se anda con discreción. El edificio en sí, una construcción de mármol blanco en estilo Beaux-Arts de 1911, se encuentra al final de una larga avenida bordeada de robles en City Park, como algo caído directamente desde Washington, D.C.
 
-En su interior, más de 40,000 objetos abarcan siglos y continentes. Encontrarás pinturas francesas y estadounidenses, una seria colección de Fabergé, máscaras africanas, biombos japoneses y galerías de fotografía que rotan con la frecuencia suficiente para justificar visitas repetidas.
+En su interior, más de 40,000 objetos abarcan siglos y continentes. Encontrarás pinturas francesas y estadounidenses, una notable colección de vidrio, máscaras africanas, biombos japoneses y galerías de fotografía que rotan con la frecuencia suficiente para justificar visitas repetidas.
 
 Es el tipo de museo donde puedes deambular veinte minutos y toparte con algo inesperado. Una galería de cerámica Newcomb Pottery, por ejemplo, hecha a pocos kilómetros de allí por mujeres alfareras hace un siglo.
 
@@ -38,7 +38,7 @@ Bajar de un servicio de transporte privado también es sencillo; solo confirma q
 
 Reserva al menos dos horas dentro, más si caminas despacio por las galerías. Cosas clave que no debes perderte:
 
-- Las galerías de Fabergé y artes decorativas en el piso superior
+- Las galerías de vidrio y artes decorativas
 - Pinturas francesas y estadounidenses, incluida una sólida colección de la era impresionista
 - Las colecciones africana, oceánica y de nativos americanos
 - Exhibiciones rotativas de fotografía y arte contemporáneo en la planta baja

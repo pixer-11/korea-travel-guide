@@ -1,7 +1,7 @@
 ---
 lang: zh
 slug: hong-kong-hankyung-arte-philharmonic-x-sm-classics-k-pop-concert
-srcHash: 'bab8f5c2ce2b'
+srcHash: '61661d9b1c60'
 title: 韩经arte爱乐乐团 × SM Classics K-pop音乐会：日期、门票与场地（香港）
 description: 韩经arte爱乐乐团 × SM Classics K-pop音乐会是第55届香港艺术节的节目之一，在香港文化中心音乐厅上演。
 quickAnswer: 香港的韩经arte爱乐乐团 × SM Classics K-pop音乐会是第55届香港艺术节的节目之一。演出日程为2027年3月12日、13日和14日，三场都在尖沙咀海滨的香港文化中心音乐厅举行。门票由艺术节发售，节目详情公布在hk.artsfestival.org。
@@ -55,7 +55,7 @@ SM Classics是SM娱乐旗下的古典音乐厂牌。SM娱乐是首尔的经纪�
 - **星光大道**：沿海向东延伸的长廊
 - **天星小轮码头**：绿白相间的渡轮在尖沙咀的码头，开往中环和湾仔
 
-站在海滨长廊上，隔着维多利亚港正对中环和金钟的高楼。多数晚上，上演多年的"幻彩咏香江"灯光秀会在天际线上亮起。
+站在海滨长廊上，隔着维多利亚港正对中环和金钟的高楼。入夜后，高楼纷纷亮起灯火。上演多年的"幻彩咏香江"灯光秀已于2026年11月18日结束。
 
 ## 怎样前往音乐厅
 

@@ -1,6 +1,6 @@
 ---
 title: 'Anglesey Abbey: Cambridge Travel Guide (4.7★)'
-description: Anglesey Abbey sits in the village of Lode, about six miles northeast of Cambridge on the B1102, and combines a furnished Jacobean-style house, a historic watermill and 98 acres of sculpted gardens. 4.7★ (8,169 reviews). What visitors say, hours, and tips.
+description: Anglesey Abbey sits in the village of Lode, about six miles northeast of Cambridge on the B1102, and combines a furnished Jacobean-style house, a historic watermill and 114 acres of sculpted gardens. 4.7★ (8,169 reviews). What visitors say, hours, and tips.
 country: United Kingdom
 region: Cambridge
 category: attraction
@@ -51,14 +51,14 @@ place:
 tags:
   - cambridge
   - historic site
-quickAnswer: Anglesey Abbey sits in the village of Lode, about six miles northeast of Cambridge on the B1102, and combines a furnished Jacobean-style house, a historic watermill and 98 acres of sculpted gardens. On weekdays the gardens are quietest between 10am and 11am. On weekends, come before 11am to avoid the busiest stretch.
+quickAnswer: Anglesey Abbey sits in the village of Lode, about six miles northeast of Cambridge on the B1102, and combines a furnished Jacobean-style house, a historic watermill and 114 acres of sculpted gardens. On weekdays the gardens are quietest between 10am and 11am. On weekends, come before 11am to avoid the busiest stretch.
 faq:
   - q: When is the quietest time to visit Anglesey Abbey?
     a: On weekdays the gardens are quietest from 10am to 11am. On weekends, try to arrive before 11am. Avoid weekends between 11am and 4pm, which is the busiest stretch.
   - q: How do I get to Anglesey Abbey from Cambridge?
     a: It's about six miles northeast of the city in Lode, off the B1102 via Quy. The drive takes roughly 20 minutes and there's an on-site car park at CB25 9EJ. Buses run from central Cambridge, but check the current timetable first.
   - q: How long should I spend there?
-    a: Allow three to four hours to see the house, Lode Mill and a full loop of the 98-acre gardens.
+    a: Allow three to four hours to see the house, Lode Mill and a full loop of the 114-acre gardens.
   - q: What is the best season to visit?
     a: Winter is the most famous season, for the Winter Garden's birch grove and February's snowdrops. Spring brings the Hyacinth Garden and late summer the Dahlia Garden. February weekends are the most crowded, so book ahead.
   - q: Are the house and gardens open the same hours?
@@ -80,7 +80,7 @@ Inside, the rooms keep the dense look of a private collection. You'll find these
 
 ## Gardens by the season
 
-The 98 acres are the real draw. They were laid out for set pieces rather than borders, with long avenues lined by Fairhaven's statuary. Every season has a different reason to come:
+The 114 acres are the real draw. They were laid out for set pieces rather than borders, with long avenues lined by Fairhaven's statuary. Every season has a different reason to come:
 
 - **Winter (December–February):** the Winter Garden, a winding path of coloured stems, scented shrubs and a grove of white-barked Himalayan birches
 - **February:** snowdrops in large drifts, which bring the year's heaviest weekend crowds

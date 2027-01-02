@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: canberra-cockington-green-gardens
-srcHash: '1cae823ebc2b'
+srcHash: '707bba5a0184'
 title: 'Cockington Green Gardens: guía de viaje de Canberra (4.4★)'
 description: En el 11 de Gold Creek Rd, en Nicholls, dentro del distrito de Gold Creek al norte de Canberra, Cockington Green Gardens reúne desde hace décadas un pueblo en miniatura y un parque ajardinado. Con 4.4★ en 4,222 reseñas, aquí encontrará las opiniones de los visitantes, los horarios y consejos prácticos.
 quickAnswer: En el 11 de Gold Creek Rd, en Nicholls, dentro del distrito de Gold Creek al norte de Canberra, se encuentra Cockington Green Gardens, un veterano pueblo en miniatura rodeado de un parque ajardinado. Para recorrer las maquetas y los jardines y hacer una parada en la cafetería conviene reservar entre una hora y media y dos horas. Para disfrutar de la mayor tranquilidad, vaya una mañana entre semana a partir de las 9:30am. Evite los fines de semana entre las 10am y las 4pm, que es cuando se concentra más gente.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Cockington Green Gardens?
     a: Entre semana hay poca gente durante todo el día, pero si quiere disponer de dos horas completas antes de que cierren los jardines a las 5pm, llegue a más tardar a las 3pm. Los fines de semana, llegue entre las 9:30am y las 10am para evitar la franja de mayor afluencia, de 10am a 4pm.
   - q: ¿Cómo se llega a Cockington Green Gardens?
-    a: Se encuentra en el 11 de Gold Creek Rd, en Nicholls, dentro del distrito de Gold Creek de Canberra. Desde Civic hay unos 20 minutos en coche hacia el norte por la Barton Highway o por Gungahlin Drive. Hay autobuses que dan servicio a la zona de Gungahlin, pero conviene consultar las rutas vigentes en el planificador de viajes de Transport Canberra.
+    a: Se encuentra en el 11 de Gold Creek Rd, en Nicholls, dentro del distrito de Gold Creek de Canberra. Desde Civic hay unos 15 minutos en coche hacia el norte por la Barton Highway o por Gungahlin Drive. Hay autobuses que dan servicio a la zona de Gungahlin, pero conviene consultar las rutas vigentes en el planificador de viajes de Transport Canberra.
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Calcule entre una hora y media y dos horas para recorrer el pueblo en miniatura y la sección internacional, subir al tren si está en marcha y hacer una parada en la cafetería. Si además quiere visitar las otras atracciones de Gold Creek, necesitará más tiempo.
   - q: ¿Qué más hay cerca?
@@ -30,7 +30,7 @@ Es un lugar sosegado y pausado que resulta fácil subestimar. Su encanto está e
 
 La dirección es 11 Gold Creek Rd, Nicholls ACT 2913, en el distrito de Gold Creek, entre Gungahlin y la Barton Highway.
 
-La mayoría de los visitantes llega en coche. Desde Civic se tarda unos 20 minutos en dirección norte por la Barton Highway o por Gungahlin Drive. Los autobuses de Transport Canberra cubren la zona de Gungahlin, pero sus rutas cambian, de modo que conviene consultar el planificador de viajes de Transport Canberra antes de salir.
+La mayoría de los visitantes llega en coche. Desde Civic se tarda unos 15 minutos en dirección norte por la Barton Highway o por Gungahlin Drive. Los autobuses de Transport Canberra cubren la zona de Gungahlin, pero sus rutas cambian, de modo que conviene consultar el planificador de viajes de Transport Canberra antes de salir.
 
 En el mismo conjunto hay otras paradas que permiten organizar sin esfuerzo media jornada en Gold Creek:
 

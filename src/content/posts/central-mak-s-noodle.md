@@ -8,24 +8,15 @@ pubDate: '2026-08-15T08:29:54.720Z'
 place:
   id: ChIJcSK1XXsABDQRNqW5u_vh6So
   name: Mak's Noodle
-  address: '77 Wellington St, Central, Hong Kong Island, Hong Kong'
+  address: 77 Wellington St, Central, Hong Kong Island, Hong Kong
   rating: 4.1
   userRatingsTotal: 2378
   priceLevel: 1
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=3092251090469102902&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=3092251090469102902&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 22.282999999999998
   lng: 114.1546339
   phone: +852 2854 3810
-  openingHours:
-    - 'Monday: 11:00 AM – 9:00 PM'
-    - 'Tuesday: 11:00 AM – 9:00 PM'
-    - 'Wednesday: 11:00 AM – 9:00 PM'
-    - 'Thursday: 11:00 AM – 9:00 PM'
-    - 'Friday: 11:00 AM – 9:00 PM'
-    - 'Saturday: 11:00 AM – 9:00 PM'
-    - 'Sunday: 11:00 AM – 9:00 PM'
   busyness:
     updated: 2026-08-15T00:00:00.000Z
     weekdayQuiet:
@@ -35,21 +26,26 @@ place:
       - 13
     weekendQuiet:
       - 20
-    weekendBusy:
-      - 11
-      - 12
-      - 13
-      - 14
+    weekendBusy: [12, 13, 14]
     venueId: ven_6f533668765f753557714e5251444241735858314b53634a496843
+  openingHours:
+    - 'Monday: 11:30 AM – 9:00 PM'
+    - 'Tuesday: 11:30 AM – 9:00 PM'
+    - 'Wednesday: 11:30 AM – 9:00 PM'
+    - 'Thursday: 11:30 AM – 9:00 PM'
+    - 'Friday: 11:30 AM – 9:00 PM'
+    - 'Saturday: 11:30 AM – 9:00 PM'
+    - 'Sunday: 11:30 AM – 9:00 PM'
+  hoursSource: https://www.maksnoodle.com/en/%E5%88%86%E5%BA%97%E8%B3%87%E6%96%99
 tags:
   - central
   - street food
-quickAnswer: Mak's Noodle on Wellington Street in Central serves small, precise bowls of wonton noodles (thin egg noodles, springy shrimp wontons, a clean pork-bone broth) in a narrow shopfront that's been doing this for decades. Go on the earlier or later side; weekday afternoons from 5-9pm and weekends after 8pm are noticeably calmer than the 11am-3pm weekend crush. It's open daily 11am-9pm, budget-friendly, and best treated as a quick, focused stop rather than a leisurely meal.
+quickAnswer: Mak's Noodle on Wellington Street in Central serves small, precise bowls of wonton noodles (thin egg noodles, springy shrimp wontons, a clean pork-bone broth) in a narrow shopfront that's been doing this for decades. Go on the earlier or later side; weekday afternoons from 5-9pm and weekends after 8pm are noticeably calmer than the 11:30am-3pm weekend crush. It's open daily 11:30am-9pm, budget-friendly, and best treated as a quick, focused stop rather than a leisurely meal.
 faq:
   - q: What should I order at Mak's Noodle?
     a: 'The house specialty: wonton noodles, thin egg noodles in pork-bone broth with shrimp wontons. Portions are small, so many diners add a side of blanched choi sum or a second bowl.'
   - q: When is the quietest time to visit?
-    a: Weekday afternoons from 5pm to 9pm, or weekends after 8pm. Avoid weekend late-morning to early afternoon (11am-3pm), which is consistently the busiest stretch.
+    a: Weekday afternoons from 5pm to 9pm, or weekends after 8pm. Avoid weekend late-morning to early afternoon (11:30am-3pm), which is consistently the busiest stretch.
   - q: How do I get to Mak's Noodle by MTR?
     a: It's at 77 Wellington Street, about a 5-8 minute walk from Central Station (Exits D1/D2) or Sheung Wan Station (Exit E2).
   - q: How much does a meal cost?
@@ -58,7 +54,7 @@ faq:
     a: Most diners are in and out within 15-20 minutes. It's built for a fast, focused meal, not lingering.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-30'
+updatedDate: '2027-01-02'
 heroImage:
   url: >-
     https://fastly.4sqi.net/img/general/original/15001013_oL7n_aveBNj1vOwsebGb9cGTmBuSvbJVDbkP532-__U.jpg
@@ -85,9 +81,9 @@ The restaurant sits on Wellington Street, deep in Central's old commercial grid,
 
 ## When to go
 
-Mak's is open daily from 11am to 9pm, with no weekly closing day listed, which makes it easy to slot in around sightseeing. The bind is timing within those hours. Weekends from 11am to 3pm are the busiest stretch by far, lunchtime crowds and tourists overlap and the small room fills fast.
+Mak's is open daily from 11:30am to 9pm, with no weekly closing day listed, which makes it easy to slot in around sightseeing. The bind is timing within those hours. Weekends from 11:30am to 3pm are the busiest stretch by far, lunchtime crowds and tourists overlap and the small room fills fast.
 
-For a calmer bowl, aim for weekday afternoons between 5pm and 9pm, or weekends after 8pm, both measurably quieter windows. Arriving right at 11am on a weekday, before the lunch rush builds, is another solid option if you want a table without waiting.
+For a calmer bowl, aim for weekday afternoons between 5pm and 9pm, or weekends after 8pm, both measurably quieter windows. Arriving right at opening, 11:30am, on a weekday, before the lunch rush builds, is another solid option if you want a table without waiting.
 
 ## How to visit like a local
 

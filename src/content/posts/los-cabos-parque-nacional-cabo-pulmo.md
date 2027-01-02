@@ -19,34 +19,41 @@ gallery:
     license: "foursquare"
     source: "https://foursquare.com/v/52f92ea2498e48265046596f"
 place:
-  id: "ChIJGUmWHuCLpYYRmePIclZDBj8"
-  name: "Parque Nacional Cabo Pulmo"
-  address: "domicilio conocido, 23574 Cabo Pulmo, B.C.S., Mexico"
+  id: ChIJGUmWHuCLpYYRmePIclZDBj8
+  name: Parque Nacional Cabo Pulmo
+  address: domicilio conocido, 23574 Cabo Pulmo, B.C.S., Mexico
   rating: 4.8
   userRatingsTotal: 2359
-  googleMapsUrl: "https://maps.google.com/?cid=4541391312821740441&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=4541391312821740441&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 23.436048
   lng: -109.42722669999999
-  phone: "+52 624 192 1872"
-  openingHours:
-    - "Monday: 8:00 AM – 5:00 PM"
-    - "Tuesday: 8:00 AM – 5:00 PM"
-    - "Wednesday: 8:00 AM – 5:00 PM"
-    - "Thursday: 8:00 AM – 5:00 PM"
-    - "Friday: 8:00 AM – 5:00 PM"
-    - "Saturday: 8:00 AM – 5:00 PM"
-    - "Sunday: 8:00 AM – 5:00 PM"
+  phone: +52 624 192 1872
   busyness:
     updated: '2026-12-28'
-    weekdayQuiet: [8]
-    weekendQuiet: [8, 9]
-    weekendBusy: [13, 14, 15]
-    venueId: 'ven_386a42445a6c634950656d525959704c437548576d55474a496843'
+    weekdayQuiet:
+      - 8
+    weekendQuiet:
+      - 8
+      - 9
+    weekendBusy:
+      - 13
+      - 14
+      - 15
+    venueId: ven_386a42445a6c634950656d525959704c437548576d55474a496843
+  openingHours:
+    - 'Monday: 8:00 AM – 6:00 PM'
+    - 'Tuesday: 8:00 AM – 6:00 PM'
+    - 'Wednesday: 8:00 AM – 6:00 PM'
+    - 'Thursday: 8:00 AM – 6:00 PM'
+    - 'Friday: 8:00 AM – 6:00 PM'
+    - 'Saturday: 8:00 AM – 6:00 PM'
+    - 'Sunday: 8:00 AM – 6:00 PM'
+  hoursSource: https://descubreanp.conanp.gob.mx/es/conanp/ANP?suri=7
 tags:
   - "los cabos"
   - "park"
-quickAnswer: Parque Nacional Cabo Pulmo is a marine national park on the East Cape of Los Cabos, roughly a two-hour drive north of San José del Cabo, built around one of the few hard coral reefs in the Sea of Cortez. Go with a licensed local dive or snorkel operator from the village. Plan your morning around the park's posted hours, 8am–5pm, though they shift through the year.
+quickAnswer: Parque Nacional Cabo Pulmo is a marine national park on the East Cape of Los Cabos, roughly a two-hour drive north of San José del Cabo, built around one of the few hard coral reefs in the Sea of Cortez. Go with a licensed local dive or snorkel operator from the village. Plan your morning around the park's posted hours, 8am–6pm, though they shift through the year.
 faq:
   - q: How do I get to Cabo Pulmo from Los Cabos?
     a: Drive north from San José del Cabo on Highway 1, turn east toward La Ribera, then follow the road south to the village; roughly the last 10 kilometres are dirt. Allow about two hours. The coastal road from San José is shorter on the map, but long sections are unpaved.
@@ -57,10 +64,10 @@ faq:
   - q: How long should I spend at Cabo Pulmo?
     a: A half-day boat trip covers two or three snorkel sites or a two-tank dive. Add the four-hour round-trip drive and it fills a full day. Stay overnight if you want more than one session on the reef.
   - q: What are the park's opening hours?
-    a: 8am–5pm daily, but hours for protected areas can change through the year. Check CONANP's official channels or with your operator before you go.
+    a: 8am–6pm daily, but hours for protected areas can change through the year. Check CONANP's official channels or with your operator before you go.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## A reef that came back
@@ -107,7 +114,7 @@ The best season depends on what you want to see. From December to March, humpbac
 
 Spring brings mobula rays, which can gather in large schools and leap clear of the surface. Summer into autumn brings the warmest water and often the clearest visibility. That is also hurricane season, so build flexibility into your dates. Wind can cancel boat trips at any time of year.
 
-The park is open 8am–5pm every day. Protected-area hours can change with the season and holidays, so check CONANP's official channels before you drive two hours.
+The park is open 8am–6pm every day. Protected-area hours can change with the season and holidays, so check CONANP's official channels before you drive two hours.
 
 ## Making it more than a day trip
 

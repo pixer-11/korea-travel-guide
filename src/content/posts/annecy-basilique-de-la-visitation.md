@@ -25,23 +25,14 @@ gallery:
 place:
   id: ChIJG3euYP2Pi0cRzAYJEPrNoYU
   name: Basilique de la Visitation
-  address: '11 Av. de la Visitation, 74000 Annecy, France'
+  address: 11 Av. de la Visitation, 74000 Annecy, France
   rating: 4.5
   userRatingsTotal: 1986
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=9629203952189376204&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=9629203952189376204&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: 45.8922001
   lng: 6.1277022
   phone: +33 4 50 45 20 30
-  openingHours:
-    - 'Monday: 7:15 AM – 6:30 PM'
-    - 'Tuesday: 7:15 AM – 6:30 PM'
-    - 'Wednesday: 7:15 AM – 6:30 PM'
-    - 'Thursday: 7:15 AM – 6:30 PM'
-    - 'Friday: 7:15 AM – 6:30 PM'
-    - 'Saturday: 7:15 AM – 6:30 PM'
-    - 'Sunday: 9:00 AM – 5:30 PM'
   busyness:
     updated: 2026-09-13T00:00:00.000Z
     weekdayQuiet:
@@ -63,10 +54,19 @@ place:
       - 16
       - 17
     venueId: ven_55596f4e7250454a59417a5263306950325059756533474a496843
+  openingHours:
+    - 'Monday: 7:15 AM – 6:30 PM'
+    - 'Tuesday: 7:15 AM – 6:30 PM'
+    - 'Wednesday: 7:15 AM – 6:30 PM'
+    - 'Thursday: 7:15 AM – 6:30 PM'
+    - 'Friday: 7:15 AM – 6:30 PM'
+    - 'Saturday: 7:15 AM – 6:30 PM'
+    - 'Sunday: 8:30 AM – 6:00 PM'
+  hoursSource: https://visitationannecy.org/
 tags:
   - annecy
   - historic site
-quickAnswer: The Basilique de la Visitation sits on a wooded hill above Annecy's old town, a steep 15-20 minute walk from the lakeshore, and the view over the town and lake is the reason to come. The bell tower is closed to visitors. It's open daily (7:15am–6:30pm most days, 9am–5:30pm Sunday), and the quietest window is 8am–11am on weekdays. Avoid weekend afternoons between noon and 6pm, when coach groups and walkers converge.
+quickAnswer: The Basilique de la Visitation sits on a wooded hill above Annecy's old town, a steep 15-20 minute walk from the lakeshore, and the view over the town and lake is the reason to come. The bell tower is closed to visitors. It's open daily (7:15am–6:30pm most days, 8:30am–6pm Sunday), and the quietest window is 8am–11am on weekdays. Avoid weekend afternoons between noon and 6pm, when coach groups and walkers converge.
 faq:
   - q: How do you get to the Basilique de la Visitation from central Annecy?
     a: It's a 15-20 minute uphill walk from the old town, either via a paved road or a steeper stepped path through residential streets. There's also a small car park near the top for drivers.
@@ -75,11 +75,11 @@ faq:
   - q: When is the quietest time to visit?
     a: Weekdays between 8am and 11am are calmest. On weekends the quiet window is shorter, roughly 8am to 10am, before groups arrive.
   - q: What time does it close on Sundays?
-    a: Sunday hours run 9am to 5:30pm, shorter than the rest of the week (7:15am-6:30pm), so plan an earlier visit if you're going on a Sunday.
+    a: Sunday hours run 8:30am to 6pm, shorter than the rest of the week (7:15am-6:30pm), so plan an earlier visit if you're going on a Sunday.
   - q: How long should I plan for the visit?
     a: Allow around two hours total if you're walking up from the old town, visiting the nave, and walking back down.
 aiGenerated: true
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 You climb to reach it, and that's the point. The
@@ -135,7 +135,7 @@ That's when the site fills with coach parties and families out for a lakeside
 walk who detour up the hill, and the nave can
 feel congested.
 
-Sunday hours are shorter than the rest of the week, 9am to 5:30pm rather than
+Sunday hours are shorter than the rest of the week, 8:30am to 6pm rather than
 7:15am to 6:30pm, so plan a Sunday visit earlier in the day rather than
 assuming evening light will still be available.
 

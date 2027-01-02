@@ -76,7 +76,7 @@ faq:
       opening are calmer.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## What's actually here
@@ -91,7 +91,7 @@ The park also protects Kitti's hog-nosed bat, the world's smallest mammal, first
 
 Most visitors drive or hire a car from Kanchanaburi town, about a 2-hour trip on Highway 323. Public songthaews run from Kanchanaburi's bus terminal toward Sai Yok but are infrequent; a private driver or organized tour is far more reliable for a single-day visit.
 
-Once inside, the park road connects the visitor center, waterfall, and cave trailheads; expect to walk between them, as there's no shuttle. Raft houses along the river are usually booked as overnight packages that include the boat transfer from a nearby pier.
+Once inside, you can walk between the visitor center and the waterfall. Daowadueng Cave is several kilometers away and there's no shuttle, so you need your own vehicle or a hired one to reach it. Raft houses along the river are usually booked as overnight packages that include the boat transfer from a nearby pier.
 
 The park is open daily, 7am to 5pm; arrive well before mid-afternoon to leave time for both the waterfall and a cave hike before closing.
 

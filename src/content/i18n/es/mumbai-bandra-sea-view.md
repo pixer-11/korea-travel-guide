@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: mumbai-bandra-sea-view
-srcHash: '0171a5da538e'
+srcHash: 'aebc5975dce6'
 title: 'Bandra Sea View: guía de viaje de Bombay (4.5★)'
 description: En Sangeet Samrat Naushad Ali Road, en Pali Hill (Bandra West, Bombay), el mirador costero Bandra Sea View se asoma al mar Arábigo frente al puente Bandra-Worli Sea Link. Valoración de 4.5★ (4,340 reseñas). Opiniones de los visitantes, horarios y consejos.
 quickAnswer: Bandra Sea View es un mirador frente al mar situado en Sangeet Samrat Naushad Ali Road, en Pali Hill (Bandra West, Bombay), con vistas al mar Arábigo y al puente Bandra-Worli Sea Link. Hay más tranquilidad entre semana de 10am a 3pm y los fines de semana de 11am a 12pm. Conviene evitar los fines de semana de 5pm a 11pm, cuando medio Bandra se acerca a la orilla.
@@ -9,20 +9,20 @@ faq:
   - q: ¿Cuál es el momento más tranquilo para visitar Bandra Sea View?
     a: Entre semana, de 10am a 3pm, y los fines de semana, de 11am a 12pm. La franja de mayor afluencia es la de los fines de semana de 5pm a 11pm, así que conviene evitarla si quiere encontrar sitio en el malecón.
   - q: ¿Cómo se llega a Bandra Sea View?
-    a: Tome la línea de cercanías de Western Railway hasta la estación de Bandra y, desde allí, un autorrickshaw con taxímetro o un taxi por aplicación hasta Sangeet Samrat Naushad Ali Road, en Pali Hill (Bandra West).
+    a: Tome la línea de cercanías de Western Railway hasta la estación de Bandra y, desde allí, un autorrickshaw con taxímetro o un taxi por aplicación hasta Sangeet Samrat Naushad Ali Road (Carter Road), en Pali Hill (Bandra West).
   - q: ¿Cuánto tiempo conviene dedicarle?
     a: Para disfrutar de la vista bastan unos 30–45 minutos. Si añade Bandstand Promenade, el fuerte de Bandra y la basílica de Mount Mary, reserve unas cuantas horas.
   - q: ¿Es seguro visitarlo durante el monzón?
     a: Sí, siempre que se quede en el paseo. De junio a septiembre el oleaje es fuerte y el paseo se moja. No se suba a las rocas y siga las indicaciones de la policía cuando haya marea alta.
   - q: ¿Se ve desde aquí el Bandra-Worli Sea Link?
-    a: Sí. El puente y el perfil de la ciudad que se recorta detrás son el principal atractivo de la vista. Desde el cercano fuerte de Bandra se contempla más de cerca y desde mayor altura.
+    a: Sí, a lo lejos. Las torres atirantadas del puente se ven al sur, más allá del cabo. Para verlo de cerca, siga hasta el fuerte de Bandra.
 ---
 
 ## Donde la ciudad se encuentra con el mar
 
-En este punto la calle llega hasta el mismo borde del agua. Un malecón contiene el mar Arábigo y, al otro lado de la bahía, se alzan las torres atirantadas del puente Bandra-Worli Sea Link. Detrás del puente, los rascacielos de Bombay se alinean a lo largo de la costa.
+En este punto la calle llega hasta el mismo borde del agua. Un malecón contiene el mar Arábigo. Hacia el sur, los rascacielos de Bombay se alinean a lo largo de la costa y, a lo lejos, se ven las torres atirantadas del puente Bandra-Worli Sea Link.
 
-La dirección es 26 Sangeet Samrat Naushad Ali Road, en la parte de Bandra West que linda con Pali Hill. Es uno de los lugares más conocidos del barrio para detenerse a contemplar el mar, y las valoraciones son buenas de forma constante. Bastan entre 30 y 45 minutos, aunque puede dedicarle más tiempo si lo combina con un paseo por la orilla.
+La dirección es 26 Sangeet Samrat Naushad Ali Road, todavía conocida como Carter Road, en la parte de Bandra West que linda con Pali Hill. Es uno de los lugares más conocidos del barrio para detenerse a contemplar el mar, y las valoraciones son buenas de forma constante. Bastan entre 30 y 45 minutos, aunque puede dedicarle más tiempo si lo combina con un paseo por la orilla.
 
 ## Cuándo ir
 

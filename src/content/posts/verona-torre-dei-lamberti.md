@@ -53,7 +53,7 @@ faq:
   - q: How do I get to Torre dei Lamberti?
     a: It's right off Piazza delle Erbe in Verona's historic centre, reachable on foot from anywhere downtown. From Porta Nuova station, take a bus toward Piazza Bra and walk up pedestrian Via Mazzini into the square.
   - q: What are the opening hours?
-    a: Monday to Friday it's open 10am–6pm; Saturday and Sunday it opens later but stays open longer, 11am–7pm. In winter (1 December to 31 January in 2026–27) it opens daily 9:30am to 6pm instead, and it is closed on 25 December and 1 January. Confirm hours before visiting, as museums and towers occasionally adjust seasonal schedules.
+    a: Monday to Friday it's open 10am–6pm; Saturday and Sunday it opens later but stays open longer, 10:30am–7pm. In winter (1 December to 31 January in 2026–27) it opens daily 9:30am to 6pm instead, and it is closed on 25 December and 1 January. Confirm hours before visiting, as museums and towers occasionally adjust seasonal schedules.
   - q: When is the quietest time to visit?
     a: Weekdays between 10am and 11am, right after opening, is the calmest window. Avoid weekend afternoons from noon until closing, when crowds peak.
   - q: How long should I plan for the visit?
@@ -62,7 +62,7 @@ faq:
     a: Both options exist. You can take the lift up and the stairs down (or vice versa) to see the narrow window views along the staircase without doing the full climb twice.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 You spot it before you reach it, a brick shaft rising well above every rooftop around Piazza delle Erbe, its upper stage a different, paler stone from a later century. That mismatch is the first clue to its story: begun in 1172, finished in fits and starts over 300 years.
@@ -92,7 +92,7 @@ Look down and you'll see the geometry of Piazza delle Erbe laid out like a map, 
 In winter (1 December to 31 January in 2026–27) the tower opens daily 9:30am to 6pm. The rest of the year, hours depend on the day:
 
 - Monday–Friday: 10am–6pm
-- Saturday–Sunday: 11am–7pm
+- Saturday–Sunday: 10:30am–7pm
 
 Crowds build steadily through the day. The calmest window is 10am–11am on weekdays, right after opening, before tour groups arrive. Weekend afternoons, especially from noon until closing, are the busiest stretch, if you can, visit on a weekday morning instead.
 

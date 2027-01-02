@@ -53,7 +53,7 @@ faq:
     a: Yes. Guia Fortress, its chapel and the lighthouse belong to the Historic Centre of Macao, inscribed by UNESCO in 2005.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## A fort above the casinos
@@ -62,7 +62,7 @@ Guia Hill is the peninsula's high point. From the top, the gilded towers of the 
 
 Inside the walls stand three things worth your time:
 
-- **The lighthouse**, a 15-metre stone tower lit in 1865 and widely cited as the first modern lighthouse on the China coast.
+- **The lighthouse**, an 18.3-metre stone tower lit in 1865 and widely cited as the first modern lighthouse on the China coast.
 - **The Chapel of Our Lady of Guia**, a small whitewashed church dating from the fort's founding.
 - **The typhoon signal mast**, still used to warn the city when storm signals go up.
 

@@ -58,7 +58,7 @@ faq:
   - q: When is the quietest time to visit Cockington Green Gardens?
     a: Weekdays are quiet all day, but arrive by 3pm if you want the full two hours before the gardens close at 5pm. On weekends, arrive between 9:30am and 10am to avoid the busiest stretch from 10am to 4pm.
   - q: How do I get to Cockington Green Gardens?
-    a: It's at 11 Gold Creek Rd, Nicholls, in Canberra's Gold Creek precinct, about 20 minutes' drive north of Civic via the Barton Highway or Gungahlin Drive. Buses serve the Gungahlin area, but check the Transport Canberra journey planner for current routes.
+    a: It's at 11 Gold Creek Rd, Nicholls, in Canberra's Gold Creek precinct, about 15 minutes' drive north of Civic via the Barton Highway or Gungahlin Drive. Buses serve the Gungahlin area, but check the Transport Canberra journey planner for current routes.
   - q: How long should I spend there?
     a: Plan on one and a half to two hours to walk the miniature village and international section, ride the train if it's running and stop at the cafe. Add more time if you're also visiting the other Gold Creek attractions.
   - q: What else is nearby?
@@ -67,7 +67,7 @@ faq:
     a: The gardens open daily from 9:30am to 5pm, with last admission at 4:15pm. They close on 25 and 26 December and may also close in extreme weather.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-28'
+updatedDate: '2027-01-02'
 ---
 ## A village you look down on
 
@@ -81,7 +81,7 @@ It is gentle and slow, and it's easy to underestimate. The appeal is in the deta
 
 The address is 11 Gold Creek Rd, Nicholls ACT 2913. That's in the Gold Creek precinct between Gungahlin and the Barton Highway.
 
-Most visitors drive. From Civic it takes roughly 20 minutes, heading north via the Barton Highway or Gungahlin Drive. Transport Canberra buses reach the Gungahlin area, but routes change, so check the Transport Canberra journey planner before you go.
+Most visitors drive. From Civic it takes roughly 15 minutes, heading north via the Barton Highway or Gungahlin Drive. Transport Canberra buses reach the Gungahlin area, but routes change, so check the Transport Canberra journey planner before you go.
 
 Other stops in the same cluster make it easy to plan half a day in Gold Creek:
 

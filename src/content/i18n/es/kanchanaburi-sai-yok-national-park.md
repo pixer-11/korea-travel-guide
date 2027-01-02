@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: kanchanaburi-sai-yok-national-park
-srcHash: 'a10b1b1e7bb8'
+srcHash: '8430933701d5'
 title: 'Parque Nacional Sai Yok: Guía de viaje de Kanchanaburi (4,4★)'
 description: 'El Parque Nacional Sai Yok se encuentra a unos 100 km al noroeste de la ciudad de Kanchanaburi, junto al río Khwae Noi, cerca de la frontera con Myanmar. 4,4★ (2.613 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: El Parque Nacional Sai Yok se encuentra a unos 100 km al noroeste de la ciudad de Kanchanaburi, junto al río Khwae Noi, cerca de la frontera con Myanmar. Abre todos los días de 7:00 a 17:00, y sus principales atractivos son la cascada Sai Yok Yai (que cae directamente al río), la cueva Daowadueng y las casas flotantes donde se puede pasar la noche. Conviene reservar medio día para la cascada y las cuevas, o pernoctar en el río para disfrutarlo sin las multitudes de los autobuses turísticos.
@@ -30,7 +30,7 @@ El parque también protege al murciélago de nariz de cerdo de Kitti, el mamífe
 
 La mayoría de los visitantes conduce o contrata un coche desde la ciudad de Kanchanaburi, un trayecto de unas 2 horas por la autopista 323. Desde la terminal de autobuses de Kanchanaburi salen songthaews públicos hacia Sai Yok, pero con poca frecuencia; para una visita de un solo día resulta mucho más fiable contratar un conductor privado o un tour organizado.
 
-Dentro del parque, la carretera interna conecta el centro de visitantes, la cascada y los senderos hacia las cuevas; hay que recorrerlos a pie, ya que no existe servicio de traslado. Las casas flotantes a lo largo del río suelen reservarse como paquetes de una noche que incluyen el traslado en barco desde un embarcadero cercano.
+Dentro del parque se puede ir a pie entre el centro de visitantes y la cascada. La cueva Daowadueng queda a varios kilómetros y no existe servicio de traslado, así que hace falta vehículo propio o contratado para llegar. Las casas flotantes a lo largo del río suelen reservarse como paquetes de una noche que incluyen el traslado en barco desde un embarcadero cercano.
 
 El parque abre todos los días de 7:00 a 17:00; conviene llegar bastante antes de media tarde para tener tiempo de visitar tanto la cascada como una cueva antes del cierre.
 

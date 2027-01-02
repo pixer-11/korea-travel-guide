@@ -19,32 +19,33 @@ gallery:
     license: "wikimedia"
     source: "https://commons.wikimedia.org/wiki/File:Kairo_Ibn_Tulun_Moschee_BW_1.jpg"
 place:
-  id: "ChIJp0luK01HWBQRUtnkQJOsgkA"
-  name: "Mosque of Ibn Tulun"
-  address: "Ahmed Ibn Tolon Sq., Tolon, El Sayeda Zeinab, Cairo Governorate 4261342, Egypt"
+  id: ChIJp0luK01HWBQRUtnkQJOsgkA
+  name: Mosque of Ibn Tulun
+  address: Ahmed Ibn Tolon Sq., Tolon, El Sayeda Zeinab, Cairo Governorate 4261342, Egypt
   rating: 4.7
   userRatingsTotal: 5375
-  googleMapsUrl: "https://maps.google.com/?cid=4648467513848682834&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
-  businessStatus: "OPERATIONAL"
+  googleMapsUrl: https://maps.google.com/?cid=4648467513848682834&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  businessStatus: OPERATIONAL
   lat: 30.0283417
   lng: 31.2492226
   openingHours:
-    - "Monday: 9:00 AM – 4:00 PM"
-    - "Tuesday: 9:00 AM – 4:00 PM"
-    - "Wednesday: 9:00 AM – 4:00 PM"
-    - "Thursday: 9:00 AM – 4:00 PM"
-    - "Friday: 9:00 AM – 4:00 PM"
-    - "Saturday: 9:00 AM – 4:00 PM"
-    - "Sunday: 9:00 AM – 4:00 PM"
+    - 'Monday: 9:00 AM – 5:00 PM'
+    - 'Tuesday: 9:00 AM – 5:00 PM'
+    - 'Wednesday: 9:00 AM – 5:00 PM'
+    - 'Thursday: 9:00 AM – 5:00 PM'
+    - 'Friday: 9:00 AM – 5:00 PM'
+    - 'Saturday: 9:00 AM – 5:00 PM'
+    - 'Sunday: 9:00 AM – 5:00 PM'
+  hoursSource: https://egymonuments.gov.eg/en/monuments/ahmad-ibn-tulun-mosque
 tags:
   - "cairo"
   - "Mosque of Ibn Tulun"
-quickAnswer: The Mosque of Ibn Tulun sits in Cairo's Sayyida Zeinab district, a short taxi ride from the Citadel. It is a vast 9th-century brick courtyard with a spiral minaret you can climb from the outside. It's open 9am–4pm every day. Avoid Friday midday prayers, plan on 1–2 hours, and pair it with the Gayer-Anderson Museum next door.
+quickAnswer: The Mosque of Ibn Tulun sits in Cairo's Sayyida Zeinab district, a short taxi ride from the Citadel. It is a vast 9th-century brick courtyard with a spiral minaret you can climb from the outside. It's open 9am–5pm every day. Avoid Friday midday prayers, plan on 1–2 hours, and pair it with the Gayer-Anderson Museum next door.
 faq:
   - q: How do I get to the Mosque of Ibn Tulun?
     a: It is on Ahmed Ibn Tolon Square in Sayyida Zeinab. The nearest metro is Sayeda Zeinab on Line 1, then about a 20-minute walk. A taxi or ride-hailing car is easier. From Sultan Hassan or the Citadel it is roughly a 15-minute walk west along Sharia al-Saliba.
   - q: What are the opening hours?
-    a: It's open 9am–4pm every day. Hours can change around prayer times, Ramadan and holidays, and visitors are asked to step back during Friday midday prayers, so check before you go.
+    a: It's open 9am–5pm every day. Hours can change around prayer times, Ramadan and holidays, and visitors are asked to step back during Friday midday prayers, so check before you go.
   - q: Can you climb the minaret?
     a: Yes. The spiral minaret has an outside staircase reached through the outer enclosure (ziyada). The steps are worn and have no railing in places, so wear shoes with grip.
   - q: What should I wear?
@@ -53,7 +54,7 @@ faq:
     a: Allow 1–2 hours for the mosque and minaret. The Gayer-Anderson Museum is right next door, and Sharia al-Saliba leads to the Sabil-Kuttab of Qaitbay, Sultan Hassan, Al-Rifa'i and the Citadel.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-25'
+updatedDate: '2027-01-02'
 ---
 
 ## A courtyard you cross in minutes
@@ -77,7 +78,7 @@ Once you're back down, walk the arcades slowly. The beauty here is in the small 
 - **Wooden frieze:** a long band of sycamore wood carved with Qur'anic verses in Kufic script runs under the ceiling.
 - **The fountain house:** Sultan Lajin added the domed ablution fountain at the centre during his restoration in 1296.
 
-Late-afternoon light catches the stucco at a low angle and brings out the carving. The mosque closes at 4pm, though, so leave time before the doors shut.
+Late-afternoon light catches the stucco at a low angle and brings out the carving. The mosque closes at 5pm, though, so leave time before the doors shut.
 
 ## Shoes, scarves and prayer times
 
@@ -88,7 +89,7 @@ This is a working mosque, and the routine at the door is simple once you know it
 - **Prayer:** visitors are asked to step back during the five daily prayers. Friday midday prayer is the longest.
 - **Photography:** it is generally fine in the courtyard. Never point a camera at someone who is praying.
 
-The mosque is open 9am–4pm every day. Mosque visiting hours shift around prayer times, Ramadan and holidays, so check before you go. Getting there close to 9am usually means you share the minaret with fewer people, because tour groups tend to fit Ibn Tulun around the Citadel.
+The mosque is open 9am–5pm every day. Mosque visiting hours shift around prayer times, Ramadan and holidays, so check before you go. Getting there close to 9am usually means you share the minaret with fewer people, because tour groups tend to fit Ibn Tulun around the Citadel.
 
 ## Reaching Ibn Tulun
 

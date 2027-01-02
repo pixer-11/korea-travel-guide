@@ -62,7 +62,7 @@ draft: false
 updatedDate: '2027-01-02'
 ---
 
-Most people expect a dark tunnel. What they get is a cathedral: a single passage that climbs to 72 meters high, lit just enough to show stalactites the size of church organs hanging over a wooden boardwalk. Paradise Cave earned its name for a reason, and even visitors who've done a dozen caves elsewhere in Southeast Asia tend to go quiet for the first few minutes here.
+Most people expect a dark tunnel. What they get is a cathedral: a single passage tens of meters high, lit just enough to show stalactites the size of church organs hanging over a wooden boardwalk. Paradise Cave earned its name for a reason, and even visitors who've done a dozen caves elsewhere in Southeast Asia tend to go quiet for the first few minutes here.
 
 ## Getting there and getting in
 
@@ -78,7 +78,7 @@ From the parking area, you can walk or take an electric cart for the first 1.6km
 
 Only 1km of the cave's full 31km length is open to the public, and that's plenty for most legs. The boardwalk runs flat once you're past the entrance stairs, threading between formations that took hundreds of thousands of years to form.
 
-Around the halfway point, the ceiling opens up into the tallest chamber, where the 72-meter height becomes obvious even without a sign telling you so. Lighting is warm and directional rather than harsh, aimed to pick out texture in the stone rather than flood the whole cavern.
+Around the halfway point, the ceiling opens up into the tallest chamber, where the scale becomes obvious even without a sign telling you so. Lighting is warm and directional rather than harsh, aimed to pick out texture in the stone rather than flood the whole cavern.
 
 If you want to go deeper than the public kilometer, a separate adventure tour with harnesses and cave guides continues further into the system, booked in advance and at extra cost.
 

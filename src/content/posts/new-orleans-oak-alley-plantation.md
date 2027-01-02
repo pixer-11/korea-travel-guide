@@ -93,7 +93,6 @@ Give yourself two to three hours once you arrive. The mansion tour is guided and
 Afterward, the self-guided sections let you set your own pace:
 
 - The Slavery at Oak Alley exhibit, set in reconstructed cabins, tracing individual enslaved workers by name where records survive
-- The Civil War exhibit near the blacksmith shop
 - The sugarcane theater, explaining how the plantation's economy actually ran
 - The oak alley itself, best walked slowly, both toward and away from the house
 

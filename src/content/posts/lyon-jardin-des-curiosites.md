@@ -53,7 +53,7 @@ tags:
 quickAnswer: Jardin des Curiosités is a small hilltop garden in Lyon's Fourvière district (8 Pl. de l'Abbé Larue, 69005) with sweeping views over the Saône and the city's rooftops. It opens daily at 8am and closes at 10pm from May to September or 7pm the rest of the year, and the calmest window is 8am–12pm any day. Weekend afternoons from 1pm on get busy. Bring a picnic, sit on the terraced lawns, and pair it with a wander down to Vieux Lyon.
 faq:
   - q: How do I get to Jardin des Curiosités?
-    a: Walk up from Vieux Lyon metro station (Line D) through the old town, about 15–20 minutes uphill, or take the Fourvière funicular from Vieux Lyon station and walk down through the traboules.
+    a: Walk up from Vieux Lyon metro station (Line D) through the old town, about 15–20 minutes uphill. Or take the Saint-Just funicular (F1) from Vieux Lyon to Minimes–Théâtres Romains, about eight minutes' walk from the garden.
   - q: What's the quietest time to visit?
     a: 8am–12pm is calmest, on both weekdays and weekends. Weekend afternoons from 1pm onwards are the busiest, so avoid them if you want space.
   - q: Is there an entry fee?
@@ -63,7 +63,7 @@ faq:
   - q: What's nearby?
     a: It sits right on the slope between Vieux Lyon and the Fourvière basilica, making it an easy add-on to a traboules walk or a basilica visit.
 aiGenerated: true
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
@@ -76,7 +76,7 @@ This isn't a grand formal park. It's a modest, terraced garden wedged into the h
 
 The garden sits at 8 Place de l'Abbé Larue, on the slope between Vieux Lyon and the Fourvière basilica. Most visitors walk up from the Vieux Lyon metro station (Line D) through the old town's narrow lanes.
 
-Alternatively, take the Fourvière funicular from Vieux Lyon station up to the basilica, then work your way down through the traboules and stepped streets. The funicular is closed for works from 12 April to 14 June 2027. The walk up from Vieux Lyon takes 15–20 minutes and involves a real climb, so wear shoes you can walk in.
+Alternatively, take a funicular from Vieux Lyon station. The Saint-Just line (F1) stops at Minimes–Théâtres Romains, about eight minutes' walk from the garden; it is closed for works from 4 January to 21 March 2027. The Fourvière line (F2) climbs to the basilica, and from there you work your way down the stepped streets; it is closed from 12 April to 14 June 2027. The walk up from Vieux Lyon takes 15–20 minutes and involves a real climb, so wear shoes you can walk in.
 
 ## What you'll find
 

@@ -1,9 +1,6 @@
 ---
 title: 'New Orleans Museum of Art: Travel Guide (4.7★)'
-description: >-
-  NOMA sits at the edge of City Park in Mid-City, a Beaux-Arts building holding
-  over 40,000 works from Fabergé eggs to Japanese Edo-era screens. 4.7★ (5,480
-  reviews). What visitors say, hours, and tips.
+description: NOMA sits at the edge of City Park in Mid-City, a Beaux-Arts building holding over 40,000 works from French and American paintings to Japanese Edo-era screens. 4.7★ (5,480 reviews). What visitors say, hours, and tips.
 country: United States
 region: New Orleans
 category: attraction
@@ -39,7 +36,7 @@ place:
 tags:
   - new orleans
   - art gallery
-quickAnswer: NOMA sits at the edge of City Park in Mid-City, a Beaux-Arts building holding over 40,000 works from Fabergé eggs to Japanese Edo-era screens. Give it two to three hours, then walk straight into the adjoining Sydney and Walda Besthoff Sculpture Garden. It's closed Mondays; go on a Tuesday or Thursday morning to beat the weekend crowds.
+quickAnswer: NOMA sits at the edge of City Park in Mid-City, a Beaux-Arts building holding over 40,000 works from French and American paintings to Japanese Edo-era screens. Give it two to three hours, then walk straight into the adjoining Sydney and Walda Besthoff Sculpture Garden. It's closed Mondays; go on a Tuesday or Thursday morning to beat the weekend crowds.
 faq:
   - q: How much time should I budget for NOMA?
     a: Plan for two to three hours for the museum galleries, plus another 45 minutes to an hour if you walk through the adjoining Sydney and Walda Besthoff Sculpture Garden.
@@ -53,13 +50,13 @@ faq:
     a: Take the RTA Canal Streetcar to the City Park/Museum terminus, then walk a few minutes through City Park to the museum entrance at 1 Collins Diboll Circle.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 ## Why go
 
 NOMA is New Orleans' grandest art collection, and it doesn't announce itself quietly. The building itself, a white marble Beaux-Arts pile from 1911, sits at the end of a long oak-lined drive in City Park like something dropped in from Washington, D.C.
 
-Inside, over 40,000 objects span centuries and continents. You'll find French and American paintings, a serious Fabergé collection, African masks, Japanese screens, and photography galleries that rotate often enough to reward repeat visits.
+Inside, over 40,000 objects span centuries and continents. You'll find French and American paintings, a strong glass collection, African masks, Japanese screens, and photography galleries that rotate often enough to reward repeat visits.
 
 It's the kind of museum where you can wander for twenty minutes and stumble into something you didn't expect, a gallery of Newcomb Pottery, say, made a few miles away by women potters a century ago.
 
@@ -75,7 +72,7 @@ Rideshare drop-off is easy too; just confirm you're headed to the museum circle,
 
 Budget at least two hours inside, more if you're a slow-walker in galleries. Key things to seek out:
 
-- The Fabergé and decorative arts galleries on the upper floor
+- The glass and decorative arts galleries
 - French and American paintings, including strong Impressionist-era holdings
 - African, Oceanic, and Native American collections
 - Rotating photography and contemporary exhibitions on the ground floor

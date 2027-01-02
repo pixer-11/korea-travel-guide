@@ -25,40 +25,40 @@ gallery:
 place:
   id: ChIJBQl1vpFbXZERFWTiGz4IOmA
   name: Sillustani
-  address: '21115, Peru'
+  address: 21115, Peru
   rating: 4.7
   userRatingsTotal: 2138
-  googleMapsUrl: >-
-    https://maps.google.com/?cid=6933863639139116053&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
+  googleMapsUrl: https://maps.google.com/?cid=6933863639139116053&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA
   businessStatus: OPERATIONAL
   lat: -15.7214166
   lng: -70.1589762
   openingHours:
-    - 'Monday: 8:00 AM – 5:00 PM'
-    - 'Tuesday: 8:00 AM – 5:00 PM'
-    - 'Wednesday: 8:00 AM – 5:00 PM'
-    - 'Thursday: 8:00 AM – 5:00 PM'
-    - 'Friday: 8:00 AM – 5:00 PM'
-    - 'Saturday: 8:00 AM – 5:00 PM'
-    - 'Sunday: 8:00 AM – 5:00 PM'
+    - 'Monday: 8:30 AM – 5:00 PM'
+    - 'Tuesday: 8:30 AM – 5:00 PM'
+    - 'Wednesday: 8:30 AM – 5:00 PM'
+    - 'Thursday: 8:30 AM – 5:00 PM'
+    - 'Friday: 8:30 AM – 5:00 PM'
+    - 'Saturday: 8:30 AM – 5:00 PM'
+    - 'Sunday: 8:30 AM – 5:00 PM'
+  hoursSource: https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=424
 tags:
   - puno
   - hidden gem
-quickAnswer: Sillustani is a pre-Inca burial site of stone funerary towers (chullpas) on a peninsula in Lake Umayo, about 34 km northwest of Puno. Most people visit on a half-day tour from Puno or stop on the way to Juliaca airport; plan 1.5–2 hours on site. It is open 8am–5pm, but check the official hours before going.
+quickAnswer: Sillustani is a pre-Inca burial site of stone funerary towers (chullpas) on a peninsula in Lake Umayo, about 34 km northwest of Puno. Most people visit on a half-day tour from Puno or stop on the way to Juliaca airport; plan 1.5–2 hours on site. It is open 8:30am–5pm, but check the official hours before going.
 faq:
   - q: How far is Sillustani from Puno?
     a: About 34 km northwest, roughly 45 minutes by road. It is also close to Juliaca airport, so many travellers stop there on their way to a flight.
   - q: How long should I spend at Sillustani?
     a: Plan 1.5–2 hours on site to walk the ridge and see the main towers. Allow 3–4 hours in total from Puno.
   - q: What are the opening hours?
-    a: It is open 8am–5pm every day of the week. Hours at archaeological sites change through the year and on some holidays, so check the official schedule before you go.
+    a: It is open 8:30am–5pm every day of the week. Hours at archaeological sites change through the year and on some holidays, so check the official schedule before you go.
   - q: Is the altitude a problem?
     a: The site is at nearly 3,900 metres, and there is a short climb up stone steps to the ridge. Walk slowly, especially if you have only just arrived in the highlands.
   - q: Do I need a guide?
     a: It is strongly recommended. Guides explain the difference between the Colla and Inca towers and point out the carved lizard on the Lagarto chullpa. Tours include one, and independent visitors can usually hire one at the entrance.
 aiGenerated: true
 draft: false
-updatedDate: '2026-11-06'
+updatedDate: '2027-01-02'
 ---
 
 ## Towers on the Umayo peninsula
@@ -97,7 +97,7 @@ There is almost no shelter on the ridge. Wind comes straight off the lake, and t
 
 ## Walking the ridge without the tour crowd
 
-Sillustani is well known, and the Puno tour schedule shapes the day. Group tours mostly leave Puno after lunch so they can catch the late light on the towers. Getting there by taxi soon after the 8am opening usually means fewer people at the Lagarto chullpa and on the paths. Hours at archaeological sites change through the year, so check the official schedule for the month you visit.
+Sillustani is well known, and the Puno tour schedule shapes the day. Group tours mostly leave Puno after lunch so they can catch the late light on the towers. Getting there by taxi soon after the 8:30am opening usually means fewer people at the Lagarto chullpa and on the paths. Hours at archaeological sites change through the year, so check the official schedule for the month you visit.
 
 Stay on the marked paths. Climbing on the towers or the stone circles is not allowed, and wardens will call you back. Some ring-shaped stone arrangements on the ridge are still used for offerings to Pachamama, so walk around them, not through them.
 

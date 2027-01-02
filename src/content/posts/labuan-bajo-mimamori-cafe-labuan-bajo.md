@@ -56,12 +56,7 @@ place:
 tags:
   - labuan bajo
   - trendy cafe
-quickAnswer: >-
-  Mimamori Cafe is a laid-back coffee shop on Jl. Soekarno Hatta in Labuan Bajo,
-  a short taxi or scooter ride from the harbor, worth a stop for a slow
-  breakfast, an espresso-based drink, and decent wifi before or after a Komodo
-  boat trip. It rates 4.8 from 856 reviews, so arrive at an off-peak hour to
-  snag a seat and enjoy it while it's still uncrowded.
+quickAnswer: Mimamori Cafe is a laid-back coffee shop on Jl. Soekarno Hatta in Labuan Bajo, a short taxi or scooter ride from the harbor, worth a stop for a slow breakfast, an espresso-based drink, and decent wifi before or after a Komodo boat trip. It rates 4.7 from nearly 1,000 reviews, so arrive at an off-peak hour to snag a seat and enjoy it while it's still uncrowded.
 faq:
   - q: How do I get to Mimamori Cafe from the harbor or airport?
     a: It's on Jl. Soekarno Hatta, the main road linking the airport and harbor area — a 10–15 minute taxi, ojek, or scooter ride from most points in town.
@@ -74,12 +69,12 @@ faq:
   - q: Is it worth visiting before a Komodo National Park boat trip?
     a: Yes, its location on the main road makes it a convenient breakfast or coffee stop before an early boat departure, or a calm spot to recharge afterward.
 aiGenerated: true
-updatedDate: '2026-12-13'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go
 
-Labuan Bajo's harborfront is dense with boat operators, dive shops, and tourist-menu restaurants, but Mimamori Cafe sits a little apart from that scrum on Jl. Soekarno Hatta, the town's main arterial road. It's built its reputation the slow way, a 4.7 rating across 856 reviews is unusually high for a coffee shop in a town that turns over tourists fast, and it hasn't yet been absorbed into the standard tour-agent circuit.
+Labuan Bajo's harborfront is dense with boat operators, dive shops, and tourist-menu restaurants, but Mimamori Cafe sits a little apart from that scrum on Jl. Soekarno Hatta, the town's main arterial road. It's built its reputation the slow way, a 4.7 rating across nearly 1,000 reviews is unusually high for a coffee shop in a town that turns over tourists fast, and it hasn't yet been absorbed into the standard tour-agent circuit.
 
 That makes it a genuinely relaxed option if you want a proper coffee, a plate of food that isn't rushed, and a place to sit with a laptop or a guidebook without waiters hovering for the next seating.
 

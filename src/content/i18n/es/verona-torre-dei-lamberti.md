@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: verona-torre-dei-lamberti
-srcHash: 'c2a6b3a9c5c9'
+srcHash: '2ca6fe0d4231'
 title: 'Torre dei Lamberti: Guía de viaje de Verona (4,5★)'
 description: 'La Torre dei Lamberti es la torre medieval más alta de Verona, justo al lado de la Piazza delle Erbe, con ascensor y escaleras hasta dos niveles de miradores sobre los tejados de terracota. 4,5★ (4.090 reseñas): qué dicen los visitantes, horarios y consejos.'
 quickAnswer: La Torre dei Lamberti es la torre medieval más alta de Verona, justo al lado de la Piazza delle Erbe, con ascensor y escaleras hasta dos niveles de miradores sobre los tejados de terracota. Ve un día entre semana entre las 10:00 y las 11:00 para encontrar la plataforma más vacía, y evita las tardes de fin de semana (desde las 12:00 hasta el cierre), que son las que más gente atraen. Reserva alrededor de una hora, incluyendo la subida y el tiempo arriba.
@@ -9,7 +9,7 @@ faq:
   - q: ¿Cómo llego a la Torre dei Lamberti?
     a: Está justo al lado de la Piazza delle Erbe, en el centro histórico de Verona, a la que se puede llegar a pie desde cualquier punto del centro. Desde la estación de Porta Nuova, toma un autobús en dirección a Piazza Bra y camina por la peatonal Via Mazzini hasta llegar a la plaza.
   - q: ¿Cuál es el horario de apertura?
-    a: De lunes a viernes abre de 10:00 a 18:00; sábado y domingo abre más tarde pero cierra más tarde, de 11:00 a 19:00. En invierno (del 1 de diciembre al 31 de enero en 2026–27) abre en cambio todos los días de 9:30 a 18:00, y cierra el 25 de diciembre y el 1 de enero. Confirma el horario antes de la visita, ya que los museos y torres a veces ajustan sus horarios según la temporada.
+    a: De lunes a viernes abre de 10:00 a 18:00; sábado y domingo abre más tarde pero cierra más tarde, de 10:30 a 19:00. En invierno (del 1 de diciembre al 31 de enero en 2026–27) abre en cambio todos los días de 9:30 a 18:00, y cierra el 25 de diciembre y el 1 de enero. Confirma el horario antes de la visita, ya que los museos y torres a veces ajustan sus horarios según la temporada.
   - q: ¿Cuál es el momento más tranquilo para visitarla?
     a: Entre semana, de 10:00 a 11:00, justo después de la apertura, es la franja más tranquila. Evita las tardes de fin de semana desde las 12:00 hasta el cierre, cuando la afluencia es máxima.
   - q: ¿Cuánto tiempo debo reservar para la visita?
@@ -45,7 +45,7 @@ Si miras hacia abajo, verás la geometría de la Piazza delle Erbe extendida com
 En invierno (del 1 de diciembre al 31 de enero en 2026–27) la torre abre todos los días de 9:30 a 18:00. El resto del año, el horario depende del día:
 
 - Lunes a viernes: 10:00–18:00
-- Sábado y domingo: 11:00–19:00
+- Sábado y domingo: 10:30–19:00
 
 La afluencia aumenta de forma constante a lo largo del día. La franja más tranquila es de 10:00 a 11:00 entre semana, justo después de la apertura, antes de que lleguen los grupos turísticos. Las tardes de fin de semana, especialmente desde las 12:00 hasta el cierre, son el tramo con más gente; si puedes, visita mejor una mañana entre semana.
 

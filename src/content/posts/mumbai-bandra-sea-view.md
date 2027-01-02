@@ -6,14 +6,13 @@ region: "Mumbai"
 category: "attraction"
 pubDate: "2026-12-28T07:26:57.225Z"
 heroImage:
-  url: "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Bandra_sea_link.jpg/3840px-Bandra_sea_link.jpg"
-  credit: "Photo: Yash parmar123 / Wikimedia Commons (CC BY-SA 4.0)"
-  license: "wikimedia"
-  source: "https://commons.wikimedia.org/wiki/File:Bandra_sea_link.jpg"
-  via: "act"
+  url: https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Mumbai_skyline_Carter_Road_Bandra.jpg/3840px-Mumbai_skyline_Carter_Road_Bandra.jpg
+  credit: 'Photo: Wander-earth / Wikimedia Commons (CC BY-SA 4.0)'
+  license: wikimedia
+  source: https://commons.wikimedia.org/wiki/File:Mumbai_skyline_Carter_Road_Bandra.jpg
   focus:
-    x: 50
-    y: 55
+    x: 78
+    'y': 60
 gallery: []
 place:
   id: "ChIJz5OCX2nJ5zsRlKleYzS1JIA"
@@ -62,25 +61,26 @@ tags:
   - "night view"
 quickAnswer: "Bandra Sea View is a seafront viewpoint on Sangeet Samrat Naushad Ali Road in Pali Hill, Bandra West, Mumbai, looking out over the Arabian Sea toward the Bandra-Worli Sea Link. The quietest times are weekdays 10am–3pm and weekends 11am–12pm. Avoid weekends 5pm–11pm, when most of Bandra comes to the water."
 faq:
-  - q: "When is the quietest time to visit Bandra Sea View?"
-    a: "Weekdays between 10am and 3pm, and on weekends between 11am and 12pm. Weekends from 5pm to 11pm are the busiest stretch, so avoid that window if you want space on the wall."
-  - q: "How do I get to Bandra Sea View?"
-    a: "Take the Western Railway suburban line to Bandra station, then an auto-rickshaw on the meter or an app cab to Sangeet Samrat Naushad Ali Road in Pali Hill, Bandra West."
-  - q: "How long should I spend there?"
-    a: "About 30–45 minutes for the view itself. Allow a few hours if you add Bandstand Promenade, Bandra Fort and Mount Mary Basilica."
-  - q: "Is it safe to visit during the monsoon?"
-    a: "Yes, from the promenade. From June to September the waves are heavy and the walkway gets wet. Stay off the rocks and follow police instructions at high tide."
-  - q: "Can I see the Bandra-Worli Sea Link from here?"
-    a: "Yes. The bridge and the skyline behind it are the main view. Bandra Fort nearby gives a closer, higher angle."
+  - q: When is the quietest time to visit Bandra Sea View?
+    a: Weekdays between 10am and 3pm, and on weekends between 11am and 12pm. Weekends from 5pm to 11pm are the busiest stretch, so avoid that window if you want space on the wall.
+  - q: How do I get to Bandra Sea View?
+    a: Take the Western Railway suburban line to Bandra station, then an auto-rickshaw on the meter or an app cab to Sangeet Samrat Naushad Ali Road (Carter Road) in Pali Hill, Bandra West.
+  - q: How long should I spend there?
+    a: About 30–45 minutes for the view itself. Allow a few hours if you add Bandstand Promenade, Bandra Fort and Mount Mary Basilica.
+  - q: Is it safe to visit during the monsoon?
+    a: Yes, from the promenade. From June to September the waves are heavy and the walkway gets wet. Stay off the rocks and follow police instructions at high tide.
+  - q: Can I see the Bandra-Worli Sea Link from here?
+    a: Yes, in the distance. Its cable-stayed towers stand to the south, beyond the headland. For a close view of the bridge, go on to Bandra Fort.
 aiGenerated: true
 draft: false
+updatedDate: '2027-01-02'
 ---
 
 ## Where the city meets the sea
 
-The road runs right up to the water here. A seawall holds back the Arabian Sea, and past it the cable-stayed towers of the Bandra-Worli Sea Link reach across the bay. Behind the bridge, the towers of the Mumbai skyline line up along the shore.
+The road runs right up to the water here. A seawall holds back the Arabian Sea. To the south the high-rises of the Mumbai skyline line up along the shore, with the cable-stayed towers of the Bandra-Worli Sea Link in the distance.
 
-The address is 26 Sangeet Samrat Naushad Ali Road, on the Pali Hill side of Bandra West. This is one of the suburb's best-known places to stand and look at the sea, and it is consistently well rated. Give it 30–45 minutes, or longer if you pair it with a walk along the shore.
+The address is 26 Sangeet Samrat Naushad Ali Road, still widely known as Carter Road, on the Pali Hill side of Bandra West. This is one of the suburb's best-known places to stand and look at the sea, and it is consistently well rated. Give it 30–45 minutes, or longer if you pair it with a walk along the shore.
 
 ## Picking your hour
 

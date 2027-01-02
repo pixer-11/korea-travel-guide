@@ -100,7 +100,7 @@ faq:
       east.
 aiGenerated: true
 draft: false
-updatedDate: '2026-12-31'
+updatedDate: '2027-01-02'
 ---
 ## Lunch under a railroad roof
 
@@ -140,7 +140,7 @@ Every counter runs its own queue, and people expect you to join the back of the 
 
 The seating in the middle is shared and first come, first served. It's fine for one person to hold a table while the others queue at different stalls. Clear your own trash when you're done, because someone is always waiting. Most counters take cards and mobile payment, but a few smaller vendors may prefer cash.
 
-Near the center of the market stands a bronze pig statue. Visitors rub his snout for luck and drop coins in for a local farm charity. It's the obvious meeting point if your group splits up.
+Near the center of the market stands a bronze pig statue. Visitors rub his snout for luck and drop coins in for charity. It's the obvious meeting point if your group splits up.
 
 ## Before and after the market
 

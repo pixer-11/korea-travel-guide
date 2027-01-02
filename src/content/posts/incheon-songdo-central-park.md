@@ -1,9 +1,6 @@
 ---
 title: 'Songdo Central Park: Incheon Travel Guide'
-description: >-
-  Songdo Central Park is a 40-hectare green space in Incheon's Songdo
-  International Business District, built around a seawater canal where you can
-  ride water taxis or rent paddle boats.
+description: Songdo Central Park is a 37-hectare green space in Incheon's Songdo International Business District, built around a seawater canal where you can ride water taxis or rent paddle boats.
 region: Incheon
 country: South Korea
 category: attraction
@@ -65,13 +62,7 @@ place:
 tags:
   - incheon
   - Songdo Central Park
-quickAnswer: >-
-  Songdo Central Park is a 40-hectare green space in Incheon's Songdo
-  International Business District, built around a seawater canal where you can
-  ride water taxis or rent paddle boats. Take Incheon Subway Line 1 to Central
-  Park Station (Exit 4) and you'll walk straight into the park. Plan for 1.5–2
-  hours to stroll, more if you want to bike the perimeter path or linger over
-  the skyline views at sunset.
+quickAnswer: Songdo Central Park is a 37-hectare green space in Incheon's Songdo International Business District, built around a seawater canal where you can ride water taxis or rent paddle boats. Take Incheon Subway Line 1 to Central Park Station (Exit 4) and you'll walk straight into the park. Plan for 1.5–2 hours to stroll, more if you want to bike the perimeter path or linger over the skyline views at sunset.
 faq:
   - q: How do I get to Songdo Central Park by subway?
     a: >-
@@ -99,7 +90,7 @@ faq:
       of the park.
 aiGenerated: true
 draft: false
-updatedDate: '2027-01-01'
+updatedDate: '2027-01-02'
 ---
 
 ## Why go

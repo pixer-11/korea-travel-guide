@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: phong-nha-paradise-cave
-srcHash: 'a0f37afd3570'
+srcHash: '9484cdd6708c'
 title: 'Cueva del Paraíso: Guía de viaje de Phong Nha (4,7★)'
 description: 'La Cueva del Paraíso (Động Thiên Đường) se encuentra en el Km 16 del ramal occidental de la Carretera Ho Chi Minh, en Phong Nha, dentro del Parque Nacional Phong Nha-Ke Bang. 4,7★ (7.859 reseñas): lo que dicen los visitantes, horarios y consejos.'
 quickAnswer: La Cueva del Paraíso (Động Thiên Đường) se encuentra en el Km 16 del ramal occidental de la Carretera Ho Chi Minh, en Phong Nha, dentro del Parque Nacional Phong Nha-Ke Bang. Abre todos los días de 7:00 a 16:30 y, como es uno de los puntos más visitados del parque, conviene llegar justo a la hora de apertura para evitar las aglomeraciones que se forman al llegar los autobuses turísticos. De los 31 km de longitud de la cueva, solo el primer kilómetro está abierto a los visitantes a pie, y ese tramo por sí solo suele llevar entre 1,5 y 2 horas ida y vuelta.
@@ -18,7 +18,7 @@ faq:
     a: Solo el primer kilómetro de los aproximadamente 31 km de longitud de la cueva está abierto al público general a través de la pasarela. Para ir más allá es necesario reservar con antelación un tour de espeleología de aventura aparte.
 ---
 
-La mayoría de la gente espera encontrar un túnel oscuro. Lo que encuentra, en cambio, es una catedral: una única galería que se eleva hasta 72 metros de altura, iluminada lo justo para revelar estalactitas del tamaño de órganos de iglesia que cuelgan sobre una pasarela de madera. La Cueva del Paraíso no lleva ese nombre por casualidad, y hasta los visitantes que ya han recorrido una decena de cuevas en el sudeste asiático suelen quedarse en silencio durante los primeros minutos aquí.
+La mayoría de la gente espera encontrar un túnel oscuro. Lo que encuentra, en cambio, es una catedral: una única galería de decenas de metros de altura, iluminada lo justo para revelar estalactitas del tamaño de órganos de iglesia que cuelgan sobre una pasarela de madera. La Cueva del Paraíso no lleva ese nombre por casualidad, y hasta los visitantes que ya han recorrido una decena de cuevas en el sudeste asiático suelen quedarse en silencio durante los primeros minutos aquí.
 
 ## Cómo llegar y cómo entrar
 
@@ -34,7 +34,7 @@ Desde la zona de aparcamiento se pueden recorrer los primeros 1,6 km a pie o en 
 
 Solo 1 km de los 31 km totales de la cueva está abierto al público, y para la mayoría de las piernas resulta más que suficiente. Una vez superadas las escaleras de la entrada, la pasarela se vuelve llana y serpentea entre formaciones que tardaron cientos de miles de años en crearse.
 
-Hacia la mitad del recorrido, el techo se abre en la cámara más alta, donde los 72 metros de altura resultan evidentes incluso sin ningún cartel que lo indique. La iluminación es cálida y direccional en lugar de intensa, pensada para resaltar la textura de la piedra en vez de inundar toda la caverna.
+Hacia la mitad del recorrido, el techo se abre en la cámara más alta, donde la escala resulta evidente incluso sin ningún cartel que lo indique. La iluminación es cálida y direccional en lugar de intensa, pensada para resaltar la textura de la piedra en vez de inundar toda la caverna.
 
 Para quienes quieran ir más allá del kilómetro público, existe un tour de aventura aparte, con arneses y guías espeleólogos, que continúa más adentro del sistema de cuevas; debe reservarse con antelación y tiene un costo adicional.
 

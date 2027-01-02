@@ -1,13 +1,13 @@
 ---
 lang: es
 slug: sha-tin-sha-tin-che-kung-temple
-srcHash: '77c6b3541edd'
+srcHash: '12af973cd8b6'
 title: 'Templo Che Kung de Sha Tin: guía de viaje (4,5★)'
 description: 'El templo Che Kung de Sha Tin es un templo chino activo en Sha Tin, Nuevos Territorios, al que se llega mejor mediante la estación de MTR Che Kung Temple, en la línea Tuen Ma. 4,5★ (5.830 reseñas): opiniones de los visitantes, horarios y consejos.'
 quickAnswer: El templo Che Kung de Sha Tin es un templo chino activo en Sha Tin, Nuevos Territorios, al que se llega mejor mediante la estación de MTR Che Kung Temple, en la línea Tuen Ma. Abre todos los días de 8:00 a 18:00 y se llena más los fines de semana entre las 10:00 y las 17:00, así que conviene llegar justo a las 8:00 un sábado o domingo si se busca tranquilidad. Calcule entre 30 y 45 minutos de visita y combínela con un paseo por el cercano río Shing Mun.
 faq:
   - q: ¿Cómo se llega al templo Che Kung de Sha Tin en MTR?
-    a: Tome la línea Tuen Ma hasta la estación Che Kung Temple y salga por la Salida B. Si llega por la línea East Rail, haga transbordo en Tai Wai y avance una parada. El templo queda a cinco minutos a pie desde allí.
+    a: Tome la línea Tuen Ma hasta la estación Che Kung Temple y salga por la Salida B. Si llega por la línea East Rail, haga transbordo en Tai Wai y avance una parada. El templo queda a unos siete minutos a pie desde allí.
   - q: ¿Cuál es el momento más tranquilo para visitarlo?
     a: Entre semana la afluencia se mantiene calmada durante todo el horario de apertura, de 8:00 a 18:00. Los fines de semana, conviene ir justo entre las 8:00 y las 9:00, antes de que se acumule la gente, y evitar el tramo de 10:00 a 17:00, cuando hay más afluencia.
   - q: ¿Cuánto tiempo conviene dedicarle al templo?
@@ -29,16 +29,16 @@ Es uno de los templos más visitados de Hong Kong y atrae tanto a fieles como a 
 El templo se encuentra en el número 7 de Che Kung Miu Rd, en Sha Tin, y llegar hasta allí resulta casi ridículamente sencillo.
 
 - Tome la línea Tuen Ma del MTR hasta la estación Che Kung Temple, a una parada de Tai Wai, donde enlaza con la línea East Rail.
-- Salga por la Salida B y siga las señales: son cinco minutos a pie.
+- Salga por la Salida B y siga las señales: son unos siete minutos a pie.
 - Desde el centro de Sha Tin, también se puede llegar con un agradable paseo de 15 minutos por el paseo fluvial del río Shing Mun.
 
 No hace falta tomar taxi ni autobús, salvo que ese día se combine la visita con otra parada en los Nuevos Territorios.
 
 ## Qué ver
 
-Lo primero que llama la atención es el tamaño del patio principal, lo bastante amplio como para absorber a las multitudes de un domingo concurrido. Una escultura de bronce en forma de molinillo de viento —una versión gigante de los que se venden fuera— domina el espacio abierto, y los visitantes la hacen girar en busca de buena suerte.
+Lo primero que llama la atención es el tamaño del patio principal, lo bastante amplio como para absorber a las multitudes de un domingo concurrido.
 
-Dentro del salón principal, la estatua de Che Kung está flanqueada por asistentes, y el altar se llena de humo de incienso y ofrendas de fruta y flores. Los salones laterales albergan santuarios dedicados a otras deidades, y algunos detalles en piedra más antiguos dejan entrever las sucesivas capas de reconstrucción del recinto a lo largo de los siglos.
+Dentro del salón principal, la estatua de Che Kung se alza sobre el altar, que se llena de humo de incienso y ofrendas de fruta y flores. A ambos lados hay molinillos de bronce, versiones gigantes de los que se venden fuera, que los visitantes hacen girar en busca de buena suerte. Los salones laterales albergan santuarios dedicados a otras deidades, y algunos detalles en piedra más antiguos dejan entrever las sucesivas capas de reconstrucción del recinto a lo largo de los siglos.
 
 Junto a la entrada hay que fijarse en las estatuas de bronce de Qilin: frotarlas es un ritual local al que se le atribuye traer buena fortuna, especialmente popular justo después del Año Nuevo chino, cuando todo el complejo se llena de visitantes que hacen su primera visita del año al templo.
 

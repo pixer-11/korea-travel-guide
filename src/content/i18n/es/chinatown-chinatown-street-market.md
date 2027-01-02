@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: chinatown-chinatown-street-market
-srcHash: 'df44c6737ec3'
+srcHash: 'b7f0592df59c'
 title: 'Mercado Callejero de Chinatown: Guía de Viaje (4,4★)'
-description: 'El Mercado Callejero de Chinatown se extiende por Smith Street y los callejones de casas-tienda vecinos, en el barrio chino de Singapur, abierto todos los días de 9:00 a 22:00. 4,4★ (2.697 reseñas): opiniones de los visitantes, horarios y consejos.'
-quickAnswer: 'El Mercado Callejero de Chinatown se extiende por Smith Street y los callejones de casas-tienda vecinos, en el barrio chino de Singapur, abierto todos los días de 9:00 a 22:00. Las mañanas de días laborables, entre las 9:00 y el mediodía, son el momento más tranquilo; los fines de semana se llena desde el mediodía hasta el cierre. Conviene llegar con hambre: este tramo combina casas de comidas y restaurantes con tiendas de souvenirs.'
+description: 'El Mercado Callejero de Chinatown se extiende por Smith Street y los callejones de casas-tienda vecinos, en el barrio chino de Singapur, abierto todos los días de 9:30 a 22:00. 4,4★ (2.697 reseñas): opiniones de los visitantes, horarios y consejos.'
+quickAnswer: 'El Mercado Callejero de Chinatown se extiende por Smith Street y los callejones de casas-tienda vecinos, en el barrio chino de Singapur, abierto todos los días de 9:30 a 22:00. Las mañanas de días laborables, entre las 9:30 y el mediodía, son el momento más tranquilo; los fines de semana se llena desde el mediodía hasta el cierre. Conviene llegar con hambre: este tramo combina casas de comidas y restaurantes con tiendas de souvenirs.'
 faq:
   - q: ¿Dónde está exactamente el Mercado Callejero de Chinatown?
     a: Se ubica en Smith Street, en el número 29 Smith St, Singapur 058943, dentro del barrio chino de Singapur, a poca distancia a pie de la estación de metro Chinatown MRT (salida A, línea North East).
   - q: ¿Cuál es el mejor momento para evitar las multitudes?
-    a: Las mañanas de días laborables, entre las 9:00 y el mediodía, son las más tranquilas. Los fines de semana, la ventana de calma es más corta, aproximadamente de 9:00 a 11:00, antes de que se formen las aglomeraciones.
+    a: Las mañanas de días laborables, entre las 9:30 y el mediodía, son las más tranquilas. Los fines de semana, la ventana de calma es más corta, aproximadamente de 9:30 a 11:00, antes de que se formen las aglomeraciones.
   - q: ¿Cuándo conviene evitar la visita?
     a: Si no te gustan las multitudes, evita las tardes y noches de fin de semana. Las horas de mayor afluencia van del mediodía al cierre (22:00) los sábados y domingos.
   - q: ¿Cuánto tiempo conviene dedicarle a la visita?
@@ -26,7 +26,7 @@ Se llega caminando poco desde la estación de metro Chinatown MRT (salida A, lí
 
 ## Cómo leer la afluencia de público
 
-Las mañanas de días laborables, de 9:00 al mediodía, son el momento tranquilo: los puestos están montándose, los callejones se pueden recorrer sin apretujones y es posible admirar las fachadas de las casas-tienda sin un hombro ajeno delante.
+Las mañanas de días laborables, de 9:30 al mediodía, son el momento tranquilo: los puestos están montándose, los callejones se pueden recorrer sin apretujones y es posible admirar las fachadas de las casas-tienda sin un hombro ajeno delante.
 
 Los fines de semana, esa calma solo dura hasta eso de las 11:00. Después, y sobre todo desde el mediodía hasta el cierre a las 22:00 los sábados y domingos, el callejón se llena de punta a punta con grupos turísticos y compradores.
 

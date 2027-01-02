@@ -1,15 +1,15 @@
 ---
 lang: es
 slug: central-mak-s-noodle
-srcHash: 'f8f08f58e1b2'
+srcHash: 'bcbddb6dd7ca'
 title: 'Mak''s Noodle: dónde comer en Central (4.1★)'
 description: 'En Wellington Street, en pleno Central, Mak''s Noodle sirve desde hace décadas cuencos pequeños y precisos de fideos con wonton —fideos de huevo finos, wontons de camarón con textura firme y un caldo limpio de hueso de cerdo— en un local estrecho. 4.1★ (2.378 reseñas): lo que dicen los visitantes, horarios y consejos.'
-quickAnswer: 'En Wellington Street, en pleno Central, Mak''s Noodle sirve desde hace décadas cuencos pequeños y precisos de fideos con wonton: fideos de huevo finos, wontons de camarón con textura firme y un caldo limpio de hueso de cerdo, todo en un local estrecho. Conviene ir más temprano o más tarde: las tardes de entre semana de 17:00 a 21:00 y los fines de semana después de las 20:00 son notablemente más tranquilos que la avalancha de 11:00 a 15:00 en fin de semana. Abre todos los días de 11:00 a 21:00, es económico y conviene tratarlo como una parada rápida y concreta, no como una comida pausada.'
+quickAnswer: 'En Wellington Street, en pleno Central, Mak''s Noodle sirve desde hace décadas cuencos pequeños y precisos de fideos con wonton: fideos de huevo finos, wontons de camarón con textura firme y un caldo limpio de hueso de cerdo, todo en un local estrecho. Conviene ir más temprano o más tarde: las tardes de entre semana de 17:00 a 21:00 y los fines de semana después de las 20:00 son notablemente más tranquilos que la avalancha de 11:30 a 15:00 en fin de semana. Abre todos los días de 11:30 a 21:00, es económico y conviene tratarlo como una parada rápida y concreta, no como una comida pausada.'
 faq:
   - q: ¿Qué pedir en Mak's Noodle?
     a: 'La especialidad de la casa: fideos con wonton, fideos de huevo finos en caldo de hueso de cerdo con wontons de camarón. Las porciones son pequeñas, así que muchos comensales añaden un acompañamiento de choi sum escaldado o piden un segundo cuenco.'
   - q: ¿Cuál es el mejor momento para ir, cuando hay menos gente?
-    a: Las tardes de entre semana de 17:00 a 21:00, o los fines de semana después de las 20:00. Conviene evitar el tramo de media mañana a media tarde en fin de semana (11:00-15:00), que es sistemáticamente el más concurrido.
+    a: Las tardes de entre semana de 17:00 a 21:00, o los fines de semana después de las 20:00. Conviene evitar el tramo de media mañana a media tarde en fin de semana (11:30-15:00), que es sistemáticamente el más concurrido.
   - q: ¿Cómo llegar a Mak's Noodle en MTR?
     a: Está en 77 Wellington Street, a unos 5-8 minutos a pie desde la estación de Central (salidas D1/D2) o desde la estación de Sheung Wan (salida E2).
   - q: ¿Cuánto cuesta comer allí?
@@ -36,9 +36,9 @@ Hay que buscar un letrero discreto en la fachada —no llama especialmente la at
 
 ## Cuándo ir
 
-Mak's abre todos los días de 11:00 a 21:00, sin día de cierre semanal indicado, lo que facilita incluirlo en cualquier recorrido turístico. La dificultad está en elegir bien el momento dentro de ese horario. Los fines de semana de 11:00 a 15:00 son, con diferencia, el tramo más concurrido: se superponen el público del almuerzo y los turistas, y la pequeña sala se llena enseguida.
+Mak's abre todos los días de 11:30 a 21:00, sin día de cierre semanal indicado, lo que facilita incluirlo en cualquier recorrido turístico. La dificultad está en elegir bien el momento dentro de ese horario. Los fines de semana de 11:30 a 15:00 son, con diferencia, el tramo más concurrido: se superponen el público del almuerzo y los turistas, y la pequeña sala se llena enseguida.
 
-Para disfrutar de un cuenco con más calma, conviene apuntar a las tardes de entre semana entre las 17:00 y las 21:00, o a los fines de semana después de las 20:00; ambas franjas son notablemente más tranquilas. Llegar justo a las 11:00 en día laborable, antes de que arranque el ajetreo del almuerzo, es otra buena opción para conseguir mesa sin esperar.
+Para disfrutar de un cuenco con más calma, conviene apuntar a las tardes de entre semana entre las 17:00 y las 21:00, o a los fines de semana después de las 20:00; ambas franjas son notablemente más tranquilas. Llegar justo a la apertura, a las 11:30, en día laborable, antes de que arranque el ajetreo del almuerzo, es otra buena opción para conseguir mesa sin esperar.
 
 ## Cómo visitarlo como un local
 

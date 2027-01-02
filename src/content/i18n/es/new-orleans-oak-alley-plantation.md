@@ -1,7 +1,7 @@
 ---
 lang: es
 slug: new-orleans-oak-alley-plantation
-srcHash: 'e651fc522a75'
+srcHash: '7d933d4eacf1'
 title: 'Oak Alley Plantation: Guía de viaje de Nueva Orleans (4.6★)'
 description: Oak Alley Plantation está a una hora al oeste de Nueva Orleans, en la LA-18, en Vacherie, conocida por su túnel de robles de 300 años que conduce a una mansión de estilo Greek Revival. 4.6★ (10,960 reseñas). Lo que dicen los visitantes, horarios y consejos.
 quickAnswer: Oak Alley Plantation está a una hora al oeste de Nueva Orleans, en la LA-18, en Vacherie, conocida por su túnel de robles de 300 años que conduce a una mansión de estilo Greek Revival. Abre de 8:30am a 4:45pm sin día de cierre semanal; llega justo a la apertura (de 8:30am a 10am es cuando hay menos gente) para evitar los autobuses turísticos que llegan en masa antes del mediodía. Reserva medio día, incluyendo el trayecto en coche, y combínalo con Whitney Plantation, cerca de allí, para tener una visión más completa de la historia de la región.
@@ -37,7 +37,6 @@ Reserva entre dos y tres horas una vez que llegues. El recorrido por la mansión
 Después, las secciones autoguiadas te permiten ir a tu propio ritmo:
 
 - La exhibición Slavery at Oak Alley, ubicada en cabañas reconstruidas, que sigue a trabajadores esclavizados individuales por su nombre cuando los registros lo permiten
-- La exhibición sobre la Guerra Civil, cerca de la herrería
 - El teatro de la caña de azúcar, que explica cómo funcionaba realmente la economía de la plantación
 - La avenida de robles, que se disfruta mejor caminando despacio, tanto hacia la casa como alejándose de ella
 
