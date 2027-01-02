@@ -1077,7 +1077,11 @@
     "istanbul-grand-bazaar": "1103100502535953121",
     "mexico-city-basilica-of-our-lady-of-guadalupe": "1103100502535998284",
     "buenos-aires-obelisk": "1103100502535998285",
-    "seville-setas-de-sevilla": "1103100502535998287"
+    "seville-setas-de-sevilla": "1103100502535998287",
+    "monterrey-fundidora-park": "1103100502536033398",
+    "hyderabad-golconda-fort": "1103100502536033399",
+    "pisa-piazza-del-duomo": "1103100502536033401",
+    "goa-fort-aguada": "1103100502536033402"
   },
   "magnetPinned": {
     "magnet:itinerary:bangkok-3-days": "1103100502524165822",
@@ -1158,6 +1162,10 @@
     "istanbul-grand-bazaar": "2027-01-01",
     "mexico-city-basilica-of-our-lady-of-guadalupe": "2027-01-01",
     "buenos-aires-obelisk": "2027-01-01",
-    "seville-setas-de-sevilla": "2027-01-01"
+    "seville-setas-de-sevilla": "2027-01-01",
+    "monterrey-fundidora-park": "2027-01-02",
+    "hyderabad-golconda-fort": "2027-01-02",
+    "pisa-piazza-del-duomo": "2027-01-02",
+    "goa-fort-aguada": "2027-01-02"
   }
 }
