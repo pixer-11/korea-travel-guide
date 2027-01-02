@@ -913,6 +913,7 @@ function sitemapSplitIntegration() {
 
 import rehypeMidCta from './src/lib/rehype-mid-cta.mjs';
 import rehypeLocalizeLinks from './src/lib/rehype-localize-links.mjs';
+import rehypeElisions from './src/lib/rehype-elisions.mjs';
 import rehypeCjkQuotes from './src/lib/rehype-cjk-quotes.mjs';
 import remarkCjkEmphasis from './src/lib/remark-cjk-emphasis.mjs';
 import remarkBracketNames from './src/lib/remark-bracket-names.mjs';
@@ -925,7 +926,7 @@ export default defineConfig({
   vite: { server: { fs: { allow: [__dirname, realpathSync(join(__dirname, 'node_modules'))] } } },
   markdown: {
     remarkPlugins: [remarkCjkEmphasis, remarkBracketNames],
-    rehypePlugins: [rehypeMidCta, rehypeLocalizeLinks, rehypeCjkQuotes],
+    rehypePlugins: [rehypeMidCta, rehypeLocalizeLinks, rehypeElisions, rehypeCjkQuotes],
   },
   integrations: [
     sitemap({

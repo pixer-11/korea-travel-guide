@@ -36,8 +36,8 @@ const LATIN = /[A-Za-z0-9\u00C0-\u024F]/;
 
 /**
  * Where the single quotes of a text stand, apostrophes left out: d’Alba, McDonald’s,
- * Travellers’ Hall. With `elisions` a short cut-off word is an apostrophe too: de’ Medici,
- * Ca’ Rezzonico, Touch ‘n Go.
+ * Travellers’ Hall, Touch ’n Go, rock ’n’ roll. With `elisions` a short cut-off word is an
+ * apostrophe too: de’ Medici, Ca’ Rezzonico.
  */
 export function singleMarks(text, elisions = false) {
   const at = [];
@@ -47,8 +47,9 @@ export function singleMarks(text, elisions = false) {
     const after = text[i + 1] ?? ' ';
     if (LATIN.test(before) && LATIN.test(after)) continue;
     if (/s/i.test(before) && after === ' ' && LATIN.test(text[i + 2] ?? '')) continue;
+    if (/[A-Za-z\u00C0-\u024F] $/.test(text.slice(0, i)) && /^(?:[nN]|n[‘’]) [A-Za-z\u00C0-\u024F]/.test(text.slice(i + 1))) continue;
+    if (/[A-Za-z\u00C0-\u024F] [‘’]n$/.test(text.slice(0, i)) && /^ [A-Za-z\u00C0-\u024F]/.test(text.slice(i + 1))) continue;
     if (elisions && /(^|[^A-Za-z0-9\u00C0-\u024F])[A-Za-z\u00C0-\u024F]{1,3}$/.test(text.slice(0, i)) && /^ [A-Za-z\u00C0-\u024F]/.test(text.slice(i + 1))) continue;
-    if (elisions && /^n[ ’]/i.test(text.slice(i + 1))) continue;
     at.push(i);
   }
   return at;

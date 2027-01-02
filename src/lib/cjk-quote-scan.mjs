@@ -6,6 +6,7 @@
 // tags with a stack instead.
 
 import { pairedSingles } from './rehype-cjk-quotes.mjs';
+import { fixElisions } from './rehype-elisions.mjs';
 
 const BLOCK = new Set(['p', 'li', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'td', 'th', 'dt', 'dd', 'figcaption', 'caption', 'summary']);
 const SKIP = new Set(['code', 'pre', 'kbd', 'samp', 'script', 'style']);
@@ -52,6 +53,11 @@ export function quoteOrderIssues(html) {
     bad.push(text.slice(Math.max(0, at - 6), at + 24));
   }
   return { read, bad };
+}
+
+/** Blocks where a cut-off word starts with an opening quote: Touch ‘n Go (any language). */
+export function elisionIssues(html) {
+  return blockTexts(html).filter((text) => fixElisions(text) !== text).map((text) => text.slice(0, 40));
 }
 
 /** Blocks whose single quotes are plainly pairs and do not curl ‘ ’ ‘ ’. */

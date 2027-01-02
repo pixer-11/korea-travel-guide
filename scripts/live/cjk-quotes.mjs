@@ -18,7 +18,7 @@
 //
 // Run: node scripts/live/cjk-quotes.mjs [base]
 import { BASE, verdict, deployLag } from './lib.mjs';
-import { quoteOrderIssues, singleQuoteIssues } from '../../src/lib/cjk-quote-scan.mjs';
+import { elisionIssues, quoteOrderIssues, singleQuoteIssues } from '../../src/lib/cjk-quote-scan.mjs';
 
 const PAGES = [
   'zh/posts/abu-dhabi-louvre-abu-dhabi/',
@@ -30,6 +30,10 @@ const PAGES = [
   'ko/posts/alexandria-montaza-palace/',
   'ko/posts/akhaltsikhe-the-akhaltsikhe-synagogue/',
   'ko/posts/belfast-cave-hill-country-park/',
+  // Touch ’n Go (src/lib/rehype-elisions.mjs)
+  'essentials/malaysia/',
+  'zh/essentials/malaysia/',
+  'posts/kuala-lumpur-central-market/',
 ];
 
 const { lag } = await deployLag();
@@ -43,7 +47,7 @@ for (const path of PAGES) {
   const singles = singleQuoteIssues(html);
   quotesRead += doubles.read;
   singlesRead += singles.read;
-  const found = [...doubles.bad, ...singles.bad];
+  const found = [...doubles.bad, ...singles.bad, ...elisionIssues(html)];
   const bad = found.length;
   const samples = found.slice(0, 2);
   if (bad && lag) { console.log(`WARN /${path} — 배포 전: 따옴표 순서가 틀린 문단 ${bad}`); continue; }
