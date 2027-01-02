@@ -26,7 +26,7 @@ import { join } from 'path';
 import yaml from 'js-yaml';
 import { clampBusynessHours } from '../src/lib/hours.mjs';
 import { requireExamined } from './lib/examined.mjs';
-import { factsChecked, loadFactsChecked } from './lib/facts-checked.mjs';
+import { HOURS_CHECKED_PATH, hoursRead, loadFactsChecked } from './lib/facts-checked.mjs';
 import { hoursMoved } from './lib/hours-recheck.mjs';
 import { inMonthRange } from './lib/door-claims.mjs';
 
@@ -105,7 +105,7 @@ export function hoursProblems(raw) {
   //     late night cannot be reported on a weekday sentence.
   if (widest && open.some((p) => p.ranges.length)) {
     const seen = new Set();
-    for (const m of prose.matchAll(/\b(\d{1,2})(?::(\d{2}))?\s*(am|pm|a\.m\.|p\.m\.)\b/gi)) {
+    for (const m of prose.matchAll(/\b(\d{1,2})(?:[:.](\d{2}))?\s*(am|pm|a\.m\.|p\.m\.)\b/gi)) {
       const min = toMin(m[1], m[2], m[3]);
       if (seen.has(min)) continue;
       // A warning about an out-of-hours time is CORRECT prose, not a
@@ -266,7 +266,7 @@ export function hoursProblems(raw) {
     if (breaks) {
       const dayRe = new RegExp(`\\b${d}s?\\b`, 'i');
       const lo = Math.min(...breaks.map((r) => r[0])), hi = Math.max(...breaks.map((r) => r[1]));
-      const inBreak = (s) => [...s.matchAll(/\b(\d{1,2})(?::(\d{2}))?\s*(am|pm|a\.m\.|p\.m\.)/gi)].some(([, h, m, ap]) => {
+      const inBreak = (s) => [...s.matchAll(/\b(\d{1,2})(?:[:.](\d{2}))?\s*(am|pm|a\.m\.|p\.m\.)/gi)].some(([, h, m, ap]) => {
         const t = ((Number(h) % 12) + (/p/i.test(ap) ? 12 : 0)) * 60 + Number(m || 0);
         return t > lo && t < hi && !breaks.some(([a, b]) => t >= a && t < b);
       });
@@ -410,9 +410,9 @@ const CURSOR = 'data/refresh-cursor.json';
 export function hoursFindings(slug, raw, known = null) {
   const found = hoursProblems(raw);
   if (!found.length) return found;
-  if (!known) settled ??= { checked: loadFactsChecked(), moved: (existsSync(CURSOR) ? JSON.parse(readFileSync(CURSOR, 'utf8')) : {}).moved ?? {} };
-  const { checked, moved } = known ?? settled;
-  return factsChecked(checked, slug) && !hoursMoved(moved[`${slug}.md`]) ? [] : found;
+  if (!known) settled ??= { checked: loadFactsChecked(), hours: loadFactsChecked(HOURS_CHECKED_PATH), moved: (existsSync(CURSOR) ? JSON.parse(readFileSync(CURSOR, 'utf8')) : {}).moved ?? {} };
+  const { checked, hours, moved } = known ?? settled;
+  return hoursRead(checked, hours, slug) && !hoursMoved(moved[`${slug}.md`]) ? [] : found;
 }
 
 /**

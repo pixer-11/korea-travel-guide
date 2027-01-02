@@ -26,6 +26,16 @@ export function loadFactsChecked(path = FACTS_CHECKED_PATH) {
   return store;
 }
 
+// A guide can be right about its doors and still hold one sentence nobody could prove.
+// It gets no mark above, so the hours audit went on reporting sentences that had been
+// written from the venue's own page ("the camel market inside keeps 6am to 7pm"), and
+// after three days the ledger sent the owner a reminder about them (2027-01-03).
+// data/hours-checked.json speaks for the opening hours only (--hours).
+export const HOURS_CHECKED_PATH = fileURLToPath(new URL('../../data/hours-checked.json', import.meta.url));
+
+/** Have this guide's opening-hours sentences been read against an official page? */
+export const hoursRead = (facts, hours, slug, now = Date.now()) => factsChecked(facts, slug, now) || factsChecked(hours, slug, now);
+
 /** Is this guide's mark still good? */
 export function factsChecked(store, slug, now = Date.now()) {
   const age = (now - Date.parse(store?.[slug] ?? '')) / 864e5;

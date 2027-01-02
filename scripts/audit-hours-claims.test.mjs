@@ -71,6 +71,9 @@ const PAMM = [
 ];
 
 const cases = [
+  // 2027-01-03 쿠칭: "4.45pm"의 점 뒤를 떼어 "45pm"으로 읽었다.
+  ['FP-dotted-minutes (should be CLEAN)', post(WEEK_OPEN_MON, 'It is open daily from 9am to 1.45pm.'), 0],
+  ['TP-dotted-minutes (must FLAG)', post(WEEK_OPEN_MON, 'It is open daily from 9am to 4.45pm.'), 1],
   ['FP-vegas (should be CLEAN)', post(VEGAS,
     'open 9am to 4pm Monday, Thursday, Friday, Saturday, and Sunday, and closed entirely on Tuesday and Wednesday. Arrive at opening.'), 0],
   ['FP-fort (should be CLEAN)', post(FORT,
@@ -323,6 +326,10 @@ const read = [
   ['nobody read it, first hours came (must FLAG)', { checked: {}, moved: { 'fort.md': { was: [] } } }, 1],
   ['read two years ago (must FLAG)', { checked: { fort: '2024-01-01' }, moved: {} }, 1],
   ['another guide was read (must FLAG)', { checked: { castle: day }, moved: {} }, 1],
+  // 2027-01-03: the hours came from the venue's page, one other sentence could not be proved (data/hours-checked.json)
+  ['only its hours were read (should be CLEAN)', { checked: {}, hours: { fort: day }, moved: {} }, 0],
+  ['only its hours were read, table moved since (must FLAG)', { checked: {}, hours: { fort: day }, moved: { 'fort.md': { was: SPLIT_DAY } } }, 1],
+  ['only the hours of another guide were read (must FLAG)', { checked: {}, hours: { castle: day }, moved: {} }, 1],
 ];
 
 let fail = 0;

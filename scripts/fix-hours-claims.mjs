@@ -35,7 +35,7 @@ import { hoursProblems } from './audit-hours-claims.mjs';
 import { editFrontmatter, readFrontmatter, splitFrontmatter } from './lib/frontmatter-edit.mjs';
 import { crowdLine, hoursItems, hoursPrompt, linesOf, readingPrompt, repairHoursText, staleHints } from './lib/hours-sentences.mjs';
 import { hoursArrived, hoursMoved, oldTables, sameHours } from './lib/hours-recheck.mjs';
-import { factsChecked, loadFactsChecked } from './lib/facts-checked.mjs';
+import { HOURS_CHECKED_PATH, hoursRead, loadFactsChecked } from './lib/facts-checked.mjs';
 import { readAnswers, SENTENCES_TOOL } from './lib/sentence-swap.mjs';
 import { HOUSE_STYLE } from './lib/prose-style.mjs';
 import { plainGuide } from './lib/plain-hours.mjs';
@@ -102,7 +102,7 @@ function fileWith(raw, before, g) {
 const bare = (p) => p.replace(/ \([^()]*… \)$/, '');
 const flaggedBeside = (raw, fm, table) => new Set(hoursProblems(editFrontmatter(raw, { place: { ...fm.place, openingHours: table } })).map(bare));
 
-const checked = loadFactsChecked();
+const checked = loadFactsChecked(), hoursChecked = loadFactsChecked(HOURS_CHECKED_PATH);
 const queue = [], alone = [];
 let rested = 0;
 for (const f of readdirSync(DIR).filter((x) => x.endsWith('.md'))) {
@@ -113,7 +113,7 @@ for (const f of readdirSync(DIR).filter((x) => x.endsWith('.md'))) {
   const flagged = hoursProblems(raw);
   const tables = oldTables(movedList[f]), arrived = hoursArrived(movedList[f]);
   if (!flagged.length && !tables.length) { crossOff(f); continue; }
-  if (!hoursMoved(movedList[f]) && factsChecked(checked, slug)) {
+  if (!hoursMoved(movedList[f]) && hoursRead(checked, hoursChecked, slug)) {
     if (only.length || arrived) console.log(`  ✗ ${f}: not attempted, a person read its facts against official pages`);
     continue;
   }
